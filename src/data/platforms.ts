@@ -39,4 +39,4 @@ export function platformHref(id: PlatformId): string {
   return found.href;
 }
 /** `/apps` changes only when this list does: its sitemap date is the newest proof date. */
-export const APPS_LASTMOD: string = PLATFORMS.map((platform) => platform.verified).sort().at(-1) ?? '2026-11-20';
+export const APPS_LASTMOD: string = PLATFORMS.map((platform) => platform.verified).toSorted().at(-1) ?? '2026-11-20';

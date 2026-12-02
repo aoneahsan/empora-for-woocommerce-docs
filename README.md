@@ -38,12 +38,12 @@ sidebars.ts           Sidebar layout
 
 ## Deployment
 
-**GitHub Pages, and nothing else.** `.github/workflows/deploy-pages.yml` builds the site and deploys it on
-every push to `main`; `static/CNAME` pins `empora-docs.aoneahsan.com`. There is no separate deploy command
-to run — pushing `main` is the deploy.
+**GitHub Pages, and nothing else.** Build locally, verify the output, then publish `build/` to the
+`gh-pages` branch. GitHub Pages serves that branch's root; a push to `main` alone does not deploy.
+`static/CNAME` pins `empora-docs.aoneahsan.com`.
 
 One-time repository settings, and the DNS record behind the custom domain, are the maintainer's to set:
-**Settings → Pages → Source: GitHub Actions**, then the CNAME record in DNS.
+**Settings → Pages → Deploy from a branch → `gh-pages` / root**, then the CNAME record in DNS.
 
 ## SEO
 

@@ -8,12 +8,8 @@
 import React, { type ReactNode } from 'react';
 import Head from '@docusaurus/Head';
 import SearchPage from '@theme-original/SearchPage';
-import type SearchPageType from '@theme/SearchPage';
-import type { WrapperProps } from '@docusaurus/types';
 
-type Props = WrapperProps<typeof SearchPageType>;
-
-export default function SearchPageWrapper(props: Props): ReactNode {
+export default function SearchPageWrapper(props: React.ComponentProps<typeof SearchPage>): ReactNode {
   return (
     <>
       <Head>

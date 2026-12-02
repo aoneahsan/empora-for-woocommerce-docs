@@ -6,6 +6,10 @@ import { APPS_LASTMOD } from '../src/data/platforms';
 
 type CreateSitemapItems = NonNullable<SitemapOptions['createSitemapItems']>;
 
+function newest(dates: (string | null | undefined)[]): string | null {
+  return dates.filter((date): date is string => Boolean(date)).toSorted().at(-1) ?? null;
+}
+
 /**
  * Gives every sitemap URL a truthful lastmod.
  *
@@ -22,8 +26,6 @@ export const createSitemapItems: CreateSitemapItems = async ({ defaultCreateSite
   const items = await defaultCreateSitemapItems(rest);
   const site = rest.siteConfig.url;
   const siteDir = process.cwd();
-  const newest = (dates: (string | null | undefined)[]): string | null =>
-    dates.filter((d): d is string => Boolean(d)).sort().at(-1) ?? null;
 
   // post permalink -> tag slugs, from each post's own front matter.
   const changelogDir = path.join(siteDir, 'changelog');

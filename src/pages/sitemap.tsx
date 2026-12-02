@@ -334,10 +334,32 @@ function matches(entry: Entry, q: string): boolean {
     .every((term) => haystack.includes(term));
 }
 
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === 'object' && value !== null && !Array.isArray(value);
+}
+
+function isFeedPost(value: unknown): value is FeedPost {
+  return isRecord(value) &&
+    typeof value.title === 'string' &&
+    typeof value.description === 'string' &&
+    typeof value.permalink === 'string' &&
+    typeof value.date === 'string' &&
+    Array.isArray(value.tags) &&
+    value.tags.every((tag: unknown) =>
+      isRecord(tag) && typeof tag.label === 'string' && typeof tag.permalink === 'string'
+    );
+}
+
+function hasBlogPosts(value: unknown): value is { blogPosts: FeedPost[] } {
+  return isRecord(value) && Array.isArray(value.blogPosts) && value.blogPosts.every(isFeedPost);
+}
+
 export default function SitemapPage(): React.JSX.Element {
   const [query, setQuery] = useState('');
   const q = query.trim().toLowerCase();
-  const { blogPosts } = usePluginData('site-pages') as { blogPosts: FeedPost[] };
+  const sitePages = usePluginData('site-pages');
+  if (!hasBlogPosts(sitePages)) throw new Error('sitemap: invalid site-pages blog data');
+  const { blogPosts } = sitePages;
   const allGroups = useMemo(() => [...GROUPS, ...blogGroup(blogPosts)], [blogPosts]);
   const ALL = allGroups.flatMap((g) => g.entries);
 

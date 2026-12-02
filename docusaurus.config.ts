@@ -239,15 +239,20 @@ const config: Config = {
           const manifestPath = path.resolve('./src/data/modules.json');
           const referenceDir = path.resolve('./content/modules/reference');
 
-          const manifest = JSON.parse(await fs.readFile(manifestPath, 'utf8')) as {
-            modules: { key: string }[];
-          };
-
-          const slugFor = (key: string): string => key.replace(/_/g, '-');
+          const manifest: unknown = JSON.parse(await fs.readFile(manifestPath, 'utf8'));
+          if (
+            typeof manifest !== 'object' || manifest === null || !('modules' in manifest) ||
+            !Array.isArray(manifest.modules) ||
+            !manifest.modules.every((module: unknown) =>
+              typeof module === 'object' && module !== null && 'key' in module && typeof module.key === 'string'
+            )
+          ) {
+            throw new Error('module-reference-parity: invalid generated module manifest');
+          }
 
           const expected = new Map<string, string>(); // slug -> module key
           for (const mod of manifest.modules) {
-            expected.set(slugFor(mod.key), mod.key);
+            expected.set(mod.key.replace(/_/g, '-'), mod.key);
           }
 
           const present = new Set(

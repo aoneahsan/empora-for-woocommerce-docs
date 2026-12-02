@@ -1,13 +1,15 @@
 # Packages — empora-for-woocommerce-docs
 
-**Last Updated:** 2026-11-16 (Node 26.13.1 fleet pass: new `.nvmrc` 26.13.1, `engines.node` `>=18.0` → `>=26.13.1`; every
-package already at latest stable). Internal record: published pages live in `content/`, so `docs/` never ships.
+**Last Updated:** 2026-12-02. Direct packages match the latest stable registry versions. Node is pinned to
+26.14.0 and Yarn to 4.19.0. Internal record: published pages live in `content/`, so `docs/` never ships.
 
 | Package | Range | Kind |
 |---|---|---|
 | `@docusaurus/core` | ^3.10.2 | dependencies |
 | `@docusaurus/plugin-client-redirects` | ^3.10.2 | dependencies |
+| `@docusaurus/plugin-content-docs` | ^3.10.2 | dependencies |
 | `@docusaurus/preset-classic` | ^3.10.2 | dependencies |
+| `@docusaurus/theme-common` | ^3.10.2 | dependencies |
 | `@docusaurus/theme-mermaid` | ^3.10.2 | dependencies |
 | `@easyops-cn/docusaurus-search-local` | ^0.55.3 | dependencies |
 | `@mdx-js/react` | ^3.1.1 | dependencies |
@@ -18,10 +20,39 @@ package already at latest stable). Internal record: published pages live in `con
 | `@docusaurus/module-type-aliases` | ^3.10.2 | devDependencies |
 | `@docusaurus/plugin-sitemap` | ^3.10.2 | devDependencies |
 | `@docusaurus/types` | ^3.10.2 | devDependencies |
+| `@types/react` | ^19.3.3 | devDependencies |
+| `@types/react-dom` | ^19.3.0 | devDependencies |
+| `oxlint` | 1.96.0 | devDependencies |
+| `oxlint-tsgolint` | 7.0.2009 | devDependencies |
 | `typescript` | ~7.0.2 | devDependencies |
 
 TypeScript is on `~7.0.2`: this site uses no typescript-eslint or Capacitor CLI, the two tools the fleet TypeScript 7 pin
-protects. `yarn typecheck` passes on it.
+protects. `yarn typecheck:clean` and type-aware `yarn lint` pass with strict TypeScript settings. The lint gate
+denies warnings, unsafe `any`, deprecated APIs, console calls, and suspicious patterns. Compatible transitive
+dependencies were refreshed on 2026-12-02 with `yarn up -R '*'`.
+
+`yarn install --immutable` succeeds with `YN0086` warnings from Docusaurus and Algolia transitive peer declarations
+(including missing peer propagation inside those packages). The site's direct peer requirements are satisfied;
+the warnings have not been suppressed or treated as proof of a runtime failure.
+
+## Remaining upstream advisories
+
+`yarn npm audit -R --severity moderate --json` reported 28 advisory entries on 2026-12-02 (3 critical, 21 high,
+4 moderate), down from 120 before the compatible transitive refresh. These are build-tool dependencies; the deployed
+Docusaurus output is static. The package graph below records the nearest parent and the current release boundary.
+
+| Affected package | Locked version | Parent constraint | Latest registry release | Resolution trigger |
+|---|---:|---|---:|---|
+| `tinypool` | 1.1.1 | `@docusaurus/core@3.10.2` requires `^1.0.2` | 2.2.0 | Docusaurus adopts 2.x |
+| `websocket-driver` | 0.7.5 | `sockjs@0.3.24` requires `^0.7.4` | 0.8.3 | `sockjs` adopts 0.8.x or Docusaurus replaces its dev-server chain |
+| `tar` | 7.5.24 | `node-gyp@13.1.0` requires `^7.5.7` | 8.0.5 | `node-gyp` adopts 8.x |
+| `serialize-javascript` | 6.0.2 | `copy-webpack-plugin@11.0.0` and `css-minimizer-webpack-plugin@5.0.1` require 6.x | 7.1.4 | Docusaurus adopts newer webpack plugins |
+| `uuid` | 8.3.2 | `sockjs@0.3.24` requires 8.x | 14.0.3 | `sockjs` adopts a safe major |
+| `whatwg-encoding` | 3.1.1 | `encoding-sniffer@0.2.1` requires 3.x | 3.1.1 | Parent adopts `encoding-sniffer@1.x` |
+
+Recheck on the next Docusaurus, Node toolchain, or parent package release. Do not force transitive major versions
+past their parents' declared ranges. The audit is advisory; a clean build does not establish that the advisories
+are fixed.
 
 ## Workaround — `NODE_OPTIONS=--no-experimental-webstorage` in `build`
 

@@ -11,16 +11,7 @@ import styles from './styles.module.css';
  * catalogue says a module is or which plan it belongs to.
  */
 
-type Module = {
-  key: string;
-  entitlement: string;
-  title: string;
-  tier: 'free' | 'premium';
-  plan: string;
-  category: string;
-  adminTab: string | null;
-  available: boolean;
-};
+type Module = (typeof data.modules)[number];
 
 const PLAN_LABEL: Record<string, string> = {
   free: 'Free',
@@ -32,8 +23,8 @@ const PLAN_LABEL: Record<string, string> = {
 
 const PLAN_ORDER = ['free', 'starter', 'professional', 'business', 'enterprise'];
 
-const modules = data.modules as Module[];
-const categories = data.categories as Record<string, string>;
+const modules: readonly Module[] = data.modules;
+const categories: Record<string, string> = data.categories;
 
 export function ModuleCount(): string {
   return String(modules.length);
@@ -69,7 +60,7 @@ export default function ModuleTable(): React.JSX.Element {
       list.push(m);
       out.set(m.category, list);
     }
-    return [...out.entries()].sort((a, b) => categories[a[0]].localeCompare(categories[b[0]]));
+    return [...out.entries()].toSorted((a, b) => categories[a[0]].localeCompare(categories[b[0]]));
   }, [rows]);
 
   return (

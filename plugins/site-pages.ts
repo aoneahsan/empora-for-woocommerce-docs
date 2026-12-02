@@ -53,6 +53,26 @@ type BlogContent = {
   }[];
 };
 
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === 'object' && value !== null && !Array.isArray(value);
+}
+
+function isBlogContent(value: unknown): value is BlogContent {
+  return isRecord(value) && Array.isArray(value.blogPosts) && value.blogPosts.every((post: unknown) => {
+    if (!isRecord(post) || !isRecord(post.metadata)) return false;
+    const metadata = post.metadata;
+    return typeof metadata.title === 'string' &&
+      typeof metadata.description === 'string' &&
+      typeof metadata.permalink === 'string' &&
+      (typeof metadata.date === 'string' || metadata.date instanceof Date) &&
+      (metadata.unlisted === undefined || typeof metadata.unlisted === 'boolean') &&
+      Array.isArray(metadata.tags) &&
+      metadata.tags.every((tag: unknown) =>
+        isRecord(tag) && typeof tag.label === 'string' && typeof tag.permalink === 'string'
+      );
+  });
+}
+
 /** Reads a file, polling, because every plugin's postBuild runs at once. */
 async function waitForFile(file: string, mustInclude: string): Promise<string> {
   const fs = await import('node:fs/promises');
@@ -73,8 +93,9 @@ export default function sitePagesPlugin(context: LoadContext): Plugin {
   return {
     name: 'site-pages',
     async allContentLoaded({ allContent, actions }) {
-      const blog = allContent['docusaurus-plugin-content-blog']?.default as BlogContent | undefined;
-      if (!blog) throw new Error('site-pages: the changelog blog plugin is not loaded.');
+      const blogContent = allContent['docusaurus-plugin-content-blog']?.default;
+      if (!isBlogContent(blogContent)) throw new Error('site-pages: the changelog blog plugin is missing or invalid.');
+      const blog = blogContent;
 
       const posts: FeedPost[] = blog.blogPosts.map(({ metadata }) => ({
         title: metadata.title,
@@ -95,8 +116,11 @@ export default function sitePagesPlugin(context: LoadContext): Plugin {
 
       // The posts blog (instance id 'posts', loaded only once blog/ has a post): listed on /feed beside the releases,
       // and on /sitemap through this plugin's global data. Its own RSS is /blog/rss.xml; /feed.xml stays the releases.
-      const postsBlog = allContent['docusaurus-plugin-content-blog']?.posts as BlogContent | undefined;
-      const blogPosts: FeedPost[] = (postsBlog?.blogPosts ?? [])
+      const postsContent = allContent['docusaurus-plugin-content-blog']?.posts;
+      if (postsContent !== undefined && !isBlogContent(postsContent)) {
+        throw new Error('site-pages: the posts blog plugin returned invalid content.');
+      }
+      const blogPosts: FeedPost[] = (postsContent?.blogPosts ?? [])
         .filter(({ metadata }) => !metadata.unlisted)
         .map(({ metadata }) => ({
           title: metadata.title,
@@ -105,7 +129,7 @@ export default function sitePagesPlugin(context: LoadContext): Plugin {
           date: new Date(metadata.date).toISOString().slice(0, 10),
           tags: metadata.tags.map((t) => ({ label: t.label, permalink: t.permalink })),
         }))
-        .sort((a, b) => b.date.localeCompare(a.date));
+        .toSorted((a, b) => b.date.localeCompare(a.date));
       actions.setGlobalData({ blogPosts });
 
       const postsPath = generatedModule(context.generatedFilesDir, await actions.createData('feed-posts.json', JSON.stringify(posts)));
