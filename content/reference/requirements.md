@@ -15,7 +15,7 @@ sidebar_position: 1
 
 | Component | Minimum | Notes |
 |---|---|---|
-| WordPress | 6.2 | Tested up to 6.8. |
+| WordPress | 6.6 | Check the plugin header for the tested version. |
 | WooCommerce | 8.0 | Must be installed and active. Tested up to 9.8. |
 | PHP | 8.1 | 8.2 or 8.3 recommended. |
 

@@ -8,6 +8,7 @@ import sitePagesPlugin from './plugins/site-pages';
 import { createSitemapItems } from './plugins/sitemap-lastmod';
 import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from './src/data/blog';
 import { OTHER_PLATFORMS } from './src/data/platforms';
+import modulesData from './src/data/modules.json';
 
 // ---------------------------------------------------------------------------
 // Empora for WooCommerce — Documentation site config
@@ -16,6 +17,7 @@ import { OTHER_PLATFORMS } from './src/data/platforms';
 // ---------------------------------------------------------------------------
 
 const SITE_URL = 'https://empora-docs.aoneahsan.com';
+const FREE_MODULE_COUNT = modulesData.modules.filter((module) => module.tier === 'free').length;
 
 /**
  * Whether blog/ holds a post yet. The changelog is the preset's blog instance; posts are a second instance (`posts`),
@@ -110,8 +112,7 @@ const config: Config = {
         '@type': 'WebSite',
         name: 'Empora for WooCommerce Documentation',
         url: SITE_URL,
-        description:
-          'Documentation for Empora for WooCommerce: installation, module reference for all 82 modules, plans, guides, troubleshooting and API reference. Free core of 7 modules plus premium modules unlocked by a license.',
+        description: `Documentation for Empora for WooCommerce: installation, module reference for all ${modulesData.moduleCount} modules, plans, guides, troubleshooting and API reference. Free core of ${FREE_MODULE_COUNT} modules plus premium modules unlocked by a license.`,
         inLanguage: 'en',
         publisher: {
           '@type': 'Organization',
@@ -136,8 +137,7 @@ const config: Config = {
           price: '0',
           priceCurrency: 'USD',
           availability: 'https://schema.org/InStock',
-          description:
-            'The free core (7 modules) requires no license. Paid plans — Starter, Professional, Business and Enterprise — unlock the remaining modules; self-serve purchase is not available yet, so a paid plan is arranged by contacting the author.',
+          description: `The free core (${FREE_MODULE_COUNT} modules) requires no license. Paid plans unlock more modules and can be bought on the Empora website through Polar's hosted checkout.`,
         },
         url: 'https://empora.aoneahsan.com',
         sameAs: ['https://empora.aoneahsan.com'],
@@ -146,8 +146,7 @@ const config: Config = {
           name: 'The Empora team',
           url: 'https://empora.aoneahsan.com',
         },
-        description:
-          'A WooCommerce plugin providing 82 modules: a free core of 7 modules (filters, reviews, wishlist, compare, social, SEO, dynamic pricing) plus premium modules unlocked by a paid license. HPOS-compatible. Requires WordPress 6.2+, WooCommerce 8.0+, PHP 8.1+.',
+        description: `A WooCommerce plugin providing ${modulesData.moduleCount} modules, including ${FREE_MODULE_COUNT} free core modules. Premium modules require a paid license. HPOS-compatible. Requires WordPress 6.6+, WooCommerce 8.0+, PHP 8.1+.`,
         softwareVersion: '1.0.0',
       }),
     },

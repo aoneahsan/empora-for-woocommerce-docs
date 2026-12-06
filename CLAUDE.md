@@ -1,8 +1,8 @@
 # CLAUDE.md — Empora for WooCommerce Docs
 
-**Last Updated:** 2026-10-20
+**Last Updated:** 2026-12-06
 
-Last updated: 2026-10-14
+Last updated: 2026-12-06
 
 Public Docusaurus 3 documentation site for **Empora for WooCommerce**. This repo is the SEPARATE, **PUBLIC** docs repo; the product itself lives in a separate private repository, which is never named here.
 
@@ -39,7 +39,7 @@ Public Docusaurus 3 documentation site for **Empora for WooCommerce**. This repo
 - Local installs use **yarn** only (never npm/pnpm). `yarn.lock` is the only lock file.
 - **Never run dev/preview servers** as a task side effect; verify with one-shot `yarn build` + `yarn typecheck`.
 - Content must be **accurate to the real plugin** — 82 modules, all of which register and can be enabled;
-  free core (8 modules) vs premium (74, license-gated); HPOS-compatible; WP 6.2+, WooCommerce 8.0+, PHP 8.1+.
+  free core (8 modules) vs premium (74, license-gated); HPOS-compatible; WP 6.6+, WooCommerce 8.0+, PHP 8.1+.
   No fabricated features, stats, or claims. Never state or imply that a module in the manifest cannot be
   enabled.
 - SEO floor must stay intact: robots.txt AI-bot allowlist, sitemap.xml, llms.txt, per-page meta/OG, JSON-LD. Keep `lastmod` fresh.

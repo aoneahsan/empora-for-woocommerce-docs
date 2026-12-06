@@ -21,7 +21,7 @@ No. Eight core modules are free and work indefinitely without a license. A paid 
 
 ### What license plans are available?
 
-Free (no license required), Professional, Business, and Enterprise. Each tier unlocks a different combination of premium modules and a different number of connected sites. Pricing and the exact module split are on [empora.aoneahsan.com/pricing](https://empora.aoneahsan.com/pricing).
+The [pricing page](https://empora.aoneahsan.com/pricing) shows the current plans, prices, modules and site limits.
 
 ### Is it compatible with HPOS (High-Performance Order Storage)?
 
@@ -41,7 +41,7 @@ Only enabled modules register their hooks and front-end behaviour — disabled m
 
 ### What happens to my data if I disable a module or the plugin?
 
-Disabling a module keeps its data so you can re-enable later. Deleting the plugin keeps your store data as well, unless you turned on **Delete all Empora data on uninstall** on the Empora dashboard page. With that on, the records go for good, so export anything you want to keep first.
+Disabling a module keeps its data so you can re-enable later. Deleting the plugin keeps your store data too, unless you turned on **Delete all Empora data on uninstall** under **Empora → Dashboard Cards**. Export anything you want to keep before using that switch.
 
 ### How do updates work?
 

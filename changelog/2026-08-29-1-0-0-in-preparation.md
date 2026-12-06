@@ -32,18 +32,16 @@ stores that have made the switch.
 **Plans that the software enforces.** Five tiers — Free, Starter, Professional, Business and Enterprise —
 with per-plan module sets, site counts and record limits. See [Plans & pricing](/pricing).
 
-## What 1.0.0 does not contain
+## Marketplace status
 
-Being specific about this matters more than the feature list:
+**Updated 2026-12-06:** Paid plans can now be bought on [the Empora website](/pricing) through Polar's
+hosted checkout. The WordPress.org listing is still pending.
 
-- **No self-serve purchase.** No payment provider ships in 1.0, so there is no checkout. Paid plans are
-  arranged by [contacting the author](/support). The plans themselves are real and enforced.
-- **No WordPress.org listing yet.** Installation is by uploading the plugin ZIP — see
-  [Installation](/getting-started/installation).
+Until that listing is live, install by uploading the plugin ZIP — see [Installation](/getting-started/installation).
 
 ## Requirements
 
-WordPress 6.2 or newer, WooCommerce 8.0 or newer, PHP 8.1 or newer. Details and hosting notes are in
+WordPress 6.6 or newer, WooCommerce 8.0 or newer, PHP 8.1 or newer. Details and hosting notes are in
 [Requirements & compatibility](/reference/requirements).
 
 ## Subscribing

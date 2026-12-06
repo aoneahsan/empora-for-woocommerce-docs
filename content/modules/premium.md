@@ -92,7 +92,7 @@ Email Automation, SMS (and SMS Advanced), WhatsApp (and WhatsApp Advanced), **Kl
 Multi-Currency, Wholesale pricing, Membership, Vendor Management (multi-vendor marketplaces), Custom Fields, Store Locator.
 
 :::tip
-The exact modules your license unlocks are listed live on **Empora → Settings → License**. If a module you expect is hidden, confirm it is part of your plan there first.
+The exact modules your licence unlocks are listed under **Empora → Plan**. If a module you expect is hidden, confirm it is part of your plan there first.
 :::
 
 ## Next

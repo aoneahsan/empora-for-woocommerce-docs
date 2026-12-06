@@ -54,10 +54,10 @@ You sign in to the dashboard with Google; there is no email and password sign-in
 |---|---|---|
 | `GET` | `/v1/user/subscription` | Current subscription state — plan, status and renewal date. |
 
-:::note No checkout endpoint in 1.0
-Version 1.0 ships without a payment provider, so there is no checkout or payment-webhook endpoint. A paid
-plan is applied to an account directly; see [Plans & pricing](/pricing). The subscription endpoint above
-reports the resulting state and is the one to read when you need to know what a licence is entitled to.
+:::note Checkout uses the Empora account site
+This plugin REST namespace does not take payments. Buy a plan through the [Empora pricing page](/pricing),
+which opens Polar's hosted checkout. The subscription endpoint above reports your account's resulting plan
+and status so you can check what a licence is entitled to.
 :::
 
 ### Updates & health

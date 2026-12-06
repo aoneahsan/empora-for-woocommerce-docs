@@ -20,7 +20,7 @@ appears in your admin. The whole thing takes about two minutes on a site that al
 
 | Requirement | Minimum |
 |---|---|
-| WordPress | 6.2 or newer |
+| WordPress | 6.6 or newer |
 | WooCommerce | 8.0 or newer, installed and active |
 | PHP | 8.1 or newer |
 
@@ -57,7 +57,7 @@ updater — but which of those it will actually let you enable is decided by you
 
 When Empora activates it:
 
-- Registers the **Empora** top-level admin menu — Dashboard, Modules, Settings, Reports and License.
+- Registers the **Empora** top-level admin menu, with **Home**, **Modules**, **Settings**, **Reports** and **Plan**.
 - Declares **HPOS compatibility** with WooCommerce, so it is safe on stores using High-Performance Order
   Storage.
 - Creates the database tables its enabled modules need, such as wishlist and compare storage.
@@ -91,10 +91,9 @@ New versions are announced in the [changelog](/changelog), which publishes an
 Deactivating the plugin switches its modules off and leaves your data alone, so deactivating to test a
 conflict is safe and reversible.
 
-**Deleting** the plugin runs its uninstall routine, which removes the data its modules created. If you want
-to keep anything — wishlists, settings, review metadata — export it first from the relevant module before
-you delete. Deactivate and delete are different actions with different consequences; only the second one
-removes data.
+**Deleting** the plugin keeps its settings and module data by default. If you turn on **Delete all Empora
+data on uninstall** under **Empora → Dashboard Cards** before deleting it, the uninstall routine removes
+that data. Export anything you want to keep before using that switch.
 
 ## Next
 

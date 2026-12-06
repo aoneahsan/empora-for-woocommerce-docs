@@ -16,11 +16,11 @@ A license is **only** required to enable premium modules. The free core never ne
 
 ## Where licenses come from
 
-Buy a plan on the product website: [empora.aoneahsan.com/pricing](https://empora.aoneahsan.com/pricing). Plans are **Free**, **Professional**, **Business**, and **Enterprise**. Each paid tier unlocks a different combination of premium modules and allows a different number of connected sites. After purchase, your license key is shown in your account dashboard at [empora.aoneahsan.com/dashboard/license](https://empora.aoneahsan.com/dashboard/license).
+Buy a plan on the product website: [empora.aoneahsan.com/pricing](https://empora.aoneahsan.com/pricing). The pricing page shows the current plans and what each one includes. After purchase, your licence key appears in [your account](https://empora.aoneahsan.com/dashboard/license).
 
 ## Activate inside WordPress
 
-1. Go to **Empora → Settings → License**.
+1. Go to **Empora → Plan**.
 2. Paste your license key.
 3. Click **Activate**.
 
@@ -50,7 +50,7 @@ See the [License API reference](/reference/license-api) for the full contract.
 
 You can connect a license to multiple sites up to the plan limit. To free a slot:
 
-- **From WordPress:** **Empora → Settings → License → Deactivate** on the site you want to release.
+- **From WordPress:** **Empora → Plan → Deactivate** on the site you want to release.
 - **From your account:** [empora.aoneahsan.com/dashboard/license](https://empora.aoneahsan.com/dashboard/license) → deactivate a site from the connected-sites list.
 
 ## Troubleshooting activation

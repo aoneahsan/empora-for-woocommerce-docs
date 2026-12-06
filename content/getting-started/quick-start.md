@@ -15,15 +15,15 @@ This walks you from a fresh install to a configured store feature in about five 
 
 ## 1. Confirm prerequisites
 
-WooCommerce 8.0 or newer is installed and active, and you are on WordPress 6.2 or newer with PHP 8.1 or newer. See [Installation](/getting-started/installation) if not.
+WooCommerce 8.0 or newer is installed and active, and you are on WordPress 6.6 or newer with PHP 8.1 or newer. See [Installation](/getting-started/installation) if not.
 
 ## 2. Open the Empora dashboard
 
-In the WordPress admin sidebar, click **Empora**. The **Dashboard** shows:
+In the WordPress admin sidebar, click **Empora**. **Home** shows:
 
 - Your license state (Free, or the active plan name and entitlements).
 - Which modules are enabled.
-- A **pending configuration** card that flags anything still needing setup (it shows a `todo` marker until a required step is done).
+- The configuration checks in **Dashboard Cards** flag anything still needing setup (they show a `todo` marker until a required step is done).
 
 ## 3. Enable a free module
 
@@ -37,7 +37,7 @@ In the WordPress admin sidebar, click **Empora**. The **Dashboard** shows:
 2. Select the **Product Filters** tab.
 3. Choose the filter types you want (price, attribute, category, rating, etc.) and save.
 
-All module settings live behind tabs on this one Settings page, backed by a single `aiowc_module_settings` store — there is no scattered options screen per module.
+All module settings live behind tabs on this one Settings page. The plugin keeps those settings together, rather than scattering them across module screens.
 
 ## 5. Verify on the storefront
 

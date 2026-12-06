@@ -14,12 +14,12 @@ sidebar_position: 90
 ## The Empora menu doesn't appear
 
 - Confirm **WooCommerce is installed and active**. Empora stays dormant without it.
-- Confirm PHP is **8.1 or newer** and WordPress is **6.2 or newer** (see [Requirements](/reference/requirements)).
+- Confirm PHP is **8.1 or newer** and WordPress is **6.6 or newer** (see [Requirements](/reference/requirements)).
 - Check for a fatal error from a conflicting plugin in your server error log.
 
 ## A premium module is greyed out / missing
 
-- It is not part of your plan. Open **Empora → Settings → License** and read the **entitlement list** — only listed modules are unlocked.
+- It is not part of your plan. Open **Empora → Plan** and read the entitlement list — only listed modules are unlocked.
 - If you just upgraded, wait for the next license validation or reload the License page to refresh entitlements.
 
 ## License won't activate

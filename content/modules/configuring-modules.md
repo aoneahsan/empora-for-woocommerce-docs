@@ -24,7 +24,7 @@ Enabling a module registers its hooks, REST routes, and any front-end behaviour 
 
 ## The unified Settings page
 
-**Empora → Settings** collects every enabled module's settings behind tabs. There is no separate options screen scattered per module — everything is in one place, backed by a single `aiowc_module_settings` store. This keeps configuration discoverable and makes export/import of settings straightforward.
+**Empora → Settings** collects every enabled module's settings behind tabs. The plugin keeps module settings together so they are easier to find and move between stores.
 
 To configure a module:
 
@@ -32,14 +32,14 @@ To configure a module:
 2. Open **Settings** and select its tab.
 3. Adjust options and **Save**.
 
-## The Dashboard's pending-configuration card
+## Dashboard Cards and pending configuration
 
-**Empora → Dashboard** runs a config checker that surfaces anything still needing attention. Each item has a status of `ok` or `todo`:
+The configuration checks appear in **Empora → Dashboard Cards** and on the WordPress Dashboard. Each item has a status of `ok` or `todo`:
 
 - A `todo` item means a required configuration step (onboarding, a security constant, an API key, etc.) is not yet satisfied.
 - The card links straight to the place you fix it.
 
-This is your at-a-glance "is anything half-configured?" view. Aim for an all-`ok` dashboard before going live.
+Clear the `todo` items before using the affected modules on your store.
 
 ## Order of operations for a new store
 
@@ -47,12 +47,12 @@ This is your at-a-glance "is anything half-configured?" view. Aim for an all-`ok
 2. Activate your license (if you have one).
 3. Enable the modules you need on the **Modules** grid — start small.
 4. Configure each on **Settings**.
-5. Clear any `todo` items on the **Dashboard**.
+5. Clear any `todo` items in **Dashboard Cards**.
 6. Verify behaviour on the storefront.
 
 ## Data and uninstalling
 
-Disabling a module preserves its data; you can re-enable later and pick up where you left off. Deleting the plugin runs its uninstall routine — export anything you want to keep first via the relevant module's Import/Export tools.
+Disabling a module preserves its data; you can re-enable later and pick up where you left off. Deleting the plugin also keeps that data unless **Delete all Empora data on uninstall** is on in **Empora → Dashboard Cards**. Export anything you want to keep before using that switch.
 
 ## Next
 
