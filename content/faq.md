@@ -9,6 +9,8 @@ keywords:
 sidebar_position: 91
 ---
 
+import PlanTable from '@site/src/components/PlanTable';
+
 # Frequently Asked Questions
 
 ### Does this plugin require WooCommerce?
@@ -22,6 +24,8 @@ No. Eight core modules are free and work indefinitely without a license. A paid 
 ### What license plans are available?
 
 The [pricing page](https://empora.aoneahsan.com/pricing) shows the current plans, prices, modules and site limits.
+
+<PlanTable />
 
 ### Is it compatible with HPOS (High-Performance Order Storage)?
 

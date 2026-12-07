@@ -10,6 +10,8 @@ keywords:
 sidebar_position: 3
 ---
 
+import PlanTable from '@site/src/components/PlanTable';
+
 # Activating Your License
 
 A license is **only** required to enable premium modules. The free core never needs one.
@@ -17,6 +19,8 @@ A license is **only** required to enable premium modules. The free core never ne
 ## Where licenses come from
 
 Buy a plan on the product website: [empora.aoneahsan.com/pricing](https://empora.aoneahsan.com/pricing). The pricing page shows the current plans and what each one includes. After purchase, your licence key appears in [your account](https://empora.aoneahsan.com/dashboard/license).
+
+<PlanTable />
 
 ## Activate inside WordPress
 
