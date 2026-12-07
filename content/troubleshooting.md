@@ -9,12 +9,14 @@ keywords:
 sidebar_position: 90
 ---
 
+import compatibility from '@site/src/data/compatibility.json';
+
 # Troubleshooting
 
 ## The Empora menu doesn't appear
 
 - Confirm **WooCommerce is installed and active**. Empora stays dormant without it.
-- Confirm PHP is **8.1 or newer** and WordPress is **6.6 or newer** (see [Requirements](/reference/requirements)).
+- Confirm PHP is **{compatibility.phpMinimum} or newer** and WordPress is **{compatibility.wordpressMinimum} or newer** (see [Requirements](/reference/requirements)).
 - Check for a fatal error from a conflicting plugin in your server error log.
 
 ## A premium module is greyed out / missing

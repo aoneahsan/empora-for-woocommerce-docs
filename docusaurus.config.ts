@@ -9,6 +9,7 @@ import { createSitemapItems } from './plugins/sitemap-lastmod';
 import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from './src/data/blog';
 import { OTHER_PLATFORMS } from './src/data/platforms';
 import modulesData from './src/data/modules.json';
+import compatibility from './src/data/compatibility.json';
 
 // ---------------------------------------------------------------------------
 // Empora for WooCommerce — Documentation site config
@@ -146,7 +147,7 @@ const config: Config = {
           name: 'The Empora team',
           url: 'https://empora.aoneahsan.com',
         },
-        description: `A WooCommerce plugin providing ${modulesData.moduleCount} modules, including ${FREE_MODULE_COUNT} free core modules. Premium modules require a paid license. HPOS-compatible. Requires WordPress 6.6+, WooCommerce 8.0+, PHP 8.1+.`,
+        description: `A WooCommerce plugin providing ${modulesData.moduleCount} modules, including ${FREE_MODULE_COUNT} free core modules. Premium modules require a paid license. HPOS-compatible. Requires WordPress ${compatibility.wordpressMinimum}+, WooCommerce ${compatibility.woocommerceMinimum}+, PHP ${compatibility.phpMinimum}+.`,
         softwareVersion: '1.0.0',
       }),
     },

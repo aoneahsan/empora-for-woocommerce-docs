@@ -1,8 +1,8 @@
 # AGENTS.md — Empora for WooCommerce Docs
 
-**Last Updated:** 2026-12-06
+**Last Updated:** 2026-12-07
 
-Last updated: 2026-12-06
+Last updated: 2026-12-07
 
 Public Docusaurus 3 documentation site for **Empora for WooCommerce**. This repo is the SEPARATE, **PUBLIC** docs repo; the product itself lives in a separate private repository, which is never named here.
 
@@ -14,7 +14,7 @@ Public Docusaurus 3 documentation site for **Empora for WooCommerce**. This repo
 - 🔴 **`docs/` is NOT published.** It holds only the internal fixed-path `docs/MANUAL-TASKS.md`. The
   published content dir is `content/`, so nothing in `docs/` can reach the public site — this repo is
   public and that separation is the safeguard. Never point `docs.path` back at `docs/`.
-- `src/data/*.json` is generated from the product repo's module manifest and plan catalog; the module
+- `src/data/*.json` is generated from the product repo's module manifest, plan catalog and plugin header; the module
   reference and pricing tables render from it. Never hand-edit those files or type a module or price into
   a page — regenerate instead, or the docs and the software drift.
 - Live domain: `empora-docs.aoneahsan.com`. Product: `empora.aoneahsan.com`. The plugin is not published on
@@ -79,7 +79,7 @@ surface. The three sections that used to repeat them (sync rule, sub-agents, mod
 | --- | --- |
 | Last optimized | 2026-10-29 |
 | Next routine optimization eligible | 2026-11-28 |
-| Guide bytes | 5,298 B |
+| Guide bytes | 6,036 B |
 | Covered subtree | this repo's root pair (it has no nested guides) |
 | Method | Three fleet-law restatements replaced by one pointer; nothing project-specific removed |
 | Fleet record | `../../../docs/tracking/project-context-budget-tracker.json` |

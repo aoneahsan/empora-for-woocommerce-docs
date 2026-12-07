@@ -11,6 +11,8 @@ slug: /support
 sidebar_position: 9
 ---
 
+import compatibility from '@site/src/data/compatibility.json';
+
 # Support & contact
 
 ## Before you write
@@ -21,8 +23,8 @@ Most reports are resolved faster if you check three things first. They take abou
    license that will not activate, a filter that returns nothing.
 2. **Deactivate every other plugin** and re-test. A conflict with another extension is the single most common
    cause, and knowing whether the problem survives a clean slate halves the diagnosis.
-3. **Check your versions** against [Requirements](/reference/requirements). WordPress 6.6, WooCommerce 8.0 and
-   PHP 8.1 are floors, not suggestions.
+3. **Check your versions** against [Requirements](/reference/requirements). WordPress {compatibility.wordpressMinimum}, WooCommerce {compatibility.woocommerceMinimum} and
+   PHP {compatibility.phpMinimum} are floors, not suggestions.
 
 ## Where to write
 

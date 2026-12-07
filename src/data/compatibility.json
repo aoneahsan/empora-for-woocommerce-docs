@@ -1,0 +1,6 @@
+{
+    "wordpressMinimum":  "6.6",
+    "phpMinimum":  "8.1",
+    "woocommerceMinimum":  "8.0",
+    "woocommerceTestedUpTo":  "11.3.0"
+}

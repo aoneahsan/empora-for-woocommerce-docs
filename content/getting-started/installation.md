@@ -11,6 +11,8 @@ keywords:
 sidebar_position: 1
 ---
 
+import compatibility from '@site/src/data/compatibility.json';
+
 # Installation
 
 Empora installs like any other WordPress plugin: upload a ZIP, activate it, and a new **Empora** menu
@@ -20,9 +22,9 @@ appears in your admin. The whole thing takes about two minutes on a site that al
 
 | Requirement | Minimum |
 |---|---|
-| WordPress | 6.6 or newer |
-| WooCommerce | 8.0 or newer, installed and active |
-| PHP | 8.1 or newer |
+| WordPress | {compatibility.wordpressMinimum} or newer |
+| WooCommerce | {compatibility.woocommerceMinimum} or newer, installed and active |
+| PHP | {compatibility.phpMinimum} or newer |
 
 WooCommerce must be installed and active **before** you activate Empora. If it is missing, Empora does not
 activate its modules — it stays dormant and shows an admin notice instead, so a missing dependency can never

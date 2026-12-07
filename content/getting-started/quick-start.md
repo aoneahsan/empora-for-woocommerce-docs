@@ -9,13 +9,15 @@ keywords:
 sidebar_position: 2
 ---
 
+import compatibility from '@site/src/data/compatibility.json';
+
 # Quick Start
 
 This walks you from a fresh install to a configured store feature in about five minutes.
 
 ## 1. Confirm prerequisites
 
-WooCommerce 8.0 or newer is installed and active, and you are on WordPress 6.6 or newer with PHP 8.1 or newer. See [Installation](/getting-started/installation) if not.
+WooCommerce {compatibility.woocommerceMinimum} or newer is installed and active, and you are on WordPress {compatibility.wordpressMinimum} or newer with PHP {compatibility.phpMinimum} or newer. See [Installation](/getting-started/installation) if not.
 
 ## 2. Open the Empora dashboard
 
