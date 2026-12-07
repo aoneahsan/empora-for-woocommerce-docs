@@ -285,16 +285,12 @@ reads orders through the WooCommerce order APIs rather than querying post tables
 stores that have made the switch.</p>
 <p><strong>Plans that the software enforces.</strong> Five tiers — Free, Starter, Professional, Business and Enterprise —
 with per-plan module sets, site counts and record limits. See <a class="" href="https://empora-docs.aoneahsan.com/pricing">Plans &amp; pricing</a>.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-100-does-not-contain">What 1.0.0 does not contain<a href="https://empora-docs.aoneahsan.com/changelog/1-0-0-in-preparation#what-100-does-not-contain" class="hash-link" aria-label="Direct link to What 1.0.0 does not contain" title="Direct link to What 1.0.0 does not contain" translate="no">​</a></h2>
-<p>Being specific about this matters more than the feature list:</p>
-<ul>
-<li class=""><strong>No self-serve purchase.</strong> No payment provider ships in 1.0, so there is no checkout. Paid plans are
-arranged by <a class="" href="https://empora-docs.aoneahsan.com/support">contacting the author</a>. The plans themselves are real and enforced.</li>
-<li class=""><strong>No WordPress.org listing yet.</strong> Installation is by uploading the plugin ZIP — see
-<a class="" href="https://empora-docs.aoneahsan.com/getting-started/installation">Installation</a>.</li>
-</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="marketplace-status">Marketplace status<a href="https://empora-docs.aoneahsan.com/changelog/1-0-0-in-preparation#marketplace-status" class="hash-link" aria-label="Direct link to Marketplace status" title="Direct link to Marketplace status" translate="no">​</a></h2>
+<p><strong>Updated 2026-12-06:</strong> Paid plans can now be bought on <a class="" href="https://empora-docs.aoneahsan.com/pricing">the Empora website</a> through Polar's
+hosted checkout. The WordPress.org listing is still pending.</p>
+<p>Until that listing is live, install by uploading the plugin ZIP — see <a class="" href="https://empora-docs.aoneahsan.com/getting-started/installation">Installation</a>.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="requirements">Requirements<a href="https://empora-docs.aoneahsan.com/changelog/1-0-0-in-preparation#requirements" class="hash-link" aria-label="Direct link to Requirements" title="Direct link to Requirements" translate="no">​</a></h2>
-<p>WordPress 6.2 or newer, WooCommerce 8.0 or newer, PHP 8.1 or newer. Details and hosting notes are in
+<p>WordPress 6.6 or newer, WooCommerce 8.0 or newer, PHP 8.1 or newer. Details and hosting notes are in
 <a class="" href="https://empora-docs.aoneahsan.com/reference/requirements">Requirements &amp; compatibility</a>.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="subscribing">Subscribing<a href="https://empora-docs.aoneahsan.com/changelog/1-0-0-in-preparation#subscribing" class="hash-link" aria-label="Direct link to Subscribing" title="Direct link to Subscribing" translate="no">​</a></h2>
 <p>This changelog publishes an <a href="https://empora-docs.aoneahsan.com/changelog/rss.xml" target="_blank" rel="noopener noreferrer" class="">RSS feed</a>. Subscribe to it if you want release notes
