@@ -16,8 +16,8 @@ A WooCommerce module and page-builder plugin with a free tier and a Pro tier sol
 
 - **Plus (5 websites): $99 a year.** 5 websites, 1 year of updates. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
 - **Growth (100 websites): $199 a year.** 100 websites, 1 year of updates. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
-- **Growth One Time (100 websites): $399 one time.** 100 websites, lifetime updates. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
-- **Half-Year Haven (5 websites): $59 for 6 months.** 5 websites, 6 months of updates. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
+- **Growth One Time (100 websites): $399 one time.** The page also shows a limited-time $299 sale; lifetime updates. Price checked 2026-12-08. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
+- **Half-Year Haven (5 websites): $59 for 6 months.** The page also shows a $39 sale; 6 months of updates. Price checked 2026-12-08. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
 
 Empora's own plans are on the [pricing page](/pricing).
 

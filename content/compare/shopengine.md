@@ -14,10 +14,10 @@ A WooCommerce builder and module plugin for Elementor from Wpmet, with a free ti
 
 ## What it costs there
 
-- **Single (1 site): $54 a year.** 1 site, 1 year of updates. The page also prints $59. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
-- **5 Sites: $120 a year.** 5 sites, 1 year of updates. The page also prints $149. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
-- **Unlimited: $210 a year.** Unlimited sites, 1 year of updates. The page also prints $299. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
-- **Single - Lifetime: $135 one time.** 1 site, buy once. The page also prints $149. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
+- **Single (1 site): $50 a year.** Sale price, down from $59; 1 year of updates. Price checked 2026-12-08. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
+- **5 Sites: $111 a year.** Sale price, down from $149; 1 year of updates. Price checked 2026-12-08. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
+- **Unlimited: $194 a year.** Sale price, down from $299; 1 year of updates. Price checked 2026-12-08. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
+- **Single - Lifetime: $127 one time.** Sale price, down from $149; 1 site. Price checked 2026-12-08. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
 
 Empora's own plans are on the [pricing page](/pricing).
 

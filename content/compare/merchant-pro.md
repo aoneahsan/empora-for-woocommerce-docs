@@ -14,9 +14,9 @@ A conversion-focused module plugin from aThemes, described on its site as 40 or 
 
 ## What it costs there
 
-- **Merchant Pro, Personal (1 website): $79 a year.** 1 website. The page prints $79 and $99 under Annual and Lifetime without pairing them. <a href="https://athemes.com/merchant/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
-- **Merchant Pro, Professional (10 websites): $159 a year.** 10 websites. The page prints $159 and $199 the same way. <a href="https://athemes.com/merchant/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
-- **Merchant Pro, Agency (100 websites): $319 a year.** 100 websites. The page prints $319 and $399 the same way. <a href="https://athemes.com/merchant/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
+- **Merchant Pro, Personal (1 website): $79 a year.** Introductory price; renews at $99 a year. Price checked 2026-12-08. <a href="https://athemes.com/pricing/merchant/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
+- **Merchant Pro, Professional (10 websites): $159 a year.** Introductory price; renews at $199 a year. Price checked 2026-12-08. <a href="https://athemes.com/pricing/merchant/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
+- **Merchant Pro, Agency (100 websites): $319 a year.** Introductory price; renews at $399 a year. Price checked 2026-12-08. <a href="https://athemes.com/pricing/merchant/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
 
 Empora's own plans are on the [pricing page](/pricing).
 
