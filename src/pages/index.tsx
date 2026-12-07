@@ -4,6 +4,7 @@ import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 
+import moduleData from '@site/src/data/modules.json';
 import { OTHER_PLATFORMS } from '@site/src/data/platforms';
 import styles from './index.module.css';
 
@@ -14,8 +15,8 @@ type Feature = {
 
 const FEATURES: Feature[] = [
   {
-    title: 'Free core, no license needed',
-    body: 'Seven core modules work indefinitely without a license: Product Filters (AJAX), Reviews, Wishlist, Compare List, Social sharing, basic SEO, and basic Dynamic Pricing.',
+    title: 'Free core, no licence needed',
+    body: `${moduleData.modules.filter((module) => module.tier === 'free').length} core modules work indefinitely without a licence. They run on your WordPress install and do not expire.`,
   },
   {
     title: 'Premium modules on demand',
