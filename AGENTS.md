@@ -1,8 +1,8 @@
 # AGENTS.md — Empora for WooCommerce Docs
 
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-08
 
-Last updated: 2026-12-07
+Last updated: 2026-12-08
 
 Public Docusaurus 3 documentation site for **Empora for WooCommerce**. This repo is the SEPARATE, **PUBLIC** docs repo; the product itself lives in a separate private repository, which is never named here.
 
@@ -77,9 +77,9 @@ surface. The three sections that used to repeat them (sync rule, sub-agents, mod
 
 | Context budget | Value |
 | --- | --- |
-| Last optimized | 2026-10-29 |
-| Next routine optimization eligible | 2026-11-28 |
-| Guide bytes | 6,036 B |
+| Last optimized | 2026-12-08 |
+| Next routine optimization eligible | 2027-01-07 |
+| Guide bytes | 6035 B |
 | Covered subtree | this repo's root pair (it has no nested guides) |
 | Method | Three fleet-law restatements replaced by one pointer; nothing project-specific removed |
 | Fleet record | `../../../docs/tracking/project-context-budget-tracker.json` |
