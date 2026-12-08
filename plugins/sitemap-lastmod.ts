@@ -11,6 +11,14 @@ function newest(dates: (string | null | undefined)[]): string | null {
 }
 
 /**
+ * A sitemap URL without its trailing slash (`trailingSlash: true` adds one to every page). Every lookup below compares
+ * the bare form, so the dates do not depend on that setting; the home page's bare form is the site URL itself.
+ */
+function bare(url: string): string {
+  return url.replace(/\/$/, '');
+}
+
+/**
  * Gives every sitemap URL a truthful lastmod.
  *
  * Docs and posts already carry their git date (`lastmod: 'date'`). The rest
@@ -37,32 +45,33 @@ export const createSitemapItems: CreateSitemapItems = async ({ defaultCreateSite
     if (slug) postTags.set(`${site}/changelog/${slug}`, tags);
   }
 
-  const postItems = items.filter((i) => postTags.has(i.url));
+  const postItems = items.filter((i) => postTags.has(bare(i.url)));
   const newestPost = newest(postItems.map((i) => i.lastmod));
   // The posts blog (only loaded once blog/ has a post): its posts carry their git dates, and its own page lists them.
-  const newestBlogPost = newest(items.filter((i) => i.url.startsWith(`${site}/blog/`)).map((i) => i.lastmod));
+  const newestBlogPost = newest(items.filter((i) => bare(i.url).startsWith(`${site}/blog/`)).map((i) => i.lastmod));
 
   for (const item of items) {
     if (item.lastmod) continue;
-    const tagMatch = new RegExp(`^${site}/changelog/tags/([^/]+)$`).exec(item.url);
+    const url = bare(item.url);
+    const tagMatch = new RegExp(`^${site}/changelog/tags/([^/]+)$`).exec(url);
     if (tagMatch) {
-      item.lastmod = newest(postItems.filter((p) => postTags.get(p.url)?.includes(tagMatch[1])).map((p) => p.lastmod));
-    } else if (item.url === `${site}/feed`) {
+      item.lastmod = newest(postItems.filter((p) => postTags.get(bare(p.url))?.includes(tagMatch[1])).map((p) => p.lastmod));
+    } else if (url === `${site}/feed`) {
       // /feed lists the releases and, once there are any, the posts.
       item.lastmod = newest([newestPost, newestBlogPost]);
-    } else if (item.url === `${site}/changelog` || item.url.startsWith(`${site}/changelog/`)) {
+    } else if (url === `${site}/changelog` || url.startsWith(`${site}/changelog/`)) {
       item.lastmod = newestPost;
-    } else if (item.url === `${site}/blog` || item.url.startsWith(`${site}/blog/`)) {
+    } else if (url === `${site}/blog` || url.startsWith(`${site}/blog/`)) {
       item.lastmod = newestBlogPost;
-    } else if (item.url === `${site}/apps`) {
+    } else if (url === `${site}/apps`) {
       // `/apps` lists the released surfaces; it changes when their proof date does.
       item.lastmod = APPS_LASTMOD;
-    } else if (item.url === `${site}/`) {
+    } else if (url === site) {
       item.lastmod = gitDate(siteDir, ['src/pages/index.tsx', 'src/pages/index.module.css']);
     }
   }
 
-  const sitemapPage = items.find((i) => i.url === `${site}/sitemap`);
+  const sitemapPage = items.find((i) => bare(i.url) === `${site}/sitemap`);
   if (sitemapPage) sitemapPage.lastmod = newest(items.map((i) => i.lastmod));
 
   const undated = items.filter((i) => !i.lastmod).map((i) => i.url);

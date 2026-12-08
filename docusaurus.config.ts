@@ -170,7 +170,9 @@ const config: Config = {
     locales: ['en'],
   },
 
-  trailingSlash: false,
+  // Every page is written as `x/index.html`, so GitHub Pages serves `/x/` and 301s `/x` to it. With `false`, the
+  // pages were `x.html`: `/x` answered 200, but every slashed address a crawler or a reader typed answered 404.
+  trailingSlash: true,
 
   markdown: {
     mermaid: true,
