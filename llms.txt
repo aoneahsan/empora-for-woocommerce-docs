@@ -6,7 +6,7 @@
 > remaining 74 are unlocked by a paid plan and cover advanced shipping, payments, taxes, bulk edit, reports, subscriptions,
 > bookings, gift cards, rewards points, multi-currency, email automation, shipment tracking, and
 > integrations such as Square, Google Listings & Ads and Klaviyo. HPOS-compatible. Requires WordPress
-> 6.2+, WooCommerce 8.0+, PHP 8.1+. The free core stays functional indefinitely without a license.
+> 6.6+, WooCommerce 8.0+, PHP 8.1+. The free core stays functional indefinitely without a license.
 
 This is the documentation site (https://empora-docs.aoneahsan.com). Product site: https://empora.aoneahsan.com.
 
@@ -19,9 +19,9 @@ This is the documentation site (https://empora-docs.aoneahsan.com). Product site
 ## Status of version 1.0
 
 - Empora 1.0 has not been released yet. No version is published on WordPress.org, CodeCanyon or Google Play.
-- Version 1.0 ships with NO payment provider, so there is no self-serve checkout. The paid plans are real and
-  the software enforces their limits, but a plan is arranged by contacting the author. The product does have
-  paid tiers; the purchase path is simply not open yet.
+- Paid plans are on sale. On https://empora.aoneahsan.com/pricing, sign in with Google, open Billing, choose a paid
+  plan and complete the secure Polar checkout; the license updates after payment is confirmed. The plans are real
+  and the software enforces their limits. The free core needs no account, license or payment.
 - All 82 modules register in 1.0 and can be switched on. Which ones a site may enable is decided by its plan.
 - Installation is by uploading the plugin ZIP; there is no WordPress.org listing yet.
 
@@ -61,7 +61,7 @@ Details: https://empora-docs.aoneahsan.com/pricing/
 
 ## Plans and help
 
-- [Plans & pricing](https://empora-docs.aoneahsan.com/pricing/): The five tiers, their limits, and how to arrange a paid plan.
+- [Plans & pricing](https://empora-docs.aoneahsan.com/pricing/): The five tiers, their limits, and how to buy one.
 - [Troubleshooting](https://empora-docs.aoneahsan.com/troubleshooting/)
 - [FAQ](https://empora-docs.aoneahsan.com/faq/)
 - [Support & contact](https://empora-docs.aoneahsan.com/support/)
@@ -110,3 +110,8 @@ Starter, Professional and Business 25 / 50,000 / 20 / 10; Enterprise 50 / 100,00
 - Release feed (RSS): https://empora-docs.aoneahsan.com/feed.xml (readable page: https://empora-docs.aoneahsan.com/feed/)
 - Product website: https://empora.aoneahsan.com
 - Docs source: https://github.com/aoneahsan/empora-for-woocommerce-docs
+
+## Optional
+
+- [Full text](https://empora-docs.aoneahsan.com/llms-full.txt): The text of every documentation page and release note, in one file.
+- [Prices as Markdown](https://empora.aoneahsan.com/pricing.md): The plans and the white-label prices, the same figures as the product site's /pricing.
