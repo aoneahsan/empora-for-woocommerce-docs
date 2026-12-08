@@ -1,7 +1,7 @@
 ---
 id: woolentor
 title: "Moving from WooLentor (ShopLentor) to Empora"
-description: "How WooLentor (ShopLentor) and Empora differ, with prices read from their pages on 2026-11-07, and the steps for moving a WooCommerce store across."
+description: "How WooLentor (ShopLentor) and Empora differ, with prices read from their pages on 2026-12-08, and the steps for moving a WooCommerce store across."
 sidebar_position: 8
 keywords:
   - woolentor alternative
@@ -10,14 +10,14 @@ keywords:
 
 A WooCommerce module and page-builder plugin with a free tier and a Pro tier sold by site count.
 
-**Last checked 2026-11-07.** <a href="https://woolentor.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/woolentor).
+**Last checked 2026-12-08.** <a href="https://woolentor.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/woolentor).
 
 ## What it costs there
 
 - **Plus (5 websites): $99 a year.** 5 websites, 1 year of updates. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
 - **Growth (100 websites): $199 a year.** 100 websites, 1 year of updates. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
-- **Growth One Time (100 websites): $399 one time.** The page also shows a limited-time $299 sale; lifetime updates. Price checked 2026-12-08. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
-- **Half-Year Haven (5 websites): $59 for 6 months.** The page also shows a $39 sale; 6 months of updates. Price checked 2026-12-08. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
+- **Growth One Time (100 websites): $399 one time.** 100 websites, lifetime updates; limited-time sale $299. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
+- **Half-Year Haven (5 websites): $59 for 6 months.** 5 websites, 6 months of updates; sale $39. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
 
 Empora's own plans are on the [pricing page](/pricing).
 
@@ -26,6 +26,7 @@ Empora's own plans are on the [pricing page](/pricing).
 | What their pages state | The Empora module |
 |---|---|
 | Wishlist | [Wishlist](/modules/reference/wishlist) |
+| Abandoned-cart reminder emails | [Abandoned-cart reminder emails](/modules/reference/abandoned-cart) |
 | Product filters | [Product filters](/modules/reference/product-filters) |
 | Order bumps and upsells | [Order bumps and upsells](/modules/reference/upsells) |
 | Multi-currency | [Multi-currency](/modules/reference/multi-currency) |

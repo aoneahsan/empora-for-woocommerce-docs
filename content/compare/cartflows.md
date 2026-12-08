@@ -1,7 +1,7 @@
 ---
 id: cartflows
 title: "Moving from CartFlows to Empora"
-description: "How CartFlows and Empora differ, with prices read from their pages on 2026-11-07, and the steps for moving a WooCommerce store across."
+description: "How CartFlows and Empora differ, with prices read from their pages on 2026-12-08, and the steps for moving a WooCommerce store across."
 sidebar_position: 5
 keywords:
   - cartflows alternative
@@ -10,7 +10,7 @@ keywords:
 
 A funnel builder for WooCommerce whose top plan bundles a cart-abandonment, cart and coupons plugin alongside it.
 
-**Last checked 2026-11-07.** <a href="https://cartflows.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/cartflows).
+**Last checked 2026-12-08.** <a href="https://cartflows.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/cartflows).
 
 ## What it costs there
 
@@ -24,10 +24,12 @@ Empora's own plans are on the [pricing page](/pricing).
 
 | What their pages state | The Empora module |
 |---|---|
+| Dynamic pricing and bulk discounts | [Dynamic pricing and bulk discounts](/modules/reference/dynamic-pricing) |
 | Abandoned-cart reminder emails | [Abandoned-cart reminder emails](/modules/reference/abandoned-cart) |
 | Gift cards | [Gift cards](/modules/reference/gift-cards) |
 | Order bumps and upsells | [Order bumps and upsells](/modules/reference/upsells) |
 | Rewards points | [Rewards points](/modules/reference/rewards-points) |
+| Multi-step checkout (classic checkout) | [Multi-step checkout (classic checkout)](/modules/reference/multi-step-checkout) |
 
 ## Moving across
 
@@ -42,5 +44,5 @@ Empora has no importer for CartFlows settings. You enter them again, module by m
 
 ## When CartFlows is the better choice
 
-- A store that lives on landing pages and sales funnels: the page lists 15 funnel features with checkout, order bumps, upsells and A/B testing as the core product.
+- A store that lives on landing pages and sales funnels: checkout layouts, order bumps, one-click upsells and A/B split testing are in every CartFlows plan on the pricing page.
 - A store that prefers a one-time payment: Pro and Suite each state a one-time price beside the yearly one.

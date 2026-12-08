@@ -1,7 +1,7 @@
 ---
 id: funnelkit
 title: "Moving from FunnelKit to Empora"
-description: "How FunnelKit and Empora differ, with prices read from their pages on 2026-11-07, and the steps for moving a WooCommerce store across."
+description: "How FunnelKit and Empora differ, with prices read from their pages on 2026-12-08, and the steps for moving a WooCommerce store across."
 sidebar_position: 4
 keywords:
   - funnelkit alternative
@@ -10,7 +10,7 @@ keywords:
 
 A checkout, funnel and marketing-automation suite for WooCommerce, sold as yearly plans by site count.
 
-**Last checked 2026-11-07.** <a href="https://funnelkit.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/funnelkit).
+**Last checked 2026-12-08.** <a href="https://funnelkit.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/funnelkit).
 
 ## What it costs there
 
@@ -25,8 +25,10 @@ Empora's own plans are on the [pricing page](/pricing).
 
 | What their pages state | The Empora module |
 |---|---|
+| Dynamic pricing and bulk discounts | [Dynamic pricing and bulk discounts](/modules/reference/dynamic-pricing) |
 | Abandoned-cart reminder emails | [Abandoned-cart reminder emails](/modules/reference/abandoned-cart) |
 | Order bumps and upsells | [Order bumps and upsells](/modules/reference/upsells) |
+| Multi-step checkout (classic checkout) | [Multi-step checkout (classic checkout)](/modules/reference/multi-step-checkout) |
 
 ## Moving across
 

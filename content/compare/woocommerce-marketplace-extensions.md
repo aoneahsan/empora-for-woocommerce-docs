@@ -1,7 +1,7 @@
 ---
 id: woocommerce-marketplace-extensions
 title: "Moving from WooCommerce.com extensions (bought one by one) to Empora"
-description: "How WooCommerce.com extensions (bought one by one) and Empora differ, with prices read from their pages on 2026-11-07, and the steps for moving a WooCommerce store across."
+description: "How WooCommerce.com extensions (bought one by one) and Empora differ, with prices read from their pages on 2026-12-08, and the steps for moving a WooCommerce store across."
 sidebar_position: 3
 keywords:
   - woocommerce.com extensions alternative
@@ -10,7 +10,7 @@ keywords:
 
 The official route: each job is a separate paid extension from the WooCommerce marketplace, each with its own yearly licence.
 
-**Last checked 2026-11-07.** <a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/woocommerce-marketplace-extensions).
+**Last checked 2026-12-08.** <a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/woocommerce-marketplace-extensions).
 
 ## What it costs there
 

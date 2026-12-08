@@ -1,7 +1,7 @@
 ---
 id: wpswings-bundle
 title: "Moving from WPSwings bundle to Empora"
-description: "How WPSwings bundle and Empora differ, with prices read from their pages on 2026-11-07, and the steps for moving a WooCommerce store across."
+description: "How WPSwings bundle and Empora differ, with prices read from their pages on 2026-12-08, and the steps for moving a WooCommerce store across."
 sidebar_position: 13
 keywords:
   - wpswings bundle alternative
@@ -10,7 +10,7 @@ keywords:
 
 A plugin vendor that sells subscriptions, gift cards, points, wallets, RMA and upsell funnels as separate Pro plugins and groups them into offer bundles.
 
-**Last checked 2026-11-07.** <a href="https://wpswings.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/wpswings-bundle).
+**Last checked 2026-12-08.** <a href="https://wpswings.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/wpswings-bundle).
 
 ## What it costs there
 

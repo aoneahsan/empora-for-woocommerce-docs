@@ -1,22 +1,22 @@
 ---
 id: merchant-pro
 title: "Moving from Merchant Pro (aThemes) to Empora"
-description: "How Merchant Pro (aThemes) and Empora differ, with prices read from their pages on 2026-11-07, and the steps for moving a WooCommerce store across."
+description: "How Merchant Pro (aThemes) and Empora differ, with prices read from their pages on 2026-12-08, and the steps for moving a WooCommerce store across."
 sidebar_position: 6
 keywords:
   - merchant pro alternative
   - move from merchant pro
 ---
 
-A conversion-focused module plugin from aThemes, described on its site as 40 or more WooCommerce tools in one plugin.
+A conversion-focused module plugin from aThemes, described on its site as 45 or more WooCommerce tools in one plugin.
 
-**Last checked 2026-11-07.** <a href="https://athemes.com/merchant/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/merchant-pro).
+**Last checked 2026-12-08.** <a href="https://athemes.com/merchant/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/merchant-pro).
 
 ## What it costs there
 
-- **Merchant Pro, Personal (1 website): $79 a year.** Introductory price; renews at $99 a year. Price checked 2026-12-08. <a href="https://athemes.com/pricing/merchant/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
-- **Merchant Pro, Professional (10 websites): $159 a year.** Introductory price; renews at $199 a year. Price checked 2026-12-08. <a href="https://athemes.com/pricing/merchant/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
-- **Merchant Pro, Agency (100 websites): $319 a year.** Introductory price; renews at $399 a year. Price checked 2026-12-08. <a href="https://athemes.com/pricing/merchant/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
+- **Merchant Pro, Personal (1 website): $79 a year.** 1 website; renews at $99 a year. <a href="https://athemes.com/pricing/merchant/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
+- **Merchant Pro, Professional (10 websites): $159 a year.** 10 websites; renews at $199 a year. <a href="https://athemes.com/pricing/merchant/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
+- **Merchant Pro, Agency (100 websites): $319 a year.** 100 websites; renews at $399 a year. <a href="https://athemes.com/pricing/merchant/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
 
 Empora's own plans are on the [pricing page](/pricing).
 
@@ -26,6 +26,8 @@ Empora's own plans are on the [pricing page](/pricing).
 |---|---|
 | Dynamic pricing and bulk discounts | [Dynamic pricing and bulk discounts](/modules/reference/dynamic-pricing) |
 | Wishlist | [Wishlist](/modules/reference/wishlist) |
+| Order bumps and upsells | [Order bumps and upsells](/modules/reference/upsells) |
+| Delivery date and time slots | [Delivery date and time slots](/modules/reference/delivery) |
 | Multi-step checkout (classic checkout) | [Multi-step checkout (classic checkout)](/modules/reference/multi-step-checkout) |
 
 ## Moving across

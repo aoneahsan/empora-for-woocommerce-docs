@@ -1,7 +1,7 @@
 ---
 id: yith-plugins
 title: "Moving from YITH plugins (bought one by one) to Empora"
-description: "How YITH plugins (bought one by one) and Empora differ, with prices read from their pages on 2026-11-07, and the steps for moving a WooCommerce store across."
+description: "How YITH plugins (bought one by one) and Empora differ, with prices read from their pages on 2026-12-08, and the steps for moving a WooCommerce store across."
 sidebar_position: 14
 keywords:
   - yith plugins alternative
@@ -10,12 +10,12 @@ keywords:
 
 A large catalogue of single-job WooCommerce plugins, each licensed for a year; the YITH Club bundle is closed to new customers by the vendor's own announcement.
 
-**Last checked 2026-11-07.** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/yith-plugins).
+**Last checked 2026-12-08.** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/yith-plugins).
 
 ## What it costs there
 
-- **YITH WooCommerce Subscription: $199.99 a year.** 1 year of updates and support. Excludes tax. <a href="https://yithemes.com/themes/plugins/yith-woocommerce-subscription/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
-- **YITH WooCommerce Wishlist (premium): $99.99 a year.** 1 year of updates and support. Excludes tax. A free version exists. <a href="https://yithemes.com/themes/plugins/yith-woocommerce-wishlist/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
+- **YITH WooCommerce Subscription: 199.99 a year.** 1 year of updates and support. The page prints $; its structured data says EUR. <a href="https://yithemes.com/themes/plugins/yith-woocommerce-subscription/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
+- **YITH WooCommerce Wishlist (premium): $99.99 a year.** 1 year of updates and support. A free version exists. <a href="https://yithemes.com/themes/plugins/yith-woocommerce-wishlist/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
 
 Empora's own plans are on the [pricing page](/pricing).
 

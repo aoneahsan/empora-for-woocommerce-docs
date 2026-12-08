@@ -1,7 +1,7 @@
 ---
 id: booster-for-woocommerce
 title: "Moving from Booster for WooCommerce to Empora"
-description: "How Booster for WooCommerce and Empora differ, with prices read from their pages on 2026-11-07, and the steps for moving a WooCommerce store across."
+description: "How Booster for WooCommerce and Empora differ, with prices read from their pages on 2026-12-08, and the steps for moving a WooCommerce store across."
 sidebar_position: 2
 keywords:
   - booster for woocommerce alternative
@@ -10,11 +10,13 @@ keywords:
 
 A long-running all-in-one plugin with a free core on WordPress.org and an Elite tier that the vendor counts at 140 or more modules.
 
-**Last checked 2026-11-07.** <a href="https://booster.io/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/booster-for-woocommerce).
+**Last checked 2026-12-08.** <a href="https://booster.io/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/booster-for-woocommerce).
 
 ## What it costs there
 
-- **Elite (starting price): $149 a year.** Starting price, billed yearly. <a href="https://booster.io/buy-booster/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
+- **Personal (1 site): $149 a year.** 1 site, billed yearly. <a href="https://booster.io/buy-booster/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
+- **Developer (5 sites): $249 a year.** 5 sites, billed yearly. <a href="https://booster.io/buy-booster/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
+- **Agency (50 sites): $499 a year.** 50 sites, billed yearly. <a href="https://booster.io/buy-booster/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
 - **Free: Free.** Free core. <a href="https://booster.io/free-vs-elite/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
 
 Empora's own plans are on the [pricing page](/pricing).
@@ -26,6 +28,7 @@ Empora's own plans are on the [pricing page](/pricing).
 | Wishlist | [Wishlist](/modules/reference/wishlist) |
 | Abandoned-cart reminder emails | [Abandoned-cart reminder emails](/modules/reference/abandoned-cart) |
 | Subscriptions | [Subscriptions](/modules/reference/subscriptions) |
+| Order bumps and upsells | [Order bumps and upsells](/modules/reference/upsells) |
 | Multi-currency | [Multi-currency](/modules/reference/multi-currency) |
 | PDF invoices | [PDF invoices](/modules/reference/invoicing) |
 | Custom fields on the Checkout block | [Custom fields on the Checkout block](/modules/reference/checkout) |

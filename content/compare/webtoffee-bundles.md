@@ -1,7 +1,7 @@
 ---
 id: webtoffee-bundles
 title: "Moving from WebToffee bundles to Empora"
-description: "How WebToffee bundles and Empora differ, with prices read from their pages on 2026-11-07, and the steps for moving a WooCommerce store across."
+description: "How WebToffee bundles and Empora differ, with prices read from their pages on 2026-12-08, and the steps for moving a WooCommerce store across."
 sidebar_position: 9
 keywords:
   - webtoffee bundles alternative
@@ -10,12 +10,12 @@ keywords:
 
 A plugin vendor whose bundle packs group its invoicing, coupon, gift-card and import-export plugins at a discount; each plugin keeps a single-site licence.
 
-**Last checked 2026-11-07.** <a href="https://www.webtoffee.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/webtoffee-bundles).
+**Last checked 2026-12-08.** <a href="https://www.webtoffee.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/webtoffee-bundles).
 
 ## What it costs there
 
 - **WooCommerce Starter Bundle: $200 a year.** 4 plugins, listed at $286. Single-site licence per plugin, renews at full price. <a href="https://www.webtoffee.com/bundle-packs/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
-- **WooCommerce Coupons & Gift Cards Bundle: $113 a year.** 2 plugins, listed at $188; price checked 2026-12-08. <a href="https://www.webtoffee.com/bundle-packs/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
+- **WooCommerce Coupons & Gift Cards Bundle: $113 a year.** 2 plugins, listed at $188. <a href="https://www.webtoffee.com/bundle-packs/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
 - **WooCommerce Promotion Bundle: $194 a year.** 3 plugins, listed at $277. <a href="https://www.webtoffee.com/bundle-packs/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
 
 Empora's own plans are on the [pricing page](/pricing).
