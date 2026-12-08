@@ -14,7 +14,7 @@ The free option on this table: aThemes' Merchant with 16 modules at no cost, pub
 
 ## What it costs there
 
-- **Free: Free.** 16 modules. <a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
+- **Free.** 16 modules. <a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
 
 Empora's own plans are on the [pricing page](/pricing).
 

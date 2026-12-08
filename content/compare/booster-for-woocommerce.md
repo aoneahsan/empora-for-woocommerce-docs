@@ -17,7 +17,7 @@ A long-running all-in-one plugin with a free core on WordPress.org and an Elite 
 - **Personal (1 site): $149 a year.** 1 site, billed yearly. <a href="https://booster.io/buy-booster/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
 - **Developer (5 sites): $249 a year.** 5 sites, billed yearly. <a href="https://booster.io/buy-booster/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
 - **Agency (50 sites): $499 a year.** 50 sites, billed yearly. <a href="https://booster.io/buy-booster/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
-- **Free: Free.** Free core. <a href="https://booster.io/free-vs-elite/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
+- **Free.** The core plugin. <a href="https://booster.io/free-vs-elite/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
 
 Empora's own plans are on the [pricing page](/pricing).
 
