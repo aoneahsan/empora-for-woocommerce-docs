@@ -23,8 +23,7 @@ function bare(url: string): string {
  *
  * Docs and posts already carry their git date (`lastmod: 'date'`). The rest
  * are filled from what each page lists:
- * - a changelog tag page takes the newest post carrying that tag;
- * - the changelog list, archive, authors, tags index and /feed take the newest post;
+ * - the changelog list pages, its archive and /feed take the newest post;
  * - the home page takes the last commit of its own source;
  * - /sitemap takes the newest date of every page.
  * Any URL still undated fails the build rather than shipping without a date.
@@ -35,17 +34,16 @@ export const createSitemapItems: CreateSitemapItems = async ({ defaultCreateSite
   const site = rest.siteConfig.url;
   const siteDir = process.cwd();
 
-  // post permalink -> tag slugs, from each post's own front matter.
+  // Each release post's address, from its own front matter slug.
   const changelogDir = path.join(siteDir, 'changelog');
-  const postTags = new Map<string, string[]>();
+  const postUrls = new Set<string>();
   for (const file of readdirSync(changelogDir).filter((f) => /\.mdx?$/.test(f))) {
     const fm = readFileSync(path.join(changelogDir, file), 'utf8').split(/^---$/m)[1] ?? '';
     const slug = /^slug:\s*(.+)$/m.exec(fm)?.[1]?.trim();
-    const tags = /^tags:\s*\[(.*)\]$/m.exec(fm)?.[1]?.split(',').map((t) => t.trim()) ?? [];
-    if (slug) postTags.set(`${site}/changelog/${slug}`, tags);
+    if (slug) postUrls.add(`${site}/changelog/${slug}`);
   }
 
-  const postItems = items.filter((i) => postTags.has(bare(i.url)));
+  const postItems = items.filter((i) => postUrls.has(bare(i.url)));
   const newestPost = newest(postItems.map((i) => i.lastmod));
   // The posts blog (only loaded once blog/ has a post): its posts carry their git dates, and its own page lists them.
   const newestBlogPost = newest(items.filter((i) => bare(i.url).startsWith(`${site}/blog/`)).map((i) => i.lastmod));
@@ -53,10 +51,7 @@ export const createSitemapItems: CreateSitemapItems = async ({ defaultCreateSite
   for (const item of items) {
     if (item.lastmod) continue;
     const url = bare(item.url);
-    const tagMatch = new RegExp(`^${site}/changelog/tags/([^/]+)$`).exec(url);
-    if (tagMatch) {
-      item.lastmod = newest(postItems.filter((p) => postTags.get(bare(p.url))?.includes(tagMatch[1])).map((p) => p.lastmod));
-    } else if (url === `${site}/feed`) {
+    if (url === `${site}/feed`) {
       // /feed lists the releases and, once there are any, the posts.
       item.lastmod = newest([newestPost, newestBlogPost]);
     } else if (url === `${site}/changelog` || url.startsWith(`${site}/changelog/`)) {

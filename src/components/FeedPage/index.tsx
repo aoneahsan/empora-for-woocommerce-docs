@@ -98,10 +98,10 @@ export default function FeedPage({
               </h3>
               <p className={styles.postDesc}>{post.description}</p>
               <p className={styles.tags}>
-                {post.tags.map((t) => (
-                  <Link key={t.permalink} to={t.permalink} className={styles.tag}>
-                    {t.label}
-                  </Link>
+                {post.categories.map((category) => (
+                  <span key={category} className={styles.tag}>
+                    {category}
+                  </span>
                 ))}
               </p>
             </li>

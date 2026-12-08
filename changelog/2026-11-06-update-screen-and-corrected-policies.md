@@ -2,8 +2,10 @@
 title: An update screen, and policies that match what Empora does
 description: Empora can now ask you to update when a fix matters. The Privacy and Cookie Policies were corrected against the code, and usage counting is now told once at the foot of your first visit.
 slug: update-screen-and-corrected-policies-2026-11-06
-authors: [empora-team]
-tags: [release]
+authors:
+  - name: The Empora team
+    url: https://empora.aoneahsan.com
+categories: [release]
 date: 2026-11-06
 ---
 

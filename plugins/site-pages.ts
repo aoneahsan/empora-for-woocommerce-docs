@@ -2,6 +2,8 @@ import { execFileSync } from 'node:child_process';
 import { readdirSync, readFileSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import type { LoadContext, Plugin } from '@docusaurus/types';
+import { postCategories } from './feed-categories';
+import { notFoundHead } from './not-found-head';
 
 /**
  * Docusaurus writes every route module's path into the client bundle, so the absolute path createData returns
@@ -37,7 +39,8 @@ export type FeedPost = {
   description: string;
   permalink: string;
   date: string;
-  tags: { label: string; permalink: string }[];
+  /** The post's front matter `categories` (`plugins/feed-categories.ts`); posts carry no tags. */
+  categories: string[];
 };
 
 type BlogContent = {
@@ -47,7 +50,7 @@ type BlogContent = {
       description: string;
       permalink: string;
       date: string | Date;
-      tags: { label: string; permalink: string }[];
+      frontMatter: Record<string, unknown>;
       unlisted?: boolean;
     };
   }[];
@@ -66,10 +69,7 @@ function isBlogContent(value: unknown): value is BlogContent {
       typeof metadata.permalink === 'string' &&
       (typeof metadata.date === 'string' || metadata.date instanceof Date) &&
       (metadata.unlisted === undefined || typeof metadata.unlisted === 'boolean') &&
-      Array.isArray(metadata.tags) &&
-      metadata.tags.every((tag: unknown) =>
-        isRecord(tag) && typeof tag.label === 'string' && typeof tag.permalink === 'string'
-      );
+      isRecord(metadata.frontMatter);
   });
 }
 
@@ -102,13 +102,13 @@ export default function sitePagesPlugin(context: LoadContext): Plugin {
         description: metadata.description,
         permalink: metadata.permalink,
         date: new Date(metadata.date).toISOString().slice(0, 10),
-        tags: metadata.tags.map((t) => ({ label: t.label, permalink: t.permalink })),
+        categories: postCategories(metadata.frontMatter),
       }));
 
-      const untagged = posts.filter((p) => p.tags.length === 0);
-      if (untagged.length > 0) {
+      const uncategorised = posts.filter((p) => p.categories.length === 0);
+      if (uncategorised.length > 0) {
         throw new Error(
-          `site-pages: every changelog post needs a tag so its feed item carries a <category>. Untagged: ${untagged
+          `site-pages: every changelog post needs front matter categories so its feed item carries a <category>. Missing: ${uncategorised
             .map((p) => p.permalink)
             .join(', ')}`,
         );
@@ -127,7 +127,7 @@ export default function sitePagesPlugin(context: LoadContext): Plugin {
           description: metadata.description,
           permalink: metadata.permalink,
           date: new Date(metadata.date).toISOString().slice(0, 10),
-          tags: metadata.tags.map((t) => ({ label: t.label, permalink: t.permalink })),
+          categories: postCategories(metadata.frontMatter),
         }))
         .toSorted((a, b) => b.date.localeCompare(a.date));
       actions.setGlobalData({ blogPosts });
@@ -149,15 +149,10 @@ export default function sitePagesPlugin(context: LoadContext): Plugin {
       const fs = await import('node:fs/promises');
       const path = await import('node:path');
 
-      // GitHub Pages also serves this file at /404.html with a 200, so it must say noindex itself.
+      // GitHub Pages also serves this file at /404.html with a 200: noindex, and no canonical, og:url or hreflang.
+      // This plugin is the one writer of 404.html, because every plugin's postBuild runs at once.
       const notFoundPath = path.join(outDir, '404.html');
-      const notFound = await fs.readFile(notFoundPath, 'utf8');
-      const noindexed = notFound.replace(
-        /(<meta[^>]*name="robots"[^>]*content=")[^"]*(")/,
-        '$1noindex, follow$2',
-      );
-      if (noindexed === notFound) throw new Error('site-pages: 404.html has no robots meta to change.');
-      await fs.writeFile(notFoundPath, noindexed);
+      await fs.writeFile(notFoundPath, notFoundHead(await fs.readFile(notFoundPath, 'utf8')));
 
       const rss = await waitForFile(path.join(outDir, 'changelog', 'rss.xml'), 'rel="self"');
       const feedXml = rss.replace(

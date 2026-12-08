@@ -4,6 +4,11 @@ import { themes as prismThemes } from 'prism-react-renderer';
 import type { Config, PluginConfig } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import type { Options as BlogPluginOptions } from '@docusaurus/plugin-content-blog';
+import { createFeedItems } from './plugins/feed-categories';
+import feedSelfLinkPlugin from './plugins/feed-self-link';
+import llmsFullPlugin from './plugins/llms-full';
+import moduleReferenceParityPlugin from './plugins/module-reference-parity';
+import rehypeLinkRel from './plugins/rehype-link-rel';
 import sitePagesPlugin from './plugins/site-pages';
 import { createSitemapItems } from './plugins/sitemap-lastmod';
 import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from './src/data/blog';
@@ -45,10 +50,12 @@ const POSTS_BLOG: PluginConfig = [
     // A post's git date is shown under it and becomes its sitemap lastmod, as the changelog's does.
     showLastUpdateTime: true,
     showLastUpdateAuthor: false,
-    // Every author and tag is defined once, in blog/authors.yml (and blog/tags.yml when a post uses one).
-    onInlineAuthors: 'throw',
+    // The team is written inline in each post, and posts carry no tags: an authors.yml always builds an authors page
+    // and a tag builds tag pages, both boilerplate (SA-P32). Feed categories come from front matter `categories`.
+    onInlineAuthors: 'ignore',
     onInlineTags: 'throw',
     onUntruncatedBlogPosts: 'throw',
+    rehypePlugins: [rehypeLinkRel],
     feedOptions: {
       type: ['rss', 'atom'],
       xslt: true,
@@ -56,6 +63,7 @@ const POSTS_BLOG: PluginConfig = [
       description: BLOG_DESCRIPTION,
       copyright: 'Made by the Empora team.',
       language: 'en-GB',
+      createFeedItems,
     },
   } satisfies BlogPluginOptions,
 ];
@@ -74,6 +82,8 @@ const config: Config = {
 
   onBrokenLinks: 'throw',
   onBrokenAnchors: 'throw',
+  // The banner's hidden markup carried a followed link to docusaurus.io on every page (SA-EMPORA-013); baseUrl is '/'.
+  baseUrlIssueBanner: false,
 
   // SEO + AI-citability head tags injected into <head> of every page.
   // Never a canonical here: the theme emits one per route, and a global one
@@ -209,153 +219,32 @@ const config: Config = {
     sitePagesPlugin,
     // The posts blog, a second blog instance beside the changelog: loaded only once blog/ has a post.
     ...(HAS_POSTS ? [POSTS_BLOG] : []),
-    // The founder page became the team page (team voice, D-144); the old URL keeps working.
+    // The founder page became the team page (team voice, D-144); the changelog's tag and author pages were retired
+    // (SA-EMPORA-014). Every old URL keeps working.
     [
       '@docusaurus/plugin-client-redirects',
-      { redirects: [{ from: '/about-the-author', to: '/about-the-team' }] },
+      {
+        redirects: [
+          { from: '/about-the-author', to: '/about-the-team' },
+          {
+            from: [
+              '/changelog/tags',
+              '/changelog/tags/release',
+              '/changelog/tags/documentation',
+              '/changelog/tags/modules',
+              '/changelog/authors',
+            ],
+            to: '/changelog',
+          },
+        ],
+      },
     ],
-    /**
-     * Module-reference parity.
-     *
-     * Every module in the manifest must have a reference page, and every
-     * reference page must correspond to a module in the manifest. The two
-     * drift silently otherwise: a module added to the plugin gets no page,
-     * and a page whose module was renamed becomes unreachable from the
-     * generated table while still being built and indexed.
-     *
-     * This runs in `loadContent`, so `yarn build` fails before anything is
-     * rendered. It needs no test runner: the docs site has no test
-     * infrastructure, and adding one for a single filesystem assertion would
-     * cost more than it returns.
-     *
-     * The slug rule is the one already used by the 82 pages: the manifest key
-     * with underscores replaced by hyphens.
-     */
-    function moduleReferenceParityPlugin() {
-      return {
-        name: 'module-reference-parity',
-        async loadContent() {
-          const fs = await import('node:fs/promises');
-          const path = await import('node:path');
-
-          const manifestPath = path.resolve('./src/data/modules.json');
-          const referenceDir = path.resolve('./content/modules/reference');
-
-          const manifest: unknown = JSON.parse(await fs.readFile(manifestPath, 'utf8'));
-          if (
-            typeof manifest !== 'object' || manifest === null || !('modules' in manifest) ||
-            !Array.isArray(manifest.modules) ||
-            !manifest.modules.every((module: unknown) =>
-              typeof module === 'object' && module !== null && 'key' in module && typeof module.key === 'string'
-            )
-          ) {
-            throw new Error('module-reference-parity: invalid generated module manifest');
-          }
-
-          const expected = new Map<string, string>(); // slug -> module key
-          for (const mod of manifest.modules) {
-            expected.set(mod.key.replace(/_/g, '-'), mod.key);
-          }
-
-          const present = new Set(
-            (await fs.readdir(referenceDir))
-              .filter((f) => f.endsWith('.md'))
-              .map((f) => f.replace(/\.md$/, '')),
-          );
-
-          const missingPages: string[] = [];
-          for (const [slug, key] of expected) {
-            if (!present.has(slug)) {
-              missingPages.push(`${key} -> content/modules/reference/${slug}.md`);
-            }
-          }
-
-          const orphanPages: string[] = [];
-          for (const slug of present) {
-            if (!expected.has(slug)) {
-              orphanPages.push(`content/modules/reference/${slug}.md`);
-            }
-          }
-
-          if (missingPages.length > 0 || orphanPages.length > 0) {
-            const lines = [
-              'module-reference-parity: the module manifest and the reference pages disagree.',
-              `  manifest modules: ${expected.size}`,
-              `  reference pages:  ${present.size}`,
-            ];
-            if (missingPages.length > 0) {
-              lines.push(
-                `  ${missingPages.length} module(s) with no reference page:`,
-                ...missingPages.map((m) => `    - ${m}`),
-              );
-            }
-            if (orphanPages.length > 0) {
-              lines.push(
-                `  ${orphanPages.length} reference page(s) with no module in the manifest:`,
-                ...orphanPages.map((m) => `    - ${m}`),
-              );
-            }
-            throw new Error(lines.join('\n'));
-          }
-        },
-      };
-    },
-
-    /**
-     * Docusaurus's feed generator omits `<atom:link rel="self">`, which RSS
-     * validators require and which is the element most feeds are missing. It is
-     * a channel-level element with no config hook, so it is injected into the
-     * built file here. `<guid>` also gains an explicit `isPermaLink` — the RSS
-     * default, stated rather than implied.
-     */
-    function feedSelfLinkPlugin() {
-      return {
-        name: 'feed-self-link',
-        async postBuild({ outDir, siteConfig }: { outDir: string; siteConfig: { url: string } }) {
-          const fs = await import('node:fs/promises');
-          const path = await import('node:path');
-          const feedPath = path.join(outDir, 'changelog', 'rss.xml');
-
-          // Docusaurus runs every plugin's postBuild concurrently (Promise.all),
-          // so this races the blog plugin that writes the feed. Wait for it
-          // rather than assuming an order that does not exist.
-          const deadline = Date.now() + 300_000;
-          let xml: string | null = null;
-          while (Date.now() < deadline) {
-            try {
-              xml = await fs.readFile(feedPath, 'utf8');
-              break;
-            } catch {
-              await new Promise((r) => setTimeout(r, 100));
-            }
-          }
-          if (xml === null) {
-            throw new Error(
-              `feed-self-link: no feed appeared at ${feedPath} within 5 minutes. The changelog blog must be enabled with feedOptions.`,
-            );
-          }
-
-          if (xml.includes('rel="self"')) return;
-
-          const patched = xml
-            .replace(
-              '<rss version="2.0"',
-              '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"',
-            )
-            .replace(
-              '<channel>',
-              `<channel>
-        <atom:link href="${siteConfig.url}/changelog/rss.xml" rel="self" type="application/rss+xml"/>`,
-            )
-            .replace(/<guid>/g, '<guid isPermaLink="true">');
-
-          if (!patched.includes('rel="self"')) {
-            throw new Error('feed-self-link: failed to inject the self link — the feed markup changed.');
-          }
-          await fs.writeFile(feedPath, patched, 'utf8');
-        },
-      };
-    },
+    // Fails the build when the module manifest and content/modules/reference/ disagree.
+    moduleReferenceParityPlugin,
+    // The changelog RSS gains its rel="self" link.
+    feedSelfLinkPlugin,
+    // build/llms-full.txt: the text of every page and release note.
+    llmsFullPlugin,
   ],
 
   presets: [
@@ -375,6 +264,7 @@ const config: Config = {
           editUrl: 'https://github.com/aoneahsan/empora-for-woocommerce-docs/edit/main/',
           showLastUpdateTime: true,
           breadcrumbs: true,
+          rehypePlugins: [rehypeLinkRel],
         },
         blog: {
           // The changelog is a blog in Docusaurus terms; that is what generates
@@ -390,6 +280,11 @@ const config: Config = {
           // Gives each post its git date, which becomes its sitemap lastmod.
           showLastUpdateTime: true,
           onUntruncatedBlogPosts: 'ignore',
+          // The team is written inline in each post, and posts carry no tags: changelog/authors.yml built an authors
+          // page and the tags built four tag pages, all boilerplate (SA-P32). Categories come from front matter.
+          onInlineAuthors: 'ignore',
+          onInlineTags: 'throw',
+          rehypePlugins: [rehypeLinkRel],
           feedOptions: {
             type: 'all',
             title: 'Empora for WooCommerce — releases',
@@ -397,10 +292,7 @@ const config: Config = {
               'Release notes for Empora for WooCommerce, the all-in-one WooCommerce plugin.',
             copyright: `Copyright © ${new Date().getFullYear()} Ahsan Mahmood.`,
             language: 'en',
-            createFeedItems: async (params) => {
-              const { blogPosts, defaultCreateFeedItems, ...rest } = params;
-              return defaultCreateFeedItems({ blogPosts, ...rest });
-            },
+            createFeedItems,
           },
         },
         theme: {

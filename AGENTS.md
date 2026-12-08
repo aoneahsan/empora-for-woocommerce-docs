@@ -51,10 +51,15 @@ Public Docusaurus 3 documentation site for **Empora for WooCommerce**. This repo
 ## Blog
 
 The changelog is the preset's blog instance (`/changelog`, the release feed). Posts are a second instance, `id: 'posts'`, in
-`blog/`: one `.md` each (front matter: `slug`, `title`, `description`, `authors: [team]`, `image`, `date`; `<!-- truncate -->`
-after the opening line), each image in `static/img/social/`. Empty, that instance is not loaded; the first post turns on
+`blog/`: one `.md` each (front matter: `slug`, `title`, `description`, `image`, `date`, `categories` and the team as an
+inline author, `name: The Empora team` with `url: https://empora.aoneahsan.com`; `<!-- truncate -->` after the opening
+line), each image in `static/img/social/`. Empty, that instance is not loaded; the first post turns on
 `/blog`, its RSS and Atom feeds (`/blog/rss.xml`), its search index, its dated sitemap entries (`/blog` and `/feed` by the
 newest post), Posts on `/feed`, a Blog group on `/sitemap` and the Blog links. The words live in `src/data/blog.ts` (2026-11-22).
+
+Both instances (2026-12-08): no `tags` (one fails the build; tag pages were boilerplate) and no `authors.yml` (it always
+builds an authors page). Front matter `categories` become each feed item's `<category>`, and every changelog post needs
+one. The old tag and author URLs redirect to `/changelog`.
 
 ## Verify
 
@@ -79,7 +84,7 @@ surface. The three sections that used to repeat them (sync rule, sub-agents, mod
 | --- | --- |
 | Last optimized | 2026-12-08 |
 | Next routine optimization eligible | 2027-01-07 |
-| Guide bytes | 6035 B |
+| Guide bytes | 6430 B |
 | Covered subtree | this repo's root pair (it has no nested guides) |
 | Method | Three fleet-law restatements replaced by one pointer; nothing project-specific removed |
 | Fleet record | `../../../docs/tracking/project-context-budget-tracker.json` |

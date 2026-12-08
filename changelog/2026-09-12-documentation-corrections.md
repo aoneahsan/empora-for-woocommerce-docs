@@ -2,8 +2,10 @@
 title: Documentation corrections — all 78 modules, and the new plan limits
 description: Three modules were documented as unavailable in 1.0 after they had already been enabled. That is corrected across the site, along with the free, Starter and Professional record limits.
 slug: documentation-corrections-2026-09-12
-authors: [empora-team]
-tags: [documentation]
+authors:
+  - name: The Empora team
+    url: https://empora.aoneahsan.com
+categories: [documentation]
 date: 2026-09-12
 ---
 

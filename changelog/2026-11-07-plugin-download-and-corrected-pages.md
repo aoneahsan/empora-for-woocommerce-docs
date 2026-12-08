@@ -2,8 +2,10 @@
 title: Free download from your dashboard, and corrected pages
 description: Free accounts can download the plugin from the dashboard, the tools moved to ZTools, and the home and pricing pages now match what the plugin does.
 slug: plugin-download-and-corrected-pages-2026-11-07
-authors: [empora-team]
-tags: [release]
+authors:
+  - name: The Empora team
+    url: https://empora.aoneahsan.com
+categories: [release]
 date: 2026-11-07
 ---
 

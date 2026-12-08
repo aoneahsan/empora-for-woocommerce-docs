@@ -2,8 +2,10 @@
 title: Tour hints follow your account, and How Empora works from the home page
 description: The one-line tour offer now shows once for your account on every device, and the home page links straight to the How Empora works walkthrough.
 slug: tour-hints-follow-your-account-2026-10-28
-authors: [empora-team]
-tags: [release]
+authors:
+  - name: The Empora team
+    url: https://empora.aoneahsan.com
+categories: [release]
 date: 2026-10-28
 ---
 

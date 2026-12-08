@@ -344,10 +344,8 @@ function isFeedPost(value: unknown): value is FeedPost {
     typeof value.description === 'string' &&
     typeof value.permalink === 'string' &&
     typeof value.date === 'string' &&
-    Array.isArray(value.tags) &&
-    value.tags.every((tag: unknown) =>
-      isRecord(tag) && typeof tag.label === 'string' && typeof tag.permalink === 'string'
-    );
+    Array.isArray(value.categories) &&
+    value.categories.every((category: unknown) => typeof category === 'string');
 }
 
 function hasBlogPosts(value: unknown): value is { blogPosts: FeedPost[] } {

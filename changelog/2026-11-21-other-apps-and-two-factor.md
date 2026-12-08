@@ -2,8 +2,10 @@
 title: Other apps and two-factor sign-in
 description: Your Empora account can now be reached by access keys, Claude and ChatGPT, and webhooks, each for only what you tick, and can ask for a code from your phone at sign-in.
 slug: other-apps-and-two-factor-2026-11-21
-authors: [empora-team]
-tags: [release]
+authors:
+  - name: The Empora team
+    url: https://empora.aoneahsan.com
+categories: [release]
 date: 2026-11-21
 ---
 

@@ -45,12 +45,12 @@ Empora is a small ecosystem, not just a plugin:
 
 You only ever install the **plugin**. The site and API are hosted services that the plugin and your account use behind the scenes.
 
-## A note on version 1.0
+## Buying a plan
 
-Empora 1.0 ships **without a payment provider**, so there is no online checkout yet. The plans are real and
-the software enforces their limits, but buying one is arranged by [contacting the author](/support) rather
-than paying on the site. All 82 modules register and can be switched on in 1.0; which of them your license
-unlocks is decided by your plan, and every one is listed in the [module reference](/modules/reference).
+On [the product website](https://empora.aoneahsan.com/pricing), sign in with Google, open Billing, choose a paid
+plan and complete the secure Polar checkout. Your license updates after payment is confirmed. The plans are real and
+the software enforces their limits. All 82 modules register and can be switched on in 1.0; which of them your
+license unlocks is decided by your plan, and every one is listed in the [module reference](/modules/reference).
 
 The free core is unaffected by any of that: eight modules, no license, no account, no payment.
 

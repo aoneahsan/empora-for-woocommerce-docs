@@ -2,8 +2,10 @@
 title: Your Empora account, redesigned and built for your phone
 description: The Empora account has a new look on every page, and on a phone it now works like an app, with a bottom bar for Overview, Licences, Stores, AI drafts and More.
 slug: your-account-on-a-phone-2026-10-29
-authors: [empora-team]
-tags: [release]
+authors:
+  - name: The Empora team
+    url: https://empora.aoneahsan.com
+categories: [release]
 date: 2026-10-29
 ---
 

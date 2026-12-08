@@ -1,0 +1,22 @@
+/*
+ * The list page reads like every docs page: its title at the size of a docs page title, and the post titles under it
+ * one step down, at the size of a docs section heading. The theme sizes those post titles as page titles, which made
+ * them outrank the page's own h1.
+ */
+.header h1 {
+  font-size: 3rem;
+}
+
+.posts article header h2 {
+  font-size: 2rem;
+}
+
+@media (max-width: 576px) {
+  .header h1 {
+    font-size: 2rem;
+  }
+
+  .posts article header h2 {
+    font-size: 1.5rem;
+  }
+}

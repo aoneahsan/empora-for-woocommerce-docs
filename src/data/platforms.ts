@@ -16,11 +16,15 @@ export interface Platform {
   cta: string;
   primary?: boolean;
   verified: string;
+  /** The surface's name in /apps JSON-LD: the same name the product site's /apps gives it. */
+  entity: string;
+  /** schema.org `applicationCategory`, from Google's list for app structured data. */
+  category: 'BusinessApplication' | 'ReferenceApplication';
 }
 
 export const PLATFORMS: readonly Platform[] = [
-  {id: 'web', name: 'Empora dashboard', href: 'https://empora.aoneahsan.com', title: 'Your Empora account', text: 'Plans, licences and the modules you switch on for your WooCommerce store, in one dashboard.', cta: 'Open Empora', primary: true, verified: '2026-11-20'},
-  {id: 'docs', name: 'Documentation', href: 'https://empora-docs.aoneahsan.com', title: 'These docs', text: 'Installation, a quick start, and a page for each of the 82 modules.', cta: 'Read the docs', verified: '2026-11-20'},
+  {id: 'web', name: 'Empora dashboard', href: 'https://empora.aoneahsan.com', title: 'Your Empora account', text: 'Plans, licences and the modules you switch on for your WooCommerce store, in one dashboard.', cta: 'Open Empora', primary: true, verified: '2026-11-20', entity: 'Empora dashboard', category: 'BusinessApplication'},
+  {id: 'docs', name: 'Documentation', href: 'https://empora-docs.aoneahsan.com', title: 'These docs', text: 'Installation, a quick start, and a page for each of the 82 modules.', cta: 'Read the docs', verified: '2026-11-20', entity: 'Empora documentation', category: 'ReferenceApplication'},
 ];
 
 export const APPS_PAGE = {
