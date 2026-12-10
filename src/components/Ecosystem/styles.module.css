@@ -1,0 +1,244 @@
+/*
+ * "More from Zaions", /ecosystem and each product's page on the docs site, drawn as the product site draws
+ * them. The band turns the docs theme over: dark on the light theme and light on the dark one, with Empora's
+ * own indigo (custom.css --em-accent-on-dark / --em-accent-on-light). Infima's gray scale does not change
+ * with the theme, which is what lets the band hold the opposite one.
+ */
+
+/* ------------------------------------------------------------------ cards, on a page and in the band */
+.card {
+  --card-bg: var(--ifm-background-surface-color);
+  --card-line: var(--ifm-color-emphasis-300);
+  --card-ink: var(--ifm-font-color-base);
+  --card-ink-strong: var(--ifm-heading-color);
+  --card-tag-bg: var(--ifm-color-emphasis-200);
+  --card-accent: var(--em-accent-on-light);
+  --card-on-accent: var(--ifm-color-white);
+  display: grid;
+  grid-template-rows: auto 1fr auto auto;
+  gap: 0.75rem;
+  height: 100%;
+  padding: 1.25rem;
+  border: 1px solid var(--card-line);
+  border-radius: 0.75rem;
+  background: var(--card-bg);
+  color: var(--card-ink);
+}
+[data-theme='dark'] .card {
+  --card-accent: var(--em-accent-on-dark);
+  --card-on-accent: var(--ifm-color-gray-900);
+}
+.cardHead { display: flex; align-items: center; gap: 0.75rem; min-width: 0; }
+.name { margin: 0; font-size: 1rem; font-weight: 650; line-height: 1.3; color: var(--card-ink-strong); }
+.line { margin: 0; font-size: 0.875rem; color: var(--card-ink); }
+.tags { display: flex; flex-wrap: wrap; gap: 0.375rem; margin: 0; padding: 0; list-style: none; }
+.tag {
+  padding: 0.125rem 0.625rem;
+  border-radius: 999px;
+  background: var(--card-tag-bg);
+  color: var(--card-ink-strong);
+  font-size: 0.75rem;
+  font-weight: 650;
+}
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+.visit,
+.visitOutline,
+.details {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  min-height: 2.25rem;
+  padding: 0 0.75rem;
+  border-radius: 0.5rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.visit { background: var(--card-accent); color: var(--card-on-accent); }
+.visitOutline { border: 1px solid var(--card-accent); color: var(--card-accent); }
+.details { padding-inline: 0.5rem; color: var(--card-ink-strong); }
+.visit:hover { color: var(--card-on-accent); text-decoration: none; filter: brightness(1.08); }
+.visitOutline:hover,
+.details:hover { color: var(--card-accent); text-decoration: none; }
+.visit svg,
+.visitOutline svg { width: 0.875rem; height: 0.875rem; }
+@media (pointer: coarse) {
+  .visit,
+  .visitOutline,
+  .details { min-height: 2.75rem; }
+}
+.logo-sm,
+.logo-md,
+.logo-lg { flex: none; border-radius: 0.5rem; object-fit: contain; }
+.logo-sm { width: 1.75rem; height: 1.75rem; }
+.logo-md { width: 2.5rem; height: 2.5rem; }
+.logo-lg { width: 4.5rem; height: 4.5rem; border-radius: 1rem; }
+
+/* ------------------------------------------------------------------ the band before the footer */
+.band {
+  --band-bg: var(--ifm-color-gray-900);
+  --band-surface: var(--ifm-color-gray-800);
+  --band-line: var(--ifm-color-gray-700);
+  --band-ink: var(--ifm-color-gray-200);
+  --band-ink-strong: var(--ifm-color-white);
+  --band-ink-muted: var(--ifm-color-gray-400);
+  --band-accent: var(--em-accent-on-dark);
+  --band-on-accent: var(--ifm-color-gray-900);
+  border-top: 1px solid var(--band-line);
+  background: var(--band-bg);
+  color: var(--band-ink);
+}
+[data-theme='dark'] .band {
+  --band-bg: var(--ifm-color-gray-100);
+  --band-surface: var(--ifm-color-white);
+  --band-line: var(--ifm-color-gray-300);
+  --band-ink: var(--ifm-color-gray-800);
+  --band-ink-strong: var(--ifm-color-gray-900);
+  --band-ink-muted: var(--ifm-color-gray-700);
+  --band-accent: var(--em-accent-on-light);
+  --band-on-accent: var(--ifm-color-white);
+}
+.band .card {
+  --card-bg: var(--band-surface);
+  --card-line: var(--band-line);
+  --card-ink: var(--band-ink);
+  --card-ink-strong: var(--band-ink-strong);
+  --card-tag-bg: var(--band-line);
+  --card-accent: var(--band-accent);
+  --card-on-accent: var(--band-on-accent);
+}
+.band :focus-visible { outline: 2px solid var(--band-accent); outline-offset: 2px; }
+.bandIn { display: grid; gap: 1rem; padding-block: 3rem; }
+.ledgerHead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.75rem; }
+.ledgerHead::after { content: ''; flex: 1; order: 2; align-self: center; height: 1px; background: var(--band-line); }
+.ledgerHead h2 { margin: 0; color: var(--band-ink-strong); font-size: 1.5rem; font-weight: 700; letter-spacing: -0.01em; }
+.seeAll {
+  display: inline-flex;
+  align-items: center;
+  order: 3;
+  min-height: 2.75rem;
+  margin-inline-start: auto;
+  color: var(--band-accent);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.seeAll:hover { color: var(--band-accent); }
+.bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; }
+.sub { max-width: 40rem; margin: 0; color: var(--band-ink-muted); }
+.controls { display: flex; align-items: center; gap: 0.5rem; margin-inline-start: auto; }
+.iconButton,
+.toggle {
+  display: inline-grid;
+  place-items: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  border: 1px solid var(--band-line);
+  border-radius: 0.5rem;
+  background: transparent;
+  color: var(--band-ink-strong);
+  font: inherit;
+  cursor: pointer;
+}
+.iconButton { font-size: 1.25rem; line-height: 1; }
+.toggle { display: inline-flex; gap: 0.5rem; padding: 0 0.75rem; border-color: transparent; font-size: 0.875rem; font-weight: 600; }
+.iconButton:hover,
+.toggle:hover { background: var(--band-surface); }
+.pos { min-width: 4.5rem; margin: 0; color: var(--band-ink-muted); font-size: 0.875rem; font-variant-numeric: tabular-nums; text-align: center; }
+.track {
+  position: relative;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 100%;
+  gap: 1rem;
+  margin: 0;
+  padding: 0.25rem 0.25rem 0.75rem;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 0.25rem;
+  scrollbar-color: var(--band-line) transparent;
+  scrollbar-width: thin;
+  list-style: none;
+}
+@media (min-width: 40rem) { .track { grid-auto-columns: calc((100% - 1rem) / 2); } }
+@media (min-width: 64rem) { .track { grid-auto-columns: calc((100% - 2rem) / 3); } }
+@media (min-width: 80rem) { .track { grid-auto-columns: calc((100% - 3rem) / 4); } }
+.slide { display: grid; min-width: 0; margin: 0; scroll-snap-align: start; }
+
+/* ------------------------------------------------------------------ /ecosystem */
+.pageHead h1 { margin-bottom: 0.5rem; }
+.pageHead p { max-width: 46rem; color: var(--ifm-color-emphasis-700); }
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; margin: 1.5rem 0; }
+.views { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0; padding: 0; border: 0; }
+.chip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  min-height: 2.75rem;
+  padding: 0 1rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.chip input { position: absolute; opacity: 0; pointer-events: none; }
+.chip:has(input:checked) { border-color: var(--ifm-color-primary); background: var(--em-surface-brand); color: var(--ifm-color-primary); }
+.chip:has(input:focus-visible) { outline: 2px solid var(--ifm-color-primary); outline-offset: 2px; }
+.count { margin: 0; color: var(--ifm-color-emphasis-700); font-size: 0.875rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr)); gap: 1rem; margin: 0; padding: 0; list-style: none; }
+.grid > li { margin: 0; }
+.rows { display: grid; gap: 0.75rem; margin: 0; padding: 0; list-style: none; }
+.row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.75rem 1rem;
+  align-items: center;
+  margin: 0;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 0.75rem;
+}
+.row .tags,
+.row .actions { grid-column: 2; }
+@media (min-width: 64rem) {
+  .row { grid-template-columns: auto minmax(0, 1fr) auto auto; }
+  .row .tags,
+  .row .actions { grid-column: auto; }
+}
+/* Infima makes a table its own scroll box (display: block; overflow: auto), as every table on this site is;
+   a table box inside a scrolling wrapper widened the phone layout viewport instead. */
+.tableWrap { border: 1px solid var(--ifm-color-emphasis-300); border-radius: 0.75rem; overflow: hidden; }
+/* position: relative makes the scrolling table the containing block of each link's .sr-only text; without it
+   that absolutely positioned text sat outside the scroll box at the far right and widened phone pages. */
+.table { position: relative; margin: 0; border-collapse: collapse; font-size: 0.875rem; }
+.table th,
+.table td { border: 0; border-top: 1px solid var(--ifm-color-emphasis-200); vertical-align: top; }
+.table thead th { border-top: 0; text-align: start; }
+.table tr { background: transparent; }
+.rowName { display: flex; align-items: center; gap: 0.75rem; font-weight: 650; white-space: nowrap; }
+
+/* ------------------------------------------------------------------ /ecosystem/<id> */
+.crumbs ol { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem; margin: 0 0 1.5rem; padding: 0; list-style: none; font-size: 0.875rem; }
+.crumbs li { display: inline-flex; align-items: center; gap: 0.25rem; margin: 0; }
+.crumbs li + li::before { content: '›'; color: var(--ifm-color-emphasis-600); }
+.crumbs a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.hero { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1.25rem; align-items: start; max-width: 48rem; }
+.hero h1 { margin: 0; font-size: clamp(1.5rem, 1.1rem + 1.4vw, 2rem); }
+.intro { margin: 0; font-size: 1.0625rem; }
+.heroText { display: grid; gap: 0.75rem; min-width: 0; }
+.heroText .visit,
+.heroText .visitOutline { min-height: 2.75rem; padding: 0 1rem; font-size: 0.9375rem; }
+.heroText { --card-accent: var(--em-accent-on-light); --card-on-accent: var(--ifm-color-white); --card-ink-strong: var(--ifm-heading-color); --card-tag-bg: var(--ifm-color-emphasis-200); }
+[data-theme='dark'] .heroText { --card-accent: var(--em-accent-on-dark); --card-on-accent: var(--ifm-color-gray-900); }
+.body { display: grid; gap: 2rem; margin-top: 2.5rem; }
+@media (min-width: 64rem) { .body { grid-template-columns: minmax(0, 1fr) 20rem; align-items: start; } }
+.qa h2 { margin-bottom: 0.5rem; font-size: 1.25rem; }
+.qa p { max-width: 44rem; }
+.facts { padding: 1.25rem; border: 1px solid var(--ifm-color-emphasis-300); border-radius: 0.75rem; background: var(--ifm-background-surface-color); }
+.facts h2 { font-size: 1rem; }
+.facts ul { padding-inline-start: 1.25rem; font-size: 0.875rem; }
+.checked { margin: 0; color: var(--ifm-color-emphasis-700); font-size: 0.75rem; }
+.backlink { display: inline-flex; align-items: center; gap: 0.25rem; min-height: 2.75rem; font-weight: 600; }
+.empty { display: grid; justify-items: start; gap: 0.75rem; max-width: 36rem; }

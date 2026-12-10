@@ -4,6 +4,7 @@ import { themes as prismThemes } from 'prism-react-renderer';
 import type { Config, PluginConfig } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import type { Options as BlogPluginOptions } from '@docusaurus/plugin-content-blog';
+import ecosystemPagesPlugin from './plugins/ecosystem-pages';
 import { createFeedItems } from './plugins/feed-categories';
 import feedSelfLinkPlugin from './plugins/feed-self-link';
 import llmsFullPlugin from './plugins/llms-full';
@@ -217,6 +218,8 @@ const config: Config = {
   plugins: [
     // The readable /feed page and the /feed.xml copy of the changelog RSS.
     sitePagesPlugin,
+    // One page per product listed on /ecosystem ("More from Zaions").
+    ecosystemPagesPlugin,
     // The posts blog, a second blog instance beside the changelog: loaded only once blog/ has a post.
     ...(HAS_POSTS ? [POSTS_BLOG] : []),
     // The founder page became the team page (team voice, D-144); the changelog's tag and author pages were retired
@@ -444,12 +447,15 @@ const config: Config = {
           title: 'The Empora team',
           items: [
             { label: 'About the team', to: '/about-the-team' },
+            { label: 'Products from Zaions', to: '/ecosystem' },
+            { label: 'About the developer', to: '/about-developer' },
             { label: 'Email the team', href: 'mailto:hi@aoneahsan.com' },
             { label: 'empora.aoneahsan.com', href: 'https://empora.aoneahsan.com' },
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Ahsan Mahmood. Built with Docusaurus. Empora for WooCommerce — free core is GPLv2; premium modules require a license.`,
+      // The copyright is the product's; the credit names the team, linked and followed (about-developer standard).
+      copyright: `© ${new Date().getFullYear()} Empora for WooCommerce. Empora — developed with love by <a href="https://zaions.com" target="_blank" rel="noopener">the Zaions team<span class="sr-only"> (opens in a new tab)</span></a>. The free core is GPLv2; premium modules require a licence.`,
     },
     prism: {
       theme: prismThemes.github,

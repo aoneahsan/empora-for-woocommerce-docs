@@ -14,6 +14,8 @@ This is the documentation site (https://empora-docs.aoneahsan.com). Product site
 ## Get Empora
 
 - [All apps](https://empora-docs.aoneahsan.com/apps/): every released surface of Empora.
+- [Products from Zaions](https://empora-docs.aoneahsan.com/ecosystem/): the other products Ahsan Mahmood builds at Zaions, each written up from the side of someone who runs or builds a shop.
+- [About the developer](https://empora-docs.aoneahsan.com/about-developer/): who builds Empora, the idea behind it and the dated steps that brought it here.
 - [Empora dashboard](https://empora.aoneahsan.com)
 
 ## Status of version 1.0

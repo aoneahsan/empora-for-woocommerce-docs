@@ -302,6 +302,18 @@ const GROUPS: Group[] = [
         description: 'Who makes Empora and how to reach the team.',
         tags: ['team', 'about', 'contact'],
       },
+      {
+        to: '/about-developer',
+        title: 'About the developer',
+        description: 'Ahsan built Empora so a WooCommerce shop could run on one plugin instead of dozens.',
+        tags: ['developer', 'ahsan mahmood', 'aoneahsan', 'zaions', 'about'],
+      },
+      {
+        to: '/ecosystem',
+        title: 'Products from Zaions',
+        description: 'The other products Ahsan Mahmood builds at Zaions, each written up from a shop’s side.',
+        tags: ['zaions', 'products', 'ecosystem', 'more from zaions'],
+      },
     ],
   },
 ];

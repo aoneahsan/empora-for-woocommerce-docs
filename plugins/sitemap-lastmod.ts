@@ -3,6 +3,7 @@ import path from 'node:path';
 import type { Options as SitemapOptions } from '@docusaurus/plugin-sitemap';
 import { gitDate } from './site-pages';
 import { APPS_LASTMOD } from '../src/data/platforms';
+import { ECOSYSTEM_LASTMOD } from '../src/data/ecosystem';
 
 type CreateSitemapItems = NonNullable<SitemapOptions['createSitemapItems']>;
 
@@ -58,6 +59,9 @@ export const createSitemapItems: CreateSitemapItems = async ({ defaultCreateSite
       item.lastmod = newestPost;
     } else if (url === `${site}/blog` || url.startsWith(`${site}/blog/`)) {
       item.lastmod = newestBlogPost;
+    } else if (url === `${site}/ecosystem` || url.startsWith(`${site}/ecosystem/`) || url === `${site}/about-developer`) {
+      // "More from Zaions" and the developer page: their words were set on this day.
+      item.lastmod = ECOSYSTEM_LASTMOD;
     } else if (url === `${site}/apps`) {
       // `/apps` lists the released surfaces; it changes when their proof date does.
       item.lastmod = APPS_LASTMOD;

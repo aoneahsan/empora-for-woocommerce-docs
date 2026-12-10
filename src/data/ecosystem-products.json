@@ -1,0 +1,922 @@
+{
+  "source": "The Zaions product roster and Empora’s own write-up of each product, the same words as https://empora.aoneahsan.com/ecosystem",
+  "checked": "2026-12-10",
+  "products": [
+    {
+      "id": "achat",
+      "name": "AchatAI",
+      "url": "https://achat.aoneahsan.com",
+      "docs": "https://achat-docs.aoneahsan.com",
+      "platforms": [
+        "Web",
+        "Android"
+      ],
+      "card": "Print an AchatAI QR code on the packing slip, and a buyer can reach the shop in one scan.",
+      "title": "AchatAI: a QR code on the packing slip",
+      "description": "AchatAI is messaging on the web and Android for chosen people. A shop can be found there by QR code, invite link or username.",
+      "intro": "AchatAI is a messaging app on the web and Android for the people you choose to talk to. For a shop, the easiest door into it is a QR code on the packing slip: a buyer scans it and the conversation starts there.",
+      "sections": [
+        {
+          "heading": "How does a buyer find the shop?",
+          "body": "By scanning the QR code, opening an invite link or searching your username. The link fits in an order email and the code fits on a slip, and neither asks the buyer for a phone number."
+        },
+        {
+          "heading": "What if the buyer has no account?",
+          "body": "AchatAI has anonymous rooms that open without one. That suits a single question, such as whether a size is coming back, from someone who may never order again."
+        },
+        {
+          "heading": "Is a chat linked to the order?",
+          "body": "No. AchatAI is a separate app and Empora sends it nothing, so a conversation there sits apart from WooCommerce. Ask for the order number when the two need to meet."
+        }
+      ],
+      "facts": [
+        {
+          "id": "achat-1",
+          "text": "Messaging on the web and Android for chosen people"
+        },
+        {
+          "id": "achat-2",
+          "text": "Found by username, invite link or QR code, with no phone number"
+        },
+        {
+          "id": "achat-3",
+          "text": "Anonymous rooms that open without an account"
+        }
+      ]
+    },
+    {
+      "id": "callvault",
+      "name": "CallVault",
+      "url": "https://callvault.aoneahsan.com",
+      "docs": "https://callvault-docs.aoneahsan.com",
+      "platforms": [
+        "Android"
+      ],
+      "card": "A phone order sounded clear at the time. CallVault lets you play the call back before the parcel is packed.",
+      "title": "CallVault: checking a phone order against the call",
+      "description": "CallVault records calls on Android and keeps them on the phone. A shop can play an order call back, search it and note it before packing.",
+      "intro": "CallVault records calls on Android and keeps a library you can play back, search and annotate. When an order comes in by phone, that library is where you check what was said before the parcel leaves.",
+      "sections": [
+        {
+          "heading": "How do I find the call for one order?",
+          "body": "Search the library, then add a note with the order number so the next search goes straight to it. Playback and notes both stay on the phone that took the call."
+        },
+        {
+          "heading": "Will every word be there?",
+          "body": "That depends on the phone. CallVault records through the audio source each Android phone makes available, and some offer more of a call than others. Recording rules also differ by country, so check yours first."
+        },
+        {
+          "heading": "Where do the recordings go?",
+          "body": "Nowhere, unless you switch on private cloud backup. Export is there for the day one recording has to travel, and none of it passes through Empora."
+        }
+      ],
+      "facts": [
+        {
+          "id": "callvault-1",
+          "text": "Records calls on Android through the audio source the phone allows"
+        },
+        {
+          "id": "callvault-2",
+          "text": "Playback, search, notes and export"
+        },
+        {
+          "id": "callvault-3",
+          "text": "Recordings stay on the phone unless private cloud backup is on"
+        }
+      ]
+    },
+    {
+      "id": "capacitor-auth-manager",
+      "name": "Capacitor Auth Manager",
+      "url": "https://www.npmjs.com/package/capacitor-auth-manager",
+      "docs": "https://capacitor-auth-manager-docs.aoneahsan.com",
+      "platforms": [
+        "npm package"
+      ],
+      "card": "Agencies building shop apps in Capacitor can sign customers in with Google using the same call on every build.",
+      "title": "Capacitor Auth Manager: Google sign-in for shop apps",
+      "tabTitle": "Capacitor Auth Manager: Google sign-in in shop apps",
+      "description": "Capacitor Auth Manager puts Google sign-in for web, Android and iOS behind one call, with no Firebase needed. Empora’s dashboard signs people in with it.",
+      "intro": "Capacitor Auth Manager puts Google sign-in for web, Android and iOS behind a single call in a Capacitor app. Empora’s own dashboard uses it for the Google button in the browser and in the Android app.",
+      "sections": [
+        {
+          "heading": "Why would an agency building shop apps care?",
+          "body": "A shop app usually ships more than once, as a website and as a phone build. With one sign-in call, the account code is written once and behaves the same in each."
+        },
+        {
+          "heading": "Do I need Firebase as well?",
+          "body": "No. The package does not depend on Firebase, which matters when the shop’s accounts live somewhere else. Empora’s dashboard hands the Google sign-in to its own Laravel service, with no Firebase Auth in the path."
+        },
+        {
+          "heading": "What does version 4 leave out?",
+          "body": "Every provider except Google. Google is the only one switched on in 4.x, so a shop that also wants Apple or email sign-in needs another route for those."
+        }
+      ],
+      "facts": [
+        {
+          "id": "capacitor-auth-manager-1",
+          "text": "One Google sign-in call for web, Android and iOS"
+        },
+        {
+          "id": "capacitor-auth-manager-2",
+          "text": "Firebase is not a dependency"
+        },
+        {
+          "id": "capacitor-auth-manager-3",
+          "text": "Google is the only enabled provider in 4.x"
+        }
+      ]
+    },
+    {
+      "id": "clearhire",
+      "name": "ClearHire",
+      "url": "https://clearhire.aoneahsan.com",
+      "docs": "https://clearhire-docs.aoneahsan.com",
+      "platforms": [
+        "Web",
+        "Android"
+      ],
+      "card": "When a former seasonal packer names your shop on ClearHire, the verified-employment step is yours to answer.",
+      "title": "ClearHire: when a shop is asked to confirm a role",
+      "description": "ClearHire builds ATS-friendly resumes from structured profiles and verifies employment. Here is what that asks of a shop that once employed someone.",
+      "intro": "ClearHire is a resume builder with structured profiles and a verified-employment workflow. A shop usually meets it from the employer’s side: someone who once packed your orders names you, and the confirmation is yours to give.",
+      "sections": [
+        {
+          "heading": "Why does a confirmed role matter?",
+          "body": "A role on a resume is a claim until the employer confirms it. Once confirmed, it carries the trust the workflow exists to add, which helps the candidate with whoever reads it next."
+        },
+        {
+          "heading": "What does the candidate’s side look like?",
+          "body": "A resume built from a structured profile, written for applicant tracking systems as well as for people. That is their half of the record; your confirmation is the other."
+        },
+        {
+          "heading": "Does ClearHire see my shop’s records?",
+          "body": "No. ClearHire and Empora are not connected, and nothing about your staff or orders passes between them. What you confirm is up to you."
+        }
+      ],
+      "facts": [
+        {
+          "id": "clearhire-1",
+          "text": "Resumes that help people get discovered"
+        },
+        {
+          "id": "clearhire-2",
+          "text": "ATS-friendly resume builder with structured profiles"
+        },
+        {
+          "id": "clearhire-4",
+          "text": "Verified-employment workflows that add trust"
+        }
+      ]
+    },
+    {
+      "id": "eatthis",
+      "name": "Eat This",
+      "url": "https://eatthis.aoneahsan.com/",
+      "docs": "https://eatthis-docs.aoneahsan.com/",
+      "platforms": [
+        "Web"
+      ],
+      "card": "Packing late on a sale night? Ask Eat This what is worth eating at this hour.",
+      "title": "Eat This: food for a long packing night",
+      "description": "Eat This suggests food for the hour, for a mood or for one nutrient, gives the amount per serving and says when to ask a doctor instead.",
+      "intro": "Ask Eat This for a nutrient, a mood or an hour of the day, and it suggests plain food to match. On the night a sale goes live and packing runs past midnight, the hour is the useful one: what is worth eating now.",
+      "sections": [
+        {
+          "heading": "Is one serving enough to matter?",
+          "body": "Each suggestion comes with the amount of the nutrient in a single serving, so you decide on a figure instead of a hunch. A low-cost option sits next to it."
+        },
+        {
+          "heading": "Can it help when I feel run down?",
+          "body": "It can suggest foods for a mood, and it stays inside that line. Where a question needs a doctor more than a meal, Eat This tells you so."
+        },
+        {
+          "heading": "Does it know anything about my shop?",
+          "body": "No. Eat This has no link to your store. It is listed here for whoever runs the shop, not for the shop itself."
+        }
+      ],
+      "facts": [
+        {
+          "id": "eatthis-1",
+          "text": "Food by nutrient, feeling or time of day"
+        },
+        {
+          "id": "eatthis-2",
+          "text": "How much of a nutrient one serving gives"
+        },
+        {
+          "id": "eatthis-3",
+          "text": "A cheap pick, and when a question belongs with a doctor"
+        }
+      ]
+    },
+    {
+      "id": "habitforge",
+      "name": "HabitForge",
+      "url": "https://habitforge.aoneahsan.com",
+      "docs": "https://habitforge-docs.aoneahsan.com",
+      "platforms": [
+        "Web",
+        "Android, in testing"
+      ],
+      "card": "Three new listings a day is a habit too. HabitForge shows it as a rope, frayed wherever a day was missed.",
+      "title": "HabitForge: a daily listing habit kept with other sellers",
+      "tabTitle": "HabitForge: a listing habit kept with other sellers",
+      "description": "HabitForge shows a habit as a rope that grows thicker as you check in and frays where you stopped, with friends and challenges for company.",
+      "intro": "HabitForge pictures your consistency as a rope. Every check-in adds to its thickness, and the days you stopped show as frayed patches. A shop’s quiet daily work, such as photographing and listing three new products, suits it well.",
+      "sections": [
+        {
+          "heading": "Why a rope and not a streak counter?",
+          "body": "A counter drops to zero and hides the months behind it. The rope keeps the thick stretches in view beside the frayed one, so one missed day reads as one missed day."
+        },
+        {
+          "heading": "Can other sellers join in?",
+          "body": "Yes, through friends and challenges. A few shop owners could set a month of daily listings as a challenge. A new profile starts on the leaderboard, and a setting takes it off."
+        },
+        {
+          "heading": "Does it count my listings for me?",
+          "body": "No. HabitForge is not connected to your store, so the check-in is yours to make. It runs in any browser, which is where you check in."
+        }
+      ],
+      "facts": [
+        {
+          "id": "habitforge-1",
+          "text": "Consistency drawn as a rope you can see"
+        },
+        {
+          "id": "habitforge-2",
+          "text": "The rope thickens with each check-in and frays where you stopped"
+        },
+        {
+          "id": "habitforge-3",
+          "text": "Friends, challenges and a leaderboard you can leave"
+        }
+      ]
+    },
+    {
+      "id": "labflow",
+      "name": "LabFlow",
+      "url": "https://labflow.aoneahsan.com",
+      "docs": "https://labflow-docs.aoneahsan.com",
+      "platforms": [
+        "Web",
+        "Android"
+      ],
+      "card": "If your shop sells lab test packages, LabFlow runs the lab behind them, from sample to released result.",
+      "title": "LabFlow: the lab behind a shop that sells tests",
+      "description": "LabFlow runs a diagnostic lab end to end, from patients and samples to validated, released results. Here is where it sits beside an online shop.",
+      "intro": "LabFlow runs a diagnostic lab end to end, with patients, orders, samples and results in one system. Some labs also sell test packages through an online shop, and LabFlow is the side where the testing happens.",
+      "sections": [
+        {
+          "heading": "What does LabFlow keep in one place?",
+          "body": "Patients, orders, samples and results. Each sample stays tied to the order and the patient it came from, from the front desk to the report."
+        },
+        {
+          "heading": "When is a result final?",
+          "body": "When someone releases it. A result moves through a validation workflow from draft to released, and release is a deliberate step rather than a side effect of entering a number."
+        },
+        {
+          "heading": "Does a shop order turn into a LabFlow order?",
+          "body": "Not by itself. Empora and LabFlow are not connected, so a package sold online reaches the lab only when someone there enters it."
+        }
+      ],
+      "facts": [
+        {
+          "id": "labflow-1",
+          "text": "Runs a diagnostic lab end to end"
+        },
+        {
+          "id": "labflow-2",
+          "text": "Patients, orders, samples and results in one system"
+        },
+        {
+          "id": "labflow-3",
+          "text": "Validation workflow from draft to released"
+        }
+      ]
+    },
+    {
+      "id": "lifewell",
+      "name": "LifeWell",
+      "url": "https://lifewell.aoneahsan.com",
+      "docs": "https://lifewell-docs.aoneahsan.com",
+      "platforms": [
+        "Web",
+        "Android"
+      ],
+      "card": "Shop days run together. LifeWell keeps a daily record of your water and sleep, in the parts you choose to use.",
+      "title": "LifeWell: a daily record for the person running the shop",
+      "tabTitle": "LifeWell: a daily record for whoever runs the shop",
+      "description": "LifeWell tracks health your way, such as water and sleep, using only the parts you choose. It records what you tell it and is not a medical app.",
+      "intro": "LifeWell tracks health your way: you record what matters, such as water and sleep, and leave the rest. For the person running a shop, where one day runs into the next, it keeps a plain record of how those days went.",
+      "sections": [
+        {
+          "heading": "Do I have to use every part?",
+          "body": "No. LifeWell is built to be used in parts, so someone who only records water and sleep is using it as intended."
+        },
+        {
+          "heading": "Is it medical advice?",
+          "body": "No. LifeWell records what you tell it and shows you your own patterns. It is not a medical app, and it says so."
+        },
+        {
+          "heading": "Does it see my shop’s data?",
+          "body": "No. LifeWell has no connection to your store, and Empora sends it nothing. The record is about you, not the business."
+        }
+      ],
+      "facts": [
+        {
+          "id": "lifewell-1",
+          "text": "Health tracked your way"
+        },
+        {
+          "id": "lifewell-2",
+          "text": "Water and sleep among what it records"
+        }
+      ]
+    },
+    {
+      "id": "linux-cleanup",
+      "name": "linux-cleanup",
+      "url": "https://linux-cleanup.aoneahsan.com/",
+      "docs": "https://linux-cleanup-docs.aoneahsan.com/",
+      "platforms": [
+        "Linux desktop",
+        "npm command line"
+      ],
+      "card": "The Linux machine that builds your theme collects caches, and linux-cleanup lists every path before removing one.",
+      "title": "linux-cleanup: room on the Linux machine that builds your shop",
+      "tabTitle": "linux-cleanup: room on the Linux build machine",
+      "description": "linux-cleanup previews the cache paths it can remove on Linux, runs a dry run first and leaves a receipt. It suits a machine that builds a shop.",
+      "intro": "linux-cleanup removes cache files on Linux and shows every path before it removes one. If a Linux machine builds your shop’s theme or plugins, that preview is what makes it safe to point at the disk.",
+      "sections": [
+        {
+          "heading": "What do I see before anything is removed?",
+          "body": "The cache paths it can remove and the limits it works within. A dry run comes first, and the desktop app leaves a receipt after every real run, so you can see what went."
+        },
+        {
+          "heading": "Desktop app or command line?",
+          "body": "Either. The desktop app runs on x86_64 Linux as an AppImage or a .deb package. The MIT-licensed command line runs with npx, and its scan and dry run never delete."
+        },
+        {
+          "heading": "Does it touch the shop itself?",
+          "body": "No. It knows nothing about your store and runs only on the machine you start it on. Every path it would remove is listed in the preview first."
+        }
+      ],
+      "facts": [
+        {
+          "id": "linux-cleanup-1",
+          "text": "See what stays before anything goes"
+        },
+        {
+          "id": "linux-cleanup-2",
+          "text": "A preview of removable cache paths and limits, then a dry run"
+        },
+        {
+          "id": "linux-cleanup-3",
+          "text": "A desktop app for x86_64 Linux (AppImage, .deb) with a receipt"
+        },
+        {
+          "id": "linux-cleanup-4",
+          "text": "An MIT-licensed command line via npx; scan and dry run never delete"
+        }
+      ]
+    },
+    {
+      "id": "macleanup",
+      "name": "macleanup",
+      "url": "https://github.com/aoneahsan/macleanup",
+      "platforms": [
+        "macOS desktop",
+        "Command line"
+      ],
+      "card": "A product shoot needs disk space. macleanup frees some on the Mac and shows you the whole dry run first.",
+      "title": "macleanup: room on the Mac before a product shoot",
+      "description": "macleanup is safe-by-default cleanup for macOS that refuses personal folders and shows a real dry run before anything is removed.",
+      "intro": "macleanup is cleanup and maintenance for macOS, safe by default. Before a day of product photos lands on the Mac, it can make room, and it shows a real dry run before anything is removed.",
+      "sections": [
+        {
+          "heading": "What does the dry run show?",
+          "body": "What would be removed, before any of it is. Nothing goes until you have read that list and chosen to run it for real."
+        },
+        {
+          "heading": "Will it go near my own folders?",
+          "body": "No. macleanup refuses personal folders without exception, whatever the settings say. It is for the clutter around your files, not the files."
+        },
+        {
+          "heading": "Is it related to linux-cleanup?",
+          "body": "It shares the same section catalogue, built for macOS. A team that builds on Linux and shoots on a Mac will find the two read alike."
+        }
+      ],
+      "facts": [
+        {
+          "id": "macleanup-1",
+          "text": "Safe-by-default cleanup and maintenance for macOS"
+        },
+        {
+          "id": "macleanup-2",
+          "text": "The same section catalogue, for macOS"
+        },
+        {
+          "id": "macleanup-3",
+          "text": "Refuses personal folders unconditionally"
+        },
+        {
+          "id": "macleanup-4",
+          "text": "A real dry run before anything is removed"
+        }
+      ]
+    },
+    {
+      "id": "native-update",
+      "name": "Native Update",
+      "url": "https://nativeupdate.aoneahsan.com",
+      "docs": "https://nativeupdate-docs.aoneahsan.com",
+      "platforms": [
+        "npm package",
+        "Web dashboard"
+      ],
+      "card": "In a shop’s own Capacitor app, Native Update can ask a buyer for a store review once a delivery has gone well.",
+      "title": "Native Update: the review prompt in a shop’s own app",
+      "tabTitle": "Native Update: the review prompt in a shop’s app",
+      "description": "Native Update brings over-the-air bundle updates and in-app store-update and review prompts to Capacitor apps. Here is the review side, for shop apps.",
+      "intro": "Native Update is a package and service for Capacitor apps: over-the-air bundle updates, plus in-app store-update and review prompts. In a shop’s own app, the review prompt is the part a buyer actually sees.",
+      "sections": [
+        {
+          "heading": "When should a shop app ask for a review?",
+          "body": "After something has gone right, such as a delivered order, and not at first launch. Native Update provides the prompt; choosing the moment stays with whoever builds the app."
+        },
+        {
+          "heading": "Will the review dialog always appear?",
+          "body": "No. The store decides whether its review dialog is shown, and how often. Native Update can ask, and the store has the last word."
+        },
+        {
+          "heading": "What about updates to the app itself?",
+          "body": "A store-update prompt tells a buyer that a newer version is waiting, and over-the-air updates deliver new bundles without a store release. Changes to native code still go through the store."
+        }
+      ],
+      "facts": [
+        {
+          "id": "native-update-1",
+          "text": "Capacitor app updates without the store wait"
+        },
+        {
+          "id": "native-update-2",
+          "text": "Live over-the-air bundle updates"
+        },
+        {
+          "id": "native-update-3",
+          "text": "In-app store-update and review prompts"
+        }
+      ]
+    },
+    {
+      "id": "netcage",
+      "name": "NetCage",
+      "url": "https://netcage.aoneahsan.com",
+      "docs": "https://netcage-docs.aoneahsan.com",
+      "platforms": [
+        "Android"
+      ],
+      "card": "On market day, a NetCage profile can keep the photo backup off mobile data while the till app stays online.",
+      "title": "NetCage: a market-day profile for the shop phone",
+      "description": "NetCage cuts chosen Android apps off Wi-Fi or mobile data, on a schedule if you like. Here is a market-day profile for the phone a shop runs on.",
+      "intro": "NetCage cuts one Android app off Wi-Fi, mobile data or both, and leaves every other app connected. On a market day, the photo backup waits and the till app keeps working on the same data plan.",
+      "sections": [
+        {
+          "heading": "Can I block mobile data but keep Wi-Fi?",
+          "body": "Yes. Each rule names the connection it blocks, so the backup can be kept off mobile data and still run on Wi-Fi at home."
+        },
+        {
+          "heading": "Do I switch it on every Saturday?",
+          "body": "No. A profile gathers several apps under one set of rules with a schedule attached, so a Saturday profile starts and stops by itself."
+        },
+        {
+          "heading": "Does it change anything in my shop?",
+          "body": "No. NetCage works on one Android phone and has no link to your store. Orders keep arriving on your site, whatever the phone in your pocket is allowed to reach."
+        }
+      ],
+      "facts": [
+        {
+          "id": "netcage-1",
+          "text": "Refuses Wi-Fi and mobile connections for a chosen Android app"
+        },
+        {
+          "id": "netcage-2",
+          "text": "Rules for Wi-Fi, mobile data or both"
+        },
+        {
+          "id": "netcage-3",
+          "text": "Profiles that apply rules on chosen days and times"
+        }
+      ]
+    },
+    {
+      "id": "pregnancypal",
+      "name": "PregnancyPal",
+      "url": "https://pregnancypal.aoneahsan.com",
+      "docs": "https://pregnancypal-docs.aoneahsan.com",
+      "platforms": [
+        "Web",
+        "Android"
+      ],
+      "card": "For weeks when shop work and clinic visits share a diary, PregnancyPal keeps one calm record of each visit.",
+      "title": "PregnancyPal: a calm record kept between orders",
+      "description": "PregnancyPal logs vitals, symptoms and appointments through every week of a pregnancy and exports a doctor-friendly PDF to take to a visit.",
+      "intro": "PregnancyPal is a calm companion through every week of a pregnancy, keeping vitals, symptoms and appointments in one record. For someone running a shop at the same time, it keeps that record steady between orders.",
+      "sections": [
+        {
+          "heading": "What does it keep track of?",
+          "body": "Vitals such as blood pressure and weight, symptoms and appointments, each in the week it belongs to. The same record opens in a browser and in the Android app."
+        },
+        {
+          "heading": "What do I bring to an appointment?",
+          "body": "A doctor-friendly PDF of what you logged. PregnancyPal keeps the record; your doctor gives the advice."
+        },
+        {
+          "heading": "Does any of it reach Empora?",
+          "body": "No. PregnancyPal is a separate product, and nothing in it touches your store."
+        }
+      ],
+      "facts": [
+        {
+          "id": "pregnancypal-1",
+          "text": "A calm companion through every week"
+        },
+        {
+          "id": "pregnancypal-3",
+          "text": "Vitals, symptoms and appointments logged"
+        },
+        {
+          "id": "pregnancypal-4",
+          "text": "A doctor-friendly PDF export"
+        }
+      ]
+    },
+    {
+      "id": "rentparty",
+      "name": "RentParty",
+      "url": "https://rentparty.aoneahsan.com",
+      "docs": "https://rentparty-docs.aoneahsan.com",
+      "platforms": [
+        "Web",
+        "Android"
+      ],
+      "card": "When the last parcel has gone, the team can pass one phone round and play RentParty, a game of trading streets.",
+      "title": "RentParty: a game for after the last parcel",
+      "description": "RentParty is a property-trading game you can pause, played on one passed phone, against CPU characters or in an online room.",
+      "intro": "RentParty is a game of buying and trading property, and it can be paused. After a long day of packing, the team can pass one phone round the table, and the game runs the bank so nobody has to.",
+      "sections": [
+        {
+          "heading": "What if the shop phone rings mid-game?",
+          "body": "Pause it. The deeds stay where they were when play resumes, so an order call costs nobody their street."
+        },
+        {
+          "heading": "How many people does it need?",
+          "body": "One is enough. Play against CPU characters, pass one phone around, or open an online room for anyone working from home."
+        },
+        {
+          "heading": "Is the money real?",
+          "body": "No. RentParty is a separate game with no link to your store, and the only bank it runs is its own."
+        }
+      ],
+      "facts": [
+        {
+          "id": "rentparty-1",
+          "text": "A property-trading game that can be paused"
+        },
+        {
+          "id": "rentparty-2",
+          "text": "One passed phone, CPU characters or an online room"
+        },
+        {
+          "id": "rentparty-3",
+          "text": "The game runs the bank and keeps deeds in place on resume"
+        }
+      ]
+    },
+    {
+      "id": "smsapp",
+      "name": "SMS App",
+      "url": "https://smsapp.aoneahsan.com",
+      "docs": "https://smsapp-docs.aoneahsan.com",
+      "platforms": [
+        "Android"
+      ],
+      "card": "Shops in Pakistan can text buyers that an order is ready to collect, sent by SMS App through the shop’s own SIM.",
+      "title": "SMS App: ready-to-collect texts from the shop’s own phone",
+      "tabTitle": "SMS App: ready-to-collect texts from the shop phone",
+      "description": "SMS App sends single, batch and scheduled SMS from your own Android phone. For shops in Pakistan, here is how ready-to-collect texts work.",
+      "intro": "SMS App sends single, batch and scheduled text messages from your own Android phone. A shop in Pakistan can use it to tell buyers an order is ready to collect, sent from the shop’s own SIM.",
+      "sections": [
+        {
+          "heading": "Which numbers can it reach?",
+          "body": "Pakistani mobile numbers only. Messages leave through the SIM in your registered phone, so your carrier’s usual rates apply."
+        },
+        {
+          "heading": "Can I text a whole day of pickups at once?",
+          "body": "Yes, as a batch, or scheduled for later. Each batch is a send job you review before it goes, which is the moment to check it against the day’s orders."
+        },
+        {
+          "heading": "Does it read my orders?",
+          "body": "No. SMS App is not connected to your store, so the numbers are yours to bring. Empora does not pass it buyer details."
+        }
+      ],
+      "facts": [
+        {
+          "id": "smsapp-1",
+          "text": "SMS sent from your own Android phone"
+        },
+        {
+          "id": "smsapp-2",
+          "text": "Single, batch and scheduled messages"
+        }
+      ]
+    },
+    {
+      "id": "strata-storage",
+      "name": "Strata Storage",
+      "url": "https://www.npmjs.com/package/strata-storage",
+      "docs": "https://stratastorage-docs.aoneahsan.com",
+      "platforms": [
+        "npm package"
+      ],
+      "card": "A shop app that ships as a website and an Android build can keep what it saves through one Strata Storage call.",
+      "title": "Strata Storage: one storage call for a shop app shipped twice",
+      "tabTitle": "Strata Storage: one storage call for both builds",
+      "description": "Strata Storage wraps localStorage, IndexedDB, cookies and native storage in one zero-dependency API. Empora’s dashboard uses it.",
+      "intro": "Strata Storage wraps localStorage, IndexedDB, cookies and the phone’s own storage in one API, with no dependencies. Empora’s own dashboard uses it in the browser and in the Android app.",
+      "sections": [
+        {
+          "heading": "Why would a shop app need it?",
+          "body": "A shop app often ships as a website and as a phone build. One storage interface means the code that remembers a basket or a setting is written once for both."
+        },
+        {
+          "heading": "Where do secrets go on a phone?",
+          "body": "Into the Keychain or the Keystore, through the same interface. A browser has no keychain, so the web build cannot offer the same protection."
+        },
+        {
+          "heading": "Can it hold the shop’s orders?",
+          "body": "No, and it should not try. It saves things on a device; orders belong on your server, where WooCommerce keeps them."
+        }
+      ],
+      "facts": [
+        {
+          "id": "strata-storage-1",
+          "text": "One storage API over localStorage, IndexedDB, cookies and native"
+        },
+        {
+          "id": "strata-storage-2",
+          "text": "Zero dependencies; web, iOS and Android"
+        },
+        {
+          "id": "strata-storage-4",
+          "text": "Keychain and Keystore on native"
+        }
+      ]
+    },
+    {
+      "id": "tilawah",
+      "name": "Tilawah",
+      "url": "https://tilawah.aoneahsan.com",
+      "platforms": [
+        "Web"
+      ],
+      "card": "Tilawah records its Tajweed and Tafseer lessons, so each one waits until the shop goes quiet.",
+      "title": "Tilawah: lessons that wait until the shop is quiet",
+      "description": "Tilawah teaches Tajweed and Tafseer in recorded lessons, keeps your place, and offers one-on-one recitation sessions in your own timezone.",
+      "intro": "Tilawah teaches Tajweed and Tafseer through recorded lessons you take at your own pace. When the day belongs to the shop, a lesson that waits for the evening is the one that gets taken.",
+      "sections": [
+        {
+          "heading": "Can I stop halfway through a lesson?",
+          "body": "Yes. Tilawah keeps track of how far you are, so a lesson cut short by a delivery can be finished later."
+        },
+        {
+          "heading": "Is there a live teacher?",
+          "body": "Yes, for recitation: one-on-one sessions, booked in your own timezone. That matters when teacher and learner keep different hours."
+        },
+        {
+          "heading": "Is it connected to Empora?",
+          "body": "No. Tilawah has nothing to do with your store, and Empora sends it nothing."
+        }
+      ],
+      "facts": [
+        {
+          "id": "tilawah-1",
+          "text": "Recorded Tajweed and Tafseer lessons"
+        },
+        {
+          "id": "tilawah-2",
+          "text": "Self-paced progress tracking"
+        },
+        {
+          "id": "tilawah-3",
+          "text": "Live one-on-one recitation booked in your timezone"
+        }
+      ]
+    },
+    {
+      "id": "trizlink",
+      "name": "Trizlink",
+      "url": "https://trizlink.com",
+      "docs": "https://docs.trizlink.com",
+      "platforms": [
+        "Web",
+        "Android"
+      ],
+      "card": "One Trizlink bio page can point to each collection in your shop, and count the clicks on every link.",
+      "title": "Trizlink: a bio page that points to each collection",
+      "description": "Trizlink makes short links with custom slugs, link-in-bio pages and click analytics. A shop can point one bio page at each collection.",
+      "intro": "Trizlink makes short links, link-in-bio pages and click analytics. A shop can keep one bio page with a link to each collection, and see which links people tap.",
+      "sections": [
+        {
+          "heading": "What goes on the bio page?",
+          "body": "The links you choose: a collection each, the current sale, the delivery page. One address in your profile then leads to all of them."
+        },
+        {
+          "heading": "Can a link carry the collection’s name?",
+          "body": "Yes. Each short link can take a custom slug, so a link can read like the collection it opens."
+        },
+        {
+          "heading": "Do the clicks tell me what sold?",
+          "body": "No. Clicks show interest; orders show sales, and only your store has those. Trizlink is not connected to Empora, so the two numbers stay apart."
+        }
+      ],
+      "facts": [
+        {
+          "id": "trizlink-1",
+          "text": "Short links, link-in-bio pages and click analytics"
+        },
+        {
+          "id": "trizlink-2",
+          "text": "Short links with custom slugs"
+        }
+      ]
+    },
+    {
+      "id": "video-controls-plus",
+      "name": "Video Controls Plus",
+      "url": "https://vcpeai.aoneahsan.com",
+      "docs": "https://vcpeai-docs.aoneahsan.com",
+      "platforms": [
+        "Chrome",
+        "Edge",
+        "Firefox"
+      ],
+      "card": "A supplier’s product demo recorded too quietly? Video Controls Plus makes it louder and loops the part you need.",
+      "title": "Video Controls Plus: a supplier’s demo you can hear",
+      "description": "Video Controls Plus adds speed control, an A–B loop, extra volume for quiet videos and picture filters to web video in Chrome, Edge and Firefox.",
+      "intro": "Video Controls Plus is a browser extension that adds speed control, an A–B loop, extra volume and picture filters to web video. A supplier’s demo filmed on a phone, too quiet and too fast, is where all three come in.",
+      "sections": [
+        {
+          "heading": "How do I hear a demo recorded too quietly?",
+          "body": "Turn on the extra volume, which gives more room when a video is too quiet. It cannot raise protected streaming video, and it needs a connected account."
+        },
+        {
+          "heading": "Can I watch one step again and again?",
+          "body": "Yes. Mark the start and the end of the step, and the A–B loop replays the stretch between them. Like the extra volume, the loop needs a connected account."
+        },
+        {
+          "heading": "What works without an account?",
+          "body": "Speed. The slider reaches 4x and a typed speed goes to 16x, in Chrome, Edge and Firefox. Nothing here reaches your store or Empora."
+        }
+      ],
+      "facts": [
+        {
+          "id": "video-controls-plus-2",
+          "text": "Speed up to 16x and an A–B loop"
+        },
+        {
+          "id": "video-controls-plus-3",
+          "text": "Louder audio for quiet video, and picture filters"
+        }
+      ]
+    },
+    {
+      "id": "waylock",
+      "name": "Waylock",
+      "url": "https://waylock.aoneahsan.com",
+      "docs": "https://waylock-docs.aoneahsan.com",
+      "platforms": [
+        "Android, in testing"
+      ],
+      "card": "Running your own local deliveries? Waylock, still in testing, keeps the depot drop pinned and fits the remaining stops around it.",
+      "title": "Waylock: local deliveries that keep the depot drop on time",
+      "tabTitle": "Waylock: local deliveries that make the depot drop",
+      "description": "Waylock plans Android delivery runs over Google Maps, keeping the stops you pin and ordering the rest. It is still in internal testing.",
+      "intro": "Waylock is a route planner for Android drivers and couriers, built to work over Google Maps. A shop that delivers locally can hold one stop in place, such as the depot drop before its cut-off, and let the rest fall in around it.",
+      "sections": [
+        {
+          "heading": "Can I keep one stop at a fixed point in the run?",
+          "body": "Yes. You choose the stops to hold, and Waylock orders the others around them, so the courier drop stays where the cut-off needs it."
+        },
+        {
+          "heading": "And if I miss a turn?",
+          "body": "Your planned route stays in view, with a choice between rejoining it and taking a fresh one."
+        },
+        {
+          "heading": "Can I install it today?",
+          "body": "Not yet. Waylock is in internal testing, and public installation is not open. Its site says what is planned and what is ready."
+        }
+      ],
+      "facts": [
+        {
+          "id": "waylock-1",
+          "text": "An Android planning layer over Google Maps"
+        },
+        {
+          "id": "waylock-2",
+          "text": "Chosen stops held in place, the rest ordered around them"
+        },
+        {
+          "id": "waylock-3",
+          "text": "After a wrong turn, the chosen route stays visible"
+        }
+      ]
+    },
+    {
+      "id": "windowsweep",
+      "name": "windowsweep",
+      "url": "https://windowsweep.aoneahsan.com",
+      "platforms": [
+        "Windows desktop",
+        "npm command line"
+      ],
+      "card": "The packing-bench PC fills with old label PDFs. windowsweep names every path, and old downloads go only row by row.",
+      "title": "windowsweep: the packing-bench PC full of old labels",
+      "tabTitle": "windowsweep: a packing-bench PC full of old labels",
+      "description": "windowsweep cleans Windows with a real dry run first, names every path, picks personal files row by row and makes no network calls.",
+      "intro": "windowsweep is a Windows cleanup tool that names every path before it touches one. On the PC by the packing bench, where months of shipping labels pile up in Downloads, that list is what you want to read first.",
+      "sections": [
+        {
+          "heading": "Will it delete my old labels without asking?",
+          "body": "No. Personal files are chosen row by row, so an old label goes only when you tick it. The dry run shows the rest of the plan before a real run changes anything."
+        },
+        {
+          "heading": "Do I need to install it?",
+          "body": "No. It runs with npx windowsweep, or as a Windows desktop app if you would rather not use a terminal."
+        },
+        {
+          "heading": "Does it send anything anywhere?",
+          "body": "No. windowsweep makes no network calls, so the list of what is on that PC stays on that PC."
+        }
+      ],
+      "facts": [
+        {
+          "id": "windowsweep-1",
+          "text": "Dry run first; personal files chosen row by row; runs via npx"
+        },
+        {
+          "id": "windowsweep-2",
+          "text": "Names every path before it touches one"
+        },
+        {
+          "id": "windowsweep-3",
+          "text": "A real dry run and no network calls"
+        },
+        {
+          "id": "windowsweep-4",
+          "text": "npx windowsweep or a Windows desktop app"
+        }
+      ]
+    },
+    {
+      "id": "ztools",
+      "name": "ZTools",
+      "url": "https://ztools.zaions.com",
+      "docs": "https://ztools-docs.zaions.com",
+      "platforms": [
+        "Web",
+        "Android",
+        "Chrome"
+      ],
+      "card": "Empora’s own tools page now sends you to ZTools, where each converter and formatter is kept in one place.",
+      "title": "ZTools: why Empora’s tools page sends you there",
+      "description": "ZTools is a toolbox of developer and creator utilities: formatters, converters, encoders and generators. Empora’s tools page links to it.",
+      "intro": "ZTools is a toolbox of developer and creator utilities, from formatters and converters to encoders and generators. Empora once kept a few tools of its own; they now live on ZTools, and Empora’s tools page links straight to them.",
+      "sections": [
+        {
+          "heading": "Why did Empora move its tools?",
+          "body": "One team keeping the same tools in two places means two places to fix them. On ZTools each tool is maintained once, and Empora links to it."
+        },
+        {
+          "heading": "What is there for a shop?",
+          "body": "The everyday kind: formatters for a messy export, converters, encoders and generators. Each card on Empora’s tools page opens the matching ZTools page."
+        },
+        {
+          "heading": "Does everything run in my browser?",
+          "body": "Many of the tools do, and some use a server or a provider. ZTools says so on its own site, so check a tool before pasting anything private into it."
+        }
+      ],
+      "facts": [
+        {
+          "id": "ztools-1",
+          "text": "A toolbox of developer and creator utilities"
+        },
+        {
+          "id": "ztools-2",
+          "text": "Formatters, converters, encoders and generators"
+        }
+      ]
+    }
+  ]
+}

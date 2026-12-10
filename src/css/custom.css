@@ -27,6 +27,11 @@
 
   --em-surface-accent: rgba(168, 85, 247, 0.06);
   --em-surface-brand: rgba(79, 70, 229, 0.06);
+
+  /* Empora's indigo on a dark surface and on a light one, whatever the theme: "More from Zaions" turns the
+     theme over, so its band needs the other theme's accent. */
+  --em-accent-on-dark: #a5b4fc;
+  --em-accent-on-light: #4f46e5;
 }
 
 /* Dark mode — keep brand recognisable, raise contrast */
@@ -71,4 +76,17 @@
 }
 .card:hover {
   transform: translateY(-2px);
+}
+
+/* Words a screen reader hears and a sighted reader does not need: Infima has no such rule. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
 }
