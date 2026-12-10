@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkempora_for_woocommerce_docs)?globalThis.webpackChunkempora_for_woocommerce_docs:globalThis.webpackChunkempora_for_woocommerce_docs=[]).push([[6159],{73522(o){o.exports=JSON.parse('{"name":"ecosystem-pages","id":"default"}')}}]);
