@@ -9,7 +9,7 @@ keywords:
   - rental calendar
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Product Rentals sells a product for a period rather than outright. A customer picks a start and end date, the module prices the hire from the product's rental periods, takes a deposit, and tracks the item until it comes back.
 
@@ -19,7 +19,7 @@ Availability is a calendar of reserved dates per product, which is also how an a
 
 It is for hire businesses: equipment, costumes, vehicles, party goods.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                      |
 | --------------- | ------------------------------------------------------------ |
@@ -34,7 +34,7 @@ Enabling the module creates the three tables below, seeds the defaults and sched
 
 `registerHooks()` performs no licence check of its own; the module registry applies the entitlement gate centrally before calling it.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_rt_settings`.
 
@@ -58,7 +58,7 @@ Stored in the bundled option row `aiowc_rt_settings`.
 
 `buffer_days_between` is the setting that separates this from a naive calendar: without it, one customer's return date and the next customer's pickup date can be the same day.
 
-## Rental periods
+## Rental periods {#rental-periods}
 
 A product carries its own period rows, so pricing is per product rather than global:
 
@@ -73,7 +73,7 @@ A product carries its own period rows, so pricing is per product rather than glo
 
 Per-product values override the module defaults, so a valuable item can take a larger deposit than the rest of the catalogue.
 
-## The rental
+## The rental {#the-rental}
 
 | Field                                   | Meaning                                                             |
 | --------------------------------------- | --------------------------------------------------------------------- |
@@ -88,7 +88,7 @@ Per-product values override the module defaults, so a valuable item can take a l
 | `pickup_location`, `return_location`    | Where the item is collected and returned — which may differ.         |
 | `notes`                                 | Anything recorded against the hire.                                  |
 
-## Charging late and damage fees
+## Charging late and damage fees {#charging-late-and-damage-fees}
 
 When a return is recorded through `/rentals/{id}/return`, each non-zero fee becomes its **own new WooCommerce order**, linked to the rental and to the order the rental came from:
 
@@ -102,7 +102,7 @@ Fees are **not taxed by default**. A store that must tax them returns a tax stat
 
 The module charges through WooCommerce orders only. It registers no payment gateway of its own, and the [Square](/modules/reference/square) module does not either.
 
-## Rentals copied from Bookings
+## Rentals copied from Bookings {#rentals-copied-from-bookings}
 
 Product Rentals owns rentals. Rental reservations that the [Bookings & Rentals](/modules/reference/bookings) module recorded in `aiowc_rental_reservations` are copied in, one bounded batch per admin page load, until the run is complete:
 
@@ -110,15 +110,15 @@ Product Rentals owns rentals. Rental reservations that the [Bookings & Rentals](
 - `aiowc_rental_inventory` rows are not copied — this module reads capacity from the product's own stock — but their count is recorded in the run summary (option `aiowc_rentals_legacy_migration`) so the store can check stock;
 - the legacy tables are read, never altered, dropped or truncated, and `legacy_reservation_id` makes a second run copy nothing.
 
-## The availability calendar
+## The availability calendar {#the-availability-calendar}
 
 Each reserved day is a row naming the product, the quantity reserved and a **block type**, which defaults to `rental`. An administrator blocking dates writes rows with a different block type, so maintenance and hire share one calendar and remain distinguishable.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Rentals** tab lists rentals with an overview, records a return, cancels a rental, manages each product's rental periods, blocks and unblocks dates, and edits the fifteen settings.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope.
 
@@ -141,7 +141,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 There is no create route: a rental is created by the customer buying it, not by an administrator posting one.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                          | What the module does                                              |
 | --------------------------------------------- | ------------------------------------------------------------------- |
@@ -155,7 +155,7 @@ There is no create route: a rental is created by the customer buying it, not by 
 
 The module registers **no shortcode** and adds no product type: any product becomes rentable by being given rental periods.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                             | Holds                                                                                         |
 | --------------------------------- | ------------------------------------------------------------------------------------------------- |
@@ -163,7 +163,7 @@ The module registers **no shortcode** and adds no product type: any product beco
 | `{prefix}aiowc_rental_periods`    | Per-product pricing: period type, price, duration bounds, deposit and late fee as percentage or fixed. |
 | `{prefix}aiowc_rental_calendar`   | One row per reserved day: the product, the rental, the date, the quantity reserved and the block type. |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                                | Interval | Work                                                          |
 | ----------------------------------- | -------- | --------------------------------------------------------------- |
@@ -172,7 +172,7 @@ The module registers **no shortcode** and adds no product type: any product beco
 
 Both run on WP-Cron. The overdue job is offset three hours from the module being enabled, and the reminder job one hour, so they do not collide.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                             | Fired when                                    |
 | -------------------------------- | ----------------------------------------------- |
@@ -181,15 +181,15 @@ Both run on WP-Cron. The overdue job is offset three hours from the module being
 | `aiowc_rental_fee_tax_status`    | Filter — the tax status of a fee line. Default `none`. |
 | `aiowc_track_event`              | The module is enabled or disabled.             |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `rentals` is an on/off grant with no cap on rentals, periods or calendar rows. The duration bounds and fees are store settings.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally. A disabled module reports that it is disabled.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - The late fee is worked out when the return is recorded — from the product's rental period, or from `late_fee_daily_percent` if the period has none. A fee order waits for the customer to pay it; the module does not take payment by itself.
 - Likewise `deposit_status` records what should happen to a deposit — held, returned or kept — but the module does not move money to make it so.

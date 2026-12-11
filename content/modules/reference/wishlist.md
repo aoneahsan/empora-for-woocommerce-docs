@@ -9,7 +9,7 @@ keywords:
   - share wishlist
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 The Wishlist module lets shoppers save products for later, keep more than one list, share a list by link and be emailed when something they saved drops in price. Guests get a wishlist too, held against their WooCommerce session and merged into their account when they sign in.
 
@@ -17,7 +17,7 @@ It is for stores where people browse long before they buy, and where a saved-ite
 
 This is a free-tier module: it is granted by the default entitlements, so it works without a licence.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                 |
 | --------------- | ----------------------------------------------------- |
@@ -30,7 +30,7 @@ This is a free-tier module: it is granted by the default entitlements, so it wor
 
 Enabling the module creates the two tables below, seeds the defaults and schedules both jobs through Action Scheduler in the `aiowc-wishlist` group. Disabling it cancels them. Front-end handlers are not constructed inside `wp-admin`.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_wl_settings`; legacy per-key options `aiowc_wl_<key>` are migrated on first read. The REST layer exposes each key under a camelCase name, mapped back on write.
 
@@ -47,23 +47,23 @@ Stored in the bundled option row `aiowc_wl_settings`; legacy per-key options `ai
 
 > The settings prefix `aiowc_wl_` is shared with the [Waitlist](/modules/reference/waitlist) module, so both write to the same `aiowc_wl_settings` row. See [Known gaps](#known-gaps).
 
-## Identity: signed-in and guest
+## Identity: signed-in and guest {#identity-signed-in-and-guest}
 
 A wishlist row carries either a `user_id` or a `session_id`, never both. For a guest the session id is WooCommerce's customer id, so the list survives page loads without an account. On `wp_login` the module merges any guest lists from that session into the signed-in user's.
 
 `wishlist_session_permission` is the guard on almost every route: it rate-limits to 120 requests a minute, requires a REST nonce, and refuses a guest outright with `aiowc_wishlist_login_required` when `enableForGuests` is off.
 
-## Privacy and sharing
+## Privacy and sharing {#privacy-and-sharing}
 
 Each list has one of three privacy values. `GET /wishlists/{id}/share` returns a share URL built from the list's slug, and `GET /wishlists/shared/{slug}` is the only public read — it takes no credentials and is rate-limited.
 
-## Price drops
+## Price drops {#price-drops}
 
 `PriceDropService::checkAndNotify()` compares each saved item's `price_at_add` against the current price, collects everything that has fallen by at least `priceDropThreshold` per cent, groups it by shopper and sends one email per shopper. After a successful send it rewrites `price_at_add` so the same drop is not reported again.
 
 The whole job returns immediately when `priceDropEmail` is off.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Wishlist & Favorites** tab is one screen:
 
@@ -73,7 +73,7 @@ The **Wishlist & Favorites** tab is one screen:
 
 It calls `GET /wishlists/overview`, `GET /wishlists/settings` and `PUT /wishlists/settings`.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope. Unless noted, the permission is the session guard described above.
 
@@ -94,7 +94,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET                | `/wishlists/settings`          | Read the settings above, in camelCase.                             | `manage_woocommerce`    | –                  |
 | PUT / PATCH / POST | `/wishlists/settings`          | Update the settings above.                                         | `manage_woocommerce`    | –                  |
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                                                                                                          | What the module does                                                |
 | ----------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- |
@@ -109,29 +109,29 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | `the_title`                                                                                                                   | Sets the page title on that endpoint.                               |
 | `wp_enqueue_scripts`                                                                                                          | Enqueues the front-end assets.                                      |
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                          | Holds                                                                                                                                         |
 | ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
 | `{prefix}aiowc_wishlists`      | One row per list: user id **or** session id, title, slug, default flag, privacy.                                                              |
 | `{prefix}aiowc_wishlist_items` | Saved items: product, variation, quantity, date added, note, priority and the price when it was saved. Unique on list, product and variation. |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                              | Interval | Group            | Work                                                         |
 | --------------------------------- | -------- | ---------------- | ------------------------------------------------------------ |
 | `aiowc_wishlist_price_drop_check` | 12 hours | `aiowc-wishlist` | Finds items past the drop threshold and emails their owners. |
 | `aiowc_wishlist_cleanup`          | daily    | `aiowc-wishlist` | Removes lists abandoned for longer than `cleanupDays`.       |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `wishlist` is granted on the free tier, so the entitlement imposes nothing. The store's own limits are `maxWishlistsPerUser`, the `cleanupDays` window and the 120-requests-a-minute rate limit on the session-guarded routes.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive. Otherwise it reports that it is functioning normally.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - **The settings prefix collides with Waitlist.** Both modules declare `SETTINGS_PREFIX = 'aiowc_wl_'` and both persist to `aiowc_wl_settings`. Wishlist reads through `ModuleSettings`, which merges its own defaults over whatever the row holds, so it keeps working — but the two modules' keys share one row, and Waitlist, which seeds only when the row is empty, never writes its own.
 - **A default wishlist's privacy is read from a legacy option.** `WishlistRepository::createDefault()` calls `get_option('aiowc_wl_default_privacy', 'private')` rather than the bundled setting. Once the bundled row exists the migration deletes that legacy key, so a newly created default list is always `private` regardless of `defaultPrivacy` (`includes/Modules/Wishlist/Repository/WishlistRepository.php:143`).

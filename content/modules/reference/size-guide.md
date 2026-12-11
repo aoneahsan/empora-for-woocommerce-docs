@@ -9,13 +9,13 @@ keywords:
   - reduce returns
 format: md
 ---
-## Goal
+## Goal {#goal}
 
 Show a size chart on the product page and suggest a size from measurements the shopper enters, to cut
 returns caused by sizing. Guides are assigned by product category, held in metric or imperial units, and
 converted on read.
 
-## Tier and entitlement
+## Tier and entitlement {#tier-and-entitlement}
 
 | Field           | Value        |
 | --------------- | ------------ |
@@ -28,7 +28,7 @@ converted on read.
 Hooks register only when `aiowc_module_enabled_size-guide` is true and the licence permits the
 `size-guide` entitlement.
 
-## What the code does
+## What the code does {#what-the-code-does}
 
 - Size guides, each with a name, slug, category, unit system and active flag.
 - Size charts belonging to a guide: the rows of measurements a shopper reads.
@@ -40,7 +40,7 @@ Hooks register only when `aiowc_module_enabled_size-guide` is true and the licen
   reports on.
 - The guide renders in the product summary, and anywhere through a shortcode.
 
-## The admin screen is a static mock-up
+## The admin screen is a static mock-up {#the-admin-screen-is-a-static-mock-up}
 
 The **Size Guide** tab renders a fixed heading, a **Create Size Guide**
 button and a one-row table containing the literal values "Apparel (Standard)" and
@@ -53,7 +53,7 @@ buttons do nothing. The module manifest records this as `admin page named inert 
 The REST endpoints below are registered and functional — the storefront and any other client can use
 them — but **guides cannot be created or edited from the plugin's admin screen in this release**.
 
-## Settings
+## Settings {#settings}
 
 Stored together in one array option, `aiowc_sg_settings`, written on activation only when the option is
 empty. All four are consulted.
@@ -65,7 +65,7 @@ empty. All four are consulted.
 | `enable_recommendations` | `true`   | Whether the measurement-based recommendation is offered                                                                          |
 | `unit_system`            | `metric` | Default unit system for display                                                                                                  |
 
-## Database schema
+## Database schema {#database-schema}
 
 Created by `Schema/SizeGuideSchema.php` at schema version `1.0.0`.
 
@@ -75,7 +75,7 @@ Created by `Schema/SizeGuideSchema.php` at schema version `1.0.0`.
 | `{prefix}aiowc_size_charts`          | Chart rows belonging to a guide                           |
 | `{prefix}aiowc_size_recommendations` | Recommendations made, keyed by user or session            |
 
-## REST endpoints
+## REST endpoints {#rest-endpoints}
 
 Namespace `aiowc/v1`. All responses use the shared envelope.
 
@@ -89,13 +89,13 @@ Namespace `aiowc/v1`. All responses use the shared envelope.
 | POST               | `/size-guides/{id}/recommend` | Recommend a size from submitted measurements                                   | `id`, `product_id` | Public write check       |
 | GET                | `/size-guides/analytics`      | Recommendation figures                                                         | —                  | Manage                   |
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                 | Priority | Effect                                            |
 | ------------------------------------ | -------- | ------------------------------------------------- |
 | `woocommerce_single_product_summary` | 25       | Renders the size guide for the product's category |
 
-### Shortcode
+### Shortcode {#shortcode}
 
 | Shortcode            | Purpose              |
 | -------------------- | -------------------- |
@@ -103,7 +103,7 @@ Namespace `aiowc/v1`. All responses use the shared envelope.
 
 No block is registered, and the module hooks no order, cart or email action.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                       | Schedule                               | Purpose                                       |
 | -------------------------- | -------------------------------------- | --------------------------------------------- |
@@ -112,11 +112,11 @@ No block is registered, and the module hooks no order, cart or email action.
 The job's own comment notes that it wanted a monthly cadence; WordPress has no built-in `monthly`
 schedule, so it runs daily and prunes by age instead. The 90-day window is a constant, not a setting.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 The `size-guide` entitlement gates the module as a whole. No cap on guides, charts or recommendations is
 implemented beyond the 90-day cleanup.
 
-## Related documentation
+## Related documentation {#related-documentation}
 
 - [Module Architecture](/reference/architecture)

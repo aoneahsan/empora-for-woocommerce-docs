@@ -9,7 +9,7 @@ keywords:
   - tiered shipping
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Advanced Shipping Rules adds a shipping method to WooCommerce whose rate is decided by rules rather than by a fixed table. A rule carries a set of conditions — cart total, weight, destination, customer role, the date — and a rate configuration saying what to charge when those conditions hold.
 
@@ -17,7 +17,7 @@ Several rules can match one cart. What happens then is a resolution strategy: ta
 
 It is for stores whose postage cannot be expressed as a flat rate or a weight table.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                          |
 | --------------- | ---------------------------------------------------------------- |
@@ -33,7 +33,7 @@ Enabling the module creates the three tables below and schedules the cleanup job
 
 `registerHooks()` performs no licence check of its own. It does not need one: the module registry calls it only for modules that are both enabled and granted by the licence, so the entitlement gate is applied once, centrally, before any module registers anything.
 
-## Settings
+## Settings {#settings}
 
 The module-wide settings are one bundle in the option `aiowc_ash_settings`, seeded on first load:
 
@@ -51,7 +51,7 @@ Everything else lives in two other places:
 
 That means a store adds the method to a zone in WooCommerce's own screens, and writes the rules in Empora's.
 
-## Rules
+## Rules {#rules}
 
 A rule has a status, a priority, a rate type and a set of conditions.
 
@@ -71,7 +71,7 @@ A rule has a status, a priority, a rate type and a set of conditions.
 | `tiered`     | An amount read from the rule's own tiers.             |
 | `free`       | Nothing.                                              |
 
-## Conditions
+## Conditions {#conditions}
 
 Conditions are grouped, and each group carries a match type so a rule can require all of its conditions or any of them.
 
@@ -79,7 +79,7 @@ Thirteen condition types are evaluated: `cart_total`, `cart_quantity`, `cart_wei
 
 The operators are `=`, `!=`, `>`, `>=`, `<`, `<=`, `between`, `contains`, `not_contains`, `in`, `not_in` and `starts_with`. A guest is matched by `user_role` as a role in its own right, rather than being skipped.
 
-## Resolving several matching rules
+## Resolving several matching rules {#resolving-several-matching-rules}
 
 `ConflictResolver` applies the strategy stored in `conflict_strategy`, defaulting to highest priority:
 
@@ -93,7 +93,7 @@ The operators are `=`, `!=`, `>`, `>=`, `<`, `<=`, `between`, `contains`, `not_c
 
 An exclusive rule short-circuits all of this: when any matching rule is marked exclusive, the highest-priority exclusive rule applies alone. Whether two rules may stack is also passed through the `aiowc_advanced_shipping_can_stack_rules` filter.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Advanced Shipping** tab carries three tabs and a test tool.
 
@@ -102,7 +102,7 @@ The **Advanced Shipping** tab carries three tabs and a test tool.
 - **Settings** edits the two settings above — the conflict strategy and the usage-history retention.
 - **Shipping Calculator Test** posts a sample cart — total, quantity, weight, country, state, postcode and zone — to `/shipping-rules/test` and shows what the rules would charge for it, without placing an order.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1`, answer with the `{ success, data, message }` envelope, and require `manage_woocommerce`.
 
@@ -123,7 +123,7 @@ All routes are on `aiowc/v1`, answer with the `{ success, data, message }` envel
 
 The three separate write verbs on `/shipping-rules/{id}` all reach the same update callback, so a client may use whichever it prefers.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                             | What the module does                                                |
 | ------------------------------------------------ | --------------------------------------------------------------------- |
@@ -135,7 +135,7 @@ The three separate write verbs on `/shipping-rules/{id}` all reach the same upda
 | `woocommerce_admin_order_item_headers`           | Adds the rule column to the order screen's shipping items.           |
 | `woocommerce_update_options_shipping_*`          | Saves the method's instance settings.                                |
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                                    | Holds                                                                                                            |
 | ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
@@ -145,7 +145,7 @@ The three separate write verbs on `/shipping-rules/{id}` all reach the same upda
 
 The rules table is named `aiowc_advanced_shipping_rules` rather than `aiowc_shipping_rules`, because the plainer name belongs to the separate [Conditional Shipping Rules](/modules/reference/shipping-rules) module. Each module owns its own tables; neither reads the other's.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                                | Schedule        | Work                                                                          |
 | ----------------------------------- | --------------- | ------------------------------------------------------------------------------- |
@@ -155,7 +155,7 @@ This job runs on **Action Scheduler**, not WP-Cron, and is scheduled into the `a
 
 Usage rows are kept for `usage_retention_days` (**365** by default), then passed through the `aiowc_advanced_shipping_usage_retention_days` filter.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                                          | Purpose                                                                |
 | --------------------------------------------- | ------------------------------------------------------------------------ |
@@ -165,15 +165,15 @@ Usage rows are kept for `usage_retention_days` (**365** by default), then passed
 | `aiowc_track_event`                           | The module is enabled or disabled.                                      |
 | `aiowc_capture_error`                         | An error is caught during rule evaluation.                              |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `advanced_shipping` is an on/off grant with no cap on the number of rules, tiers or usage rows.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally. A disabled module reports that it is disabled.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - The rate cache is cleared on a schedule rather than on a rule edit, so a rate may be served from cache until the daily job runs.
 - The cleanup job depends on Action Scheduler, which WooCommerce ships; on a site where it is absent the job never runs and expired rules are never marked, with no warning raised by the health check.

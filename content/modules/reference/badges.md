@@ -9,13 +9,13 @@ keywords:
   - badge rules
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 The Badges module draws a small label over a product image — "Sale", "New", "Out of stock" and anything else the store defines. A badge can be attached to a product by hand, or attached automatically by rules that a background job re-evaluates against the catalogue.
 
 It is for stores that want to mark products in the shop loop and on the product page without editing a theme template.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                               |
 | --------------- | --------------------------------------------------- |
@@ -28,7 +28,7 @@ It is for stores that want to mark products in the shop loop and on the product 
 
 Enabling the module creates the three tables below, seeds the defaults and schedules the rule-evaluation job. Disabling it unschedules the job.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_bdg_settings`; legacy per-key options `aiowc_bdg_<key>` are migrated on first read.
 
@@ -42,15 +42,15 @@ Stored in the bundled option row `aiowc_bdg_settings`; legacy per-key options `a
 
 Both display settings are read once, when hooks are registered: turning `enableOnShop` or `enableOnSingle` off means the matching handler is never constructed on that request.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Badges** tab is a placeholder. It renders a heading, an "Add Badge" button and a one-row table showing an example "Hot Sale" badge. None of the controls are wired to a request, and the page calls no endpoint — the badge, rule and assignment routes below are reachable only by calling the API directly.
 
-## Badge records
+## Badge records {#badge-records}
 
 A badge row carries its title, a type (`text` by default), the text to draw, background and text colour, font size, border radius, position, an optional image URL, optional inline SVG and an optional CSS class. Colours default to a red background with white text.
 
-## Rules
+## Rules {#rules}
 
 A rule attaches a badge to whichever products match a condition. The rule engine understands eight condition types, and anything else evaluates to no match:
 
@@ -67,7 +67,7 @@ A rule attaches a badge to whichever products match a condition. The rule engine
 
 Each rule carries an operator and a priority alongside its condition type and value.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and require `manage_woocommerce` — plus a REST nonce on cookie-authenticated requests — except the product read, which is open and rate limited to 120 requests a minute.
 
@@ -89,7 +89,7 @@ All routes are on `aiowc/v1` and require `manage_woocommerce` — plus a REST no
 | DELETE             | `/badges/rules/{rule_id}`      | Delete a rule.                                                     | `rule_id`                    |
 | GET                | `/badges/product/{product_id}` | Badges currently applying to one product. Open read, rate limited. | `product_id`                 |
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                        | Priority | What the module does                                                               |
 | ------------------------------------------- | -------- | ---------------------------------------------------------------------------------- |
@@ -101,7 +101,7 @@ All routes are on `aiowc/v1` and require `manage_woocommerce` — plus a REST no
 
 Frontend handlers are skipped entirely inside `wp-admin`.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                             | Holds                                                                          |
 | --------------------------------- | ------------------------------------------------------------------------------ |
@@ -109,16 +109,16 @@ Frontend handlers are skipped entirely inside `wp-admin`.
 | `{prefix}aiowc_badge_rules`       | Rules: condition type, value, operator and priority per badge.                 |
 | `{prefix}aiowc_badge_assignments` | Direct badge-to-product attachments.                                           |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                        | Interval | Group          | Work                                                                   |
 | --------------------------- | -------- | -------------- | ---------------------------------------------------------------------- |
 | `aiowc_badge_rule_evaluate` | 6 hours  | `aiowc-badges` | Re-evaluates every rule against the catalogue and updates assignments. |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `badges` is an on/off grant. The licence carries no cap on the number of badges, rules or assignments; the only numeric limit is `maxBadgesPerProduct`, which is a store setting rather than a licence one.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally.

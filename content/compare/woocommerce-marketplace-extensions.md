@@ -12,7 +12,7 @@ The official route: each job is a separate paid extension from the WooCommerce m
 
 **Last checked 2026-12-08.** <a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/woocommerce-marketplace-extensions).
 
-## What it costs there
+## What it costs there {#what-it-costs-there}
 
 - **WooCommerce Subscriptions, 1-year plan: $279 a year.** 2-year plan: $446.40. <a href="https://woocommerce.com/products/woocommerce-subscriptions/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
 - **WooCommerce Bookings, 1-year plan: $249 a year.** 2-year plan: $398.40. <a href="https://woocommerce.com/products/woocommerce-bookings/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
@@ -22,7 +22,7 @@ The official route: each job is a separate paid extension from the WooCommerce m
 
 Empora's own plans are on the [pricing page](/pricing).
 
-## Where each job goes in Empora
+## Where each job goes in Empora {#where-each-job-goes-in-empora}
 
 | What their pages state | The Empora module |
 |---|---|
@@ -32,7 +32,7 @@ Empora's own plans are on the [pricing page](/pricing).
 | Bookings | [Bookings](/modules/reference/bookings) |
 | Rewards points | [Rewards points](/modules/reference/rewards-points) |
 
-## Moving across
+## Moving across {#moving-across}
 
 Empora has no importer for WooCommerce.com extensions (bought one by one) settings. You enter them again, module by module, so the move is safest on a staging copy of your store.
 
@@ -43,7 +43,7 @@ Empora has no importer for WooCommerce.com extensions (bought one by one) settin
 5. Place a test order and check the totals, the emails and the order record.
 6. Deactivate WooCommerce.com extensions (bought one by one) on the staging copy and place another test order. When that is right, repeat the same steps on the live store.
 
-## When WooCommerce.com extensions (bought one by one) is the better choice
+## When WooCommerce.com extensions (bought one by one) is the better choice {#when-woocommercecom-extensions-bought-one-by-one-is-the-better-choice}
 
 - A store that wants the extension WooCommerce itself maintains, with its own support channel.
 - A store that needs only one or two of these jobs: one extension costs less than any paid Empora plan that includes it.

@@ -9,14 +9,14 @@ keywords:
   - negotiated pricing
 format: md
 ---
-## Goal
+## Goal {#goal}
 
 Replace "add to cart" with "request a quote" for products whose price is negotiated. A visitor collects
 products in a quote basket, submits a request, exchanges messages with the shop, and receives offered
 prices. An accepted quote is converted into a real WooCommerce order. It is for trade, wholesale and
 made-to-order stores.
 
-## Tier and entitlement
+## Tier and entitlement {#tier-and-entitlement}
 
 | Field           | Value       |
 | --------------- | ----------- |
@@ -29,7 +29,7 @@ made-to-order stores.
 Hooks register only when `aiowc_module_enabled_quotes` is true and the licence permits the `quotes`
 entitlement.
 
-## What the code does
+## What the code does {#what-the-code-does}
 
 - A quote basket held per visitor, driven by three admin-ajax actions that are registered for both
   signed-in and signed-out visitors.
@@ -43,12 +43,12 @@ entitlement.
 - Six transactional emails sent through `wp_mail`, driven by the module's own actions rather than the
   WooCommerce email system.
 
-### Quote statuses
+### Quote statuses {#quote-statuses}
 
 `updateStatus()` accepts exactly six: `pending`, `replied`, `accepted`, `declined`, `expired` and
 `converted`. Any other value is rejected.
 
-## Settings
+## Settings {#settings}
 
 Read through `ModuleSettings` with the `aiowc_qt_` prefix; defaults are `QuotesModule::DEFAULTS`.
 
@@ -64,13 +64,13 @@ Read through `ModuleSettings` with the `aiowc_qt_` prefix; defaults are `QuotesM
 | `basket_page_id`       | `0`     | Page holding the quote basket shortcode                                      |
 | `reminder_days_before` | `3`     | Days before expiry that the reminder is sent                                 |
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 Admin tab `quotes`. It lists quotes with
 status and search filters, opens a quote to read and reply to its message thread, sets offered prices,
 changes status, converts an accepted quote to an order, and shows the overview figures.
 
-## Database schema
+## Database schema {#database-schema}
 
 Created by `Schema/DatabaseSchema.php` at schema version `1.0.0`.
 
@@ -80,11 +80,11 @@ Created by `Schema/DatabaseSchema.php` at schema version `1.0.0`.
 | `{prefix}aiowc_quote_items`    | Requested products, quantities and offered prices                |
 | `{prefix}aiowc_quote_messages` | The message thread between customer and shop                     |
 
-## REST endpoints
+## REST endpoints {#rest-endpoints}
 
 Namespace `aiowc/v1`. All responses use the shared envelope.
 
-### Customer
+### Customer {#customer}
 
 | Method | Path                    | Purpose                                                                           | Required args    | Permission         |
 | ------ | ----------------------- | --------------------------------------------------------------------------------- | ---------------- | ------------------ |
@@ -95,7 +95,7 @@ Namespace `aiowc/v1`. All responses use the shared envelope.
 | GET    | `/quotes/{id}/messages` | Read the thread                                                                   | `id`             | Customer           |
 | POST   | `/quotes/{id}/messages` | Post a customer message                                                           | `id`, `message`  | Customer           |
 
-### Shop
+### Shop {#shop}
 
 Permission: manage.
 
@@ -110,9 +110,9 @@ Permission: manage.
 | GET                | `/quotes/settings`     | Read settings                                               | —               |
 | PUT / PATCH / POST | `/quotes/settings`     | Update settings                                             | —               |
 
-## WooCommerce and WordPress integration
+## WooCommerce and WordPress integration {#woocommerce-and-wordpress-integration}
 
-### Storefront
+### Storefront {#storefront}
 
 | Hook                                   | Priority | Effect                                       |
 | -------------------------------------- | -------- | -------------------------------------------- |
@@ -120,7 +120,7 @@ Permission: manage.
 | `woocommerce_after_shop_loop_item`     | 15       | Renders the quote button in the shop loop    |
 | `wp_enqueue_scripts`                   | default  | Loads the module's assets                    |
 
-### My Account
+### My Account {#my-account}
 
 | Hook                                  | Priority | Effect                                  |
 | ------------------------------------- | -------- | --------------------------------------- |
@@ -129,7 +129,7 @@ Permission: manage.
 | `woocommerce_account_quotes_endpoint` | default  | Renders the quotes page                 |
 | `the_title`                           | 10       | Supplies the endpoint's page title      |
 
-### Basket
+### Basket {#basket}
 
 | Hook                                                          | Effect                     |
 | ------------------------------------------------------------- | -------------------------- |
@@ -137,7 +137,7 @@ Permission: manage.
 | `wp_ajax_aiowc_remove_from_quote_basket` / `wp_ajax_nopriv_…` | Removes an item            |
 | `wp_ajax_aiowc_update_quote_basket` / `wp_ajax_nopriv_…`      | Updates quantities         |
 
-### Shortcode
+### Shortcode {#shortcode}
 
 | Shortcode              | Purpose                  |
 | ---------------------- | ------------------------ |
@@ -145,7 +145,7 @@ Permission: manage.
 
 No block is registered.
 
-### Emails and the actions behind them
+### Emails and the actions behind them {#emails-and-the-actions-behind-them}
 
 The notification service listens to four of the module's own actions and sends through `wp_mail`.
 
@@ -156,7 +156,7 @@ The notification service listens to four of the module's own actions and sends t
 | `aiowc_quote_admin_reply`      | Reply notice to the customer                                    |
 | `aiowc_quote_customer_message` | Message notice to the shop                                      |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 All three run on the WordPress cron scheduler.
 
@@ -166,11 +166,11 @@ All three run on the WordPress cron scheduler.
 | `aiowc_quote_reminder`       | Twice daily | Sends the reminder `reminder_days_before` expiry |
 | `aiowc_raq_cleanup`          | Daily       | Removes stale quote data                         |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 The `quotes` entitlement gates the module as a whole. `min_quote_amount` is a shop-configured floor on a
 request, not a licence limit, and the module caps neither the number of quotes nor the items in one.
 
-## Related documentation
+## Related documentation {#related-documentation}
 
 - [Module Architecture](/reference/architecture)

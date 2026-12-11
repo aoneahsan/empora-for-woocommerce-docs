@@ -9,13 +9,13 @@ keywords:
   - product labels
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 The Barcode module gives each product and variation a stored barcode value, generates missing ones in the background, looks a product up from a scanned code, and builds a label payload for printing.
 
 It is for stores that pick and pack their own stock and want a code they can scan back to a product. The module stores and resolves barcode _values_; drawing the bars and printing the sheet is left to the client that consumes the print payload.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                |
 | --------------- | ---------------------------------------------------- |
@@ -28,7 +28,7 @@ It is for stores that pick and pack their own stock and want a code they can sca
 
 Enabling the module creates its table, seeds the defaults and schedules the generate-missing job; disabling it unschedules the job.
 
-## Supported symbologies
+## Supported symbologies {#supported-symbologies}
 
 | Value     | Symbology                                                                                     |
 | --------- | --------------------------------------------------------------------------------------------- |
@@ -41,7 +41,7 @@ Generated EAN-13 and UPC-A values are internal codes: they are well formed and c
 
 Generation is idempotent. If the product or variation already has a row, its existing value is returned unchanged. A newly built value that collides with an existing row is rebuilt, up to five attempts.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_bc_settings`; legacy per-key options `aiowc_bc_<key>` are migrated on first read.
 
@@ -54,7 +54,7 @@ Stored in the bundled option row `aiowc_bc_settings`; legacy per-key options `ai
 
 `enable_barcodes` is stored and returned, but no code path reads it: the product field, the REST routes and the job all run regardless of its value. Turning it off currently disables nothing.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Barcode** tab carries three cards:
 
@@ -62,7 +62,7 @@ The **Barcode** tab carries three cards:
 - **Generate for a product** — generates and stores a barcode for a product or variation.
 - **Look up a code** — resolves a code back to its product.
 
-## Product edit screen
+## Product edit screen {#product-edit-screen}
 
 On the WooCommerce product data panel, the module adds a barcode type select and a barcode value input to the **Inventory** tab, with a Generate button beside the field. The value is limited to 64 characters, and the save path verifies its own nonce.
 
@@ -71,7 +71,7 @@ On the WooCommerce product data panel, the module adds a barcode type select and
 | `woocommerce_product_options_inventory_product_data` | Renders the barcode type and value fields. |
 | `woocommerce_process_product_meta`                   | Saves the submitted barcode.               |
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and require `manage_woocommerce`, plus a REST nonce on cookie-authenticated requests. The module has no public route: a scan is an authenticated staff action, not a shopper one.
 
@@ -86,22 +86,22 @@ All routes are on `aiowc/v1` and require `manage_woocommerce`, plus a REST nonce
 
 `POST /barcodes/print` returns the chosen layout and, for each requested id, the barcode value, its type, the product name and the SKU. It returns no image and no PDF.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                    | Holds                                                                             |
 | ------------------------ | --------------------------------------------------------------------------------- |
 | `{prefix}aiowc_barcodes` | One row per product or variation: the barcode value, its type and the owning ids. |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                              | Schedule | Work                                                                                                                                                                                                                               |
 | --------------------------------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `aiowc_barcodes_generate_missing` | Daily    | Returns immediately when `auto_generate` is off. Otherwise generates codes for up to 200 products without one, and — when `include_variations` is on — up to 200 variations per variable product. Failures are logged, not raised. |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `barcode` is an on/off grant with no per-code quota. The only bound is the job's batch size of 200 per run.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its table is missing or WooCommerce is inactive, and otherwise reports that it is functioning normally.

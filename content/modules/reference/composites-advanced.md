@@ -9,13 +9,13 @@ keywords:
   - component pricing
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 The Composites module builds a product out of chosen parts. A composite defines components — each with a name, a required flag, a minimum and maximum quantity, a list of allowed products and an optional dependency on another component — and the shopper picks a product for each. The pick set is priced, carried into the cart and stored on the order line.
 
 It is for configurable goods: a bike built from a frame, wheels and a saddle, a hamper assembled from a fixed list, a machine with required and optional parts.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                            |
 | --------------- | ---------------------------------------------------------------- |
@@ -28,7 +28,7 @@ It is for configurable goods: a bike built from a frame, wheels and a saddle, a 
 
 `registerHooks()` re-checks the entitlement and returns immediately when it is absent, and `onEnable()` does the same before creating tables. Uninstalling drops the three tables and deletes the settings row.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_cp_settings`.
 
@@ -44,7 +44,7 @@ nowhere in the module and referenced by no code, so they were almost certainly r
 sweep that cleared 51 inert settings, and this page kept describing them. Documenting a setting a store
 cannot find is worse than documenting none.
 
-## Pricing modes
+## Pricing modes {#pricing-modes}
 
 A composite carries a `pricing_mode`, a `base_price` and a `discount_percent`.
 
@@ -56,19 +56,19 @@ A composite carries a `pricing_mode`, a `base_price` and a `discount_percent`.
 
 Anything other than `fixed` is treated as a sum; the discount is applied only for `sum_with_discount` and only when the percentage is above zero.
 
-## Admin screens
+## Admin screens {#admin-screens}
 
-### Plugin admin tab
+### Plugin admin tab {#plugin-admin-tab}
 
 The **Composites** tab lists composites with their pricing mode, base price, discount and status, and offers a delete action and a link to edit the underlying product. It has no create form — the empty state directs the user to create a product and add components.
 
-### Product edit screen
+### Product edit screen {#product-edit-screen}
 
 The module adds a **Composite** tab to the WooCommerce product data panel. It renders a "Composite product?" checkbox and, once the product is marked, a read-only table of its components (name, required, min/max, allowed products, depends-on).
 
 The checkbox is rendered but not saved: the module registers no `woocommerce_process_product_meta` handler, so ticking it and saving the product leaves `_aiowc_is_composite` unchanged. Since the storefront builder only renders when that meta is `yes`, the builder cannot currently be switched on from this screen.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1`.
 
@@ -87,7 +87,7 @@ Open reads are limited to 120 requests a minute per caller; public writes to 30 
 
 `configure` and `configurations/save` accept an optional `price` on each pick and use it in the total they return and store. The total those routes report is therefore a client-influenced preview, not an authoritative price.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                          | Priority | What the module does                                                                                             |
 | --------------------------------------------- | -------- | ---------------------------------------------------------------------------------------------------------------- |
@@ -102,13 +102,13 @@ Open reads are limited to 120 requests a minute per caller; public writes to 30 
 
 The cart path reads only `product_id` and `qty` from the posted picks and re-resolves every price from the product, so a forged add-to-cart form cannot set a price. It also registers no `woocommerce_add_to_cart_validation` callback, so a pick that breaks a component's rules is dropped silently rather than refused with a notice.
 
-### Shortcode
+### Shortcode {#shortcode}
 
 | Shortcode                    | Renders                                                                   |
 | ---------------------------- | ------------------------------------------------------------------------- |
 | `[aiowc_composite id="123"]` | The builder form for one composite. Renders nothing without a valid `id`. |
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                                | Holds                                                                                                                       |
 | ------------------------------------ | --------------------------------------------------------------------------------------------------------------------------- |
@@ -116,14 +116,14 @@ The cart path reads only `product_id` and `qty` from the posted picks and re-res
 | `{prefix}aiowc_composite_components` | Components: required flag, min and max quantity, sort order, allowed product ids, optional dependency on another component. |
 | `{prefix}aiowc_configurations`       | Saved pick sets with their user or session, share token, selections, name and total.                                        |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 The module registers none.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `composites-advanced` is an on/off grant, checked when the module is enabled, again in `registerHooks()` and again in `onEnable()`. There is no licence-side cap on composites, components or saved configurations. The only per-composite limits are the component `min_quantity` and `max_quantity` values.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally.

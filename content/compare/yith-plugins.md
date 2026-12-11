@@ -12,21 +12,21 @@ A large catalogue of single-job WooCommerce plugins, each licensed for a year; t
 
 **Last checked 2026-12-08.** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/yith-plugins).
 
-## What it costs there
+## What it costs there {#what-it-costs-there}
 
 - **YITH WooCommerce Subscription: 199.99 a year.** 1 year of updates and support. The page prints $; its structured data says EUR. <a href="https://yithemes.com/themes/plugins/yith-woocommerce-subscription/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
 - **YITH WooCommerce Wishlist (premium): $99.99 a year.** 1 year of updates and support. A free version exists. <a href="https://yithemes.com/themes/plugins/yith-woocommerce-wishlist/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
 
 Empora's own plans are on the [pricing page](/pricing).
 
-## Where each job goes in Empora
+## Where each job goes in Empora {#where-each-job-goes-in-empora}
 
 | What their pages state | The Empora module |
 |---|---|
 | Wishlist | [Wishlist](/modules/reference/wishlist) |
 | Subscriptions | [Subscriptions](/modules/reference/subscriptions) |
 
-## Moving across
+## Moving across {#moving-across}
 
 Empora has no importer for YITH plugins (bought one by one) settings. You enter them again, module by module, so the move is safest on a staging copy of your store.
 
@@ -37,7 +37,7 @@ Empora has no importer for YITH plugins (bought one by one) settings. You enter 
 5. Place a test order and check the totals, the emails and the order record.
 6. Deactivate YITH plugins (bought one by one) on the staging copy and place another test order. When that is right, repeat the same steps on the live store.
 
-## When YITH plugins (bought one by one) is the better choice
+## When YITH plugins (bought one by one) is the better choice {#when-yith-plugins-bought-one-by-one-is-the-better-choice}
 
 - A store that wants one deep plugin per job from a vendor with a long catalogue and a free version of the wishlist.
 - A store that already runs several YITH plugins and wants them to keep matching each other.

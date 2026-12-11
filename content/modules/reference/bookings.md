@@ -9,7 +9,7 @@ keywords:
   - availability rules
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Bookings & Rentals adds a **bookable product type**: something sold as a slot in time rather than as a unit of stock. An appointment, a table, a room, a piece of equipment for a weekend.
 
@@ -21,7 +21,7 @@ Bookings carry a **timezone** and store prices broken into base, resource and pe
 
 It is for appointments, reservations and hire.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                        |
 | --------------- | -------------------------------------------------------------- |
@@ -37,7 +37,7 @@ Enabling the module creates the tables below and schedules four jobs.
 
 `registerHooks()` performs no licence check of its own; the module registry applies the entitlement gate centrally. It registers the product type, the frontend, the jobs, the WooCommerce email classes, the calendar provider and the email-automation triggers.
 
-## Settings
+## Settings {#settings}
 
 Four module-wide settings live in one bundle in the option `aiowc_bkg_settings`. On first load the bundle is seeded from the defaults, importing any values a store had written by hand into the old `aiowc_booking_settings` option.
 
@@ -50,7 +50,7 @@ Four module-wide settings live in one bundle in the option `aiowc_bkg_settings`.
 
 They are edited on the **Settings** tab of the admin screen, or through `/bookings/settings`. Everything else is configured per product, per resource and per availability rule. The Google Calendar keys are not part of the bundle — see *Calendar sync*.
 
-## The booking
+## The booking {#the-booking}
 
 | Field                                     | Meaning                                                                |
 | ----------------------------------------- | ------------------------------------------------------------------------ |
@@ -69,7 +69,7 @@ They are edited on the **Settings** tab of the admin screen, or through `/bookin
 
 Storing a timezone per booking, rather than converting to one store zone, is what makes a booking survive a daylight-saving change with its meaning intact.
 
-## Resources
+## Resources {#resources}
 
 | Field                                      | Meaning                                                    |
 | ------------------------------------------ | ------------------------------------------------------------ |
@@ -81,15 +81,15 @@ Storing a timezone per booking, rather than converting to one store zone, is wha
 
 A booking is linked to its resources through a join table, so one booking can consume more than one.
 
-## Availability rules
+## Availability rules {#availability-rules}
 
 A rule has a **scope** — `global`, `product` or `resource` — so a store defines its general opening hours once and overrides them where a particular product or member of staff differs.
 
-## Status machine
+## Status machine {#status-machine}
 
 Status changes go through a state machine rather than being set freely, and every transition is written to a log readable at `/bookings/{id}/logs`. Whether a customer may cancel is decided by the `aiowc_booking_cancellation_allowed` filter, so a store can express its own cancellation window.
 
-## Calendar sync
+## Calendar sync {#calendar-sync}
 
 The module defines a calendar provider interface with two implementations: a **Google Calendar** provider and a **null provider** that does nothing.
 
@@ -97,15 +97,15 @@ The module defines a calendar provider interface with two implementations: a **G
 
 The provider choice and Google credentials are read from the old `aiowc_booking_settings` option, not the settings bundle, and no screen offers them: the Google provider has an auth URL and a callback handler, but nothing in the plugin calls either yet, so a store cannot connect a calendar from the admin.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Bookings** tab lists bookings and confirms, cancels, completes, reschedules or marks them no-show, individually or in bulk; manages resources and availability rules; shows statistics; exports bookings; and reads a booking's transition log. Its **Settings** tab edits the four settings above. Its **Rentals** tab no longer manages rentals: it says that rental stock, deposits, returns and late fees belong to [Product Rentals](/modules/reference/rentals) and links there. A **diagnostics** service backs a check of the module's own configuration.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope.
 
-### Administrator routes — `manage_woocommerce`
+### Administrator routes — `manage_woocommerce` {#administrator-routes--manage_woocommerce}
 
 | Method | Path                                | Purpose                                     |
 | ------ | ----------------------------------- | --------------------------------------------- |
@@ -127,7 +127,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET / POST | `/bookings/rules`               | List and create availability rules.          |
 | GET / PATCH / DELETE | `/bookings/rules/{id}` | Manage one rule.                             |
 
-### Customer routes
+### Customer routes {#customer-routes}
 
 | Method | Path                                    | Purpose                                                | Permission           | Required args                        |
 | ------ | --------------------------------------- | -------------------------------------------------------- | -------------------- | ------------------------------------ |
@@ -141,7 +141,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 The four customer routes that name a booking id run a **customer permission check**, so a customer cannot read or change a booking that is not theirs by guessing an id.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Area          | Hooks                                                                                              |
 | ------------- | ------------------------------------------------------------------------------------------------------ |
@@ -158,7 +158,7 @@ The four customer routes that name a booking id run a **customer permission chec
 
 `woocommerce_cart_id` is notable: it makes each booking a distinct cart line, so two different slots for the same product do not collapse into one line with quantity 2.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                                          | Holds                                                                                |
 | ---------------------------------------------- | ---------------------------------------------------------------------------------------- |
@@ -172,7 +172,7 @@ The four customer routes that name a booking id run a **customer permission chec
 
 The last two are legacy. **[Product Rentals](/modules/reference/rentals) owns rentals**: this module no longer reads or writes them, and Product Rentals copies their reservations into its own tables once (see that page). The tables are kept, never altered or dropped.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                            | Interval         | Work                                                       |
 | ------------------------------- | ---------------- | ------------------------------------------------------------ |
@@ -183,7 +183,7 @@ The last two are legacy. **[Product Rentals](/modules/reference/rentals) owns re
 
 The 15-minute expiry job is what releases a slot held by an abandoned checkout, which is why it runs far more often than the others.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 Lifecycle: `aiowc_booking_created`, `_confirmed`, `_cancelled`, `_completed`, `_rescheduled`, `_no_show`, `_expired`, `_reminder_sent`.
 
@@ -191,15 +191,15 @@ Filters: `aiowc_booking_cancellation_allowed`, `aiowc_booking_max_cart_age`, `ai
 
 Also `aiowc_booking_cleanup_complete`, `aiowc_booking_calendar_sync_complete`, and `aiowc_email_automation_trigger`.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `bookings` is an on/off grant with no cap on bookings, resources or rules.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally. The diagnostics service gives more detail.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - **Calendar sync does nothing until Google Calendar is configured** — the null provider is the default, and the sync job runs hourly regardless with nothing to do.
 - A default cancellation window is not a setting; it is expressed per rule, per product or through `aiowc_booking_cancellation_allowed`.

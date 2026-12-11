@@ -17,7 +17,7 @@ keywords:
 Anyone can check a white-label deployment on the [verify page](https://empora.aoneahsan.com/verify-license).
 Verification is run by our licence service.
 
-## By key
+## By key {#by-key}
 
 Enter the key from the certificate. The answer is one of:
 
@@ -29,13 +29,13 @@ Enter the key from the certificate. The answer is one of:
 | No licence has that key | The key is well formed but unknown |
 | That is not the shape of an Empora key | The text is not a key at all |
 
-## By domain
+## By domain {#by-domain}
 
 Enter the address a deployment runs on. Our licence service reads
 `https://<domain>/.well-known/empora-white-label-license.json` and checks the key it names. It reports whether the
 domain holds a licence, names a licence for a different domain, serves no file, or could not be reached.
 
-## What a check shows
+## What a check shows {#what-a-check-shows}
 
 Who holds the licence, its domains and parts, when it was issued and until when it is updated. Never an email, a
 phone number, a price or a private key.

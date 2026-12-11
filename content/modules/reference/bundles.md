@@ -9,7 +9,7 @@ keywords:
   - bundle discount
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Product Bundles sells several products as one purchase. A bundle is either **fixed** — a set list of products the customer buys together — or **mix-and-match**, where the customer chooses from a pool up to a quantity the bundle sets.
 
@@ -19,7 +19,7 @@ The cart treats a bundle as a group: the child lines are tied to their parent, r
 
 It is for stores selling kits, hampers and build-your-own sets.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                   |
 | --------------- | --------------------------------------------------------- |
@@ -34,7 +34,7 @@ Enabling the module creates the three tables below, seeds the defaults and sched
 
 `registerHooks()` performs no licence check of its own; the module registry applies the entitlement gate centrally before calling it.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_bun_settings`.
 
@@ -45,7 +45,7 @@ Stored in the bundled option row `aiowc_bun_settings`.
 | `show_savings`            | `true`       | Whether the saving is shown against the bundle price.                      |
 | `min_discount_display`    | `5`          | The smallest saving worth displaying; below this the saving is not shown.  |
 
-## Bundles
+## Bundles {#bundles}
 
 | Field                         | Meaning                                                            |
 | ----------------------------- | -------------------------------------------------------------------- |
@@ -60,15 +60,15 @@ Each bundle item names a product, optionally a variation, a default quantity, it
 
 For a mix-and-match bundle, the pool of products the customer may choose from is kept in its own table, separate from the fixed item list.
 
-## Stock
+## Stock {#stock}
 
 A bundle's availability is derived from its contents: the module carries a stock service that resolves what can actually be built from the components, and a background job keeps that in step with product stock. `woocommerce_check_cart_items` re-checks the cart, so a bundle whose component ran out after being added is caught before payment.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Bundles** tab lists the bundles, with each bundle's **Shown on** product pages under its name, and creates, edits and deletes them. The module's four settings are edited from the same screen.
 
-### Bundle contents
+### Bundle contents {#bundle-contents}
 
 The bundle dialog edits the settings above and two more sections.
 
@@ -84,7 +84,7 @@ A drag handle reorders the items; it also moves an item with the arrow keys and 
 
 **Shown on** chooses the product pages that show the bundle offer. A link adds the pages of the products already in the bundle.
 
-### Checks on Save
+### Checks on Save {#checks-on-save}
 
 Saving runs every check and shows a summary you can click, with a message at each field that updates as you fix it. A bundle is refused when it has:
 
@@ -94,7 +94,7 @@ Saving runs every check and shows a summary you can click, with a message at eac
 - a percentage discount above 100%, or a fixed item discount above the item's price;
 - the **Active** switch on and no product page in **Shown on**.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope. Every route requires `manage_woocommerce` except the cart route.
 
@@ -111,7 +111,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET / POST        | `/bundles/settings`         | Read and write the module's settings.                   |
 | POST              | `/bundles/{id}/cart`        | Add a configured bundle to the cart. Nonce, rate-limited. |
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                          | What the module does                                                     |
 | --------------------------------------------- | -------------------------------------------------------------------------- |
@@ -127,7 +127,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | `woocommerce_checkout_create_order_line_item` | Writes the bundle structure onto the order.                               |
 | `woocommerce_order_item_name`, `_display_meta_key`, `_hidden_order_itemmeta`, `_after_order_itemmeta` | Presents the bundle on the order without exposing its internal meta keys. |
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                             | Holds                                                                                                     |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------------- |
@@ -137,7 +137,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 These names are this module's. The separate [Product Bundles (Enhanced)](/modules/reference/bundles-enhanced) module keeps its own tables under a different prefix, so the two never share a row.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                            | Interval | Work                                                                |
 | ------------------------------- | -------- | --------------------------------------------------------------------- |
@@ -145,7 +145,7 @@ These names are this module's. The separate [Product Bundles (Enhanced)](/module
 
 The job runs on Action Scheduler.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                                        | Fired when                                     |
 | ------------------------------------------- | ------------------------------------------------ |
@@ -154,15 +154,15 @@ The job runs on Action Scheduler.
 
 The module exposes no filter for overriding bundle pricing.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `bundles` is an on/off grant with no cap on the number of bundles or items.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally. A disabled module reports that it is disabled.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - **Two bundle modules ship, and both can be on at once.** This one and [Product Bundles (Enhanced)](/modules/reference/bundles-enhanced) both hook the cart and both price bundles, with separate tables and separate admin screens. Nothing detects that both are active or reconciles their behaviour, so a store should pick one.
 - Bundle availability is refreshed on a six-hour cycle rather than when component stock changes, so a bundle can show as available for up to six hours after its components ran out. The cart re-check is what actually prevents an oversell.

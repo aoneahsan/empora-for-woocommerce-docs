@@ -9,7 +9,7 @@ keywords:
   - order bump
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Multi-Step Checkout breaks WooCommerce's single checkout page into a sequence of steps — by default Cart, Shipping, Payment and Review — with progress saved as the customer moves through them. A customer who leaves and comes back is restored to the step they reached, with what they had already entered.
 
@@ -19,7 +19,7 @@ The module also carries two conversion features: trust badges shown beside the p
 
 It is for long checkouts, where a single form loses people.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                                |
 | --------------- | ---------------------------------------------------------------------- |
@@ -34,7 +34,7 @@ Enabling the module creates the two tables below, seeds the defaults and schedul
 
 `registerHooks()` returns early when the licence does not grant `multi-step-checkout`.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_msc_settings`.
 
@@ -49,25 +49,25 @@ Stored in the bundled option row `aiowc_msc_settings`.
 
 🔴 **The default trust badges make a claim the store may not honour.** `Money-Back Guarantee` ships as a default badge and is displayed to customers as soon as the module is on. If the store has no such guarantee, remove or reword that badge before going live — it is a statement to the customer, not decoration.
 
-## Steps and saved progress
+## Steps and saved progress {#steps-and-saved-progress}
 
 Each step is saved to the module's session table as the customer completes it, keyed by a session id and, for a signed-in customer, their user id. The stored step data and the last step reached are what `GET /checkout/restore` returns, so the progress indicator and the form come back to where the customer left off.
 
 Sessions carry an expiry derived from `session_ttl_days` and are removed by the cleanup job once past it.
 
-## Step fields
+## Step fields {#step-fields}
 
 The module keeps its own field table so a field can be assigned to a particular step, with its own label, type, required flag, options, validation rules and sort order. This is how a field is made to appear at step 2 rather than wherever the checkout form would otherwise put it.
 
-## Order bump
+## Order bump {#order-bump}
 
 When `order_bump_product_id` names a product, it is offered on `woocommerce_review_order_before_payment` — beside the payment section, at the point the customer is committing. One product, not a list.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Multi-Step Checkout** tab edits the step labels, the trust badges, the order bump product and the session lifetime, and manages the per-step fields.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope.
 
@@ -83,7 +83,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 These sit under `/checkout/steps/` and the three step verbs, while the separate [Custom Checkout Fields](/modules/reference/checkout) module owns `/checkout/fields` and `/checkout/settings`, so neither shadows the other.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                       | What the module does                                                   |
 | ------------------------------------------ | ------------------------------------------------------------------------ |
@@ -93,7 +93,7 @@ These sit under `/checkout/steps/` and the three step verbs, while the separate 
 | `woocommerce_review_order_before_payment`  | Shows the trust badges and the order bump.                              |
 | `wp_enqueue_scripts`                       | Loads the step navigation and save-progress assets.                     |
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                                  | Holds                                                                                              |
 | -------------------------------------- | ------------------------------------------------------------------------------------------------------ |
@@ -102,7 +102,7 @@ These sit under `/checkout/steps/` and the three step verbs, while the separate 
 
 The field table carries an `msc_` prefix because the plainer name belongs to the separate [Custom Checkout Fields](/modules/reference/checkout) module.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                               | Interval | Work                                                     |
 | ---------------------------------- | -------- | ---------------------------------------------------------- |
@@ -110,21 +110,21 @@ The field table carries an `msc_` prefix because the plainer name belongs to the
 
 The job runs on WP-Cron, first scheduled an hour after the module is enabled.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                | Fired when                           |
 | ------------------- | -------------------------------------- |
 | `aiowc_track_event` | The module is enabled or disabled.   |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `multi-step-checkout` is an on/off grant with no cap on the number of step fields or saved sessions. The order bump is **one** product by design, not a limit imposed by the licence.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally. A disabled module reports that it is disabled.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - **The default `Money-Back Guarantee` trust badge is a claim about the store**, shown by default, that a given store may not offer. It should be reviewed before the module goes live.
 - **Two modules filter `woocommerce_checkout_fields`** — this one and [Custom Checkout Fields](/modules/reference/checkout). With both enabled they both modify the same field array, and nothing coordinates the result or warns that both are active.

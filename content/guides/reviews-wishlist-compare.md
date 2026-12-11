@@ -13,7 +13,7 @@ sidebar_position: 2
 
 Three free-core modules that work together to build trust and reduce purchase hesitation.
 
-## Reviews
+## Reviews {#reviews}
 
 Extends WooCommerce reviews with richer widgets and **verified-purchase** indicators.
 
@@ -23,7 +23,7 @@ Extends WooCommerce reviews with richer widgets and **verified-purchase** indica
 
 The verified-purchase indicator marks reviews left by customers who actually bought the product, which measurably increases trust.
 
-## Wishlist
+## Wishlist {#wishlist}
 
 Lets customers save products for later.
 
@@ -33,7 +33,7 @@ Lets customers save products for later.
 
 Wishlists are a strong signal for win-back email campaigns — pair with the **Email Automation** premium module to nudge customers about saved items.
 
-## Compare List
+## Compare List {#compare-list}
 
 Side-by-side product comparison.
 
@@ -43,7 +43,7 @@ Side-by-side product comparison.
 
 Keep the compared fields focused on the attributes that actually differentiate your products.
 
-## Putting them together
+## Putting them together {#putting-them-together}
 
 A common high-converting setup:
 
@@ -51,7 +51,7 @@ A common high-converting setup:
 - **Wishlist** enabled for logged-in users, feeding a "still thinking about these?" email.
 - **Compare** limited to the 4–6 attributes shoppers care about.
 
-## Related
+## Related {#related}
 
 - [Free core modules](/modules/free-core)
 - [Premium modules](/modules/premium) (Waitlist, Stock Alerts, Abandoned Cart)

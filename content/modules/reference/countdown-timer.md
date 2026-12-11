@@ -9,7 +9,7 @@ keywords:
   - low stock counter
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Sales Countdown Timers shows a countdown, and optionally a low-stock line, on the product page, in the shop
 loop and above the cart. Each timer can carry a percentage offer, which the module applies as a real price
@@ -21,7 +21,7 @@ countdown never restarts for a shopper who has already seen it end.
 It is a premium module. Enable it from **Empora → Modules** once your license includes `countdown-timer`;
 enabling it creates its table.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                       |
 | --------------- | ----------------------------------------------------------- |
@@ -31,7 +31,7 @@ enabling it creates its table.
 | Enabled option  | `aiowc_module_enabled_countdown-timer` (off until enabled)  |
 | REST namespace  | `aiowc/v1`                                                  |
 
-## Schedules
+## Schedules {#schedules}
 
 | Mode           | When it ends                                                                                     | Offer                                                     |
 | -------------- | ------------------------------------------------------------------------------------------------ | --------------------------------------------------------- |
@@ -59,7 +59,7 @@ sale keeps its lower price.
 An evergreen shopper's first-seen time is kept in a browser cookie and, when they are signed in, on their
 account, so opening the site in another browser does not restart the countdown.
 
-## Timer fields
+## Timer fields {#timer-fields}
 
 | Field                                 | Values                                                                 |
 | ------------------------------------- | ---------------------------------------------------------------------- |
@@ -77,7 +77,7 @@ account, so opening the site in another browser does not restart the countdown.
 | `show_stock`                          | Adds "Only N left in stock" when the product manages stock and is low. |
 | `priority`                            | When several timers match one spot, the lowest number wins.            |
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_cdt_settings`.
 
@@ -89,7 +89,7 @@ Stored in the bundled option row `aiowc_cdt_settings`.
 | `evergreen_cookie_days` | `30`    | How long the first-seen cookie lasts (1–365 days).                |
 | `stock_threshold`       | `10`    | The low-stock line shows at or below this quantity (1–1000).      |
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All require an administrator.
 
@@ -104,7 +104,7 @@ All require an administrator.
 | GET                | `/countdown-timers/settings`      | Read the settings.                                                      |
 | PUT / PATCH / POST | `/countdown-timers/settings`      | Update the settings.                                                    |
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                            | Holds                                                         |
 | -------------------------------- | ------------------------------------------------------------- |
@@ -112,7 +112,7 @@ All require an administrator.
 
 Created when the module is enabled and kept when it is disabled.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 The timer is rendered on the server with its end time and the time remaining, so it reads correctly without
 JavaScript. A small script keeps it ticking once a second, or once a minute when the visitor prefers reduced
@@ -129,7 +129,7 @@ Fixed timers are safe behind a full-page cache. Evergreen timers are not: a cach
 shopper's end time to the next. Exclude the pages that show evergreen timers from your page cache.
 :::
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 The entitlement is a single on/off grant. Without `countdown-timer` the module stays locked and none of the
 above loads.

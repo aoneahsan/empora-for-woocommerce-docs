@@ -9,13 +9,13 @@ keywords:
   - social commerce
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 The Instagram module pulls a connected Instagram account's recent media into the store, renders it as a grid, records views and clicks on those posts, pushes WooCommerce products into the Facebook catalogue that backs Instagram Shop, and tags a product onto a post at a given position.
 
 It is for stores that already sell through Instagram and want the same media and the same catalogue on their own site.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                                |
 | --------------- | -------------------------------------------------------------------- |
@@ -28,13 +28,13 @@ It is for stores that already sell through Instagram and want the same media and
 
 `registerHooks()` and `onEnable()` both re-check the entitlement and return immediately when it is absent.
 
-## Connection
+## Connection {#connection}
 
 The module talks to the Facebook Graph API, version 18.0, for both halves of the job: `<ig_user_id>/media` to read the feed and `<media_id>/product_tags` to tag a post, and `<catalog_id>/products` to push products into the catalogue. Requests carry a ten-second timeout, and a non-2xx reply is returned as a failure rather than raised.
 
 Connection details are supplied by the store owner and held in the site's own options, in the bundled settings row.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_ig_settings`.
 
@@ -53,11 +53,11 @@ With no credentials stored, the API service reports itself unconfigured and the 
 
 The two `auto_*` flags are stored but not read: both jobs are scheduled whenever the module is enabled and run regardless.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Instagram** tab is a placeholder. It renders a heading, a "Sync Now" button, a read-only field showing a fixed placeholder string in place of a credential, a "Reconnect Instagram Account" button and four empty image tiles. Nothing on it is wired to a request. The routes below are reachable only by calling the API directly, and the connection settings can only be changed in the database.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1`.
 
@@ -74,7 +74,7 @@ All routes are on `aiowc/v1`.
 
 The analytics window is fixed at 30 days in the controller and is not configurable.
 
-## Storefront output
+## Storefront output {#storefront-output}
 
 | Hook        | What the module does                                                                                                                                  |
 | ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -82,14 +82,14 @@ The analytics window is fixed at 30 days in the controller and is not configurab
 
 The grid is a responsive CSS grid with its styles inlined, built from stored post rows rather than a live API call.
 
-### Shortcodes
+### Shortcodes {#shortcodes}
 
 | Shortcode                           | Renders                                                      |
 | ----------------------------------- | ------------------------------------------------------------ |
 | `[aiowc_instagram_feed count="12"]` | A grid of recent posts. `count` is clamped between 1 and 50. |
 | `[aiowc_instagram_post]`            | A single stored post.                                        |
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                       | Holds                                                                      |
 | --------------------------- | -------------------------------------------------------------------------- |
@@ -97,7 +97,7 @@ The grid is a responsive CSS grid with its styles inlined, built from stored pos
 | `{prefix}aiowc_ig_products` | The push state of each WooCommerce product against the Facebook catalogue. |
 | `{prefix}aiowc_ig_tags`     | Product tags placed on a post, with their coordinates.                     |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                           | Schedule | Work                                         |
 | ------------------------------ | -------- | -------------------------------------------- |
@@ -106,10 +106,10 @@ The grid is a responsive CSS grid with its styles inlined, built from stored pos
 
 Both are WP-Cron events, scheduled on enable and removed on disable. With no credentials stored, both run and fail closed without writing.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `instagram-shop-advanced` is an on/off grant with no licence-side quota. The bounds in the module are its own: 500 products per catalogue sync, 1–50 posts per feed render, and a 30-day analytics window. Facebook's own API rate limits apply on top and are not managed here.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally.

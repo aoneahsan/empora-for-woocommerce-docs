@@ -12,7 +12,7 @@ A WooCommerce builder and module plugin for Elementor from Wpmet, with a free ti
 
 **Last checked 2026-12-08.** <a href="https://wpmet.com/plugin/shopengine/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/shopengine).
 
-## What it costs there
+## What it costs there {#what-it-costs-there}
 
 - **Single (1 site): $50 a year.** 1 site, 1 year of updates. The page also prints $59. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
 - **5 Sites: $111 a year.** 5 sites, 1 year of updates. The page also prints $149. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
@@ -21,7 +21,7 @@ A WooCommerce builder and module plugin for Elementor from Wpmet, with a free ti
 
 Empora's own plans are on the [pricing page](/pricing).
 
-## Where each job goes in Empora
+## Where each job goes in Empora {#where-each-job-goes-in-empora}
 
 | What their pages state | The Empora module |
 |---|---|
@@ -30,7 +30,7 @@ Empora's own plans are on the [pricing page](/pricing).
 | Multi-currency | [Multi-currency](/modules/reference/multi-currency) |
 | Multi-step checkout (classic checkout) | [Multi-step checkout (classic checkout)](/modules/reference/multi-step-checkout) |
 
-## Moving across
+## Moving across {#moving-across}
 
 Empora has no importer for ShopEngine (Wpmet) settings. You enter them again, module by module, so the move is safest on a staging copy of your store.
 
@@ -41,7 +41,7 @@ Empora has no importer for ShopEngine (Wpmet) settings. You enter them again, mo
 5. Place a test order and check the totals, the emails and the order record.
 6. Deactivate ShopEngine (Wpmet) on the staging copy and place another test order. When that is right, repeat the same steps on the live store.
 
-## When ShopEngine (Wpmet) is the better choice
+## When ShopEngine (Wpmet) is the better choice {#when-shopengine-wpmet-is-the-better-choice}
 
 - A store built in Elementor that wants to design its shop, cart and checkout templates in the same tool as its modules.
 - A store that wants a lifetime licence: every tier has a buy-once price on the page.

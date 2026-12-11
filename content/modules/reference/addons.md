@@ -9,7 +9,7 @@ keywords:
   - addon pricing
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Product Add-Ons attaches extra inputs to a product — engraving text, a gift message, a dropdown of finishes, an uploaded file — and carries the customer's answers through the cart onto the finished order. Each add-on can adjust the price, so the input is both a question and a line of revenue.
 
@@ -17,7 +17,7 @@ An add-on is either global (offered on every product) or targeted at named produ
 
 It is for stores selling configurable or personalised goods.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                               |
 | --------------- | --------------------------------------------------- |
@@ -32,7 +32,7 @@ Enabling the module creates the three tables below, seeds the defaults and sched
 
 `registerHooks()` returns early when the licence does not grant `addons`. **The REST routes are registered before the `enable_addons` check**, so turning that setting off removes the storefront behaviour — the product form, the cart pricing, the order capture — while leaving the administrator routes answering. That is what keeps the admin screen usable on a store that has switched the customer-facing feature off.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_pa_settings`.
 
@@ -43,7 +43,7 @@ Stored in the bundled option row `aiowc_pa_settings`.
 | `max_file_size`          | `5242880` | Largest accepted upload in bytes — 5 MB. Floored at 1024 bytes.                        |
 | `show_price_adjustments` | `true`    | Whether the price change is shown against each option on the product page.             |
 
-## Field types
+## Field types {#field-types}
 
 `field_type` decides both the control drawn on the product page and how the answer is validated. Ten types are drawn — `text`, `textarea`, `number`, `checkbox`, `select`, `multi_select`, `radio`, `color`, `date` and `file` — and `text` is the fallback for anything else, including an unrecognised stored value.
 
@@ -59,7 +59,7 @@ Stored in the bundled option row `aiowc_pa_settings`.
 
 A required add-on with an empty answer is refused. Conditional rules show or hide an add-on based on another field's answer, using the operators `equals`, `not_equals`, `contains`, `not_empty` and `empty`.
 
-## Pricing
+## Pricing {#pricing}
 
 `price_adjustment_type` decides what the answer costs:
 
@@ -72,7 +72,7 @@ A required add-on with an empty answer is refused. Conditional rules show or hid
 
 An individual option may carry its own adjustment, which is matched against the submitted value and used in place of the add-on's amount.
 
-## Uploads
+## Uploads {#uploads}
 
 A file add-on posts to `/addons/upload`. The service refuses a file larger than `max_file_size`, and accepts `image/jpeg`, `image/png`, `image/gif`, `image/webp`, `application/pdf` and `text/plain` — plus any other `image/*` type. The MIME type is re-derived from the filename rather than trusted from the upload.
 
@@ -80,14 +80,14 @@ A file add-on posts to `/addons/upload`. The service refuses a file larger than 
 
 Where the store has file storage wired, the upload is handed to it through the `aiowc_fileshub_store_file` filter and the `aiowc_fileshub_store` action; otherwise the file is stored by WordPress's own `wp_handle_upload()`. Uploads that never reach an order are deleted by the cleanup job.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Product Add-Ons** tab has two tabs of its own, and the active one is held in the URL so a refresh returns to it.
 
 - **Add-ons** lists the add-ons and creates, edits and deletes them over the four `/addons` routes.
 - **File uploads** is a check against `/addons/upload`, for confirming uploads work on this store.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope.
 
@@ -103,7 +103,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 The two public reads are rate-limited rather than open, because the storefront calls them for visitors who are not signed in.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                          | What the module does                                              |
 | --------------------------------------------- | ------------------------------------------------------------------- |
@@ -117,7 +117,7 @@ The two public reads are rate-limited rather than open, because the storefront c
 
 **Shortcode** `[aiowc_addons_for product_id="123"]` prints a read-only list of the add-ons that apply to a product. It returns nothing when the id is missing or no add-on applies.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                         | Holds                                                                                                                                                                 |
 | ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -127,13 +127,13 @@ The two public reads are rate-limited rather than open, because the storefront c
 
 An answer stores `addon_label` alongside the add-on id, so renaming an add-on later does not rewrite what past orders say was bought.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                           | Interval | Work                                                                                                        |
 | ------------------------------ | -------- | ------------------------------------------------------------------------------------------------------------- |
 | `aiowc_addons_cleanup_uploads` | daily    | Deletes captured values older than 7 days that never reached an order, and asks storage to delete the file.  |
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                        | Fired when                                                       |
 | --------------------------- | ------------------------------------------------------------------ |
@@ -142,15 +142,15 @@ An answer stores `addon_label` alongside the add-on id, so renaming an add-on la
 | `aiowc_fileshub_delete`     | The cleanup job discards an abandoned upload.                     |
 | `aiowc_track_event`         | The module is enabled or disabled, and after each cleanup run.    |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `addons` is an on/off grant with no cap on the number of add-ons, options or captured values. The numeric limits are store settings — the upload size — plus the rate limit on the two public reads.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally. A disabled module reports that it is disabled.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - There is no bulk action on the add-on list; add-ons are created, edited and deleted one at a time.
 - The add-on REST routes are registered whether or not `enable_addons` is on, but the two **public** read
@@ -159,7 +159,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
   disabled its own off-switch could not be undone.
 - The cleanup job's 7-day retention is a constant in the job, not a setting.
 
-## Changed on 2026-09-13
+## Changed on 2026-09-13 {#changed-on-2026-09-13}
 
 This page previously recorded that **`allow_file_upload` hid the field without closing the route**, so a
 request posted directly to `/addons/upload` was accepted with the setting off. The setting is now checked

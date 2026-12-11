@@ -9,13 +9,13 @@ keywords:
   - gallery layout
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 The Gallery module replaces the WooCommerce product gallery with one that also holds video and 360-degree items, keeps its own ordering and alt text, and can be laid out per product. YouTube and Vimeo URLs are parsed into an embed and a thumbnail.
 
 It is for stores whose product media is more than a row of stills — a demonstration video beside the photographs, a spin view, a different layout on one product than the rest.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                |
 | --------------- | ---------------------------------------------------- |
@@ -28,7 +28,7 @@ It is for stores whose product media is more than a row of stills — a demonstr
 
 Enabling the module creates the two tables below, seeds the defaults and schedules the thumbnail cleanup job.
 
-## Settings
+## Settings {#settings}
 
 Store-wide defaults, stored in the bundled option row `aiowc_gal_settings`; legacy per-key options `aiowc_gal_<key>` are migrated on first read.
 
@@ -47,23 +47,23 @@ Store-wide defaults, stored in the bundled option row `aiowc_gal_settings`; lega
 
 A product may override the layout, and carry its own options, through the per-product settings routes; those rows live in a separate table keyed uniquely by product.
 
-## Media items
+## Media items {#media-items}
 
 Each item belongs to a product and carries a type, the media URL, an optional thumbnail URL, alt text, a sort order and a JSON options blob. The type is one of `image`, `video` or `360`, enforced by the column definition.
 
 Video URLs are parsed for YouTube — watch, embed, short and Shorts forms — and Vimeo. The service derives the video id, builds the embed markup at a requested size with optional autoplay, and resolves a thumbnail for the item.
 
-## Admin screens
+## Admin screens {#admin-screens}
 
-### Plugin admin tab
+### Plugin admin tab {#plugin-admin-tab}
 
 The **Gallery** tab holds the store-wide settings form: layout, thumbnail position and count, zoom on or off and its type, lightbox on or off and its animation, video and 360 support, and video autoplay. It saves through the settings route.
 
-### Product edit screen
+### Product edit screen {#product-edit-screen}
 
 The module adds an **Enhanced Product Gallery** meta box to the product editor's side column, listing the product's media and offering add, remove and per-product layout controls. It saves on `save_post_product`.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and require `manage_woocommerce` — plus a REST nonce on cookie-authenticated requests — except the product media read, which is open and rate limited to 120 requests a minute.
 
@@ -79,7 +79,7 @@ All routes are on `aiowc/v1` and require `manage_woocommerce` — plus a REST no
 | GET                | `/gallery/settings`                       | Read the store-wide settings above.                                           | –                         |
 | POST               | `/gallery/settings`                       | Update the store-wide settings above.                                         | –                         |
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 Storefront handlers are skipped inside `wp-admin`, and the admin handler only runs there.
 
@@ -94,23 +94,23 @@ Storefront handlers are skipped inside `wp-admin`, and the admin handler only ru
 
 The module registers no shortcode and no block.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                            | Holds                                                                                                                 |
 | -------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
 | `{prefix}aiowc_gallery_media`    | Gallery items: product, type (`image`, `video`, `360`), media URL, thumbnail URL, sort order, alt text, options JSON. |
 | `{prefix}aiowc_gallery_settings` | Per-product layout and options, one row per product.                                                                  |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                              | Interval | Group           | Work                                                         |
 | --------------------------------- | -------- | --------------- | ------------------------------------------------------------ |
 | `aiowc_gallery_thumbnail_cleanup` | 24 hours | `aiowc-gallery` | Removes generated thumbnails that no gallery item refers to. |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `gallery` is an on/off grant with no licence-side cap on media items or products. `thumbnailsPerRow` is a display setting, not a limit on how much media a product may hold.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally.

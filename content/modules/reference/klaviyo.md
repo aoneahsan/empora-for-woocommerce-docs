@@ -9,7 +9,7 @@ keywords:
   - catalog sync
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Klaviyo Integration sends the store's activity to Klaviyo so its email and SMS flows can act on it. Three things move: **events** (a product viewed, added to cart, an order placed, cancelled or refunded), **profiles** (the customer record, with consent), and the **catalogue** (products, so Klaviyo can render them in an email).
 
@@ -19,7 +19,7 @@ Consent is modelled explicitly: the profile mapping records email and SMS consen
 
 It is for stores running their marketing in Klaviyo.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                        |
 | --------------- | -------------------------------------------------------------- |
@@ -32,11 +32,11 @@ It is for stores running their marketing in Klaviyo.
 
 `registerHooks()` registers the REST routes and the jobs, then registers the WooCommerce event listeners **only when the store is connected**. That is the right shape: with no credentials, no store events are captured and no queue builds up behind a connection that does not exist.
 
-## Settings
+## Settings {#settings}
 
 Settings are read and written through `GET`/`POST /klaviyo/settings`. Credentials are held in a dedicated credential repository rather than alongside ordinary settings.
 
-## Events
+## Events {#events}
 
 The listener captures these WooCommerce and WordPress events:
 
@@ -53,27 +53,27 @@ The listener captures these WooCommerce and WordPress events:
 
 Each becomes a row carrying its type and name, the customer's email and id, the payload as JSON, and an **idempotency key**. The key is what stops a re-fired hook or a retried job recording the same event twice in Klaviyo.
 
-## Delivery and retries
+## Delivery and retries {#delivery-and-retries}
 
 An event's status is `pending`, `sent`, `failed` or `retrying`, with an attempt count, the time of the last attempt and the time of the next. A send job drains the queue and a retry job works the failures, storing the error message and Klaviyo's own response against the row.
 
 Retries can also be driven by hand: `/klaviyo/events/retry` retries one and `/klaviyo/events/retry-all` retries everything outstanding, which is what an administrator uses after fixing a credential or an outage.
 
-## Profiles and consent
+## Profiles and consent {#profiles-and-consent}
 
 A profile mapping ties a WooCommerce customer to a Klaviyo profile id and records the email, phone, **email consent and SMS consent separately**, plus a hash of the properties last sent so an unchanged profile is not re-sent.
 
 Separate consent flags matter: consent to email is not consent to SMS, and a module that collapses the two puts the store on the wrong side of that distinction.
 
-## Catalogue
+## Catalogue {#catalogue}
 
 Catalogue items map a WooCommerce product to a Klaviyo item id with a sync hash and a status of `pending`, `synced` or `failed`, plus the error where it failed.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Klaviyo** tab connects and disconnects the account, shows the connection and an overview, lists Klaviyo lists and the mapped profiles, runs a profile or catalogue sync and shows catalogue status, reads and clears the event log, retries failed events individually or in bulk, edits the settings, and runs diagnostics with a repair action.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1`, answer with the `{ success, data, message }` envelope, and require an administrator.
 
@@ -96,11 +96,11 @@ All routes are on `aiowc/v1`, answer with the `{ success, data, message }` envel
 | GET    | `/klaviyo/diagnostics`              | Detected problems.                                    |
 | POST   | `/klaviyo/diagnostics/repair`       | Repair them.                                          |
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 Beyond the event hooks listed above, the module registers `cron_schedules` to add the interval its sync jobs run on. It renders nothing on the storefront and changes no WooCommerce behaviour — it observes and reports.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                                       | Holds                                                                                     |
 | ------------------------------------------- | --------------------------------------------------------------------------------------------- |
@@ -108,7 +108,7 @@ Beyond the event hooks listed above, the module registers `cron_schedules` to ad
 | `{prefix}aiowc_klaviyo_profile_mappings`    | Customer to Klaviyo profile: profile id, email, phone, email and SMS consent, a properties hash, last sync time. |
 | `{prefix}aiowc_klaviyo_catalog_items`       | Product to Klaviyo item: item id, sync hash, status, last sync time and any error.          |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                            | Work                                                       |
 | ------------------------------- | ------------------------------------------------------------ |
@@ -118,22 +118,22 @@ Beyond the event hooks listed above, the module registers `cron_schedules` to ad
 | `aiowc_klaviyo_catalog_sync`    | Syncs the product catalogue.                                |
 | `aiowc_klaviyo_log_cleanup`     | Prunes old event rows.                                      |
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                                        | Fired when                                    |
 | ------------------------------------------- | ----------------------------------------------- |
 | `aiowc_klaviyo_event_log_created` / `_updated` | An event is queued or its status changes.  |
 | `aiowc_track_event`                         | The module is enabled or disabled.             |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `klaviyo` is an on/off grant with no cap on events, profiles or catalogue items. Klaviyo's own account limits apply on their side.
 
-## Health check
+## Health check {#health-check}
 
 The diagnostics route reports the module's own state, and the repair action fixes what it can.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - **A Klaviyo account and API credentials are required**, and none ships with the plugin. Until the store connects one, the module captures no events at all — which is correct behaviour, but means "nothing is happening" is the expected state before connecting.
 - 🔴 **Customer personal data leaves the store.** Events carry the customer's email and a JSON payload; profiles carry email and phone. That is the entire purpose of the integration, but it is a transfer of identifiable customer data to a third party and must appear in the store's privacy notice, with a lawful basis and — where it applies — a processor agreement with Klaviyo.

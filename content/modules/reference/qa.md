@@ -9,13 +9,13 @@ keywords:
   - question moderation
 format: md
 ---
-## Goal
+## Goal {#goal}
 
 Let shoppers ask a question on a product page and let the shop — or other customers — answer it.
 Questions and answers are held in the plugin's own tables rather than as WordPress comments, pass through
 a moderation queue, and can be voted on.
 
-## Tier and entitlement
+## Tier and entitlement {#tier-and-entitlement}
 
 | Field           | Value        |
 | --------------- | ------------ |
@@ -27,7 +27,7 @@ a moderation queue, and can be voted on.
 
 Hooks register only when `aiowc_module_enabled_qa` is true and the licence permits the `qa` entitlement.
 
-## What the code does
+## What the code does {#what-the-code-does}
 
 - A question form and the question list render below the product summary on the single product page, and
   the same list is available anywhere through a shortcode.
@@ -41,7 +41,7 @@ Hooks register only when `aiowc_module_enabled_qa` is true and the licence permi
 - A daily job notifies the shop about questions that are still unanswered.
 - Answers submitted through the REST API require a signed-in user; questions do not.
 
-## Settings
+## Settings {#settings}
 
 Read through `ModuleSettings` with the `aiowc_qa_` prefix; defaults are `QaModule::DEFAULTS`.
 
@@ -61,14 +61,14 @@ was no endpoint and that the values could only be changed through the option row
 🔴 **A route is not the same as an effect.** `enable_voting` above is still declared and never read, so
 turning it off in the new form changes the stored value and not the behaviour. That is tracked separately.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 Admin tab `product-qa`. Two tabs —
 **Questions** and **Answers** — both showing the pending moderation queue with approve, reject and spam
 actions, backed by the moderation endpoints below. The screen carries no settings form, matching the
 absence of a settings endpoint.
 
-## Database schema
+## Database schema {#database-schema}
 
 Created by `Schema/QaSchema.php` at schema version `1.0.0`.
 
@@ -78,11 +78,11 @@ Created by `Schema/QaSchema.php` at schema version `1.0.0`.
 | `{prefix}aiowc_qa_answers`   | Answers belonging to a question                        |
 | `{prefix}aiowc_qa_votes`     | Votes cast against a question or an answer             |
 
-## REST endpoints
+## REST endpoints {#rest-endpoints}
 
 Namespace `aiowc/v1`. All responses use the shared envelope.
 
-### Public and customer
+### Public and customer {#public-and-customer}
 
 | Method | Path               | Purpose                                                                | Required args            | Permission               |
 | ------ | ------------------ | ---------------------------------------------------------------------- | ------------------------ | ------------------------ |
@@ -91,7 +91,7 @@ Namespace `aiowc/v1`. All responses use the shared envelope.
 | POST   | `/qa/{id}/answer`  | Answer a question                                                      | `id`, `answer`           | Signed in                |
 | POST   | `/qa/{id}/vote`    | Vote on a question or an answer; `target` selects which                | `id`, `value`            | Public write check       |
 
-### Moderation
+### Moderation {#moderation}
 
 Permission: manage. Each takes a `type` argument selecting question or answer.
 
@@ -102,14 +102,14 @@ Permission: manage. Each takes a `type` argument selecting question or answer.
 | POST   | `/qa/moderation/{id}/reject`  | Reject an item                                 | `id`          |
 | POST   | `/qa/moderation/{id}/spam`    | Mark an item as spam                           | `id`          |
 
-## WooCommerce and WordPress integration
+## WooCommerce and WordPress integration {#woocommerce-and-wordpress-integration}
 
 | Hook                                       | Priority | Effect                                          |
 | ------------------------------------------ | -------- | ----------------------------------------------- |
 | `woocommerce_after_single_product_summary` | 60       | Renders the Q&A block below the product summary |
 | `init`                                     | default  | Handles the non-JavaScript form submission      |
 
-### Shortcode
+### Shortcode {#shortcode}
 
 | Shortcode    | Purpose                                                             |
 | ------------ | ------------------------------------------------------------------- |
@@ -117,17 +117,17 @@ Permission: manage. Each takes a `type` argument selecting question or answer.
 
 No block is registered, and the module hooks no WooCommerce order or email action.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                         | Schedule                               | Purpose                                      |
 | ---------------------------- | -------------------------------------- | -------------------------------------------- |
 | `aiowc_qa_notify_unanswered` | Daily, on the WordPress cron scheduler | Notifies the shop about unanswered questions |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 The `qa` entitlement gates the module as a whole. There is no cap on questions, answers or votes in the
 module's code.
 
-## Related documentation
+## Related documentation {#related-documentation}
 
 - [Module Architecture](/reference/architecture)

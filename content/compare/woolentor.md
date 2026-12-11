@@ -12,7 +12,7 @@ A WooCommerce module and page-builder plugin with a free tier and a Pro tier sol
 
 **Last checked 2026-12-08.** <a href="https://woolentor.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/woolentor).
 
-## What it costs there
+## What it costs there {#what-it-costs-there}
 
 - **Plus (5 websites): $99 a year.** 5 websites, 1 year of updates. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
 - **Growth (100 websites): $199 a year.** 100 websites, 1 year of updates. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
@@ -21,7 +21,7 @@ A WooCommerce module and page-builder plugin with a free tier and a Pro tier sol
 
 Empora's own plans are on the [pricing page](/pricing).
 
-## Where each job goes in Empora
+## Where each job goes in Empora {#where-each-job-goes-in-empora}
 
 | What their pages state | The Empora module |
 |---|---|
@@ -32,7 +32,7 @@ Empora's own plans are on the [pricing page](/pricing).
 | Multi-currency | [Multi-currency](/modules/reference/multi-currency) |
 | Multi-step checkout (classic checkout) | [Multi-step checkout (classic checkout)](/modules/reference/multi-step-checkout) |
 
-## Moving across
+## Moving across {#moving-across}
 
 Empora has no importer for WooLentor (ShopLentor) settings. You enter them again, module by module, so the move is safest on a staging copy of your store.
 
@@ -43,7 +43,7 @@ Empora has no importer for WooLentor (ShopLentor) settings. You enter them again
 5. Place a test order and check the totals, the emails and the order record.
 6. Deactivate WooLentor (ShopLentor) on the staging copy and place another test order. When that is right, repeat the same steps on the live store.
 
-## When WooLentor (ShopLentor) is the better choice
+## When WooLentor (ShopLentor) is the better choice {#when-woolentor-shoplentor-is-the-better-choice}
 
 - A store that wants a free wishlist, compare, backorder and flash-sale countdown without paying: the free column on their pricing page lists them.
 - A store with many sites on a small budget: 5 websites for the lowest yearly tier, 100 for the next.

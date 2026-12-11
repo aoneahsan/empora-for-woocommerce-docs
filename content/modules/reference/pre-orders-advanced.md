@@ -9,13 +9,13 @@ keywords:
   - release date
 format: md
 ---
-## Goal
+## Goal {#goal}
 
 Sell a product before it is in stock, take a deposit at checkout, and collect the balance when the
 product is released. A pre-order record is created from the customer's order, tracked through its own
 status, and settled by a scheduled job using the store's existing WooCommerce payment gateway.
 
-## Tier and entitlement
+## Tier and entitlement {#tier-and-entitlement}
 
 | Field           | Value                 |
 | --------------- | --------------------- |
@@ -28,7 +28,7 @@ status, and settled by a scheduled job using the store's existing WooCommerce pa
 Hooks register only when `aiowc_module_enabled_pre-orders-advanced` is true and the licence permits the
 `pre-orders-advanced` entitlement.
 
-## What the code does
+## What the code does {#what-the-code-does}
 
 - Two product meta fields mark a product as a pre-order and give it an expected availability date.
 - A product marked as a pre-order reports as in stock through `woocommerce_product_is_in_stock`, so it
@@ -45,7 +45,7 @@ Hooks register only when `aiowc_module_enabled_pre-orders-advanced` is true and 
   `reminder`, `charge_due`, `charged`, `shipping_soon`, `shipped` and `failed`.
 - A shortcode a customer can use to see the status of their pre-orders.
 
-## Settings
+## Settings {#settings}
 
 Read through `ModuleSettings` with the `aiowc_po_` prefix; defaults are
 `PreOrdersAdvancedModule::DEFAULTS`. The settings endpoint accepts exactly these six keys.
@@ -59,7 +59,7 @@ Read through `ModuleSettings` with the `aiowc_po_` prefix; defaults are
 | `auto_charge_on_release` | `true`       | Whether the daily charge job settles balances automatically           |
 | `notify_before_days`     | `7`          | Days before the availability date that the reminder is sent           |
 
-## Product fields
+## Product fields {#product-fields}
 
 Rendered into the WooCommerce product editor on `woocommerce_product_options_advanced` and saved on
 `woocommerce_process_product_meta`. The save handler checks `edit_product` and verifies the product-meta
@@ -70,13 +70,13 @@ nonce itself rather than relying on WooCommerce having done so.
 | `_aiowc_po_enabled`      | Enable pre-order (checkbox)      | Stored as `yes` or `no` |
 | `_aiowc_po_availability` | Availability date (`YYYY-MM-DD`) | Expected release date   |
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 Admin tab `pre-orders`. It lists
 pre-orders by status and offers the per-record actions the REST layer exposes — charge, cancel, fulfil
 and send a notification — plus the settings form.
 
-## Database schema
+## Database schema {#database-schema}
 
 Created by `Schema/PreOrdersSchema.php` at schema version `1.0.0`.
 
@@ -85,7 +85,7 @@ Created by `Schema/PreOrdersSchema.php` at schema version `1.0.0`.
 | `{prefix}aiowc_pre_orders`              | One row per pre-ordered line item, with deposit, balance due, status and availability date |
 | `{prefix}aiowc_pre_order_notifications` | A log of notifications sent for a pre-order                                                |
 
-## REST endpoints
+## REST endpoints {#rest-endpoints}
 
 Namespace `aiowc/v1`. All responses use the shared envelope.
 
@@ -105,7 +105,7 @@ Namespace `aiowc/v1`. All responses use the shared envelope.
 `POST /pre-orders` also accepts `variation_id`, `user_id`, `deposit_type`, `deposit_amount`,
 `product_price` and `availability_date`.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                   | Priority | Effect                                                |
 | -------------------------------------- | -------- | ----------------------------------------------------- |
@@ -115,7 +115,7 @@ Namespace `aiowc/v1`. All responses use the shared envelope.
 | `woocommerce_single_product_summary`   | 24       | Prints the pre-order badge                            |
 | `woocommerce_checkout_order_processed` | 30       | Creates pre-order records from the order's line items |
 
-### Shortcode
+### Shortcode {#shortcode}
 
 | Shortcode                  | Purpose                                       |
 | -------------------------- | --------------------------------------------- |
@@ -123,14 +123,14 @@ Namespace `aiowc/v1`. All responses use the shared envelope.
 
 No block is registered.
 
-### Emitted actions
+### Emitted actions {#emitted-actions}
 
 | Action                                       | Fired when                                                     |
 | -------------------------------------------- | -------------------------------------------------------------- |
 | `aiowc_pre_order_charged`                    | A balance charge succeeds, or there was nothing left to charge |
 | `aiowc_track_event` with `pre_order_charged` | A gateway charge succeeds                                      |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 Both run on the WordPress cron scheduler, daily.
 
@@ -139,11 +139,11 @@ Both run on the WordPress cron scheduler, daily.
 | `aiowc_pre_orders_charge` | Charges balances for released pre-orders when `auto_charge_on_release` is on |
 | `aiowc_pre_orders_notify` | Sends availability reminders `notify_before_days` ahead of the release date  |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 The `pre-orders-advanced` entitlement gates the module as a whole. No cap on the number of pre-order
 products or records is implemented in the module's code.
 
-## Related documentation
+## Related documentation {#related-documentation}
 
 - [Module Architecture](/reference/architecture)

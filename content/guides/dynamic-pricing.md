@@ -13,7 +13,7 @@ sidebar_position: 3
 
 Dynamic Pricing lets you change the price a customer pays based on rules rather than a single fixed number. Empora ships a **free basic** tier and a **premium advanced** tier.
 
-## Free basic tier
+## Free basic tier {#free-basic-tier}
 
 The free-core Dynamic Pricing module covers the two most common cases:
 
@@ -26,7 +26,7 @@ To set it up:
 2. Open **Settings → Dynamic Pricing**.
 3. Add a rule: pick the products/category it applies to, choose quantity tiers or a flat percentage, and save.
 
-## Premium advanced tier
+## Premium advanced tier {#premium-advanced-tier}
 
 The premium **Dynamic Pricing Rules** / **Quantity Rules** modules extend this with:
 
@@ -37,24 +37,24 @@ The premium **Dynamic Pricing Rules** / **Quantity Rules** modules extend this w
 
 These require an active license. Enable them the same way once your license unlocks them.
 
-## How rules combine
+## How rules combine {#how-rules-combine}
 
 When several rules could apply, the module resolves them deterministically (most-specific / best-for-customer, depending on your configuration). Test a representative cart after creating rules so the final price matches your intent.
 
-## Worked example
+## Worked example {#worked-example}
 
 > A coffee roaster sells 250 g bags at \$12. They want: 6+ bags → 10% off, 12+ bags → 18% off, and wholesale-role customers always at 25% off.
 >
 > - Free tier handles the 6+/12+ quantity tiers.
 > - The 25% wholesale-role rule needs the premium role-based pricing + Wholesale modules.
 
-## Tips
+## Tips {#tips}
 
 - Keep tiers simple and legible on the product page — shoppers should understand the deal at a glance.
 - Avoid overlapping rules that fight each other; verify with a test cart.
 - Combine with **Smart Coupons** for code-based promotions on top of automatic pricing.
 
-## Related
+## Related {#related}
 
 - [Free core modules](/modules/free-core)
 - [Premium modules](/modules/premium)

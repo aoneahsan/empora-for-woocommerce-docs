@@ -13,7 +13,7 @@ import compatibility from '@site/src/data/compatibility.json';
 
 # Requirements & Compatibility
 
-## Minimum versions
+## Minimum versions {#minimum-versions}
 
 | Component | Minimum | Notes |
 |---|---|---|
@@ -26,25 +26,25 @@ PHP requirements itself before it will let the plugin activate; WooCommerce is c
 load, and a missing or too-old WooCommerce leaves Empora dormant with an admin notice rather than
 breaking the site.
 
-## HPOS (High-Performance Order Storage)
+## HPOS (High-Performance Order Storage) {#hpos-high-performance-order-storage}
 
 Empora declares **full HPOS compatibility**. You can run WooCommerce's High-Performance Order Storage and Empora together; the plugin uses WooCommerce CRUD/data APIs rather than direct post-meta access where order data is involved. You can confirm this under **WooCommerce → Status** — Empora lists itself as HPOS-compatible.
 
-## Hosting notes
+## Hosting notes {#hosting-notes}
 
 - **Outbound HTTPS** must be allowed so the plugin can reach the license/update server for activation and validation.
 - Standard WooCommerce hosting (PHP {compatibility.phpMinimum} or newer, MySQL or MariaDB) is sufficient. The core needs no special PHP extensions; some modules that generate images or barcodes work better where the common image extensions are present.
 - For large catalogues, give PHP enough memory for bulk operations (Bulk Edit, Import/Export).
 
-## Multisite
+## Multisite {#multisite}
 
 Empora runs on a standard single site. On WordPress Multisite, activate per-site as you would any WooCommerce plugin; license site-counting is keyed to site URL.
 
-## Browser support (admin)
+## Browser support (admin) {#browser-support-admin}
 
 The admin panel is a modern React application and targets current evergreen browsers (latest Chrome, Firefox, Safari, Edge).
 
-## Related
+## Related {#related}
 
 - [Installation](/getting-started/installation)
 - [Architecture](/reference/architecture)

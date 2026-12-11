@@ -18,7 +18,7 @@ Empora exposes two REST surfaces: the **backend account/billing API** (Laravel) 
 These are reference notes for developers and integrators. Day-to-day store management does not require calling these directly — the admin UI and dashboard do it for you.
 :::
 
-## Backend account API (Laravel)
+## Backend account API (Laravel) {#backend-account-api-laravel}
 
 Base URL: `https://empora-api.aoneahsan.com/api`. All routes are versioned under `v1`.
 
@@ -29,7 +29,7 @@ licences, sites, plan and store connections from a script, an assistant or your 
 route, described in OpenAPI, and reaches only what the key was given.
 :::
 
-### Auth
+### Auth {#auth}
 
 You sign in to the dashboard with Google; there is no email and password sign-in.
 
@@ -40,7 +40,7 @@ You sign in to the dashboard with Google; there is no email and password sign-in
 | `GET` | `/v1/auth/user` | Current user profile. |
 | `PATCH` | `/v1/auth/user` | Update profile. |
 
-### Licenses (account-scoped, token required)
+### Licenses (account-scoped, token required) {#licenses-account-scoped-token-required}
 
 | Method | Path | Purpose |
 |---|---|---|
@@ -48,7 +48,7 @@ You sign in to the dashboard with Google; there is no email and password sign-in
 | `GET` | `/v1/user/licenses/{id}` | One license + connected sites. |
 | `POST` | `/v1/user/licenses/{id}/deactivate-site` | Release a connected site. |
 
-### Subscription (token required)
+### Subscription (token required) {#subscription-token-required}
 
 | Method | Path | Purpose |
 |---|---|---|
@@ -60,7 +60,7 @@ which opens Polar's hosted checkout. The subscription endpoint above reports you
 and status so you can check what a licence is entitled to.
 :::
 
-### Updates & health
+### Updates & health {#updates--health}
 
 | Method | Path | Purpose |
 |---|---|---|
@@ -70,7 +70,7 @@ and status so you can check what a licence is entitled to.
 
 The **plugin-facing license endpoints** (`/v1/licenses/activate`, `/validate`, `/deactivate`) are documented separately in the [License API reference](/reference/license-api).
 
-## Plugin internal REST (WordPress)
+## Plugin internal REST (WordPress) {#plugin-internal-rest-wordpress}
 
 Inside WordPress the plugin registers routes under the **`aiowc/v1`** namespace. Each enabled module contributes its own endpoints, consumed by the React admin. For example, the Email Automation module exposes routes such as:
 
@@ -86,7 +86,7 @@ GET    /wp-json/aiowc/v1/email-automation/diagnostics
 
 These internal routes use WordPress nonce/cookie authentication and `manage_woocommerce` capability checks. They exist to serve the admin UI; the exact set depends on which modules are enabled.
 
-## Related
+## Related {#related}
 
 - [Empora for developers](../developers/index.md): the public API, assistants, webhooks and two-factor sign-in
 - [License API](/reference/license-api)

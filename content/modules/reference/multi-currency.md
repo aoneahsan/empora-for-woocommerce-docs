@@ -9,7 +9,7 @@ keywords:
   - geolocation currency
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Multi-Currency lets a store display and take payment in several currencies. A currency is a stored row carrying its symbol, formatting, exchange rate, rounding and an optional markup, and the module converts prices everywhere WooCommerce shows one.
 
@@ -19,7 +19,7 @@ Rates come from an exchange-rate provider on a schedule, with every fetch kept i
 
 It is for stores selling across borders.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                          |
 | --------------- | ---------------------------------------------------------------- |
@@ -34,11 +34,11 @@ Enabling the module creates the three tables below and schedules the rate update
 
 `registerHooks()` performs no licence check of its own; the module registry applies the entitlement gate centrally before calling it.
 
-## Settings
+## Settings {#settings}
 
 Stored under the `aiowc_mc_` prefix. The setting that matters most is `rate_provider`, which defaults to **`open_exchange_rates`**.
 
-## Currencies
+## Currencies {#currencies}
 
 | Field                                    | Meaning                                                                    |
 | ---------------------------------------- | ---------------------------------------------------------------------------- |
@@ -53,7 +53,7 @@ Stored under the `aiowc_mc_` prefix. The setting that matters most is `rate_prov
 
 Rounding and markup are what turn a raw conversion into a sane shelf price — a converted 18.47 can be presented as 18.99 rather than as the arithmetic result.
 
-## Exchange rates
+## Exchange rates {#exchange-rates}
 
 Two providers are implemented: **Open Exchange Rates** (the default) and **ExchangeRate-API**.
 
@@ -61,31 +61,31 @@ Two providers are implemented: **Open Exchange Rates** (the default) and **Excha
 
 Every fetched rate is written to a history table with its provider and timestamp, so a past conversion can be explained. The history is pruned by its own job.
 
-## Fixed prices
+## Fixed prices {#fixed-prices}
 
 Conversion can be overridden per product and currency: a fixed price row carries a regular price, a sale price and the sale window for one product or variation in one currency. Where a fixed price exists it is used instead of converting, which is how a store sets a round local price rather than a converted one.
 
-## Payment gateways
+## Payment gateways {#payment-gateways}
 
 Gateways can be configured per currency, and `woocommerce_available_payment_gateways` is filtered accordingly — so a gateway that cannot settle in the selected currency is not offered rather than failing at the end of checkout.
 
-## Detection and switching
+## Detection and switching {#detection-and-switching}
 
 The customer's currency is held in a cookie lasting 30 days. It can be detected from their location, suggested to them, or switched explicitly — each backed by its own public route. A currency switcher is available as a widget and as the `[aiowc_currency_switcher]` shortcode.
 
-## SEO handling
+## SEO handling {#seo-handling}
 
 The module hooks `get_canonical_url`, `woocommerce_structured_data_product`, and Yoast's `wpseo_canonical` and `wpseo_sitemap_entry`. The intent is that a crawler sees one canonical page with consistent structured data rather than a different price per visit.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Multi-Currency** tab manages the currencies — creating, editing, bulk actions, setting the default — shows an overview, lists the rate providers and their configuration state, sets a rate by hand, triggers a rate update, shows rate history per currency, manages per-product fixed prices, and configures gateway availability per currency.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope.
 
-### Administrator routes — `manage_woocommerce`
+### Administrator routes — `manage_woocommerce` {#administrator-routes--manage_woocommerce}
 
 | Method            | Path                                             | Purpose                                   |
 | ----------------- | ------------------------------------------------ | ------------------------------------------- |
@@ -104,7 +104,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | PATCH / PUT /POST | `/multi-currency/gateways/{gateway_id}`          | Set a gateway's mode.                      |
 | GET / PATCH / PUT / POST | `/multi-currency/settings`                | Read and write the settings.               |
 
-### Storefront routes — public, rate-limited
+### Storefront routes — public, rate-limited {#storefront-routes--public-rate-limited}
 
 | Method | Path                        | Purpose                                              |
 | ------ | --------------------------- | ------------------------------------------------------ |
@@ -119,7 +119,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 The batch route exists so a catalogue page converts in one request rather than one per product.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Area          | Hooks                                                                                                    |
 | ------------- | ------------------------------------------------------------------------------------------------------------ |
@@ -137,7 +137,7 @@ The batch route exists so a catalogue page converts in one request rather than o
 
 The variation prices **hash** filter matters: without it WooCommerce would cache one currency's variation prices and serve them to everyone.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                                     | Holds                                                                                        |
 | ----------------------------------------- | ------------------------------------------------------------------------------------------------ |
@@ -145,7 +145,7 @@ The variation prices **hash** filter matters: without it WooCommerce would cache
 | `{prefix}aiowc_exchange_rate_history`     | Every rate fetched: the currency, the base, the rate, the provider and when.                  |
 | `{prefix}aiowc_currency_fixed_prices`     | Per-product, per-currency overrides: regular and sale price and the sale window.               |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                                       | Work                                                        |
 | ------------------------------------------ | ------------------------------------------------------------- |
@@ -154,7 +154,7 @@ The variation prices **hash** filter matters: without it WooCommerce would cache
 
 They run on Action Scheduler. The module registers its own interval set — hourly, twice daily, daily and weekly — so the update frequency is a store's choice rather than fixed.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                                   | Purpose                                                             |
 | -------------------------------------- | --------------------------------------------------------------------- |
@@ -165,15 +165,15 @@ They run on Action Scheduler. The module registers its own interval set — hour
 
 This module also **provides** `aiowc_get_enabled_currencies` and `aiowc_get_exchange_rate`, which [Gift Cards & Store Credit](/modules/reference/gift-cards) reads to price a card in the customer's currency.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `multi_currency` is an on/off grant with no cap on the number of currencies, rates or fixed prices.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - **Automatic rate updates need an API key for one of the two providers, and none is supplied.** Without a key the scheduled job fetches nothing and rates stay where they were last set, silently. Set rates by hand, or add a key. The providers list endpoint reports which are configured, so this is checkable.
 - The module filters product prices with the same WooCommerce hooks the two pricing modules use. Running Multi-Currency alongside [Dynamic Pricing](/modules/reference/dynamic-pricing) or [Dynamic Pricing Rules](/modules/reference/dynamic-pricing-rules) means several filters adjusting one price, and the outcome depends on filter order.

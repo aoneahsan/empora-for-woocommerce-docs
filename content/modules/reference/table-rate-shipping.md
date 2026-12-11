@@ -9,7 +9,7 @@ keywords:
   - csv shipping rates
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Table Rate Shipping adds a WooCommerce shipping method whose cost is looked up in a table of bands. A table rate names the property being measured — price, weight or quantity — and holds rows saying what to charge between a minimum and a maximum value, optionally narrowed to a country, state or postcode.
 
@@ -19,7 +19,7 @@ Rows are typed in or imported from CSV, which is how a carrier's published rate 
 
 It is for stores whose postage is a published table rather than a rule.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                             |
 | --------------- | ------------------------------------------------------------------- |
@@ -33,7 +33,7 @@ It is for stores whose postage is a published table rather than a rule.
 
 Enabling the module creates the two tables below and seeds the defaults. `registerHooks()` returns early when the licence does not grant `table-rate-shipping`.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_tr_settings`.
 
@@ -43,7 +43,7 @@ Stored in the bundled option row `aiowc_tr_settings`.
 
 With `enable_method` off the method is not registered at all, so it disappears from every zone; the REST routes still answer, which keeps the admin screen usable. Everything else about a rate — its bands, its scope, its fees — is table data rather than a setting.
 
-## Table rates
+## Table rates {#table-rates}
 
 A table rate is the method's configuration for one zone:
 
@@ -56,7 +56,7 @@ A table rate is the method's configuration for one zone:
 | `handling_fee`       | Added to whatever the matching band produced.                                 |
 | `is_active`          | Whether the rate is offered.                                                  |
 
-## Bands
+## Bands {#bands}
 
 Each band row belongs to one table rate:
 
@@ -69,7 +69,7 @@ Each band row belongs to one table rate:
 | `label`                     | An optional label for the row.                                           |
 | `sort_order`                | The order rows are considered in.                                        |
 
-## CSV import
+## CSV import {#csv-import}
 
 `POST /shipping/import-rates` takes a CSV body and **adds and updates** the bands for one table rate. It deletes nothing unless `replace_existing` is sent true.
 
@@ -87,11 +87,11 @@ An empty cell becomes an empty value rather than a zero, except `cost` and `per_
 
 🔴 **`replace_existing: true` deletes every existing band on that rate first.** That is how the admin editor saves a whole card, and it is available to the import, but it is no longer what an import does by omission. One safety rule applies to it: **a replace over a file containing any invalid row writes nothing at all**, because applying the readable half would delete the bands the damaged half was meant to carry.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Table Rate Shipping** tab lists the table rates, creates and edits them, clones one, and imports a CSV of bands into a chosen rate. A test tool posts a sample cart to `/shipping/test-rate` and shows which band matched and what it would charge.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1`, answer with the `{ success, data, message }` envelope, and require `manage_woocommerce`.
 
@@ -107,7 +107,7 @@ All routes are on `aiowc/v1`, answer with the `{ success, data, message }` envel
 
 These share the `/shipping/` prefix with [Conditional Shipping Rules](/modules/reference/shipping-rules), but the two modules use different sub-paths — `/shipping/table-rates` and `/shipping/rules` — so neither shadows the other.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                       | What the module does                                          |
 | ------------------------------------------ | --------------------------------------------------------------- |
@@ -115,37 +115,37 @@ These share the `/shipping/` prefix with [Conditional Shipping Rules](/modules/r
 | `woocommerce_shipping_methods`             | Registers the method so it can be added to a zone.             |
 | `woocommerce_update_options_shipping_*`    | Saves the method's instance settings.                          |
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                             | Holds                                                                                                |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------ |
 | `{prefix}aiowc_table_rates`       | The rate itself: name, zone, what the bands measure, priority, handling fee, active flag.             |
 | `{prefix}aiowc_rate_conditions`   | The bands: min and max value, cost, per-item cost, destination narrowing, label, sort order.          |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 This module schedules no background jobs. Rates are read at checkout and written by an administrator; nothing needs to run on a timer.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                | Fired when                           |
 | ------------------- | -------------------------------------- |
 | `aiowc_track_event` | The module is enabled or disabled.   |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `table-rate-shipping` is an on/off grant with no cap on the number of table rates or bands.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally. A disabled module reports that it is disabled.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - There is no export, so a rate card that was imported cannot be downloaded back out.
 - A `replace_existing` import still has no confirmation step and no undo. It is opt-in rather than the default, which is the safeguard; there is no second one.
 
-## Changed on 2026-09-13
+## Changed on 2026-09-13 {#changed-on-2026-09-13}
 
 Three CSV-import behaviours this page previously recorded are fixed. All three could corrupt or destroy a
 merchant's rate card without reporting anything:

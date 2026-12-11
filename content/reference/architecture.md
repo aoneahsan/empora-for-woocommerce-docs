@@ -14,7 +14,7 @@ sidebar_position: 2
 
 Empora is a small ecosystem. This page explains how the pieces fit together so developers and technical store owners know what runs where.
 
-## The three surfaces
+## The three surfaces {#the-three-surfaces}
 
 ```mermaid
 flowchart LR
@@ -34,7 +34,7 @@ flowchart LR
 
 You install only the **plugin**. The **web app** and **API** are hosted services.
 
-## 1. The WordPress plugin
+## 1. The WordPress plugin {#1-the-wordpress-plugin}
 
 The plugin (`empora-for-woocommerce`) is organised around a **module registry**:
 
@@ -49,7 +49,7 @@ The plugin (`empora-for-woocommerce`) is organised around a **module registry**:
 
 The admin UI is a **React** application (built with Vite) embedded in the WordPress admin, talking to the plugin's REST endpoints.
 
-## 2. The marketing + dashboard web app
+## 2. The marketing + dashboard web app {#2-the-marketing--dashboard-web-app}
 
 A **React 19 + Vite + TanStack Router** application (`empora.aoneahsan.com`) that serves:
 
@@ -60,7 +60,7 @@ A **React 19 + Vite + TanStack Router** application (`empora.aoneahsan.com`) tha
 
 A **Capacitor** wrapper packages this same web build into a mobile app shell (Android/iOS projects are committed; mobile is a thin wrapper around the web experience).
 
-## 3. The backend API
+## 3. The backend API {#3-the-backend-api}
 
 A **Laravel 12 + Nova 5** application providing:
 
@@ -72,15 +72,15 @@ A **Laravel 12 + Nova 5** application providing:
 
 See the [REST API](/reference/rest-api) and [License API](/reference/license-api) references for the concrete endpoints.
 
-## Shared packages
+## Shared packages {#shared-packages}
 
 The monorepo also contains shared TypeScript packages — UI primitives, authentication helpers, observability, file-upload and shared types — reused by both the web app and the plugin admin, so the two surfaces behave the same way without duplicating code.
 
-## Why a module registry
+## Why a module registry {#why-a-module-registry}
 
 The registry pattern is what lets Empora be "all-in-one" without being a monolith: stores enable only what they need, each module is independently testable, and the free/premium split is enforced in one place (entitlements) rather than scattered across the codebase.
 
-## Related
+## Related {#related}
 
 - [REST API](/reference/rest-api)
 - [License API](/reference/license-api)

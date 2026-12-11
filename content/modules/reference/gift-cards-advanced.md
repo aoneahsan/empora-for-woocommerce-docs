@@ -9,7 +9,7 @@ keywords:
   - gift card balance check
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Gift Cards & Vouchers is the smaller of the plugin's two gift card modules. It adds a gift card product type, issues a card with a code and a balance, applies it at the cart, and sends it to the recipient — immediately or on a scheduled date.
 
@@ -19,7 +19,7 @@ Where the larger [Gift Cards & Store Credit](/modules/reference/gift-cards) modu
 
 It is for stores wanting gift cards without the surrounding machinery.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                                |
 | --------------- | ---------------------------------------------------------------------- |
@@ -34,7 +34,7 @@ Enabling the module creates the three tables below and seeds the defaults.
 
 `registerHooks()` returns early when the licence does not grant `gift-cards-advanced`, and again when `enable_gift_cards` is off — **after** registering the REST routes, so the admin screen keeps working on a store that has turned the storefront feature off.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_gc_settings`.
 
@@ -49,7 +49,7 @@ Stored in the bundled option row `aiowc_gc_settings`.
 
 These are read once when the module starts and passed into the services, so the limits are applied by the objects that do the work rather than re-read at each call site.
 
-## The card
+## The card {#the-card}
 
 | Field                           | Meaning                                                            |
 | ------------------------------- | -------------------------------------------------------------------- |
@@ -65,15 +65,15 @@ These are read once when the module starts and passed into the services, so the 
 
 Every movement writes a transaction row carrying the amount, the type, the balance afterwards and a description, so a card's history is reconstructible.
 
-## Designs
+## Designs {#designs}
 
 A design is a name, an image URL, an HTML template, an active flag and a sort order. Designs are readable **publicly** — `GET /gift-cards-advanced/designs` is a rate-limited public route — so the storefront can show the purchaser what the card will look like before they buy it.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Gift Cards (Advanced)** tab lists the issued cards, issues one directly, and manages the designs.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope.
 
@@ -91,7 +91,7 @@ The code appears in the **path** rather than the query string on the balance and
 
 There is no update or delete route for a card. A card that should not have been issued is corrected by adjusting its balance through the admin screen, not by removing it.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                            | What the module does                                              |
 | ----------------------------------------------- | ------------------------------------------------------------------- |
@@ -104,7 +104,7 @@ There is no update or delete route for a card. A card that should not have been 
 
 **Shortcode** `[aiowc_gift_card_balance]` prints a balance lookup.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                                       | Holds                                                                                         |
 | ------------------------------------------- | ------------------------------------------------------------------------------------------------- |
@@ -114,7 +114,7 @@ There is no update or delete route for a card. A card that should not have been 
 
 The first two carry a `gc_` prefix because the plainer names belong to the separate [Gift Cards & Store Credit](/modules/reference/gift-cards) module. The two modules never share a row.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                              | Interval        | Work                                                 |
 | --------------------------------- | --------------- | ------------------------------------------------------ |
@@ -124,7 +124,7 @@ The first two carry a `gc_` prefix because the plainer names belong to the separ
 
 All three run on WP-Cron. The scheduled-delivery job registers its own interval through `cron_schedules` rather than using one of WordPress's built-in schedules.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                | Fired when                           |
 | ------------------- | -------------------------------------- |
@@ -132,15 +132,15 @@ All three run on WP-Cron. The scheduled-delivery job registers its own interval 
 
 **This module fires no gift card lifecycle events.** Nothing is dispatched when a card is issued, sent, redeemed or expires, so an integration cannot react to those. The larger [Gift Cards & Store Credit](/modules/reference/gift-cards) module fires all of them.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `gift-cards-advanced` is an on/off grant with no cap on the number of cards, transactions or designs. The amount limits are store settings.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally. A disabled module reports that it is disabled.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - **Two gift card modules ship, and both register a gift card product type.** This one and [Gift Cards & Store Credit](/modules/reference/gift-cards). Running both means two product types, two ledgers and two sets of cards that cannot be spent against each other. A store should pick one — and the other module is the fuller implementation.
 - **No lifecycle hooks are fired**, so nothing outside the module can react to a card being issued, sent, redeemed or expired.

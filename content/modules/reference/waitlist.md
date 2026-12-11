@@ -9,7 +9,7 @@ keywords:
   - product interest
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 The Waitlist module lets a shopper register interest in an out-of-stock product and be emailed when it returns. A join form is drawn on the product page, entries are held per product or variation, and the emails go out either automatically when stock returns or on demand from the admin screen.
 
@@ -17,7 +17,7 @@ It is for stores that want a queue on their out-of-stock lines and want to contr
 
 It overlaps with [Back-in-Stock Notifications](/modules/reference/stock-alerts), which does the same job with double opt-in, demand analytics and a notification log. This module is the simpler of the two: consent is a single required checkbox, and there is no opt-in confirmation step.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                 |
 | --------------- | ----------------------------------------------------- |
@@ -30,7 +30,7 @@ It overlaps with [Back-in-Stock Notifications](/modules/reference/stock-alerts),
 
 Enabling the module creates the two tables below, seeds the defaults and schedules both jobs. Disabling it unschedules them.
 
-## Settings
+## Settings {#settings}
 
 Stored in the option row `aiowc_wl_settings`, written with autoload off. They are seeded only when that row is empty.
 
@@ -45,15 +45,15 @@ Stored in the option row `aiowc_wl_settings`, written with autoload off. They ar
 
 > The settings prefix `aiowc_wl_` is shared with the [Wishlist](/modules/reference/wishlist) module, so both write to the same `aiowc_wl_settings` row. See [Known gaps](#known-gaps).
 
-## Joining
+## Joining {#joining}
 
 `WaitlistService::joinWaitlist()` refuses in this order, each with its own error code: an invalid email address, missing consent, the module being disabled, a guest when `require_login` is on, an unknown product, a product that is **already in stock**, an address already on that product's list, and a list that has reached `max_waitlist_size`. Only then is the entry written, with status `active` and consent recorded.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Product Waitlist** tab sends the back-in-stock emails. You enter a product id and an optional variation id, then either **Show who is waiting** — which reads `GET /waitlist/entries` for that product — or **Notify everyone waiting**, which goes out after a confirmation. The screen states plainly that real email reaches real customers with no undo, and reports how many were sent and how many failed.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope.
 
@@ -67,7 +67,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 `notify-all` does nothing and reports zero when the product is not in stock at the time it runs.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                     | Priority | What the module does                                                            |
 | ---------------------------------------- | -------- | ------------------------------------------------------------------------------- |
@@ -81,29 +81,29 @@ Both stock hooks respect `auto_notify`. When `notification_delay` is above zero 
 
 Email is sent with `wp_mail()`.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                                  | Holds                                                                                            |
 | -------------------------------------- | ------------------------------------------------------------------------------------------------ |
 | `{prefix}aiowc_waitlists`              | One row per waiting shopper: product, variation, user id, email, status, consent, notified date. |
 | `{prefix}aiowc_waitlist_notifications` | One row per notification sent, with an `opened_at` column.                                       |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                         | Interval | Work                                                                                                                       |
 | ---------------------------- | -------- | -------------------------------------------------------------------------------------------------------------------------- |
 | `aiowc_waitlist_check_stock` | hourly   | Walks the products with active entries and notifies the ones back in stock. Returns immediately when `auto_notify` is off. |
 | `aiowc_waitlist_cleanup`     | daily    | Removes stale entries.                                                                                                     |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `waitlist` is an on/off grant with no numeric cap. The one numeric limit is `max_waitlist_size`, a store setting, and the 50-row page cap on the entries route.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive. Otherwise it reports that it is functioning normally.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - **The settings prefix collides with Wishlist.** Both modules declare `SETTINGS_PREFIX = 'aiowc_wl_'` and both persist to `aiowc_wl_settings`. Waitlist only seeds its defaults when that row is empty, so if Wishlist is enabled first the row already exists and Waitlist's keys are never written — its service then falls back to its own hardcoded defaults and the admin cannot change them.
 - ~~No settings route and no settings screen.~~ **Fixed 2026-09-14:** the settings are editable from the **Settings** tab over `GET`/`PATCH /waitlist/settings`. 🔴 The prefix collision above still applies — a form cannot help if Wishlist owns the row the values are written to.

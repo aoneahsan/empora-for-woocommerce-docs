@@ -9,13 +9,13 @@ keywords:
   - download expiry
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 The Digital Downloads module replaces WooCommerce's own download URLs with tokenised links it owns. Each downloadable line of a paid order gets one link with its own download limit and expiry; every attempt is checked and logged; and a link can be reset or revoked from the admin API.
 
 It is for stores selling files that want per-link limits, expiry, an audit trail of who fetched what, and optional restriction by IP.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                          |
 | --------------- | -------------------------------------------------------------- |
@@ -28,7 +28,7 @@ It is for stores selling files that want per-link limits, expiry, an audit trail
 
 Enabling the module creates the three tables below, seeds the defaults and schedules the two jobs.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_dd_settings`; legacy per-key options `aiowc_dd_<key>` are migrated on first read.
 
@@ -50,17 +50,17 @@ Stored in the bundled option row `aiowc_dd_settings`; legacy per-key options `ai
 
 The settings read also returns two read-only facts for the admin screen: `watermarkAvailable` (whether this build carries the PDF toolchain) and `watermarkFallbacks` (downloads served without a watermark, option `aiowc_dd_watermark_fallbacks`).
 
-### Redirect after download
+### Redirect after download {#redirect-after-download}
 
 A response cannot both send a file and navigate, so with `redirect_after_download` on the token URL first serves a small page. It starts the real download in a hidden frame, then moves to `redirect_url` after about four seconds; both steps are also plain links, so nothing depends on scripts. The real download URL carries a nonce bound to the link's token, and the serving path refuses the token without it while the feature is on, so the page cannot be skipped. The page is not counted as a download; the download it starts is, once. An address that fails `wp_validate_redirect()` (not this site or a host in `allowed_redirect_hosts`) is not used.
 
-### PDF watermarking (premium edition)
+### PDF watermarking (premium edition) {#pdf-watermarking-premium-edition}
 
 Watermarking uses FPDI + FPDF (`setasign/fpdi`), which ship only in the premium build. The free core build leaves them out, and its admin screen hides the setting and says watermarking is part of the premium edition. When it is on, a download of a **local** `.pdf` is served as a stamped **copy** built in memory; the original file is only read, and remote files are served unstamped.
 
 🔴 **Limit:** the open-source FPDI parser cannot read a PDF whose cross-reference table is a compressed stream (common since PDF 1.5), nor an encrypted or damaged file. Such a file is served **without a watermark** — the download never fails — the failure is logged, and the admin screen shows how many downloads were served this way, with the advice to save the file as PDF 1.4. Removing the limit needs setasign's commercial PDF-Parser add-on.
 
-## How a download works
+## How a download works {#how-a-download-works}
 
 1. On `woocommerce_order_status_completed` or `woocommerce_payment_complete`, one link row is issued per downloadable line, taking its limit from `default_download_limit` and its expiry from `default_expiry_days`.
 2. `woocommerce_customer_available_downloads` is filtered so My Account and the order emails point at the token URL, `?aiowc_download=<token>`, rather than WooCommerce's own.
@@ -72,11 +72,11 @@ Watermarking uses FPDI + FPDF (`setasign/fpdi`), which ship only in the premium 
 
 Delivery uses `WC_Download_Handler::download_file_force()` for a local file when `force_download` is on, and `download_file_redirect()` otherwise. With WooCommerce inactive the request is refused with a 500 rather than served.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Downloads** tab lists active download permissions — customer, product, downloads left and access expiry — with a refresh control. It reads `GET /downloads/permissions` and directs the user to the order edit screen to change a permission. A settings card below it edits every setting above, including the redirect and, in the premium edition, the watermark.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and require `manage_woocommerce`, plus a REST nonce on cookie-authenticated requests. The customer-facing path is the token URL above, not a REST route.
 
@@ -90,7 +90,7 @@ All routes are on `aiowc/v1` and require `manage_woocommerce`, plus a REST nonce
 | GET                | `/downloads/settings`           | Read the settings above.                                              | –             |
 | PUT / PATCH / POST | `/downloads/settings`           | Update the settings above.                                            | –             |
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                       | Priority | What the module does                                              |
 | ------------------------------------------ | -------- | ----------------------------------------------------------------- |
@@ -103,7 +103,7 @@ All routes are on `aiowc/v1` and require `manage_woocommerce`, plus a REST nonce
 
 The module fires `aiowc_secure_download_served` with the link row and the requesting IP after a successful delivery, which other code can hook.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                                 | Holds                                                                                                |
 | ------------------------------------- | ---------------------------------------------------------------------------------------------------- |
@@ -113,17 +113,17 @@ The module fires `aiowc_secure_download_served` with the link row and the reques
 
 There is no admin route for editing the restriction rows; the table is read by the access check but written to only outside this module's REST surface.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                                   | Schedule | Work                                                       |
 | -------------------------------------- | -------- | ---------------------------------------------------------- |
 | `aiowc_digital_downloads_expire_links` | Hourly   | Marks links past their expiry.                             |
 | `aiowc_digital_downloads_cleanup`      | Daily    | Deletes log rows older than `cleanupDays` (minimum 1 day). |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `digital_downloads` is an on/off grant with no licence-side quota. The limits a customer meets — downloads per link, days of validity, distinct IPs — are all store settings.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally.

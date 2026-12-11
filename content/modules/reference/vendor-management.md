@@ -9,7 +9,7 @@ keywords:
   - vendor payouts
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 The Vendor module turns a single store into a marketplace. Vendors own products, an order is split into per-vendor lines when it is placed, commission is calculated when the order completes, and the balance owed is settled through payouts an administrator opens and marks complete.
 
@@ -17,7 +17,7 @@ Each vendor gets a public store page at `/vendor/{slug}/`, a **Vendor Dashboard*
 
 It is for stores selling other people's stock. Money movement is recorded, not executed: the module opens a payout, records a transaction reference and marks it complete or failed — no payment provider ships with it.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                          |
 | --------------- | -------------------------------------------------------------- |
@@ -30,11 +30,11 @@ It is for stores selling other people's stock. Money movement is recorded, not e
 
 Enabling the module creates the five tables below, seeds the defaults, adds the `aiowc_vendor` role, schedules both jobs and flags the rewrite rules to be flushed on the next `init`. Disabling it unschedules the jobs.
 
-## The vendor role
+## The vendor role {#the-vendor-role}
 
 `onEnable()` adds an `aiowc_vendor` WordPress role with `read`, `edit_products`, `delete_products` and `upload_files`, and explicitly **without** `publish_products`, `edit_posts`, `delete_posts` or `view_woocommerce_reports`. A vendor can therefore draft and edit products but not publish them, which is what makes approval meaningful.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_vm_settings`; legacy per-key options are migrated on first read.
 
@@ -54,7 +54,7 @@ Stored in the bundled option row `aiowc_vm_settings`; legacy per-key options are
 
 The last two are read once, when hooks are registered: turning either off means the matching hooks are never attached.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Multi-Vendor Management** tab is one screen with two tables.
 
@@ -62,7 +62,7 @@ The **Multi-Vendor Management** tab is one screen with two tables.
 
 **Pending payouts** lists open payouts and takes a transaction reference to mark one complete, or marks it failed.
 
-## Order flow
+## Order flow {#order-flow}
 
 1. **`woocommerce_checkout_order_processed`** — the order is split into one vendor-order line per item that belongs to a vendor.
 2. **`woocommerce_order_status_completed`** — the split is re-run (it is idempotent) and each pending line has its commission calculated: the commission amount and the vendor's earning are written onto the line and into the commission table, and the vendor's totals are updated.
@@ -70,13 +70,13 @@ The **Multi-Vendor Management** tab is one screen with two tables.
 
 Voiding happens only through that hourly pass. No hook fires on `woocommerce_order_status_cancelled` or `_refunded`, so a cancelled order's commission is reversed at the next reconciliation rather than immediately.
 
-## Payouts
+## Payouts {#payouts}
 
 `createPayout()` opens a payout for a vendor's unpaid balance. `runPayoutCycle()` walks the vendors whose balance is at or above `minimum_payout_amount`, skipping any vendor that already has a pending payout, and opens one each. A payout is then completed with a transaction reference, or failed with a note; both record the acting administrator and the time.
 
 The payout job is scheduled daily but only acts when `payout_schedule` says it is due, comparing against the last run in the site's timezone.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1`. The vendor CRUD routes answer **bare** rather than in the envelope; the rest use `{ success, data, message }`.
 
@@ -101,7 +101,7 @@ All routes are on `aiowc/v1`. The vendor CRUD routes answer **bare** rather than
 | PUT / PATCH / POST | `/vendors/settings`                   | Update the settings above.                                                   | `manage_woocommerce` | –                  |
 | GET                | `/vendors/me`                         | The signed-in vendor's own dashboard data.                                   | Signed-in user       | –                  |
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                            | Priority | What the module does                                                        |
 | ----------------------------------------------- | -------- | --------------------------------------------------------------------------- |
@@ -122,7 +122,7 @@ All routes are on `aiowc/v1`. The vendor CRUD routes answer **bare** rather than
 | `[empora_vendor_dashboard]` | The signed-in vendor's dashboard. |
 | `[empora_vendor_register]`  | The vendor application form.      |
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                              | Holds                                                                                                                                                                                                                                               |
 | ---------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -132,14 +132,14 @@ All routes are on `aiowc/v1`. The vendor CRUD routes answer **bare** rather than
 | `{prefix}aiowc_vendor_payouts`     | Payouts: amount, method, details, transaction id, status, notes, who processed it and when.                                                                                                                                                         |
 | `{prefix}aiowc_vendor_commissions` | The commission record behind each line: rate, type, amount, earning, status, payout id, calculated and paid times.                                                                                                                                  |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                                 | Interval | Work                                                                                   |
 | ------------------------------------ | -------- | -------------------------------------------------------------------------------------- |
 | `aiowc_vendor_commissions_reconcile` | hourly   | Calculates or voids up to 100 pending order lines the live hooks missed.               |
 | `aiowc_vendor_payouts_process`       | daily    | Runs the payout cycle when `payout_schedule` says it is due, and records the run time. |
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                                 | Fired when                                   |
 | ------------------------------------ | -------------------------------------------- |
@@ -150,15 +150,15 @@ All routes are on `aiowc/v1`. The vendor CRUD routes answer **bare** rather than
 | `aiowc_vendor_payout_completed`      | A payout is marked complete.                 |
 | `aiowc_vendor_payout_failed`         | A payout is marked failed.                   |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `vendor_management` is an on/off grant with no cap on vendors, products or payouts. The numeric limits are store settings and constants: the minimum payout amount, the payout schedule, and the 100-line reconciliation batch.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive. Otherwise it reports that it is functioning normally.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - **No payment is executed.** Completing a payout records a transaction reference an administrator supplies; nothing is sent to a payment provider.
 - `commission_type` accepts `tiered`, and the vendor and product records carry a type each, but there is no tier table — a tiered rate has nowhere to define its bands.

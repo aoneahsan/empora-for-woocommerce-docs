@@ -9,7 +9,7 @@ keywords:
   - search suggestions
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Smart Product Search attaches to the store's existing search input and adds autocomplete beneath it. Suggestions come from a table that mixes two sources: entries an administrator added by hand, and entries the module derived from what customers actually searched for.
 
@@ -19,7 +19,7 @@ It also caches result sets by query, with a hit count — so a popular search is
 
 It is for stores wanting a better search box without replacing their search form.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                          |
 | --------------- | ---------------------------------------------------------------- |
@@ -34,7 +34,7 @@ Enabling the module creates the three tables below, seeds the defaults and sched
 
 `registerHooks()` returns early when the licence does not grant `smart-search`.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_ss_settings`.
 
@@ -52,7 +52,7 @@ Stored in the bundled option row `aiowc_ss_settings`.
 
 `input_selector` is the setting that decides whether this module works at all on a given theme. It defaults to WordPress's standard search input; a theme using a different name or a custom component needs the selector changed to match.
 
-## Suggestions
+## Suggestions {#suggestions}
 
 | Field         | Meaning                                                                 |
 | ------------- | ------------------------------------------------------------------------- |
@@ -64,7 +64,7 @@ Stored in the bundled option row `aiowc_ss_settings`.
 
 Because `source` distinguishes hand-written from derived suggestions, an administrator's entries are not overwritten by what the job derives.
 
-## Query logging and trending
+## Query logging and trending {#query-logging-and-trending}
 
 Every search writes a row carrying the query, a **normalised** form of it, the result count, the product clicked if any, the session and the user where signed in.
 
@@ -72,15 +72,15 @@ Normalising matters: it is what lets "Red Shoes", "red shoes" and "red  shoes" c
 
 The trending job runs daily and turns that log into weighted suggestions. Records are pruned to `analytics_retention` days.
 
-## Caching
+## Caching {#caching}
 
 A cache row holds a query, its results and an expiry, plus a **hit count** that increments on every use. That count is genuinely useful: it identifies which queries carry the traffic, which is the set worth optimising.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Smart Search** tab has three sections: **Suggestions** manages the suggestion list, adding and removing entries; **Analytics** presents the search record; and **Settings** edits all nine settings above, including `input_selector`. Each is URL-preserved, so a refresh returns to the same one.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope.
 
@@ -97,7 +97,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 The settings pair was added on 2026-09-13; before that the nine settings could not be read or written over REST at all. A write updates only the keys it sends, and values are clamped to their documented bounds — `max_suggestions` to 50, `autocomplete_delay` to a floor of 50 ms — so an out-of-range value is corrected rather than rejected. Sending an empty `input_selector` restores the default rather than storing a selector that would match nothing.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                  | What the module does                                             |
 | --------------------- | ------------------------------------------------------------------ |
@@ -108,7 +108,7 @@ A deliberately small surface: the module attaches to the theme's existing input 
 
 The module registers **no shortcode**.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                                   | Holds                                                                                       |
 | --------------------------------------- | ----------------------------------------------------------------------------------------------- |
@@ -118,7 +118,7 @@ The module registers **no shortcode**.
 
 The query table carries a `smart_search_` prefix because [Advanced Product Filters](/modules/reference/filters-advanced) owns the plainer `aiowc_search_queries`. The two never share a row.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                                | Interval | Work                                                            |
 | ----------------------------------- | -------- | ----------------------------------------------------------------- |
@@ -129,7 +129,7 @@ Both run on WP-Cron, first scheduled an hour after the module is enabled.
 
 ⚠️ Note the trending job's hook is `aiowc_search_trending` — without a `smart_search` prefix — while its sibling index job is prefixed. That is worth knowing when reading a cron listing.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                | Fired when                           |
 | ------------------- | -------------------------------------- |
@@ -137,22 +137,22 @@ Both run on WP-Cron, first scheduled an hour after the module is enabled.
 
 The module fires no search events and exposes no relevance filter.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `smart-search` is an on/off grant with no cap on suggestions, queries or cached rows. The retention window and suggestion count are store settings.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally. A disabled module reports that it is disabled.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - `analytics_retention` cannot be set to `0`. The trending job documents `0` as "keep the full search history" and implements it, but the route's minimum is `1`, so the escape hatch is unreachable from any admin screen. The tab offers 1–3650 days.
 - **Two search modules ship and both maintain their own data.** This one and [AJAX Live Search](/modules/reference/search) each keep a separate query log and rebuild job. Running both indexes the catalogue twice and splits the record of what customers searched for. A store should pick one — and the other module additionally offers synonyms, click tracking and an index-weight column.
 - **Three modules hook `pre_get_posts` to change the product query** — this one, [Product Filters](/modules/reference/product-filters) and [Advanced Product Filters](/modules/reference/filters-advanced). Running more than one means several modules rewriting the same query.
 - Search queries are stored with a session id and, for signed-in customers, a user id, retained 90 days by default. That belongs in the store's privacy notice.
 
-## Changed on 2026-09-13
+## Changed on 2026-09-13 {#changed-on-2026-09-13}
 
 - 🔴 **Autocomplete never worked on any theme, for a reason this page did not name.** The frontend was pointed at `aiowc/v1/search/autocomplete` and `.../search/results`, and neither route exists — this module registers `/smart-search/autocomplete` and `/smart-search/results`. Every request 404'd regardless of the theme or the selector. That is now fixed, and it, rather than `input_selector`, is the likely reason the module looked dead.
 - **`input_selector` no longer fails silently.** There is a documented fallback chain, and a console warning naming which case applied — invalid CSS, a fallback substituted, or nothing matched at all. The warning is shown only to `WP_DEBUG` sites and users who can manage WooCommerce, so it reaches whoever can fix it and never a shopper. Every fallback requires `name="s"`, the WordPress search query var, so the chain cannot bind to an unrelated input.

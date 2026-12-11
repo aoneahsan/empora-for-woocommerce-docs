@@ -9,7 +9,7 @@ keywords:
   - anti sniping
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Auctions adds an auction product type with three bidding models. A **standard** auction takes the highest bid. A **proxy** auction takes a customer's maximum and bids on their behalf up to it, so they win at the smallest increment over the next bidder rather than at their ceiling. A **sealed** auction hides every bid until the auction closes.
 
@@ -19,7 +19,7 @@ When an auction ends, a winner is resolved, given a payment window and reminded;
 
 It is for stores selling by competitive bidding.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                      |
 | --------------- | ------------------------------------------------------------ |
@@ -35,11 +35,11 @@ Enabling the module creates the four tables below and schedules five jobs.
 
 `registerHooks()` performs no licence check of its own; the module registry applies the entitlement gate centrally. It registers the product type, the frontend, the jobs and the WooCommerce email classes.
 
-## Settings
+## Settings {#settings}
 
 This module declares no `DEFAULTS` constant. Settings are read and written through `GET`/`PUT /auctions/settings`, and most of what governs an auction lives on the auction row itself.
 
-## The auction
+## The auction {#the-auction}
 
 | Field                                              | Meaning                                                                     |
 | -------------------------------------------------- | ----------------------------------------------------------------------------- |
@@ -61,7 +61,7 @@ This module declares no `DEFAULTS` constant. Settings are read and written throu
 
 Keeping `original_end_datetime` alongside `end_datetime` is what makes an extended auction auditable — you can see it was extended, and by how much.
 
-## Bids
+## Bids {#bids}
 
 | Field                              | Meaning                                                             |
 | ---------------------------------- | --------------------------------------------------------------------- |
@@ -73,19 +73,19 @@ Keeping `original_end_datetime` alongside `end_datetime` is what makes an extend
 
 Bidding is rate-limited, through the `aiowc_auction_max_bids_per_minute` filter.
 
-## Ending an auction
+## Ending an auction {#ending-an-auction}
 
 A closing job runs **every minute**, which is what makes an auction end at its stated time rather than at the next hourly tick. It resolves the winner, sets the winning price, and issues the pay-now token.
 
 Where no bid met the reserve, the auction ends with no winner and — if `allow_auto_relist` is set — relists itself. Where the winner does not pay within `payment_due_hours`, reminders go out on configurable thresholds and the store can offer the item to the next bidder.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Auctions** tab lists and manages auctions — start, end, cancel, relist, in bulk or one at a time — shows statistics and a winners list, offers a second chance or sends a payment reminder, browses bids by auction or by user, exports auctions, and reads an auction's log.
 
 It also carries **diagnostics with a repair action**: `GET /auctions/diagnostics` reports inconsistencies and `POST /auctions/diagnostics/repair` fixes named ones. That is unusual in this plugin and useful for a module whose state is driven by timed jobs.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope. All the administrator routes require `manage_woocommerce`.
 
@@ -112,7 +112,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 Requiring a `reason` to retract a bid or cancel an auction is a deliberate choice: both are interventions in a competitive process, and the reason is recorded.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Area          | Hooks                                                                                            |
 | ------------- | ---------------------------------------------------------------------------------------------------- |
@@ -131,7 +131,7 @@ Requiring a `reason` to retract a bid or cancel an auction is a deliberate choic
 
 The cart hooks matter because an auction win is not an ordinary add-to-cart: the quantity is fixed at one and the price is the winning price, so the customer cannot change either.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                                | Holds                                                                                    |
 | ------------------------------------ | ------------------------------------------------------------------------------------------ |
@@ -140,7 +140,7 @@ The cart hooks matter because an auction win is not an ordinary add-to-cart: the
 | `{prefix}aiowc_auction_watchlist`    | Which customers are watching which auctions.                                              |
 | `{prefix}aiowc_auction_logs`         | The auction's history, pruned on a retention filter.                                      |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                              | Interval         | Work                                                          |
 | --------------------------------- | ---------------- | --------------------------------------------------------------- |
@@ -152,7 +152,7 @@ The cart hooks matter because an auction win is not an ordinary add-to-cart: the
 
 The every-minute closing job is the one to check first when auctions do not end on time: it depends on WP-Cron actually firing, which on a low-traffic site means a real system cron rather than page-visit-triggered cron.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 Lifecycle: `aiowc_auction_created`, `_updated`, `_deleted`, `_status_changed`, `_extended`, `_bid_placed`, `_user_outbid`, `_buy_now`, `_auto_relist`, `aiowc_sealed_bids_revealed`.
 
@@ -160,15 +160,15 @@ Notifications: `aiowc_auction_started_notification`, `_ended_notification`, `_en
 
 Filters: `aiowc_auction_max_bids_per_minute`, `aiowc_auction_log_retention_days`, `aiowc_ending_soon_notification_windows`, `aiowc_payment_reminder_thresholds`.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `auctions` is an on/off grant with no cap on auctions, bids or watchlist entries. The bid rate limit is a filter.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally. The diagnostics route gives considerably more detail, including inconsistencies it can repair.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - **Every bid stores the bidder's IP address and user agent.** That is defensible for an auction — it is the record that makes shill bidding and disputes investigable — and it must appear in the store's privacy notice. Since 2026-09-13 it is bounded: the cleanup job nulls `ip_address` and `user_agent` on bids older than `aiowc_auction_bid_retention_days`, which defaults to whatever `aiowc_auction_log_retention_days` resolves to, so a store has one retention knob unless it deliberately wants two.
 - 🔴 **The bid row itself is kept, and only the two identifying columns are cleared.** The row is the auction's record of a completed sale; deleting it would rewrite a settled result.

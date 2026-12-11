@@ -9,7 +9,7 @@ keywords:
   - bundle rules
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Product Bundles (Enhanced) attaches a bundle to an existing WooCommerce product and lets the customer configure it before adding it to the cart. Pricing is either **dynamic** — the sum of what was chosen, with optional percentage discounts — or a **fixed** price for the whole bundle regardless of contents.
 
@@ -19,7 +19,7 @@ The bundle can be placed with a shortcode as well as on the product page, so it 
 
 It is for stores where a bundle is configured rather than simply bought.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                            |
 | --------------- | ------------------------------------------------------------------ |
@@ -34,7 +34,7 @@ Enabling the module creates the three tables below, seeds the defaults and sched
 
 `registerHooks()` returns early twice: once when the licence does not grant `bundles-enhanced`, and again when `enable_bundles` is off — so switching that setting off takes the REST routes and every hook out of the request entirely. It also **reconciles the sync job on every request**: if `sync_inventory_hourly` is on the job is scheduled, and if it is off the job is unscheduled, so changing the setting takes effect without any further action.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_pb_settings`.
 
@@ -43,7 +43,7 @@ Stored in the bundled option row `aiowc_pb_settings`.
 | `enable_bundles`        | `true`  | Master switch. Off means no hooks, no routes and no bundle UI.           |
 | `sync_inventory_hourly` | `true`  | Whether the hourly inventory sync runs. Reconciled on every request.     |
 
-## Bundles
+## Bundles {#bundles}
 
 | Field                     | Meaning                                                                      |
 | ------------------------- | ------------------------------------------------------------------------------ |
@@ -58,17 +58,17 @@ Stored in the bundled option row `aiowc_pb_settings`.
 
 Each item names a product and optionally a variation, with a default, minimum and maximum quantity, an optional flag, its own discount percentage, and a sort order.
 
-## Rules
+## Rules {#rules}
 
 A bundle may carry rules in its own table, each a rule type with a stored value. They are evaluated by the builder service when a configuration is submitted, so a configuration that breaks a rule is refused before it reaches the cart rather than being corrected afterwards.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Bundles (Enhanced)** tab lists the bundles with paging, creates and edits them, and manages each bundle's items. Deletions are confirmed before they happen, and the list has explicit empty, pending and error states rather than a blank table while loading.
 
 The module also adds a panel to the WooCommerce **product edit screen**, so a bundle can be configured from the product it belongs to.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope.
 
@@ -84,7 +84,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 `/configure` is what lets the builder show a running price as the customer chooses, without committing anything to the cart.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                          | What the module does                                              |
 | --------------------------------------------- | ------------------------------------------------------------------- |
@@ -99,7 +99,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 **Shortcode** `[aiowc_bundle]` renders a bundle builder anywhere on the site.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                                | Holds                                                                                                       |
 | ------------------------------------ | ------------------------------------------------------------------------------------------------------------- |
@@ -109,7 +109,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 The first two carry a `pb_` prefix because the plainer names belong to the separate [Product Bundles](/modules/reference/bundles) module. Each module owns its own tables and neither reads the other's.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                            | Interval | Work                                                              |
 | ------------------------------- | -------- | ------------------------------------------------------------------- |
@@ -117,7 +117,7 @@ The first two carry a `pb_` prefix because the plainer names belong to the separ
 
 The job runs on WP-Cron, and is scheduled or unscheduled to match `sync_inventory_hourly` on every request.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                | Fired when                           |
 | ------------------- | -------------------------------------- |
@@ -125,15 +125,15 @@ The job runs on WP-Cron, and is scheduled or unscheduled to match `sync_inventor
 
 The module exposes no filter for bundle pricing or for adding a rule type.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `bundles-enhanced` is an on/off grant with no cap on the number of bundles, items or rules.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally. A disabled module reports that it is disabled.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - **Two bundle modules ship, and both can be on at once.** This one and [Product Bundles](/modules/reference/bundles) both hook the cart and both price bundles. Nothing detects that both are active, so a store should pick one.
 - The rule types a bundle may carry are stored as free-form type-and-value rows with no filter for extending them, so a constraint the builder does not already implement cannot be added without modifying the module.

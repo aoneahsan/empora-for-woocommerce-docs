@@ -16,13 +16,13 @@ import PlanTable from '@site/src/components/PlanTable';
 
 A license is **only** required to enable premium modules. The free core never needs one.
 
-## Where licenses come from
+## Where licenses come from {#where-licenses-come-from}
 
 Buy a plan on the product website: [empora.aoneahsan.com/pricing](https://empora.aoneahsan.com/pricing). The pricing page shows the current plans and what each one includes. After purchase, your licence key appears in [your account](https://empora.aoneahsan.com/dashboard/license).
 
 <PlanTable />
 
-## Activate inside WordPress
+## Activate inside WordPress {#activate-inside-wordpress}
 
 1. Go to **Empora → Plan**.
 2. Paste your license key.
@@ -36,7 +36,7 @@ The plugin calls the license server to activate the key for this site. On succes
 
 Once activated, premium modules become available to toggle on under **Empora → Modules**.
 
-## How activation works (under the hood)
+## How activation works (under the hood) {#how-activation-works-under-the-hood}
 
 The plugin talks to the backend License API:
 
@@ -50,14 +50,14 @@ Activation binds the license to your site URL and counts against the plan's site
 
 See the [License API reference](/reference/license-api) for the full contract.
 
-## Managing sites
+## Managing sites {#managing-sites}
 
 You can connect a license to multiple sites up to the plan limit. To free a slot:
 
 - **From WordPress:** **Empora → Plan → Deactivate** on the site you want to release.
 - **From your account:** [empora.aoneahsan.com/dashboard/license](https://empora.aoneahsan.com/dashboard/license) → deactivate a site from the connected-sites list.
 
-## Troubleshooting activation
+## Troubleshooting activation {#troubleshooting-activation}
 
 | Symptom | Likely cause | Fix |
 |---|---|---|

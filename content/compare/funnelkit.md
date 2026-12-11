@@ -12,7 +12,7 @@ A checkout, funnel and marketing-automation suite for WooCommerce, sold as yearl
 
 **Last checked 2026-12-08.** <a href="https://funnelkit.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/funnelkit).
 
-## What it costs there
+## What it costs there {#what-it-costs-there}
 
 - **Basic: $99.50 a year.** 1 site. Introductory price, normally $129; renews at full price. <a href="https://funnelkit.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
 - **Plus: $149.50 a year.** 2 sites. Introductory, normally $299; renews at full price. <a href="https://funnelkit.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
@@ -21,7 +21,7 @@ A checkout, funnel and marketing-automation suite for WooCommerce, sold as yearl
 
 Empora's own plans are on the [pricing page](/pricing).
 
-## Where each job goes in Empora
+## Where each job goes in Empora {#where-each-job-goes-in-empora}
 
 | What their pages state | The Empora module |
 |---|---|
@@ -30,7 +30,7 @@ Empora's own plans are on the [pricing page](/pricing).
 | Order bumps and upsells | [Order bumps and upsells](/modules/reference/upsells) |
 | Multi-step checkout (classic checkout) | [Multi-step checkout (classic checkout)](/modules/reference/multi-step-checkout) |
 
-## Moving across
+## Moving across {#moving-across}
 
 Empora has no importer for FunnelKit settings. You enter them again, module by module, so the move is safest on a staging copy of your store.
 
@@ -41,7 +41,7 @@ Empora has no importer for FunnelKit settings. You enter them again, module by m
 5. Place a test order and check the totals, the emails and the order record.
 6. Deactivate FunnelKit on the staging copy and place another test order. When that is right, repeat the same steps on the live store.
 
-## When FunnelKit is the better choice
+## When FunnelKit is the better choice {#when-funnelkit-is-the-better-choice}
 
 - A store whose main job is the funnel: one-click upsells with a rule engine, A/B testing and a visual automation builder are listed on their pricing page and go deeper than Empora's upsell module.
 - A store that wants email and SMS broadcasts and 60 or more app integrations inside the same product (Professional and up).

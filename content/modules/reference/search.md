@@ -9,7 +9,7 @@ keywords:
   - fuzzy search
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 AJAX Live Search replaces WooCommerce's search box with one that answers while the customer types. Results come from the module's **own index table** rather than from a `LIKE` query against posts, so matching is fast and the index can be weighted.
 
@@ -19,7 +19,7 @@ Searches are logged with their result counts, and a click on a result is recorde
 
 It is for stores whose catalogue is too large to browse.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                     |
 | --------------- | ----------------------------------------------------------- |
@@ -34,7 +34,7 @@ Enabling the module creates the three tables below and schedules the index rebui
 
 `registerHooks()` performs no licence check of its own; the module registry applies the entitlement gate centrally before calling it.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_als_settings`.
 
@@ -52,7 +52,7 @@ Stored in the bundled option row `aiowc_als_settings`.
 
 `search_in` is the setting worth understanding: dropping `content` makes search much stricter and usually more precise, since a word appearing anywhere in a long description no longer counts as a match.
 
-## The index
+## The index {#the-index}
 
 Each indexed row holds the object type and id, its title, content, SKU and terms, and a **weight** — so a product can be promoted or demoted in results without changing its content.
 
@@ -60,21 +60,21 @@ Matching uses MySQL's own **full-text index**, in boolean mode, and results are 
 
 The index is maintained incrementally: the module hooks `woocommerce_new_product`, `woocommerce_update_product`, `woocommerce_trash_product` and `before_delete_post`, so a product edited in the admin is re-indexed straight away rather than waiting for the rebuild job. The job is the safety net, not the mechanism.
 
-## Synonyms
+## Synonyms {#synonyms}
 
 A synonym row maps a term to a list of alternatives, stored as JSON. This is how "sofa" finds "couch", or how a customer's word for a product finds the manufacturer's. Synonyms are managed through their own routes.
 
-## Search analytics
+## Search analytics {#search-analytics}
 
 Every search writes a row with the query, the result count, the session and — when signed in — the user. `POST /search/click` then records which product was opened from that search, tying the outcome back to the query.
 
 A search with results that nobody clicks is a different problem from a search with no results, and the two are distinguishable here.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Search** tab shows an overview and the search analytics, manages synonyms, reports index statistics, triggers a rebuild, and edits the nine settings.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope.
 
@@ -94,7 +94,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 `/search/click` is a public write, which is unusual but necessary: the click happens in the customer's browser, and it carries only a log id and a product id.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                    | What the module does                                                |
 | --------------------------------------- | --------------------------------------------------------------------- |
@@ -108,7 +108,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 The module registers **no shortcode** — the search box is placed by replacing WordPress's own search form, not by being dropped into a page.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                              | Holds                                                                                          |
 | ---------------------------------- | ------------------------------------------------------------------------------------------------ |
@@ -116,7 +116,7 @@ The module registers **no shortcode** — the search box is placed by replacing 
 | `{prefix}aiowc_search_synonyms`    | Term-to-alternatives mappings, stored as JSON.                                                  |
 | `{prefix}aiowc_search_log`         | Every search: the query, result count, session, user, and the product clicked from it.          |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                          | Work                                                                 |
 | ----------------------------- | ---------------------------------------------------------------------- |
@@ -125,7 +125,7 @@ The module registers **no shortcode** — the search box is placed by replacing 
 
 Both run on Action Scheduler.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                    | Fired when                                    |
 | ----------------------- | ----------------------------------------------- |
@@ -134,15 +134,15 @@ Both run on Action Scheduler.
 
 The module exposes no filter for adjusting relevance or result ordering.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `search` is an on/off grant with no cap on the index, synonyms or log rows.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally. A disabled module reports that it is disabled.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - **Two search modules ship and both maintain their own index.** This one and [Smart Product Search](/modules/reference/smart-search) each keep a separate index, a separate query log and a separate rebuild job. Running both means indexing the catalogue twice and collecting two incomplete pictures of what customers searched for. A store should pick one.
 - The log-cleanup job has **no retention setting** — unlike the two analytics modules, how long search logs are kept is not exposed as an option.

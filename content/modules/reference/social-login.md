@@ -9,7 +9,7 @@ keywords:
   - one-click registration
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 The Social Login module lets a shopper sign in or register with Google, Facebook, Apple or X (Twitter) instead of a password. It runs a full OAuth 2.0 authorisation-code flow, stores the resulting provider link against a WordPress user, and keeps the access tokens refreshed in the background.
 
@@ -17,7 +17,7 @@ It is for stores that want fewer abandoned registrations at checkout. Each provi
 
 Buttons appear on the WooCommerce login and registration forms, on the WordPress login screen, above the checkout form, and a **Social Accounts** page is added to My Account where a customer can see and unlink what they have connected.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                     |
 | --------------- | --------------------------------------------------------- |
@@ -30,7 +30,7 @@ Buttons appear on the WooCommerce login and registration forms, on the WordPress
 
 Enabling the module creates the account table, seeds the defaults and schedules the two jobs through the plugin's job queue. Disabling it cancels them.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_sl_settings`, written with autoload off. Every provider is off by default and every credential is empty, so a freshly enabled module offers no buttons at all.
 
@@ -54,7 +54,7 @@ Stored in the bundled option row `aiowc_sl_settings`, written with autoload off.
 
 The four secret fields are encrypted before they are written, and `GET /social-login/settings` redacts them on the way out.
 
-## Providers
+## Providers {#providers}
 
 | Provider | Authorisation endpoint                 | Scope requested         |
 | -------- | -------------------------------------- | ----------------------- |
@@ -67,7 +67,7 @@ Apple has no profile endpoint; the profile is parsed out of the returned `id_tok
 
 Every flow generates a 32-character `state`, stores it in a transient with its provider, and refuses the callback when the state is missing, expired, or belongs to a different provider.
 
-## How a login resolves to a user
+## How a login resolves to a user {#how-a-login-resolves-to-a-user}
 
 `AccountService::processLogin()` works in a fixed order:
 
@@ -77,7 +77,7 @@ Every flow generates a 32-character `state`, stores it in a transient with its p
 
 Unlinking refuses to remove a customer's last social account unless they have set a password, so an account cannot be locked out of itself.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Social Login** tab is one screen:
 
@@ -87,7 +87,7 @@ The **Social Login** tab is one screen:
 
 It calls `GET /social-login/settings` and `PUT /social-login/settings`.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope.
 
@@ -103,7 +103,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET                | `/social-login/settings`             | Settings with secrets redacted, per-provider counts, callback URL. | `manage_woocommerce`    | –                           |
 | PUT / PATCH / POST | `/social-login/settings`             | Update settings; secrets are encrypted before storage.             | `manage_woocommerce`    | –                           |
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                           | What the module does                                                    |
 | ---------------------------------------------- | ----------------------------------------------------------------------- |
@@ -118,13 +118,13 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 `AvatarService` filters `get_avatar_url` and `pre_get_avatar_data` so a linked provider's picture can be used as the user's avatar.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                           | Holds                                                                                                                                                                                             |
 | ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `{prefix}aiowc_social_accounts` | One row per provider link: user id, provider, provider user id, email, display name, avatar URL, encrypted access and refresh tokens, and token expiry. Unique on provider plus provider user id. |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 Both run through the plugin's job queue rather than a bare `wp_schedule_event`.
 
@@ -133,15 +133,15 @@ Both run through the plugin's job queue rather than a bare `wp_schedule_event`.
 | `aiowc_sl_token_refresh` | 6 hours  | Refreshes access tokens expiring within the next two hours.                               |
 | `aiowc_sl_cleanup`       | daily    | Deletes expired accounts that have no refresh token, orphaned rows, and stale transients. |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `social_login` is an on/off grant with no numeric cap. The number of linked accounts is unlimited as far as the plugin is concerned; the real constraints are each provider's own app review and rate limits.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its table is missing, or when none of the four providers is enabled. Otherwise it reports that it is functioning normally.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - **Apple's token exchange sends the wrong credential.** `OAuthService::getClientSecret()` maps Apple to `apple_team_id` and posts it as `client_secret`. Apple expects a signed JWT built from a `.p8` private key, its key id and the team id — a value the module has no field for and does not generate — so the Apple exchange cannot succeed as written (`includes/Modules/SocialLogin/Service/OAuthService.php`, `getClientSecret()`).
 - There is no admin view of who has linked what. `GET /social-login/accounts` is scoped to the caller, and the settings response carries per-provider counts only.

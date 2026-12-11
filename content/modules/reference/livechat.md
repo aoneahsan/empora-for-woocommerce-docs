@@ -9,7 +9,7 @@ keywords:
   - chat agents
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Live Chat handles customer support conversations inside WordPress rather than through a third-party chat
 service. Visitors open a chat from a storefront widget; staff answer it from the plugin's admin screen.
@@ -19,7 +19,7 @@ nothing about a conversation leaves the site.
 It is a premium module. Enable it from **Empora → Modules** once your license includes `livechat`; enabling
 it creates its three tables and writes the default settings.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                |
 | --------------- | ---------------------------------------------------- |
@@ -30,7 +30,7 @@ it creates its three tables and writes the default settings.
 | Enabled option  | `aiowc_module_enabled_livechat` (off until enabled)  |
 | REST namespace  | `aiowc/v1`                                           |
 
-## What it does
+## What it does {#what-it-does}
 
 Taken from the module class and its services:
 
@@ -46,7 +46,7 @@ Taken from the module class and its services:
 - Deletion of a user's chat data when their WordPress account is deleted
   (`delete_user` → `ChatService::deleteUserData()`).
 
-## Settings
+## Settings {#settings}
 
 Settings are individual options, each prefixed `aiowc_lc_`, registered in the `aiowc_livechat` group.
 Defaults come from `LiveChatModule::getDefaultSettings()` and are written on activation only when the
@@ -72,12 +72,12 @@ option does not already exist.
 Enablement is separate from these settings: like every module, Live Chat reads
 `aiowc_module_enabled_livechat`, which defaults to `false`.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 Admin tab `livechat`. The screen carries four tabs — a live console for pending and accepted sessions,
 History, Agents and Settings — and calls the endpoints below.
 
-## Database schema
+## Database schema {#database-schema}
 
 Created by `Schema/DatabaseSchema.php` at schema version `1.0.0`, which the module records in its own
 version option. Three tables, each carrying the WordPress table prefix:
@@ -88,12 +88,12 @@ version option. Three tables, each carrying the WordPress table prefix:
 | `{prefix}aiowc_chat_messages` | Individual messages, with sender type, attachment fields and read state |
 | `{prefix}aiowc_chat_agents`   | The agent roster, keyed by WordPress user ID                            |
 
-## REST endpoints
+## REST endpoints {#rest-endpoints}
 
 Namespace `aiowc/v1`. Taken from the plugin's REST contract file. All of these return a bare response body
 rather than the shared envelope, so a client reading them should expect the payload alone.
 
-### Visitor endpoints
+### Visitor endpoints {#visitor-endpoints}
 
 | Method | Path                                        | Purpose                                          | Required args              |
 | ------ | ------------------------------------------- | ------------------------------------------------ | -------------------------- |
@@ -108,7 +108,7 @@ rather than the shared envelope, so a client reading them should expect the payl
 
 Read endpoints here use a rate-limited public permission check; write endpoints use a public write check.
 
-### Agent endpoints
+### Agent endpoints {#agent-endpoints}
 
 Permission check: agent.
 
@@ -122,7 +122,7 @@ Permission check: agent.
 | POST   | `/livechat/agent/status`                 | Set the calling agent's availability | `status`         |
 | GET    | `/livechat/agents/online`                | List agents currently online         | —                |
 
-### Administrative endpoints
+### Administrative endpoints {#administrative-endpoints}
 
 Permission check: admin.
 
@@ -137,7 +137,7 @@ Permission check: admin.
 | GET    | `/livechat/settings`         | Read module settings                 | —             |
 | POST   | `/livechat/settings`         | Update module settings               | —             |
 
-## WordPress and WooCommerce integration
+## WordPress and WooCommerce integration {#wordpress-and-woocommerce-integration}
 
 - `wp_footer` — renders the chat widget on the storefront.
 - `wp_enqueue_scripts` — loads the widget's assets.
@@ -147,7 +147,7 @@ Permission check: admin.
 The module does not hook any WooCommerce order, product, cart or email action. It registers no
 shortcode and no block.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 Both jobs run through Action Scheduler in the `aiowc-livechat` group.
 
@@ -159,13 +159,13 @@ Both jobs run through Action Scheduler in the `aiowc-livechat` group.
 Both emit `aiowc_track_event` observability events on completion
 (`livechat_cleanup_completed`, `livechat_sessions_timed_out`).
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 The entitlement is a gate, not a quota. `ModuleRegistry::initializeModules()` calls `registerHooks()`
 only for modules that are both enabled and permitted by the licence, so without the `livechat`
 entitlement the module contributes nothing at runtime. No per-seat, per-session or per-message limit is
 implemented in the module's code.
 
-## Related documentation
+## Related documentation {#related-documentation}
 
 - [Module Architecture](/reference/architecture)

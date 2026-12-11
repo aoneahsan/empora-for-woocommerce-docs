@@ -9,13 +9,13 @@ keywords:
   - sub-ratings
 format: md
 ---
-## Goal
+## Goal {#goal}
 
 Extend WooCommerce's own product reviews rather than replace them. A review remains a WordPress comment;
 this module attaches structured extras to it — pros and cons, sub-ratings, a recommend flag, photos and
 videos, helpful votes and a shop reply — and shows a rating summary above the review list.
 
-## Tier and entitlement
+## Tier and entitlement {#tier-and-entitlement}
 
 | Field           | Value         |
 | --------------- | ------------- |
@@ -28,7 +28,7 @@ videos, helpful votes and a shop reply — and shows a rating summary above the 
 This is one of the two modules in this group that ship in the free tier; the rest are premium. Hooks
 still register only when `aiowc_module_enabled_reviews` is true.
 
-## What the code does
+## What the code does {#what-the-code-does}
 
 - Extra fields added to the WooCommerce review form and saved on `comment_post` against the comment.
 - A rating summary rendered above the product's review list.
@@ -40,18 +40,18 @@ still register only when `aiowc_module_enabled_reviews` is true.
   list, approve or delete them.
 - When a review comment is deleted, the module's own rows for it are removed (`delete_comment`).
 
-### Structured fields stored per review
+### Structured fields stored per review {#structured-fields-stored-per-review}
 
 `pros`, `cons`, `quality_rating`, `value_rating`, `features_rating` and `recommended`.
 
-### Media upload handling
+### Media upload handling {#media-upload-handling}
 
 Uploads go to the WordPress media handling in `wp_handle_upload()`. The type check is done on the bytes
 on disk with `wp_check_filetype_and_ext()` rather than on the client-supplied `Content-Type`, and only
 `image/jpeg`, `image/png`, `image/gif`, `image/webp` and `video/mp4` are accepted. The verified type is
 what is passed on to WordPress.
 
-## Settings
+## Settings {#settings}
 
 Individual options, each prefixed `aiowc_rev_`, registered in the `aiowc_reviews` group on `admin_init`.
 Defaults come from `ReviewsModule::getDefaultSettings()`.
@@ -71,7 +71,7 @@ Defaults come from `ReviewsModule::getDefaultSettings()`.
 | `auto_hide_reports`         | `5`     | Reports at which a review is hidden automatically |
 | `verified_badge_only`       | `false` | Show only reviews from verified purchasers        |
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 Admin tab `reviews`. Three tabs, with the
 active tab held in the URL hash under `reviewsTab`:
@@ -80,7 +80,7 @@ active tab held in the URL hash under `reviewsTab`:
 - **Review Media** — the media moderation queue, with approve and delete.
 - **Settings** — the options above.
 
-## Database schema
+## Database schema {#database-schema}
 
 Created by `Schema/DatabaseSchema.php` at schema version `1.0.0`. The review itself stays a WordPress
 comment; these tables hold only the extras.
@@ -91,11 +91,11 @@ comment; these tables hold only the extras.
 | `{prefix}aiowc_reviews_votes` | Helpful votes and reports                                           |
 | `{prefix}aiowc_reviews_media` | Uploaded photos and videos, with their approval state               |
 
-## REST endpoints
+## REST endpoints {#rest-endpoints}
 
 Namespace `aiowc/v1`. These return a bare response body rather than the shared envelope.
 
-### Public and customer
+### Public and customer {#public-and-customer}
 
 | Method | Path                                     | Purpose                                               | Required args     | Permission               |
 | ------ | ---------------------------------------- | ----------------------------------------------------- | ----------------- | ------------------------ |
@@ -106,7 +106,7 @@ Namespace `aiowc/v1`. These return a bare response body rather than the shared e
 | POST   | `/reviews/{id}/meta`                     | Save pros, cons, sub-ratings and the recommend flag   | `id`              | Review owner             |
 | POST   | `/reviews/{id}/media`                    | Upload a photo or video                               | `id`              | Review owner             |
 
-### Shop
+### Shop {#shop}
 
 Permission: admin.
 
@@ -119,7 +119,7 @@ Permission: admin.
 | GET    | `/reviews/settings`           | Read settings                                      | —             |
 | POST   | `/reviews/settings`           | Update settings                                    | —             |
 
-## WooCommerce and WordPress integration
+## WooCommerce and WordPress integration {#woocommerce-and-wordpress-integration}
 
 | Hook                                           | Effect                                            |
 | ---------------------------------------------- | ------------------------------------------------- |
@@ -134,7 +134,7 @@ Permission: admin.
 
 No shortcode and no block are registered.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 Both run through Action Scheduler in the `aiowc-reviews` group.
 
@@ -143,12 +143,12 @@ Both run through Action Scheduler in the `aiowc-reviews` group.
 | `aiowc_reviews_moderation`     | Hourly                    | Hides reviews whose report count has reached `auto_hide_reports`; the shop notice is rate-limited to once a day per review |
 | `aiowc_reviews_send_reminders` | Daily, first run at 10:00 | Emails customers `reminder_days` after their order asking for a review                                                     |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `reviews` is a free-tier entitlement, so the module is available without a premium licence. `max_photos`
 is a per-review setting rather than a licence limit, and no cap on reviews, votes or total media is
 implemented.
 
-## Related documentation
+## Related documentation {#related-documentation}
 
 - [Module Architecture](/reference/architecture)

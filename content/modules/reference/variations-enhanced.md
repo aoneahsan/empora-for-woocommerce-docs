@@ -9,7 +9,7 @@ keywords:
   - colour swatches
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 The Variations module does three things to WooCommerce's variable products: it replaces attribute dropdowns with swatches, it shows the selected variation's price, stock and description under the variations form, and it lets variation fields be edited in bulk instead of one variation at a time.
 
@@ -17,7 +17,7 @@ It is for stores whose products vary by colour, material or size, where a row of
 
 Swatches are attached to attribute **terms**, not to products, so one swatch definition covers every product using that term.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                            |
 | --------------- | ---------------------------------------------------------------- |
@@ -30,7 +30,7 @@ Swatches are attached to attribute **terms**, not to products, so one swatch def
 
 Enabling the module creates the two tables below and seeds the defaults. Uninstalling drops the tables and deletes the settings row. `registerHooks()` returns immediately when the licence does not grant `variations-enhanced`.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_ve_settings`.
 
@@ -45,7 +45,7 @@ Stored in the bundled option row `aiowc_ve_settings`.
 
 `enable_swatches` and `enable_bulk_update` are read once, when hooks are registered. When both `show_variation_stock` and `show_variation_price` are off, the details block is not printed at all.
 
-## Swatch types
+## Swatch types {#swatch-types}
 
 | Type     | Rendered as        | Field used                                             |
 | -------- | ------------------ | ------------------------------------------------------ |
@@ -56,7 +56,7 @@ Stored in the bundled option row `aiowc_ve_settings`.
 
 Each swatch also carries an optional tooltip and a sort order, and is unique on the attribute slug plus term id.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Enhanced Product Variations** tab has two sub-tabs, and exists because the module's administrator routes had no caller.
 
@@ -66,7 +66,7 @@ The **Enhanced Product Variations** tab has two sub-tabs, and exists because the
 
 Swatches can also be edited where the terms live: the module adds swatch fields to the add-term and edit-term forms of every WooCommerce product attribute taxonomy, so a colour swatch can be set while creating the colour term.
 
-## Bulk update
+## Bulk update {#bulk-update}
 
 `POST /variations/bulk-update` takes a list of updates and applies only these fields; anything else in an update is ignored:
 
@@ -74,7 +74,7 @@ Swatches can also be edited where the terms live: the module adds swatch fields 
 
 `stock_status` accepts `instock`, `outofstock` or `onbackorder`. Custom metadata is written to the module's own variation-meta table rather than to post meta.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope.
 
@@ -90,7 +90,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 The two write routes on variation data require `edit_products` rather than `manage_woocommerce`, so a shop manager or editor who may edit products can use them.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                                    | What the module does                                                                     |
 | ------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
@@ -104,26 +104,26 @@ The two write routes on variation data require `edit_products` rather than `mana
 
 An attribute with no swatches is left alone — the filter returns WooCommerce's own markup unchanged.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                              | Holds                                                                                                                          |
 | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
 | `{prefix}aiowc_variation_swatches` | One row per attribute term: type, colour, image URL, button label, tooltip, sort order. Unique on attribute slug plus term id. |
 | `{prefix}aiowc_variation_meta`     | Extra per-variation metadata as key and value, unique on variation id plus key.                                                |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 None. The module has no scheduled work, and `onDisable()` only records the event.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `variations-enhanced` is an on/off grant with no numeric cap. There is no limit on the number of swatches, variations or bulk updates.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive. Otherwise it reports that it is functioning normally.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - The variation details block is filled by an inline script bound to WooCommerce's `found_variation` jQuery event, so it depends on the default variations form; a theme that replaces that form will not populate it.
 - `swatch_size` is passed to the renderer as a class name; the module ships one stylesheet and does not otherwise validate the value.

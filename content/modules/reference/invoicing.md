@@ -9,13 +9,13 @@ keywords:
   - order documents
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 The Invoicing module numbers and stores a document per order — an invoice or a packing slip — built from a template, and gives the customer a link to it from the order emails and from My Account. Store staff generate, list, view and delete documents from the admin screen.
 
 It is for stores that need a numbered document per order with their own company details, tax number and layout on it.
 
-## What the module produces
+## What the module produces {#what-the-module-produces}
 
 Documents are generated and stored as **HTML**, not as PDF files. `InvoiceGenerator` renders the template and writes the result to `wp-content/uploads/aiowc-invoices/<year>/<month>/<invoice-number>.html`, and stores that path in the invoice row's `pdf_path` column. The download route returns the rendered HTML in its response body.
 
@@ -23,7 +23,7 @@ A separate `PdfGeneratorService` exists that would render through TCPDF or Dompd
 
 The directory is protected on creation with an `.htaccess` denying access and an empty `index.php`, so documents are not served directly from uploads on an Apache host.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                  |
 | --------------- | ------------------------------------------------------ |
@@ -36,7 +36,7 @@ The directory is protected on creation with an `.htaccess` denying access and an
 
 Enabling the module creates the two tables below, seeds the defaults and schedules the two jobs.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_inv_settings`; legacy per-key options `aiowc_inv_<key>` are migrated on first read.
 
@@ -52,7 +52,7 @@ Stored in the bundled option row `aiowc_inv_settings`; legacy per-key options `a
 | `autoAttachEmail`   | `auto_attach_email`   | `true`     | Whether a link to the invoice is added to customer order emails.                           |
 | `paperSize`         | `paper_size`          | `a4`       | Stored size. Only the unused PDF service reads it, so it has no effect on the HTML output. |
 
-## Admin screens
+## Admin screens {#admin-screens}
 
 The **Invoices** tab has two sub-tabs:
 
@@ -63,7 +63,7 @@ The **Invoices** tab has two sub-tabs:
 
 An order meta box exists in the code (`Frontend/OrderHandler.php`, with `admin_post` handlers for generating and viewing) but it is never registered: the module initialises only the email and account handlers. There is no invoice control on the WooCommerce order edit screen in this release.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1`. "Manage" means `manage_woocommerce` plus a REST nonce on cookie-authenticated requests.
 
@@ -80,7 +80,7 @@ All routes are on `aiowc/v1`. "Manage" means `manage_woocommerce` plus a REST no
 
 The download route has its own check: a user with `manage_woocommerce` is allowed; otherwise the caller must be signed in, and the invoice must exist. An anonymous caller is refused with 401.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                          | What the module does                                                                          |
 | --------------------------------------------- | --------------------------------------------------------------------------------------------- |
@@ -93,14 +93,14 @@ The email link is added only when `autoAttachEmail` is on, only to customer-faci
 
 The public view path takes the invoice id and the WooCommerce order key. The order key is treated as the credential and compared with `hash_equals`; a caller with `manage_woocommerce` or the order's own customer is allowed. A missing invoice or order is a 404.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                             | Holds                                                                                                        |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------------ |
 | `{prefix}aiowc_invoices`          | One row per document: order, number, type, status, stored file path, total, tax total, currency, issue date. |
 | `{prefix}aiowc_invoice_templates` | Document templates.                                                                                          |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 Both are Action Scheduler recurring actions in the `aiowc-invoicing` group.
 
@@ -111,10 +111,10 @@ Both are Action Scheduler recurring actions in the `aiowc-invoicing` group.
 
 `AutoGenerateJob` exists in the module but is never instantiated or registered, so documents are not generated automatically on an order transition. Generation is a deliberate call to `POST /invoicing/generate`.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `invoicing` is an on/off grant with no licence-side cap on the number of documents. Retention is bounded by the cleanup job's fixed 365 days.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing, when WooCommerce is inactive, or when the invoice storage directory is not writable, and otherwise reports that it is functioning normally.

@@ -9,7 +9,7 @@ keywords:
   - merchant feed
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Google Shopping Feed generates a product feed at a public URL that Google Merchant Center — or any other service that consumes a product feed — can fetch on a schedule. That is the simpler of the two ways to get a catalogue into Google, and it needs no OAuth.
 
@@ -21,7 +21,7 @@ The module can also push directly to the Content API when given a merchant id an
 
 It is for stores that want a shopping feed without an OAuth connection.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                                |
 | --------------- | ---------------------------------------------------------------------- |
@@ -36,7 +36,7 @@ Enabling the module creates the three tables below, seeds the defaults and sched
 
 `registerHooks()` returns early when the licence does not grant `google-shopping-feed`.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_gs_settings`.
 
@@ -53,7 +53,7 @@ Stored in the bundled option row `aiowc_gs_settings`.
 | `feed_url`                | `''`                     | Where the generated feed is served.                            |
 | `feed_name`               | `aiowc-google-shopping`  | The feed's name.                                               |
 
-## Per-product data
+## Per-product data {#per-product-data}
 
 Each product can carry its own feed identifiers, edited from the **Inventory** tab of the WooCommerce product screen:
 
@@ -68,21 +68,21 @@ Each product can carry its own feed identifiers, edited from the **Inventory** t
 
 Putting these on the Inventory tab rather than in a separate screen means they are edited where the SKU is, which is where someone maintaining product identifiers already works.
 
-## The public feed
+## The public feed {#the-public-feed}
 
 The feed is served at a public, rate-limited route and by a front-end handler registered on `template_redirect` with its own query var — so the feed has a clean URL for Google to poll rather than only a REST path.
 
 Because the feed is public, anything in it is public: product titles, prices, availability and the identifiers above. That is the point of a shopping feed, but it is worth being deliberate about `is_excluded` for products that should not be listed.
 
-## Validation
+## Validation {#validation}
 
 `POST /feeds/validate` checks the feed against the requirements before Google does, which is how a store finds a missing GTIN or an unmapped category without waiting for a Merchant Center disapproval.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Google Shopping Feed** tab lists the products in the feed and edits their identifiers, manages the category and value mappings, generates the feed, runs a sync, validates the feed and reads the run logs.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope.
 
@@ -99,7 +99,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | DELETE | `/feeds/mappings/{id}`          | Remove a mapping.                                 | `manage_woocommerce` | `id`                                  |
 | GET    | `/feeds/logs`                   | Past generation and sync runs.                    | `manage_woocommerce` | –                                     |
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                              | What the module does                                    |
 | ------------------------------------------------- | --------------------------------------------------------- |
@@ -107,7 +107,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | `woocommerce_process_product_meta`                | Saves them when the product is saved.                    |
 | `init`, `query_vars`, `template_redirect`         | Serves the feed at its own URL.                          |
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                             | Holds                                                                                  |
 | --------------------------------- | ------------------------------------------------------------------------------------------ |
@@ -115,7 +115,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | `{prefix}aiowc_feed_mappings`     | Value translations: the mapping type, the local value and what it maps to.              |
 | `{prefix}aiowc_feed_logs`         | Each run: type, status, message, product count, duration and timings.                   |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                          | Interval | Work                                            |
 | ----------------------------- | -------- | ------------------------------------------------- |
@@ -124,7 +124,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 Both run on WP-Cron and are offset from each other.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                | Fired when                           |
 | ------------------- | -------------------------------------- |
@@ -132,15 +132,15 @@ Both run on WP-Cron and are offset from each other.
 
 The module fires no feed or sync events, so an integration cannot observe a feed being regenerated or a sync failing.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `google-shopping-feed` is an on/off grant with no cap on products, mappings or log rows.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - The Content API access token is **encrypted at rest** (AES-256-GCM, keyed from the site's `AUTH_KEY`) and is never returned by a settings read — it answers as an `access_token_set` boolean instead. A token written by an earlier build in the clear is migrated to the encrypted form the first time it is read. A token that cannot be decrypted, because the site was re-keyed, is refused rather than used: sync reports missing credentials instead of sending a corrupt bearer token.
 - 🔴 The encryption is keyed from `AUTH_KEY`. **Changing that constant makes the stored token unreadable** and it must be pasted in again.

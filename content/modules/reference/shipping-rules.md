@@ -9,7 +9,7 @@ keywords:
   - free shipping rule
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Conditional Shipping Rules does not create a shipping method. It edits the rates WooCommerce has already produced: hiding a method when the cart does not qualify for it, revealing one that is normally hidden, overriding a cost, adding to it, or making it free.
 
@@ -17,7 +17,7 @@ Because it filters `woocommerce_package_rates`, it works with whatever methods t
 
 It is for stores whose methods are correct but whose availability depends on the cart.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                        |
 | --------------- | -------------------------------------------------------------- |
@@ -32,7 +32,7 @@ Enabling the module creates the three tables below, seeds the defaults and sched
 
 `registerHooks()` returns early when the licence does not grant `shipping-rules`. The REST routes register next, and the rate filter registers only when `enable_filter` is on — so switching that setting off stops the module touching checkout while leaving its screens and routes working.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_as_settings`.
 
@@ -43,7 +43,7 @@ Stored in the bundled option row `aiowc_as_settings`.
 | `dimensional_weight_factor`  | `5000.0` | The divisor used for that calculation.                                         |
 | `free_shipping_threshold`    | `0.0`    | A cart total above which shipping is free. Zero means no threshold.            |
 
-## Rules
+## Rules {#rules}
 
 A rule carries one action:
 
@@ -58,7 +58,7 @@ A rule carries one action:
 
 Rules are ordered by priority, and each may be scoped to a custom zone defined by this module rather than to a WooCommerce zone.
 
-## Conditions
+## Conditions {#conditions}
 
 Conditions are stored per rule and evaluated with the operators `>=`, `<=`, `=`, `!=`, `in`, `not_in` and `between`.
 
@@ -70,11 +70,11 @@ Conditions are stored per rule and evaluated with the operators `>=`, `<=`, `=`,
 
 `dimensional_weight` is only meaningful when `dimensional_weight_enabled` is on; with it off the value is not computed.
 
-## Custom zones
+## Custom zones {#custom-zones}
 
 The module keeps its own zone table, so a rule can target a set of countries, states and postcodes that does not correspond to any WooCommerce shipping zone. A zone has a name, its country/state/postcode lists, a priority and an active flag.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 This module has **two** administrator surfaces, and they are not the same screen.
 
@@ -83,7 +83,7 @@ This module has **two** administrator surfaces, and they are not the same screen
 
 Both read and write the same rules table, so a rule created in one appears in the other.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1`, answer with the `{ success, data, message }` envelope, and require `manage_woocommerce`.
 
@@ -101,7 +101,7 @@ All routes are on `aiowc/v1`, answer with the `{ success, data, message }` envel
 
 These sit under `/shipping/`, while the separate [Advanced Shipping Rules](/modules/reference/advanced-shipping) module owns `/shipping-rules/`. The two prefixes are deliberately distinct so neither module shadows the other's routes.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                       | What the module does                                                               |
 | -------------------------- | ------------------------------------------------------------------------------------ |
@@ -109,7 +109,7 @@ These sit under `/shipping/`, while the separate [Advanced Shipping Rules](/modu
 | `admin_menu`               | Registers the standalone WordPress admin page.                                      |
 | `admin_post_aiowc_as_save_rule` / `_delete_rule` | Handles that page's form submissions.                          |
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                                 | Holds                                                                                          |
 | ------------------------------------- | ------------------------------------------------------------------------------------------------ |
@@ -117,7 +117,7 @@ These sit under `/shipping/`, while the separate [Advanced Shipping Rules](/modu
 | `{prefix}aiowc_shipping_conditions`   | One row per condition on a rule: type, operator, value, sort order.                             |
 | `{prefix}aiowc_shipping_zones_custom` | The module's own zones: name, countries, states, postcodes, priority, active flag.              |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                             | Interval | Work                                                    |
 | -------------------------------- | -------- | --------------------------------------------------------- |
@@ -125,7 +125,7 @@ These sit under `/shipping/`, while the separate [Advanced Shipping Rules](/modu
 
 This job runs on WP-Cron, scheduled an hour after the module is enabled.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                | Fired when                           |
 | ------------------- | -------------------------------------- |
@@ -133,15 +133,15 @@ This job runs on WP-Cron, scheduled an hour after the module is enabled.
 
 The module exposes no filter for adding a condition type of your own.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `shipping-rules` is an on/off grant with no cap on the number of rules, conditions or zones.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally. A disabled module reports that it is disabled.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - **Two admin surfaces exist for one module** — the Empora tab and a separate top-level WordPress menu — with no cross-link between them, so an administrator can easily find one and never learn the other exists.
 - The settings prefix is `aiowc_as_`, which reads as "advanced shipping" rather than as this module. Nothing collides today because the [Advanced Shipping Rules](/modules/reference/advanced-shipping) module stores no settings at all, but the name is a poor fit and would collide if that module ever gained a settings row under the obvious prefix.

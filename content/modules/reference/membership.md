@@ -9,14 +9,14 @@ keywords:
   - member access
 format: md
 ---
-## Goal
+## Goal {#goal}
 
 Restrict content and products to members of a tier. A membership ties a WordPress user to a tier for a
 period; the module then filters post content, excerpts and WooCommerce product purchasability against
 that membership. It is for stores that sell tiered access — a members' area, member-only products, or
 content released on a schedule.
 
-## Tier and entitlement
+## Tier and entitlement {#tier-and-entitlement}
 
 | Field           | Value        |
 | --------------- | ------------ |
@@ -29,7 +29,7 @@ content released on a schedule.
 Like every module, it registers its hooks only when `aiowc_module_enabled_membership` is true **and** the
 licence permits the `membership` entitlement.
 
-## What the code does
+## What the code does {#what-the-code-does}
 
 - Membership records with a lifecycle: create, activate, pause, resume, cancel, renew, and change tier.
 - Tiers held in their own table, with a public listing endpoint and an administrative CRUD set.
@@ -42,7 +42,7 @@ licence permits the `membership` entitlement.
 - Renewal reminder and expiry emails, sent by two scheduled jobs.
 - Drip content, gated by a setting.
 
-### What is not wired
+### What is not wired {#what-is-not-wired}
 
 `MembershipService::processOrder()` exists and accepts an order ID, but nothing calls it: the module
 hooks no WooCommerce order or payment action. In this release a membership is created through the
@@ -50,7 +50,7 @@ administrative REST endpoint, not automatically from a purchase. `createMembersh
 and `changeTier()` all accept an order ID, so the record can reference an order, but the link has to be
 made by the caller.
 
-## Settings
+## Settings {#settings}
 
 Read through the shared `ModuleSettings` helper with the `aiowc_mb_` prefix. Defaults come from
 `MembershipModule::defaults()`.
@@ -68,7 +68,7 @@ Read through the shared `ModuleSettings` helper with the `aiowc_mb_` prefix. Def
 | `drip_content_enabled`     | `true`                                        | Whether scheduled content release is applied                   |
 | `default_tier_id`          | `0`                                           | Tier assigned when none is specified; `0` means none           |
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 Admin tab `membership`. Three tabs, with
 the active tab held in the URL hash under `mbTab`:
@@ -77,7 +77,7 @@ the active tab held in the URL hash under `mbTab`:
 - **Tiers** — tier CRUD.
 - **Settings** — the options above.
 
-## Database schema
+## Database schema {#database-schema}
 
 Created by `Schema/DatabaseSchema.php` at schema version `1.0.0`.
 
@@ -87,12 +87,12 @@ Created by `Schema/DatabaseSchema.php` at schema version `1.0.0`.
 | `{prefix}aiowc_membership_tiers` | Tier definitions                                    |
 | `{prefix}aiowc_member_access`    | Access rules mapping content to tiers               |
 
-## REST endpoints
+## REST endpoints {#rest-endpoints}
 
 Namespace `aiowc/v1`. All responses use the shared envelope. Where several methods share a callback they
 are listed together.
 
-### Memberships
+### Memberships {#memberships}
 
 | Method             | Path                         | Purpose                                                                      | Required args        |
 | ------------------ | ---------------------------- | ---------------------------------------------------------------------------- | -------------------- |
@@ -106,7 +106,7 @@ are listed together.
 
 Permission: manage.
 
-### Tiers and access rules
+### Tiers and access rules {#tiers-and-access-rules}
 
 | Method             | Path                             | Purpose                                                            | Required args |
 | ------------------ | -------------------------------- | ------------------------------------------------------------------ | ------------- |
@@ -123,7 +123,7 @@ Permission: manage.
 
 Permission: manage.
 
-### Settings
+### Settings {#settings-1}
 
 | Method             | Path                    | Purpose         | Required args |
 | ------------------ | ----------------------- | --------------- | ------------- |
@@ -132,7 +132,7 @@ Permission: manage.
 
 Permission: manage.
 
-### Customer-facing
+### Customer-facing {#customer-facing}
 
 | Method | Path                        | Purpose                                                     | Required args                | Permission               |
 | ------ | --------------------------- | ----------------------------------------------------------- | ---------------------------- | ------------------------ |
@@ -140,9 +140,9 @@ Permission: manage.
 | GET    | `/memberships/my`           | The signed-in user's memberships                            | —                            | Signed in                |
 | POST   | `/memberships/access-check` | Ask whether the signed-in user may see one piece of content | `content_type`, `content_id` | Signed in                |
 
-## WooCommerce and WordPress integration
+## WooCommerce and WordPress integration {#woocommerce-and-wordpress-integration}
 
-### Filters
+### Filters {#filters}
 
 | Hook                                   | Priority | Effect                                                                               |
 | -------------------------------------- | -------- | ------------------------------------------------------------------------------------ |
@@ -152,14 +152,14 @@ Permission: manage.
 | `woocommerce_product_add_to_cart_text` | 10       | Replaces the button text on a restricted product                                     |
 | `woocommerce_loop_add_to_cart_link`    | 10       | Replaces the loop add-to-cart link on a restricted product                           |
 
-### Actions
+### Actions {#actions}
 
 | Hook                                 | Priority | Effect                                        |
 | ------------------------------------ | -------- | --------------------------------------------- |
 | `woocommerce_single_product_summary` | 6        | Prints the member-only notice above the price |
 | `wp_enqueue_scripts`                 | default  | Loads the module's frontend assets            |
 
-### Shortcodes
+### Shortcodes {#shortcodes}
 
 | Shortcode                    | Purpose                                       |
 | ---------------------------- | --------------------------------------------- |
@@ -169,7 +169,7 @@ Permission: manage.
 
 No block is registered.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 Both use the WordPress cron scheduler.
 
@@ -178,11 +178,11 @@ Both use the WordPress cron scheduler.
 | `aiowc_membership_expire`            | Hourly   | Expires memberships past their end date and grace period      |
 | `aiowc_membership_renewal_reminders` | Daily    | Sends renewal reminders `renewal_reminder_days` before expiry |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 The `membership` entitlement gates the whole module; there is no cap on the number of tiers, memberships
 or access rules in the module's code.
 
-## Related documentation
+## Related documentation {#related-documentation}
 
 - [Module Architecture](/reference/architecture)

@@ -9,7 +9,7 @@ keywords:
   - goodwill credit
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Store Credit holds a per-customer balance the **store** issued: goodwill, compensation, a promotion, or the
 value of a return. Beside it sits an append-only transaction ledger. Credit is added or deducted through one
@@ -19,7 +19,7 @@ it produced.
 It is a premium module. Enable it from **Empora → Modules** once your license includes `store_credit`;
 enabling it creates its two tables, writes the default settings and schedules the expiry job.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                   |
 | --------------- | ------------------------------------------------------- |
@@ -30,7 +30,7 @@ enabling it creates its two tables, writes the default settings and schedules th
 | Enabled option  | `aiowc_module_enabled_store_credit` (off until enabled) |
 | REST namespace  | `aiowc/v1`                                              |
 
-## Store Credit and Wallet are two ledgers
+## Store Credit and Wallet are two ledgers {#store-credit-and-wallet-are-two-ledgers}
 
 Both modules ship, and a store can run either or both.
 
@@ -55,14 +55,14 @@ Because either module may be switched off, every balance read is guarded twice: 
 **and** enabled. A missing ledger contributes zero rather than failing. See
 [Wallet](/modules/reference/wallet) for the other half.
 
-## What the module does
+## What the module does {#what-the-module-does}
 
 `StoreCreditService` implements: read a wallet, read a balance, add credit, deduct credit, apply credit to an
 order, refund credit against an order, an administrator adjustment recorded with the acting admin's id,
 expiry processing, transaction history, and a checkout calculation that works out how much of an order total
 the customer's credit may cover.
 
-## The one store-credit ledger
+## The one store-credit ledger {#the-one-store-credit-ledger}
 
 Store Credit owns store credit for the whole plugin. [Smart Coupons Advanced](/modules/reference/smart-coupons-advanced)
 and [Gift Cards & Store Credit](/modules/reference/gift-cards) used to keep their own store-credit balances;
@@ -90,14 +90,14 @@ combined, and each module shows an admin notice on the Empora screen and the das
 Store Credit on moves them into this ledger.
 :::
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_storecredit_settings` and written when the module is enabled: a
 checkout switch, a minimum amount to apply, a maximum percentage of an order that credit may cover, account
 and header display switches, an expiry window in days, partial payment, a balance email, and whether a
 negative balance is allowed.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 Registered by `StoreCreditRest::register_routes()` on `rest_api_init`. The customer routes read the signed-in customer's own balance; the rest require an administrator.
 
@@ -116,7 +116,7 @@ Registered by `StoreCreditRest::register_routes()` on `rest_api_init`. The custo
 | GET                | `/store-credit/settings`            | Read the settings.                                     |
 | PUT / PATCH / POST | `/store-credit/settings`            | Update the settings.                                   |
 
-## Database schema
+## Database schema {#database-schema}
 
 Created by `Schema/DatabaseSchema.php` when the module is enabled.
 
@@ -125,7 +125,7 @@ Created by `Schema/DatabaseSchema.php` when the module is enabled.
 | `{prefix}aiowc_store_credit`        | One row per customer: balance, lifetime credit and debit, currency, active flag.           |
 | `{prefix}aiowc_credit_transactions` | Every movement: amount, type, reference, resulting balance, description, admin id, expiry, idempotency key (unique). |
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 `CreditDisplayHandler` adds a balance banner to the cart and checkout, a **Store Credit** page in My Account, a credit option in the checkout order review, the balance in order emails, and the credit used on the order details page. Each group is behind its own display setting.
 
@@ -139,16 +139,16 @@ Created by `Schema/DatabaseSchema.php` when the module is enabled.
 | `woocommerce_email_order_meta`                | Credit used, in order emails           |
 | `woocommerce_order_details_after_order_table` | Credit used, on the order details page |
 
-### Paying from store credit at checkout
+### Paying from store credit at checkout {#paying-from-store-credit-at-checkout}
 
 Store credit can pay part or all of an order on the classic checkout and on the Checkout block, together with the Wallet when both are enabled (store credit is used first). The checkout steps, the re-quote when a balance changes, and returning an overpayment are described under [Wallet → Spending at checkout](/modules/reference/wallet#spending-at-checkout).
 
 The **Store Credit** admin page keeps its "Some orders need a look" notice, now as a list with a count per row and a **Show these orders** link: returns still owed, open overpayments, and orders from earlier versions, which are left as they are.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 `CreditExpiryJob` (`aiowc_store_credit_expiry`) expires credit on a schedule, and is unscheduled when the module is disabled.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 The entitlement is a single on/off grant: without `store_credit` the module stays locked, and while it is absent none of the above loads. No per-customer or per-balance quota is applied by the license.

@@ -9,13 +9,13 @@ keywords:
   - order tracking
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 The Shipment Tracking module allows store owners to add tracking information to WooCommerce orders and automatically display tracking links to customers through emails and My Account pages.
 
-## Features
+## Features {#features}
 
-### Core Features
+### Core Features {#core-features}
 
 - **Multiple Tracking Entries**: Add multiple shipment tracking entries per order
 - **Built-in Providers**: Pre-configured tracking URLs for major carriers (FedEx, UPS, USPS, DHL, etc.)
@@ -24,7 +24,7 @@ The Shipment Tracking module allows store owners to add tracking information to 
 - **My Account Display**: Show tracking information on the customer's order view page
 - **Order Received Page**: Display tracking on the thank you page
 
-### Admin Features
+### Admin Features {#admin-features}
 
 - **Order Meta Box**: HPOS-compatible meta box on order edit screen
 - **Admin Dashboard Page**: Central management UI with 4 tabs:
@@ -33,7 +33,7 @@ The Shipment Tracking module allows store owners to add tracking information to 
   - **Settings**: Configure email and display settings
   - **Diagnostics**: Health checks and maintenance actions
 
-## File Structure
+## File Structure {#file-structure}
 
 ```
 includes/Modules/ShipmentTracking/
@@ -59,9 +59,9 @@ includes/Modules/ShipmentTracking/
     └── ShipmentTrackingRest.php        # REST API endpoints
 ```
 
-## Database Schema
+## Database Schema {#database-schema}
 
-### Table: `{prefix}aiowc_shipment_tracking_entries`
+### Table: `{prefix}aiowc_shipment_tracking_entries` {#table-prefixaiowc_shipment_tracking_entries}
 
 | Column            | Type              | Description                             |
 | ----------------- | ----------------- | --------------------------------------- |
@@ -75,7 +75,7 @@ includes/Modules/ShipmentTracking/
 | `created_at`      | DATETIME          | Entry created                           |
 | `updated_at`      | DATETIME          | Last modified                           |
 
-## Default Shipping Providers
+## Default Shipping Providers {#default-shipping-providers}
 
 | Provider       | Key              | Tracking URL                                                                                              |
 | -------------- | ---------------- | --------------------------------------------------------------------------------------------------------- |
@@ -90,18 +90,18 @@ includes/Modules/ShipmentTracking/
 | Deutsche Post  | `deutsche_post`  | `https://www.deutschepost.de/sendung/simpleQuery.html?locale=en_GB&form.sendungsnummer={tracking_number}` |
 | Aramex         | `aramex`         | `https://www.aramex.com/track/shipments?ShipmentNumber={tracking_number}`                                 |
 
-## REST API Endpoints
+## REST API Endpoints {#rest-api-endpoints}
 
 All endpoints require `manage_woocommerce` capability.
 
-### Settings
+### Settings {#settings}
 
 | Method | Endpoint                               | Description         |
 | ------ | -------------------------------------- | ------------------- |
 | GET    | `/aiowc/v1/shipment-tracking/settings` | Get module settings |
 | PUT    | `/aiowc/v1/shipment-tracking/settings` | Update settings     |
 
-### Providers
+### Providers {#providers}
 
 | Method | Endpoint                                             | Description             |
 | ------ | ---------------------------------------------------- | ----------------------- |
@@ -111,7 +111,7 @@ All endpoints require `manage_woocommerce` capability.
 | DELETE | `/aiowc/v1/shipment-tracking/providers/{key}`        | Delete custom provider  |
 | POST   | `/aiowc/v1/shipment-tracking/providers/{key}/toggle` | Toggle provider enabled |
 
-### Statistics & Diagnostics
+### Statistics & Diagnostics {#statistics--diagnostics}
 
 | Method | Endpoint                                  | Description         |
 | ------ | ----------------------------------------- | ------------------- |
@@ -119,7 +119,7 @@ All endpoints require `manage_woocommerce` capability.
 | GET    | `/aiowc/v1/shipment-tracking/diagnostics` | Health check        |
 | POST   | `/aiowc/v1/shipment-tracking/cleanup`     | Trigger cleanup job |
 
-### Tracking Entries
+### Tracking Entries {#tracking-entries}
 
 | Method | Endpoint                                               | Description           |
 | ------ | ------------------------------------------------------ | --------------------- |
@@ -130,24 +130,24 @@ All endpoints require `manage_woocommerce` capability.
 | DELETE | `/aiowc/v1/shipment-tracking/entries/{id}`             | Delete entry          |
 | GET    | `/aiowc/v1/shipment-tracking/entries/recent`           | Get recent entries    |
 
-## Settings
+## Settings {#settings-1}
 
-### Email Settings
+### Email Settings {#email-settings}
 
 - **Include in Completed Order Email**: Include tracking info in completed order email
 - **Include in Shipped Order Email**: Include tracking in shipped status email
 - **Include in Processing Order Email**: Include tracking in processing email
 
-### Display Settings
+### Display Settings {#display-settings}
 
 - **Show in Order View**: Display tracking on My Account order view
 - **Show in Order Emails**: Display tracking information in emails
 - **Show Provider Logo**: Display shipping provider logos when available
 - **Date Format**: Format for displaying ship dates
 
-## Usage
+## Usage {#usage}
 
-### Adding Tracking from Admin
+### Adding Tracking from Admin {#adding-tracking-from-admin}
 
 1. Go to WooCommerce > Orders
 2. Edit an order
@@ -155,7 +155,7 @@ All endpoints require `manage_woocommerce` capability.
 4. Select a provider, enter tracking number, and optionally set ship date
 5. Click "Add Tracking"
 
-### Viewing Tracking as Customer
+### Viewing Tracking as Customer {#viewing-tracking-as-customer}
 
 Customers can view tracking information:
 
@@ -163,16 +163,16 @@ Customers can view tracking information:
 - On the "Thank You" page after checkout
 - In My Account > Orders > View Order
 
-## WooCommerce Hooks
+## WooCommerce Hooks {#woocommerce-hooks}
 
-### Email Integration
+### Email Integration {#email-integration}
 
 ```php
 // Add tracking to order emails
 add_action('woocommerce_email_after_order_table', [$this, 'displayTrackingInEmail']);
 ```
 
-### Account Page Integration
+### Account Page Integration {#account-page-integration}
 
 ```php
 // Display on order view page
@@ -182,22 +182,22 @@ add_action('woocommerce_order_details_after_order_table', [$this, 'displayTracki
 add_action('woocommerce_thankyou', [$this, 'displayTrackingOnThankYou']);
 ```
 
-## HPOS Compatibility
+## HPOS Compatibility {#hpos-compatibility}
 
 The module is fully compatible with WooCommerce High-Performance Order Storage (HPOS):
 
 - Uses `$order->get_meta()` and `$order->update_meta_data()` instead of post meta functions
 - Uses action hooks instead of `add_meta_box()` for order edit screen
 
-## Background Jobs
+## Background Jobs {#background-jobs}
 
-### Tracking Cleanup Job
+### Tracking Cleanup Job {#tracking-cleanup-job}
 
 - **Hook**: `aiowc_shipment_tracking_cleanup`
 - **Schedule**: Daily
 - **Purpose**: Removes orphaned tracking entries (entries for deleted orders)
 
-## Observability Events
+## Observability Events {#observability-events}
 
 | Event                                | Description                |
 | ------------------------------------ | -------------------------- |
@@ -212,6 +212,6 @@ The module is fully compatible with WooCommerce High-Performance Order Storage (
 | `shipment_tracking_cleanup_run`      | Cleanup job executed       |
 | `shipment_tracking_diagnostics_run`  | Diagnostics check run      |
 
-## Related Documentation
+## Related Documentation {#related-documentation}
 
 - [Module Architecture](/reference/architecture)

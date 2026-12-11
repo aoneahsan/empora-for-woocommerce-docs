@@ -9,13 +9,13 @@ keywords:
   - empora abandoned cart
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 The Abandoned Cart Recovery module records carts that shoppers leave without checking out and emails those shoppers a link that restores the cart, optionally with a single-use WooCommerce coupon. The follow-up runs on a schedule the store owner sets.
 
 It is for stores that want to chase unfinished checkouts without adding an external service. Capture, scheduling, sending and cleanup all run inside the store's own WordPress installation, and the mail goes out through `wp_mail`.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                       |
 | --------------- | ----------------------------------------------------------- |
@@ -28,7 +28,7 @@ It is for stores that want to chase unfinished checkouts without adding an exter
 
 The module class is constructed at bootstrap, but it registers no hooks, no REST routes and no jobs until the module is switched on from the Modules screen, and it can only be switched on while the licence grants the `abandoned_cart` entitlement. Enabling it creates the three tables listed below, seeds the default settings and schedules the three background jobs. Disabling it unschedules them; the tables and their rows are left in place.
 
-## Settings
+## Settings {#settings}
 
 Settings live in a single option row, `aiowc_ac_settings`, stored with `autoload=false`. Installations that predate the bundled row keep per-key options named `aiowc_ac_<key>`; those are migrated on the first read after the upgrade.
 
@@ -49,7 +49,7 @@ Settings live in a single option row, `aiowc_ac_settings`, stored with `autoload
 
 Three subject lines ship with the module ("You left something behind!", "Your cart is waiting for you", "Last chance! Complete your purchase"). They are assigned by position, and a sequence longer than three entries reuses the first subject for every later message. The subjects are not configurable.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Abandoned Cart** tab shows recovery statistics and the captured carts:
 
@@ -59,7 +59,7 @@ The **Abandoned Cart** tab shows recovery statistics and the captured carts:
 
 The screen reads only. The settings endpoints below exist, but no control on this screen writes to them, so the shipped defaults apply unless the settings route is called directly.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes sit on the `aiowc/v1` namespace. "Manage" below means the caller needs `manage_woocommerce`, plus a valid REST nonce when the request is authenticated by cookie.
 
@@ -83,7 +83,7 @@ Permissions differ by route:
 | `/abandoned-carts/capture`                  | Open to guests, but requires a REST nonce and is rate limited to 10 requests a minute. |
 | The two `/abandoned-carts/track/...` routes | Open reads, rate limited to 120 requests a minute per caller.                          |
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                   | What the module does                                                                                                                                                      |
 | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -94,15 +94,15 @@ Permissions differ by route:
 | `template_redirect`                    | Handles an inbound recovery link.                                                                                                                                         |
 | `woocommerce_applied_coupon`           | Records use of a recovery coupon.                                                                                                                                         |
 
-### Recovery links
+### Recovery links {#recovery-links}
 
 A recovery link carries `aiowc_recover` (the cart id), `aiowc_t` (a signature over the cart and email ids), and optionally `email_id` and `coupon`. The signature is verified before any record is loaded, because cart ids are sequential and the restore path writes the original customer's address into the current visitor's WooCommerce session. An unsigned or edited link returns without any side effect.
 
-### Coupons
+### Coupons {#coupons}
 
 When `autoCoupon` is on, the module creates a real `WC_Coupon` with a code of the form `AIOWC-XXXXXXXX`, marked individual use only, usage limit 1, and with an expiry set from `couponExpiry`. One coupon is reused for a cart while it remains unused.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                            | Holds                                                               |
 | -------------------------------- | ------------------------------------------------------------------- |
@@ -110,7 +110,7 @@ When `autoCoupon` is on, the module creates a real `WC_Coupon` with a code of th
 | `{prefix}aiowc_recovery_emails`  | Scheduled and sent recovery messages with their status.             |
 | `{prefix}aiowc_recovery_coupons` | Coupons generated for a cart, with type, value, expiry and use.     |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 All three are Action Scheduler recurring actions in the `aiowc` group, scheduled when the module is enabled and unscheduled when it is disabled.
 
@@ -120,10 +120,10 @@ All three are Action Scheduler recurring actions in the `aiowc` group, scheduled
 | `aiowc_ac_send_recovery_email` | 5 minutes  | Sends due messages. A cart that is no longer abandoned has its pending messages cancelled.                                     |
 | `aiowc_ac_cleanup`             | 24 hours   | Deletes cart rows older than `cleanupDays`, expired tracking rows, and expired WooCommerce coupons whose code begins `AIOWC-`. |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 The entitlement is a single on/off grant: without `abandoned_cart` the module stays locked, and while it is absent none of the above loads. The licence carries no per-record quota for this module — cart, email and coupon volumes are bounded only by the settings above.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or when WooCommerce is not active, and otherwise reports that it is functioning normally.

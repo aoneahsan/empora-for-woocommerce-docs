@@ -9,7 +9,7 @@ keywords:
   - payment plans
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Payments Hub adds a **buy-now-pay-later** payment gateway to WooCommerce. At checkout an eligible customer can split an order into instalments — four by default, fortnightly — and the module creates a plan, schedules the instalments and tracks them to completion or default.
 
@@ -17,7 +17,7 @@ Around the gateway sit the parts a BNPL offer needs: **eligibility rules** decid
 
 🔴 **Read the *Taking payment* section below before enabling this on a live store.** The plan scheduling is complete; the charging of instalments after the first is not, and the module ships with test mode on.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                          |
 | --------------- | ---------------------------------------------------------------- |
@@ -31,13 +31,13 @@ Around the gateway sit the parts a BNPL offer needs: **eligibility rules** decid
 
 `registerHooks()` registers the REST routes and the gateway, then **returns early if the module is not enabled** — so the gateway is registered with WooCommerce even when the module is off, and the frontend handlers and jobs are not.
 
-## Settings
+## Settings {#settings}
 
 Settings are read and written through `GET`/`PUT /payments-hub/settings`. The one that matters most is **`testMode`, which defaults to `true`**.
 
 Gateway credentials are held separately, through `/payments-hub/credentials`, with a status route that reports whether they are present without returning them.
 
-## The plan
+## The plan {#the-plan}
 
 | Field                   | Meaning                                                                |
 | ----------------------- | ------------------------------------------------------------------------ |
@@ -52,11 +52,11 @@ Gateway credentials are held separately, through `/payments-hub/credentials`, wi
 
 Each instalment is its own row with a due date, a paid date, a status of `pending`, `paid`, `failed` or `refunded`, a retry count, the last error and the gateway's transaction id.
 
-## Eligibility
+## Eligibility {#eligibility}
 
 Eligibility rules decide which customers and which carts are offered instalments — a minimum order value, for example. `POST /payments-hub/eligibility/test` evaluates a hypothetical case against the current rules, so a store can confirm the offer appears where it intends before a customer meets it.
 
-## Taking payment
+## Taking payment {#taking-payment}
 
 This is the part to understand before going live.
 
@@ -74,11 +74,11 @@ The source is candid about this: the charge path is commented as simulated.
 
 **Before enabling this on a live store**, implement `aiowc_bnpl_process_gateway_payment` against your gateway, or do not present instalments as a payment option.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Payments Hub** tab shows an overview and the transactions, opens one plan with its instalments, manages credentials and settings, edits and tests the eligibility rules, configures promotional messaging, lists the available gateways, reads the event log, and runs a test transaction.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1`, answer with the `{ success, data, message }` envelope, and require `manage_woocommerce`.
 
@@ -100,7 +100,7 @@ All routes are on `aiowc/v1`, answer with the `{ success, data, message }` envel
 
 The credentials status route deliberately reports presence rather than returning the values.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                         | What the module does                                              |
 | -------------------------------------------- | ------------------------------------------------------------------- |
@@ -113,7 +113,7 @@ The credentials status route deliberately reports presence rather than returning
 
 The `nopriv` AJAX handler is present because a guest at checkout must be able to see their instalment plan.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                              | Holds                                                                                       |
 | ---------------------------------- | ----------------------------------------------------------------------------------------------- |
@@ -121,7 +121,7 @@ The `nopriv` AJAX handler is present because a guest at checkout must be able to
 | `{prefix}aiowc_bnpl_installments`  | Each instalment: number, amount, due and paid dates, status, retry count, last error, gateway transaction id. |
 | `{prefix}aiowc_bnpl_logs`          | Events against a plan: type, message and context.                                            |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                                     | Work                                                            |
 | ---------------------------------------- | ----------------------------------------------------------------- |
@@ -131,7 +131,7 @@ The `nopriv` AJAX handler is present because a guest at checkout must be able to
 
 They run on Action Scheduler, and the batch job scheduling one action per instalment is the right shape — a slow or failing charge cannot hold up the rest.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                                     | Purpose                                                                   |
 | ---------------------------------------- | --------------------------------------------------------------------------- |
@@ -139,15 +139,15 @@ They run on Action Scheduler, and the batch job scheduling one action per instal
 | `aiowc_bnpl_installment_charged`         | An instalment was recorded as charged.                                     |
 | `aiowc_bnpl_plan_defaulted`              | A plan defaulted.                                                          |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `payments_hub` is an on/off grant with no cap on plans or instalments. The instalment count and frequency are store settings.
 
-## Health check
+## Health check {#health-check}
 
 The module's diagnostics route reports its configuration state, including whether credentials are present.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - 🔴 **Instalments after the first are not actually charged out of the box.** With `testMode` on — the default — every charge is a simulated success. With test mode off and no `aiowc_bnpl_process_gateway_payment` filter implemented, the module writes an order note, invents a transaction id and marks the instalment paid **without calling the gateway**. A store must implement that filter before offering instalments for real money.
 - The module offers instalments but does not perform a credit assessment; eligibility is the store's own rules on order value and customer, not an affordability check. That has regulatory implications for consumer credit in many jurisdictions, and they are the store's to resolve.

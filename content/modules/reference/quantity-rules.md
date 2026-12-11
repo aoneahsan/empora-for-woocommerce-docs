@@ -9,7 +9,7 @@ keywords:
   - wholesale minimums
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Min/Max Quantity Rules constrains the quantities a customer can put in the cart: a minimum, a maximum, and a step so quantities move in multiples. A rule targets a product, a variation, a category, a customer role, or the cart as a whole.
 
@@ -17,7 +17,7 @@ The constraint is applied in two places that matter. The quantity input on the p
 
 It is for stores selling in packs, with wholesale minimums, or with per-customer caps.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                          |
 | --------------- | ---------------------------------------------------------------- |
@@ -32,7 +32,7 @@ Enabling the module creates the table below and seeds the defaults.
 
 `registerHooks()` performs no licence check of its own; the module registry applies the entitlement gate centrally before calling it.
 
-## Settings
+## Settings {#settings}
 
 Stored in the option row `aiowc_mm_settings`.
 
@@ -44,7 +44,7 @@ Stored in the option row `aiowc_mm_settings`.
 
 Unlike most modules, these defaults are written directly to the option row when the module is enabled, rather than through the shared settings helper. The row is only written when it does not already exist, so re-enabling the module does not overwrite a store's choices.
 
-## Rules
+## Rules {#rules}
 
 | Field         | Meaning                                                                    |
 | ------------- | ---------------------------------------------------------------------------- |
@@ -60,11 +60,11 @@ Unlike most modules, these defaults are written directly to the option row when 
 
 A rule is rejected at creation if it names a type that needs a target and does not supply one: `product`, `variation` and `category` rules require a positive `target_id`, and a `role` rule requires a `target_key`. The custom message has a maximum length, and a longer one is refused rather than truncated.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Min/Max Quantity Rules** tab lists the rules and creates, edits and deletes them, with a bulk action for several at once. It also carries a **tester**: enter a product and a quantity and it reports whether the rules would allow it, which is how a store confirms a rule before a customer meets it. The tester reflects the module's own master switch — with `enable_quantity_rules` off, every quantity is reported as allowed, because that is what the storefront would do.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope.
 
@@ -80,7 +80,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 `/validate` is public and rate-limited because the product page calls it for visitors who are not signed in; it is also what the admin tester uses.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                | What the module does                                                            |
 | ----------------------------------- | --------------------------------------------------------------------------------- |
@@ -92,17 +92,17 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 The constraint is applied on the control **and** on every write path, so a quantity submitted outside the UI is still refused.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                          | Holds                                                                                                    |
 | ------------------------------ | ------------------------------------------------------------------------------------------------------------ |
 | `{prefix}aiowc_quantity_rules` | One row per rule: its type, target id or role key, minimum, maximum and step, custom message, priority, active flag. |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 This module schedules no background jobs. Rules are evaluated on the request that needs them.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                | Fired when                           |
 | ------------------- | -------------------------------------- |
@@ -110,15 +110,15 @@ This module schedules no background jobs. Rules are evaluated on the request tha
 
 The module exposes no filter for adding a rule type or overriding a decision.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `quantity-rules` is an on/off grant with no cap on the number of rules.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally. A disabled module reports that it is disabled.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - Settings are written straight to the option row rather than through the shared settings helper, so this module does not take part in the lazy migration from older per-key options that the others use.
 - There is no filter for adding a rule type, so a constraint the five types cannot express requires modifying the module.

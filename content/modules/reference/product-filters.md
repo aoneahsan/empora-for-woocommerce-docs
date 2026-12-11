@@ -9,7 +9,7 @@ keywords:
   - faceted search
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Product Filters lets customers narrow the shop by price, category, attribute, tag, rating and stock. It is one of the eight modules in the free core.
 
@@ -19,7 +19,7 @@ It also takes a deliberate position on search engines: filtered pages are **not 
 
 It is the free core's filtering engine, available on every plan.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                          |
 | --------------- | ---------------------------------------------------------------- |
@@ -34,7 +34,7 @@ Enabling the module creates the two tables below and schedules the cache warm-up
 
 `registerHooks()` performs no licence check of its own; being free-tier, the entitlement gate grants it on every plan.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_pf_settings`.
 
@@ -51,7 +51,7 @@ Stored in the bundled option row `aiowc_pf_settings`.
 | `show_active_filters`  | `true`  | Whether the applied filters are listed above the results.                    |
 | `scroll_to_results`    | `true`  | Whether the page scrolls to the grid after filtering.                        |
 
-## Filter presets
+## Filter presets {#filter-presets}
 
 A preset is a saved filter configuration:
 
@@ -64,23 +64,23 @@ A preset is a saved filter configuration:
 | `status`                         | `draft` by default. **A new preset is not live until published.**   |
 | `priority`                       | Which preset wins when several apply.                               |
 
-## Caching and invalidation
+## Caching and invalidation {#caching-and-invalidation}
 
 Counts are expensive, so they are cached with a context hash and an expiry, and warmed by a background job.
 
 The cache is also **invalidated by events**, not only by time: the module hooks `woocommerce_new_product`, `woocommerce_update_product` and `woocommerce_delete_product`, plus `created_term`, `edited_term` and `delete_term`. Adding a product or renaming a category therefore drops the affected cache rather than leaving a stale count until it expires.
 
-## SEO handling
+## SEO handling {#seo-handling}
 
 With `seo_index_filtered` off — the default — the module marks filtered pages so they are not indexed, and keeps the canonical URL pointing at the unfiltered page. It integrates with Yoast where present, through `wpseo_canonical`, `wpseo_opengraph_url` and `wpseo_robots`, so the two do not disagree about what a filtered URL is.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Product Filters** tab manages the presets — create, edit, duplicate, delete — shows an overview, lists the available product attributes to filter on, reports cache statistics and clears the cache, and edits the ten settings.
 
 It also carries a **query explain** endpoint, which returns the query a filter combination produces. That is a genuine diagnostic: it answers why a filter returned what it did rather than leaving it to guesswork.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope.
 
@@ -99,7 +99,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET               | `/product-filters/debug/explain`           | The query a filter combination produces.       | `manage_woocommerce` | –             |
 | GET / PATCH / PUT / POST | `/product-filters/settings`         | Read and write the settings.                   | `manage_woocommerce` | –             |
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                         | What the module does                                                  |
 | -------------------------------------------- | ----------------------------------------------------------------------- |
@@ -113,14 +113,14 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 **Shortcodes** `[aiowc_product_filters]` renders the filter panel, `[aiowc_filtered_products]` the results grid, and `[aiowc_active_filters]` the list of what is applied — so the three parts can be placed independently in a custom layout.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                              | Holds                                                                                    |
 | ---------------------------------- | ------------------------------------------------------------------------------------------ |
 | `{prefix}aiowc_filter_presets`     | The presets: name, slug, description, context, filter and display configuration as JSON, status, priority, creator. |
 | `{prefix}aiowc_filter_cache`       | Cached counts and results: a cache key and type, the value, a context hash and an expiry. |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                                     | Work                                                    |
 | ---------------------------------------- | --------------------------------------------------------- |
@@ -128,7 +128,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 The job runs on Action Scheduler.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                                        | Fired when                                     |
 | ------------------------------------------- | ------------------------------------------------ |
@@ -137,11 +137,11 @@ The job runs on Action Scheduler.
 
 The module exposes no filter for adding a filter type of its own.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `product_filters` is granted on every plan including the free one, with no cap on presets or cached rows.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - **A new preset is created as a draft** and is not live until published, which is easy to miss when a newly created preset does not appear on the shop.
 - **Three modules hook `pre_get_posts` to change the product query** — this one, [Advanced Product Filters](/modules/reference/filters-advanced) and [Smart Product Search](/modules/reference/smart-search). Running more than one means several modules rewriting the same query, and the result depends on hook order. A store should choose one filtering module and one search module.

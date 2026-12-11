@@ -15,14 +15,14 @@ sidebar_position: 4
 Your Empora account at [empora.aoneahsan.com](https://empora.aoneahsan.com/dashboard) holds your licenses,
 downloads, connected stores, billing and settings. You sign in with Google.
 
-## See it before you sign in
+## See it before you sign in {#see-it-before-you-sign-in}
 
 On the home page, **See how Empora works** sits beside **Get started** and **Explore features**.
 [How Empora works](https://empora.aoneahsan.com/how-empora-works) shows six screens of the account, one step
 at a time. Use the numbered dots, **Previous** and **Next**, the arrow keys, or swipe on a phone. Each step has
 its own address (`?step=3`), so you can share a single step.
 
-## On a phone
+## On a phone {#on-a-phone}
 
 On a phone, the account works like an app. The page title sits at the top with one action beside it, and a bar
 along the bottom holds **Overview**, **Licences**, **Stores**, **AI drafts** and **More**. **More** holds
@@ -30,7 +30,7 @@ Downloads, Billing, Referrals and Settings, as well as How Empora works, notific
 signing out. Each page's main action sits just above the bar, within reach of your thumb, and dialogs open as
 sheets from the bottom of the screen.
 
-## A tour on every page
+## A tour on every page {#a-tour-on-every-page}
 
 Overview, License, Downloads, Stores, AI drafts, Billing, Referrals and Settings each have a **map button** in
 the header, labelled **Take a tour of this page**. It walks you through the page you are on:
@@ -45,7 +45,7 @@ The first time you open one of these pages, one line offers the tour: **Show me*
 hides it. The line shows once for your account: a page you have seen counts as seen on every device you sign
 in on. It leaves by itself after a few seconds, and the map button starts the tour again at any time.
 
-## What each page does
+## What each page does {#what-each-page-does}
 
 | Page | What it is for |
 | --- | --- |

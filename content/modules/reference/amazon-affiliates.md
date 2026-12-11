@@ -9,7 +9,7 @@ keywords:
   - affiliate disclosure
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Amazon Affiliates imports Amazon products into WooCommerce as external (affiliate) products. Each one links
 to Amazon with your Associates tracking ID, counts the clicks it sends, shows its price with the time it was
@@ -27,7 +27,7 @@ refused with a `not_connected` response, and no request is ever sent to Amazon.
 It is a premium module. Enable it from **Empora → Modules** once your license includes `amazon-affiliates`;
 enabling it creates its clicks table and schedules its two jobs.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                        |
 | --------------- | ------------------------------------------------------------ |
@@ -37,7 +37,7 @@ enabling it creates its clicks table and schedules its two jobs.
 | Enabled option  | `aiowc_module_enabled_amazon-affiliates` (off until enabled) |
 | REST namespace  | `aiowc/v1`                                                   |
 
-## Connecting
+## Connecting {#connecting}
 
 Save your access key, secret key and tracking ID, and choose your Amazon marketplace (amazon.com by default).
 The two keys are stored encrypted and are write-only: reading the settings tells you whether each key is
@@ -45,7 +45,7 @@ set, never its value. Saving a blank key leaves the stored one unchanged; discon
 
 If Amazon rejects the keys, the module says so (`keys_rejected`) rather than reporting a connection.
 
-## The disclosure
+## The disclosure {#the-disclosure}
 
 Amazon requires you to tell visitors that you earn from qualifying purchases. The module prints the
 disclosure beside the buy button of every imported product, and can also print it in the site footer.
@@ -54,7 +54,7 @@ The default text is: *"As an Amazon Associate we earn from qualifying purchases.
 300 characters, but the new text must still mention Amazon, that you earn, and qualifying purchases or
 commission. Text that does not is refused when you save it.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_amz_settings`.
 
@@ -70,14 +70,14 @@ Stored in the bundled option row `aiowc_amz_settings`.
 | `price_cache_hours`      | `24`               | How long a fetched price is shown (1–24 hours).                 |
 | `click_retention_days`   | `90`               | How long click records are kept (1–3,650 days).                 |
 
-## What an import keeps
+## What an import keeps {#what-an-import-keeps}
 
 Import by ASIN — one at a time or up to ten together, each reported on its own — or search Amazon and
 import from the results. An imported product keeps its title (which you can edit), the Amazon link with your
 tracking ID, the main image address, the price and the time that price was fetched. The image is shown from
 Amazon, not copied to your site.
 
-## On the storefront
+## On the storefront {#on-the-storefront}
 
 - **Buy button** — goes through your site first, which counts the click, then sends the visitor to the
   product's Amazon page. Only a secure Amazon marketplace address is followed.
@@ -86,7 +86,7 @@ Amazon, not copied to your site.
   unavailable reads "Currently unavailable on Amazon".
 - **Image** — the Amazon image is used when the product has no image of its own.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All require an administrator. Routes marked **keys** answer `409 not_connected` until the module is
 connected.
@@ -103,13 +103,13 @@ connected.
 | GET                | `/amazon-affiliates/settings`              |      | Read the settings.                                       |
 | PUT / PATCH / POST | `/amazon-affiliates/settings`              |      | Update the settings.                                     |
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                         | Holds                                                   |
 | ----------------------------- | ------------------------------------------------------- |
 | `{prefix}aiowc_amazon_clicks` | One row per click to Amazon: product, ASIN and time.    |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Job               | Does                                                                                      |
 | ----------------- | ----------------------------------------------------------------------------------------- |
@@ -118,7 +118,7 @@ connected.
 
 Both are unscheduled when the module is disabled; imported products and click records stay.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 The entitlement is a single on/off grant. Without `amazon-affiliates` the module stays locked and none of the
 above loads.

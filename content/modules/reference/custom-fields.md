@@ -9,7 +9,7 @@ keywords:
   - searchable product fields
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Custom Product Fields adds structured fields to products that the store itself owns — an ISBN, a material, a warranty period, a supplier code. Unlike [Product Add-Ons](/modules/reference/addons), these are not questions asked of the customer and they do not change the price: they are attributes of the product, filled in by whoever edits it.
 
@@ -17,7 +17,7 @@ A field is defined once with a key, a type and its validation rules, then filled
 
 It is for stores whose catalogue carries data WooCommerce has no field for.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                        |
 | --------------- | -------------------------------------------------------------- |
@@ -32,7 +32,7 @@ Enabling the module creates the two tables below and seeds the defaults.
 
 `registerHooks()` returns early when the licence does not grant `custom-fields`. The REST routes and the product edit panel always register; the two optional handlers register only when their setting is on.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_cf_settings`.
 
@@ -43,7 +43,7 @@ Stored in the bundled option row `aiowc_cf_settings`.
 
 Each setting switches a whole handler on or off, so turning one off removes its hooks from the request rather than hiding output later.
 
-## Fields
+## Fields {#fields}
 
 A field definition carries:
 
@@ -62,11 +62,11 @@ A field definition carries:
 
 A value is stored per product, and optionally per variation, so a variable product can carry a different value on each variation.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Custom Fields** tab defines the fields — creating, editing, deleting and bulk-editing them. The values themselves are filled in elsewhere: the module adds its own tab and panel to the WooCommerce **product edit screen**, and saves what is entered there on `woocommerce_process_product_meta`.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope.
 
@@ -82,7 +82,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 The write route requires `edit_products` rather than `manage_woocommerce`, so a shop editor who may edit products can fill in field values without being given full store management.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                  | What the module does                                                       |
 | ------------------------------------- | ---------------------------------------------------------------------------- |
@@ -92,32 +92,32 @@ The write route requires `edit_products` rather than `manage_woocommerce`, so a 
 | `woocommerce_product_meta_end`        | Prints displayable values on the single product page.                       |
 | `woocommerce_rest_product_object_query`| Extends the products REST query so searchable fields can be filtered on.    |
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                                | Holds                                                                                                       |
 | ------------------------------------ | ------------------------------------------------------------------------------------------------------------- |
 | `{prefix}aiowc_custom_fields`        | The field definitions: name, key, label, type, options, validation rules, searchable and display flags, scope, targeting, sort order. |
 | `{prefix}aiowc_custom_field_values`  | The values: the field, the product, optionally the variation, and the value itself.                          |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 This module schedules no background jobs.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                | Fired when                           |
 | ------------------- | -------------------------------------- |
 | `aiowc_track_event` | The module is enabled or disabled.   |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `custom-fields` is an on/off grant with no cap on the number of definitions or values.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally. A disabled module reports that it is disabled.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - Deleting a field definition removes its stored values with it; there is no archive and no export first.
 - `is_searchable` only reaches the WooCommerce **REST** product query. It does not extend the ordinary storefront search box, so a field marked searchable is not necessarily findable by a shopper typing into the site's search.

@@ -9,7 +9,7 @@ keywords:
   - payment retries
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Subscriptions adds a subscription product type and the machinery that keeps a recurring payment running: a billing period and interval, an optional free trial, an optional signup fee, and a next-payment date the renewal job works from.
 
@@ -21,7 +21,7 @@ Customers manage their own subscriptions from their account: cancel, pause, resu
 
 It is for stores selling anything on a recurring basis.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                           |
 | --------------- | ----------------------------------------------------------------- |
@@ -37,11 +37,11 @@ Enabling the module creates the four tables below and schedules its jobs.
 
 `registerHooks()` performs no licence check of its own; the module registry applies the entitlement gate centrally. It registers the product type, the frontend, the jobs and the email-automation triggers.
 
-## Settings
+## Settings {#settings}
 
 This module declares no `DEFAULTS` constant. Its settings are read and written through `GET`/`PUT /subscriptions/settings`.
 
-## The subscription
+## The subscription {#the-subscription}
 
 | Field                                            | Meaning                                                                |
 | ------------------------------------------------ | ------------------------------------------------------------------------ |
@@ -58,7 +58,7 @@ This module declares no `DEFAULTS` constant. Its settings are read and written t
 
 Storing `payment_token` rather than card data is the right shape: the token is what the gateway issued, and the plugin never holds the instrument itself.
 
-## Renewals and retries
+## Renewals and retries {#renewals-and-retries}
 
 The renewal job creates a renewal order and charges it. On failure the retry table takes over: each attempt records its number, when it was scheduled and attempted, the result and the gateway's response.
 
@@ -66,25 +66,25 @@ The renewal job creates a renewal order and charges it. On failure the retry tab
 
 A renewal can also be forced from the admin with `POST /subscriptions/{id}/force-renewal`, which is what an administrator uses to recover a subscription by hand.
 
-## Status handling
+## Status handling {#status-handling}
 
 Transitions are guarded by the `aiowc_subscription_can_transition` filter, so a store can refuse a transition its own rules do not allow. Every change writes a row to the status log with the old and new status, a reason and who made it.
 
 Payment gateways can be filtered per subscription through `aiowc_subscription_filter_payment_gateways`, and the module also filters `woocommerce_available_payment_gateways` — so a gateway that cannot support recurring payments is not offered for a subscription purchase.
 
-## Reporting
+## Reporting {#reporting}
 
 `GET /subscriptions/overview` computes **monthly recurring revenue** and a **churn rate** from the subscription book — cancellations measured against cancellations plus active subscriptions — alongside counts by status. That is real reporting derived from the data rather than a count of rows.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Subscriptions** tab lists subscriptions and shows the overview with MRR and churn; cancels, pauses, resumes, reschedules and force-renews one; reads its orders, its status history and its retry history; and edits the settings. A **diagnostics** route reports the module's own configuration state.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope.
 
-### Administrator routes — `manage_woocommerce`
+### Administrator routes — `manage_woocommerce` {#administrator-routes--manage_woocommerce}
 
 | Method | Path                                    | Purpose                                   | Required args              |
 | ------ | --------------------------------------- | ------------------------------------------- | -------------------------- |
@@ -102,7 +102,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET    | `/subscriptions/diagnostics`            | The module's own health detail.            | –                          |
 | GET / PATCH / PUT / POST | `/subscriptions/settings` | Read and write the settings.             | –                          |
 
-### Customer routes — customer permission check
+### Customer routes — customer permission check {#customer-routes--customer-permission-check}
 
 | Method | Path                                              | Purpose                                    |
 | ------ | ------------------------------------------------- | -------------------------------------------- |
@@ -116,7 +116,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 The customer routes are a separate `/me/` branch behind a customer permission check, rather than the administrator routes with a looser permission. That separation is what prevents one customer reading another's subscription by guessing an id.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Area          | Hooks                                                                                            |
 | ------------- | ---------------------------------------------------------------------------------------------------- |
@@ -133,7 +133,7 @@ The customer routes are a separate `/me/` branch behind a customer permission ch
 
 The module registers **no shortcode**.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                                       | Holds                                                                                   |
 | ------------------------------------------- | ------------------------------------------------------------------------------------------- |
@@ -144,7 +144,7 @@ The module registers **no shortcode**.
 
 Items carry their own `name` and recurring amounts, so a subscription still describes what was bought at the price agreed, even after the product is renamed or repriced.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                                     | Work                                                              |
 | ---------------------------------------- | ------------------------------------------------------------------- |
@@ -153,7 +153,7 @@ Items carry their own `name` and recurring amounts, so a subscription still desc
 | `aiowc_subscription_renewal_reminder`    | Warns a customer that a renewal is coming.                         |
 | `aiowc_subscription_cleanup`             | Prunes old rows.                                                   |
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 Lifecycle: `aiowc_subscription_created`, `_activated`, `_cancelled`, `_pending_cancel`, `_paused`, `_resumed`, `_reactivated`, `_on_hold`, `_expired`, `_rescheduled`, `_status_changed`.
 
@@ -163,15 +163,15 @@ Filters: `aiowc_subscription_can_transition`, `_filter_payment_gateways`, `_allo
 
 `aiowc_subscription_allow_cart_mixing` decides whether a subscription and a one-off product may share a cart, which is a store policy rather than a technical constraint — so it is a filter.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `subscriptions` is an on/off grant with no cap on the number of subscriptions, items or renewals.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally. The diagnostics route gives more detail.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - **There is no variable subscription product type.** A subscription is a single product type; a plan with several billing options is modelled as separate products rather than as variations of one.
 - **A customer cannot change their payment method through the module's own routes.** They can cancel, pause, resume and update addresses; updating the stored payment token depends on the gateway's own flows, and `aiowc_subscription_payment_method_updated` exists for something else to fire.

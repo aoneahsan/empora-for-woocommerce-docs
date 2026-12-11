@@ -9,12 +9,12 @@ keywords:
   - inventory report
 format: md
 ---
-## Goal
+## Goal {#goal}
 
 Report on sales, customers and inventory beyond what WooCommerce shows by default, keep periodic
 snapshots so trends survive, export a report, and email one on a schedule.
 
-## Tier and entitlement
+## Tier and entitlement {#tier-and-entitlement}
 
 | Field           | Value        |
 | --------------- | ------------ |
@@ -27,7 +27,7 @@ snapshots so trends survive, export a report, and email one on a schedule.
 Hooks register only when `aiowc_module_enabled_reporting` is true and the licence permits the `reporting`
 entitlement.
 
-## Reports
+## Reports {#reports}
 
 Three services produce the figures: `SalesReportService`, `CustomerReportService` and
 `InventoryReportService`. The export layer recognises eleven report types:
@@ -41,7 +41,7 @@ Three services produce the figures: `SalesReportService`, `CustomerReportService
 The sales and customer endpoints take a `start_date`, an `end_date` and a `group_by`; the inventory
 endpoint takes a stock `threshold`.
 
-## Export formats — what actually happens
+## Export formats — what actually happens {#export-formats--what-actually-happens}
 
 `Service/ExportService.php` builds an HTML table for the chosen report, then:
 
@@ -52,7 +52,7 @@ endpoint takes a stock `threshold`.
 and the module manifest records the gap as `missing classes: TCPDF`. So on a stock install a PDF export
 returns printable HTML, not a PDF file. A site that installs TCPDF independently gets the PDF path.
 
-## Settings
+## Settings {#settings}
 
 Read through `ModuleSettings` with the `aiowc_rep_` prefix; defaults are `ReportingModule::DEFAULTS`.
 
@@ -65,7 +65,7 @@ Read through `ModuleSettings` with the `aiowc_rep_` prefix; defaults are `Report
 | `cleanup_days`       | `90`     | Age at which report working data is pruned       |
 | `snapshot_retention` | `365`    | Days snapshots are kept                          |
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 Admin tab `reporting`. It shows the sales,
 customer and inventory reports over a chosen date range, manages email schedules, and carries the
@@ -75,7 +75,7 @@ The module also contributes a **Store Overview** card to the WordPress dashboard
 plugin's shared `DashboardCardRegistry`. The registry owns the `wp_dashboard_setup` hook and the
 capability gate; the module supplies only the card.
 
-## Database schema
+## Database schema {#database-schema}
 
 Created by `Schema/DatabaseSchema.php` at schema version `1.0.0`.
 
@@ -84,11 +84,11 @@ Created by `Schema/DatabaseSchema.php` at schema version `1.0.0`.
 | `{prefix}aiowc_report_snapshots` | Periodic snapshots of report figures                            |
 | `{prefix}aiowc_report_schedules` | Scheduled report emails: type, frequency, recipients and format |
 
-## REST endpoints
+## REST endpoints {#rest-endpoints}
 
 Namespace `aiowc/v1`. All responses use the shared envelope.
 
-### Reports
+### Reports {#reports-1}
 
 Permission: view.
 
@@ -98,7 +98,7 @@ Permission: view.
 | GET    | `/reporting/customers` | Customer figures over the same parameters                         | —             |
 | GET    | `/reporting/inventory` | Inventory figures at a stock `threshold`                          | —             |
 
-### Export and schedules
+### Export and schedules {#export-and-schedules}
 
 Permission: manage.
 
@@ -113,12 +113,12 @@ Permission: manage.
 
 There is no endpoint to update an existing schedule; a change means deleting and recreating it.
 
-## WooCommerce and WordPress integration
+## WooCommerce and WordPress integration {#woocommerce-and-wordpress-integration}
 
 The module registers no storefront hook, no shortcode and no block. It reads WooCommerce order and
 product data through the report services and contributes the dashboard card described above.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 All three run through Action Scheduler in the `aiowc` group, on fixed intervals defined as constants in
 the jobs rather than as settings.
@@ -132,12 +132,12 @@ the jobs rather than as settings.
 The `snapshot_frequency` setting describes the intended cadence; the snapshot job's own recurrence is the
 fixed 6-hour interval above.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 The `reporting` entitlement gates the module as a whole. No cap on report runs, schedules or snapshot
 rows is implemented in the module's code; retention is governed by `cleanup_days` and
 `snapshot_retention`.
 
-## Related documentation
+## Related documentation {#related-documentation}
 
 - [Module Architecture](/reference/architecture)

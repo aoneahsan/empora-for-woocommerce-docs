@@ -9,13 +9,13 @@ keywords:
   - xml sitemap
 format: md
 ---
-## Goal
+## Goal {#goal}
 
 Give a WooCommerce store the SEO basics without a separate SEO plugin: per-object meta titles and
 descriptions, product structured data, Open Graph tags, an XML sitemap, redirects with 404 logging, and a
 per-page score that says what is missing.
 
-## Tier and entitlement
+## Tier and entitlement {#tier-and-entitlement}
 
 | Field           | Value         |
 | --------------- | ------------- |
@@ -28,15 +28,15 @@ per-page score that says what is missing.
 This is one of the two modules in this group that ship in the free tier. Hooks still register only when
 `aiowc_module_enabled_seo` is true.
 
-## What the code does
+## What the code does {#what-the-code-does}
 
-### Meta tags and titles
+### Meta tags and titles {#meta-tags-and-titles}
 
 `Frontend/MetaTagHandler.php` writes the meta tags on `wp_head` at priority 1, and overrides the document
 title through both `pre_get_document_title` and `document_title_parts` at priority 20. Meta is stored per
 object, keyed by object type and object ID, so a product, post, page or term can each carry its own.
 
-### Structured data
+### Structured data {#structured-data}
 
 `Frontend/SchemaHandler.php` writes JSON-LD on `wp_head` at priority 5, emitting `Product` (with nested
 `Offer`, `Brand` and `AggregateRating`), `Organization`, `WebSite` and `BreadcrumbList`.
@@ -51,7 +51,7 @@ add_filter('woocommerce_structured_data_breadcrumblist', '__return_empty_array')
 That is worth knowing before enabling the module alongside another SEO plugin that also emits product
 schema.
 
-### Sitemap
+### Sitemap {#sitemap}
 
 Two rewrite rules, added on `init`, served on `template_redirect`:
 
@@ -66,21 +66,21 @@ invalidated on `save_post`, `delete_post`, `edited_term` and `delete_term`, all 
 Note the filenames: this is the plugin's own sitemap at `aiowc-sitemap.xml`, not WordPress's core
 `wp-sitemap.xml`.
 
-### Redirects and 404s
+### Redirects and 404s {#redirects-and-404s}
 
 `Frontend/RedirectHandler.php` processes redirects on `template_redirect` at priority 1, and logs 404s at
 priority 99. It watches `post_updated` so that a changed permalink can produce a redirect, and adds an
 `allowed_redirect_hosts` filter so an off-site target is permitted where one is configured. Each redirect
 row carries its own `redirect_type`, so the status code is per redirect rather than global.
 
-### Score
+### Score {#score}
 
 `Service/ScoreService.php` grades an object out of 100 and returns a letter grade. The checks are meta
 title length (30–60 characters), meta description length (120–160), presence of a focus keyword, the
 keyword appearing in the title, in the description and in the content, content length, a featured image
 for social sharing, Open Graph tags, and the presence of internal links.
 
-## Settings
+## Settings {#settings}
 
 Read through `ModuleSettings` with the `aiowc_seo_` prefix; defaults come from `SeoModule::defaults()`.
 Three of them are stored as JSON.
@@ -96,13 +96,13 @@ Three of them are stored as JSON.
 | `sitemap_post_types`  | JSON: `["product","post","page"]`           | Which types the sitemap covers                        |
 | `auto_redirect_404`   | `false`                                     | Whether a logged 404 becomes a redirect automatically |
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 Admin tab `seo`. It lists per-object meta with
 its score, manages redirects, previews the schema for a product, triggers a sitemap regeneration, and
 carries the settings form.
 
-## Database schema
+## Database schema {#database-schema}
 
 Created by `Schema/DatabaseSchema.php` at schema version `1.0.0`.
 
@@ -111,12 +111,12 @@ Created by `Schema/DatabaseSchema.php` at schema version `1.0.0`.
 | `{prefix}aiowc_seo_meta`      | Per-object meta title, description, focus keyword and score |
 | `{prefix}aiowc_seo_redirects` | Source URL, target URL and redirect type                    |
 
-## REST endpoints
+## REST endpoints {#rest-endpoints}
 
 Namespace `aiowc/v1`. All responses use the shared envelope, and every route requires the manage
 permission.
 
-### Meta and score
+### Meta and score {#meta-and-score}
 
 | Method | Path                                   | Purpose                                                | Required args |
 | ------ | -------------------------------------- | ------------------------------------------------------ | ------------- |
@@ -127,7 +127,7 @@ permission.
 | GET    | `/seo/score/{object_type}/{object_id}` | Score and per-check detail for one object              | —             |
 | GET    | `/seo/overview`                        | Aggregate figures for the admin overview               | —             |
 
-### Redirects
+### Redirects {#redirects}
 
 | Method             | Path                  | Purpose                                        | Required args              |
 | ------------------ | --------------------- | ---------------------------------------------- | -------------------------- |
@@ -136,7 +136,7 @@ permission.
 | PUT / PATCH / POST | `/seo/redirects/{id}` | Update a redirect                              | —                          |
 | DELETE             | `/seo/redirects/{id}` | Delete a redirect                              | —                          |
 
-### Schema, sitemap and settings
+### Schema, sitemap and settings {#schema-sitemap-and-settings}
 
 | Method             | Path                               | Purpose                                         | Required args |
 | ------------------ | ---------------------------------- | ----------------------------------------------- | ------------- |
@@ -145,7 +145,7 @@ permission.
 | GET                | `/seo/settings`                    | Read settings                                   | —             |
 | PUT / PATCH / POST | `/seo/settings`                    | Update settings                                 | —             |
 
-## WordPress and WooCommerce integration
+## WordPress and WooCommerce integration {#wordpress-and-woocommerce-integration}
 
 | Hook                                                        | Priority | Effect                                                    |
 | ----------------------------------------------------------- | -------- | --------------------------------------------------------- |
@@ -164,7 +164,7 @@ permission.
 
 No shortcode and no block are registered.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 Both run through Action Scheduler in the `aiowc-seo` group.
 
@@ -173,11 +173,11 @@ Both run through Action Scheduler in the `aiowc-seo` group.
 | `aiowc_seo_sitemap_regenerate` | Daily, from midnight         | Rebuilds the sitemap               |
 | `aiowc_seo_score_recalculate`  | Weekly, from Sunday midnight | Recalculates scores across objects |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `seo` is a free-tier entitlement, so the module is available without a premium licence. No cap on meta
 rows, redirects or sitemap entries is implemented; sitemap size is handled by pagination.
 
-## Related documentation
+## Related documentation {#related-documentation}
 
 - [Module Architecture](/reference/architecture)

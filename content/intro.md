@@ -19,7 +19,7 @@ sidebar_position: 1
 
 A license is **only** required to enable premium modules. The free core stays fully functional indefinitely without one.
 
-## What you get
+## What you get {#what-you-get}
 
 - **82 modules in total**, each switched on or off by itself, so a store only loads the code for what it uses. The full list is the [module reference](/modules/reference).
 - **Free core (no license required)** — eight modules: Product Filters, Reviews, Wishlist, Compare, Social, SEO, Dynamic Pricing and Product Import/Export with the core fields.
@@ -27,13 +27,13 @@ A license is **only** required to enable premium modules. The free core stays fu
 - **One unified admin** — a React-powered admin panel with a Modules grid, a single Settings store, a Dashboard showing license and module status, and a Reports view.
 - **HPOS-compatible** — declares full compatibility with WooCommerce High-Performance Order Storage.
 
-## Who it is for
+## Who it is for {#who-it-is-for}
 
 - Store owners who want a single, well-maintained plugin instead of stitching together ten single-purpose plugins.
 - Developers who want a clean, modular codebase (each feature is an isolated module that can be enabled or disabled independently).
 - Agencies that need a consistent toolkit across many client stores, with a license model that scales by number of sites.
 
-## How the product fits together
+## How the product fits together {#how-the-product-fits-together}
 
 Empora is a small ecosystem, not just a plugin:
 
@@ -45,7 +45,7 @@ Empora is a small ecosystem, not just a plugin:
 
 You only ever install the **plugin**. The site and API are hosted services that the plugin and your account use behind the scenes.
 
-## Buying a plan
+## Buying a plan {#buying-a-plan}
 
 On [the product website](https://empora.aoneahsan.com/pricing), sign in with Google, open Billing, choose a paid
 plan and complete the secure Polar checkout. Your license updates after payment is confirmed. The plans are real and
@@ -54,7 +54,7 @@ license unlocks is decided by your plan, and every one is listed in the [module 
 
 The free core is unaffected by any of that: eight modules, no license, no account, no payment.
 
-## Next steps
+## Next steps {#next-steps}
 
 - [Install the plugin](/getting-started/installation)
 - [Quick start (5 minutes)](/getting-started/quick-start)

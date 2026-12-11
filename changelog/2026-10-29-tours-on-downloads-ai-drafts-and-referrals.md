@@ -13,7 +13,7 @@ Every page of your Empora account now has a page tour.
 
 <!-- truncate -->
 
-## Three new tours
+## Three new tours {#three-new-tours}
 
 - **Downloads** shows the free edition, the premium download for each licence, how to install it, and what
   Empora holds.
@@ -23,7 +23,7 @@ Every page of your Empora account now has a page tour.
 
 Start one with the map button in the header, labelled **Take a tour of this page**.
 
-## Smaller changes
+## Smaller changes {#smaller-changes}
 
 - An expired licence now carries an **Expired** tag in Billing → Licences.
 

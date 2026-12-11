@@ -9,13 +9,13 @@ keywords:
   - catalogue migration
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 The Import/Export module moves products in and out of a store as CSV or XML. An upload becomes a job; the job is processed in batches, each row validated and written through the WooCommerce product API, with a per-row log. Column mappings can be detected from the file's own headers and saved for reuse.
 
 It is for catalogue migration and bulk maintenance — bringing a supplier feed in, taking a snapshot out, moving a catalogue to another store, repeating any of them without re-describing the columns each time.
 
-## What each plan moves
+## What each plan moves {#what-each-plan-moves}
 
 | | Free plan, and the WordPress.org build | Any paid plan, premium build |
 | --- | --- | --- |
@@ -38,7 +38,7 @@ How the harder fields are written, so a file can be prepared by hand:
 
 Sales counts and ratings are not moved: they describe orders and reviews, not the product.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                      |
 | --------------- | ---------------------------------------------------------- |
@@ -51,7 +51,7 @@ Sales counts and ratings are not moved: they describe orders and reviews, not th
 
 Enabling the module creates the three tables below, seeds the settings row and schedules the cleanup job.
 
-## Settings
+## Settings {#settings}
 
 Stored in the option row `aiowc_ie_settings`.
 
@@ -64,11 +64,11 @@ Stored in the option row `aiowc_ie_settings`.
 | `update_existing`          | `true`                                                                             | Whether a matching product is updated rather than skipped.       |
 | `export_fields`            | `id`, `name`, `sku`, `regular_price`, `sale_price`, `stock_quantity`, `categories` | Fields an export includes by default.                            |
 
-## Formats and files
+## Formats and files {#formats-and-files}
 
 Uploads are accepted with a `.csv` or `.xml` extension only; anything else is refused. Exports are written as `export-<jobId>-<hash>.<format>`, again CSV or XML, in a protected uploads folder; the hash keeps the name from being guessed on a server that ignores `.htaccess`.
 
-## How a job runs
+## How a job runs {#how-a-job-runs}
 
 1. `POST /import-export/import` uploads the file, validates it, counts its rows and creates a job row holding the format, path, total rows, the column mapping and the options.
 2. `POST /import-export/jobs/{id}/process` processes one batch of `batch_size` rows and returns the job's new state.
@@ -77,15 +77,15 @@ Uploads are accepted with a `.csv` or `.xml` extension only; anything else is re
 
 Exports follow the same shape through `POST /import-export/export`.
 
-## Mappings
+## Mappings {#mappings}
 
 `POST /import-export/detect-mapping` reads a file's headers and proposes a mapping onto product fields. A mapping can be saved, listed and deleted, so the same supplier file can be re-imported without redoing the column work.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Import/Export** tab runs the whole flow: upload a file, review the detected mapping, start an import or an export, watch the job list, and manage saved mappings and settings.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and require `manage_woocommerce`, plus a REST nonce on cookie-authenticated requests. Like the bulk-edit routes, these return their payload directly rather than wrapped in the shared response envelope.
 
@@ -108,11 +108,11 @@ All routes are on `aiowc/v1` and require `manage_woocommerce`, plus a REST nonce
 
 None of these routes declare individual arguments; the payloads are read from the JSON body, the query string or the upload.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 The module registers no storefront hook, no shortcode and no block. Products are read and written through the WooCommerce product API, so an import respects WooCommerce's own validation and an export reflects what WooCommerce reports rather than raw database rows.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                           | Holds                                                                                 |
 | ------------------------------- | ------------------------------------------------------------------------------------- |
@@ -120,7 +120,7 @@ The module registers no storefront hook, no shortcode and no block. Products are
 | `{prefix}aiowc_import_mappings` | Saved column mappings.                                                                |
 | `{prefix}aiowc_import_logs`     | One row per processed row, with its outcome.                                          |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                      | Schedule                      | Work                                                                                                                              |
 | ------------------------- | ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
@@ -128,10 +128,10 @@ The module registers no storefront hook, no shortcode and no block. Products are
 | `aiowc_ie_process_export` | Single action, self-repeating | The same for exports.                                                                                                             |
 | `aiowc_ie_cleanup`        | Daily                         | Deletes upload and export files older than 7 days, and log rows older than 30 days. Both ages are fixed in the job, not settings. |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `import_export` is on for every plan, and no plan caps how many runs it makes; the only bound on a job is `batch_size` per batch. What the plan decides is the field set in the table above.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing, and otherwise reports that it is functioning normally.

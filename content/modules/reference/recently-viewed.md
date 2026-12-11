@@ -9,13 +9,13 @@ keywords:
   - storefront widget
 format: md
 ---
-## Goal
+## Goal {#goal}
 
 Record which products a visitor has looked at and show them again. Views are stored server-side against
 the signed-in user, or against a cookie-held session ID for guests, so the list survives across devices
 for an account and across pages for a guest.
 
-## Tier and entitlement
+## Tier and entitlement {#tier-and-entitlement}
 
 | Field           | Value             |
 | --------------- | ----------------- |
@@ -28,7 +28,7 @@ for an account and across pages for a guest.
 Hooks register only when `aiowc_module_enabled_recently-viewed` is true and the licence permits the
 `recently-viewed` entitlement.
 
-## What the code does
+## What the code does {#what-the-code-does}
 
 - A view is recorded on `template_redirect` when a single product page is rendered, and can also be
   recorded through a REST call.
@@ -40,7 +40,7 @@ Hooks register only when `aiowc_module_enabled_recently-viewed` is true and the 
 - A daily job prunes view rows older than 90 days. The retention window is a constant in
   `Jobs/CleanupJob.php`, not a setting.
 
-## Settings
+## Settings {#settings}
 
 Unlike most modules, all four values are stored together in **one array option**, `aiowc_rv_settings`,
 read through `RecentlyViewedModule::getAllSettings()` and merged over `DEFAULTS`. An update only accepts
@@ -56,12 +56,12 @@ keys that exist in `DEFAULTS` and casts each to the type of its default.
 The list appears after the single product template, on the My Account dashboard, and wherever the block or
 shortcode is placed.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 Admin tab `recently-viewed`. It
 shows the most-viewed products over a chosen number of days and the settings above.
 
-## Database schema
+## Database schema {#database-schema}
 
 Created by `Schema/RecentlyViewedSchema.php` at schema version `1.0.0`.
 
@@ -69,7 +69,7 @@ Created by `Schema/RecentlyViewedSchema.php` at schema version `1.0.0`.
 | ----------------------------- | ------------------------------------------------------------------ |
 | `{prefix}aiowc_product_views` | One row per product view, keyed by user ID or anonymous session ID |
 
-## REST endpoints
+## REST endpoints {#rest-endpoints}
 
 Namespace `aiowc/v1`. All responses use the shared envelope.
 
@@ -82,20 +82,20 @@ Namespace `aiowc/v1`. All responses use the shared envelope.
 | GET    | `/viewed/settings`  | Read settings                                        | —             | Manage                   |
 | POST   | `/viewed/settings`  | Update settings                                      | —             | Manage                   |
 
-## WooCommerce and WordPress integration
+## WooCommerce and WordPress integration {#woocommerce-and-wordpress-integration}
 
 | Hook                               | Priority | Effect                                          |
 | ---------------------------------- | -------- | ----------------------------------------------- |
 | `template_redirect`                | default  | Records a view when a single product page loads |
 | `woocommerce_after_single_product` | 20       | Renders the recently viewed list                |
 
-### Shortcode
+### Shortcode {#shortcode}
 
 | Shortcode                 | Purpose                          |
 | ------------------------- | -------------------------------- |
 | `[aiowc_recently_viewed]` | Renders the recently viewed list |
 
-### Block
+### Block {#block}
 
 `empora/recently-viewed` (**Recently Viewed Products**, in the WooCommerce block category) is server-rendered
 through the shortcode's own renderer, so the editor preview and the storefront show the same list. Its one
@@ -103,22 +103,22 @@ attribute, `count`, defaults to 4 and is clamped to 1–12. The shortcode is kep
 
 The module hooks no order, cart or email action.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                  | Schedule                               | Purpose                             |
 | --------------------- | -------------------------------------- | ----------------------------------- |
 | `aiowc_views_cleanup` | Daily, on the WordPress cron scheduler | Prunes view rows older than 90 days |
 
-## Privacy note
+## Privacy note {#privacy-note}
 
 Guest tracking writes a cookie (`aiowc_rv_sid`) and stores a row per product view. Turning
 `anonymous_tracking` off stops the guest fallback.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 The `recently-viewed` entitlement gates the module as a whole. `max_products` is a display setting, not a
 licence limit, and no cap on stored view rows is implemented beyond the 90-day cleanup.
 
-## Related documentation
+## Related documentation {#related-documentation}
 
 - [Module Architecture](/reference/architecture)

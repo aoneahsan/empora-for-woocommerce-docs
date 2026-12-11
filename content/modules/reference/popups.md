@@ -9,14 +9,14 @@ keywords:
   - conversion tracking
 format: md
 ---
-## Goal
+## Goal {#goal}
 
 Show a targeted overlay on the storefront and measure whether it worked. Popups are stored as records
 with their own content, design, trigger set and targeting rules; the storefront asks the plugin which
 popups apply to the current page and renders them. Displays and conversions are logged, and two variants
 of the same popup can be run against each other.
 
-## Tier and entitlement
+## Tier and entitlement {#tier-and-entitlement}
 
 | Field           | Value        |
 | --------------- | ------------ |
@@ -29,7 +29,7 @@ of the same popup can be run against each other.
 Hooks register only when `aiowc_module_enabled_popups` is true and the licence permits the `popups`
 entitlement.
 
-## What the code does
+## What the code does {#what-the-code-does}
 
 - Popup records with a name, type, content, design payload, trigger list, targeting rules and a status
   that defaults to `draft`.
@@ -46,7 +46,7 @@ entitlement.
   normal-approximation z-test for proportions at a confidence threshold of 0.95, and ends the losing
   variants.
 
-## Settings
+## Settings {#settings}
 
 Read through `ModuleSettings` with the `aiowc_pop_` prefix; defaults are `PopupsModule::DEFAULTS`.
 
@@ -58,13 +58,13 @@ Read through `ModuleSettings` with the `aiowc_pop_` prefix; defaults are `Popups
 | `frequency_days`           | `7`     | Days before the same visitor is shown a popup again |
 | `max_popups_per_session`   | `1`     | Cap on popups shown in one visitor session          |
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 Admin tab `popups`. The screen manages the
 popup list and the builder — content, design, triggers and targeting rules — and reads the per-popup
 analytics endpoint.
 
-## Database schema
+## Database schema {#database-schema}
 
 Created by `Schema/PopupsSchema.php` at schema version `1.0.0`.
 
@@ -77,11 +77,11 @@ Created by `Schema/PopupsSchema.php` at schema version `1.0.0`.
 
 `content`, `design`, `triggers` and `rules` are stored as JSON text.
 
-## REST endpoints
+## REST endpoints {#rest-endpoints}
 
 Namespace `aiowc/v1`. All responses use the shared envelope.
 
-### Management
+### Management {#management}
 
 Permission: manage.
 
@@ -95,7 +95,7 @@ Permission: manage.
 | POST               | `/popups/{id}/ab-test`   | Add an A/B variant                                              | `id`, `variant_name` |
 | GET                | `/popups/{id}/analytics` | Impressions, conversions and variant figures                    | `id`                 |
 
-### Storefront
+### Storefront {#storefront}
 
 | Method | Path                   | Purpose                                                   | Required args                         | Permission               |
 | ------ | ---------------------- | --------------------------------------------------------- | ------------------------------------- | ------------------------ |
@@ -103,7 +103,7 @@ Permission: manage.
 | POST   | `/popups/{id}/display` | Log a display                                             | `id`, `session_id`                    | Public write check       |
 | POST   | `/popups/{id}/convert` | Log a conversion                                          | `id`, `session_id`, `conversion_type` | Public write check       |
 
-## WordPress and WooCommerce integration
+## WordPress and WooCommerce integration {#wordpress-and-woocommerce-integration}
 
 | Hook                 | Effect                                               |
 | -------------------- | ---------------------------------------------------- |
@@ -113,13 +113,13 @@ Permission: manage.
 The module does not hook any WooCommerce order, product or email action, and registers no shortcode and
 no block. Its only WooCommerce-specific behaviour is the cart and checkout URL suppression above.
 
-### Emitted action
+### Emitted action {#emitted-action}
 
 | Action                         | Fired when                                                                                |
 | ------------------------------ | ----------------------------------------------------------------------------------------- |
 | `aiowc_popup_ab_winner_picked` | The daily job selects a winning variant; receives the popup ID and the winning variant ID |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 Both run on the WordPress cron scheduler, daily.
 
@@ -128,12 +128,12 @@ Both run on the WordPress cron scheduler, daily.
 | `aiowc_popups_cleanup`   | Prunes display rows older than 30 days. The retention window is a constant, not a setting |
 | `aiowc_popups_ab_winner` | Scans running A/B tests and ends the losers once a variant reaches 0.95 confidence        |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 The `popups` entitlement gates the module as a whole. The per-visitor caps — `frequency_days` and
 `max_popups_per_session` — are settings, not licence limits, and the module imposes no cap on how many
 popups may exist.
 
-## Related documentation
+## Related documentation {#related-documentation}
 
 - [Module Architecture](/reference/architecture)

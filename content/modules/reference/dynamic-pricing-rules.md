@@ -9,7 +9,7 @@ keywords:
   - quantity discounts
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Dynamic Pricing Rules is the premium pricing engine, aimed at quantity-based pricing: buy more, pay less. A rule carries tiers, a discount type and a target — particular products, categories or customer roles, each in its own table — and the calculated price is cached so a catalogue page does not re-evaluate every rule for every product on every request.
 
@@ -17,7 +17,7 @@ Where the free [Dynamic Pricing](/modules/reference/dynamic-pricing) module span
 
 It is for stores selling at volume, where price depends on quantity and on who is buying.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                                |
 | --------------- | ---------------------------------------------------------------------- |
@@ -32,7 +32,7 @@ Enabling the module creates the six tables below, seeds the defaults and schedul
 
 `registerHooks()` returns early twice: once when the licence does not grant `dynamic-pricing-rules`, and again when `enable_dynamic_pricing` is off — so switching that setting off takes the REST routes and every price filter out of the request entirely.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_dpr_settings`.
 
@@ -48,7 +48,7 @@ Stored in the bundled option row `aiowc_dpr_settings`.
 
 The last three are passed into the price service when the module starts, so changing them changes how prices are calculated rather than only how they are displayed.
 
-## Rules
+## Rules {#rules}
 
 | Field                    | Meaning                                                                |
 | ------------------------ | ------------------------------------------------------------------------ |
@@ -64,17 +64,17 @@ The last three are passed into the price service when the module starts, so chan
 
 Targeting is relational rather than JSON: a rule's products, categories and roles each live in their own table, so a rule can name many of each and the match is a join rather than a decoded blob.
 
-## How a price is chosen
+## How a price is chosen {#how-a-price-is-chosen}
 
 Candidate rules are collected for the product, sorted by priority, and then either **the best one applies** or **all of them stack**, according to the stacking setting. The result is cached under a key derived from the product, the variation, the base price and the request context, so two customers in different roles do not share a cached price.
 
 The cache is refreshed by a background job and can be invalidated directly. It is a time-based cache rather than an event-based one — see the limits below.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Pricing Rules** tab lists the rules, creates and edits them with their tiers and targeting, and shows each rule's usage. The module's seven settings are edited from the same screen.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope.
 
@@ -91,7 +91,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 Unlike most modules here, the update route registers **only `PUT`** — not `PATCH` or `POST` — so a client that assumes `PATCH` will get a 404.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                    | What the module does                                                 |
 | --------------------------------------- | ---------------------------------------------------------------------- |
@@ -102,7 +102,7 @@ Unlike most modules here, the update route registers **only `PUT`** — not `PAT
 
 A deliberately narrow surface compared with the free module: this one changes the price and how it reads, and leaves the cart and order display alone.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                                      | Holds                                                                                     |
 | ------------------------------------------ | --------------------------------------------------------------------------------------------- |
@@ -115,7 +115,7 @@ A deliberately narrow surface compared with the free module: this one changes th
 
 The rules table carries a `dpr_` prefix because the plainer `aiowc_pricing_rules` belongs to the free [Dynamic Pricing](/modules/reference/dynamic-pricing) module. The two modules never share a row.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                           | Interval | Work                                                     |
 | ------------------------------ | -------- | ---------------------------------------------------------- |
@@ -124,7 +124,7 @@ The rules table carries a `dpr_` prefix because the plainer `aiowc_pricing_rules
 
 Both run on WP-Cron, first scheduled an hour after the module is enabled.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                | Fired when                           |
 | ------------------- | -------------------------------------- |
@@ -132,21 +132,21 @@ Both run on WP-Cron, first scheduled an hour after the module is enabled.
 
 Unlike the free module, this one exposes **no** filter for adding a condition type or overriding stacking — those are settings rather than extension points.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `dynamic-pricing-rules` is an on/off grant with no cap on the number of rules, tiers or targets.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally. A disabled module reports that it is disabled.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - **Two modules filter `woocommerce_product_get_price`** — this one and the free [Dynamic Pricing](/modules/reference/dynamic-pricing). With both enabled, both adjust the same price and neither knows about the other, so the result depends on filter order. A store should run one or the other.
 - There is no preview or test tool; the effect of a rule is confirmed by looking at a product.
 - `badge_text` supports only the `{amount}` placeholder, so a badge cannot quote the quantity or the tier that produced the saving.
 
-## Changed on 2026-09-13
+## Changed on 2026-09-13 {#changed-on-2026-09-13}
 
 - 🔴 **Editing a rule now takes effect immediately.** The price cache was time-based only, so a change could take up to `cache_duration` — an hour by default — to appear. Creating, updating or deleting a rule now invalidates the cache, with the TTL kept as a backstop. There was a second layer to this: the invalidation method itself was a no-op on any object cache without group flushing, because it deleted a key nothing ever wrote. It now bumps a generation folded into the cache key, which works on every cache backend.
 - **The update route accepts `PATCH` and `POST` as well as `PUT`**, matching comparable modules. A client written against those now works here unchanged.

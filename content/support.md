@@ -15,7 +15,7 @@ import compatibility from '@site/src/data/compatibility.json';
 
 # Support & contact
 
-## Before you write
+## Before you write {#before-you-write}
 
 Most reports are resolved faster if you check three things first. They take about a minute between them:
 
@@ -26,7 +26,7 @@ Most reports are resolved faster if you check three things first. They take abou
 3. **Check your versions** against [Requirements](/reference/requirements). WordPress {compatibility.wordpressMinimum}, WooCommerce {compatibility.woocommerceMinimum} and
    PHP {compatibility.phpMinimum} are floors, not suggestions.
 
-## Where to write
+## Where to write {#where-to-write}
 
 | What you need | Where |
 |---|---|
@@ -37,7 +37,7 @@ Most reports are resolved faster if you check three things first. They take abou
 Empora is not yet listed on WordPress.org, so there is no WordPress.org support forum for it. The contact form
 above is the channel.
 
-## What to include
+## What to include {#what-to-include}
 
 A report with these six things can usually be answered in one reply. A report without them takes three.
 
@@ -52,18 +52,18 @@ A report with these six things can usually be answered in one reply. A report wi
 Screenshots help for anything visual. For a checkout or pricing problem, the product and the exact cart
 contents that trigger it are worth more than a screenshot.
 
-## Reporting a security issue
+## Reporting a security issue {#reporting-a-security-issue}
 
 Do not open a public report for a security problem. Write to the contact form above with the details and give
 it time to be fixed before you disclose it anywhere. A security report is answered ahead of everything else.
 
-## Response times
+## Response times {#response-times}
 
 The [Empora team](/about-the-team) answers every message. Replies are usually within a couple of working
 days. There is no support SLA on any plan today; if you need a contractual
 response time, say so when you write and it can be discussed.
 
-## Related
+## Related {#related}
 
 - [Troubleshooting](/troubleshooting) — fixes for the common failures.
 - [FAQ](/faq) — the questions that come up most.

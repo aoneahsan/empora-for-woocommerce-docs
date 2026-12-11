@@ -18,7 +18,7 @@ import compatibility from '@site/src/data/compatibility.json';
 Empora installs like any other WordPress plugin: upload a ZIP, activate it, and a new **Empora** menu
 appears in your admin. The whole thing takes about two minutes on a site that already runs WooCommerce.
 
-## Before you start
+## Before you start {#before-you-start}
 
 | Requirement | Minimum |
 |---|---|
@@ -37,7 +37,7 @@ find it. Installing means uploading the ZIP, as below. When the directory listin
 say so and the [changelog](/changelog) will carry the announcement.
 :::
 
-## Install the plugin
+## Install the plugin {#install-the-plugin}
 
 1. Download the plugin ZIP. The free build is available from
    [empora.aoneahsan.com](https://empora.aoneahsan.com); the premium build is the one you receive after
@@ -55,7 +55,7 @@ eight free core modules. The premium build additionally carries the premium modu
 updater — but which of those it will actually let you enable is decided by your license, not by the ZIP.
 :::
 
-## What activation does
+## What activation does {#what-activation-does}
 
 When Empora activates it:
 
@@ -67,7 +67,7 @@ When Empora activates it:
   yourself. Activating the plugin is not the same as enabling a feature, which is deliberate: you decide
   what runs.
 
-## If something goes wrong
+## If something goes wrong {#if-something-goes-wrong}
 
 The two failures worth knowing in advance:
 
@@ -78,7 +78,7 @@ The two failures worth knowing in advance:
 
 Everything else is in [Troubleshooting](/troubleshooting).
 
-## Updating
+## Updating {#updating}
 
 - **Premium build** — the bundled updater checks the license server and offers updates in place, the same
   way any other plugin update appears under **Dashboard → Updates**. It needs an active license to see them.
@@ -88,7 +88,7 @@ Everything else is in [Troubleshooting](/troubleshooting).
 New versions are announced in the [changelog](/changelog), which publishes an
 [RSS feed](https://empora-docs.aoneahsan.com/changelog/rss.xml).
 
-## Uninstalling
+## Uninstalling {#uninstalling}
 
 Deactivating the plugin switches its modules off and leaves your data alone, so deactivating to test a
 conflict is safe and reversible.
@@ -97,7 +97,7 @@ conflict is safe and reversible.
 data on uninstall** under **Empora → Dashboard Cards** before deleting it, the uninstall routine removes
 that data. Export anything you want to keep before using that switch.
 
-## Next
+## Next {#next}
 
 - [Quick start](/getting-started/quick-start) — your first module, configured, in five minutes.
 - [Activate your license](/getting-started/activating-your-license) — unlock the premium modules.

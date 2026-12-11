@@ -9,7 +9,7 @@ keywords:
   - per store inventory
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Store Locator holds the shop's physical locations and lets a customer find the nearest one. A store carries its address, coordinates, contact details, opening hours including a midday break, and whether it is a pickup location with its own instructions.
 
@@ -19,7 +19,7 @@ Addresses are turned into coordinates by a geocoding job, so a store is entered 
 
 It is for retailers with physical shops, pickup points or stockists.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                         |
 | --------------- | --------------------------------------------------------------- |
@@ -34,7 +34,7 @@ Enabling the module creates the three tables below and schedules the geocode and
 
 `registerHooks()` performs no licence check of its own; the module registry applies the entitlement gate centrally before calling it.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row **`aiowc_storelocator_settings`** — deliberately not `aiowc_sl_settings`, because that prefix belongs to the Social Login module and both can be registered at once.
 
@@ -50,7 +50,7 @@ Stored in the bundled option row **`aiowc_storelocator_settings`** — deliberat
 | `show_directions`        | `true`  | Whether a directions link is offered.                                  |
 | `sync_interval_hours`    | `6`     | How often per-store inventory is refreshed.                            |
 
-## Geocoding
+## Geocoding {#geocoding}
 
 An address is converted to coordinates by the geocode job, or on demand for one store.
 
@@ -60,7 +60,7 @@ That fallback is what keeps the module usable out of the box, and it carries two
 
 Either way, each address is sent to a third-party geocoding service. That is inherent to turning an address into coordinates, but it should be a deliberate choice rather than a surprise.
 
-## Stores
+## Stores {#stores}
 
 | Field                                  | Meaning                                                          |
 | -------------------------------------- | ------------------------------------------------------------------ |
@@ -73,19 +73,19 @@ Either way, each address is sent to a third-party geocoding service. That is inh
 | `pickup_instructions`                  | What to tell a customer collecting.                               |
 | `meta_data`                            | Arbitrary extra data as JSON.                                     |
 
-## Opening hours
+## Opening hours {#opening-hours}
 
 Hours are per store and per weekday, with an open and a close time, a closed flag for days the store does not trade, and a **break** window — so a shop that shuts for lunch is represented properly rather than as two separate rows.
 
-## Per-store inventory
+## Per-store inventory {#per-store-inventory}
 
 An inventory row records a product or variation's quantity at one store, a low-stock threshold, an availability flag and when it was last synced. The quantity passes through the `aiowc_store_locator_inventory_quantity` filter, so a store running its stock in an external system can supply the real number instead of the stored one.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Store Locator** tab manages the locations, their hours and their inventory, triggers geocoding for a store, and edits the module's nine settings.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope.
 
@@ -103,7 +103,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 The two public routes are what the storefront map uses: the visitor types a place, `/geocode` resolves it, and `/nearby` returns the stores around it. Both are rate-limited, which matters because each one can trigger an outbound request to a geocoding service.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                  | What the module does                                              |
 | ------------------------------------- | ------------------------------------------------------------------- |
@@ -114,7 +114,7 @@ The two public routes are what the storefront map uses: the visitor types a plac
 
 Note the shortcode's prefix is `empora_`, not the `aiowc_` used by every other module's shortcode.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                             | Holds                                                                                                 |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------- |
@@ -122,7 +122,7 @@ Note the shortcode's prefix is `empora_`, not the `aiowc_` used by every other m
 | `{prefix}aiowc_store_hours`       | Opening hours per store and weekday, with open and close times, a closed flag and a break window.      |
 | `{prefix}aiowc_store_inventory`   | Per-store stock: the product or variation, quantity, low-stock threshold, availability, last sync time. |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                                     | Cron interval | Work                                                  |
 | ---------------------------------------- | ------------- | ------------------------------------------------------- |
@@ -133,22 +133,22 @@ Both run on WP-Cron and are deliberately offset from each other — one starting
 
 The inventory job's schedule and its **effective** frequency are two different things. The cron event fires every hour; the job then checks how long it has been since the last sync and **returns without doing anything** until `sync_interval_hours` has passed. Changing that setting therefore takes effect immediately, with no need to reschedule the cron event — which is why the setting and the schedule disagree on paper and agree in practice.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                                          | Purpose                                                            |
 | --------------------------------------------- | -------------------------------------------------------------------- |
 | `aiowc_store_locator_inventory_quantity`      | Filter — supply the real quantity from an external stock system.    |
 | `aiowc_track_event`                           | The module is enabled or disabled.                                  |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `store_locator` is an on/off grant with no cap on the number of stores, hours or inventory rows. The search radius and result count are store settings.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally. A disabled module reports that it is disabled.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - **Geocoding sends each address to a third-party service** — Google with a key, Nominatim without one. Nominatim's usage policy makes it unsuitable for bulk geocoding a large chain.
 - The geocode job runs hourly with no interval setting of its own, so on a store with many un-geocoded addresses it works through them an hour at a time.

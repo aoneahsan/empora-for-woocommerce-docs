@@ -9,13 +9,13 @@ keywords:
   - cross-sell
 format: md
 ---
-## Goal
+## Goal {#goal}
 
 Suggest products a shopper is likely to want, from what shoppers actually do on the store rather than
 from hand-picked upsell lists. Interactions are recorded, scores are recalculated on a schedule, and
 three strategies are blended into one ranking.
 
-## Tier and entitlement
+## Tier and entitlement {#tier-and-entitlement}
 
 | Field           | Value             |
 | --------------- | ----------------- |
@@ -29,7 +29,7 @@ three strategies are blended into one ranking.
 and again if `enable_recommendations` is off. The registry's own enabled-and-entitled check applies
 before either.
 
-## How the ranking works
+## How the ranking works {#how-the-ranking-works}
 
 Three services produce scores, which `Service/RecommendationEngine.php` blends by weight and filters by a
 minimum score:
@@ -44,7 +44,7 @@ Each strategy is asked for three times the requested number of candidates, the r
 weight, anything below `min_score_threshold` is dropped, and the blended result is cached for
 `cache_duration` seconds.
 
-## Settings
+## Settings {#settings}
 
 Read through `ModuleSettings` with the `aiowc_rec_` prefix; defaults are
 `RecommendationsModule::DEFAULTS`. They are read and written through `/recommendations/settings`
@@ -63,12 +63,12 @@ Read through `ModuleSettings` with the `aiowc_rec_` prefix; defaults are
 | `show_on_cart`           | `true`  | Whether the cart cross-sells render               | Yes — decides whether the hook is added at all       |
 | `max_recommendations`    | `8`     | List length for the shortcodes                    | Yes — when a shortcode gives no `limit`; the product-page rail still uses `8` |
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 Admin tab `recommendations`. It
 reads the trending and per-product recommendation endpoints and offers the manual refresh action.
 
-## Database schema
+## Database schema {#database-schema}
 
 Created by `Schema/RecommendationsSchema.php` at schema version `1.0.0`.
 
@@ -79,7 +79,7 @@ Created by `Schema/RecommendationsSchema.php` at schema version `1.0.0`.
 | `{prefix}aiowc_recommendation_scores`       | Scores written by the recalculation job          |
 | `{prefix}aiowc_recommendation_cache`        | Cached blended results, keyed by algorithm       |
 
-## REST endpoints
+## REST endpoints {#rest-endpoints}
 
 Namespace `aiowc/v1`. All responses use the shared envelope.
 
@@ -92,7 +92,7 @@ Namespace `aiowc/v1`. All responses use the shared envelope.
 | POST   | `/recommendations/refresh`      | Recalculate scores now                         | —                    | Manage                   |
 | GET / POST / PUT / PATCH | `/recommendations/settings` | Read and write the settings above | — | Manage |
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                       | Priority | Effect                                                                                                                                      |
 | ------------------------------------------ | -------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -100,14 +100,14 @@ Namespace `aiowc/v1`. All responses use the shared envelope.
 | `woocommerce_cart_collaterals`             | 20       | Renders cart cross-sells. Added only when `show_on_cart` is on                                                                              |
 | `woocommerce_order_status_completed`       | 10       | Records a `purchase` interaction for the order's products                                                                                   |
 
-### Shortcodes
+### Shortcodes {#shortcodes}
 
 | Shortcode                 | Purpose                        |
 | ------------------------- | ------------------------------ |
 | `[aiowc_recommendations]` | Renders a recommendations rail |
 | `[aiowc_trending]`        | Renders the trending rail      |
 
-### Block
+### Block {#block}
 
 `empora/recommendations` (**Product Recommendations**, in the WooCommerce block category) is server-rendered
 through the shortcodes' renderers. Attributes:
@@ -120,7 +120,7 @@ through the shortcodes' renderers. Attributes:
 
 Both shortcodes are kept.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 All three run on the WordPress cron scheduler.
 
@@ -133,11 +133,11 @@ All three run on the WordPress cron scheduler.
 The 90-day history window used by the recalculation job is a constant in the job, separate from the
 `interaction_days` setting the cleanup job uses.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 The `recommendations` entitlement gates the module, and `registerHooks()` re-checks it before doing
 anything. No quota on tracked interactions or generated recommendations is implemented.
 
-## Related documentation
+## Related documentation {#related-documentation}
 
 - [Module Architecture](/reference/architecture)

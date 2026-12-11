@@ -9,7 +9,7 @@ keywords:
   - print areas
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Product Designer lets a customer personalise a product — text and images placed inside print areas you
 define — before adding it to the cart. The design is saved with a preview image, travels with the cart item
@@ -21,7 +21,7 @@ service.
 It is a premium module. Enable it from **Empora → Modules** once your license includes `product-designer`;
 enabling it creates its two tables and schedules the daily cleanup job.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                       |
 | --------------- | ----------------------------------------------------------- |
@@ -31,7 +31,7 @@ enabling it creates its two tables and schedules the daily cleanup job.
 | Enabled option  | `aiowc_module_enabled_product-designer` (off until enabled) |
 | REST namespace  | `aiowc/v1`                                                  |
 
-## Product templates
+## Product templates {#product-templates}
 
 The designer is switched on per product, through that product's template.
 
@@ -55,7 +55,7 @@ elements and attributes: scripts, event handlers, embedded content and outside l
 that cannot be reduced to that safe form is refused.
 :::
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_pd_settings`.
 
@@ -69,7 +69,7 @@ Stored in the bundled option row `aiowc_pd_settings`.
 
 The settings response also reports where files are stored: `uploads`.
 
-## Where files are kept
+## Where files are kept {#where-files-are-kept}
 
 Files are saved under `wp-content/uploads/aiowc-designs/` in year and month folders, with random 32-character
 names, a `.htaccess` that blocks direct requests on Apache, and an empty `index.php`.
@@ -80,7 +80,7 @@ direct download. Add a rule denying direct access to `wp-content/uploads/aiowc-d
 download files through authenticated REST routes, and file paths are never shown to customers.
 :::
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 | Method             | Path                                           | Who                         | Purpose                                              |
 | ------------------ | ---------------------------------------------- | --------------------------- | ---------------------------------------------------- |
@@ -96,14 +96,14 @@ download files through authenticated REST routes, and file paths are never shown
 
 The two storefront routes require the WordPress REST nonce and are rate limited per IP address.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                                  | Holds                                                                       |
 | -------------------------------------- | --------------------------------------------------------------------------- |
 | `{prefix}aiowc_product_designs`        | One row per design: its key, product, customer, design data, file paths, order and status. |
 | `{prefix}aiowc_product_design_uploads` | One row per customer upload: its key, owner, type, size and file path.      |
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 - The designer's configuration loads only on products whose designer is enabled; every other page is
   unaffected.
@@ -113,13 +113,13 @@ The two storefront routes require the WordPress REST nonce and are rate limited 
 - The order screen shows each personalised line's preview and production-file links. Orders are read through
   WooCommerce's order API, so HPOS stores are supported.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 `DraftCleanupJob` (`aiowc_product_designer_cleanup`) runs daily, 200 rows at a time. It deletes expired drafts
 and unused uploads, applies the ordered-upload retention, and never removes an ordered design. It is
 unscheduled when the module is disabled; rows and files stay.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 The entitlement is a single on/off grant. Without `product-designer` the module stays locked and none of the
 above loads.

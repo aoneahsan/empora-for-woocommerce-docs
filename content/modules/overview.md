@@ -22,7 +22,7 @@ enabling works, see [Configuring modules](/modules/configuring-modules).
 All 82 modules register in 1.0 and can be switched on. What decides whether you can enable one is your plan:
 the free core needs no license, and every other module belongs to a paid tier.
 
-## Free core
+## Free core {#free-core}
 
 No license required; these stay functional indefinitely.
 
@@ -39,13 +39,13 @@ No license required; these stay functional indefinitely.
 
 See [Free core](/modules/free-core) for details.
 
-## The catalogue by area
+## The catalogue by area {#the-catalogue-by-area}
 
 Every module in the plugin's manifest, grouped the same way the [module reference](/modules/reference) groups
 them. The eight free-core modules are marked **Free**; everything else needs a paid plan that includes it.
 (Exact availability per plan is shown on your [License page](/getting-started/activating-your-license).)
 
-### Storefront & discovery
+### Storefront & discovery {#storefront--discovery}
 
 | Module | Key |
 |---|---|
@@ -65,7 +65,7 @@ them. The eight free-core modules are marked **Free**; everything else needs a p
 | Smart Product Search | `smart-search` |
 | Wishlist — **Free** | `wishlist` |
 
-### Product configuration
+### Product configuration {#product-configuration}
 
 | Module | Key |
 |---|---|
@@ -83,7 +83,7 @@ them. The eight free-core modules are marked **Free**; everything else needs a p
 | Product Rentals | `rentals` |
 | Subscriptions | `subscriptions` |
 
-### Pricing & promotions
+### Pricing & promotions {#pricing--promotions}
 
 | Module | Key |
 |---|---|
@@ -96,7 +96,7 @@ them. The eight free-core modules are marked **Free**; everything else needs a p
 | Request a Quote | `quotes` |
 | Wholesale | `wholesale` |
 
-### Cart, checkout & orders
+### Cart, checkout & orders {#cart-checkout--orders}
 
 | Module | Key |
 |---|---|
@@ -108,7 +108,7 @@ them. The eight free-core modules are marked **Free**; everything else needs a p
 | Pre-Orders (Advanced) | `pre-orders-advanced` |
 | Returns & Refunds (Advanced) | `returns-advanced` |
 
-### Shipping & fulfilment
+### Shipping & fulfilment {#shipping--fulfilment}
 
 | Module | Key |
 |---|---|
@@ -118,7 +118,7 @@ them. The eight free-core modules are marked **Free**; everything else needs a p
 | Shipment Tracking | `shipment_tracking` |
 | Table Rate Shipping | `table-rate-shipping` |
 
-### Marketing & loyalty
+### Marketing & loyalty {#marketing--loyalty}
 
 | Module | Key |
 |---|---|
@@ -144,7 +144,7 @@ paid in, Store Credit holds value the store issued. Checkout shows one combined 
 issued credit first. See [Wallet](/modules/reference/wallet) and
 [Store Credit](/modules/reference/store-credit).
 
-### Inventory & operations
+### Inventory & operations {#inventory--operations}
 
 | Module | Key |
 |---|---|
@@ -159,7 +159,7 @@ issued credit first. See [Wallet](/modules/reference/wallet) and
 | Store Locator | `store_locator` |
 | Vendor Management | `vendor_management` |
 
-### Integrations & payments
+### Integrations & payments {#integrations--payments}
 
 | Module | Key |
 |---|---|
@@ -178,7 +178,7 @@ authoritative list of what **your** license unlocks is always the entitlement li
 License**.
 :::
 
-## Next
+## Next {#next}
 
 - [Free core](/modules/free-core)
 - [Premium modules](/modules/premium)

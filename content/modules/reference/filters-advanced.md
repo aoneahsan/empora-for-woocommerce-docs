@@ -9,7 +9,7 @@ keywords:
   - filter sets
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Advanced Product Filters is the premium filtering module. A **filter set** is a named, placeable configuration of filters with its own slug, which can be dropped into a sidebar as a widget, placed with a shortcode, or fetched by slug over a public route for a custom storefront.
 
@@ -19,7 +19,7 @@ Recorded data is pruned on a retention setting rather than kept forever.
 
 It is for stores that want to learn from how their catalogue is browsed.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                          |
 | --------------- | ---------------------------------------------------------------- |
@@ -34,7 +34,7 @@ Enabling the module creates the three tables below, seeds the defaults and sched
 
 `registerHooks()` returns early twice: once when the licence does not grant `filters-advanced`, and again when `enable_filters` is off — so switching that setting off takes the REST routes and every hook out of the request entirely.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_flt_settings`.
 
@@ -46,7 +46,7 @@ Stored in the bundled option row `aiowc_flt_settings`.
 | `analytics_retention` | `90`    | How many days of filter and search records are kept.                         |
 | `count_cache_ttl`     | `3600`  | How long option counts are cached, in seconds.                               |
 
-## Filter sets
+## Filter sets {#filter-sets}
 
 | Field       | Meaning                                                          |
 | ----------- | ------------------------------------------------------------------ |
@@ -58,7 +58,7 @@ Stored in the bundled option row `aiowc_flt_settings`.
 
 A set is readable **publicly by slug**, which is what lets a themed or headless storefront render its own panel from the same configuration the widget uses.
 
-## Analytics
+## Analytics {#analytics}
 
 Two things are recorded, each with the session and — where the customer is signed in — the user:
 
@@ -69,11 +69,11 @@ The result count is the useful part. A filter that is used often and returns not
 
 Both are pruned by the cleanup job to `analytics_retention` days.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Advanced Filters** tab manages the filter sets and presents the analytics — which filters are used and what they return.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope.
 
@@ -92,7 +92,7 @@ Note that `/filters/sets` and `/filters/sets/all` are two different routes with 
 
 `GET /products/filter` sits at the top level of the namespace rather than under `/filters/`, so it does not collide with the [Product Filters](/modules/reference/product-filters) module's `/product-filters/filter`.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                  | What the module does                                      |
 | --------------------- | ----------------------------------------------------------- |
@@ -104,7 +104,7 @@ Note that `/filters/sets` and `/filters/sets/all` are two different routes with 
 
 This is a much narrower hook surface than the free [Product Filters](/modules/reference/product-filters) module, which also renders into the shop loop, invalidates caches on product and term changes, and manages the SEO of filtered pages. This module does none of those.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                              | Holds                                                                                    |
 | ---------------------------------- | ------------------------------------------------------------------------------------------ |
@@ -114,7 +114,7 @@ This is a much narrower hook surface than the free [Product Filters](/modules/re
 
 `aiowc_search_queries` is this module's table. The separate [Smart Product Search](/modules/reference/smart-search) module keeps its own query log as `aiowc_smart_search_queries`, so the two do not share rows — but they do record overlapping things.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                          | Interval | Work                                                       |
 | ----------------------------- | -------- | ------------------------------------------------------------ |
@@ -123,7 +123,7 @@ This is a much narrower hook surface than the free [Product Filters](/modules/re
 
 Both run on WP-Cron, first scheduled an hour after the module is enabled.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                | Fired when                           |
 | ------------------- | -------------------------------------- |
@@ -131,15 +131,15 @@ Both run on WP-Cron, first scheduled an hour after the module is enabled.
 
 The module fires no filter or analytics events, so an integration cannot observe a filter being applied as it happens — only read the recorded history.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `filters-advanced` is an on/off grant with no cap on the number of sets or recorded rows. The retention window is a store setting.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally. A disabled module reports that it is disabled.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - **Counts are cached on a timer with no event-based invalidation.** Unlike the free [Product Filters](/modules/reference/product-filters) module, this one does not drop its cache when a product or category changes, so a count can be wrong for up to `count_cache_ttl` after the catalogue moves.
 - **This module does nothing about the SEO of filtered pages.** The free module marks them non-indexable by default; this one does not, so a store running only this module can expose a large number of filtered URLs to crawlers.

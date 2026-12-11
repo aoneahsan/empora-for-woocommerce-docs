@@ -9,23 +9,23 @@ keywords:
   - email branding
 format: md
 ---
-## Goal
+## Goal {#goal}
 
 Provide store owners with customizable email templates and automation workflows for customer engagement, similar to AutomateWoo.
 
-## Entitlement Key
+## Entitlement Key {#entitlement-key}
 
 `email_automation`
 
-## Available Plans
+## Available Plans {#available-plans}
 
 - Professional
 - Business
 - Enterprise
 
-## Features
+## Features {#features}
 
-### Email Template System
+### Email Template System {#email-template-system}
 
 - Brand profile customization:
   - Logo, colors (primary, secondary, text, background)
@@ -40,7 +40,7 @@ Provide store owners with customizable email templates and automation workflows 
   - Toggle to use custom templates for transactional emails
   - Support for order, customer, and system emails
 
-### Workflow Engine
+### Workflow Engine {#workflow-engine}
 
 - Visual workflow builder
 - Triggers:
@@ -62,20 +62,20 @@ Provide store owners with customizable email templates and automation workflows 
   - Delay (minutes, hours, days)
   - Change order status
 
-### Abandoned Cart Recovery
+### Abandoned Cart Recovery {#abandoned-cart-recovery}
 
 - Automatic cart detection (60+ minute inactivity)
 - Cart tracking with session, user, and email
 - Recovery workflow triggers
 - Recovery status tracking
 
-### Background Jobs
+### Background Jobs {#background-jobs}
 
 - `aiowc_ea_detect_abandoned_carts` - Every 15 minutes
 - `aiowc_ea_run_workflow_action` - Delayed action execution
 - `aiowc_ea_cleanup_logs` - Daily log cleanup (30-day retention)
 
-## Database Tables
+## Database Tables {#database-tables}
 
 | Table                       | Purpose                     |
 | --------------------------- | --------------------------- |
@@ -86,16 +86,16 @@ Provide store owners with customizable email templates and automation workflows 
 | `aiowc_abandoned_carts`     | Cart tracking               |
 | `aiowc_workflow_executions` | Idempotency tracking        |
 
-## Admin UI
+## Admin UI {#admin-ui}
 
-### Tabs
+### Tabs {#tabs}
 
 1. **Templates** - Brand profile editor, template list/editor, preview
 2. **Workflows** - Workflow list, visual builder (trigger, rules, actions)
 3. **Logs** - Execution history with filters and detail view
 4. **Diagnostics** - System health checks, cleanup tools
 
-## REST API Endpoints
+## REST API Endpoints {#rest-api-endpoints}
 
 | Method         | Endpoint                                    | Description           |
 | -------------- | ------------------------------------------- | --------------------- |
@@ -115,7 +115,7 @@ Provide store owners with customizable email templates and automation workflows 
 | GET            | `/email-automation/diagnostics`             | Health checks         |
 | POST           | `/email-automation/cleanup`                 | Manual cleanup        |
 
-## File Structure
+## File Structure {#file-structure}
 
 ```
 includes/Modules/EmailAutomation/
@@ -153,7 +153,7 @@ includes/Modules/EmailAutomation/
     └── LogCleanupJob.php
 ```
 
-## Observability Events
+## Observability Events {#observability-events}
 
 | Event                      | Properties                |
 | -------------------------- | ------------------------- |

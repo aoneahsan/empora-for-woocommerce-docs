@@ -13,12 +13,12 @@ sidebar_position: 1
 
 Product Filters is a **free-core** module that adds AJAX filtering to your shop and category pages: customers narrow products and results update without a full page reload.
 
-## Enable it
+## Enable it {#enable-it}
 
 1. **Empora → Modules** → toggle **Product Filters** on.
 2. **Empora → Settings → Product Filters**.
 
-## Choose filter types
+## Choose filter types {#choose-filter-types}
 
 Typical filter types you can enable:
 
@@ -30,17 +30,17 @@ Typical filter types you can enable:
 
 Enable only the filters that matter for your catalogue; too many filters slow shoppers down.
 
-## Placement
+## Placement {#placement}
 
 Filters render on shop/category archive pages. Depending on your theme you can place the filter panel in a sidebar widget area or above the product grid. The module hooks into WooCommerce's standard archive templates, so most well-built themes work without changes.
 
-## Performance notes
+## Performance notes {#performance-notes}
 
 - Filtering is done over **AJAX**, so only the product grid re-renders.
 - For very large catalogues, prefer fewer, higher-signal filters and lean on attributes that are actually set on products.
 - Combine with the **Smart Search** premium module if you want fuzzy product search alongside structured filters.
 
-## Common pitfalls
+## Common pitfalls {#common-pitfalls}
 
 | Symptom | Fix |
 |---|---|
@@ -48,7 +48,7 @@ Filters render on shop/category archive pages. Depending on your theme you can p
 | Filters don't appear | Theme overrides WooCommerce archive templates. Check your theme's WooCommerce template overrides. |
 | Results look stale | A page cache is serving an old grid. Exclude the archive AJAX endpoint from full-page caching. |
 
-## Related
+## Related {#related}
 
 - [Free core modules](/modules/free-core)
 - [Configuring modules](/modules/configuring-modules)

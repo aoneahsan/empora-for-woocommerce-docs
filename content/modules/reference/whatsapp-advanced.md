@@ -9,7 +9,7 @@ keywords:
   - chat button
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 The WhatsApp module connects the store to the WhatsApp Business Cloud API. It keeps a contact list, queues outbound messages and sends them on a schedule, syncs the approved message templates from the business account, receives inbound events over a signed webhook, and can put a floating "chat on WhatsApp" button on the storefront.
 
@@ -17,7 +17,7 @@ It is for stores that already have a WhatsApp Business account, a phone number i
 
 Order-status messages are sent as **templates**, not free text, because WhatsApp only allows a business to open a conversation with an approved template.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                          |
 | --------------- | -------------------------------------------------------------- |
@@ -30,7 +30,7 @@ Order-status messages are sent as **templates**, not free text, because WhatsApp
 
 Enabling the module creates the three tables below, seeds the defaults and schedules both jobs. `registerHooks()` returns immediately when the licence does not grant `whatsapp-advanced`, so neither the hooks nor the routes exist without it.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_wa_settings`. The three secrets are write-only over REST: sending an empty value keeps what is stored, and reads return a `*_set` boolean rather than the value.
 
@@ -50,7 +50,7 @@ Stored in the bundled option row `aiowc_wa_settings`. The three secrets are writ
 
 `webhook_verify_token` and `app_secret` are different credentials for different checks, and both are needed: the first is what Meta echoes back when the webhook is first subscribed, the second is what proves every later event actually came from Meta.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **WhatsApp** tab has three sub-tabs.
 
@@ -60,7 +60,7 @@ The **WhatsApp** tab has three sub-tabs.
 
 **Settings** carries the fields above.
 
-## Messages and contacts
+## Messages and contacts {#messages-and-contacts}
 
 A contact is one phone number with a status (`pending` until it is active), an optional WhatsApp id, a name and an optional linked user.
 
@@ -68,14 +68,14 @@ Outbound messages are never sent inline with a page request. They are written to
 
 Order-status messages are queued only when the billing number matches an **active** contact — a customer who has never opted in is not messaged.
 
-## Webhook
+## Webhook {#webhook}
 
 Two routes share one path and both are open, because Meta calls them unauthenticated:
 
 - `GET /whatsapp/webhook` answers Meta's subscription handshake by echoing the challenge when `hub_verify_token` matches `webhook_verify_token`.
 - `POST /whatsapp/webhook` verifies Meta's `X-Hub-Signature-256` — an HMAC-SHA256 of the raw request body keyed by `app_secret`, compared in constant time — before the payload reaches any handler. **With no app secret configured the check fails closed** and the event is refused with `403 whatsapp_app_secret_missing`, so a store must set the secret for inbound events to work at all.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1`. Except the two webhook routes, all require `manage_woocommerce` plus a REST nonce on cookie-authenticated requests, and answer with the `{ success, data, message }` envelope.
 
@@ -91,7 +91,7 @@ All routes are on `aiowc/v1`. Except the two webhook routes, all require `manage
 | GET                | `/whatsapp/webhook`        | Meta's subscription handshake. Answers the raw challenge, not the envelope.   | –                |
 | POST               | `/whatsapp/webhook`        | Inbound events, authenticated by signature.                                   | –                |
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                               | What the module does                                                    |
 | ---------------------------------- | ----------------------------------------------------------------------- |
@@ -102,7 +102,7 @@ The order handler is not registered at all when `notify_order_status` is off or 
 
 **Shortcode** `[aiowc_whatsapp_button]` places the same chat link inside content.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                              | Holds                                                                                                                           |
 | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
@@ -110,18 +110,18 @@ The order handler is not registered at all when `notify_order_status` is off or 
 | `{prefix}aiowc_whatsapp_messages`  | Every queued, sent and inbound message with its template, variables, WhatsApp id, error and the sent, delivered and read times. |
 | `{prefix}aiowc_whatsapp_templates` | Synced templates: name (unique), language, category, body, variables, status and last sync time.                                |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                            | Interval                                              | Work                                                    |
 | ------------------------------- | ----------------------------------------------------- | ------------------------------------------------------- |
 | `aiowc_whatsapp_send_queue`     | 5 minutes (`aiowc_every_5_minutes`, added by the job) | Sends up to 50 queued messages per pass.                |
 | `aiowc_whatsapp_sync_templates` | daily                                                 | Pulls the approved templates from the business account. |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `whatsapp-advanced` is an on/off grant with no message quota. The real ceiling is Meta's own conversation pricing and rate limits, and its template approval process — the module can only send templates the business account already has approved.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - There is no contact-management screen: contacts are created by inbound events and by the send routes, and there is no UI for opting someone in or out.
 - The message log has no screen either; delivery and read times are recorded but only readable from the database.

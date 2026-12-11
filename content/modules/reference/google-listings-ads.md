@@ -9,7 +9,7 @@ keywords:
   - google content api
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Google Listings & Ads connects the store to a Google Merchant Center account over **OAuth** and pushes products to it through the Content API. Each product gets a mapping row recording its Google offer id, its listing status as Google reports it — pending, approved, disapproved or expiring — and any validation issues Google raised.
 
@@ -19,7 +19,7 @@ Every sync writes a log with what was processed, what failed and why, and the mo
 
 It is for stores advertising their catalogue through Google.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                                |
 | --------------- | ---------------------------------------------------------------------- |
@@ -32,7 +32,7 @@ It is for stores advertising their catalogue through Google.
 
 `registerHooks()` registers only the REST routes and the jobs. **This module hooks nothing in WooCommerce** — it does not filter prices, alter the cart or render anything on the storefront. It reads products and talks to Google.
 
-## Settings
+## Settings {#settings}
 
 Feed settings and sync settings are separate, each with its own routes.
 
@@ -45,7 +45,7 @@ Feed settings and sync settings are separate, each with its own routes.
 | `include_out_of_stock`  | `false`  | Whether out-of-stock products are sent. **Off by default.**   |
 | `shipping_settings`, `tax_settings`, `category_mappings` | – | Feed configuration, stored as structured values. |
 
-## Connecting
+## Connecting {#connecting}
 
 The module implements a full OAuth flow against Google:
 
@@ -57,17 +57,17 @@ It requests the `content` and `userinfo.email` scopes, and revokes through Googl
 
 🔴 **Tokens are stored encrypted.** The module keeps them in a dedicated repository that encrypts before writing and decrypts on read, rather than as a plain setting. That is a meaningfully better position than the sibling [Google Shopping Feed](/modules/reference/google-shopping-feed) module — see that page's limits.
 
-## Syncing
+## Syncing {#syncing}
 
 A sync is `full`, `incremental` or `single`, and each run writes a log row with counts of items processed and failed, start and completion times, an error message and details.
 
 Mappings carry Google's own view back: `listing_status` reflects what Merchant Center says about the offer, and `validation_issues` holds what it objected to — so a product disapproved by Google is visible in WordPress without logging into Merchant Center.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Google Listings & Ads** tab manages the connection, shows the merchant account and an overview, edits feed and sync settings, previews and downloads the generated feed, runs a sync now, shows sync status and logs, lists the product mappings, and runs diagnostics with a repair action.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope. All require `manage_woocommerce` except the OAuth callback.
 
@@ -91,11 +91,11 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET        | `/google-listings-ads/diagnostics`              | Detected problems.                          |
 | POST       | `/google-listings-ads/diagnostics/repair`       | Repair them.                                |
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 None. The module registers no WooCommerce hooks at all — it reads products through WooCommerce's own APIs when a sync runs, and otherwise stays out of the request.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                                       | Holds                                                                                       |
 | ------------------------------------------- | ----------------------------------------------------------------------------------------------- |
@@ -105,7 +105,7 @@ None. The module registers no WooCommerce hooks at all — it reads products thr
 
 OAuth tokens are **not** in these tables — they are in their own encrypted option.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                            | Interval               | Work                                             |
 | ------------------------------- | ---------------------- | -------------------------------------------------- |
@@ -114,7 +114,7 @@ OAuth tokens are **not** in these tables — they are in their own encrypted opt
 
 The sync interval is a setting rather than a constant, so a large catalogue can sync less often.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                                    | Fired when                                    |
 | --------------------------------------- | ----------------------------------------------- |
@@ -123,15 +123,15 @@ The sync interval is a setting rather than a constant, so a large catalogue can 
 | `aiowc_google_sync_log_created` / `_updated`      | A sync run starts or finishes.        |
 | `aiowc_track_event`                     | The module is enabled or disabled.             |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `google_listings_ads` is an on/off grant with no cap on products, mappings or sync runs. Google's own Merchant Center quotas apply on their side.
 
-## Health check
+## Health check {#health-check}
 
 The diagnostics route reports the module's own state — connection, tokens, mappings — and the repair action fixes what it can.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - **Connecting requires a Google account with Merchant Center access and an OAuth client.** None ships with the plugin, so the module does nothing until a store completes that setup on Google's side.
 - **A second, overlapping module also pushes products to Google** — [Google Shopping Feed](/modules/reference/google-shopping-feed). The two keep separate tables, separate settings and separate sync jobs, and nothing detects that both are active. A store should pick one; this one is the better-secured implementation.

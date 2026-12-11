@@ -12,20 +12,20 @@ StoreApps sells 29 WooCommerce plugins, most of them one by one; Smart Coupons i
 
 **Last checked 2026-12-08.** <a href="https://www.storeapps.org/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/storeapps-smart-coupons).
 
-## What it costs there
+## What it costs there {#what-it-costs-there}
 
 - **Smart Coupons, Single Annual: $99 a year.** One site. <a href="https://www.storeapps.org/product/smart-coupons/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
 
 Empora's own plans are on the [pricing page](/pricing).
 
-## Where each job goes in Empora
+## Where each job goes in Empora {#where-each-job-goes-in-empora}
 
 | What their pages state | The Empora module |
 |---|---|
 | Dynamic pricing and bulk discounts | [Dynamic pricing and bulk discounts](/modules/reference/dynamic-pricing) |
 | Gift cards | [Gift cards](/modules/reference/gift-cards) |
 
-## Moving across
+## Moving across {#moving-across}
 
 Empora has no importer for StoreApps Smart Coupons settings. You enter them again, module by module, so the move is safest on a staging copy of your store.
 
@@ -36,7 +36,7 @@ Empora has no importer for StoreApps Smart Coupons settings. You enter them agai
 5. Place a test order and check the totals, the emails and the order record.
 6. Deactivate StoreApps Smart Coupons on the staging copy and place another test order. When that is right, repeat the same steps on the live store.
 
-## When StoreApps Smart Coupons is the better choice
+## When StoreApps Smart Coupons is the better choice {#when-storeapps-smart-coupons-is-the-better-choice}
 
 - A store that wants a mature coupon engine: scheduled gift cards, store credit, URL coupons and buy-X-get-Y variants are all described on the product page.
 - A store that needs exactly one of these jobs for $99 a year on one site.

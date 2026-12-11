@@ -9,13 +9,13 @@ keywords:
   - return requests
 format: md
 ---
-## Goal
+## Goal {#goal}
 
 Give customers a return request form in My Account and give the shop a queue to work through: approve or
 reject a request, record the return shipment, exchange messages with the customer, and issue the refund
 through WooCommerce. Requests are numbered and tracked through their own status.
 
-## Tier and entitlement
+## Tier and entitlement {#tier-and-entitlement}
 
 | Field           | Value              |
 | --------------- | ------------------ |
@@ -28,7 +28,7 @@ through WooCommerce. Requests are numbered and tracked through their own status.
 Hooks register only when `aiowc_module_enabled_returns-advanced` is true and the licence permits the
 `returns-advanced` entitlement.
 
-## The request lifecycle
+## The request lifecycle {#the-request-lifecycle}
 
 A customer raises a request against one of their orders, choosing a reason and the items involved. The
 statuses used by `Service/RMAService.php` are `pending`, `approved`, `rejected`, `shipped` and
@@ -44,7 +44,7 @@ statuses used by `Service/RMAService.php` are `pending`, `approved`, `rejected`,
 
 Each request gets a number of the form `RMA-<date>-<random>`.
 
-## What is not wired
+## What is not wired {#what-is-not-wired}
 
 Two services exist in the module but have no caller anywhere in it, so their behaviour is not reachable
 in this release:
@@ -58,7 +58,7 @@ Four settings are declared but never read: `allow_exchange` and `allow_store_cre
 they describe are not implemented), `notify_admin_email`, and `rma_number_prefix` — the RMA number
 generator hardcodes the `RMA` prefix rather than reading the setting.
 
-## Settings
+## Settings {#settings}
 
 Read through `ModuleSettings` with the `aiowc_rma_` prefix; defaults are
 `ReturnsAdvancedModule::DEFAULTS`.
@@ -75,7 +75,7 @@ Read through `ModuleSettings` with the `aiowc_rma_` prefix; defaults are
 | `notify_admin_email`     | empty   | Intended recipient for shop notices                    | **No**                           |
 | `rma_number_prefix`      | `RMA`   | Intended prefix for the RMA number                     | **No** — the prefix is hardcoded |
 
-## Admin screens
+## Admin screens {#admin-screens}
 
 There are two.
 
@@ -85,7 +85,7 @@ There are two.
 - **A separate WordPress admin menu page**, registered by `Frontend/AdminHandler.php` on `admin_menu`,
   with its own form posting to `admin_post_aiowc_rma_action`.
 
-## Database schema
+## Database schema {#database-schema}
 
 Created by `Schema/ReturnsSchema.php` at schema version `1.0.0`.
 
@@ -96,11 +96,11 @@ Created by `Schema/ReturnsSchema.php` at schema version `1.0.0`.
 | `{prefix}aiowc_returns_adv_messages` | The message thread between customer and shop                         |
 | `{prefix}aiowc_returns_adv_reasons`  | Configurable return reasons                                          |
 
-## REST endpoints
+## REST endpoints {#rest-endpoints}
 
 Namespace `aiowc/v1`. All responses use the shared envelope.
 
-### Customer
+### Customer {#customer}
 
 | Method | Path                | Purpose                                                                  | Required args       | Permission               |
 | ------ | ------------------- | ------------------------------------------------------------------------ | ------------------- | ------------------------ |
@@ -110,7 +110,7 @@ Namespace `aiowc/v1`. All responses use the shared envelope.
 | POST   | `/rma/{id}/message` | Post a message on the thread                                             | `id`, `message`     | Owner or manager         |
 | GET    | `/rma/reasons`      | List active return reasons                                               | —                   | Rate-limited public read |
 
-### Shop
+### Shop {#shop}
 
 Permission: manage.
 
@@ -127,9 +127,9 @@ Permission: manage.
 | GET                | `/rma/settings`       | Read settings                                                                        | —                         |
 | PUT / PATCH / POST | `/rma/settings`       | Update settings                                                                      | —                         |
 
-## WooCommerce and WordPress integration
+## WooCommerce and WordPress integration {#woocommerce-and-wordpress-integration}
 
-### My Account
+### My Account {#my-account}
 
 | Hook                                         | Effect                                                                                   |
 | -------------------------------------------- | ---------------------------------------------------------------------------------------- |
@@ -138,14 +138,14 @@ Permission: manage.
 | `woocommerce_account_menu_items`             | Adds the Returns menu item                                                               |
 | `woocommerce_account_aiowc-returns_endpoint` | Renders the returns tab, which honours `return_window_days` when listing eligible orders |
 
-### Admin
+### Admin {#admin}
 
 | Hook                          | Effect                                        |
 | ----------------------------- | --------------------------------------------- |
 | `admin_menu`                  | Registers the standalone WordPress admin page |
 | `admin_post_aiowc_rma_action` | Handles that page's form submission           |
 
-### Shortcode
+### Shortcode {#shortcode}
 
 | Shortcode         | Purpose                                          |
 | ----------------- | ------------------------------------------------ |
@@ -154,7 +154,7 @@ Permission: manage.
 No block is registered. Refunds go through WooCommerce's own `wc_create_refund()`, so they are handled by
 whatever gateway the order used; the plugin ships no payment provider of its own.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 Both run on the WordPress cron scheduler, daily.
 
@@ -163,11 +163,11 @@ Both run on the WordPress cron scheduler, daily.
 | `aiowc_rma_expire`    | Closes requests whose ship-back window has passed                                                              |
 | `aiowc_rma_reminders` | Reminds about requests left pending, and about approved requests not yet shipped, using its own day thresholds |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 The `returns-advanced` entitlement gates the module as a whole. The return and ship-back windows are shop
 settings, not licence limits, and no cap on requests is implemented.
 
-## Related documentation
+## Related documentation {#related-documentation}
 
 - [Module Architecture](/reference/architecture)

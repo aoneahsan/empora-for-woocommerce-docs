@@ -9,7 +9,7 @@ keywords:
   - dropship tracking
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Dropshipping Automation manages the suppliers who fulfil a store's orders. A product is mapped to a supplier with a cost; when an order comes in, the relevant lines are forwarded to that supplier, tracked through to delivery, and the tracking number is recorded back against the WooCommerce order.
 
@@ -19,7 +19,7 @@ Suppliers are generic rather than tied to one marketplace. Each has a notificati
 
 It is for stores whose stock is held and shipped by someone else.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                            |
 | --------------- | ------------------------------------------------------------------ |
@@ -34,7 +34,7 @@ Enabling the module creates the three tables below and schedules its jobs.
 
 `registerHooks()` performs no licence check of its own; the module registry applies the entitlement gate centrally.
 
-## Settings
+## Settings {#settings}
 
 Stored under the `aiowc_ds_` prefix and registered through WordPress's own settings API on `admin_init`, in addition to the REST settings route.
 
@@ -54,7 +54,7 @@ Stored under the `aiowc_ds_` prefix and registered through WordPress's own setti
 
 A margin can also be set per product, overriding `default_margin_value`; the margin type and value live on the product mapping as well as in these defaults.
 
-## Suppliers
+## Suppliers {#suppliers}
 
 | Field                          | Meaning                                                                |
 | ------------------------------ | ------------------------------------------------------------------------ |
@@ -69,25 +69,25 @@ A margin can also be set per product, overriding `default_margin_value`; the mar
 
 Four notification methods including `manual` is an honest design: not every supplier has an API, and a module that assumed one would be unusable for most real suppliers.
 
-## Order forwarding
+## Order forwarding {#order-forwarding}
 
 When an order's status changes, the module inspects its lines and creates a dropship order per supplier, carrying the supplier's cost, the quantity and a status that moves through `pending`, `sent`, `confirmed`, `processing`, `shipped`, `delivered`, and `cancelled` or `failed`.
 
 Forwarding also runs as a background job, and can be triggered for one order with `POST /dropshipping/orders/{wc_order_id}/forward` — which is what an administrator uses when a supplier missed a notification.
 
-## Tracking
+## Tracking {#tracking}
 
 A dropship order records the tracking number, its URL, the carrier and the shipped time. Tracking is written back through `POST /dropshipping/orders/{id}/tracking`, so a supplier's response reaches the WooCommerce order and, through it, the customer.
 
-## Profit
+## Profit {#profit}
 
 `GET /dropshipping/orders/{wc_order_id}/profit` computes what the order made: the customer's payment against the suppliers' costs. Because cost lives on the mapping and is copied onto the dropship order, the figure reflects what the supplier charged **at the time of the order**, not what they charge now.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Dropshipping** tab manages suppliers and product mappings, lists dropship orders with their status, forwards an order, records tracking, and shows the profit on an order. The module also adds a product meta box for mapping a product to its supplier, a column on the WooCommerce order list, and a panel on the order detail screen.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1`, answer with the `{ success, data, message }` envelope, and require an administrator.
 
@@ -102,7 +102,7 @@ All routes are on `aiowc/v1`, answer with the `{ success, data, message }` envel
 | DELETE            | `/dropshipping/products/{product_id}/mapping`     | Remove the mapping.                          | `product_id`                    |
 | GET               | `/dropshipping/settings`                          | Read the settings.                           | –                               |
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                              | What the module does                                          |
 | ------------------------------------------------- | --------------------------------------------------------------- |
@@ -116,7 +116,7 @@ All routes are on `aiowc/v1`, answer with the `{ success, data, message }` envel
 
 The module registers no shortcode and renders nothing on the storefront — the customer never sees that their order was dropshipped, which is the point.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                                 | Holds                                                                                     |
 | ------------------------------------- | --------------------------------------------------------------------------------------------- |
@@ -124,7 +124,7 @@ The module registers no shortcode and renders nothing on the storefront — the 
 | `{prefix}aiowc_dropship_orders`       | One row per supplier per order: the WooCommerce order and item, the supplier and their order id, product and variation, quantity, cost and total, status, tracking number, URL and carrier, shipped time. |
 | `{prefix}aiowc_dropship_products`     | Product-to-supplier mappings with their cost.                                              |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                                     | Work                                                            |
 | ---------------------------------------- | ----------------------------------------------------------------- |
@@ -133,7 +133,7 @@ The module registers no shortcode and renders nothing on the storefront — the 
 
 Both run on Action Scheduler, in the module's own group, with the sync starting ten minutes after the module is enabled so it does not compete with activation.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                | Fired when                           |
 | ------------------- | -------------------------------------- |
@@ -141,15 +141,15 @@ Both run on Action Scheduler, in the module's own group, with the sync starting 
 
 The module fires no supplier or order events, so an integration cannot react to an order being forwarded or a tracking number arriving.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `dropshipping` is an on/off grant with no cap on suppliers, mappings or dropship orders.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - Supplier API keys and secrets are **encrypted at rest** (AES-256-GCM, keyed from the site's `AUTH_KEY`). They are never returned by the REST API — a supplier reads back as `api_key_set` / `api_secret_set` booleans instead — and submitting a blank value keeps the stored one rather than wiping it. A credential that cannot be decrypted, because the site was re-keyed or the row was tampered with, is refused rather than used, and the supplier reports as having no API integration.
 - 🔴 The encryption is keyed from `AUTH_KEY`. **Changing that constant makes every stored supplier credential unreadable**, and they must be re-entered. That is the same trade the license credential already makes, and it is the reason a site's salts should be treated as part of its backup rather than rotated casually.

@@ -9,13 +9,13 @@ keywords:
   - referral leaderboard
 format: md
 ---
-## Goal
+## Goal {#goal}
 
 Give each customer a referral code, attribute signups and orders back to whoever sent them, and record a
 reward for the referrer. It is for shops that want customers recruiting customers, with a leaderboard and
 optional tiers.
 
-## Tier and entitlement
+## Tier and entitlement {#tier-and-entitlement}
 
 | Field           | Value              |
 | --------------- | ------------------ |
@@ -28,7 +28,7 @@ optional tiers.
 Hooks register only when `aiowc_module_enabled_referral-program` is true and the licence permits the
 `referral-program` entitlement.
 
-## How attribution works
+## How attribution works {#how-attribution-works}
 
 1. A visitor arrives with `?ref=CODE`. On `init` at priority 5 the click is recorded and the code is
    written to the `aiowc_ref` cookie for `cookie_duration` days.
@@ -40,7 +40,7 @@ Hooks register only when `aiowc_module_enabled_referral-program` is true and the
 5. The daily rewards job issues rewards for eligible referrals, subject to `min_order_total` and
    `require_approval`.
 
-## Rewards — how a payout is delivered
+## Rewards — how a payout is delivered {#rewards--how-a-payout-is-delivered}
 
 `Service/RewardService.php` writes a reward row, attempts delivery, and moves the reward to `issued` and the
 referral to `paid` **only when a listener confirms the reward actually landed**. Each reward type fires an
@@ -61,7 +61,7 @@ stays where it was until a human records the payment.
 
 `redeemReward()` only moves a reward row from `issued` to `redeemed`.
 
-## Settings
+## Settings {#settings}
 
 Read through `ModuleSettings` with the `aiowc_ref_` prefix; defaults are
 `ReferralProgramModule::DEFAULTS`. All ten are consulted.
@@ -79,12 +79,12 @@ Read through `ModuleSettings` with the `aiowc_ref_` prefix; defaults are
 | `enable_tiers`        | `true`         | Whether the tier system applies                               |
 | `show_leaderboard`    | `true`         | Whether the public leaderboard is offered                     |
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 Admin tab `referrals`. It lists referrals
 by status, shows the programme statistics, and carries the settings form.
 
-## Database schema
+## Database schema {#database-schema}
 
 Created by `Schema/ReferralsSchema.php` at schema version `1.0.0`.
 
@@ -95,11 +95,11 @@ Created by `Schema/ReferralsSchema.php` at schema version `1.0.0`.
 | `{prefix}aiowc_referral_rewards` | Reward rows, with `reward_type` defaulting to `store_credit` and a status of `issued` or `redeemed` |
 | `{prefix}aiowc_referral_tiers`   | Tier definitions; a user's current tier is held in the `_aiowc_referral_tier_id` user meta          |
 
-## REST endpoints
+## REST endpoints {#rest-endpoints}
 
 Namespace `aiowc/v1`. All responses use the shared envelope.
 
-### Participant
+### Participant {#participant}
 
 | Method | Path                 | Purpose                            | Required args | Permission |
 | ------ | -------------------- | ---------------------------------- | ------------- | ---------- |
@@ -108,14 +108,14 @@ Namespace `aiowc/v1`. All responses use the shared envelope.
 | GET    | `/referrals/rewards` | The signed-in user's rewards       | —             | Signed in  |
 | POST   | `/referrals/redeem`  | Redeem one reward                  | `reward_id`   | Signed in  |
 
-### Public
+### Public {#public}
 
 | Method | Path                     | Purpose                      | Required args | Permission               |
 | ------ | ------------------------ | ---------------------------- | ------------- | ------------------------ |
 | GET    | `/referrals/leaderboard` | Top referrers, up to `limit` | —             | Rate-limited public read |
 | POST   | `/referrals/track-click` | Record a click on a code     | `code`        | Public write check       |
 
-### Shop
+### Shop {#shop}
 
 Permission: manage.
 
@@ -126,7 +126,7 @@ Permission: manage.
 | GET                | `/referrals/settings`        | Read settings                                     | —             |
 | PUT / PATCH / POST | `/referrals/settings`        | Update settings                                   | —             |
 
-## WooCommerce and WordPress integration
+## WooCommerce and WordPress integration {#woocommerce-and-wordpress-integration}
 
 | Hook                                   | Priority | Effect                                                                            |
 | -------------------------------------- | -------- | --------------------------------------------------------------------------------- |
@@ -135,7 +135,7 @@ Permission: manage.
 | `woocommerce_checkout_order_processed` | 10       | Creates the referral row for the order                                            |
 | `woocommerce_order_status_completed`   | 10       | Makes the referral eligible for a reward                                          |
 
-### Shortcode
+### Shortcode {#shortcode}
 
 | Shortcode                    | Purpose                                            |
 | ---------------------------- | -------------------------------------------------- |
@@ -143,7 +143,7 @@ Permission: manage.
 
 No block is registered.
 
-### Emitted actions
+### Emitted actions {#emitted-actions}
 
 | Action                                              | Fired when                                            |
 | --------------------------------------------------- | ----------------------------------------------------- |
@@ -152,7 +152,7 @@ No block is registered.
 | `aiowc_track_event` with `referral_reward_issued`   | A reward row is written                               |
 | `aiowc_track_event` with `referral_reward_redeemed` | A reward is redeemed                                  |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 All three run on the WordPress cron scheduler, daily.
 
@@ -162,11 +162,11 @@ All three run on the WordPress cron scheduler, daily.
 | `aiowc_referral_tier_updates`    | Recalculates each participant's tier and writes `_aiowc_referral_tier_id` |
 | `aiowc_referral_cleanup`         | Prunes referral data past the retention window                            |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 The `referral-program` entitlement gates the module as a whole. `min_order_total` and `commission_rate`
 are programme settings, not licence limits, and no cap on codes, referrals or rewards is implemented.
 
-## Related documentation
+## Related documentation {#related-documentation}
 
 - [Module Architecture](/reference/architecture)

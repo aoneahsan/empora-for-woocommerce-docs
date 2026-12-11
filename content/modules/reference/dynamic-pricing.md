@@ -9,7 +9,7 @@ keywords:
   - automatic discounts
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Dynamic Pricing is one of the eight modules in the free core. It applies rules that change what a customer pays, in three distinct ways: adjusting a **product's price**, applying a **cart-level discount**, or adding a **free gift** to the cart when the rule's conditions are met.
 
@@ -17,7 +17,7 @@ The three are genuinely different mechanisms. A product-price rule filters WooCo
 
 It is the free core's pricing engine, and it is available on every plan.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                          |
 | --------------- | ---------------------------------------------------------------- |
@@ -32,7 +32,7 @@ Enabling the module creates the two tables below and schedules the cleanup job.
 
 `registerHooks()` performs no licence check of its own and reads no enable setting — it registers the REST routes, the three appliers, the frontend handlers and the job listener unconditionally. Being free-tier, the entitlement gate grants it on every plan anyway.
 
-## Settings
+## Settings {#settings}
 
 Two module-wide settings live in one bundle in the option `aiowc_dyp_settings`, seeded on first load:
 
@@ -43,7 +43,7 @@ Two module-wide settings live in one bundle in the option `aiowc_dyp_settings`, 
 
 They are edited on the **Settings** tab of the admin screen, or through `/dynamic-pricing/settings`. Everything else is expressed per rule, which is why the rule row carries its own exclusivity, sale-item and usage-limit fields.
 
-## Rule types
+## Rule types {#rule-types}
 
 | `rule_type`      | What it does                                                                        |
 | ---------------- | ------------------------------------------------------------------------------------- |
@@ -59,7 +59,7 @@ They are edited on the **Settings** tab of the admin screen, or through `/dynami
 
 A rule's status is `active`, `draft`, `scheduled` or `expired`, and the cleanup job moves rules past their end date to expired.
 
-## Rules
+## Rules {#rules}
 
 | Field                   | Meaning                                                                    |
 | ----------------------- | ---------------------------------------------------------------------------- |
@@ -75,19 +75,19 @@ A rule's status is `active`, `draft`, `scheduled` or `expired`, and the cleanup 
 
 Every application is recorded in the usage table with the rule, order, customer and the amount discounted, which is both how the limits are enforced and what the per-rule statistics count.
 
-## Free gifts
+## Free gifts {#free-gifts}
 
 A gift rule adds its product to the cart. The module owns that line: it overrides the line's price, name, quantity control and remove link, and reacts when the customer removes it or when the cart changes such that the rule no longer applies. That is why the module hooks so much of the cart item display — a gift the customer could re-price or keep after qualifying would not be a gift.
 
-## Conflicts between rules
+## Conflicts between rules {#conflicts-between-rules}
 
 Several rules can match one product or cart. An exclusive rule wins alone; otherwise the conflict resolver applies the stored `conflict_strategy`, and whether two particular rules may stack is passed through the `aiowc_dynamic_pricing_can_stack_rules` filter. A condition type the module does not recognise is passed to `aiowc_dynamic_pricing_evaluate_condition`, so a store can add its own without modifying the module.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Dynamic Pricing** tab lists the rules with an overview of how many exist and how often they have applied, creates and edits them, duplicates one, deletes in bulk, and shows per-rule statistics. A **preview** endpoint prices a hypothetical rule before it is saved. A **Settings** tab edits the conflict strategy and the usage-history retention.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1`, answer with the `{ success, data, message }` envelope, and require `manage_woocommerce`.
 
@@ -108,7 +108,7 @@ All routes are on `aiowc/v1`, answer with the `{ success, data, message }` envel
 
 Every route is administrator-only; the storefront gets its prices through WooCommerce's filters rather than by calling the API.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 This module has the broadest hook surface of any pricing module, because changing a price convincingly means changing it everywhere it is displayed.
 
@@ -123,7 +123,7 @@ This module has the broadest hook surface of any pricing module, because changin
 | Order               | `woocommerce_checkout_create_order`, `woocommerce_checkout_order_processed`, `woocommerce_order_status_completed` — recording usage |
 | Order display       | `woocommerce_order_details_after_order_table`, `woocommerce_admin_order_data_after_billing_address`           |
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                          | Holds                                                                                                              |
 | ------------------------------ | ---------------------------------------------------------------------------------------------------------------------- |
@@ -132,7 +132,7 @@ This module has the broadest hook surface of any pricing module, because changin
 
 `aiowc_pricing_rules` is this module's table. The premium [Dynamic Pricing Rules](/modules/reference/dynamic-pricing-rules) module keeps its own under a `dpr_` prefix, so the free and premium modules never share a row.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                              | Work                                                                    |
 | --------------------------------- | ------------------------------------------------------------------------- |
@@ -140,7 +140,7 @@ This module has the broadest hook surface of any pricing module, because changin
 
 The job runs on Action Scheduler.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                                          | Purpose                                                          |
 | --------------------------------------------- | ------------------------------------------------------------------ |
@@ -150,15 +150,15 @@ The job runs on Action Scheduler.
 | `aiowc_track_event`                           | The module is enabled or disabled.                                |
 | `aiowc_capture_error`                         | An error is caught while evaluating or applying a rule.           |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `dynamic_pricing` is granted on every plan including the free one, with no cap on the number of rules. The usage limits are per-rule settings, not licence limits.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally. A disabled module reports that it is disabled.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - **Two modules filter `woocommerce_product_get_price`** — this one and the premium [Dynamic Pricing Rules](/modules/reference/dynamic-pricing-rules). With both enabled, both adjust the same price and neither knows about the other, so the resulting price depends on filter order rather than on either module's conflict resolution. A store should run one or the other.
 - The settings carry no storefront kill switch: the module is either on with all of its hooks, or disabled entirely.

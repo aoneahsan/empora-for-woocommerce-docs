@@ -9,7 +9,7 @@ keywords:
   - square oauth
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Square Sync connects the store to a Square account over **OAuth** and keeps inventory in step between the two. A shop selling both in person through Square and online through WooCommerce has one stock level in two systems; this module's job is to stop them disagreeing.
 
@@ -19,7 +19,7 @@ A **webhook** endpoint lets Square push changes as they happen rather than waiti
 
 It is for retailers selling in person and online.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                     |
 | --------------- | ----------------------------------------------------------- |
@@ -32,11 +32,11 @@ It is for retailers selling in person and online.
 
 `registerHooks()` registers only the REST routes and the jobs. **This module hooks nothing in WooCommerce** — it does not add a payment gateway to checkout or change the storefront. Despite the name, what it implements is the **sync** half.
 
-## Settings
+## Settings {#settings}
 
 Sync settings are read and written through `GET`/`POST /square/sync/settings`, and webhook settings have their own pair. The sync interval is a setting rather than a constant.
 
-## Connecting
+## Connecting {#connecting}
 
 - `POST /square/connect` begins the OAuth flow against Square's authorisation endpoint.
 - `GET /square/oauth/callback` receives the redirect. It is **public and rate-limited**, because Square calls it in the browser.
@@ -45,23 +45,23 @@ Sync settings are read and written through `GET`/`POST /square/sync/settings`, a
 
 Tokens are held in a dedicated token repository, and a **token refresh job** runs twice daily to renew them before they expire.
 
-## Syncing
+## Syncing {#syncing}
 
 Each run writes a log row carrying its type, its **direction**, its status, counts of items processed and failed, timings and an error message.
 
 Mappings tie a WooCommerce product to a Square item id and variation id with a sync hash. Because Square models an item with variations much as WooCommerce does, the mapping holds both levels.
 
-## The webhook
+## The webhook {#the-webhook}
 
 `POST /square/webhook` is a public, rate-limited route that receives Square's notifications, with its own settings pair for configuring it. That is what turns a scheduled mirror into a near-live one: a sale rung up on a Square terminal can reduce WooCommerce stock without waiting for the next run.
 
 Incoming notifications are authenticated by an **HMAC-SHA256 signature** in the `x-square-hmacsha256-signature` header, checked against a signature key from the webhook settings. 🔴 **When no signature key is configured, the check is skipped** — the code treats that as a development convenience. Configure the signature key as part of setting the webhook up; see the limits below.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Square** tab manages the connection, lists the Square locations and selects one, browses the Square catalogue, manages product mappings, edits sync and webhook settings, runs a sync now, shows sync status and logs, and runs diagnostics with a repair action.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope. All require an administrator except the OAuth callback and the webhook.
 
@@ -86,11 +86,11 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET        | `/square/diagnostics`           | Detected problems.                                |
 | POST       | `/square/diagnostics/repair`    | Repair them.                                      |
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 None. The module registers `cron_schedules` to add its sync interval and otherwise stays out of the request, reading and writing products when a sync runs.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                                       | Holds                                                                                 |
 | ------------------------------------------- | ----------------------------------------------------------------------------------------- |
@@ -99,7 +99,7 @@ None. The module registers `cron_schedules` to add its sync interval and otherwi
 
 OAuth tokens are kept in their own repository rather than in these tables.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                            | Interval        | Work                                                 |
 | ------------------------------- | --------------- | ------------------------------------------------------ |
@@ -109,7 +109,7 @@ OAuth tokens are kept in their own repository rather than in these tables.
 
 The token refresh job is the one that keeps this integration from quietly dying after a few weeks — worth confirming it is actually running on a site where WP-Cron is unreliable.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                                        | Fired when                                    |
 | ------------------------------------------- | ----------------------------------------------- |
@@ -117,15 +117,15 @@ The token refresh job is the one that keeps this integration from quietly dying 
 | `aiowc_square_sync_log_created` / `_updated` / `_deleted` | A sync run changes state.        |
 | `aiowc_track_event`                         | The module is enabled or disabled.             |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `square` is an on/off grant with no cap on mappings or sync runs. Square's own API rate limits apply on their side.
 
-## Health check
+## Health check {#health-check}
 
 The diagnostics route reports the module's own state — connection, tokens, mappings — and the repair action fixes what it can.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - **This module syncs inventory and catalogue. It does not take payments**, so it registers no WooCommerce payment gateway.
 - **A Square account and an OAuth application are required**, and none ships with the plugin, so the module does nothing until a store completes that setup on Square's side.

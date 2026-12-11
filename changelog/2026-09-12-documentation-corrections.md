@@ -14,7 +14,7 @@ registered, and the pages were not updated with them. Corrected today, along wit
 
 <!-- truncate -->
 
-## All 78 modules register
+## All 78 modules register {#all-78-modules-register}
 
 `inventory` (Advanced Inventory Management), `livechat` (Live Chat & Customer Support) and `store_credit`
 (Store Credit & Wallet) were described across this site as being in the catalogue but impossible to switch
@@ -33,7 +33,7 @@ unreleased work:
 - [Store Credit & Wallet](/modules/reference/store-credit) — the issued-credit ledger, and how it sits
   beside Wallet.
 
-## Wallet and Store Credit are two ledgers, not two versions of one feature
+## Wallet and Store Credit are two ledgers, not two versions of one feature {#wallet-and-store-credit-are-two-ledgers-not-two-versions-of-one-feature}
 
 Documentation that treated Store Credit as a dropped duplicate of Wallet was wrong about what the two
 modules are for. **Wallet** holds money the customer paid in; **Store Credit** holds value the store issued —
@@ -41,7 +41,7 @@ goodwill, compensation, the value of a return. They keep separate ledgers becaus
 money. At checkout the customer sees one combined balance, and the issued credit is spent first, because it
 is the store's own liability and it can expire.
 
-## Free, Starter and Professional no longer cap records
+## Free, Starter and Professional no longer cap records {#free-starter-and-professional-no-longer-cap-records}
 
 The product limits on how many products, orders and customers Empora's modules will process have been
 removed from the Free, Starter and Professional plans. All five tiers are now unlimited on those three
@@ -52,7 +52,7 @@ Professional $49 (48 modules), Business $99 (3 sites, 68 modules), Enterprise $2
 Import and export allowances are unchanged too — they remain the practical difference between the tiers. See
 [Plans & pricing](/pricing).
 
-## Also corrected
+## Also corrected {#also-corrected}
 
 - The [modules overview](/modules/overview) listed module names that no longer exist beside their
   replacements, and claimed the plugin carried "90+ module directories". It now lists the 78 real modules by

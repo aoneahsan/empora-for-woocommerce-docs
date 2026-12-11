@@ -9,7 +9,7 @@ keywords:
   - low stock alerts
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Advanced Inventory Management counts stock per location rather than only per product. A store holding stock in
 more than one place — a shop and a warehouse, several branches — gets a stock figure per location, transfers
@@ -19,7 +19,7 @@ and a daily low-stock alert email.
 It is a premium module. Enable it from **Empora → Modules** once your license includes `inventory`; enabling
 it creates its three tables and seeds its settings.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                 |
 | --------------- | ----------------------------------------------------- |
@@ -30,7 +30,7 @@ it creates its three tables and seeds its settings.
 | Enabled option  | `aiowc_module_enabled_inventory` (off until enabled)  |
 | REST namespace  | `aiowc/v1`                                            |
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_iv_settings`. The prefix was renamed from an older one that collided
 with the Invoicing module's storage; existing installs have their per-key options copied across on the first
@@ -49,11 +49,11 @@ request after upgrade.
 | `enable_auto_sync`        | `true`           | Let the sync job run.                                                  |
 | `sync_interval`           | `hourly`         | `hourly`, `twicedaily` or `daily`; anything else falls back to hourly. |
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Inventory** tab holds five sub-tabs, with the active one held in the URL: **Overview**, **Locations**, **Audit Logs**, **Transfers** and **Settings**. All five call the routes below.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 Registered by `InventoryRest` on `rest_api_init` and listed in the REST contract file. Each is gated on the shared `manage_woocommerce` permission check, which also verifies the REST nonce on cookie-authenticated requests. Unlike most of the plugin, these routes return their payload directly rather than wrapped in the shared response envelope — see [Known gaps](#known-gaps).
 
@@ -80,7 +80,7 @@ Registered by `InventoryRest` on `rest_api_init` and listed in the REST contract
 
 A transfer moves through `pending`, `in_transit`, `completed` and `cancelled`; only a pending or in-transit transfer may be cancelled.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 Attached by `registerHooks()` when the module is enabled and the license grants it.
 
@@ -96,7 +96,7 @@ Attached by `registerHooks()` when the module is enabled and the license grants 
 | `manage_product_posts_columns` and `manage_product_posts_custom_column` | Add a stock column to the products list.             |
 | `wp_enqueue_scripts`                                                    | Load the stock display assets.                       |
 
-## Database schema
+## Database schema {#database-schema}
 
 Created by `Schema/DatabaseSchema.php` when the module is enabled.
 
@@ -106,7 +106,7 @@ Created by `Schema/DatabaseSchema.php` when the module is enabled.
 | `{prefix}aiowc_inventory_logs`      | Stock changes with product, location, change type and reason.                 |
 | `{prefix}aiowc_inventory_transfers` | Transfers between locations with their status.                                |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 Registered when the module is enabled and unscheduled when it is disabled.
 
@@ -116,11 +116,11 @@ Registered when the module is enabled and unscheduled when it is disabled.
 | `aiowc_inventory_stock_sync`       | From `sync_interval` | Verifies stock levels and processes stale transfers. Returns immediately when `enable_auto_sync` is off.                      |
 | `aiowc_inventory_cleanup`          | Daily                | Deletes log rows older than 90 days and completed or cancelled transfers older than 180 days. Both ages are fixed in the job. |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 The entitlement is a single on/off grant: without `inventory` the module stays locked, and while it is absent none of the above loads. Nothing in the code applies a license-side quota to locations, transfers or log rows.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 The module's REST routes answer with the payload alone, where the rest of the plugin wraps a response in a shared envelope. A client reading these endpoints should expect the bare body.
 

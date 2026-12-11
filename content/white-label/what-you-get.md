@@ -16,25 +16,25 @@ keywords:
 
 A licence covers the parts on your order. Empora ships two today.
 
-## The WordPress plugin
+## The WordPress plugin {#the-wordpress-plugin}
 
 Empora for WooCommerce, built under your name. Your merchants install it on their own WordPress sites, it carries
 your brand in wp-admin, and its updates are served from your dashboard rather than ours. Every module the plugin
 has today is in it; a merchant's plan on your dashboard decides which ones they can switch on. The plugin's source
 comes with it under the GPL.
 
-## The dashboard web app
+## The dashboard web app {#the-dashboard-web-app}
 
 The account dashboard your merchants sign in to, on a domain you choose: their licences, connected stores,
 downloads, billing and AI drafts. We host it and run it. Its source code is not handed over with a licence; it
 changes hands only with a buyout.
 
-## What is not part of a licence yet
+## What is not part of a licence yet {#what-is-not-part-of-a-licence-yet}
 
 The Android app is built but has not been released, so no licence includes it today. When it is, it joins as a
 third part; an iOS build would then need an Apple developer account that you provide or fund.
 
-## Costs that stay yours
+## Costs that stay yours {#costs-that-stay-yours}
 
 Your domain, store accounts and any paid services you choose to connect are yours to pay for.
 

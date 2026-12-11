@@ -9,7 +9,7 @@ keywords:
   - store credit balance
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Smart Coupons Advanced extends WooCommerce's own coupons rather than replacing them. A WooCommerce coupon gains a row in this module's table that says how it should behave: apply itself automatically when the cart qualifies, be applied by a link, or act as a buy-one-get-one offer.
 
@@ -19,7 +19,7 @@ Because it builds on WooCommerce coupons, the discount logic, usage limits and r
 
 It is for stores running promotions that should not require the customer to know a code.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                                   |
 | --------------- | ------------------------------------------------------------------------- |
@@ -34,7 +34,7 @@ Enabling the module creates the four tables below, seeds the defaults and schedu
 
 `registerHooks()` returns early when the licence does not grant `smart-coupons-advanced`. Each feature is then constructed with its setting passed in, so a feature switched off is inert inside the service rather than merely hidden.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_sc_settings`.
 
@@ -50,7 +50,7 @@ Stored in the bundled option row `aiowc_sc_settings`.
 | `credit_expiry_days`       | `365`   | How long issued store credit lasts.                                              |
 | `reward_percent`           | `0.0`   | Percentage of a completed order returned as store credit. **Zero by default — the reward feature is off until a store sets it.** |
 
-## Coupon behaviours
+## Coupon behaviours {#coupon-behaviours}
 
 | `coupon_type` / flag | Behaviour                                                                            |
 | -------------------- | -------------------------------------------------------------------------------------- |
@@ -62,7 +62,7 @@ Stored in the bundled option row `aiowc_sc_settings`.
 
 Whether two coupons may apply together is governed by `allow_coupon_stacking`, which is **off** by default — so without changing it, one coupon applies at a time.
 
-## Store credit
+## Store credit {#store-credit}
 
 A credit row carries a balance, a source (`admin` by default), the order it came from, and an expiry. Spending writes a transaction row with the amount, the type, a description and the order.
 
@@ -74,11 +74,11 @@ This module's own `aiowc_store_credits` rows move into the ledger once: a custom
 
 If Store Credit has never been switched on, this module keeps using its own tables, the balances stay spendable but are not combined with any other, and an admin notice on the Empora screen and the dashboard says so.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Smart Coupons** tab lists the smart coupon rows and creates, edits and deletes them, shows per-coupon analytics, and edits the module's nine settings.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope.
 
@@ -97,7 +97,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 The two store-credit routes require a signed-in customer, so a balance is always read for the caller rather than for a named user id.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                    | What the module does                                                    |
 | --------------------------------------- | ------------------------------------------------------------------------- |
@@ -109,7 +109,7 @@ The two store-credit routes require a signed-in customer, so a balance is always
 
 **Shortcodes** `[aiowc_my_coupons]` lists the customer's available coupons, and `[aiowc_store_credit]` prints their credit balance.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                                        | Holds                                                                                    |
 | -------------------------------------------- | ------------------------------------------------------------------------------------------- |
@@ -118,7 +118,7 @@ The two store-credit routes require a signed-in customer, so a balance is always
 | `{prefix}aiowc_store_credits`                | A customer's credit: balance, source, originating order, expiry.                          |
 | `{prefix}aiowc_store_credit_transactions`    | Movements against a credit: amount, type, description, order.                             |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                             | Interval | Work                                                        |
 | -------------------------------- | -------- | ------------------------------------------------------------- |
@@ -128,7 +128,7 @@ The two store-credit routes require a signed-in customer, so a balance is always
 
 All three run on WP-Cron, first scheduled an hour after the module is enabled.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                | Fired when                           |
 | ------------------- | -------------------------------------- |
@@ -136,15 +136,15 @@ All three run on WP-Cron, first scheduled an hour after the module is enabled.
 
 The module fires no coupon or credit lifecycle events, so an integration cannot react to a coupon applying itself or to credit being issued or spent.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `smart-coupons-advanced` is an on/off grant with no cap on the number of smart coupons, credits or transactions.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally. A disabled module reports that it is disabled.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - Until Store Credit is switched on, this module's balances stay separate from Gift Cards' store-credit cards; the admin notice is the only signal.
 - `reward_percent` defaults to `0.0`, so the order-reward feature appears to do nothing until a store notices the setting.

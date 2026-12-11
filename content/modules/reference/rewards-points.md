@@ -9,7 +9,7 @@ keywords:
   - loyalty tiers
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Rewards & Points gives customers points for what they do — buying, signing up, leaving a review, referring someone — and lets them spend those points as a discount at checkout.
 
@@ -19,7 +19,7 @@ Points are a ledger. Every movement writes a row recording the type, the number 
 
 It is for stores running a loyalty programme.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                          |
 | --------------- | ---------------------------------------------------------------- |
@@ -34,11 +34,11 @@ Enabling the module creates the four tables below and schedules the three jobs.
 
 `registerHooks()` performs no licence check of its own; the module registry applies the entitlement gate centrally before calling it. It also registers the module's **email automation triggers**, so points events can drive the Email Automation module's sequences.
 
-## Settings
+## Settings {#settings}
 
 This module declares no `DEFAULTS` constant. Its settings are read and written through `GET`/`PUT /rewards/settings` rather than being declared in the module class, so the admin screen is the place they are defined.
 
-## Earning
+## Earning {#earning}
 
 An earning rule decides what a customer gets:
 
@@ -57,7 +57,7 @@ Awards are driven by real events: `woocommerce_order_status_completed` for a pur
 
 Points are taken back when an order stops being valid: the module hooks `woocommerce_order_status_cancelled`, `_failed` and `woocommerce_order_refunded`, and fires `aiowc_rp_order_points_reversed` when it does.
 
-## Tiers
+## Tiers {#tiers}
 
 | Field                     | Meaning                                                           |
 | ------------------------- | ------------------------------------------------------------------- |
@@ -69,23 +69,23 @@ Points are taken back when an order stops being valid: the module hooks `woocomm
 
 Crossing a boundary fires `aiowc_rp_tier_upgraded` or `aiowc_rp_tier_downgraded` — downgrades included, so a tier is not permanent unless the store's thresholds make it so.
 
-## Redeeming
+## Redeeming {#redeeming}
 
 A signed-in customer applies points at the cart and the module converts them to a discount on `woocommerce_cart_calculate_fees`. `/public/rewards/max-redeemable` says how many points may be spent on the current cart, so the control can cap itself rather than failing after the fact.
 
-## Expiry
+## Expiry {#expiry}
 
 Points carry an `expires_at`. A daily job expires those past their date and a weekly job recalculates balances, which is what keeps the per-customer total honest against the ledger. Customers are warned first — the balance row carries `expiring_soon` and `next_expiry_date`, and a reminder job emails them.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Rewards & Points** tab shows an overview, the customer list with balances, top earners and the distribution across tiers; manages earning rules and tiers; adjusts one customer's points with an audit trail; shows recent activity and a customer's own transactions; and carries a **diagnostics** endpoint for checking the module's configuration on a given store.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope.
 
-### Administrator routes — `manage_woocommerce`
+### Administrator routes — `manage_woocommerce` {#administrator-routes--manage_woocommerce}
 
 | Method            | Path                                     | Purpose                                    |
 | ----------------- | ---------------------------------------- | -------------------------------------------- |
@@ -104,7 +104,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET               | `/rewards/diagnostics`                   | The module's own health detail.             |
 | GET / PATCH / PUT / POST | `/rewards/settings`               | Read and write the settings.                |
 
-### Customer routes
+### Customer routes {#customer-routes}
 
 | Method | Path                              | Purpose                                        | Permission           |
 | ------ | --------------------------------- | ------------------------------------------------ | -------------------- |
@@ -120,7 +120,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 Every route that touches a balance resolves the customer from the session, so one customer's routes can never describe another's. `/calculate` is the only exception and reads nothing personal — it answers "what would this earn", which is what lets the product page advertise points to a visitor who has not signed in.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Area          | Hooks                                                                                        |
 | ------------- | ---------------------------------------------------------------------------------------------- |
@@ -135,7 +135,7 @@ Every route that touches a balance resolves the customer from the session, so on
 
 The AJAX handlers have **no `nopriv` counterpart**, which matches the module's design: points belong to an account, so a signed-out visitor has none to apply.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                                  | Holds                                                                                                 |
 | -------------------------------------- | ------------------------------------------------------------------------------------------------------- |
@@ -146,7 +146,7 @@ The AJAX handlers have **no `nopriv` counterpart**, which matches the module's d
 
 The balance row is a **running total kept alongside the ledger**, not the source of truth. The weekly recalculation job exists to bring it back in line with the ledger if the two ever diverge.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                             | Interval | Work                                                              |
 | -------------------------------- | -------- | ------------------------------------------------------------------- |
@@ -156,7 +156,7 @@ The balance row is a **running total kept alongside the ledger**, not the source
 
 Each job fires its own completion event — `aiowc_rp_expiration_job_completed`, `_reminder_job_completed`, `_recalc_job_completed` — so a store can monitor that they actually ran.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 Points events: `aiowc_rp_points_added`, `_subtracted`, `_redeemed`, `_refunded`, `_expiring`, `_expired`, `_balance_adjusted`, `_applied_to_cart`, `_removed_from_cart`.
 
@@ -166,15 +166,15 @@ Tier events: `aiowc_rp_tier_upgraded`, `aiowc_rp_tier_downgraded`.
 
 Also `aiowc_rp_earning_rule_created`, `aiowc_rp_settings_updated`, the three job-completion events above, and `aiowc_ea_fire_trigger` for email automation.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `rewards_points` is an on/off grant with no cap on the number of rules, tiers, customers or ledger rows. The point values and thresholds are store settings.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally. The `/rewards/diagnostics` route gives more detail than the health check alone.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - **The per-customer balance is a cached total reconciled weekly.** Between reconciliations it is what the cart and the customer see, so a balance that drifts stays wrong for up to a week unless the recalculation is triggered sooner. There is no admin control to run it on demand.
 - **A referral bonus event is fired but the module has no referral mechanism of its own** — `aiowc_rp_referral_bonus_awarded` exists for something else to call, so referral points depend on another module or on custom code supplying the referral.

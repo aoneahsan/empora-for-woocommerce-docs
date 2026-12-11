@@ -12,17 +12,17 @@ The free option on this table: aThemes' Merchant with 16 modules at no cost, pub
 
 **Last checked 2026-12-08.** <a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/merchant-free).
 
-## What it costs there
+## What it costs there {#what-it-costs-there}
 
 - **Free.** 16 modules. <a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
 
 Empora's own plans are on the [pricing page](/pricing).
 
-## Where each job goes in Empora
+## Where each job goes in Empora {#where-each-job-goes-in-empora}
 
 The Merchant (free, WordPress.org) pages we read state none of the jobs on our comparison table, so check what you use against the [module reference](/modules/reference).
 
-## Moving across
+## Moving across {#moving-across}
 
 Empora has no importer for Merchant (free, WordPress.org) settings. You enter them again, module by module, so the move is safest on a staging copy of your store.
 
@@ -33,7 +33,7 @@ Empora has no importer for Merchant (free, WordPress.org) settings. You enter th
 5. Place a test order and check the totals, the emails and the order record.
 6. Deactivate Merchant (free, WordPress.org) on the staging copy and place another test order. When that is right, repeat the same steps on the live store.
 
-## When Merchant (free, WordPress.org) is the better choice
+## When Merchant (free, WordPress.org) is the better choice {#when-merchant-free-wordpressorg-is-the-better-choice}
 
 - A store that wants free, published storefront touches today: product labels, quick view, buy now, pre-orders and trust badges are in the free 16, and it is installable from WordPress.org now.
 - A store that does not want a licence key at all.

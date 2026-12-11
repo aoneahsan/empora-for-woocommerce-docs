@@ -12,7 +12,7 @@ A storefront-feature plugin from Themeisle: wishlist, comparison tables, quick v
 
 **Last checked 2026-12-08.** <a href="https://themeisle.com/plugins/sparks-for-woocommerce/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/sparks-for-woocommerce).
 
-## What it costs there
+## What it costs there {#what-it-costs-there}
 
 - **Personal (1 site): 39 a year.** 1 site. The page prints both $ and € beside 39. Introductory, renews at full price. <a href="https://themeisle.com/plugins/sparks-for-woocommerce/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
 - **Business (3 sites): 69 a year.** 3 sites. Both $ and € printed. Introductory, renews at full price. <a href="https://themeisle.com/plugins/sparks-for-woocommerce/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
@@ -20,13 +20,13 @@ A storefront-feature plugin from Themeisle: wishlist, comparison tables, quick v
 
 Empora's own plans are on the [pricing page](/pricing).
 
-## Where each job goes in Empora
+## Where each job goes in Empora {#where-each-job-goes-in-empora}
 
 | What their pages state | The Empora module |
 |---|---|
 | Wishlist | [Wishlist](/modules/reference/wishlist) |
 
-## Moving across
+## Moving across {#moving-across}
 
 Empora has no importer for Sparks for WooCommerce (Themeisle) settings. You enter them again, module by module, so the move is safest on a staging copy of your store.
 
@@ -37,7 +37,7 @@ Empora has no importer for Sparks for WooCommerce (Themeisle) settings. You ente
 5. Place a test order and check the totals, the emails and the order record.
 6. Deactivate Sparks for WooCommerce (Themeisle) on the staging copy and place another test order. When that is right, repeat the same steps on the live store.
 
-## When Sparks for WooCommerce (Themeisle) is the better choice
+## When Sparks for WooCommerce (Themeisle) is the better choice {#when-sparks-for-woocommerce-themeisle-is-the-better-choice}
 
 - A store that wants a small, focused set of product-page features at the lowest yearly price on this table.
 - A store already on a Themeisle theme such as Neve, where the same vendor ships both.

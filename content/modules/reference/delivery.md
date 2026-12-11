@@ -9,7 +9,7 @@ keywords:
   - delivery scheduling
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Delivery lets the customer choose when their order arrives. At checkout they pick a date and, where slots are configured, a time window; the choice is validated, charged for if the slot carries a fee, and written against the order so it appears on the order screen, in the customer's account and in the order emails.
 
@@ -17,7 +17,7 @@ Slots are weekly templates rather than dated rows: a slot says "Tuesdays, 09:00 
 
 It is for stores that deliver themselves and need to control when.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                   |
 | --------------- | --------------------------------------------------------- |
@@ -32,7 +32,7 @@ Enabling the module creates the three tables below, seeds the defaults and sched
 
 `registerHooks()` performs no licence check of its own and reads no enable setting: it registers the REST routes, the checkout and order handlers, and the job listeners unconditionally. The entitlement gate is applied centrally — the module registry calls `registerHooks()` only for modules that are enabled and granted — so the module is still correctly gated, but there is no second, per-setting switch to turn the checkout field off while leaving the module on.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_del_settings`.
 
@@ -51,7 +51,7 @@ Stored in the bundled option row `aiowc_del_settings`.
 
 `delivery_days` is stored as the literal JSON string `[1,2,3,4,5]`, not as an array, and readers decode it. Writing a real array to that key will not behave the way the stored default does.
 
-## Choosing a delivery
+## Choosing a delivery {#choosing-a-delivery}
 
 The checkout handler adds the date and slot fields after the order notes. On submission `woocommerce_checkout_process` validates the choice, and `woocommerce_cart_calculate_fees` adds the slot's fee to the cart, so the customer sees the delivery charge in the totals before paying. `woocommerce_checkout_order_processed` writes the chosen date and slot against the order.
 
@@ -61,15 +61,15 @@ Those four tests are applied when the **calendar is built**. The check run on th
 
 Dates are computed in UTC rather than in the store's configured timezone, so a store far from UTC can see the earliest offered date roll over at a time that is not local midnight.
 
-## Blackout dates
+## Blackout dates {#blackout-dates}
 
 A blackout date removes a day from the calendar, with a reason recorded against it. A blackout marked `recurring_yearly` applies on that day every year, which is how public holidays are handled. Past non-recurring blackouts are deleted by the slot generator.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Delivery** tab manages the weekly slot templates, the blackout dates and the module's settings, and lists orders with their assigned delivery. Slots are created per weekday with a start time, an end time, a capacity and a fee.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope.
 
@@ -91,7 +91,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 The two public reads are rate-limited because the checkout page calls them for visitors who are not signed in. `POST /delivery/orders/{order_id}` is the storefront's own write — it requires a valid REST nonce and is rate-limited to 30 requests a minute — while the `PATCH` and `PUT` forms of the same path are the administrator's and require `manage_woocommerce`.
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                              | What the module does                                                  |
 | ------------------------------------------------- | ----------------------------------------------------------------------- |
@@ -107,7 +107,7 @@ The two public reads are rate-limited because the checkout page calls them for v
 | `woocommerce_admin_order_data_after_shipping_address` | Shows it on the admin order screen, under the shipping address.    |
 | `wp_enqueue_scripts`                              | Loads the date-picker assets on checkout.                              |
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                                    | Holds                                                                                                       |
 | ---------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
@@ -117,7 +117,7 @@ The two public reads are rate-limited because the checkout page calls them for v
 
 A delivery row stores the time window alongside the slot id, so editing a slot template later does not rewrite what a past order was promised.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                             | Interval | Work                                                                             |
 | -------------------------------- | -------- | ---------------------------------------------------------------------------------- |
@@ -127,26 +127,26 @@ A delivery row stores the time window alongside the slot id, so editing a slot t
 
 The jobs run on Action Scheduler, in the `aiowc` group. Where Action Scheduler is unavailable the scheduling calls return without doing anything.
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                | Fired when                           |
 | ------------------- | -------------------------------------- |
 | `aiowc_track_event` | The module is enabled or disabled.   |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `delivery` is an on/off grant with no cap on slots, orders or blackout dates. The numeric limits are store settings — the lead time, the booking window, the per-slot capacity — plus the rate limit on the public reads.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally. A disabled module reports that it is disabled.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - `enable_date_picker` and `enable_time_slots` govern the checkout fields only; the REST routes answer regardless of either setting.
 - The admin reschedule route (`PUT`/`PATCH /delivery/orders/{id}`) deliberately does **not** enforce `lead_days` or `max_days_ahead`. Moving an order inside the lead time is legitimate operations work for a store manager, so the window is enforced where a customer submits, not where staff correct.
 
-## Changed on 2026-09-13
+## Changed on 2026-09-13 {#changed-on-2026-09-13}
 
 Five gaps this page previously listed are closed. They are named rather than silently dropped, because
 this page published them and the correction is worth being able to find:

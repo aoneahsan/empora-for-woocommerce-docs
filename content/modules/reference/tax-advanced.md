@@ -9,7 +9,7 @@ keywords:
   - tax report
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 The Tax module adds three things WooCommerce does not do on its own: per-customer tax exemptions, EU reverse charge based on a verified VAT number, and a monthly tax report aggregated from real orders.
 
@@ -17,7 +17,7 @@ It also keeps its own table of location-based tax rules, and exposes a calculati
 
 It is for stores selling business-to-business, or across EU borders, where some customers must not be charged tax and the store needs an auditable record of why.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                     |
 | --------------- | --------------------------------------------------------- |
@@ -32,7 +32,7 @@ Enabling the module creates the three tables below, seeds the defaults and sched
 
 `registerHooks()` returns immediately when the licence does not grant `tax-advanced`, so on a store without it neither the filters nor the routes exist.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_tx_settings`.
 
@@ -44,7 +44,7 @@ Stored in the bundled option row `aiowc_tx_settings`.
 | `auto_exempt_roles` | `[]`    | WordPress roles that are exempt without submitting a certificate.                                                                  |
 | `enable_reports`    | `true`  | Whether the monthly report job produces anything.                                                                                  |
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Tax Automation** tab has two sub-tabs.
 
@@ -52,7 +52,7 @@ The **Tax Automation** tab has two sub-tabs.
 
 **Exemption certificates** lists what customers have submitted, filtered by _Awaiting review_, _Approved_, _Rejected_ or _All_, and approves or rejects each one. Because `GET /tax/certificates` widens to every certificate for a user who can `manage_woocommerce`, the same route serves both this screen and the customer's own list.
 
-## Exemptions
+## Exemptions {#exemptions}
 
 A customer is exempt when either condition holds:
 
@@ -61,7 +61,7 @@ A customer is exempt when either condition holds:
 
 An exemption row carries a type (`permanent` by default), a scope and scope value, an optional certificate id and an optional expiry. Exemptions are created and revoked by an administrator over REST.
 
-## Certificates and EU reverse charge
+## Certificates and EU reverse charge {#certificates-and-eu-reverse-charge}
 
 A customer submits a certificate — certificate number, country, VAT number, business name and an optional evidence URL — from the **Tax Certificates** page in My Account, or over REST. It lands with status `pending` and an administrator approves or rejects it.
 
@@ -74,11 +74,11 @@ Reverse charge applies only when all of the following hold, and it is checked on
 
 At checkout, a **VAT Number** field is added to the billing section. A submitted value is stored on the order as `_aiowc_tx_vat_number`, and the order is additionally flagged `_aiowc_tx_reverse_charge` when the conditions above are met.
 
-## Tax rules
+## Tax rules {#tax-rules}
 
 A rule row carries a name, country, state and postcode, tax class, rate, label, compound and shipping flags, a priority and an active flag. `TaxCalculationService::calculateTaxForLine()` selects the active rules for a location and tax class and sums them: non-compound rules apply to the net price, compound rules apply to the net price plus the tax accumulated so far. A rule that does not apply to shipping is skipped for a shipping line. The result reports the tax, the rules applied, and whether the line was exempt and why.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope.
 
@@ -100,7 +100,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET                | `/tax/settings`                  | Read the settings above.                                                                                                                                      | `manage_woocommerce`    | –                                                |
 | PUT / PATCH / POST | `/tax/settings`                  | Update the settings above.                                                                                                                                    | `manage_woocommerce`    | –                                                |
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 Registered only when `enable_engine` is on.
 
@@ -115,7 +115,7 @@ Registered only when `enable_engine` is on.
 
 The monthly report reads orders through `wc_get_orders()` and the `WC_Order` API, so it is correct under both order storage modes including HPOS. It reads a bounded number of orders per report and the result records when that bound was reached.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                            | Holds                                                                                                          |
 | -------------------------------- | -------------------------------------------------------------------------------------------------------------- |
@@ -123,13 +123,13 @@ The monthly report reads orders through `wc_get_orders()` and the `WC_Order` API
 | `{prefix}aiowc_tax_exemptions`   | Per-user exemptions: type, scope, scope value, certificate id, expiry.                                         |
 | `{prefix}aiowc_tax_certificates` | Submitted certificates: number (unique), country, VAT number, business name, evidence URL, status, expiry.     |
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                         | Interval                                           | Work                                                                                                                                         |
 | ---------------------------- | -------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
 | `aiowc_tax_reports_generate` | `monthly` (a 30-day interval the module registers) | Aggregates last month's orders into `aiowc_tx_report_YYYY_MM` and fires `aiowc_tax_report_ready`. Does nothing when `enable_reports` is off. |
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                              | Fired when                                  |
 | --------------------------------- | ------------------------------------------- |
@@ -138,11 +138,11 @@ The monthly report reads orders through `wc_get_orders()` and the `WC_Order` API
 | `aiowc_tax_certificate_rejected`  | A certificate is rejected, with the reason. |
 | `aiowc_tax_report_ready`          | A monthly report has been stored.           |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `tax-advanced` is an on/off grant with no numeric cap. The one bound in the module is the number of orders a single monthly report will read, which the report result reports back rather than hiding.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - **The rules table does not drive WooCommerce's cart totals.** `CalcHandler` only suppresses tax for exempt customers; it does not inject the module's own rates into WooCommerce's calculation, so a store still keeps its rates in WooCommerce's standard tax tables. The rules engine answers `POST /tax/calculate` and nothing else.
 - There is no admin screen for the rules table. Rules can only be created, edited and deleted over REST.

@@ -12,7 +12,7 @@ A plugin vendor whose bundle packs group its invoicing, coupon, gift-card and im
 
 **Last checked 2026-12-08.** <a href="https://www.webtoffee.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/webtoffee-bundles).
 
-## What it costs there
+## What it costs there {#what-it-costs-there}
 
 - **WooCommerce Starter Bundle: $200 a year.** 4 plugins, listed at $286. Single-site licence per plugin, renews at full price. <a href="https://www.webtoffee.com/bundle-packs/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
 - **WooCommerce Coupons & Gift Cards Bundle: $113 a year.** 2 plugins, listed at $188. <a href="https://www.webtoffee.com/bundle-packs/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
@@ -20,14 +20,14 @@ A plugin vendor whose bundle packs group its invoicing, coupon, gift-card and im
 
 Empora's own plans are on the [pricing page](/pricing).
 
-## Where each job goes in Empora
+## Where each job goes in Empora {#where-each-job-goes-in-empora}
 
 | What their pages state | The Empora module |
 |---|---|
 | Gift cards | [Gift cards](/modules/reference/gift-cards) |
 | PDF invoices | [PDF invoices](/modules/reference/invoicing) |
 
-## Moving across
+## Moving across {#moving-across}
 
 Empora has no importer for WebToffee bundles settings. You enter them again, module by module, so the move is safest on a staging copy of your store.
 
@@ -38,7 +38,7 @@ Empora has no importer for WebToffee bundles settings. You enter them again, mod
 5. Place a test order and check the totals, the emails and the order record.
 6. Deactivate WebToffee bundles on the staging copy and place another test order. When that is right, repeat the same steps on the live store.
 
-## When WebToffee bundles is the better choice
+## When WebToffee bundles is the better choice {#when-webtoffee-bundles-is-the-better-choice}
 
 - A store whose jobs are paperwork: invoices, packing slips, credit notes, shipping labels, picklists and sequential order numbers are each a dedicated plugin there.
 - A store that needs only coupon and gift-card plugins without the broader Empora module set.

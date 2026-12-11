@@ -12,7 +12,7 @@ A long-running all-in-one plugin with a free core on WordPress.org and an Elite 
 
 **Last checked 2026-12-08.** <a href="https://booster.io/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/booster-for-woocommerce).
 
-## What it costs there
+## What it costs there {#what-it-costs-there}
 
 - **Personal (1 site): $149 a year.** 1 site, billed yearly. <a href="https://booster.io/buy-booster/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
 - **Developer (5 sites): $249 a year.** 5 sites, billed yearly. <a href="https://booster.io/buy-booster/" rel="noopener noreferrer nofollow" target="_blank">Where we read this</a>.
@@ -21,7 +21,7 @@ A long-running all-in-one plugin with a free core on WordPress.org and an Elite 
 
 Empora's own plans are on the [pricing page](/pricing).
 
-## Where each job goes in Empora
+## Where each job goes in Empora {#where-each-job-goes-in-empora}
 
 | What their pages state | The Empora module |
 |---|---|
@@ -33,7 +33,7 @@ Empora's own plans are on the [pricing page](/pricing).
 | PDF invoices | [PDF invoices](/modules/reference/invoicing) |
 | Custom fields on the Checkout block | [Custom fields on the Checkout block](/modules/reference/checkout) |
 
-## Moving across
+## Moving across {#moving-across}
 
 Empora has no importer for Booster for WooCommerce settings. You enter them again, module by module, so the move is safest on a staging copy of your store.
 
@@ -44,7 +44,7 @@ Empora has no importer for Booster for WooCommerce settings. You enter them agai
 5. Place a test order and check the totals, the emails and the order record.
 6. Deactivate Booster for WooCommerce on the staging copy and place another test order. When that is right, repeat the same steps on the live store.
 
-## When Booster for WooCommerce is the better choice
+## When Booster for WooCommerce is the better choice {#when-booster-for-woocommerce-is-the-better-choice}
 
 - A store that wants a free all-in-one toolkit from WordPress.org today: Booster's free core is listed there, and Empora's free core is not on WordPress.org yet.
 - A store that counts modules: the vendor states 140 or more in Elite against Empora's 82.

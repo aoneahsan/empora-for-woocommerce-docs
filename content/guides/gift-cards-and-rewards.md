@@ -14,7 +14,7 @@ sidebar_position: 4
 
 These **premium** modules add loyalty and stored-value mechanics. They require an active license that includes them — see [Activating your license](/getting-started/activating-your-license).
 
-## Gift Cards
+## Gift Cards {#gift-cards}
 
 Sell and redeem store gift cards.
 
@@ -24,7 +24,7 @@ Sell and redeem store gift cards.
 
 Gift cards are stored value — keep their balances and redemption rules clear, and decide your expiry policy in line with local regulations.
 
-## Rewards Points
+## Rewards Points {#rewards-points}
 
 Points-based loyalty: customers earn points for actions (purchases, reviews, sign-up) and redeem them for discounts.
 
@@ -34,7 +34,7 @@ Points-based loyalty: customers earn points for actions (purchases, reviews, sig
 
 Tune earn/redeem rates so the program is attractive but margin-safe. Start conservative; you can always increase generosity.
 
-## Wallet
+## Wallet {#wallet}
 
 An account balance customers can top up and spend. The **Wallet** module lets customers
 pre-load funds, see the balance in their account, and spend it at checkout.
@@ -44,7 +44,7 @@ pre-load funds, see the balance in their account, and spend it at checkout.
 store issued — goodwill, compensation, a returns credit. Both ship, and checkout shows one combined
 balance, spending the issued credit first. See [Store Credit](/modules/reference/store-credit).
 :::
-## Combining them
+## Combining them {#combining-them}
 
 A mature loyalty stack:
 
@@ -53,7 +53,7 @@ A mature loyalty stack:
 - **Wallet** for returns and pre-paid balances.
 - **Email Automation** to remind customers of their balances and points.
 
-## Related
+## Related {#related}
 
 - [Premium modules](/modules/premium)
 - [Configuring modules](/modules/configuring-modules)

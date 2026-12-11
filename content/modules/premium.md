@@ -25,19 +25,19 @@ plan includes it.
 
 The headline premium modules:
 
-## Advanced Shipping
+## Advanced Shipping {#advanced-shipping}
 
 Weight-, destination-, and tier-based rates plus complex shipping logic that goes well beyond WooCommerce's built-in flat/free rates. Pairs with **Table-Rate Shipping** and **Shipping Rules** for fine-grained control, and **Shipment Tracking** for post-purchase visibility.
 
-## Payments Hub
+## Payments Hub {#payments-hub}
 
 Additional payment gateways and **Buy-Now-Pay-Later (BNPL)** integrations, with smart routing rules. A dedicated **Square** integration is available as its own module.
 
-## Taxes
+## Taxes {#taxes}
 
 Automated tax calculation and reporting helpers (basic and advanced), reducing manual tax table upkeep.
 
-## Inventory
+## Inventory {#inventory}
 
 **Advanced Inventory Management** (`inventory`) counts stock per location rather than only per product: stock
 held across a shop and a warehouse, transfers between locations with their own lifecycle, an audit log of
@@ -45,19 +45,19 @@ every change with its reason, and a daily low-stock alert email. It is part of t
 set. Back-in-Stock Notifications and Waitlist cover the customer-facing alerting side separately. Full detail:
 [Advanced Inventory Management](/modules/reference/inventory).
 
-## Bulk Edit
+## Bulk Edit {#bulk-edit}
 
 Productivity tooling for editing many products or orders at once — change prices, stock, attributes, or statuses across a selection instead of one item at a time.
 
-## Import / Export, every field
+## Import / Export, every field {#import--export-every-field}
 
 Import/Export itself is free, with the core fields. A paid plan moves every product field: variations, attributes, images, linked products, downloads and custom fields, so an export imports into another store whole.
 
-## Reports
+## Reports {#reports}
 
 Extended analytics beyond WooCommerce's defaults: orders-by-day, top products, refund summaries, dashboard widgets, and **scheduled email reports** so you get trends without logging in.
 
-## Selling models
+## Selling models {#selling-models}
 
 | Module | What it adds |
 |---|---|
@@ -69,7 +69,7 @@ Extended analytics beyond WooCommerce's defaults: orders-by-day, top products, r
 | **Quotes** | Request-for-quote flows for B2B. |
 | **Digital Downloads** | Enhanced digital product delivery. |
 
-## Conversion & loyalty
+## Conversion & loyalty {#conversion--loyalty}
 
 | Module | What it adds |
 |---|---|
@@ -83,11 +83,11 @@ Extended analytics beyond WooCommerce's defaults: orders-by-day, top products, r
 | **Referral Program / Affiliates** | Word-of-mouth growth. |
 | **Popups** | On-site campaigns with A/B testing. |
 
-## Channels & marketing
+## Channels & marketing {#channels--marketing}
 
 Email Automation, SMS (and SMS Advanced), WhatsApp (and WhatsApp Advanced), **Klaviyo**, **Instagram Shop**, **Google Listings & Ads**, **Google Shopping Feed**, Social Login. These connect your store to the channels where customers already are.
 
-## Multi-store & B2B
+## Multi-store & B2B {#multi-store--b2b}
 
 Multi-Currency, Wholesale pricing, Membership, Vendor Management (multi-vendor marketplaces), Custom Fields, Store Locator.
 
@@ -95,7 +95,7 @@ Multi-Currency, Wholesale pricing, Membership, Vendor Management (multi-vendor m
 The exact modules your licence unlocks are listed under **Empora → Plan**. If a module you expect is hidden, confirm it is part of your plan there first.
 :::
 
-## Next
+## Next {#next}
 
 - [Configuring modules](/modules/configuring-modules)
 - [Gift Cards & Rewards guide](/guides/gift-cards-and-rewards)

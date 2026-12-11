@@ -13,7 +13,7 @@ sidebar_position: 4
 
 Empora keeps configuration in two places: the **Modules** grid (turn features on/off) and the **Settings** page (configure the ones you turned on).
 
-## The Modules grid
+## The Modules grid {#the-modules-grid}
 
 **Empora → Modules** shows every available module grouped by category, with a one-click enable/disable toggle per module.
 
@@ -22,7 +22,7 @@ Empora keeps configuration in two places: the **Modules** grid (turn features on
 
 Enabling a module registers its hooks, REST routes, and any front-end behaviour immediately. Disabling it unregisters them without deleting your data.
 
-## The unified Settings page
+## The unified Settings page {#the-unified-settings-page}
 
 **Empora → Settings** collects every enabled module's settings behind tabs. The plugin keeps module settings together so they are easier to find and move between stores.
 
@@ -32,7 +32,7 @@ To configure a module:
 2. Open **Settings** and select its tab.
 3. Adjust options and **Save**.
 
-## Dashboard Cards and pending configuration
+## Dashboard Cards and pending configuration {#dashboard-cards-and-pending-configuration}
 
 The configuration checks appear in **Empora → Dashboard Cards** and on the WordPress Dashboard. Each item has a status of `ok` or `todo`:
 
@@ -41,7 +41,7 @@ The configuration checks appear in **Empora → Dashboard Cards** and on the Wor
 
 Clear the `todo` items before using the affected modules on your store.
 
-## Order of operations for a new store
+## Order of operations for a new store {#order-of-operations-for-a-new-store}
 
 1. Install + activate (WooCommerce first).
 2. Activate your license (if you have one).
@@ -50,11 +50,11 @@ Clear the `todo` items before using the affected modules on your store.
 5. Clear any `todo` items in **Dashboard Cards**.
 6. Verify behaviour on the storefront.
 
-## Data and uninstalling
+## Data and uninstalling {#data-and-uninstalling}
 
 Disabling a module preserves its data; you can re-enable later and pick up where you left off. Deleting the plugin also keeps that data unless **Delete all Empora data on uninstall** is on in **Empora → Dashboard Cards**. Export anything you want to keep before using that switch.
 
-## Next
+## Next {#next}
 
 - [Guides](/guides/product-filters)
 - [Troubleshooting](/troubleshooting)

@@ -14,11 +14,11 @@ sidebar_position: 5
 
 This page mirrors the plugin's own Privacy Policy disclosure (the canonical version ships inside the plugin `readme.txt` and at [empora.aoneahsan.com/privacy](https://empora.aoneahsan.com/privacy)). The principle: **your store data stays on your site** unless you actively enable an integration that sends it somewhere.
 
-## What never leaves your site
+## What never leaves your site {#what-never-leaves-your-site}
 
 Customer personal data, order details, your product catalogue, and store settings live on your own WordPress installation and are **never** transmitted to the author's servers. The only customer/order data that leaves your site is what you actively push through a third-party integration you turn on (for example, syncing an order to Klaviyo).
 
-## 1. License activation & validation (premium only)
+## 1. License activation & validation (premium only) {#1-license-activation--validation-premium-only}
 
 - **Endpoint:** `https://empora-api.aoneahsan.com`
 - **When:** only when an admin activates a licence under **Empora → Plan** and on scheduled re-validations.
@@ -26,7 +26,7 @@ Customer personal data, order details, your product catalogue, and store setting
 - **Why:** to verify the license and determine which premium modules this site may enable.
 - **Opt-out:** don't enter a license key. With no key, the plugin makes no calls here and the free core works fully.
 
-## 2. File / media uploads (premium features only)
+## 2. File / media uploads (premium features only) {#2-file--media-uploads-premium-features-only}
 
 - **Endpoint:** `https://fileshub.zaions.com`
 - **What:** FilesHub — a **sister product operated by Zaions**, the same organisation that
@@ -39,7 +39,7 @@ Customer personal data, order details, your product catalogue, and store setting
   customer records and no order data are sent by this path.
 - **Opt-out:** do not enable the premium modules that upload files. They are off by default.
 
-### The website's white-label and verify pages
+### The website's white-label and verify pages {#the-websites-white-label-and-verify-pages}
 
 This is the website, not the plugin. The [white-label pages](https://empora.aoneahsan.com/white-label) and the
 [verify page](https://empora.aoneahsan.com/verify-license) fetch prices, quotes and licence checks from our licence
@@ -47,7 +47,7 @@ service in your browser, so your IP address and those requests reach that servic
 the payment provider. The website's [Privacy Policy](https://empora.aoneahsan.com/privacy) (section 2.6) lists what
 a white-label buyer's order keeps.
 
-## 3. Per-module third-party integrations (off by default)
+## 3. Per-module third-party integrations (off by default) {#3-per-module-third-party-integrations-off-by-default}
 
 These are off until you enable the module and configure credentials. What is sent depends on the module:
 
@@ -60,11 +60,11 @@ These are off until you enable the module and configure credentials. What is sen
 | Social Login          | OAuth providers                           | Standard OAuth handshake when a customer chooses it.      |
 | SMS                   | Twilio (etc.)                             | Message body + recipient phone, only when SMS is enabled. |
 
-## 4. Telemetry & analytics
+## 4. Telemetry & analytics {#4-telemetry--analytics}
 
 This release includes **no** built-in usage analytics. If telemetry is added later, it will be opt-in by default and disclosed here and in the plugin.
 
-## 5. Apps you connect to your Empora account (off until you add one)
+## 5. Apps you connect to your Empora account (off until you add one) {#5-apps-you-connect-to-your-empora-account-off-until-you-add-one}
 
 This is your Empora account, not the plugin. An [access key](../developers/access-keys.md), a
 [connected assistant](../developers/assistants.md) such as Claude or ChatGPT, or a
@@ -74,18 +74,18 @@ keys, the WooCommerce keys behind a store connection, card details and anything 
 sent, whatever you tick. Each one sends the data to whoever runs it: the assistant's maker, or your own server.
 None exists until you add it, and removing it stops it at once.
 
-## GDPR / compliance notes
+## GDPR / compliance notes {#gdpr--compliance-notes}
 
 - Because store/customer data stays on your site, you remain the data controller for it.
 - Where you enable an integration, that provider acts as a processor (or its own controller) for the data you send it — review each provider's terms.
 - Document any enabled integrations in your own store privacy policy so your customers' disclosures match reality.
 
-## Canonical sources
+## Canonical sources {#canonical-sources}
 
 - Plugin Privacy Policy: bundled in `readme.txt` and at [empora.aoneahsan.com/privacy](https://empora.aoneahsan.com/privacy).
 - Author privacy policy: [zaions.com/privacy](https://zaions.com/privacy).
 
-## Related
+## Related {#related}
 
 - [License API](/reference/license-api)
 - [FAQ](/faq)

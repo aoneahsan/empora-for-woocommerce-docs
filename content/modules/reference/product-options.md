@@ -9,7 +9,7 @@ keywords:
   - formula pricing
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 Product Options groups configurable inputs into **option sets** that are attached to products, categories, tags, or everything at once. Where [Product Add-Ons](/modules/reference/addons) defines each input individually, an option set is one reusable bundle — "Engraving", "Gift wrapping", "Framing" — assigned wherever it applies and edited in one place.
 
@@ -17,7 +17,7 @@ A set's fields are stored as JSON on the set itself, along with its conditional 
 
 It is for stores where the same configuration repeats across a catalogue.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                          |
 | --------------- | ---------------------------------------------------------------- |
@@ -32,7 +32,7 @@ Enabling the module creates the three tables below and schedules the file cleanu
 
 `registerHooks()` performs no licence check of its own; the module registry applies the entitlement gate centrally before calling it.
 
-## Settings
+## Settings {#settings}
 
 Two store-wide upload settings live in one bundle in the option `aiowc_popt_settings`, seeded on first load:
 
@@ -43,7 +43,7 @@ Two store-wide upload settings live in one bundle in the option `aiowc_popt_sett
 
 They are edited on the **Settings** tab of the admin screen, or through `/product-options/settings`. Everything else is configured per option set — see *Uploads* below for how the two filters sit on top.
 
-## Option sets
+## Option sets {#option-sets}
 
 | Field               | Meaning                                                                             |
 | ------------------- | ------------------------------------------------------------------------------------- |
@@ -57,7 +57,7 @@ They are edited on the **Settings** tab of the admin screen, or through `/produc
 
 A set is `draft` until it is made active, so creating a set and assigning it is not enough on its own to make it appear on the storefront.
 
-## Assignments
+## Assignments {#assignments}
 
 An assignment attaches a set to a target:
 
@@ -70,11 +70,11 @@ An assignment attaches a set to a target:
 
 Assignments carry their own priority, so a product-level assignment can be ordered ahead of a category-level one.
 
-## Field validation
+## Field validation {#field-validation}
 
 Each field carries validation rules, applied when the customer submits: `required`, a minimum and maximum value, a minimum and maximum length, and a regular-expression `pattern`. A pattern without delimiters is given them before use, so a plain expression works as written.
 
-## Pricing
+## Pricing {#pricing}
 
 | Type      | Effect                                                                 |
 | --------- | ------------------------------------------------------------------------ |
@@ -84,17 +84,17 @@ Each field carries validation rules, applied when the customer submits: `require
 
 A formula may use the placeholders `{base_price}`, `{value}` and `{qty}`, and the operators `+`, `-`, `*`, `/` with parentheses. It is parsed into tokens and evaluated by the module itself — **not** by PHP's evaluator — and the tokeniser accepts only digits, a decimal point, those four operators, parentheses and whitespace, so a formula cannot be used to run code. Division by zero yields `0.0` rather than an error, and a non-numeric entered value is treated as `0`.
 
-## Uploads
+## Uploads {#uploads}
 
 A file field posts to `/product-options/upload`. Uploads accept `image/jpeg`, `image/png`, `image/gif` and `image/webp`, plus `application/pdf` while `allow_pdf_uploads` is on, up to `max_upload_mb` (**5 MB** by default). The resulting list and byte limit are then passed through `aiowc_product_options_allowed_mime_types` and `aiowc_product_options_max_upload_bytes`, so a snippet can still adjust either.
 
 An uploaded file is recorded against the visitor's session with an expiry, and claimed by an order when checkout completes. Files that are never claimed are removed by the cleanup job.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 The **Product Options** tab lists the option sets and creates, edits, duplicates and deletes them, edits each set's fields and conditional logic, and manages the assignments that decide which products a set reaches. A **Settings** tab edits the upload size limit and whether PDFs are accepted.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope.
 
@@ -115,7 +115,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET               | `/product-options/settings`                       | The settings bundle, coerced and bounded.     | `manage_woocommerce` | –                      |
 | POST / PUT / PATCH | `/product-options/settings`                      | Write only the keys sent; answers with what was stored. | `manage_woocommerce` | –            |
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                          | What the module does                                                  |
 | --------------------------------------------- | ----------------------------------------------------------------------- |
@@ -131,7 +131,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | `woocommerce_before_order_itemmeta`           | Shows it on the admin order screen.                                    |
 | `wp_enqueue_scripts`                          | Loads the option-field assets.                                         |
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                                    | Holds                                                                                                          |
 | ---------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
@@ -141,13 +141,13 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 The `fields` and `conditional_logic` columns are MySQL `JSON`, so this module needs a database that supports that type.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                                  | Work                                                                        |
 | ------------------------------------- | ----------------------------------------------------------------------------- |
 | `aiowc_product_options_file_cleanup`  | Deletes uploaded files that passed their expiry without being claimed by an order. |
 
-## Action hooks for integrators
+## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                                        | Purpose                                                        |
 | ------------------------------------------- | ---------------------------------------------------------------- |
@@ -164,15 +164,15 @@ The `fields` and `conditional_logic` columns are MySQL `JSON`, so this module ne
 
 This is the richest integrator surface of the product-configuration modules; a store can react to every set and assignment change without polling.
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `product_options` is an on/off grant with no cap on the number of sets, fields or assignments.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally. A disabled module reports that it is disabled.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - **A new option set is created as a draft**, and a draft set is not applied on the storefront. Creating a set and assigning it is not sufficient; it must also be made active, which is easy to miss.
 - Image types other than the four listed can be added only through the MIME filter; the settings switch PDF alone.

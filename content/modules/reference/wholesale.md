@@ -9,7 +9,7 @@ keywords:
   - quantity tiers
 format: md
 ---
-## Overview
+## Overview {#overview}
 
 The Wholesale module gives approved trade customers their own prices. It defines wholesale roles, each with a discount and optional tax exemption; it holds per-product, per-role prices with quantity tiers; it filters WooCommerce's price so a signed-in wholesale customer sees and pays the wholesale figure; and it takes B2B applications an administrator approves.
 
@@ -17,7 +17,7 @@ It is for stores selling to both the public and the trade from one catalogue.
 
 The REST API behind all of this is complete. The admin screen is not — see [Admin screen](#admin-screen) before planning around it.
 
-## Availability
+## Availability {#availability}
 
 | Item            | Value                                                  |
 | --------------- | ------------------------------------------------------ |
@@ -31,7 +31,7 @@ The REST API behind all of this is complete. The admin screen is not — see [Ad
 
 Enabling the module creates the three tables below, seeds the defaults and schedules the price-sync job through Action Scheduler in the `aiowc-wholesale` group. Disabling it cancels the job.
 
-## Settings
+## Settings {#settings}
 
 Stored in the bundled option row `aiowc_ws_settings`.
 
@@ -43,7 +43,7 @@ Stored in the bundled option row `aiowc_ws_settings`.
 | `hide_prices_guests`    | `false` | Hide prices and block purchase for signed-out visitors.                      |
 | `tax_exempt_roles`      | `[]`    | Roles treated as VAT-exempt in the cart.                                     |
 
-## Roles, prices and rules
+## Roles, prices and rules {#roles-prices-and-rules}
 
 Three concepts, in the order the price resolver consults them:
 
@@ -55,17 +55,17 @@ The first of the three that produces a price is used; if none does, the customer
 
 A wholesale customer is a WordPress user whose wholesale status meta reads `approved` and who is assigned a role. Applications, approvals and rejections are all recorded in user meta rather than in a table.
 
-## Admin screen
+## Admin screen {#admin-screen}
 
 **The Wholesale tab is a placeholder and does not work.** It renders a heading, an "Add Wholesale Role" button with no handler, and a Roles table containing one hardcoded example row — "Wholesale Gold, 25% Off, Tax Exempt: Yes" — that is not read from the database. Its _Registrations_ and _Settings_ tabs have no content at all: the tab triggers exist, the panels do not.
 
 The screen calls no endpoint. Everything below is reachable only through the REST API until that screen is built.
 
-## REST API endpoints
+## REST API endpoints {#rest-api-endpoints}
 
 All routes are on `aiowc/v1` and answer with the `{ success, data, message }` envelope. Everything requires `manage_woocommerce` — plus a REST nonce on cookie-authenticated requests — except the two registration routes marked otherwise.
 
-### Roles
+### Roles {#roles}
 
 | Method             | Path                    | Purpose                                                                                     | Required args      |
 | ------------------ | ----------------------- | ------------------------------------------------------------------------------------------- | ------------------ |
@@ -74,7 +74,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | PUT / PATCH / POST | `/wholesale/roles/{id}` | Update a role.                                                                              | `id`               |
 | DELETE             | `/wholesale/roles/{id}` | Delete a role.                                                                              | `id`               |
 
-### Prices and rules
+### Prices and rules {#prices-and-rules}
 
 | Method             | Path                     | Purpose                                                                 | Required args                       |
 | ------------------ | ------------------------ | ----------------------------------------------------------------------- | ----------------------------------- |
@@ -86,7 +86,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | PUT / PATCH / POST | `/wholesale/rules/{id}`  | Update a rule.                                                          | `id`                                |
 | DELETE             | `/wholesale/rules/{id}`  | Delete a rule.                                                          | `id`                                |
 
-### Registrations, overview and settings
+### Registrations, overview and settings {#registrations-overview-and-settings}
 
 | Method             | Path                                         | Purpose                                                                       | Permission           | Required args |
 | ------------------ | -------------------------------------------- | ----------------------------------------------------------------------------- | -------------------- | ------------- |
@@ -99,7 +99,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET                | `/wholesale/settings`                        | Read the settings above.                                                      | `manage_woocommerce` | –             |
 | PUT / PATCH / POST | `/wholesale/settings`                        | Update the settings above.                                                    | `manage_woocommerce` | –             |
 
-## WooCommerce integration
+## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                                                                           | Priority | What the module does                                        |
 | ---------------------------------------------------------------------------------------------- | -------- | ----------------------------------------------------------- |
@@ -123,7 +123,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 The registration handler is not registered inside `wp-admin`; the price and cart handlers always are.
 
-## Database schema
+## Database schema {#database-schema}
 
 | Table                            | Holds                                                                                                   |
 | -------------------------------- | ------------------------------------------------------------------------------------------------------- |
@@ -133,21 +133,21 @@ The registration handler is not registered inside `wp-admin`; the price and cart
 
 Application data, the requested role, the approval status and any rejection reason live in **user meta**, not in a table.
 
-## Background jobs
+## Background jobs {#background-jobs}
 
 | Hook                         | Interval | Group             | Work                                                                                                                                                 |
 | ---------------------------- | -------- | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `aiowc_wholesale_price_sync` | 6 hours  | `aiowc-wholesale` | Pushes a variable product's role price down to its variations where none exists, and deletes price rows whose product or variation has been removed. |
 
-## Entitlement limits
+## Entitlement limits {#entitlement-limits}
 
 `wholesale` is an on/off grant with no cap on roles, prices or wholesale customers. The numeric limits are store settings: the store-wide and per-role minimum order amounts.
 
-## Health check
+## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive. Otherwise it reports that it is functioning normally.
 
-## Known gaps
+## Known gaps {#known-gaps}
 
 - **The admin screen is a placeholder.** Its roles table shows a hardcoded example, its button does nothing, and its registrations and settings tabs render no content. Roles, prices, rules, registrations and settings are REST-only in practice.
 - There is no screen for setting a product's wholesale price, so prices must be posted to `/wholesale/prices` directly.
