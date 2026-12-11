@@ -14,10 +14,10 @@ keywords:
 
 ## Сколько это стоит у них {#what-it-costs-there}
 
-- **Plus (5 websites): $99 в год.** 5 сайтов, 1 год обновлений. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
-- **Growth (100 websites): $199 в год.** 100 сайтов, 1 год обновлений. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
-- **Growth One Time (100 websites): $399 единоразово.** 100 сайтов, пожизненные обновления; временная распродажа $299. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
-- **Half-Year Haven (5 websites): $59 за 6 месяцев.** 5 сайтов, 6 месяцев обновлений; распродажа $39. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **Plus (5 websites): 99 $ в год.** 5 сайтов, 1 год обновлений. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **Growth (100 websites): 199 $ в год.** 100 сайтов, 1 год обновлений. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **Growth One Time (100 websites): 399 $ единоразово.** 100 сайтов, пожизненные обновления; временная распродажа 299 $. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **Half-Year Haven (5 websites): 59 $ за 6 месяцев.** 5 сайтов, 6 месяцев обновлений; распродажа 39 $. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
 
 Тарифы самого Empora — на [странице цен](/pricing).
 
@@ -43,7 +43,7 @@ keywords:
 5. Оформите тестовый заказ и проверьте суммы, письма и карточку заказа.
 6. Деактивируйте WooLentor (ShopLentor) на тестовой копии и оформите ещё один тестовый заказ. Если всё в порядке, повторите те же шаги в рабочем магазине.
 
-## Кому лучше подойдёт WooLentor (ShopLentor) {#when-woolentor-shoplentor-is-the-better-choice}
+## Когда WooLentor (ShopLentor) — лучший выбор {#when-woolentor-shoplentor-is-the-better-choice}
 
 - Магазину, который хочет бесплатно получить список желаний, сравнение, заказ отсутствующих товаров и таймер распродажи: всё это перечислено в бесплатной колонке на их странице цен.
 - Магазину с множеством сайтов и небольшим бюджетом: 5 сайтов на младшем годовом уровне, 100 — на следующем.

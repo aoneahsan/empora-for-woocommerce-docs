@@ -14,9 +14,9 @@ keywords:
 
 ## Сколько это стоит у них {#what-it-costs-there}
 
-- **Run Your Entire WooCommerce Store with Just One Bundle: $649.** Цена в списке $919. Срок и число сайтов не указаны. <a href="https://wpswings.com/offers/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
-- **Subscriptions Pro + Upsell Funnel Builder Pro: $169.** Цена в списке $218. Срок и число сайтов не указаны. <a href="https://wpswings.com/offers/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
-- **Gift Cards Pro + Points and Rewards Pro: $149.** Цена в списке $188. Срок и число сайтов не указаны. <a href="https://wpswings.com/offers/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **Run Your Entire WooCommerce Store with Just One Bundle: 649 $.** Цена в списке 919 $. Срок и число сайтов не указаны. <a href="https://wpswings.com/offers/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **Subscriptions Pro + Upsell Funnel Builder Pro: 169 $.** Цена в списке 218 $. Срок и число сайтов не указаны. <a href="https://wpswings.com/offers/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **Gift Cards Pro + Points and Rewards Pro: 149 $.** Цена в списке 188 $. Срок и число сайтов не указаны. <a href="https://wpswings.com/offers/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
 
 Тарифы самого Empora — на [странице цен](/pricing).
 
@@ -41,7 +41,7 @@ keywords:
 5. Оформите тестовый заказ и проверьте суммы, письма и карточку заказа.
 6. Деактивируйте набор WPSwings на тестовой копии и оформите ещё один тестовый заказ. Если всё в порядке, повторите те же шаги в рабочем магазине.
 
-## Кому лучше подойдёт набор WPSwings {#when-wpswings-bundle-is-the-better-choice}
+## Когда набор WPSwings — лучший выбор {#when-wpswings-bundle-is-the-better-choice}
 
 - Магазину, которому нужны возвраты и возмещения, кошелёк, членство и билеты на мероприятия от одного разработчика, каждое как отдельный плагин со своей страницей.
 - Магазину, который предпочитает выбирать по два плагина: на странице предложений указаны цены именованных пар.

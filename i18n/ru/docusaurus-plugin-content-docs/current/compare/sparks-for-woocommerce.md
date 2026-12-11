@@ -37,7 +37,7 @@ keywords:
 5. Оформите тестовый заказ и проверьте суммы, письма и карточку заказа.
 6. Деактивируйте Sparks for WooCommerce (Themeisle) на тестовой копии и оформите ещё один тестовый заказ. Если всё в порядке, повторите те же шаги в рабочем магазине.
 
-## Кому лучше подойдёт Sparks for WooCommerce (Themeisle) {#when-sparks-for-woocommerce-themeisle-is-the-better-choice}
+## Когда Sparks for WooCommerce (Themeisle) — лучший выбор {#when-sparks-for-woocommerce-themeisle-is-the-better-choice}
 
 - Магазину, которому нужен небольшой сфокусированный набор функций страницы товара по самой низкой годовой цене в этой таблице.
 - Магазину, который уже работает на теме Themeisle, например Neve, где оба продукта от одного разработчика.

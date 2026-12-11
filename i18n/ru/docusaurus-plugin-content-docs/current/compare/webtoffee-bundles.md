@@ -14,9 +14,9 @@ keywords:
 
 ## Сколько это стоит у них {#what-it-costs-there}
 
-- **WooCommerce Starter Bundle: $200 в год.** 4 плагина, цена в списке $286. Лицензия на один сайт для каждого плагина, продление по полной цене. <a href="https://www.webtoffee.com/bundle-packs/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
-- **WooCommerce Coupons & Gift Cards Bundle: $113 в год.** 2 плагина, цена в списке $188. <a href="https://www.webtoffee.com/bundle-packs/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
-- **WooCommerce Promotion Bundle: $194 в год.** 3 плагина, цена в списке $277. <a href="https://www.webtoffee.com/bundle-packs/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **WooCommerce Starter Bundle: 200 $ в год.** 4 плагина, цена в списке 286 $. Лицензия на один сайт для каждого плагина, продление по полной цене. <a href="https://www.webtoffee.com/bundle-packs/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **WooCommerce Coupons & Gift Cards Bundle: 113 $ в год.** 2 плагина, цена в списке 188 $. <a href="https://www.webtoffee.com/bundle-packs/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **WooCommerce Promotion Bundle: 194 $ в год.** 3 плагина, цена в списке 277 $. <a href="https://www.webtoffee.com/bundle-packs/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
 
 Тарифы самого Empora — на [странице цен](/pricing).
 

@@ -14,9 +14,9 @@ keywords:
 
 ## Сколько это стоит у них {#what-it-costs-there}
 
-- **Personal (1 site): $149 в год.** 1 сайт, оплата за год. <a href="https://booster.io/buy-booster/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
-- **Developer (5 sites): $249 в год.** 5 сайтов, оплата за год. <a href="https://booster.io/buy-booster/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
-- **Agency (50 sites): $499 в год.** 50 сайтов, оплата за год. <a href="https://booster.io/buy-booster/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **Personal (1 site): 149 $ в год.** 1 сайт, оплата за год. <a href="https://booster.io/buy-booster/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **Developer (5 sites): 249 $ в год.** 5 сайтов, оплата за год. <a href="https://booster.io/buy-booster/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **Agency (50 sites): 499 $ в год.** 50 сайтов, оплата за год. <a href="https://booster.io/buy-booster/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
 - **Free.** Основной плагин. <a href="https://booster.io/free-vs-elite/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
 
 Тарифы самого Empora — на [странице цен](/pricing).
@@ -44,7 +44,7 @@ keywords:
 5. Оформите тестовый заказ и проверьте суммы, письма и карточку заказа.
 6. Деактивируйте Booster for WooCommerce на тестовой копии и оформите ещё один тестовый заказ. Если всё в порядке, повторите те же шаги в рабочем магазине.
 
-## Кому лучше подойдёт Booster for WooCommerce {#when-booster-for-woocommerce-is-the-better-choice}
+## Когда Booster for WooCommerce — лучший выбор {#when-booster-for-woocommerce-is-the-better-choice}
 
 - Магазину, которому уже сегодня нужен бесплатный набор «всё в одном» с WordPress.org: бесплатное ядро Booster опубликовано там, а бесплатного ядра Empora на WordPress.org пока нет.
 - Магазину, который считает модули: разработчик заявляет 140 и больше в Elite против 82 у Empora.

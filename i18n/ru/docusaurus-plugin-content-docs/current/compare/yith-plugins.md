@@ -15,7 +15,7 @@ keywords:
 ## Сколько это стоит у них {#what-it-costs-there}
 
 - **YITH WooCommerce Subscription: 199.99 в год.** 1 год обновлений и поддержки. На странице напечатан $, а в структурированных данных — EUR. <a href="https://yithemes.com/themes/plugins/yith-woocommerce-subscription/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
-- **YITH WooCommerce Wishlist (premium): $99.99 в год.** 1 год обновлений и поддержки. Есть бесплатная версия. <a href="https://yithemes.com/themes/plugins/yith-woocommerce-wishlist/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **YITH WooCommerce Wishlist (premium): 99,99 $ в год.** 1 год обновлений и поддержки. Есть бесплатная версия. <a href="https://yithemes.com/themes/plugins/yith-woocommerce-wishlist/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
 
 Тарифы самого Empora — на [странице цен](/pricing).
 

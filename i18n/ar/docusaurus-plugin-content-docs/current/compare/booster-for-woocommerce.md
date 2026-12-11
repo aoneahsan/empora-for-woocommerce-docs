@@ -28,7 +28,7 @@ keywords:
 | قائمة الأمنيات | [قائمة الأمنيات](/modules/reference/wishlist) |
 | رسائل التذكير بالسلات المتروكة | [رسائل التذكير بالسلات المتروكة](/modules/reference/abandoned-cart) |
 | الاشتراكات | [الاشتراكات](/modules/reference/subscriptions) |
-| العروض الإضافية عند الدفع وعروض الترقية | [العروض الإضافية عند الدفع وعروض الترقية](/modules/reference/upsells) |
+| العروض الإضافية عند إتمام الطلب وعروض الترقية | [العروض الإضافية عند إتمام الطلب وعروض الترقية](/modules/reference/upsells) |
 | تعدد العملات | [تعدد العملات](/modules/reference/multi-currency) |
 | فواتير PDF | [فواتير PDF](/modules/reference/invoicing) |
 | حقول مخصصة في كتلة إتمام الطلب | [حقول مخصصة في كتلة إتمام الطلب](/modules/reference/checkout) |

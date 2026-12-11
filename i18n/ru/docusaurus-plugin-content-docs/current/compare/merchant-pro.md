@@ -14,9 +14,9 @@ keywords:
 
 ## Сколько это стоит у них {#what-it-costs-there}
 
-- **Merchant Pro, Personal (1 website): $79 в год.** 1 сайт; продление за $99 в год. <a href="https://athemes.com/pricing/merchant/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
-- **Merchant Pro, Professional (10 websites): $159 в год.** 10 сайтов; продление за $199 в год. <a href="https://athemes.com/pricing/merchant/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
-- **Merchant Pro, Agency (100 websites): $319 в год.** 100 сайтов; продление за $399 в год. <a href="https://athemes.com/pricing/merchant/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **Merchant Pro, Personal (1 website): 79 $ в год.** 1 сайт; продление за 99 $ в год. <a href="https://athemes.com/pricing/merchant/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **Merchant Pro, Professional (10 websites): 159 $ в год.** 10 сайтов; продление за 199 $ в год. <a href="https://athemes.com/pricing/merchant/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **Merchant Pro, Agency (100 websites): 319 $ в год.** 100 сайтов; продление за 399 $ в год. <a href="https://athemes.com/pricing/merchant/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
 
 Тарифы самого Empora — на [странице цен](/pricing).
 
@@ -41,7 +41,7 @@ keywords:
 5. Оформите тестовый заказ и проверьте суммы, письма и карточку заказа.
 6. Деактивируйте Merchant Pro (aThemes) на тестовой копии и оформите ещё один тестовый заказ. Если всё в порядке, повторите те же шаги в рабочем магазине.
 
-## Кому лучше подойдёт Merchant Pro (aThemes) {#when-merchant-pro-athemes-is-the-better-choice}
+## Когда Merchant Pro (aThemes) — лучший выбор {#when-merchant-pro-athemes-is-the-better-choice}
 
 - Магазину, которому нужны инструменты убеждения на витрине: дефицит остатков, таймеры брони корзины, уведомления о недавних продажах, боковая корзина и всплывающие окна после добавления в корзину — там это отдельные модули, а в Empora таких модулей нет.
 - Магазину с множеством сайтов: в тарифе Agency указано 100 сайтов.

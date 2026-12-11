@@ -14,11 +14,11 @@ keywords:
 
 ## Сколько это стоит у них {#what-it-costs-there}
 
-- **WooCommerce Subscriptions, 1-year plan: $279 в год.** Тариф на 2 года: $446.40. <a href="https://woocommerce.com/products/woocommerce-subscriptions/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
-- **WooCommerce Bookings, 1-year plan: $249 в год.** Тариф на 2 года: $398.40. <a href="https://woocommerce.com/products/woocommerce-bookings/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
-- **Dynamic Pricing, 1-year plan: $129 в год.** Тариф на 2 года: $206.40. <a href="https://woocommerce.com/products/dynamic-pricing/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
-- **Gift Cards, 1-year plan: $79 в год.** Тариф на 2 года: $126.40. <a href="https://woocommerce.com/products/gift-cards/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
-- **Points and Rewards, 1-year plan: $179 в год.** Тариф на 2 года: $286.40. <a href="https://woocommerce.com/products/woocommerce-points-and-rewards/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **WooCommerce Subscriptions, 1-year plan: 279 $ в год.** Тариф на 2 года: 446,40 $. <a href="https://woocommerce.com/products/woocommerce-subscriptions/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **WooCommerce Bookings, 1-year plan: 249 $ в год.** Тариф на 2 года: 398,40 $. <a href="https://woocommerce.com/products/woocommerce-bookings/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **Dynamic Pricing, 1-year plan: 129 $ в год.** Тариф на 2 года: 206,40 $. <a href="https://woocommerce.com/products/dynamic-pricing/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **Gift Cards, 1-year plan: 79 $ в год.** Тариф на 2 года: 126,40 $. <a href="https://woocommerce.com/products/gift-cards/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **Points and Rewards, 1-year plan: 179 $ в год.** Тариф на 2 года: 286,40 $. <a href="https://woocommerce.com/products/woocommerce-points-and-rewards/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
 
 Тарифы самого Empora — на [странице цен](/pricing).
 

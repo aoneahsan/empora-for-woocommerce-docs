@@ -14,7 +14,7 @@ StoreApps продаёт 29 плагинов для WooCommerce, в основн
 
 ## Сколько это стоит у них {#what-it-costs-there}
 
-- **Smart Coupons, Single Annual: $99 в год.** Один сайт. <a href="https://www.storeapps.org/product/smart-coupons/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **Smart Coupons, Single Annual: 99 $ в год.** Один сайт. <a href="https://www.storeapps.org/product/smart-coupons/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
 
 Тарифы самого Empora — на [странице цен](/pricing).
 
@@ -36,7 +36,7 @@ StoreApps продаёт 29 плагинов для WooCommerce, в основн
 5. Оформите тестовый заказ и проверьте суммы, письма и карточку заказа.
 6. Деактивируйте StoreApps Smart Coupons на тестовой копии и оформите ещё один тестовый заказ. Если всё в порядке, повторите те же шаги в рабочем магазине.
 
-## Кому лучше подойдёт StoreApps Smart Coupons {#when-storeapps-smart-coupons-is-the-better-choice}
+## Когда StoreApps Smart Coupons — лучший выбор {#when-storeapps-smart-coupons-is-the-better-choice}
 
 - Магазину, которому нужен зрелый движок купонов: отложенные подарочные карты, бонусный баланс, купоны по ссылке и варианты «купи X — получи Y» описаны на странице продукта.
-- Магазину, которому нужна ровно одна из этих задач за $99 в год на один сайт.
+- Магазину, которому нужна ровно одна из этих задач за 99 $ в год на один сайт.

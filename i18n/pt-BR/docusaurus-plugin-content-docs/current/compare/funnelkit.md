@@ -14,10 +14,10 @@ Uma suíte de pagamento, funis e automação de marketing para WooCommerce, vend
 
 ## Quanto custa lá {#what-it-costs-there}
 
-- **Basic: US$ 99,50 por ano.** 1 site. Preço promocional, normalmente US$ 129; renova pelo preço cheio. <a href="https://funnelkit.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
-- **Plus: US$ 149,50 por ano.** 2 sites. Promocional, normalmente US$ 299; renova pelo preço cheio. <a href="https://funnelkit.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
-- **Professional: US$ 199,50 por ano.** 3 sites. Promocional, normalmente US$ 399; renova pelo preço cheio. <a href="https://funnelkit.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
-- **Elite: US$ 299,50 por ano.** 30 sites. Promocional, normalmente US$ 599; renova pelo preço cheio. <a href="https://funnelkit.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **Basic: $ 99,50 por ano.** 1 site. Preço promocional, normalmente $ 129; renova pelo preço cheio. <a href="https://funnelkit.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **Plus: $ 149,50 por ano.** 2 sites. Promocional, normalmente $ 299; renova pelo preço cheio. <a href="https://funnelkit.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **Professional: $ 199,50 por ano.** 3 sites. Promocional, normalmente $ 399; renova pelo preço cheio. <a href="https://funnelkit.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **Elite: $ 299,50 por ano.** 30 sites. Promocional, normalmente $ 599; renova pelo preço cheio. <a href="https://funnelkit.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
 
 Os planos do próprio Empora estão na [página de preços](/pricing).
 
@@ -27,7 +27,7 @@ Os planos do próprio Empora estão na [página de preços](/pricing).
 |---|---|
 | Preços dinâmicos e descontos por quantidade | [Preços dinâmicos e descontos por quantidade](/modules/reference/dynamic-pricing) |
 | E-mails de lembrete de carrinho abandonado | [E-mails de lembrete de carrinho abandonado](/modules/reference/abandoned-cart) |
-| Ofertas no pagamento e upsells | [Ofertas no pagamento e upsells](/modules/reference/upsells) |
+| Ofertas na finalização da compra e upsells | [Ofertas na finalização da compra e upsells](/modules/reference/upsells) |
 | Pagamento em várias etapas (pagamento clássico) | [Pagamento em várias etapas (pagamento clássico)](/modules/reference/multi-step-checkout) |
 
 ## Como fazer a mudança {#moving-across}

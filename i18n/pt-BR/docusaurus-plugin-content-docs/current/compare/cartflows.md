@@ -14,9 +14,9 @@ Um criador de funis para WooCommerce cujo plano mais alto traz junto um plugin d
 
 ## Quanto custa lá {#what-it-costs-there}
 
-- **CartFlows Starter: US$ 99 por ano.** 1 site. Renova por US$ 149 por ano. <a href="https://cartflows.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
-- **CartFlows Pro: US$ 199 por ano.** 3 sites. Renova por US$ 299 por ano; também US$ 699 em pagamento único. <a href="https://cartflows.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
-- **CartFlows Suite: US$ 299 por ano.** 30 sites, 6 plugins. Renova por US$ 449 por ano; também US$ 999 em pagamento único. <a href="https://cartflows.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **CartFlows Starter: $ 99 por ano.** 1 site. Renova por $ 149 por ano. <a href="https://cartflows.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **CartFlows Pro: $ 199 por ano.** 3 sites. Renova por $ 299 por ano; também $ 699 em pagamento único. <a href="https://cartflows.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **CartFlows Suite: $ 299 por ano.** 30 sites, 6 plugins. Renova por $ 449 por ano; também $ 999 em pagamento único. <a href="https://cartflows.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
 
 Os planos do próprio Empora estão na [página de preços](/pricing).
 
@@ -27,7 +27,7 @@ Os planos do próprio Empora estão na [página de preços](/pricing).
 | Preços dinâmicos e descontos por quantidade | [Preços dinâmicos e descontos por quantidade](/modules/reference/dynamic-pricing) |
 | E-mails de lembrete de carrinho abandonado | [E-mails de lembrete de carrinho abandonado](/modules/reference/abandoned-cart) |
 | Vales-presente | [Vales-presente](/modules/reference/gift-cards) |
-| Ofertas no pagamento e upsells | [Ofertas no pagamento e upsells](/modules/reference/upsells) |
+| Ofertas na finalização da compra e upsells | [Ofertas na finalização da compra e upsells](/modules/reference/upsells) |
 | Pontos de recompensa | [Pontos de recompensa](/modules/reference/rewards-points) |
 | Pagamento em várias etapas (pagamento clássico) | [Pagamento em várias etapas (pagamento clássico)](/modules/reference/multi-step-checkout) |
 
@@ -44,5 +44,5 @@ O Empora não tem importador para as configurações do CartFlows. Você as pree
 
 ## Quando o CartFlows é a melhor escolha {#when-cartflows-is-the-better-choice}
 
-- Uma loja que vive de landing pages e funis de venda: layouts de pagamento, ofertas no pagamento, upsells com um clique e testes A/B estão em todos os planos do CartFlows na página de preços.
+- Uma loja que vive de landing pages e funis de venda: layouts da finalização da compra, ofertas na finalização, upsells com um clique e testes A/B estão em todos os planos do CartFlows na página de preços.
 - Uma loja que prefere pagar uma vez só: o Pro e o Suite mostram, cada um, um preço único ao lado do anual.

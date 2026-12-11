@@ -43,7 +43,7 @@ Quando várias regras podem valer ao mesmo tempo, o módulo decide de forma dete
 
 ## Exemplo prático {#worked-example}
 
-> Uma torrefação vende pacotes de 250 g a US$ 12. Ela quer: 6 pacotes ou mais → 10% de desconto, 12 pacotes ou mais → 18% de desconto, e clientes com o perfil de atacado sempre com 25% de desconto.
+> Uma torrefação vende pacotes de 250 g a $ 12. Ela quer: 6 pacotes ou mais → 10% de desconto, 12 pacotes ou mais → 18% de desconto, e clientes com o perfil de atacado sempre com 25% de desconto.
 >
 > - O nível gratuito cobre as faixas de quantidade de 6+ e 12+.
 > - A regra de 25% para o perfil de atacado precisa dos módulos premium de preços por perfil e Atacado.

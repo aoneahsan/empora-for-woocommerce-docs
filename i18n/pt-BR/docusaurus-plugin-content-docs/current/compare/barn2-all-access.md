@@ -14,9 +14,9 @@ Um passe anual para todos os plugins da Barn2 (19 listados), incluindo tabelas d
 
 ## Quanto custa lá {#what-it-costs-there}
 
-- **1 Site: US$ 399 por ano.** 19 plugins, 1 site. <a href="https://barn2.com/wordpress-plugins/all-access/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
-- **5 Sites: US$ 499 por ano.** 19 plugins, 5 sites. <a href="https://barn2.com/wordpress-plugins/all-access/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
-- **50 Sites: US$ 699 por ano.** 19 plugins, 50 sites. <a href="https://barn2.com/wordpress-plugins/all-access/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **1 Site: $ 399 por ano.** 19 plugins, 1 site. <a href="https://barn2.com/wordpress-plugins/all-access/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **5 Sites: $ 499 por ano.** 19 plugins, 5 sites. <a href="https://barn2.com/wordpress-plugins/all-access/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **50 Sites: $ 699 por ano.** 19 plugins, 50 sites. <a href="https://barn2.com/wordpress-plugins/all-access/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
 
 Os planos do próprio Empora estão na [página de preços](/pricing).
 

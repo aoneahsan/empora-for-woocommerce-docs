@@ -28,7 +28,7 @@ keywords:
 | قائمة الأمنيات | [قائمة الأمنيات](/modules/reference/wishlist) |
 | فلاتر المنتجات | [فلاتر المنتجات](/modules/reference/product-filters) |
 | تعدد العملات | [تعدد العملات](/modules/reference/multi-currency) |
-| إتمام الطلب على خطوات (صفحة الدفع الكلاسيكية) | [إتمام الطلب على خطوات (صفحة الدفع الكلاسيكية)](/modules/reference/multi-step-checkout) |
+| إتمام الطلب على خطوات (صفحة إتمام الطلب الكلاسيكية) | [إتمام الطلب على خطوات (صفحة إتمام الطلب الكلاسيكية)](/modules/reference/multi-step-checkout) |
 
 ## طريقة الانتقال {#moving-across}
 

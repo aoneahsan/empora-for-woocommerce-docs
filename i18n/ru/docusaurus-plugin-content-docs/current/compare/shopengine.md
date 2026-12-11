@@ -14,10 +14,10 @@ keywords:
 
 ## Сколько это стоит у них {#what-it-costs-there}
 
-- **Single (1 site): $50 в год.** 1 сайт, 1 год обновлений. На странице также напечатано $59. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
-- **5 Sites: $111 в год.** 5 сайтов, 1 год обновлений. На странице также напечатано $149. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
-- **Unlimited: $194 в год.** Сайты без ограничений, 1 год обновлений. На странице также напечатано $299. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
-- **Single - Lifetime: $127 единоразово.** 1 сайт, разовая покупка. На странице также напечатано $149. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **Single (1 site): 50 $ в год.** 1 сайт, 1 год обновлений. На странице также напечатано 59 $. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **5 Sites: 111 $ в год.** 5 сайтов, 1 год обновлений. На странице также напечатано 149 $. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **Unlimited: 194 $ в год.** Сайты без ограничений, 1 год обновлений. На странице также напечатано 299 $. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **Single - Lifetime: 127 $ единоразово.** 1 сайт, разовая покупка. На странице также напечатано 149 $. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
 
 Тарифы самого Empora — на [странице цен](/pricing).
 
@@ -41,7 +41,7 @@ keywords:
 5. Оформите тестовый заказ и проверьте суммы, письма и карточку заказа.
 6. Деактивируйте ShopEngine (Wpmet) на тестовой копии и оформите ещё один тестовый заказ. Если всё в порядке, повторите те же шаги в рабочем магазине.
 
-## Кому лучше подойдёт ShopEngine (Wpmet) {#when-shopengine-wpmet-is-the-better-choice}
+## Когда ShopEngine (Wpmet) — лучший выбор {#when-shopengine-wpmet-is-the-better-choice}
 
 - Магазину на Elementor, который хочет создавать шаблоны магазина, корзины и оформления заказа в том же инструменте, что и модули.
 - Магазину, которому нужна бессрочная лицензия: у каждого уровня на странице есть цена разовой покупки.

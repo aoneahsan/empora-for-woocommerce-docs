@@ -799,7 +799,7 @@
       "platforms": [
         "Android, en pruebas"
       ],
-      "card": "¿Hace usted mismo sus entregas locales? Waylock, todavía en pruebas, fija la entrega en el depósito y acomoda las demás paradas alrededor.",
+      "card": "¿Hace sus propias entregas locales? Waylock, todavía en pruebas, fija la entrega en el depósito y acomoda las demás paradas alrededor.",
       "title": "Waylock: entregas locales que llegan a tiempo al depósito",
       "tabTitle": "Waylock: entregas locales que llegan al depósito",
       "description": "Waylock planifica en Android recorridos de entrega sobre Google Maps, respeta las paradas que usted fija y ordena el resto. Todavía está en pruebas internas.",
@@ -889,7 +889,7 @@
         "Android",
         "Chrome"
       ],
-      "card": "La página de herramientas de Empora ahora lo lleva a ZTools, donde cada convertidor y formateador se mantiene en un solo lugar.",
+      "card": "La página de herramientas de Empora ahora abre ZTools, donde cada convertidor y formateador se mantiene en un solo lugar.",
       "title": "ZTools: donde viven ahora las herramientas de Empora",
       "description": "ZTools es una caja de utilidades para desarrolladores y creadores: formateadores, convertidores, codificadores y generadores. La página de herramientas de Empora enlaza a ella.",
       "intro": "ZTools es una caja de utilidades para desarrolladores y creadores, desde formateadores y convertidores hasta codificadores y generadores. Empora tuvo alguna vez unas pocas herramientas propias; ahora viven en ZTools, y la página de herramientas de Empora enlaza directo a ellas.",

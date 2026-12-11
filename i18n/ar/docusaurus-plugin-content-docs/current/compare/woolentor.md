@@ -28,9 +28,9 @@ keywords:
 | قائمة الأمنيات | [قائمة الأمنيات](/modules/reference/wishlist) |
 | رسائل التذكير بالسلات المتروكة | [رسائل التذكير بالسلات المتروكة](/modules/reference/abandoned-cart) |
 | فلاتر المنتجات | [فلاتر المنتجات](/modules/reference/product-filters) |
-| العروض الإضافية عند الدفع وعروض الترقية | [العروض الإضافية عند الدفع وعروض الترقية](/modules/reference/upsells) |
+| العروض الإضافية عند إتمام الطلب وعروض الترقية | [العروض الإضافية عند إتمام الطلب وعروض الترقية](/modules/reference/upsells) |
 | تعدد العملات | [تعدد العملات](/modules/reference/multi-currency) |
-| إتمام الطلب على خطوات (صفحة الدفع الكلاسيكية) | [إتمام الطلب على خطوات (صفحة الدفع الكلاسيكية)](/modules/reference/multi-step-checkout) |
+| إتمام الطلب على خطوات (صفحة إتمام الطلب الكلاسيكية) | [إتمام الطلب على خطوات (صفحة إتمام الطلب الكلاسيكية)](/modules/reference/multi-step-checkout) |
 
 ## طريقة الانتقال {#moving-across}
 

@@ -14,9 +14,9 @@ keywords:
 
 ## Сколько это стоит у них {#what-it-costs-there}
 
-- **CartFlows Starter: $99 в год.** 1 сайт. Продление за $149 в год. <a href="https://cartflows.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
-- **CartFlows Pro: $199 в год.** 3 сайта. Продление за $299 в год; также $699 разово. <a href="https://cartflows.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
-- **CartFlows Suite: $299 в год.** 30 сайтов, 6 плагинов. Продление за $449 в год; также $999 разово. <a href="https://cartflows.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **CartFlows Starter: 99 $ в год.** 1 сайт. Продление за 149 $ в год. <a href="https://cartflows.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **CartFlows Pro: 199 $ в год.** 3 сайта. Продление за 299 $ в год; также 699 $ разово. <a href="https://cartflows.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **CartFlows Suite: 299 $ в год.** 30 сайтов, 6 плагинов. Продление за 449 $ в год; также 999 $ разово. <a href="https://cartflows.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
 
 Тарифы самого Empora — на [странице цен](/pricing).
 
@@ -42,7 +42,7 @@ keywords:
 5. Оформите тестовый заказ и проверьте суммы, письма и карточку заказа.
 6. Деактивируйте CartFlows на тестовой копии и оформите ещё один тестовый заказ. Если всё в порядке, повторите те же шаги в рабочем магазине.
 
-## Кому лучше подойдёт CartFlows {#when-cartflows-is-the-better-choice}
+## Когда CartFlows — лучший выбор {#when-cartflows-is-the-better-choice}
 
 - Магазину, который живёт посадочными страницами и воронками продаж: макеты оформления заказа, предложения при оформлении, допродажи в один клик и A/B-тесты есть в каждом тарифе CartFlows на странице цен.
 - Магазину, который предпочитает разовую оплату: у Pro и Suite рядом с годовой ценой указана разовая.

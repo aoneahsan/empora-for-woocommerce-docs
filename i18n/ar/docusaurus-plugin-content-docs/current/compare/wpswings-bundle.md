@@ -27,7 +27,7 @@ keywords:
 | بطاقات الهدايا | [بطاقات الهدايا](/modules/reference/gift-cards) |
 | الاشتراكات | [الاشتراكات](/modules/reference/subscriptions) |
 | الحجوزات | [الحجوزات](/modules/reference/bookings) |
-| العروض الإضافية عند الدفع وعروض الترقية | [العروض الإضافية عند الدفع وعروض الترقية](/modules/reference/upsells) |
+| العروض الإضافية عند إتمام الطلب وعروض الترقية | [العروض الإضافية عند إتمام الطلب وعروض الترقية](/modules/reference/upsells) |
 | نقاط المكافآت | [نقاط المكافآت](/modules/reference/rewards-points) |
 
 ## طريقة الانتقال {#moving-across}

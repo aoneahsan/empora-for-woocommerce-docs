@@ -97,7 +97,7 @@
       "title": "Capacitor Auth Manager：ショップアプリの Google ログイン",
       "tabTitle": "Capacitor Auth Manager：Google ログイン",
       "description": "Capacitor Auth Manager は、Web、Android、iOS の Google ログインを1つの呼び出しにまとめ、Firebase は不要です。Empora のダッシュボードもこれでログインしています。",
-      "intro": "Capacitor Auth Manager は、Capacitor アプリでの Web、Android、iOS の Google ログインを、1つの呼び出しにまとめます。Empora 自身のダッシュボードでも、ブラウザと Android アプリの Google ボタンに使っています。",
+      "intro": "Capacitor Auth Manager は、Capacitor アプリでの Web、Android、iOS の Google ログインを、1つの呼び出しにまとめます。Empora 自身のダッシュボードでも、ブラウザーと Android アプリの Google ボタンに使っています。",
       "sections": [
         {
           "heading": "ショップアプリを作る制作会社にとって、なぜ重要ですか？",
@@ -235,7 +235,7 @@
         },
         {
           "heading": "出品数を自動で数えてくれますか？",
-          "body": "いいえ。HabitForge はストアとつながっていないため、チェックインはご自身で行います。どのブラウザでも動くので、そこでチェックインします。"
+          "body": "いいえ。HabitForge はストアとつながっていないため、チェックインはご自身で行います。どのブラウザーでも動くので、そこでチェックインします。"
         }
       ],
       "facts": [
@@ -526,7 +526,7 @@
       "sections": [
         {
           "heading": "何を記録できますか？",
-          "body": "血圧や体重などのバイタル、症状、予約を、それぞれ該当する週に記録します。同じ記録をブラウザでも Android アプリでも開けます。"
+          "body": "血圧や体重などのバイタル、症状、予約を、それぞれ該当する週に記録します。同じ記録をブラウザーでも Android アプリでも開けます。"
         },
         {
           "heading": "受診には何を持っていけばいいですか？",
@@ -644,7 +644,7 @@
       "title": "Strata Storage：2つの形で出すショップアプリの保存を1つの呼び出しで",
       "tabTitle": "Strata Storage：両方のビルドで使える1つの保存 API",
       "description": "Strata Storage は、localStorage、IndexedDB、Cookie、ネイティブのストレージを、依存関係ゼロの1つの API にまとめます。Empora のダッシュボードも使っています。",
-      "intro": "Strata Storage は、localStorage、IndexedDB、Cookie、そしてスマートフォン自身のストレージを、依存関係のない1つの API にまとめます。Empora 自身のダッシュボードでも、ブラウザと Android アプリの両方で使っています。",
+      "intro": "Strata Storage は、localStorage、IndexedDB、Cookie、そしてスマートフォン自身のストレージを、依存関係のない1つの API にまとめます。Empora 自身のダッシュボードでも、ブラウザーと Android アプリの両方で使っています。",
       "sections": [
         {
           "heading": "ショップアプリになぜ必要なのですか？",
@@ -652,7 +652,7 @@
         },
         {
           "heading": "スマートフォンでは、秘密情報はどこに保存されますか？",
-          "body": "同じインターフェースを通じて、Keychain または Keystore に保存されます。ブラウザにはキーチェーンがないため、Web 版では同じ保護は提供できません。"
+          "body": "同じインターフェースを通じて、Keychain または Keystore に保存されます。ブラウザーにはキーチェーンがないため、Web 版では同じ保護は提供できません。"
         },
         {
           "heading": "ショップの注文を保存できますか？",
@@ -765,7 +765,7 @@
       "card": "仕入れ先の商品デモの音が小さすぎるときは、Video Controls Plus で音量を上げ、必要な部分をくり返し再生できます。",
       "title": "Video Controls Plus：仕入れ先のデモをしっかり聞く",
       "description": "Video Controls Plus は、Chrome、Edge、Firefox の Web 動画に、再生速度の調整、A–B ループ、音の小さい動画のための音量の追加、映像フィルターを加えます。",
-      "intro": "Video Controls Plus は、Web 動画に再生速度の調整、A–B ループ、音量の追加、映像フィルターを加えるブラウザ拡張機能です。スマートフォンで撮影された、音が小さくて速すぎる仕入れ先のデモは、この3つがそろって役立つ場面です。",
+      "intro": "Video Controls Plus は、Web 動画に再生速度の調整、A–B ループ、音量の追加、映像フィルターを加えるブラウザー拡張機能です。スマートフォンで撮影された、音が小さくて速すぎる仕入れ先のデモは、この3つがそろって役立つ場面です。",
       "sections": [
         {
           "heading": "小さな音で録音されたデモを聞くには？",
@@ -903,7 +903,7 @@
           "body": "日常的に使うものです。乱れたエクスポートを整えるフォーマッター、コンバーター、エンコーダー、ジェネレーター。Empora のツールページの各カードから、対応する ZTools のページが開きます。"
         },
         {
-          "heading": "すべてブラウザの中で動きますか？",
+          "heading": "すべてブラウザーの中で動きますか？",
           "body": "多くのツールはそうですが、サーバーやプロバイダーを使うものもあります。ZTools は自身のサイトでそれを明記しているので、非公開の情報を貼り付ける前に、そのツールを確認してください。"
         }
       ],
