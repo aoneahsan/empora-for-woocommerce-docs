@@ -1,0 +1,44 @@
+---
+id: reference
+title: Referencia de módulos — los 82 módulos
+description: La referencia completa de los módulos de Empora for WooCommerce. Cada uno de los 82 módulos, cómo se llama, a qué categoría pertenece y el plan mínimo que lo incluye.
+keywords:
+  - empora module list
+  - woocommerce modules
+  - woocommerce plugin features
+  - empora plans
+  - woocommerce module reference
+sidebar_position: 2
+---
+
+import ModuleTable from '@site/src/components/ModuleTable';
+
+# Referencia de módulos
+
+Empora incluye **82 módulos**. Cada uno es una función completa en sí misma que usted activa o desactiva por separado
+desde **Empora → Módulos** en la administración de WordPress, así que una tienda solo carga el código de lo que usa.
+
+Esta página se genera a partir del manifiesto de módulos y del catálogo de planes del propio plugin, los mismos archivos
+que el plugin lee en tiempo de ejecución para decidir qué registra y qué desbloquea una licencia. No puede listar un
+módulo que el plugin no tenga, ni poner un módulo en un plan en el que el catálogo no lo pone.
+
+## Cómo leer esta tabla {#how-to-read-this-table}
+
+- **Módulo**: el nombre que se muestra en la administración y, debajo, la clave interna. La clave es lo que aparece en
+  los ajustes, en los datos de REST y en las solicitudes de soporte, así que conviene citarla cuando informe un problema.
+- **Plan mínimo**: el plan más económico que incluye el módulo. Todos los planes superiores también lo incluyen: los
+  planes son acumulativos, así que Professional contiene todo lo que tiene Starter, y así sucesivamente.
+- **Estado**: si el módulo viene incluido en la versión 1.0. Los 82 dicen **Disponible**: todos los módulos del
+  manifiesto se registran, así que lo único que se interpone entre usted y un módulo es el plan al que pertenece.
+
+Los módulos con página de referencia propia (ajustes, pantalla de administración, endpoints REST, hooks de WooCommerce
+y limitaciones conocidas) aparecen en **Referencia de módulos** en la barra lateral, empezando por
+[Recuperación de carritos abandonados](/modules/reference/abandoned-cart).
+
+<ModuleTable />
+
+## Relacionado {#related}
+
+- [Planes y precios](/pricing): cuánto cuesta cada plan y qué módulos desbloquea.
+- [Configurar los módulos](/modules/configuring-modules): activar, desactivar y ajustes.
+- [Activar su licencia](/getting-started/activating-your-license): desbloquear los módulos premium.
