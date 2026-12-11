@@ -14,9 +14,9 @@ Um fornecedor de plugins cujos pacotes juntam com desconto os plugins de faturam
 
 ## Quanto custa lá {#what-it-costs-there}
 
-- **WooCommerce Starter Bundle: $200 por ano.** 4 plugins, anunciado a $286. Licença de um site por plugin, renova pelo preço cheio. <a href="https://www.webtoffee.com/bundle-packs/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
-- **WooCommerce Coupons & Gift Cards Bundle: $113 por ano.** 2 plugins, anunciado a $188. <a href="https://www.webtoffee.com/bundle-packs/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
-- **WooCommerce Promotion Bundle: $194 por ano.** 3 plugins, anunciado a $277. <a href="https://www.webtoffee.com/bundle-packs/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **WooCommerce Starter Bundle: US$ 200 por ano.** 4 plugins, anunciado a US$ 286. Licença de um site por plugin, renova pelo preço cheio. <a href="https://www.webtoffee.com/bundle-packs/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **WooCommerce Coupons & Gift Cards Bundle: US$ 113 por ano.** 2 plugins, anunciado a US$ 188. <a href="https://www.webtoffee.com/bundle-packs/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **WooCommerce Promotion Bundle: US$ 194 por ano.** 3 plugins, anunciado a US$ 277. <a href="https://www.webtoffee.com/bundle-packs/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
 
 Os planos do próprio Empora estão na [página de preços](/pricing).
 

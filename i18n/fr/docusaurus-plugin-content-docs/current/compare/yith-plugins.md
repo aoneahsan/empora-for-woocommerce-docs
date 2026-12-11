@@ -15,7 +15,7 @@ Un vaste catalogue d’extensions WooCommerce à tâche unique, chacune sous lic
 ## Ce que cela coûte chez eux {#what-it-costs-there}
 
 - **YITH WooCommerce Subscription : 199.99 par an.** 1 an de mises à jour et d’assistance. La page affiche $ ; ses données structurées indiquent EUR. <a href="https://yithemes.com/themes/plugins/yith-woocommerce-subscription/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
-- **YITH WooCommerce Wishlist (premium) : $99.99 par an.** 1 an de mises à jour et d’assistance. Une version gratuite existe. <a href="https://yithemes.com/themes/plugins/yith-woocommerce-wishlist/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **YITH WooCommerce Wishlist (premium) : 99,99 $ par an.** 1 an de mises à jour et d’assistance. Une version gratuite existe. <a href="https://yithemes.com/themes/plugins/yith-woocommerce-wishlist/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
 
 Les formules d’Empora se trouvent sur la [page des tarifs](/pricing).
 

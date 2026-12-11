@@ -14,9 +14,9 @@ Un éditeur d’extensions qui vend les abonnements, les cartes cadeaux, les poi
 
 ## Ce que cela coûte chez eux {#what-it-costs-there}
 
-- **Run Your Entire WooCommerce Store with Just One Bundle : $649.** Affiché à $919. Période et sites non indiqués. <a href="https://wpswings.com/offers/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
-- **Subscriptions Pro + Upsell Funnel Builder Pro : $169.** Affiché à $218. Période et sites non indiqués. <a href="https://wpswings.com/offers/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
-- **Gift Cards Pro + Points and Rewards Pro : $149.** Affiché à $188. Période et sites non indiqués. <a href="https://wpswings.com/offers/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **Run Your Entire WooCommerce Store with Just One Bundle : 649 $.** Affiché à 919 $. Période et sites non indiqués. <a href="https://wpswings.com/offers/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **Subscriptions Pro + Upsell Funnel Builder Pro : 169 $.** Affiché à 218 $. Période et sites non indiqués. <a href="https://wpswings.com/offers/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **Gift Cards Pro + Points and Rewards Pro : 149 $.** Affiché à 188 $. Période et sites non indiqués. <a href="https://wpswings.com/offers/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
 
 Les formules d’Empora se trouvent sur la [page des tarifs](/pricing).
 

@@ -14,7 +14,7 @@ StoreApps vend 29 extensions WooCommerce, la plupart à l’unité ; Smart Cou
 
 ## Ce que cela coûte chez eux {#what-it-costs-there}
 
-- **Smart Coupons, Single Annual : $99 par an.** Un site. <a href="https://www.storeapps.org/product/smart-coupons/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **Smart Coupons, Single Annual : 99 $ par an.** Un site. <a href="https://www.storeapps.org/product/smart-coupons/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
 
 Les formules d’Empora se trouvent sur la [page des tarifs](/pricing).
 
@@ -39,4 +39,4 @@ Empora n’a pas d’outil d’import pour les réglages de StoreApps Smart Coup
 ## À qui StoreApps Smart Coupons convient mieux {#when-storeapps-smart-coupons-is-the-better-choice}
 
 - Une boutique qui veut un moteur de coupons abouti : cartes cadeaux programmées, avoir boutique, coupons par URL et variantes « X acheté, Y offert » sont tous décrits sur la page du produit.
-- Une boutique qui a besoin d’exactement une de ces tâches, pour $99 par an sur un seul site.
+- Une boutique qui a besoin d’exactement une de ces tâches, pour 99 $ par an sur un seul site.

@@ -14,11 +14,11 @@ O caminho oficial: cada tarefa é uma extensão paga separada do marketplace do 
 
 ## Quanto custa lá {#what-it-costs-there}
 
-- **WooCommerce Subscriptions, 1-year plan: $279 por ano.** Plano de 2 anos: $446.40. <a href="https://woocommerce.com/products/woocommerce-subscriptions/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
-- **WooCommerce Bookings, 1-year plan: $249 por ano.** Plano de 2 anos: $398.40. <a href="https://woocommerce.com/products/woocommerce-bookings/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
-- **Dynamic Pricing, 1-year plan: $129 por ano.** Plano de 2 anos: $206.40. <a href="https://woocommerce.com/products/dynamic-pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
-- **Gift Cards, 1-year plan: $79 por ano.** Plano de 2 anos: $126.40. <a href="https://woocommerce.com/products/gift-cards/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
-- **Points and Rewards, 1-year plan: $179 por ano.** Plano de 2 anos: $286.40. <a href="https://woocommerce.com/products/woocommerce-points-and-rewards/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **WooCommerce Subscriptions, 1-year plan: US$ 279 por ano.** Plano de 2 anos: US$ 446,40. <a href="https://woocommerce.com/products/woocommerce-subscriptions/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **WooCommerce Bookings, 1-year plan: US$ 249 por ano.** Plano de 2 anos: US$ 398,40. <a href="https://woocommerce.com/products/woocommerce-bookings/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **Dynamic Pricing, 1-year plan: US$ 129 por ano.** Plano de 2 anos: US$ 206,40. <a href="https://woocommerce.com/products/dynamic-pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **Gift Cards, 1-year plan: US$ 79 por ano.** Plano de 2 anos: US$ 126,40. <a href="https://woocommerce.com/products/gift-cards/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **Points and Rewards, 1-year plan: US$ 179 por ano.** Plano de 2 anos: US$ 286,40. <a href="https://woocommerce.com/products/woocommerce-points-and-rewards/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
 
 Os planos do próprio Empora estão na [página de preços](/pricing).
 

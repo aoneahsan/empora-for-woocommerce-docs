@@ -14,9 +14,9 @@ Une extension de modules d’aThemes centrée sur la conversion, que son site d�
 
 ## Ce que cela coûte chez eux {#what-it-costs-there}
 
-- **Merchant Pro, Personal (1 website) : $79 par an.** 1 site web ; se renouvelle à $99 par an. <a href="https://athemes.com/pricing/merchant/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
-- **Merchant Pro, Professional (10 websites) : $159 par an.** 10 sites web ; se renouvelle à $199 par an. <a href="https://athemes.com/pricing/merchant/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
-- **Merchant Pro, Agency (100 websites) : $319 par an.** 100 sites web ; se renouvelle à $399 par an. <a href="https://athemes.com/pricing/merchant/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **Merchant Pro, Personal (1 website) : 79 $ par an.** 1 site web ; se renouvelle à 99 $ par an. <a href="https://athemes.com/pricing/merchant/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **Merchant Pro, Professional (10 websites) : 159 $ par an.** 10 sites web ; se renouvelle à 199 $ par an. <a href="https://athemes.com/pricing/merchant/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **Merchant Pro, Agency (100 websites) : 319 $ par an.** 100 sites web ; se renouvelle à 399 $ par an. <a href="https://athemes.com/pricing/merchant/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
 
 Les formules d’Empora se trouvent sur la [page des tarifs](/pricing).
 

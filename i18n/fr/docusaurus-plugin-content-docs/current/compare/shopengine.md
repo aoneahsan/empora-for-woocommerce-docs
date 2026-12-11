@@ -14,10 +14,10 @@ Un constructeur et une extension de modules WooCommerce pour Elementor, de Wpmet
 
 ## Ce que cela coûte chez eux {#what-it-costs-there}
 
-- **Single (1 site) : $50 par an.** 1 site, 1 an de mises à jour. La page affiche aussi $59. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
-- **5 Sites : $111 par an.** 5 sites, 1 an de mises à jour. La page affiche aussi $149. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
-- **Unlimited : $194 par an.** Sites illimités, 1 an de mises à jour. La page affiche aussi $299. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
-- **Single - Lifetime : $127 en un seul paiement.** 1 site, achat unique. La page affiche aussi $149. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **Single (1 site) : 50 $ par an.** 1 site, 1 an de mises à jour. La page affiche aussi 59 $. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **5 Sites : 111 $ par an.** 5 sites, 1 an de mises à jour. La page affiche aussi 149 $. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **Unlimited : 194 $ par an.** Sites illimités, 1 an de mises à jour. La page affiche aussi 299 $. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **Single - Lifetime : 127 $ en un seul paiement.** 1 site, achat unique. La page affiche aussi 149 $. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
 
 Les formules d’Empora se trouvent sur la [page des tarifs](/pricing).
 

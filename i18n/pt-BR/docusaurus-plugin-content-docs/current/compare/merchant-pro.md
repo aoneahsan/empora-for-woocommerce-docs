@@ -14,9 +14,9 @@ Um plugin de módulos da aThemes focado em conversão, que o site deles descreve
 
 ## Quanto custa lá {#what-it-costs-there}
 
-- **Merchant Pro, Personal (1 website): $79 por ano.** 1 site; renova por $99 por ano. <a href="https://athemes.com/pricing/merchant/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
-- **Merchant Pro, Professional (10 websites): $159 por ano.** 10 sites; renova por $199 por ano. <a href="https://athemes.com/pricing/merchant/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
-- **Merchant Pro, Agency (100 websites): $319 por ano.** 100 sites; renova por $399 por ano. <a href="https://athemes.com/pricing/merchant/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **Merchant Pro, Personal (1 website): US$ 79 por ano.** 1 site; renova por US$ 99 por ano. <a href="https://athemes.com/pricing/merchant/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **Merchant Pro, Professional (10 websites): US$ 159 por ano.** 10 sites; renova por US$ 199 por ano. <a href="https://athemes.com/pricing/merchant/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **Merchant Pro, Agency (100 websites): US$ 319 por ano.** 100 sites; renova por US$ 399 por ano. <a href="https://athemes.com/pricing/merchant/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
 
 Os planos do próprio Empora estão na [página de preços](/pricing).
 

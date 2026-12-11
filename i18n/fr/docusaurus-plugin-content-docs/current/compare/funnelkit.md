@@ -14,10 +14,10 @@ Une suite de paiement, de tunnels de vente et d’automatisation marketing pour 
 
 ## Ce que cela coûte chez eux {#what-it-costs-there}
 
-- **Basic : $99.50 par an.** 1 site. Prix de lancement, normalement $129 ; se renouvelle au prix plein. <a href="https://funnelkit.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
-- **Plus : $149.50 par an.** 2 sites. Prix de lancement, normalement $299 ; se renouvelle au prix plein. <a href="https://funnelkit.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
-- **Professional : $199.50 par an.** 3 sites. Prix de lancement, normalement $399 ; se renouvelle au prix plein. <a href="https://funnelkit.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
-- **Elite : $299.50 par an.** 30 sites. Prix de lancement, normalement $599 ; se renouvelle au prix plein. <a href="https://funnelkit.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **Basic : 99,50 $ par an.** 1 site. Prix de lancement, normalement 129 $ ; se renouvelle au prix plein. <a href="https://funnelkit.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **Plus : 149,50 $ par an.** 2 sites. Prix de lancement, normalement 299 $ ; se renouvelle au prix plein. <a href="https://funnelkit.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **Professional : 199,50 $ par an.** 3 sites. Prix de lancement, normalement 399 $ ; se renouvelle au prix plein. <a href="https://funnelkit.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **Elite : 299,50 $ par an.** 30 sites. Prix de lancement, normalement 599 $ ; se renouvelle au prix plein. <a href="https://funnelkit.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
 
 Les formules d’Empora se trouvent sur la [page des tarifs](/pricing).
 

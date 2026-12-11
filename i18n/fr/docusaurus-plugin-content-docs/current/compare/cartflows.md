@@ -14,9 +14,9 @@ Un créateur de tunnels de vente pour WooCommerce dont la formule supérieure aj
 
 ## Ce que cela coûte chez eux {#what-it-costs-there}
 
-- **CartFlows Starter : $99 par an.** 1 site web. Se renouvelle à $149 par an. <a href="https://cartflows.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
-- **CartFlows Pro : $199 par an.** 3 sites web. Se renouvelle à $299 par an ; aussi $699 en un seul paiement. <a href="https://cartflows.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
-- **CartFlows Suite : $299 par an.** 30 sites web, 6 extensions. Se renouvelle à $449 par an ; aussi $999 en un seul paiement. <a href="https://cartflows.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **CartFlows Starter : 99 $ par an.** 1 site web. Se renouvelle à 149 $ par an. <a href="https://cartflows.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **CartFlows Pro : 199 $ par an.** 3 sites web. Se renouvelle à 299 $ par an ; aussi 699 $ en un seul paiement. <a href="https://cartflows.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **CartFlows Suite : 299 $ par an.** 30 sites web, 6 extensions. Se renouvelle à 449 $ par an ; aussi 999 $ en un seul paiement. <a href="https://cartflows.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
 
 Les formules d’Empora se trouvent sur la [page des tarifs](/pricing).
 

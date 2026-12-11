@@ -14,9 +14,9 @@ Un pass annuel pour toutes les extensions de Barn2 (19 listées), dont les table
 
 ## Ce que cela coûte chez eux {#what-it-costs-there}
 
-- **1 Site : $399 par an.** 19 extensions, 1 site. <a href="https://barn2.com/wordpress-plugins/all-access/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
-- **5 Sites : $499 par an.** 19 extensions, 5 sites. <a href="https://barn2.com/wordpress-plugins/all-access/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
-- **50 Sites : $699 par an.** 19 extensions, 50 sites. <a href="https://barn2.com/wordpress-plugins/all-access/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **1 Site : 399 $ par an.** 19 extensions, 1 site. <a href="https://barn2.com/wordpress-plugins/all-access/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **5 Sites : 499 $ par an.** 19 extensions, 5 sites. <a href="https://barn2.com/wordpress-plugins/all-access/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **50 Sites : 699 $ par an.** 19 extensions, 50 sites. <a href="https://barn2.com/wordpress-plugins/all-access/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
 
 Les formules d’Empora se trouvent sur la [page des tarifs](/pricing).
 

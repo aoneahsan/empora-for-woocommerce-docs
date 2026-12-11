@@ -1,0 +1,47 @@
+---
+id: funnelkit
+title: "FunnelKit से Empora पर आना"
+description: "FunnelKit और Empora में क्या फ़र्क है, 2026-12-08 को उनके पेजों से पढ़ी गई कीमतों के साथ, और WooCommerce स्टोर को Empora पर लाने के चरण।"
+sidebar_position: 4
+keywords:
+  - funnelkit alternative
+  - move from funnelkit
+---
+
+WooCommerce के लिए चेकआउट, फ़नल और मार्केटिंग ऑटोमेशन का सुइट, साइटों की संख्या के हिसाब से सालाना प्लान में बिकता है।
+
+**आखिरी जांच 2026-12-08।** <a href="https://funnelkit.com/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://empora.aoneahsan.com/compare/funnelkit) पर है।
+
+## वहां कितना खर्च आता है {#what-it-costs-there}
+
+- **Basic: $99.50 प्रति वर्ष।** 1 साइट। शुरुआती कीमत, आम तौर पर $129; पूरी कीमत पर रिन्यू होता है। <a href="https://funnelkit.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">यह हमने कहां पढ़ा</a>।
+- **Plus: $149.50 प्रति वर्ष।** 2 साइटें। शुरुआती, आम तौर पर $299; पूरी कीमत पर रिन्यू होता है। <a href="https://funnelkit.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">यह हमने कहां पढ़ा</a>।
+- **Professional: $199.50 प्रति वर्ष।** 3 साइटें। शुरुआती, आम तौर पर $399; पूरी कीमत पर रिन्यू होता है। <a href="https://funnelkit.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">यह हमने कहां पढ़ा</a>।
+- **Elite: $299.50 प्रति वर्ष।** 30 साइटें। शुरुआती, आम तौर पर $599; पूरी कीमत पर रिन्यू होता है। <a href="https://funnelkit.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">यह हमने कहां पढ़ा</a>।
+
+Empora के अपने प्लान [प्राइसिंग पेज](/pricing) पर हैं।
+
+## Empora में हर काम कहां जाता है {#where-each-job-goes-in-empora}
+
+| उनके पेजों पर लिखा है | Empora का मॉड्यूल |
+|---|---|
+| डायनैमिक प्राइसिंग और थोक छूट | [डायनैमिक प्राइसिंग और थोक छूट](/modules/reference/dynamic-pricing) |
+| छोड़े गए कार्ट के रिमाइंडर ईमेल | [छोड़े गए कार्ट के रिमाइंडर ईमेल](/modules/reference/abandoned-cart) |
+| ऑर्डर बंप और अपसेल | [ऑर्डर बंप और अपसेल](/modules/reference/upsells) |
+| कई चरणों वाला चेकआउट (क्लासिक चेकआउट) | [कई चरणों वाला चेकआउट (क्लासिक चेकआउट)](/modules/reference/multi-step-checkout) |
+
+## Empora पर कैसे आएं {#moving-across}
+
+Empora में FunnelKit की सेटिंग्स इंपोर्ट करने का कोई टूल नहीं है। उन्हें मॉड्यूल-दर-मॉड्यूल फिर से भरना होता है, इसलिए यह काम आपके स्टोर की स्टेजिंग कॉपी पर करना सबसे सुरक्षित है।
+
+1. FunnelKit में जो कुछ आपके इस्तेमाल में है, उसकी सूची बनाएं: ऊपर की तालिका शुरुआत के लिए है, और पूरी सूची आपकी अपनी सेटिंग्स स्क्रीन पर मिलती है।
+2. स्टेजिंग कॉपी पर [Empora इंस्टॉल करें](/getting-started/installation)।
+3. अगर किसी काम के लिए पेड मॉड्यूल चाहिए, तो [अपना लाइसेंस चालू करें](/getting-started/activating-your-license)।
+4. उन कामों के मॉड्यूल [चालू और कॉन्फ़िगर करें](/modules/configuring-modules), और साथ-साथ अपनी सेटिंग्स भरते जाएं।
+5. एक टेस्ट ऑर्डर दें और कुल रकम, ईमेल और ऑर्डर का रिकॉर्ड जांचें।
+6. स्टेजिंग कॉपी पर FunnelKit निष्क्रिय करें और एक और टेस्ट ऑर्डर दें। जब वह सही निकले, तो यही चरण लाइव स्टोर पर दोहराएं।
+
+## किसके लिए FunnelKit बेहतर है {#when-funnelkit-is-the-better-choice}
+
+- जिस स्टोर का मुख्य काम फ़नल है: नियमों वाले इंजन के साथ वन-क्लिक अपसेल, A/B टेस्टिंग और विज़ुअल ऑटोमेशन बिल्डर उनके प्राइसिंग पेज पर लिस्ट हैं और Empora के अपसेल मॉड्यूल से गहरे जाते हैं।
+- जिस स्टोर को उसी प्रोडक्ट के अंदर ईमेल और SMS ब्रॉडकास्ट और 60 या ज़्यादा ऐप इंटीग्रेशन चाहिए (Professional और ऊपर)।

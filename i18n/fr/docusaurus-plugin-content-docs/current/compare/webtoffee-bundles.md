@@ -14,9 +14,9 @@ Un éditeur d’extensions dont les lots regroupent à prix réduit ses extensio
 
 ## Ce que cela coûte chez eux {#what-it-costs-there}
 
-- **WooCommerce Starter Bundle : $200 par an.** 4 extensions, affiché à $286. Licence pour un seul site par extension, se renouvelle au prix plein. <a href="https://www.webtoffee.com/bundle-packs/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
-- **WooCommerce Coupons & Gift Cards Bundle : $113 par an.** 2 extensions, affiché à $188. <a href="https://www.webtoffee.com/bundle-packs/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
-- **WooCommerce Promotion Bundle : $194 par an.** 3 extensions, affiché à $277. <a href="https://www.webtoffee.com/bundle-packs/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **WooCommerce Starter Bundle : 200 $ par an.** 4 extensions, affiché à 286 $. Licence pour un seul site par extension, se renouvelle au prix plein. <a href="https://www.webtoffee.com/bundle-packs/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **WooCommerce Coupons & Gift Cards Bundle : 113 $ par an.** 2 extensions, affiché à 188 $. <a href="https://www.webtoffee.com/bundle-packs/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **WooCommerce Promotion Bundle : 194 $ par an.** 3 extensions, affiché à 277 $. <a href="https://www.webtoffee.com/bundle-packs/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
 
 Les formules d’Empora se trouvent sur la [page des tarifs](/pricing).
 

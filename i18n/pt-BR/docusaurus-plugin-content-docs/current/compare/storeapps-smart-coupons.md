@@ -14,7 +14,7 @@ A StoreApps vende 29 plugins de WooCommerce, a maioria um a um; o Smart Coupons 
 
 ## Quanto custa lá {#what-it-costs-there}
 
-- **Smart Coupons, Single Annual: $99 por ano.** Um site. <a href="https://www.storeapps.org/product/smart-coupons/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **Smart Coupons, Single Annual: US$ 99 por ano.** Um site. <a href="https://www.storeapps.org/product/smart-coupons/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
 
 Os planos do próprio Empora estão na [página de preços](/pricing).
 
@@ -39,4 +39,4 @@ O Empora não tem importador para as configurações do StoreApps Smart Coupons.
 ## Quando o StoreApps Smart Coupons é a melhor escolha {#when-storeapps-smart-coupons-is-the-better-choice}
 
 - Uma loja que quer um motor de cupons maduro: vales-presente agendados, crédito na loja, cupons por URL e variações de compre X e leve Y estão descritos na página do produto.
-- Uma loja que precisa exatamente de uma dessas tarefas por $99 por ano em um site.
+- Uma loja que precisa exatamente de uma dessas tarefas por US$ 99 por ano em um site.

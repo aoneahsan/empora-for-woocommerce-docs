@@ -14,11 +14,11 @@ La voie officielle : chaque tâche est une extension payante distincte de la p
 
 ## Ce que cela coûte chez eux {#what-it-costs-there}
 
-- **WooCommerce Subscriptions, 1-year plan : $279 par an.** Formule de 2 ans : $446.40. <a href="https://woocommerce.com/products/woocommerce-subscriptions/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
-- **WooCommerce Bookings, 1-year plan : $249 par an.** Formule de 2 ans : $398.40. <a href="https://woocommerce.com/products/woocommerce-bookings/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
-- **Dynamic Pricing, 1-year plan : $129 par an.** Formule de 2 ans : $206.40. <a href="https://woocommerce.com/products/dynamic-pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
-- **Gift Cards, 1-year plan : $79 par an.** Formule de 2 ans : $126.40. <a href="https://woocommerce.com/products/gift-cards/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
-- **Points and Rewards, 1-year plan : $179 par an.** Formule de 2 ans : $286.40. <a href="https://woocommerce.com/products/woocommerce-points-and-rewards/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **WooCommerce Subscriptions, 1-year plan : 279 $ par an.** Formule de 2 ans : 446,40 $. <a href="https://woocommerce.com/products/woocommerce-subscriptions/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **WooCommerce Bookings, 1-year plan : 249 $ par an.** Formule de 2 ans : 398,40 $. <a href="https://woocommerce.com/products/woocommerce-bookings/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **Dynamic Pricing, 1-year plan : 129 $ par an.** Formule de 2 ans : 206,40 $. <a href="https://woocommerce.com/products/dynamic-pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **Gift Cards, 1-year plan : 79 $ par an.** Formule de 2 ans : 126,40 $. <a href="https://woocommerce.com/products/gift-cards/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **Points and Rewards, 1-year plan : 179 $ par an.** Formule de 2 ans : 286,40 $. <a href="https://woocommerce.com/products/woocommerce-points-and-rewards/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
 
 Les formules d’Empora se trouvent sur la [page des tarifs](/pricing).
 

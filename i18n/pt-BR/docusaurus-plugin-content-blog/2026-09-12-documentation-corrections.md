@@ -46,8 +46,8 @@ passivo da própria loja e pode expirar.
 Os limites de quantos produtos, pedidos e clientes os módulos do Empora processam foram removidos dos planos Free, Starter
 e Professional. Agora os cinco planos são ilimitados nessas três contagens.
 
-Os preços, o número de sites e o número de módulos não mudaram: Free $0 (1 site, 7 módulos), Starter $19 (27 módulos),
-Professional $49 (48 módulos), Business $99 (3 sites, 68 módulos), Enterprise $299 (sites ilimitados, todos os 78).
+Os preços, o número de sites e o número de módulos não mudaram: Free US$ 0 (1 site, 7 módulos), Starter US$ 19 (27 módulos),
+Professional US$ 49 (48 módulos), Business US$ 99 (3 sites, 68 módulos), Enterprise US$ 299 (sites ilimitados, todos os 78).
 Os limites de importação e exportação também não mudaram: eles continuam sendo a diferença prática entre os planos. Veja
 [Planos e preços](/pricing).
 

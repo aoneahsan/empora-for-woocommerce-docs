@@ -14,9 +14,9 @@ Um plugin tudo-em-um de longa data, com um núcleo gratuito no WordPress.org e u
 
 ## Quanto custa lá {#what-it-costs-there}
 
-- **Personal (1 site): $149 por ano.** 1 site, cobrança anual. <a href="https://booster.io/buy-booster/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
-- **Developer (5 sites): $249 por ano.** 5 sites, cobrança anual. <a href="https://booster.io/buy-booster/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
-- **Agency (50 sites): $499 por ano.** 50 sites, cobrança anual. <a href="https://booster.io/buy-booster/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **Personal (1 site): US$ 149 por ano.** 1 site, cobrança anual. <a href="https://booster.io/buy-booster/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **Developer (5 sites): US$ 249 por ano.** 5 sites, cobrança anual. <a href="https://booster.io/buy-booster/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **Agency (50 sites): US$ 499 por ano.** 50 sites, cobrança anual. <a href="https://booster.io/buy-booster/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
 - **Free: grátis.** O plugin básico. <a href="https://booster.io/free-vs-elite/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
 
 Os planos do próprio Empora estão na [página de preços](/pricing).

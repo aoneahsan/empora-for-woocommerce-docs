@@ -14,9 +14,9 @@ Um criador de funis para WooCommerce cujo plano mais alto traz junto um plugin d
 
 ## Quanto custa lá {#what-it-costs-there}
 
-- **CartFlows Starter: $99 por ano.** 1 site. Renova por $149 por ano. <a href="https://cartflows.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
-- **CartFlows Pro: $199 por ano.** 3 sites. Renova por $299 por ano; também $699 em pagamento único. <a href="https://cartflows.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
-- **CartFlows Suite: $299 por ano.** 30 sites, 6 plugins. Renova por $449 por ano; também $999 em pagamento único. <a href="https://cartflows.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **CartFlows Starter: US$ 99 por ano.** 1 site. Renova por US$ 149 por ano. <a href="https://cartflows.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **CartFlows Pro: US$ 199 por ano.** 3 sites. Renova por US$ 299 por ano; também US$ 699 em pagamento único. <a href="https://cartflows.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **CartFlows Suite: US$ 299 por ano.** 30 sites, 6 plugins. Renova por US$ 449 por ano; também US$ 999 em pagamento único. <a href="https://cartflows.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
 
 Os planos do próprio Empora estão na [página de preços](/pricing).
 

@@ -14,10 +14,10 @@ Um plugin de módulos e construtor de páginas para WooCommerce com um nível gr
 
 ## Quanto custa lá {#what-it-costs-there}
 
-- **Plus (5 websites): $99 por ano.** 5 sites, 1 ano de atualizações. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
-- **Growth (100 websites): $199 por ano.** 100 sites, 1 ano de atualizações. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
-- **Growth One Time (100 websites): $399 em pagamento único.** 100 sites, atualizações vitalícias; promoção por tempo limitado $299. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
-- **Half-Year Haven (5 websites): $59 por 6 meses.** 5 sites, 6 meses de atualizações; promoção $39. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **Plus (5 websites): US$ 99 por ano.** 5 sites, 1 ano de atualizações. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **Growth (100 websites): US$ 199 por ano.** 100 sites, 1 ano de atualizações. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **Growth One Time (100 websites): US$ 399 em pagamento único.** 100 sites, atualizações vitalícias; promoção por tempo limitado US$ 299. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
+- **Half-Year Haven (5 websites): US$ 59 por 6 meses.** 5 sites, 6 meses de atualizações; promoção US$ 39. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Onde lemos isto</a>.
 
 Os planos do próprio Empora estão na [página de preços](/pricing).
 

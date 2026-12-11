@@ -14,9 +14,9 @@ Une extension tout-en-un présente depuis longtemps, avec un noyau gratuit sur W
 
 ## Ce que cela coûte chez eux {#what-it-costs-there}
 
-- **Personal (1 site) : $149 par an.** 1 site, facturation annuelle. <a href="https://booster.io/buy-booster/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
-- **Developer (5 sites) : $249 par an.** 5 sites, facturation annuelle. <a href="https://booster.io/buy-booster/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
-- **Agency (50 sites) : $499 par an.** 50 sites, facturation annuelle. <a href="https://booster.io/buy-booster/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **Personal (1 site) : 149 $ par an.** 1 site, facturation annuelle. <a href="https://booster.io/buy-booster/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **Developer (5 sites) : 249 $ par an.** 5 sites, facturation annuelle. <a href="https://booster.io/buy-booster/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **Agency (50 sites) : 499 $ par an.** 50 sites, facturation annuelle. <a href="https://booster.io/buy-booster/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
 - **Free : gratuit.** L’extension de base. <a href="https://booster.io/free-vs-elite/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
 
 Les formules d’Empora se trouvent sur la [page des tarifs](/pricing).

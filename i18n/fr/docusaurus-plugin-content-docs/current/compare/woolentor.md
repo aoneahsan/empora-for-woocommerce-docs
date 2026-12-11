@@ -14,10 +14,10 @@ Une extension de modules et un constructeur de pages pour WooCommerce, avec un n
 
 ## Ce que cela coûte chez eux {#what-it-costs-there}
 
-- **Plus (5 websites) : $99 par an.** 5 sites web, 1 an de mises à jour. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
-- **Growth (100 websites) : $199 par an.** 100 sites web, 1 an de mises à jour. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
-- **Growth One Time (100 websites) : $399 en un seul paiement.** 100 sites web, mises à jour à vie ; promotion temporaire à $299. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
-- **Half-Year Haven (5 websites) : $59 pour 6 mois.** 5 sites web, 6 mois de mises à jour ; promotion à $39. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **Plus (5 websites) : 99 $ par an.** 5 sites web, 1 an de mises à jour. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **Growth (100 websites) : 199 $ par an.** 100 sites web, 1 an de mises à jour. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **Growth One Time (100 websites) : 399 $ en un seul paiement.** 100 sites web, mises à jour à vie ; promotion temporaire à 299 $. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
+- **Half-Year Haven (5 websites) : 59 $ pour 6 mois.** 5 sites web, 6 mois de mises à jour ; promotion à 39 $. <a href="https://woolentor.com/pricing/" rel="noopener noreferrer nofollow" target="_blank">Où nous l’avons lu</a>.
 
 Les formules d’Empora se trouvent sur la [page des tarifs](/pricing).
 
