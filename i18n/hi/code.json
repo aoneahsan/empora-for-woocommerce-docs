@@ -1,0 +1,1405 @@
+{
+  "nav.aboutDeveloper": {
+    "message": "डेवलपर के बारे में"
+  },
+  "aboutDeveloper.heading": {
+    "message": "Ahsan Mahmood का बनाया"
+  },
+  "aboutDeveloper.lead": {
+    "message": "Ahsan ने Empora इसलिए बनाया कि एक WooCommerce दुकान दर्जनों प्लगइन की जगह एक ही प्लगइन पर चल सके, जबकि हर प्लगइन का अपना लाइसेंस और अपने अपडेट होते हैं।"
+  },
+  "aboutDeveloper.timeline.firstCommit": {
+    "message": "पहला कमिट: प्लगइन, वेब ऐप और मोबाइल ऐप, एक ही रिपॉज़िटरी में।"
+  },
+  "aboutDeveloper.timeline.licenceService": {
+    "message": "लाइसेंस सेवा शुरू हुई, अपने अलग Laravel ऐप के रूप में।"
+  },
+  "aboutDeveloper.timeline.wordpressOrg": {
+    "message": "प्लगइन को WordPress.org डायरेक्टरी के लिए तैयार किया गया। वह अभी वहां लिस्ट नहीं है।"
+  },
+  "aboutDeveloper.timeline.docsSite": {
+    "message": "दस्तावेज़ों की साइट शुरू हुई।"
+  },
+  "aboutDeveloper.timeline.live": {
+    "message": "वेब ऐप, दस्तावेज़ और हमारा ईमेल लाइव हुए।"
+  },
+  "aboutDeveloper.timeline.modules": {
+    "message": "मॉड्यूल की सूची 82 पर तय हुई।"
+  },
+  "aboutDeveloper.timeline.googleOnly": {
+    "message": "साइन-इन सिर्फ़ Google से होने लगा।"
+  },
+  "aboutDeveloper.timeline.pages": {
+    "message": "वेब ऐप Cloudflare Pages पर आ गया।"
+  },
+  "aboutDeveloper.timeline.ztools": {
+    "message": "Empora का टूल पेज लोगों को ZTools पर भेजने लगा।"
+  },
+  "aboutDeveloper.timeline.whiteLabel": {
+    "message": "व्हाइट-लेबल लाइसेंस और सोर्स बायआउट उपलब्ध हुए।"
+  },
+  "aboutDeveloper.built.pluginTitle": {
+    "message": "प्लगइन"
+  },
+  "aboutDeveloper.built.plugin": {
+    "message": "React एडमिन के साथ PHP, GPL संस्करण 2 या उसके बाद के संस्करण के तहत। आपके ऑर्डर और ग्राहक आपके अपने WordPress डेटाबेस में रहते हैं।"
+  },
+  "aboutDeveloper.built.serverTitle": {
+    "message": "हमारा सर्वर"
+  },
+  "aboutDeveloper.built.server": {
+    "message": "यह लाइसेंस जांच, अपडेट चैनल और आपका खाता चलाता है। कोई स्टोर जुड़ने पर यह उस स्टोर की कनेक्शन कुंजी एन्क्रिप्ट करके रखता है और आपके डैशबोर्ड के लिए स्टोर के आंकड़ों का सारांश पढ़ता है।"
+  },
+  "aboutDeveloper.built.dashboardTitle": {
+    "message": "डैशबोर्ड"
+  },
+  "aboutDeveloper.built.dashboard": {
+    "message": "एक React ऐप, जिसके सार्वजनिक पेज पहले से रेंडर होते हैं, इसलिए वे JavaScript के बिना भी पढ़े जा सकते हैं। साइन-इन सिर्फ़ Google से होता है।"
+  },
+  "aboutDeveloper.built.emailTitle": {
+    "message": "ईमेल"
+  },
+  "aboutDeveloper.built.email": {
+    "message": "प्लगइन के ईमेल आपकी अपनी WordPress साइट से जाते हैं। आपके Empora खाते के ईमेल, जैसे आपकी लाइसेंस कुंजी, हमारे सर्वर से आते हैं।"
+  },
+  "aboutDeveloper.built.promotionsTitle": {
+    "message": "प्रचार"
+  },
+  "aboutDeveloper.built.promotions": {
+    "message": "Empora सिर्फ़ Zaions के दूसरे प्रोडक्ट का प्रचार करता है। कोई बाहरी विज्ञापन नेटवर्क नहीं है।"
+  },
+  "aboutDeveloper.built.hostingTitle": {
+    "message": "होस्टिंग"
+  },
+  "aboutDeveloper.built.hosting": {
+    "message": "वेब ऐप Cloudflare Pages पर, दस्तावेज़ GitHub Pages पर और लाइसेंस सेवा अपने अलग होस्ट पर चलती है।"
+  },
+  "ecosystem.breadcrumb.home": {
+    "message": "होम"
+  },
+  "aboutDeveloper.role": {
+    "message": "वे Zaions के संस्थापक और डेवलपर हैं। Zaions ही Empora और इस साइट पर दिए गए बाकी प्रोडक्ट बनाती है।"
+  },
+  "aboutDeveloper.portfolio": {
+    "message": "Ahsan का पोर्टफ़ोलियो देखें"
+  },
+  "aboutDeveloper.idea.heading": {
+    "message": "Empora के पीछे का विचार"
+  },
+  "aboutDeveloper.idea.body": {
+    "message": "दर्जनों की जगह एक WooCommerce प्लगइन: इंस्टॉल करने को एक प्लगइन, संभालने को एक लाइसेंस कुंजी और दुकान की हर ज़रूरत के लिए एक ही कीमत।"
+  },
+  "aboutDeveloper.idea.holdsTitle": {
+    "message": "आज क्या सच है"
+  },
+  "aboutDeveloper.idea.holds": {
+    "message": "Empora एक ही प्लगइन है, और आपके स्टोर पर एक लाइसेंस कुंजी से पूरा चलता है।"
+  },
+  "aboutDeveloper.idea.notYetTitle": {
+    "message": "क्या अभी नहीं"
+  },
+  "aboutDeveloper.idea.notYet": {
+    "message": "एक ही कीमत। अभी {plans} प्लान हैं, और सभी {modules} मॉड्यूल सिर्फ़ Enterprise में आते हैं।"
+  },
+  "aboutDeveloper.timeline.heading": {
+    "message": "Empora यहां तक कैसे पहुंचा"
+  },
+  "aboutDeveloper.timeline.source": {
+    "message": "कोड के इतिहास और हमारे रिलीज़ रिकॉर्ड से"
+  },
+  "aboutDeveloper.built.heading": {
+    "message": "यह कैसे बना है"
+  },
+  "aboutDeveloper.more.heading": {
+    "message": "Ahsan और Zaions से और"
+  },
+  "ecosystem.pageTitle": {
+    "message": "Zaions के प्रोडक्ट"
+  },
+  "aboutDeveloper.more.ecosystemNote": {
+    "message": "टीम का बनाया बाकी सब कुछ"
+  },
+  "aboutDeveloper.more.projects": {
+    "message": "Ahsan के प्रोजेक्ट"
+  },
+  "aboutDeveloper.contact.heading": {
+    "message": "संपर्क"
+  },
+  "aboutDeveloper.contact.body": {
+    "message": "Questions about Empora reach the team through the {support}. For anything else, use the {contact}."
+  },
+  "aboutDeveloper.contact.support": {
+    "message": "support page"
+  },
+  "aboutDeveloper.contact.contact": {
+    "message": "contact page"
+  },
+  "apps.title": {
+    "message": "Empora पाएं"
+  },
+  "apps.description": {
+    "message": "Every place Empora is released: the dashboard and these docs."
+  },
+  "apps.lead": {
+    "message": "Run your Empora plan from the dashboard, and keep these docs a tab away while you set up your store."
+  },
+  "apps.current": {
+    "message": "You're reading it"
+  },
+  "ecosystem.pageIntro": {
+    "message": "Empora उन प्रोडक्ट में से एक है जिन्हें Ahsan Mahmood, Zaions में बनाते हैं। बाकी प्रोडक्ट यहां हैं, हर एक का परिचय दुकान चलाने या बनाने वाले की नज़र से लिखा गया है।"
+  },
+  "ecosystem.views.list": {
+    "message": "सूची"
+  },
+  "ecosystem.views.table": {
+    "message": "तालिका"
+  },
+  "ecosystem.views.grid": {
+    "message": "ग्रिड"
+  },
+  "ecosystem.table.caption": {
+    "message": "Zaions के प्रोडक्ट: हर एक क्या करता है, कहां चलता है और उसके लिंक"
+  },
+  "ecosystem.table.product": {
+    "message": "प्रोडक्ट"
+  },
+  "ecosystem.table.does": {
+    "message": "क्या करता है"
+  },
+  "ecosystem.table.platforms": {
+    "message": "प्लेटफ़ॉर्म"
+  },
+  "ecosystem.table.links": {
+    "message": "लिंक"
+  },
+  "ecosystem.views.announce": {
+    "message": "{view} view, {count} products."
+  },
+  "ecosystem.views.label": {
+    "message": "व्यू"
+  },
+  "ecosystem.count": {
+    "message": "{count} products, in alphabetical order."
+  },
+  "home.features.freeCore.title": {
+    "message": "Free core, no licence needed"
+  },
+  "home.features.freeCore.body": {
+    "message": "{count} core modules work indefinitely without a licence. They run on your WordPress install and do not expire.",
+    "description": "{count} is the number of free core modules"
+  },
+  "home.features.premium.title": {
+    "message": "Premium modules on demand"
+  },
+  "home.features.premium.body": {
+    "message": "A paid license unlocks advanced shipping, payment gateways, advanced taxes, bulk edit, every field in import and export, and extended reports — enable only what your store needs."
+  },
+  "home.features.storefront.title": {
+    "message": "Conversion-focused storefront"
+  },
+  "home.features.storefront.body": {
+    "message": "Gift cards, rewards points, subscriptions, bookings, multi-currency, waitlists, recently-viewed, recommendations, smart coupons, and more — built to lift revenue."
+  },
+  "home.features.backOffice.title": {
+    "message": "Back-office automation"
+  },
+  "home.features.backOffice.body": {
+    "message": "Email automation, shipment tracking, invoicing, abandoned-cart recovery, scheduled reports, and bulk product/order tooling reduce manual work."
+  },
+  "home.features.hpos.title": {
+    "message": "HPOS-compatible"
+  },
+  "home.features.hpos.body": {
+    "message": "Empora declares full compatibility with WooCommerce High-Performance Order Storage, so it stays fast on the current WooCommerce data model."
+  },
+  "home.features.admin.title": {
+    "message": "One unified admin"
+  },
+  "home.features.admin.body": {
+    "message": "A React-powered admin panel collects every module behind a clean Modules grid and a single Settings store, with a Dashboard that shows license + module status at a glance."
+  },
+  "home.tagline": {
+    "message": "The complete WooCommerce toolkit — product filters, reviews, wishlist, shipping, payments, gift cards, subscriptions, and more."
+  },
+  "home.cta.quickStart": {
+    "message": "Quick Start — 5 min"
+  },
+  "home.cta.installation": {
+    "message": "Installation"
+  },
+  "home.cta.allModules": {
+    "message": "All {count} modules",
+    "description": "{count} is the number of modules in the catalogue"
+  },
+  "home.getEmpora": {
+    "message": "Empora पाएं"
+  },
+  "home.allApps": {
+    "message": "All apps →",
+    "description": "The arrow points the way the text reads: right-to-left languages turn it round (←)"
+  },
+  "home.madeBy": {
+    "message": "Made by {team} — {site}",
+    "description": "{team} links to the team page; {site} is the product's address, never translated"
+  },
+  "home.madeBy.team": {
+    "message": "the Empora team"
+  },
+  "home.title": {
+    "message": "{site} — the complete WooCommerce toolkit",
+    "description": "{site} is the site name"
+  },
+  "home.description": {
+    "message": "Documentation for Empora for WooCommerce: install the free plugin, activate a premium license, and configure {count} modules covering filters, reviews, wishlist, shipping, payments, gift cards, subscriptions, and more.",
+    "description": "{count} is the number of modules in the catalogue"
+  },
+  "sitemap.blog.title": {
+    "message": "Empora posts"
+  },
+  "sitemap.blog.description": {
+    "message": "One part of the Empora toolkit per post, from product filters to subscriptions."
+  },
+  "sitemap.blog.tag": {
+    "message": "blog"
+  },
+  "sitemap.blog.name": {
+    "message": "Blog"
+  },
+  "sitemap.blog.tags": {
+    "message": "blog, posts"
+  },
+  "sitemap.title": {
+    "message": "साइटमैप"
+  },
+  "sitemap.description": {
+    "message": "Every page on the Empora for WooCommerce documentation site, grouped and searchable, plus the machine-readable sitemap and RSS feed."
+  },
+  "sitemap.lede": {
+    "message": "Every page on this documentation site, grouped by what you are trying to do. {count} pages in total.",
+    "description": "{count} is the number of pages listed"
+  },
+  "sitemap.machine.heading": {
+    "message": "Machine-readable versions"
+  },
+  "sitemap.machine.sitemap": {
+    "message": "the XML sitemap search engines read to discover every URL on this site. Regenerated on every build."
+  },
+  "sitemap.machine.feed": {
+    "message": "the RSS feed of release notes. Subscribe in any feed reader to get new versions without checking back. {page}.",
+    "description": "{page} is a link to the feed as a page"
+  },
+  "sitemap.machine.feedPage": {
+    "message": "Read it as a page"
+  },
+  "sitemap.machine.llms": {
+    "message": "a plain-text map of this site written for AI assistants and coding agents."
+  },
+  "sitemap.machine.robots": {
+    "message": "the crawl policy, including which AI crawlers are permitted."
+  },
+  "sitemap.search.placeholder": {
+    "message": "Search these pages…"
+  },
+  "sitemap.search.label": {
+    "message": "Search the sitemap"
+  },
+  "sitemap.search.count": {
+    "message": "{shown} of {total} pages match.",
+    "description": "{shown} pages match the search, out of {total}"
+  },
+  "sitemap.search.none": {
+    "message": "No pages match that search."
+  },
+  "ui.link.opensInNewTab": {
+    "message": "(नए टैब में खुलता है)"
+  },
+  "ecosystem.platforms": {
+    "message": "प्लेटफ़ॉर्म"
+  },
+  "promotions.visit": {
+    "message": "{name} देखें"
+  },
+  "ecosystem.detailsLabel": {
+    "message": "विवरण: {name}"
+  },
+  "ecosystem.details": {
+    "message": "विवरण"
+  },
+  "ecosystem.breadcrumb.label": {
+    "message": "पेज का रास्ता"
+  },
+  "ecosystem.detail.docs": {
+    "message": "{name} के दस्तावेज़ पढ़ें"
+  },
+  "ecosystem.detail.facts": {
+    "message": "इस्तेमाल किए गए तथ्य"
+  },
+  "ecosystem.detail.checked": {
+    "message": "{date} को {host} से मिलान किया गया।"
+  },
+  "ecosystem.detail.back": {
+    "message": "Zaions के सभी प्रोडक्ट"
+  },
+  "ecosystem.paused": {
+    "message": "कैरोसेल रुका हुआ है।"
+  },
+  "ecosystem.playing": {
+    "message": "कैरोसेल चल रहा है।"
+  },
+  "ecosystem.title": {
+    "message": "Zaions के और प्रोडक्ट"
+  },
+  "ecosystem.seeAll": {
+    "message": "Zaions के सभी प्रोडक्ट देखें"
+  },
+  "ecosystem.subtitle": {
+    "message": "Empora बनाने वाली टीम के दूसरे प्रोडक्ट, हर एक का परिचय दुकान चलाने वाले की नज़र से।"
+  },
+  "ecosystem.previous": {
+    "message": "पिछला प्रोडक्ट"
+  },
+  "ecosystem.position": {
+    "message": "{total} में से {current}"
+  },
+  "ecosystem.next": {
+    "message": "अगला प्रोडक्ट"
+  },
+  "ecosystem.playLabel": {
+    "message": "कैरोसेल चलाएं"
+  },
+  "ecosystem.pauseLabel": {
+    "message": "कैरोसेल रोकें"
+  },
+  "ecosystem.play": {
+    "message": "चलाएं"
+  },
+  "ecosystem.pause": {
+    "message": "रोकें"
+  },
+  "ecosystem.slideLabel": {
+    "message": "{total} में से {current}: {name}"
+  },
+  "feed.files.rss": {
+    "message": "RSS 2.0 — paste this address into any feed reader."
+  },
+  "feed.files.atom": {
+    "message": "the same releases as an Atom feed."
+  },
+  "feed.files.json": {
+    "message": "the same releases as JSON Feed."
+  },
+  "feed.files.posts": {
+    "message": "the posts, as RSS."
+  },
+  "feed.title": {
+    "message": "फ़ीड"
+  },
+  "feed.description": {
+    "message": "Every Empora for WooCommerce release note, newest first, with the RSS, Atom and JSON feeds to subscribe to."
+  },
+  "feed.lede": {
+    "message": "Every release note for Empora for WooCommerce, newest first. Subscribe to a feed below to hear about new versions without checking back."
+  },
+  "feed.subscribe": {
+    "message": "Subscribe"
+  },
+  "feed.posts": {
+    "message": "Posts"
+  },
+  "feed.releases": {
+    "message": "Releases ({count})",
+    "description": "{count} is the number of release notes"
+  },
+  "feed.category.release": {
+    "message": "release"
+  },
+  "feed.category.documentation": {
+    "message": "documentation"
+  },
+  "feed.category.modules": {
+    "message": "modules"
+  },
+  "plans.limit.products": {
+    "message": "प्रोडक्ट"
+  },
+  "plans.limit.orders": {
+    "message": "ऑर्डर"
+  },
+  "plans.limit.customers": {
+    "message": "ग्राहक"
+  },
+  "plans.price.free": {
+    "message": "Free",
+    "description": "The price cell of a plan that costs nothing"
+  },
+  "plans.price.perMonth": {
+    "message": "{price}/month"
+  },
+  "plans.limit.unlimited": {
+    "message": "असीमित"
+  },
+  "plans.limit.notIncluded": {
+    "message": "शामिल नहीं"
+  },
+  "plans.sites.unlimited": {
+    "message": "असीमित साइटें"
+  },
+  "plans.sites.count": {
+    "message": "1 site|{count} sites",
+    "description": "Plural forms joined by |, in the order of the language’s plural categories; {count} is a number"
+  },
+  "plans.table.plan": {
+    "message": "Plan"
+  },
+  "plans.table.price": {
+    "message": "Price"
+  },
+  "plans.table.modules": {
+    "message": "Modules included"
+  },
+  "plans.table.sites": {
+    "message": "Sites"
+  },
+  "plans.table.importExport": {
+    "message": "इंपोर्ट/एक्सपोर्ट"
+  },
+  "plans.importExport.core": {
+    "message": "मुख्य फ़ील्ड"
+  },
+  "plans.importExport.every": {
+    "message": "हर फ़ील्ड"
+  },
+  "modules.category.discovery": {
+    "message": "Storefront & Discovery"
+  },
+  "modules.category.pricing": {
+    "message": "Pricing & Promotions"
+  },
+  "modules.category.checkout": {
+    "message": "Cart, Checkout & Orders"
+  },
+  "modules.category.catalog": {
+    "message": "Product Configuration"
+  },
+  "modules.category.shipping": {
+    "message": "Shipping & Fulfilment"
+  },
+  "modules.category.marketing": {
+    "message": "Marketing & Loyalty"
+  },
+  "modules.category.ops": {
+    "message": "Inventory & Operations"
+  },
+  "modules.category.integrations": {
+    "message": "Integrations & Payments"
+  },
+  "modules.search.placeholder": {
+    "message": "Search modules…"
+  },
+  "modules.search.label": {
+    "message": "Search modules by name"
+  },
+  "modules.filter.plan.label": {
+    "message": "Included in"
+  },
+  "modules.filter.plan.aria": {
+    "message": "Filter by plan"
+  },
+  "modules.filter.plan.any": {
+    "message": "Any plan"
+  },
+  "modules.filter.plan.andBelow": {
+    "message": "{plan} and below",
+    "description": "A plan filter option; {plan} is a plan name (Free, Starter…), never translated"
+  },
+  "modules.filter.category.label": {
+    "message": "श्रेणी"
+  },
+  "modules.filter.category.aria": {
+    "message": "Filter by category"
+  },
+  "modules.filter.category.all": {
+    "message": "सभी श्रेणियां"
+  },
+  "modules.count": {
+    "message": "Showing {shown} of {total} modules.",
+    "description": "{shown} is a bold number; {total} is the number of modules in the catalogue"
+  },
+  "modules.empty": {
+    "message": "No modules match that search."
+  },
+  "modules.table.module": {
+    "message": "Module"
+  },
+  "modules.table.lowestPlan": {
+    "message": "Lowest plan"
+  },
+  "modules.table.status": {
+    "message": "Status"
+  },
+  "modules.status.available": {
+    "message": "Available"
+  },
+  "modules.status.notInRelease": {
+    "message": "Not in 1.0"
+  },
+  "languageSwitch.footer.prefix": {
+    "message": "Language:",
+    "description": "Read aloud before the current language on the footer language button"
+  },
+  "sitemap.group.guides.name": {
+    "message": "Guides"
+  },
+  "sitemap.group.guides.blurb": {
+    "message": "Task-shaped walkthroughs for the modules people set up first."
+  },
+  "sitemap.page.guides.product-filters.title": {
+    "message": "Product filters"
+  },
+  "sitemap.page.guides.product-filters.description": {
+    "message": "Set up AJAX filtering on shop and category pages."
+  },
+  "sitemap.page.guides.product-filters.tags": {
+    "message": "filters, ajax, shop page, facets",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.guides.reviews-wishlist-compare.title": {
+    "message": "Reviews, wishlist & compare"
+  },
+  "sitemap.page.guides.reviews-wishlist-compare.description": {
+    "message": "The three storefront modules that need no license and the least setup."
+  },
+  "sitemap.page.guides.reviews-wishlist-compare.tags": {
+    "message": "reviews, wishlist, compare",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.guides.dynamic-pricing.title": {
+    "message": "Dynamic pricing"
+  },
+  "sitemap.page.guides.dynamic-pricing.description": {
+    "message": "Quantity discounts, percentage rules, and how rules resolve together."
+  },
+  "sitemap.page.guides.dynamic-pricing.tags": {
+    "message": "pricing, discounts, bulk, rules",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.guides.gift-cards-and-rewards.title": {
+    "message": "Gift cards & rewards"
+  },
+  "sitemap.page.guides.gift-cards-and-rewards.description": {
+    "message": "Issuing gift cards and running a points programme."
+  },
+  "sitemap.page.guides.gift-cards-and-rewards.tags": {
+    "message": "gift cards, vouchers, rewards, loyalty, points",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.group.plans-help.name": {
+    "message": "Plans & help"
+  },
+  "sitemap.group.plans-help.blurb": {
+    "message": "What things cost, what to do when something breaks, and how to reach a human."
+  },
+  "sitemap.page.pricing.title": {
+    "message": "Plans & pricing"
+  },
+  "sitemap.page.pricing.description": {
+    "message": "The five tiers, their module counts, site counts and limits."
+  },
+  "sitemap.page.pricing.tags": {
+    "message": "pricing, plans, cost, license, free tier",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.troubleshooting.title": {
+    "message": "समस्याएं सुलझाना"
+  },
+  "sitemap.page.troubleshooting.description": {
+    "message": "Fixes for the failures that come up most, in diagnosis order."
+  },
+  "sitemap.page.troubleshooting.tags": {
+    "message": "problems, errors, fix, debug, conflict",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.faq.title": {
+    "message": "FAQ"
+  },
+  "sitemap.page.faq.description": {
+    "message": "Short answers to the questions asked most often."
+  },
+  "sitemap.page.faq.tags": {
+    "message": "faq, questions, answers",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.support.title": {
+    "message": "Support & contact"
+  },
+  "sitemap.page.support.description": {
+    "message": "Where to write, what to include, and how to arrange a paid plan."
+  },
+  "sitemap.page.support.tags": {
+    "message": "support, contact, help, bug report",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.changelog.title": {
+    "message": "बदलाव सूची"
+  },
+  "sitemap.page.changelog.description": {
+    "message": "Release notes for every version, newest first."
+  },
+  "sitemap.page.changelog.tags": {
+    "message": "changelog, releases, versions, updates",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.group.for-developers.name": {
+    "message": "For developers"
+  },
+  "sitemap.group.for-developers.blurb": {
+    "message": "Your own Empora account from a script, an assistant or a server of yours, and two-factor sign-in."
+  },
+  "sitemap.page.developers.title": {
+    "message": "Empora for developers"
+  },
+  "sitemap.page.developers.description": {
+    "message": "The three ways in, what each reaches and never reaches, and the limits on each plan."
+  },
+  "sitemap.page.developers.tags": {
+    "message": "developers, api, mcp, webhooks",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.developers.access-keys.title": {
+    "message": "Access keys"
+  },
+  "sitemap.page.developers.access-keys.description": {
+    "message": "Make a key that reads only what you tick, replace it, and move from older keys."
+  },
+  "sitemap.page.developers.access-keys.tags": {
+    "message": "access key, em_pat, scopes",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.developers.api.title": {
+    "message": "The Empora API"
+  },
+  "sitemap.page.developers.api.description": {
+    "message": "Every route with curl examples: licences, sites, plan and store connections."
+  },
+  "sitemap.page.developers.api.tags": {
+    "message": "api, rest, openapi, curl",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.developers.assistants.title": {
+    "message": "Assistants"
+  },
+  "sitemap.page.developers.assistants.description": {
+    "message": "Connect Claude, ChatGPT, Claude Code or Cursor, and choose what each may do."
+  },
+  "sitemap.page.developers.assistants.tags": {
+    "message": "mcp, claude, chatgpt, cursor",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.developers.webhooks.title": {
+    "message": "Webhooks"
+  },
+  "sitemap.page.developers.webhooks.description": {
+    "message": "Every event, sample deliveries, and checking the signature in Node or PHP."
+  },
+  "sitemap.page.developers.webhooks.tags": {
+    "message": "webhooks, signature, php, node",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.developers.two-factor.title": {
+    "message": "Two-factor sign-in"
+  },
+  "sitemap.page.developers.two-factor.description": {
+    "message": "Codes from your phone, recovery codes, a remembered browser and a lost phone."
+  },
+  "sitemap.page.developers.two-factor.tags": {
+    "message": "two-factor, 2fa, security, recovery codes",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.developers.changelog.title": {
+    "message": "Developers changelog"
+  },
+  "sitemap.page.developers.changelog.description": {
+    "message": "What changed in the API, assistants, webhooks and two-factor, and when."
+  },
+  "sitemap.page.developers.changelog.tags": {
+    "message": "changelog, api changes",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.group.reference.name": {
+    "message": "Reference"
+  },
+  "sitemap.group.reference.blurb": {
+    "message": "The technical detail: versions, architecture, APIs and data handling."
+  },
+  "sitemap.page.reference.requirements.title": {
+    "message": "Requirements & compatibility"
+  },
+  "sitemap.page.reference.requirements.description": {
+    "message": "Version floors, HPOS, hosting, multisite and browser support."
+  },
+  "sitemap.page.reference.requirements.tags": {
+    "message": "requirements, php, wordpress, woocommerce, hpos",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.reference.architecture.title": {
+    "message": "Architecture"
+  },
+  "sitemap.page.reference.architecture.description": {
+    "message": "How the plugin is put together and why modules load the way they do."
+  },
+  "sitemap.page.reference.architecture.tags": {
+    "message": "architecture, internals, design, performance",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.reference.rest-api.title": {
+    "message": "REST API"
+  },
+  "sitemap.page.reference.rest-api.description": {
+    "message": "The plugin REST namespace, authentication and response shape."
+  },
+  "sitemap.page.reference.rest-api.tags": {
+    "message": "rest, api, endpoints, developers",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.reference.license-api.title": {
+    "message": "License API"
+  },
+  "sitemap.page.reference.license-api.description": {
+    "message": "Activation, validation and deactivation against the license service."
+  },
+  "sitemap.page.reference.license-api.tags": {
+    "message": "license api, activation, entitlements",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.reference.privacy-and-data.title": {
+    "message": "Privacy & data handling"
+  },
+  "sitemap.page.reference.privacy-and-data.description": {
+    "message": "What data the plugin stores, what leaves the site, and what is removed."
+  },
+  "sitemap.page.reference.privacy-and-data.tags": {
+    "message": "privacy, gdpr, data, external services",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.about-the-team.title": {
+    "message": "About the Empora team"
+  },
+  "sitemap.page.about-the-team.description": {
+    "message": "Who makes Empora and how to reach the team."
+  },
+  "sitemap.page.about-the-team.tags": {
+    "message": "team, about, contact",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.about-developer.title": {
+    "message": "डेवलपर के बारे में"
+  },
+  "sitemap.page.about-developer.description": {
+    "message": "Ahsan built Empora so a WooCommerce shop could run on one plugin instead of dozens."
+  },
+  "sitemap.page.about-developer.tags": {
+    "message": "developer, ahsan mahmood, aoneahsan, zaions, about",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.ecosystem.title": {
+    "message": "Zaions के प्रोडक्ट"
+  },
+  "sitemap.page.ecosystem.description": {
+    "message": "The other products Ahsan Mahmood builds at Zaions, each written up from a shop’s side."
+  },
+  "sitemap.page.ecosystem.tags": {
+    "message": "zaions, products, ecosystem, more from zaions",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.group.getting-started.name": {
+    "message": "शुरुआत"
+  },
+  "sitemap.group.getting-started.blurb": {
+    "message": "Install the plugin, switch on your first module, and unlock the premium ones."
+  },
+  "sitemap.page.intro.title": {
+    "message": "Introduction"
+  },
+  "sitemap.page.intro.description": {
+    "message": "What Empora is, who it is for, and how the plugin, site and API fit together."
+  },
+  "sitemap.page.intro.tags": {
+    "message": "overview, about, start here",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.getting-started.installation.title": {
+    "message": "Installation"
+  },
+  "sitemap.page.getting-started.installation.description": {
+    "message": "Requirements and the ZIP upload install, plus what happens on activation."
+  },
+  "sitemap.page.getting-started.installation.tags": {
+    "message": "install, setup, zip, requirements",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.getting-started.quick-start.title": {
+    "message": "Quick start"
+  },
+  "sitemap.page.getting-started.quick-start.description": {
+    "message": "Enable and configure your first module in about five minutes."
+  },
+  "sitemap.page.getting-started.quick-start.tags": {
+    "message": "quick start, first steps, tutorial",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.getting-started.activating-your-license.title": {
+    "message": "Activating your license"
+  },
+  "sitemap.page.getting-started.activating-your-license.description": {
+    "message": "Enter a key, unlock premium modules, and manage which sites use a seat."
+  },
+  "sitemap.page.getting-started.activating-your-license.tags": {
+    "message": "license, activation, key, sites",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.group.moving-to-empora.name": {
+    "message": "Moving to Empora"
+  },
+  "sitemap.group.moving-to-empora.blurb": {
+    "message": "Coming from another plugin: what it costs there, where each job goes here, and the steps."
+  },
+  "sitemap.page.compare.title": {
+    "message": "Moving to Empora from another plugin"
+  },
+  "sitemap.page.compare.description": {
+    "message": "Fourteen other plugins and bundles, with dated prices read from their own pages."
+  },
+  "sitemap.page.compare.tags": {
+    "message": "compare, alternatives, migrate, switch",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.group.white-label-licensing.name": {
+    "message": "White-label & licensing"
+  },
+  "sitemap.group.white-label-licensing.blurb": {
+    "message": "Running Empora under your own brand, or buying its private source outright."
+  },
+  "sitemap.page.white-label.title": {
+    "message": "White-label & licensing"
+  },
+  "sitemap.page.white-label.description": {
+    "message": "What a licence covers, what stays GPL, and the buyout. Prices live on the website."
+  },
+  "sitemap.page.white-label.tags": {
+    "message": "white label, licence, buyout, resell",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.white-label.what-you-get.title": {
+    "message": "What you get, part by part"
+  },
+  "sitemap.page.white-label.what-you-get.description": {
+    "message": "The WordPress plugin and the dashboard web app, and what each covers."
+  },
+  "sitemap.page.white-label.what-you-get.tags": {
+    "message": "plugin, dashboard, parts",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.white-label.setup.title": {
+    "message": "Setting up your deployment"
+  },
+  "sitemap.page.white-label.setup.description": {
+    "message": "Domain, brand, build and the licence file a deployment serves."
+  },
+  "sitemap.page.white-label.setup.tags": {
+    "message": "setup, domain, brand",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.white-label.updates-and-renewals.title": {
+    "message": "अपडेट और रिन्यूअल"
+  },
+  "sitemap.page.white-label.updates-and-renewals.description": {
+    "message": "What an update is, when the included months end, and how renewals count."
+  },
+  "sitemap.page.white-label.updates-and-renewals.tags": {
+    "message": "updates, renewal",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.white-label.verify-a-licence.title": {
+    "message": "Verifying a licence"
+  },
+  "sitemap.page.white-label.verify-a-licence.description": {
+    "message": "Check a licence by key or by domain, and what each answer means."
+  },
+  "sitemap.page.white-label.verify-a-licence.tags": {
+    "message": "verify, key, domain",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.white-label.faq.title": {
+    "message": "White-label questions"
+  },
+  "sitemap.page.white-label.faq.description": {
+    "message": "The questions agencies, hosts and platforms ask before licensing Empora."
+  },
+  "sitemap.page.white-label.faq.tags": {
+    "message": "faq, questions",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.group.modules.name": {
+    "message": "Modules"
+  },
+  "sitemap.group.modules.blurb": {
+    "message": "The {count} modules: what exists, what each plan unlocks, and how to switch them on."
+  },
+  "sitemap.page.modules.overview.title": {
+    "message": "Modules overview"
+  },
+  "sitemap.page.modules.overview.description": {
+    "message": "How modules work and a tour of the catalogue by area."
+  },
+  "sitemap.page.modules.overview.tags": {
+    "message": "modules, features, catalogue",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.modules.reference.title": {
+    "message": "Module reference"
+  },
+  "sitemap.page.modules.reference.description": {
+    "message": "All {count} modules with search and filters, and the plan each one belongs to."
+  },
+  "sitemap.page.modules.reference.tags": {
+    "message": "module list, reference, search, plans",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.modules.free-core.title": {
+    "message": "Free core modules"
+  },
+  "sitemap.page.modules.free-core.description": {
+    "message": "The eight modules that work forever without a license."
+  },
+  "sitemap.page.modules.free-core.tags": {
+    "message": "free, core, no license",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.modules.premium.title": {
+    "message": "प्रीमियम मॉड्यूल"
+  },
+  "sitemap.page.modules.premium.description": {
+    "message": "The headline modules a paid plan unlocks, and what each is for."
+  },
+  "sitemap.page.modules.premium.tags": {
+    "message": "premium, paid, license",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.modules.configuring-modules.title": {
+    "message": "मॉड्यूल कॉन्फ़िगर करना"
+  },
+  "sitemap.page.modules.configuring-modules.description": {
+    "message": "The Modules grid, the unified Settings page, and enabling safely."
+  },
+  "sitemap.page.modules.configuring-modules.tags": {
+    "message": "settings, configuration, enable, disable",
+    "description": "Search words for this page, comma-separated"
+  },
+  "platforms.web.name": {
+    "message": "Empora डैशबोर्ड"
+  },
+  "platforms.web.title": {
+    "message": "Your Empora account"
+  },
+  "platforms.web.text": {
+    "message": "Plans, licences and the modules you switch on for your WooCommerce store, in one dashboard."
+  },
+  "platforms.web.cta": {
+    "message": "Open Empora"
+  },
+  "platforms.docs.name": {
+    "message": "दस्तावेज़"
+  },
+  "platforms.docs.title": {
+    "message": "These docs"
+  },
+  "platforms.docs.text": {
+    "message": "Installation, a quick start, and a page for each of the {count} modules.",
+    "description": "{count} is the number of modules in the catalogue"
+  },
+  "platforms.docs.cta": {
+    "message": "दस्तावेज़ पढ़ें"
+  },
+  "blogList.dateRange": {
+    "message": "from {first} to {last}",
+    "description": "The first and last post dates a list page covers"
+  },
+  "blogList.pageTitle": {
+    "message": "{blog}, page {page} of {total}",
+    "description": "A later list page’s title; {blog} is the blog’s title"
+  },
+  "blogList.pageDescription.dated": {
+    "message": "{description} Page {page} of {total}, {dates}.",
+    "description": "{description} is the blog’s description; {dates} is one date or a range"
+  },
+  "blogList.pageDescription": {
+    "message": "{description} Page {page} of {total}."
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "Languages",
+    "description": "The label for the mobile language switcher dropdown"
+  },
+  "languageSwitch.header.label": {
+    "message": "Language: {language}",
+    "description": "The header globe, read aloud: the word \"Language\" and the current language in its own script"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "This page crashed.",
+    "description": "The title of the fallback page when the page crashed"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "Scroll back to top",
+    "description": "The ARIA label for the back to top button"
+  },
+  "theme.blog.archive.title": {
+    "message": "Archive",
+    "description": "The page & hero title of the blog archive page"
+  },
+  "theme.blog.archive.description": {
+    "message": "Archive",
+    "description": "The page & hero description of the blog archive page"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "ब्लॉग सूची पेज नेविगेशन",
+    "description": "The ARIA label for the blog pagination"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "नए एंट्रीज़",
+    "description": "The label used to navigate to the newer blog posts page (previous page)"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "पुराने एंट्रीज़",
+    "description": "The label used to navigate to the older blog posts page (next page)"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "ब्लॉग पोस्ट पेज नेविगेशन",
+    "description": "The ARIA label for the blog posts pagination"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "नए पोस्ट",
+    "description": "The blog post button label to navigate to the newer/previous post"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "पुराने पोस्ट",
+    "description": "The blog post button label to navigate to the older/next post"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "सारे टैग देखें",
+    "description": "The label of the link targeting the tag list page"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "system mode",
+    "description": "The name for the system color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "light mode",
+    "description": "The name for the light color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "dark mode",
+    "description": "The name for the dark color mode"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "Switch between dark and light mode (currently {mode})",
+    "description": "The ARIA label for the color mode toggle"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "Breadcrumbs",
+    "description": "The ARIA label for the breadcrumbs"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "डॉक्स पेज",
+    "description": "The ARIA label for the docs pagination"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "पिछ्ला",
+    "description": "The label used to navigate to the previous doc"
+  },
+  "theme.docs.paginator.next": {
+    "message": "अगला",
+    "description": "The label used to navigate to the next doc"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "One doc tagged|{count} docs tagged",
+    "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged} with \"{tagName}\"",
+    "description": "The title of the page for a docs tag"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "Version: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "यह {siteTitle} {versionLabel} वर्जन के लिए प्रकाशित डॉक्यूमेंटेशन है।",
+    "description": "The label used to tell the user that he's browsing an unreleased doc version"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "यह {siteTitle} {versionLabel} के लिए डॉक्यूमेंटेशन है, जिसे अब सक्रिय रूप से नहीं बनाए रखा गया है।",
+    "description": "The label used to tell the user that he's browsing an unmaintained doc version"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "अप-टू-डेट डॉक्यूमेंटेशन के लिए {latestVersionLink} ({versionLabel}) देखें।",
+    "description": "The label used to tell the user to check the latest version"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "सबसे नया वर्जन",
+    "description": "The label used for the latest version suggestion link label"
+  },
+  "theme.common.editThisPage": {
+    "message": "इस पेज को बदलें",
+    "description": "The link label to edit the current page"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "{heading} का सीधा लिंक",
+    "description": "Title for link to heading"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " {date} पर",
+    "description": "The words used to describe on which date a page has been last updated"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " {user} द्वारा",
+    "description": "The words used to describe by who the page has been last updated"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "आखरी अपडेट{atDate}{byUser}",
+    "description": "The sentence used to display when a page has been last updated, and by who"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "Versions",
+    "description": "The label for the navbar versions dropdown on mobile view"
+  },
+  "theme.NotFound.title": {
+    "message": "पेज नहीं मिला",
+    "description": "The title of the 404 page"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "टैग:",
+    "description": "The label alongside a tag list"
+  },
+  "theme.admonition.caution": {
+    "message": "caution",
+    "description": "The default label used for the Caution admonition (:::caution)"
+  },
+  "theme.admonition.danger": {
+    "message": "danger",
+    "description": "The default label used for the Danger admonition (:::danger)"
+  },
+  "theme.admonition.info": {
+    "message": "info",
+    "description": "The default label used for the Info admonition (:::info)"
+  },
+  "theme.admonition.note": {
+    "message": "note",
+    "description": "The default label used for the Note admonition (:::note)"
+  },
+  "theme.admonition.tip": {
+    "message": "tip",
+    "description": "The default label used for the Tip admonition (:::tip)"
+  },
+  "theme.admonition.warning": {
+    "message": "warning",
+    "description": "The default label used for the Warning admonition (:::warning)"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "बंद करे",
+    "description": "The ARIA label for close button of announcement bar"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "नया ब्लॉग पोस्ट नेविगेशन",
+    "description": "The ARIA label for recent posts in the blog sidebar"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "Expand sidebar category '{label}'",
+    "description": "The ARIA label to expand the sidebar category"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "Collapse sidebar category '{label}'",
+    "description": "The ARIA label to collapse the sidebar category"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(opens in new tab)",
+    "description": "The ARIA label for the external link icon"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "Main",
+    "description": "The ARIA label for the main navigation"
+  },
+  "theme.NotFound.p1": {
+    "message": "हमें वह नहीं मिला, जिसकी आपको तलाश थी।",
+    "description": "The first paragraph of the 404 page"
+  },
+  "theme.NotFound.p2": {
+    "message": "कृपया उस साइट के मालिक से संपर्क करें जिसने आपको मूल URL से जोड़ा है और उन्हें बताएं कि उनका लिंक टूट गया है।",
+    "description": "The 2nd paragraph of the 404 page"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "इस पेज पर",
+    "description": "The label used by the button on the collapsible TOC component"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "एक मिनट में पढ़ें|{readingTime} मिनट में पढ़ें",
+    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.post.readMore": {
+    "message": "और पढ़ें",
+    "description": "The label used in blog post item excerpts to link to full blog posts"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "Read more about {title}",
+    "description": "The ARIA label for the link to full blog posts from excerpts"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "Toggle word wrap",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "कॉपी",
+    "description": "The copy button label on code blocks"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "कॉपीड",
+    "description": "The copied button label on code blocks"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "क्लिपबोर्ड पर कोड कॉपी करें",
+    "description": "The ARIA label for copy code blocks button"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "Home page",
+    "description": "The ARIA label for the home page in the breadcrumbs"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "साइडबार बंद करें",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "साइडबार बंद करें",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "Docs sidebar",
+    "description": "The ARIA label for the sidebar navigation"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "Close navigation bar",
+    "description": "The ARIA label for close button of mobile sidebar"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← मुख्य मेनू में वापस जाएं",
+    "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "Toggle navigation bar",
+    "description": "The ARIA label for hamburger menu button of mobile navigation"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "Expand the dropdown",
+    "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "Collapse the dropdown",
+    "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "साइडबार खोलें",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "साइडबार खोलें",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "No results"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "See all results outside \"{context}\""
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "See all results within \"{context}\""
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "See all results"
+  },
+  "theme.SearchBar.label": {
+    "message": "Search",
+    "description": "The ARIA label and placeholder for search button"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Search results for \"{query}\"",
+    "description": "The search page title for non-empty query"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Search the documentation",
+    "description": "The search page title for empty query"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "Everywhere"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "1 document found|{count} documents found",
+    "description": "Pluralized label for \"{count} documents found\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "No documents were found",
+    "description": "The paragraph for empty search result"
+  },
+  "theme.blog.post.plurals": {
+    "message": "एक पोस्ट|{count} पोस्ट",
+    "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} पोस्ट \"{tagName}\" टैग के साथ",
+    "description": "The title of the page for a blog tag"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}",
+    "description": "The title of the page for a blog author"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "Authors",
+    "description": "The title of the authors page"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "View All Authors",
+    "description": "The label of the link targeting the blog authors page"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "This author has not written any posts yet.",
+    "description": "The text for authors with 0 blog post"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "Unlisted page",
+    "description": "The unlisted content banner title"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "This page is unlisted. Search engines will not index it, and only users having a direct link can access it.",
+    "description": "The unlisted content banner message"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "Draft page",
+    "description": "The draft content banner title"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "This page is a draft. It will only be visible in dev and be excluded from the production build.",
+    "description": "The draft content banner message"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "1 item|{count} items",
+    "description": "The default description for a category card in the generated index about how many items this category includes"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "Try again",
+    "description": "The label of the button to try again rendering when the React error boundary captures an error"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "मुख्य कंटेंट तक स्किप करें",
+    "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "टैग",
+    "description": "The title of the tag list page"
+  }
+}

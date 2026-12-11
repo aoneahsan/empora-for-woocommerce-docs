@@ -1,0 +1,1405 @@
+{
+  "nav.aboutDeveloper": {
+    "message": "À propos du développeur"
+  },
+  "aboutDeveloper.heading": {
+    "message": "Créé par Ahsan Mahmood"
+  },
+  "aboutDeveloper.lead": {
+    "message": "Ahsan a créé Empora pour qu’une boutique WooCommerce puisse fonctionner avec une seule extension au lieu de dizaines, chacune avec sa propre licence et ses propres mises à jour."
+  },
+  "aboutDeveloper.timeline.firstCommit": {
+    "message": "Le premier commit : l’extension, l’application web et l’application mobile, dans un seul dépôt."
+  },
+  "aboutDeveloper.timeline.licenceService": {
+    "message": "Le service de licences démarre, comme une application Laravel à part."
+  },
+  "aboutDeveloper.timeline.wordpressOrg": {
+    "message": "L’extension est préparée pour l’annuaire de WordPress.org. Elle n’y est pas encore publiée."
+  },
+  "aboutDeveloper.timeline.docsSite": {
+    "message": "Le site de documentation démarre."
+  },
+  "aboutDeveloper.timeline.live": {
+    "message": "L’application web, la documentation et nos e-mails sont mis en ligne."
+  },
+  "aboutDeveloper.timeline.modules": {
+    "message": "La liste des modules est fixée à 82."
+  },
+  "aboutDeveloper.timeline.googleOnly": {
+    "message": "La connexion passe exclusivement par Google."
+  },
+  "aboutDeveloper.timeline.pages": {
+    "message": "L’application web passe sur Cloudflare Pages."
+  },
+  "aboutDeveloper.timeline.ztools": {
+    "message": "La page d’outils d’Empora commence à renvoyer vers ZTools."
+  },
+  "aboutDeveloper.timeline.whiteLabel": {
+    "message": "Les licences en marque blanche et le rachat du code source sont proposés."
+  },
+  "aboutDeveloper.built.pluginTitle": {
+    "message": "L’extension"
+  },
+  "aboutDeveloper.built.plugin": {
+    "message": "PHP avec une administration en React, sous licence GPL, version 2 ou ultérieure. Vos commandes et vos clients restent dans votre propre base de données WordPress."
+  },
+  "aboutDeveloper.built.serverTitle": {
+    "message": "Notre serveur"
+  },
+  "aboutDeveloper.built.server": {
+    "message": "Il gère la vérification des licences, le canal de mise à jour et votre compte. Quand vous connectez une boutique, il conserve la clé de connexion de cette boutique, chiffrée, et lit un résumé de ses chiffres pour votre tableau de bord."
+  },
+  "aboutDeveloper.built.dashboardTitle": {
+    "message": "Le tableau de bord"
+  },
+  "aboutDeveloper.built.dashboard": {
+    "message": "Une application React dont les pages publiques sont prérendues, si bien qu’elles se lisent sans JavaScript. La connexion se fait uniquement avec Google."
+  },
+  "aboutDeveloper.built.emailTitle": {
+    "message": "E-mail"
+  },
+  "aboutDeveloper.built.email": {
+    "message": "Les e-mails de l’extension partent de votre propre site WordPress. Les e-mails de votre compte Empora, comme votre clé de licence, viennent de notre serveur."
+  },
+  "aboutDeveloper.built.promotionsTitle": {
+    "message": "Promotions"
+  },
+  "aboutDeveloper.built.promotions": {
+    "message": "Empora ne fait la promotion que d’autres produits Zaions. Il n’y a aucune régie publicitaire tierce."
+  },
+  "aboutDeveloper.built.hostingTitle": {
+    "message": "Hébergement"
+  },
+  "aboutDeveloper.built.hosting": {
+    "message": "L’application web fonctionne sur Cloudflare Pages, la documentation sur GitHub Pages et le service de licences sur son propre hébergement."
+  },
+  "ecosystem.breadcrumb.home": {
+    "message": "Accueil"
+  },
+  "aboutDeveloper.role": {
+    "message": "Il est le fondateur et le développeur de Zaions, qui fabrique Empora et les autres produits présentés sur ce site."
+  },
+  "aboutDeveloper.portfolio": {
+    "message": "Voir le portfolio d’Ahsan"
+  },
+  "aboutDeveloper.idea.heading": {
+    "message": "L’idée derrière Empora"
+  },
+  "aboutDeveloper.idea.body": {
+    "message": "Une seule extension WooCommerce au lieu de dizaines : une extension à installer, une clé de licence à conserver et un prix unique pour tout ce dont une boutique a besoin."
+  },
+  "aboutDeveloper.idea.holdsTitle": {
+    "message": "Ce qui est vrai aujourd’hui"
+  },
+  "aboutDeveloper.idea.holds": {
+    "message": "Empora est une seule extension, et une seule clé de licence la couvre sur votre boutique."
+  },
+  "aboutDeveloper.idea.notYetTitle": {
+    "message": "Ce qui ne l’est pas encore"
+  },
+  "aboutDeveloper.idea.notYet": {
+    "message": "Le prix unique. Il existe {plans} formules, et seule Enterprise comprend les {modules} modules."
+  },
+  "aboutDeveloper.timeline.heading": {
+    "message": "Le chemin d’Empora"
+  },
+  "aboutDeveloper.timeline.source": {
+    "message": "D’après l’historique du code et nos notes de version"
+  },
+  "aboutDeveloper.built.heading": {
+    "message": "Comment c’est construit"
+  },
+  "aboutDeveloper.more.heading": {
+    "message": "Plus d’Ahsan et de Zaions"
+  },
+  "ecosystem.pageTitle": {
+    "message": "Les produits de Zaions"
+  },
+  "aboutDeveloper.more.ecosystemNote": {
+    "message": "Tout ce que l’équipe fabrique d’autre"
+  },
+  "aboutDeveloper.more.projects": {
+    "message": "Les projets d’Ahsan"
+  },
+  "aboutDeveloper.contact.heading": {
+    "message": "Contact"
+  },
+  "aboutDeveloper.contact.body": {
+    "message": "Questions about Empora reach the team through the {support}. For anything else, use the {contact}."
+  },
+  "aboutDeveloper.contact.support": {
+    "message": "support page"
+  },
+  "aboutDeveloper.contact.contact": {
+    "message": "contact page"
+  },
+  "apps.title": {
+    "message": "Obtenir Empora"
+  },
+  "apps.description": {
+    "message": "Every place Empora is released: the dashboard and these docs."
+  },
+  "apps.lead": {
+    "message": "Run your Empora plan from the dashboard, and keep these docs a tab away while you set up your store."
+  },
+  "apps.current": {
+    "message": "You're reading it"
+  },
+  "ecosystem.pageIntro": {
+    "message": "Empora est l’un des produits qu’Ahsan Mahmood crée chez Zaions. Voici les autres, chacun présenté du point de vue de quelqu’un qui tient ou construit une boutique."
+  },
+  "ecosystem.views.list": {
+    "message": "Liste"
+  },
+  "ecosystem.views.table": {
+    "message": "Tableau"
+  },
+  "ecosystem.views.grid": {
+    "message": "Grille"
+  },
+  "ecosystem.table.caption": {
+    "message": "Les produits de Zaions : ce que fait chacun, où il fonctionne et ses liens"
+  },
+  "ecosystem.table.product": {
+    "message": "Produit"
+  },
+  "ecosystem.table.does": {
+    "message": "Ce qu’il fait"
+  },
+  "ecosystem.table.platforms": {
+    "message": "Plateformes"
+  },
+  "ecosystem.table.links": {
+    "message": "Liens"
+  },
+  "ecosystem.views.announce": {
+    "message": "{view} view, {count} products."
+  },
+  "ecosystem.views.label": {
+    "message": "Affichage"
+  },
+  "ecosystem.count": {
+    "message": "{count} products, in alphabetical order."
+  },
+  "home.features.freeCore.title": {
+    "message": "Free core, no licence needed"
+  },
+  "home.features.freeCore.body": {
+    "message": "{count} core modules work indefinitely without a licence. They run on your WordPress install and do not expire.",
+    "description": "{count} is the number of free core modules"
+  },
+  "home.features.premium.title": {
+    "message": "Premium modules on demand"
+  },
+  "home.features.premium.body": {
+    "message": "A paid license unlocks advanced shipping, payment gateways, advanced taxes, bulk edit, every field in import and export, and extended reports — enable only what your store needs."
+  },
+  "home.features.storefront.title": {
+    "message": "Conversion-focused storefront"
+  },
+  "home.features.storefront.body": {
+    "message": "Gift cards, rewards points, subscriptions, bookings, multi-currency, waitlists, recently-viewed, recommendations, smart coupons, and more — built to lift revenue."
+  },
+  "home.features.backOffice.title": {
+    "message": "Back-office automation"
+  },
+  "home.features.backOffice.body": {
+    "message": "Email automation, shipment tracking, invoicing, abandoned-cart recovery, scheduled reports, and bulk product/order tooling reduce manual work."
+  },
+  "home.features.hpos.title": {
+    "message": "HPOS-compatible"
+  },
+  "home.features.hpos.body": {
+    "message": "Empora declares full compatibility with WooCommerce High-Performance Order Storage, so it stays fast on the current WooCommerce data model."
+  },
+  "home.features.admin.title": {
+    "message": "One unified admin"
+  },
+  "home.features.admin.body": {
+    "message": "A React-powered admin panel collects every module behind a clean Modules grid and a single Settings store, with a Dashboard that shows license + module status at a glance."
+  },
+  "home.tagline": {
+    "message": "The complete WooCommerce toolkit — product filters, reviews, wishlist, shipping, payments, gift cards, subscriptions, and more."
+  },
+  "home.cta.quickStart": {
+    "message": "Quick Start — 5 min"
+  },
+  "home.cta.installation": {
+    "message": "Installation"
+  },
+  "home.cta.allModules": {
+    "message": "All {count} modules",
+    "description": "{count} is the number of modules in the catalogue"
+  },
+  "home.getEmpora": {
+    "message": "Obtenir Empora"
+  },
+  "home.allApps": {
+    "message": "All apps →",
+    "description": "The arrow points the way the text reads: right-to-left languages turn it round (←)"
+  },
+  "home.madeBy": {
+    "message": "Made by {team} — {site}",
+    "description": "{team} links to the team page; {site} is the product's address, never translated"
+  },
+  "home.madeBy.team": {
+    "message": "the Empora team"
+  },
+  "home.title": {
+    "message": "{site} — the complete WooCommerce toolkit",
+    "description": "{site} is the site name"
+  },
+  "home.description": {
+    "message": "Documentation for Empora for WooCommerce: install the free plugin, activate a premium license, and configure {count} modules covering filters, reviews, wishlist, shipping, payments, gift cards, subscriptions, and more.",
+    "description": "{count} is the number of modules in the catalogue"
+  },
+  "sitemap.blog.title": {
+    "message": "Empora posts"
+  },
+  "sitemap.blog.description": {
+    "message": "One part of the Empora toolkit per post, from product filters to subscriptions."
+  },
+  "sitemap.blog.tag": {
+    "message": "blog"
+  },
+  "sitemap.blog.name": {
+    "message": "Blog"
+  },
+  "sitemap.blog.tags": {
+    "message": "blog, posts"
+  },
+  "sitemap.title": {
+    "message": "Plan du site"
+  },
+  "sitemap.description": {
+    "message": "Every page on the Empora for WooCommerce documentation site, grouped and searchable, plus the machine-readable sitemap and RSS feed."
+  },
+  "sitemap.lede": {
+    "message": "Every page on this documentation site, grouped by what you are trying to do. {count} pages in total.",
+    "description": "{count} is the number of pages listed"
+  },
+  "sitemap.machine.heading": {
+    "message": "Machine-readable versions"
+  },
+  "sitemap.machine.sitemap": {
+    "message": "the XML sitemap search engines read to discover every URL on this site. Regenerated on every build."
+  },
+  "sitemap.machine.feed": {
+    "message": "the RSS feed of release notes. Subscribe in any feed reader to get new versions without checking back. {page}.",
+    "description": "{page} is a link to the feed as a page"
+  },
+  "sitemap.machine.feedPage": {
+    "message": "Read it as a page"
+  },
+  "sitemap.machine.llms": {
+    "message": "a plain-text map of this site written for AI assistants and coding agents."
+  },
+  "sitemap.machine.robots": {
+    "message": "the crawl policy, including which AI crawlers are permitted."
+  },
+  "sitemap.search.placeholder": {
+    "message": "Search these pages…"
+  },
+  "sitemap.search.label": {
+    "message": "Search the sitemap"
+  },
+  "sitemap.search.count": {
+    "message": "{shown} of {total} pages match.",
+    "description": "{shown} pages match the search, out of {total}"
+  },
+  "sitemap.search.none": {
+    "message": "No pages match that search."
+  },
+  "ui.link.opensInNewTab": {
+    "message": "(s’ouvre dans un nouvel onglet)"
+  },
+  "ecosystem.platforms": {
+    "message": "Plateformes"
+  },
+  "promotions.visit": {
+    "message": "Visiter {name}"
+  },
+  "ecosystem.detailsLabel": {
+    "message": "Détails : {name}"
+  },
+  "ecosystem.details": {
+    "message": "Détails"
+  },
+  "ecosystem.breadcrumb.label": {
+    "message": "Fil d’Ariane"
+  },
+  "ecosystem.detail.docs": {
+    "message": "Lire la documentation de {name}"
+  },
+  "ecosystem.detail.facts": {
+    "message": "Les faits utilisés"
+  },
+  "ecosystem.detail.checked": {
+    "message": "Vérifié sur {host} le {date}."
+  },
+  "ecosystem.detail.back": {
+    "message": "Tous les produits de Zaions"
+  },
+  "ecosystem.paused": {
+    "message": "Carrousel en pause."
+  },
+  "ecosystem.playing": {
+    "message": "Carrousel en lecture."
+  },
+  "ecosystem.title": {
+    "message": "Plus de Zaions"
+  },
+  "ecosystem.seeAll": {
+    "message": "Voir tous les produits de Zaions"
+  },
+  "ecosystem.subtitle": {
+    "message": "Les autres produits de l’équipe derrière Empora, chacun décrit pour la personne qui tient une boutique."
+  },
+  "ecosystem.previous": {
+    "message": "Produit précédent"
+  },
+  "ecosystem.position": {
+    "message": "{current} sur {total}"
+  },
+  "ecosystem.next": {
+    "message": "Produit suivant"
+  },
+  "ecosystem.playLabel": {
+    "message": "Relancer le carrousel"
+  },
+  "ecosystem.pauseLabel": {
+    "message": "Mettre le carrousel en pause"
+  },
+  "ecosystem.play": {
+    "message": "Lecture"
+  },
+  "ecosystem.pause": {
+    "message": "Pause"
+  },
+  "ecosystem.slideLabel": {
+    "message": "{current} sur {total} : {name}"
+  },
+  "feed.files.rss": {
+    "message": "RSS 2.0 — paste this address into any feed reader."
+  },
+  "feed.files.atom": {
+    "message": "the same releases as an Atom feed."
+  },
+  "feed.files.json": {
+    "message": "the same releases as JSON Feed."
+  },
+  "feed.files.posts": {
+    "message": "the posts, as RSS."
+  },
+  "feed.title": {
+    "message": "Flux"
+  },
+  "feed.description": {
+    "message": "Every Empora for WooCommerce release note, newest first, with the RSS, Atom and JSON feeds to subscribe to."
+  },
+  "feed.lede": {
+    "message": "Every release note for Empora for WooCommerce, newest first. Subscribe to a feed below to hear about new versions without checking back."
+  },
+  "feed.subscribe": {
+    "message": "Subscribe"
+  },
+  "feed.posts": {
+    "message": "Posts"
+  },
+  "feed.releases": {
+    "message": "Releases ({count})",
+    "description": "{count} is the number of release notes"
+  },
+  "feed.category.release": {
+    "message": "release"
+  },
+  "feed.category.documentation": {
+    "message": "documentation"
+  },
+  "feed.category.modules": {
+    "message": "modules"
+  },
+  "languageSwitch.footer.prefix": {
+    "message": "Language:",
+    "description": "Read aloud before the current language on the footer language button"
+  },
+  "modules.category.discovery": {
+    "message": "Storefront & Discovery"
+  },
+  "modules.category.pricing": {
+    "message": "Pricing & Promotions"
+  },
+  "modules.category.checkout": {
+    "message": "Cart, Checkout & Orders"
+  },
+  "modules.category.catalog": {
+    "message": "Product Configuration"
+  },
+  "modules.category.shipping": {
+    "message": "Shipping & Fulfilment"
+  },
+  "modules.category.marketing": {
+    "message": "Marketing & Loyalty"
+  },
+  "modules.category.ops": {
+    "message": "Inventory & Operations"
+  },
+  "modules.category.integrations": {
+    "message": "Integrations & Payments"
+  },
+  "modules.search.placeholder": {
+    "message": "Search modules…"
+  },
+  "modules.search.label": {
+    "message": "Search modules by name"
+  },
+  "modules.filter.plan.label": {
+    "message": "Included in"
+  },
+  "modules.filter.plan.aria": {
+    "message": "Filter by plan"
+  },
+  "modules.filter.plan.any": {
+    "message": "Any plan"
+  },
+  "modules.filter.plan.andBelow": {
+    "message": "{plan} and below",
+    "description": "A plan filter option; {plan} is a plan name (Free, Starter…), never translated"
+  },
+  "modules.filter.category.label": {
+    "message": "Catégorie"
+  },
+  "modules.filter.category.aria": {
+    "message": "Filter by category"
+  },
+  "modules.filter.category.all": {
+    "message": "Toutes les catégories"
+  },
+  "modules.count": {
+    "message": "Showing {shown} of {total} modules.",
+    "description": "{shown} is a bold number; {total} is the number of modules in the catalogue"
+  },
+  "modules.empty": {
+    "message": "No modules match that search."
+  },
+  "modules.table.module": {
+    "message": "Module"
+  },
+  "modules.table.lowestPlan": {
+    "message": "Lowest plan"
+  },
+  "modules.table.status": {
+    "message": "Status"
+  },
+  "modules.status.available": {
+    "message": "Available"
+  },
+  "modules.status.notInRelease": {
+    "message": "Not in 1.0"
+  },
+  "plans.limit.products": {
+    "message": "Produits"
+  },
+  "plans.limit.orders": {
+    "message": "Commandes"
+  },
+  "plans.limit.customers": {
+    "message": "Clients"
+  },
+  "plans.price.free": {
+    "message": "Free",
+    "description": "The price cell of a plan that costs nothing"
+  },
+  "plans.price.perMonth": {
+    "message": "{price}/month"
+  },
+  "plans.limit.unlimited": {
+    "message": "Illimité"
+  },
+  "plans.limit.notIncluded": {
+    "message": "Non inclus"
+  },
+  "plans.sites.unlimited": {
+    "message": "Sites illimités"
+  },
+  "plans.sites.count": {
+    "message": "1 site|{count} sites",
+    "description": "Plural forms joined by |, in the order of the language’s plural categories; {count} is a number"
+  },
+  "plans.table.plan": {
+    "message": "Plan"
+  },
+  "plans.table.price": {
+    "message": "Price"
+  },
+  "plans.table.modules": {
+    "message": "Modules included"
+  },
+  "plans.table.sites": {
+    "message": "Sites"
+  },
+  "plans.table.importExport": {
+    "message": "Import/export"
+  },
+  "plans.importExport.core": {
+    "message": "Champs de base"
+  },
+  "plans.importExport.every": {
+    "message": "Tous les champs"
+  },
+  "platforms.web.name": {
+    "message": "Tableau de bord Empora"
+  },
+  "platforms.web.title": {
+    "message": "Your Empora account"
+  },
+  "platforms.web.text": {
+    "message": "Plans, licences and the modules you switch on for your WooCommerce store, in one dashboard."
+  },
+  "platforms.web.cta": {
+    "message": "Open Empora"
+  },
+  "platforms.docs.name": {
+    "message": "Documentation"
+  },
+  "platforms.docs.title": {
+    "message": "These docs"
+  },
+  "platforms.docs.text": {
+    "message": "Installation, a quick start, and a page for each of the {count} modules.",
+    "description": "{count} is the number of modules in the catalogue"
+  },
+  "platforms.docs.cta": {
+    "message": "Lire la documentation"
+  },
+  "sitemap.group.guides.name": {
+    "message": "Guides"
+  },
+  "sitemap.group.guides.blurb": {
+    "message": "Task-shaped walkthroughs for the modules people set up first."
+  },
+  "sitemap.page.guides.product-filters.title": {
+    "message": "Product filters"
+  },
+  "sitemap.page.guides.product-filters.description": {
+    "message": "Set up AJAX filtering on shop and category pages."
+  },
+  "sitemap.page.guides.product-filters.tags": {
+    "message": "filters, ajax, shop page, facets",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.guides.reviews-wishlist-compare.title": {
+    "message": "Reviews, wishlist & compare"
+  },
+  "sitemap.page.guides.reviews-wishlist-compare.description": {
+    "message": "The three storefront modules that need no license and the least setup."
+  },
+  "sitemap.page.guides.reviews-wishlist-compare.tags": {
+    "message": "reviews, wishlist, compare",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.guides.dynamic-pricing.title": {
+    "message": "Dynamic pricing"
+  },
+  "sitemap.page.guides.dynamic-pricing.description": {
+    "message": "Quantity discounts, percentage rules, and how rules resolve together."
+  },
+  "sitemap.page.guides.dynamic-pricing.tags": {
+    "message": "pricing, discounts, bulk, rules",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.guides.gift-cards-and-rewards.title": {
+    "message": "Gift cards & rewards"
+  },
+  "sitemap.page.guides.gift-cards-and-rewards.description": {
+    "message": "Issuing gift cards and running a points programme."
+  },
+  "sitemap.page.guides.gift-cards-and-rewards.tags": {
+    "message": "gift cards, vouchers, rewards, loyalty, points",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.group.plans-help.name": {
+    "message": "Plans & help"
+  },
+  "sitemap.group.plans-help.blurb": {
+    "message": "What things cost, what to do when something breaks, and how to reach a human."
+  },
+  "sitemap.page.pricing.title": {
+    "message": "Plans & pricing"
+  },
+  "sitemap.page.pricing.description": {
+    "message": "The five tiers, their module counts, site counts and limits."
+  },
+  "sitemap.page.pricing.tags": {
+    "message": "pricing, plans, cost, license, free tier",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.troubleshooting.title": {
+    "message": "Dépannage"
+  },
+  "sitemap.page.troubleshooting.description": {
+    "message": "Fixes for the failures that come up most, in diagnosis order."
+  },
+  "sitemap.page.troubleshooting.tags": {
+    "message": "problems, errors, fix, debug, conflict",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.faq.title": {
+    "message": "FAQ"
+  },
+  "sitemap.page.faq.description": {
+    "message": "Short answers to the questions asked most often."
+  },
+  "sitemap.page.faq.tags": {
+    "message": "faq, questions, answers",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.support.title": {
+    "message": "Support & contact"
+  },
+  "sitemap.page.support.description": {
+    "message": "Where to write, what to include, and how to arrange a paid plan."
+  },
+  "sitemap.page.support.tags": {
+    "message": "support, contact, help, bug report",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.changelog.title": {
+    "message": "Journal des modifications"
+  },
+  "sitemap.page.changelog.description": {
+    "message": "Release notes for every version, newest first."
+  },
+  "sitemap.page.changelog.tags": {
+    "message": "changelog, releases, versions, updates",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.group.for-developers.name": {
+    "message": "For developers"
+  },
+  "sitemap.group.for-developers.blurb": {
+    "message": "Your own Empora account from a script, an assistant or a server of yours, and two-factor sign-in."
+  },
+  "sitemap.page.developers.title": {
+    "message": "Empora for developers"
+  },
+  "sitemap.page.developers.description": {
+    "message": "The three ways in, what each reaches and never reaches, and the limits on each plan."
+  },
+  "sitemap.page.developers.tags": {
+    "message": "developers, api, mcp, webhooks",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.developers.access-keys.title": {
+    "message": "Access keys"
+  },
+  "sitemap.page.developers.access-keys.description": {
+    "message": "Make a key that reads only what you tick, replace it, and move from older keys."
+  },
+  "sitemap.page.developers.access-keys.tags": {
+    "message": "access key, em_pat, scopes",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.developers.api.title": {
+    "message": "The Empora API"
+  },
+  "sitemap.page.developers.api.description": {
+    "message": "Every route with curl examples: licences, sites, plan and store connections."
+  },
+  "sitemap.page.developers.api.tags": {
+    "message": "api, rest, openapi, curl",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.developers.assistants.title": {
+    "message": "Assistants"
+  },
+  "sitemap.page.developers.assistants.description": {
+    "message": "Connect Claude, ChatGPT, Claude Code or Cursor, and choose what each may do."
+  },
+  "sitemap.page.developers.assistants.tags": {
+    "message": "mcp, claude, chatgpt, cursor",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.developers.webhooks.title": {
+    "message": "Webhooks"
+  },
+  "sitemap.page.developers.webhooks.description": {
+    "message": "Every event, sample deliveries, and checking the signature in Node or PHP."
+  },
+  "sitemap.page.developers.webhooks.tags": {
+    "message": "webhooks, signature, php, node",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.developers.two-factor.title": {
+    "message": "Two-factor sign-in"
+  },
+  "sitemap.page.developers.two-factor.description": {
+    "message": "Codes from your phone, recovery codes, a remembered browser and a lost phone."
+  },
+  "sitemap.page.developers.two-factor.tags": {
+    "message": "two-factor, 2fa, security, recovery codes",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.developers.changelog.title": {
+    "message": "Developers changelog"
+  },
+  "sitemap.page.developers.changelog.description": {
+    "message": "What changed in the API, assistants, webhooks and two-factor, and when."
+  },
+  "sitemap.page.developers.changelog.tags": {
+    "message": "changelog, api changes",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.group.reference.name": {
+    "message": "Reference"
+  },
+  "sitemap.group.reference.blurb": {
+    "message": "The technical detail: versions, architecture, APIs and data handling."
+  },
+  "sitemap.page.reference.requirements.title": {
+    "message": "Requirements & compatibility"
+  },
+  "sitemap.page.reference.requirements.description": {
+    "message": "Version floors, HPOS, hosting, multisite and browser support."
+  },
+  "sitemap.page.reference.requirements.tags": {
+    "message": "requirements, php, wordpress, woocommerce, hpos",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.reference.architecture.title": {
+    "message": "Architecture"
+  },
+  "sitemap.page.reference.architecture.description": {
+    "message": "How the plugin is put together and why modules load the way they do."
+  },
+  "sitemap.page.reference.architecture.tags": {
+    "message": "architecture, internals, design, performance",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.reference.rest-api.title": {
+    "message": "REST API"
+  },
+  "sitemap.page.reference.rest-api.description": {
+    "message": "The plugin REST namespace, authentication and response shape."
+  },
+  "sitemap.page.reference.rest-api.tags": {
+    "message": "rest, api, endpoints, developers",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.reference.license-api.title": {
+    "message": "License API"
+  },
+  "sitemap.page.reference.license-api.description": {
+    "message": "Activation, validation and deactivation against the license service."
+  },
+  "sitemap.page.reference.license-api.tags": {
+    "message": "license api, activation, entitlements",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.reference.privacy-and-data.title": {
+    "message": "Privacy & data handling"
+  },
+  "sitemap.page.reference.privacy-and-data.description": {
+    "message": "What data the plugin stores, what leaves the site, and what is removed."
+  },
+  "sitemap.page.reference.privacy-and-data.tags": {
+    "message": "privacy, gdpr, data, external services",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.about-the-team.title": {
+    "message": "About the Empora team"
+  },
+  "sitemap.page.about-the-team.description": {
+    "message": "Who makes Empora and how to reach the team."
+  },
+  "sitemap.page.about-the-team.tags": {
+    "message": "team, about, contact",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.about-developer.title": {
+    "message": "À propos du développeur"
+  },
+  "sitemap.page.about-developer.description": {
+    "message": "Ahsan built Empora so a WooCommerce shop could run on one plugin instead of dozens."
+  },
+  "sitemap.page.about-developer.tags": {
+    "message": "developer, ahsan mahmood, aoneahsan, zaions, about",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.ecosystem.title": {
+    "message": "Les produits de Zaions"
+  },
+  "sitemap.page.ecosystem.description": {
+    "message": "The other products Ahsan Mahmood builds at Zaions, each written up from a shop’s side."
+  },
+  "sitemap.page.ecosystem.tags": {
+    "message": "zaions, products, ecosystem, more from zaions",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.group.getting-started.name": {
+    "message": "Bien démarrer"
+  },
+  "sitemap.group.getting-started.blurb": {
+    "message": "Install the plugin, switch on your first module, and unlock the premium ones."
+  },
+  "sitemap.page.intro.title": {
+    "message": "Introduction"
+  },
+  "sitemap.page.intro.description": {
+    "message": "What Empora is, who it is for, and how the plugin, site and API fit together."
+  },
+  "sitemap.page.intro.tags": {
+    "message": "overview, about, start here",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.getting-started.installation.title": {
+    "message": "Installation"
+  },
+  "sitemap.page.getting-started.installation.description": {
+    "message": "Requirements and the ZIP upload install, plus what happens on activation."
+  },
+  "sitemap.page.getting-started.installation.tags": {
+    "message": "install, setup, zip, requirements",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.getting-started.quick-start.title": {
+    "message": "Quick start"
+  },
+  "sitemap.page.getting-started.quick-start.description": {
+    "message": "Enable and configure your first module in about five minutes."
+  },
+  "sitemap.page.getting-started.quick-start.tags": {
+    "message": "quick start, first steps, tutorial",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.getting-started.activating-your-license.title": {
+    "message": "Activating your license"
+  },
+  "sitemap.page.getting-started.activating-your-license.description": {
+    "message": "Enter a key, unlock premium modules, and manage which sites use a seat."
+  },
+  "sitemap.page.getting-started.activating-your-license.tags": {
+    "message": "license, activation, key, sites",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.group.moving-to-empora.name": {
+    "message": "Moving to Empora"
+  },
+  "sitemap.group.moving-to-empora.blurb": {
+    "message": "Coming from another plugin: what it costs there, where each job goes here, and the steps."
+  },
+  "sitemap.page.compare.title": {
+    "message": "Moving to Empora from another plugin"
+  },
+  "sitemap.page.compare.description": {
+    "message": "Fourteen other plugins and bundles, with dated prices read from their own pages."
+  },
+  "sitemap.page.compare.tags": {
+    "message": "compare, alternatives, migrate, switch",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.group.white-label-licensing.name": {
+    "message": "White-label & licensing"
+  },
+  "sitemap.group.white-label-licensing.blurb": {
+    "message": "Running Empora under your own brand, or buying its private source outright."
+  },
+  "sitemap.page.white-label.title": {
+    "message": "White-label & licensing"
+  },
+  "sitemap.page.white-label.description": {
+    "message": "What a licence covers, what stays GPL, and the buyout. Prices live on the website."
+  },
+  "sitemap.page.white-label.tags": {
+    "message": "white label, licence, buyout, resell",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.white-label.what-you-get.title": {
+    "message": "What you get, part by part"
+  },
+  "sitemap.page.white-label.what-you-get.description": {
+    "message": "The WordPress plugin and the dashboard web app, and what each covers."
+  },
+  "sitemap.page.white-label.what-you-get.tags": {
+    "message": "plugin, dashboard, parts",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.white-label.setup.title": {
+    "message": "Setting up your deployment"
+  },
+  "sitemap.page.white-label.setup.description": {
+    "message": "Domain, brand, build and the licence file a deployment serves."
+  },
+  "sitemap.page.white-label.setup.tags": {
+    "message": "setup, domain, brand",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.white-label.updates-and-renewals.title": {
+    "message": "Mises à jour et renouvellements"
+  },
+  "sitemap.page.white-label.updates-and-renewals.description": {
+    "message": "What an update is, when the included months end, and how renewals count."
+  },
+  "sitemap.page.white-label.updates-and-renewals.tags": {
+    "message": "updates, renewal",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.white-label.verify-a-licence.title": {
+    "message": "Verifying a licence"
+  },
+  "sitemap.page.white-label.verify-a-licence.description": {
+    "message": "Check a licence by key or by domain, and what each answer means."
+  },
+  "sitemap.page.white-label.verify-a-licence.tags": {
+    "message": "verify, key, domain",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.white-label.faq.title": {
+    "message": "White-label questions"
+  },
+  "sitemap.page.white-label.faq.description": {
+    "message": "The questions agencies, hosts and platforms ask before licensing Empora."
+  },
+  "sitemap.page.white-label.faq.tags": {
+    "message": "faq, questions",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.group.modules.name": {
+    "message": "Modules"
+  },
+  "sitemap.group.modules.blurb": {
+    "message": "The {count} modules: what exists, what each plan unlocks, and how to switch them on."
+  },
+  "sitemap.page.modules.overview.title": {
+    "message": "Modules overview"
+  },
+  "sitemap.page.modules.overview.description": {
+    "message": "How modules work and a tour of the catalogue by area."
+  },
+  "sitemap.page.modules.overview.tags": {
+    "message": "modules, features, catalogue",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.modules.reference.title": {
+    "message": "Module reference"
+  },
+  "sitemap.page.modules.reference.description": {
+    "message": "All {count} modules with search and filters, and the plan each one belongs to."
+  },
+  "sitemap.page.modules.reference.tags": {
+    "message": "module list, reference, search, plans",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.modules.free-core.title": {
+    "message": "Free core modules"
+  },
+  "sitemap.page.modules.free-core.description": {
+    "message": "The eight modules that work forever without a license."
+  },
+  "sitemap.page.modules.free-core.tags": {
+    "message": "free, core, no license",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.modules.premium.title": {
+    "message": "Modules premium"
+  },
+  "sitemap.page.modules.premium.description": {
+    "message": "The headline modules a paid plan unlocks, and what each is for."
+  },
+  "sitemap.page.modules.premium.tags": {
+    "message": "premium, paid, license",
+    "description": "Search words for this page, comma-separated"
+  },
+  "sitemap.page.modules.configuring-modules.title": {
+    "message": "Configurer les modules"
+  },
+  "sitemap.page.modules.configuring-modules.description": {
+    "message": "The Modules grid, the unified Settings page, and enabling safely."
+  },
+  "sitemap.page.modules.configuring-modules.tags": {
+    "message": "settings, configuration, enable, disable",
+    "description": "Search words for this page, comma-separated"
+  },
+  "blogList.dateRange": {
+    "message": "from {first} to {last}",
+    "description": "The first and last post dates a list page covers"
+  },
+  "blogList.pageTitle": {
+    "message": "{blog}, page {page} of {total}",
+    "description": "A later list page’s title; {blog} is the blog’s title"
+  },
+  "blogList.pageDescription.dated": {
+    "message": "{description} Page {page} of {total}, {dates}.",
+    "description": "{description} is the blog’s description; {dates} is one date or a range"
+  },
+  "blogList.pageDescription": {
+    "message": "{description} Page {page} of {total}."
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "Langues",
+    "description": "The label for the mobile language switcher dropdown"
+  },
+  "languageSwitch.header.label": {
+    "message": "Language: {language}",
+    "description": "The header globe, read aloud: the word \"Language\" and the current language in its own script"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "Cette page a planté.",
+    "description": "The title of the fallback page when the page crashed"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "Retour au début de la page",
+    "description": "The ARIA label for the back to top button"
+  },
+  "theme.blog.archive.title": {
+    "message": "Archive",
+    "description": "The page & hero title of the blog archive page"
+  },
+  "theme.blog.archive.description": {
+    "message": "Archive",
+    "description": "The page & hero description of the blog archive page"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "Pagination de la liste des articles du blog",
+    "description": "The ARIA label for the blog pagination"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "Nouvelles entrées",
+    "description": "The label used to navigate to the newer blog posts page (previous page)"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "Anciennes entrées",
+    "description": "The label used to navigate to the older blog posts page (next page)"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "Pagination des articles du blog",
+    "description": "The ARIA label for the blog posts pagination"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "Article plus récent",
+    "description": "The blog post button label to navigate to the newer/previous post"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "Article plus ancien",
+    "description": "The blog post button label to navigate to the older/next post"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "Voir tous les tags",
+    "description": "The label of the link targeting the tag list page"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "system mode",
+    "description": "The name for the system color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "mode clair",
+    "description": "The name for the light color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "mode sombre",
+    "description": "The name for the dark color mode"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "Basculer entre le mode sombre et clair (actuellement {mode})",
+    "description": "The ARIA label for the color mode toggle"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "Fil d'Ariane",
+    "description": "The ARIA label for the breadcrumbs"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "Pages de documentation",
+    "description": "The ARIA label for the docs pagination"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "Précédent",
+    "description": "The label used to navigate to the previous doc"
+  },
+  "theme.docs.paginator.next": {
+    "message": "Suivant",
+    "description": "The label used to navigate to the next doc"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "Un document tagué|{count} documents tagués",
+    "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged} avec \"{tagName}\"",
+    "description": "The title of the page for a docs tag"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "Version: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "Ceci est la documentation de la prochaine version {versionLabel} de {siteTitle}.",
+    "description": "The label used to tell the user that he's browsing an unreleased doc version"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "Ceci est la documentation de {siteTitle} {versionLabel}, qui n'est plus activement maintenue.",
+    "description": "The label used to tell the user that he's browsing an unmaintained doc version"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "Pour une documentation à jour, consultez la {latestVersionLink} ({versionLabel}).",
+    "description": "The label used to tell the user to check the latest version"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "dernière version",
+    "description": "The label used for the latest version suggestion link label"
+  },
+  "theme.common.editThisPage": {
+    "message": "Éditer cette page",
+    "description": "The link label to edit the current page"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "Lien direct vers {heading}",
+    "description": "Title for link to heading"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " le {date}",
+    "description": "The words used to describe on which date a page has been last updated"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " par {user}",
+    "description": "The words used to describe by who the page has been last updated"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "Dernière mise à jour{atDate}{byUser}",
+    "description": "The sentence used to display when a page has been last updated, and by who"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "Versions",
+    "description": "The label for the navbar versions dropdown on mobile view"
+  },
+  "theme.NotFound.title": {
+    "message": "Page introuvable",
+    "description": "The title of the 404 page"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "Tags :",
+    "description": "The label alongside a tag list"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "Fermer",
+    "description": "The ARIA label for close button of announcement bar"
+  },
+  "theme.admonition.caution": {
+    "message": "attention",
+    "description": "The default label used for the Caution admonition (:::caution)"
+  },
+  "theme.admonition.danger": {
+    "message": "danger",
+    "description": "The default label used for the Danger admonition (:::danger)"
+  },
+  "theme.admonition.info": {
+    "message": "info",
+    "description": "The default label used for the Info admonition (:::info)"
+  },
+  "theme.admonition.note": {
+    "message": "remarque",
+    "description": "The default label used for the Note admonition (:::note)"
+  },
+  "theme.admonition.tip": {
+    "message": "astuce",
+    "description": "The default label used for the Tip admonition (:::tip)"
+  },
+  "theme.admonition.warning": {
+    "message": "attention",
+    "description": "The default label used for the Warning admonition (:::warning)"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "Navigation article de blog récent",
+    "description": "The ARIA label for recent posts in the blog sidebar"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "Développer la catégorie '{label}' de la barre latérale",
+    "description": "The ARIA label to expand the sidebar category"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "Réduire la catégorie '{label}' de la barre latérale",
+    "description": "The ARIA label to collapse the sidebar category"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(opens in new tab)",
+    "description": "The ARIA label for the external link icon"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "Main",
+    "description": "The ARIA label for the main navigation"
+  },
+  "theme.NotFound.p1": {
+    "message": "Nous n'avons pas trouvé ce que vous recherchez.",
+    "description": "The first paragraph of the 404 page"
+  },
+  "theme.NotFound.p2": {
+    "message": "Veuillez contacter le propriétaire du site qui vous a lié à l'URL d'origine et leur faire savoir que leur lien est cassé.",
+    "description": "The 2nd paragraph of the 404 page"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "Sur cette page",
+    "description": "The label used by the button on the collapsible TOC component"
+  },
+  "theme.blog.post.readMore": {
+    "message": "Lire plus",
+    "description": "The label used in blog post item excerpts to link to full blog posts"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "En savoir plus sur {title}",
+    "description": "The ARIA label for the link to full blog posts from excerpts"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "Une minute de lecture|{readingTime} minutes de lecture",
+    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "Copier",
+    "description": "The copy button label on code blocks"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "Copié",
+    "description": "The copied button label on code blocks"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "Copier le code",
+    "description": "The ARIA label for copy code blocks button"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "Activer/désactiver le retour à la ligne",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "Page d'accueil",
+    "description": "The ARIA label for the home page in the breadcrumbs"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "Réduire le menu latéral",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "Réduire le menu latéral",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "Docs sidebar",
+    "description": "The ARIA label for the sidebar navigation"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "Fermer la barre de navigation",
+    "description": "The ARIA label for close button of mobile sidebar"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← Retour au menu principal",
+    "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "Ouvrir/fermer la barre de navigation",
+    "description": "The ARIA label for hamburger menu button of mobile navigation"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "Expand the dropdown",
+    "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "Collapse the dropdown",
+    "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "Déplier le menu latéral",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "Déplier le menu latéral",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "No results"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "See all results outside \"{context}\""
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "See all results within \"{context}\""
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "See all results"
+  },
+  "theme.SearchBar.label": {
+    "message": "Search",
+    "description": "The ARIA label and placeholder for search button"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Search results for \"{query}\"",
+    "description": "The search page title for non-empty query"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Search the documentation",
+    "description": "The search page title for empty query"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "Everywhere"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "1 document found|{count} documents found",
+    "description": "Pluralized label for \"{count} documents found\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "No documents were found",
+    "description": "The paragraph for empty search result"
+  },
+  "theme.blog.post.plurals": {
+    "message": "Un article|{count} articles",
+    "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} tagués avec « {tagName} »",
+    "description": "The title of the page for a blog tag"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}",
+    "description": "The title of the page for a blog author"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "Authors",
+    "description": "The title of the authors page"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "View All Authors",
+    "description": "The label of the link targeting the blog authors page"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "This author has not written any posts yet.",
+    "description": "The text for authors with 0 blog post"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "Page non répertoriée",
+    "description": "The unlisted content banner title"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "Cette page n'est pas répertoriée. Les moteurs de recherche ne l'indexeront pas, et seuls les utilisateurs ayant un lien direct peuvent y accéder.",
+    "description": "The unlisted content banner message"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "Draft page",
+    "description": "The draft content banner title"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "This page is a draft. It will only be visible in dev and be excluded from the production build.",
+    "description": "The draft content banner message"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "1 élément|{count} éléments",
+    "description": "The default description for a category card in the generated index about how many items this category includes"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "Réessayer",
+    "description": "The label of the button to try again rendering when the React error boundary captures an error"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "Aller au contenu principal",
+    "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "Tags",
+    "description": "The title of the tag list page"
+  }
+}

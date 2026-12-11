@@ -15,6 +15,7 @@ import sitePagesPlugin from './plugins/site-pages';
 import { siteText } from './plugins/site-text';
 import sitemapAlternatesPlugin from './plugins/sitemap-alternates';
 import { createSitemapItems } from './plugins/sitemap-lastmod';
+import { OWNER, OWNER_KEYWORDS, ZAIONS } from './src/data/about-developer';
 import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from './src/data/blog';
 import { OTHER_PLATFORMS } from './src/data/platforms';
 import modulesData from './src/data/modules.json';
@@ -103,6 +104,35 @@ const POSTS_BLOG: PluginConfig = [
   } satisfies BlogPluginOptions,
 ];
 
+/** The owner and Zaions, as every Zaions site states them (owner-profile.json); the same @ids /about-developer uses. */
+const PERSON_ID = `${OWNER.url}/#person`;
+const ZAIONS_ID = `${ZAIONS.url}/#organization`;
+const ENTITY_GRAPH = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Person',
+      '@id': PERSON_ID,
+      name: OWNER.name,
+      alternateName: OWNER.alternateName,
+      url: OWNER.url,
+      jobTitle: OWNER.jobTitle,
+      sameAs: OWNER.sameAs,
+      worksFor: { '@id': ZAIONS_ID },
+    },
+    {
+      '@type': 'Organization',
+      '@id': ZAIONS_ID,
+      name: ZAIONS.name,
+      alternateName: ZAIONS.alternateName,
+      url: ZAIONS.url,
+      logo: ZAIONS.logo,
+      founder: { '@id': PERSON_ID },
+      sameAs: ZAIONS.sameAs,
+    },
+  ],
+};
+
 const config: Config = {
   title: 'Empora for WooCommerce Docs',
   tagline:
@@ -153,6 +183,11 @@ const config: Config = {
     {
       tagName: 'script',
       attributes: { type: 'application/ld+json' },
+      innerHTML: JSON.stringify(ENTITY_GRAPH),
+    },
+    {
+      tagName: 'script',
+      attributes: { type: 'application/ld+json' },
       innerHTML: JSON.stringify({
         '@context': 'https://schema.org',
         '@type': 'WebSite',
@@ -160,12 +195,8 @@ const config: Config = {
         url: SITE_URL,
         description: TEXT.websiteDescription,
         inLanguage: LOCALE,
-        publisher: {
-          '@type': 'Organization',
-          name: 'The Empora team',
-          url: 'https://empora.aoneahsan.com',
-          email: 'hi@aoneahsan.com',
-        },
+        author: { '@id': PERSON_ID },
+        publisher: { '@id': ZAIONS_ID },
       }),
     },
     {
@@ -187,11 +218,10 @@ const config: Config = {
         },
         url: 'https://empora.aoneahsan.com',
         sameAs: ['https://empora.aoneahsan.com'],
-        author: {
-          '@type': 'Organization',
-          name: 'The Empora team',
-          url: 'https://empora.aoneahsan.com',
-        },
+        author: { '@id': PERSON_ID },
+        creator: { '@id': PERSON_ID },
+        publisher: { '@id': ZAIONS_ID },
+        isPartOf: { '@type': 'ItemList', name: 'Zaions products', url: `${LOCALE_URL}/ecosystem/` },
         description: TEXT.softwareDescription,
         softwareVersion: '1.0.0',
       }),
@@ -366,10 +396,11 @@ const config: Config = {
       },
       {
         name: 'keywords',
-        content:
-          'woocommerce plugin, woocommerce toolkit, product filters, woocommerce wishlist, woocommerce reviews, dynamic pricing, advanced shipping, woocommerce payments, gift cards, woocommerce subscriptions, woocommerce gdpr, hpos compatible, woocommerce import export, woocommerce reports, empora',
+        // The product's own terms, then the owner's list once (owner-profile.json); search engines read the entity
+        // JSON-LD, not this tag, which is kept because the owner asked for the words in every project.
+        content: `empora, woocommerce plugin, woocommerce toolkit, product filters, dynamic pricing, woocommerce subscriptions, ${OWNER_KEYWORDS}`,
       },
-      { name: 'author', content: 'The Empora team' },
+      { name: 'author', content: `${OWNER.name} (${OWNER.handle})` },
       { name: 'robots', content: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' },
       { name: 'twitter:card', content: 'summary_large_image' },
       { property: 'og:type', content: 'website' },

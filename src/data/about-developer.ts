@@ -28,9 +28,15 @@ export const OWNER = {
 /** The company that makes Empora and the products on `/ecosystem`. */
 export const ZAIONS = {
   name: 'Zaions',
+  alternateName: ['Zaions products', 'Zaions projects'],
   url: 'https://zaions.com',
   logo: 'https://zaions.com/assets/logos/zaions-mark.png',
+  sameAs: ['https://zaions.com', 'https://github.com/aoneahsan'],
 } as const;
+
+/** The owner's own search words (owner-profile.json `keywords`), written once in the site's keywords meta. */
+export const OWNER_KEYWORDS =
+  'ahsan, ahsan mahmood, a1, aone, aoneahsan, a1ahsan, zaions, aoneahsan.com, zaions.com, ahsan projects, zaions projects, zaions products, ahsan products';
 
 /** Oldest first, as the page reads them; the words are on the page itself. */
 export const DEV_TIMELINE = [

@@ -1,0 +1,46 @@
+{
+  "title": {
+    "message": "Empora Docs",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "Empora for WooCommerce logo",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Docs": {
+    "message": "Docs",
+    "description": "Navbar item with label Docs"
+  },
+  "item.label.Quick Start": {
+    "message": "Quick Start",
+    "description": "Navbar item with label Quick Start"
+  },
+  "item.label.Modules": {
+    "message": "Modules",
+    "description": "Navbar item with label Modules"
+  },
+  "item.label.Plans": {
+    "message": "Plans",
+    "description": "Navbar item with label Plans"
+  },
+  "item.label.Changelog": {
+    "message": "Changelog",
+    "description": "Navbar item with label Changelog"
+  },
+  "item.label.Get Empora": {
+    "message": "Get Empora",
+    "description": "Navbar item with label Get Empora"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub",
+    "description": "Navbar item with label GitHub"
+  },
+  "item.label.Empora dashboard": {
+    "message": "Empora dashboard",
+    "description": "Navbar item with label Empora dashboard"
+  },
+  "item.label.All apps": {
+    "message": "All apps",
+    "description": "Navbar item with label All apps"
+  }
+}

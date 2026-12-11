@@ -105,6 +105,12 @@ Starter, Professional and Business 25 / 50,000 / 20 / 10; Enterprise 50 / 100,00
 - [Privacy & data handling](https://empora-docs.aoneahsan.com/reference/privacy-and-data/)
 - [About the team](https://empora-docs.aoneahsan.com/about-the-team/)
 
+## Who builds this
+
+- Built by Ahsan Mahmood (aoneahsan) at Zaions: https://aoneahsan.com and https://zaions.com
+- [About the developer](https://empora-docs.aoneahsan.com/about-developer/): who builds Empora and why, with the dated steps.
+- [Products from Zaions](https://empora-docs.aoneahsan.com/ecosystem/): the other products the same team builds.
+
 ## Discovery
 
 - Sitemap (human): https://empora-docs.aoneahsan.com/sitemap/
