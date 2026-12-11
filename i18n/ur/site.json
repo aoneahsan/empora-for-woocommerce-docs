@@ -1,0 +1,12 @@
+{
+  "description": "Empora for WooCommerce کی دستاویزات۔ WooCommerce کے لیے ایک مکمل ٹول کٹ: مفت بنیادی حصہ (فلٹرز، ریویوز، وِش لسٹ، موازنہ، سوشل، SEO، ڈائنامک قیمتیں) اور پریمیم ماڈیولز۔ Empora ٹیم کی تیار کردہ۔",
+  "websiteDescription": "Empora for WooCommerce کی دستاویزات: انسٹالیشن، تمام {moduleCount} ماڈیولز کا حوالہ، پلانز، گائیڈز، مسائل کا حل اور API کا حوالہ۔ {freeCount} ماڈیولز کا مفت بنیادی حصہ، اور لائسنس سے کھلنے والے پریمیم ماڈیولز۔",
+  "offerDescription": "مفت بنیادی حصے ({freeCount} ماڈیولز) کے لیے لائسنس کی ضرورت نہیں۔ پیڈ پلانز مزید ماڈیولز کھولتے ہیں، اور یہ Empora کی ویب سائٹ سے Polar کے ہوسٹڈ چیک آؤٹ کے ذریعے خریدے جا سکتے ہیں۔",
+  "softwareDescription": "WooCommerce کا ایک پلگ اِن جس میں {moduleCount} ماڈیولز ہیں، اور ان میں {freeCount} مفت بنیادی ماڈیولز شامل ہیں۔ پریمیم ماڈیولز کے لیے پیڈ لائسنس ضروری ہے۔ HPOS کے ساتھ ہم آہنگ۔ WordPress {wp}+، WooCommerce {wc}+ اور PHP {php}+ ضروری ہیں۔",
+  "changelogFeedTitle": "Empora for WooCommerce: ریلیزز",
+  "changelogFeedDescription": "Empora for WooCommerce کے ریلیز نوٹس۔ یہ WooCommerce کے لیے آل اِن ون پلگ اِن ہے۔",
+  "changelogFeedCopyright": "© {year} Ahsan Mahmood",
+  "postsFeedTitle": "Empora کی تحریریں",
+  "postsFeedDescription": "ہر تحریر میں Empora ٹول کٹ کا ایک حصہ، پروڈکٹ فلٹرز سے سبسکرپشنز تک۔",
+  "postsFeedCopyright": "Empora ٹیم کی تحریر۔"
+}

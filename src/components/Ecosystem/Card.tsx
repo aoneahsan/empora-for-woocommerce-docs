@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import Link from '@docusaurus/Link';
 import { translate } from '@docusaurus/Translate';
-import { productLogo, productPath, type EcosystemProduct } from '@site/src/data/ecosystem';
+import { productLogo, productPath, type ProductCard } from '@site/src/data/ecosystem';
 import styles from './styles.module.css';
 
 /**
@@ -30,7 +30,7 @@ export function ProductLogo({
   size = 'md',
   eager = false,
 }: {
-  product: EcosystemProduct;
+  product: ProductCard;
   size?: 'sm' | 'md' | 'lg';
   eager?: boolean;
 }): ReactNode {
@@ -49,7 +49,7 @@ export function ProductLogo({
 }
 
 /** Where it runs, as small tags. */
-export function PlatformTags({ product }: { product: EcosystemProduct }): ReactNode {
+export function PlatformTags({ product }: { product: ProductCard }): ReactNode {
   return (
     <ul
       className={styles.tags}
@@ -69,7 +69,7 @@ export function VisitProduct({
   product,
   outline = false,
 }: {
-  product: EcosystemProduct;
+  product: ProductCard;
   outline?: boolean;
 }): ReactNode {
   return (
@@ -84,7 +84,7 @@ export function VisitProduct({
 }
 
 /** "Details": the docs site's own page about the product; its accessible name carries the product. */
-export function ProductDetails({ product }: { product: EcosystemProduct }): ReactNode {
+export function ProductDetails({ product }: { product: ProductCard }): ReactNode {
   return (
     <Link
       to={productPath(product.id)}
@@ -105,7 +105,7 @@ export function EcosystemCard({
   level = 3,
   eager = false,
 }: {
-  product: EcosystemProduct;
+  product: ProductCard;
   level?: 2 | 3;
   eager?: boolean;
 }): ReactNode {

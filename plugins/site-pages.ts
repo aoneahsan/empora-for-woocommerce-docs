@@ -138,7 +138,8 @@ export default function sitePagesPlugin(context: LoadContext): Plugin {
         await actions.createData('feed-blog-posts.json', JSON.stringify(blogPosts)),
       );
       actions.addRoute({
-        path: '/feed',
+        // The build's base address carries the language (`/es/`).
+        path: `${context.baseUrl}feed`,
         component: '@site/src/components/FeedPage/index.tsx',
         exact: true,
         modules: { posts: postsPath, blogPosts: blogPostsPath },
@@ -155,10 +156,8 @@ export default function sitePagesPlugin(context: LoadContext): Plugin {
       await fs.writeFile(notFoundPath, notFoundHead(await fs.readFile(notFoundPath, 'utf8')));
 
       const rss = await waitForFile(path.join(outDir, 'changelog', 'rss.xml'), 'rel="self"');
-      const feedXml = rss.replace(
-        `${context.siteConfig.url}/changelog/rss.xml" rel="self"`,
-        `${context.siteConfig.url}/feed.xml" rel="self"`,
-      );
+      const base = `${context.siteConfig.url}${context.baseUrl}`;
+      const feedXml = rss.replace(`${base}changelog/rss.xml" rel="self"`, `${base}feed.xml" rel="self"`);
       if (!feedXml.includes('/feed.xml" rel="self"')) {
         throw new Error('site-pages: could not point the feed.xml self link at /feed.xml.');
       }

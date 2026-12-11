@@ -1,10 +1,12 @@
 import type { ReactNode } from 'react';
 import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
+import useBaseUrl from '@docusaurus/useBaseUrl';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import Translate, { translate } from '@docusaurus/Translate';
 import { NewTab } from '@site/src/components/Ecosystem/Card';
-import { longDate } from '@site/src/data/ecosystem';
+import { longDate } from '@site/src/data/locales';
 import {
   DEV_LINKS,
   DEV_TIMELINE,
@@ -15,7 +17,6 @@ import {
 } from '@site/src/data/about-developer';
 import styles from './about-developer.module.css';
 
-const SITE_URL = 'https://empora-docs.aoneahsan.com';
 const TITLE = translate({ id: 'nav.aboutDeveloper', message: 'About the developer' });
 const HEADING = translate({ id: 'aboutDeveloper.heading', message: 'Built by Ahsan Mahmood' });
 const LEAD = translate({
@@ -105,41 +106,55 @@ const BUILT = [
   },
 ];
 
-const PERSON_LD = {
-  '@context': 'https://schema.org',
-  '@type': 'Person',
-  '@id': `${OWNER.url}/#person`,
-  name: OWNER.name,
-  alternateName: OWNER.alternateName,
-  url: OWNER.url,
-  jobTitle: OWNER.jobTitle,
-  sameAs: OWNER.sameAs,
-  worksFor: { '@type': 'Organization', name: ZAIONS.name, url: ZAIONS.url, logo: ZAIONS.logo },
-  mainEntityOfPage: `${SITE_URL}/about-developer/`,
-};
-const PAGE_LD = {
-  '@context': 'https://schema.org',
-  '@type': 'AboutPage',
-  name: TITLE,
-  description: LEAD,
-  url: `${SITE_URL}/about-developer/`,
-  about: { '@id': `${OWNER.url}/#person` },
-};
-const CRUMBS_LD = {
-  '@context': 'https://schema.org',
-  '@type': 'BreadcrumbList',
-  itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
-    { '@type': 'ListItem', position: 2, name: TITLE, item: `${SITE_URL}/about-developer/` },
-  ],
-};
+/** The page's JSON-LD; `home` is this language's home address (`https://…/es/`), so every URL stays in the language. */
+function structuredData(home: string) {
+  const page = `${home}about-developer/`;
+  const person = {
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    '@id': `${OWNER.url}/#person`,
+    name: OWNER.name,
+    alternateName: OWNER.alternateName,
+    url: OWNER.url,
+    jobTitle: OWNER.jobTitle,
+    sameAs: OWNER.sameAs,
+    worksFor: { '@type': 'Organization', name: ZAIONS.name, url: ZAIONS.url, logo: ZAIONS.logo },
+    mainEntityOfPage: page,
+  };
+  const aboutPage = {
+    '@context': 'https://schema.org',
+    '@type': 'AboutPage',
+    name: TITLE,
+    description: LEAD,
+    url: page,
+    about: { '@id': `${OWNER.url}/#person` },
+  };
+  const crumbs = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: translate({ id: 'ecosystem.breadcrumb.home', message: 'Home' }),
+        item: home,
+      },
+      { '@type': 'ListItem', position: 2, name: TITLE, item: page },
+    ],
+  };
+  return [person, aboutPage, crumbs];
+}
 
 /** `/about-developer`: who builds Empora, the idea, the dated steps and how it is built. */
 export default function AboutDeveloper(): ReactNode {
+  const home = useBaseUrl('/', { absolute: true });
+  const {
+    i18n: { currentLocale },
+  } = useDocusaurusContext();
   return (
     <Layout title={TITLE} description={LEAD}>
       <Head>
-        {[PERSON_LD, PAGE_LD, CRUMBS_LD].map((node) => (
+        {structuredData(home).map((node) => (
           <script key={node['@type']} type="application/ld+json">
             {JSON.stringify(node)}
           </script>
@@ -221,7 +236,7 @@ export default function AboutDeveloper(): ReactNode {
           <ol className={styles.log}>
             {DEV_TIMELINE.map((step) => (
               <li key={step.key}>
-                <time dateTime={step.date}>{longDate(step.date)}</time>
+                <time dateTime={step.date}>{longDate(step.date, currentLocale)}</time>
                 <p>{TIMELINE_WORDS[step.key]}</p>
               </li>
             ))}

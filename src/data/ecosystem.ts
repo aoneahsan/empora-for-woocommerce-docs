@@ -1,9 +1,11 @@
-import data from './ecosystem-products.json';
-
 /**
  * "More from Zaions" on the docs site: the same 22 products, words and logos as the product site's
  * `/ecosystem`. Names and links come from the Zaions roster; every line is Empora's own write-up of the product,
- * and every claim is one the product's own site still made on the day in `ECOSYSTEM_CHECKED`.
+ * and every claim is one the product's own site still made on the day the products file names as `checked`.
+ *
+ * The words are not imported here. The `ecosystem-pages` plugin reads the build's language (English from
+ * `ecosystem-products.json`, every other language from `i18n/<locale>/ecosystem-products.json`) and hands each page
+ * only what it draws, so a page never carries all 22 write-ups or another language's copy.
  */
 
 /** One question a write-up answers. */
@@ -29,20 +31,73 @@ export type EcosystemProduct = {
   facts: EcosystemFact[];
 };
 
+/** One product as the band and `/ecosystem` list it: only the fields a card draws. */
+export type ProductCard = Pick<EcosystemProduct, 'id' | 'name' | 'url' | 'docs' | 'platforms' | 'card'>;
+
+/** What the `ecosystem-pages` plugin gives every page of one language build (`usePluginData('ecosystem-pages')`). */
+export type EcosystemData = {
+  /** The day the roster was checked against each product's live site. */
+  checked: string;
+  /** Every product the site shows, in the roster's order, never Empora itself. */
+  cards: ProductCard[];
+};
+
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === 'object' && value !== null && !Array.isArray(value);
+}
+
+function isStringList(value: unknown): value is string[] {
+  return Array.isArray(value) && value.every((item: unknown) => typeof item === 'string');
+}
+
+/** The card fields of one product, on a value already known to be an object (`docs` is optional). */
+function hasCardFields(value: Record<string, unknown>): boolean {
+  return (
+    typeof value.id === 'string' &&
+    typeof value.name === 'string' &&
+    typeof value.url === 'string' &&
+    (value.docs === undefined || typeof value.docs === 'string') &&
+    isStringList(value.platforms) &&
+    typeof value.card === 'string'
+  );
+}
+
+/** True for one product's card fields. */
+export function isProductCard(value: unknown): value is ProductCard {
+  return isRecord(value) && hasCardFields(value);
+}
+
+/** True for a complete write-up: the card fields plus every text field the product page draws. */
+export function isEcosystemProduct(value: unknown): value is EcosystemProduct {
+  return (
+    isRecord(value) &&
+    hasCardFields(value) &&
+    typeof value.title === 'string' &&
+    (value.tabTitle === undefined || typeof value.tabTitle === 'string') &&
+    typeof value.description === 'string' &&
+    typeof value.intro === 'string' &&
+    Array.isArray(value.sections) &&
+    value.sections.every(
+      (section: unknown) => isRecord(section) && typeof section.heading === 'string' && typeof section.body === 'string',
+    ) &&
+    Array.isArray(value.facts) &&
+    value.facts.every((fact: unknown) => isRecord(fact) && typeof fact.id === 'string' && typeof fact.text === 'string')
+  );
+}
+
+/** True for what the `ecosystem-pages` plugin hands every page: the checked date and the cards. */
+export function isEcosystemData(value: unknown): value is EcosystemData {
+  return isRecord(value) && typeof value.checked === 'string' && Array.isArray(value.cards) && value.cards.every(isProductCard);
+}
+
 /** This product's roster id: never shown in its own list. */
 export const SELF_ID = 'empora';
 
-/** The day the roster was checked against each product's live site, and the day these pages' words were set. */
-export const ECOSYSTEM_CHECKED: string = data.checked;
+/** The day these pages' words were set (their sitemap lastmod). */
 export const ECOSYSTEM_LASTMOD = '2026-12-10';
 
-const PRODUCTS: readonly EcosystemProduct[] = data.products;
-
 /** Every product the docs site shows, in alphabetical order, never Empora itself (the render-time layer). */
-export function shownProducts(
-  currentId: string = SELF_ID,
-  products: readonly EcosystemProduct[] = PRODUCTS
-): EcosystemProduct[] {
+export function shownProducts<T extends { id: string }>(products: readonly T[], currentId: string = SELF_ID): T[] {
   return products.filter((product) => product.id !== currentId);
 }
 
@@ -61,12 +116,3 @@ export function hostOf(url: string): string {
   return new URL(url).host.replace(/^www\./, '');
 }
 
-/** A date as the pages print it: "10 December 2026". */
-export function longDate(iso: string): string {
-  return new Intl.DateTimeFormat('en-GB', {
-    day: 'numeric',
-    month: 'long',
-    year: 'numeric',
-    timeZone: 'UTC',
-  }).format(new Date(`${iso}T00:00:00Z`));
-}

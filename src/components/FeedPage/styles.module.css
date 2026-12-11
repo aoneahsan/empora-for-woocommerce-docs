@@ -6,7 +6,7 @@
 
 .machine {
   border: 1px solid var(--ifm-color-emphasis-300);
-  border-left: 4px solid var(--ifm-color-primary);
+  border-inline-start: 4px solid var(--ifm-color-primary);
   border-radius: var(--ifm-global-radius);
   padding: 1rem 1.25rem 0.5rem;
   margin: 1.5rem 0 2rem;

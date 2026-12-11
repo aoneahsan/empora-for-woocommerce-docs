@@ -1,8 +1,8 @@
 # AGENTS.md — Empora for WooCommerce Docs
 
-**Last Updated:** 2026-12-08
+**Last Updated:** 2026-12-12
 
-Last updated: 2026-12-08
+Last updated: 2026-12-12
 
 Public Docusaurus 3 documentation site for **Empora for WooCommerce**. This repo is the SEPARATE, **PUBLIC** docs repo; the product itself lives in a separate private repository, which is never named here.
 
@@ -61,6 +61,23 @@ Both instances (2026-12-08): no `tags` (one fails the build; tag pages were boil
 builds an authors page). Front matter `categories` become each feed item's `<category>`, and every changelog post needs
 one. The old tag and author URLs redirect to `/changelog`.
 
+## Languages
+
+Ten languages (en, zh-Hans, hi, es, ar, fr, pt-BR, ru, ja, ur), one build each: `/` is English and every other
+language lives under its prefix (`/es/`, `/ur/`). The table is `src/data/locales.ts`. A language joins the default
+build only at `ready: true`, once every page is written in it: a relative link between a translated page and an
+English fallback cannot resolve, so a half-written language cannot build. `DOCS_LOCALES=es,ar yarn build` builds
+one on purpose while it is being written.
+
+- Pages: `i18n/<locale>/docusaurus-plugin-content-docs/current/` and `i18n/<locale>/docusaurus-plugin-content-blog/`,
+  at the same paths as `content/` and `changelog/`. Headings carry explicit ids (`{#id}`), the same in every language.
+- Interface words: `translate()` ids in `i18n/<locale>/code.json` (`yarn write-translations --locale <x>`, with the
+  locale in `DOCS_LOCALES`); navbar, footer, sidebar and blog labels in the theme's JSON files beside it.
+- Config words (fallback description, JSON-LD, feed titles): `i18n/<locale>/site.json`; a missing key stops the build.
+- Generated from the product's web app, never hand-edited: `i18n/<locale>/ecosystem-products.json` and
+  `i18n/<locale>/module-titles.json`.
+- Every translation is written by hand (no translation service, no machine translation).
+
 ## Verify
 
 ```bash
@@ -84,7 +101,7 @@ surface. The three sections that used to repeat them (sync rule, sub-agents, mod
 | --- | --- |
 | Last optimized | 2026-12-08 |
 | Next routine optimization eligible | 2027-01-07 |
-| Guide bytes | 6430 B |
+| Guide bytes | 7747 B |
 | Covered subtree | this repo's root pair (it has no nested guides) |
 | Method | Three fleet-law restatements replaced by one pointer; nothing project-specific removed |
 | Fleet record | `../../../docs/tracking/project-context-budget-tracker.json` |

@@ -2,6 +2,9 @@
  * Every place Empora is released — the ONLY place a store or surface URL lives in this docs site
  * (standard aoneahsan-cccs-platform-links). Each surface passed its release proof on `verified`:
  * the dashboard and this site answered 200. The WordPress.org listing is not live yet (2026-11-20), so it is not listed.
+ *
+ * The words each surface is shown with live in `src/components/Platforms/copy.ts`, in every language; `name` stays here
+ * because the navbar and footer (docusaurus.config.ts) list it, and the English copy must match it.
  */
 export type PlatformId = 'web' | 'docs';
 
@@ -10,10 +13,6 @@ export interface Platform {
   /** Store or surface name (a proper name, not copy). */
   name: string;
   href: string;
-  /** What this surface is for, in Empora's words. */
-  title: string;
-  text: string;
-  cta: string;
   primary?: boolean;
   verified: string;
   /** The surface's name in /apps JSON-LD: the same name the product site's /apps gives it. */
@@ -23,15 +22,9 @@ export interface Platform {
 }
 
 export const PLATFORMS: readonly Platform[] = [
-  {id: 'web', name: 'Empora dashboard', href: 'https://empora.aoneahsan.com', title: 'Your Empora account', text: 'Plans, licences and the modules you switch on for your WooCommerce store, in one dashboard.', cta: 'Open Empora', primary: true, verified: '2026-11-20', entity: 'Empora dashboard', category: 'BusinessApplication'},
-  {id: 'docs', name: 'Documentation', href: 'https://empora-docs.aoneahsan.com', title: 'These docs', text: 'Installation, a quick start, and a page for each of the 82 modules.', cta: 'Read the docs', verified: '2026-11-20', entity: 'Empora documentation', category: 'ReferenceApplication'},
+  {id: 'web', name: 'Empora dashboard', href: 'https://empora.aoneahsan.com', primary: true, verified: '2026-11-20', entity: 'Empora dashboard', category: 'BusinessApplication'},
+  {id: 'docs', name: 'Documentation', href: 'https://empora-docs.aoneahsan.com', verified: '2026-11-20', entity: 'Empora documentation', category: 'ReferenceApplication'},
 ];
-
-export const APPS_PAGE = {
-  title: 'Get Empora',
-  description: 'Every place Empora is released: the dashboard and these docs.',
-  lead: 'Run your Empora plan from the dashboard, and keep these docs a tab away while you set up your store.',
-} as const;
 
 /** This site is the docs surface. */
 export const CURRENT_SURFACE: PlatformId = 'docs';

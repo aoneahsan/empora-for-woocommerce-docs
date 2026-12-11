@@ -43,8 +43,8 @@ Customer personal data, order details, your product catalogue, and store setting
 
 This is the website, not the plugin. The [white-label pages](https://empora.aoneahsan.com/white-label) and the
 [verify page](https://empora.aoneahsan.com/verify-license) fetch prices, quotes and licence checks from our licence
-service in your browser, so your IP address and those requests reach that service; starting a checkout opens Polar,
-the payment provider. The website's [Privacy Policy](https://empora.aoneahsan.com/privacy) (section 2.6) lists what
+service in your browser, so your IP address and those requests reach that service; starting a checkout opens our
+payment page with the transfer details, and you pay by Wise bank transfer. The website's [Privacy Policy](https://empora.aoneahsan.com/privacy) (section 2.6) lists what
 a white-label buyer's order keeps.
 
 ## 3. Per-module third-party integrations (off by default) {#3-per-module-third-party-integrations-off-by-default}

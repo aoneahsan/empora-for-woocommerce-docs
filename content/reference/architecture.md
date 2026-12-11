@@ -56,15 +56,15 @@ A **React 19 + Vite + TanStack Router** application (`empora.aoneahsan.com`) tha
 - Marketing pages (home, features, pricing, changelog).
 - Documentation and legal pages.
 - A signed-in **dashboard** to manage your license and connected stores.
-- A set of free client-side utility tools.
+- A tools page that links the free utilities on ZTools.
 
-A **Capacitor** wrapper packages this same web build into a mobile app shell (Android/iOS projects are committed; mobile is a thin wrapper around the web experience).
+A **Capacitor** wrapper packages this same web build into an Android app (the Android project is committed; the app is a thin wrapper around the web experience).
 
 ## 3. The backend API {#3-the-backend-api}
 
 A **Laravel 12 + Nova 5** application providing:
 
-- **Auth** (Sanctum tokens; email/password + Google).
+- **Auth** (Google sign-in only, held as a Sanctum session or token).
 - **License** issuance, activation, validation, and deactivation.
 - **Subscription and entitlement** state — which plan a licence is on, and therefore which modules it unlocks.
 - **Update** checks for the premium plugin build.

@@ -1,0 +1,12 @@
+{
+  "description": "Empora for WooCommerce का दस्तावेज़। WooCommerce के लिए एक पूरा टूलकिट: फ़्री कोर (फ़िल्टर, रिव्यू, विशलिस्ट, तुलना, सोशल, SEO, डायनेमिक प्राइसिंग) के साथ प्रीमियम मॉड्यूल। Empora टीम ने बनाया है।",
+  "websiteDescription": "Empora for WooCommerce का दस्तावेज़: इंस्टॉलेशन, सभी {moduleCount} मॉड्यूल का संदर्भ, प्लान, गाइड, समस्या समाधान और API संदर्भ। {freeCount} मॉड्यूल का फ़्री कोर, और लाइसेंस से खुलने वाले प्रीमियम मॉड्यूल।",
+  "offerDescription": "फ़्री कोर ({freeCount} मॉड्यूल) के लिए लाइसेंस ज़रूरी नहीं है। पेड प्लान और मॉड्यूल खोलते हैं, और इन्हें Empora की वेबसाइट पर Polar के होस्टेड चेकआउट से ख़रीदा जा सकता है।",
+  "softwareDescription": "WooCommerce के लिए प्लगइन, जिसमें {moduleCount} मॉड्यूल हैं और इनमें {freeCount} फ़्री कोर मॉड्यूल शामिल हैं। प्रीमियम मॉड्यूल के लिए पेड लाइसेंस ज़रूरी है। HPOS के साथ काम करता है। WordPress {wp}+, WooCommerce {wc}+ और PHP {php}+ ज़रूरी हैं।",
+  "changelogFeedTitle": "Empora for WooCommerce — रिलीज़",
+  "changelogFeedDescription": "Empora for WooCommerce के रिलीज़ नोट्स। Empora, WooCommerce के लिए ऑल-इन-वन प्लगइन है।",
+  "changelogFeedCopyright": "© {year} Ahsan Mahmood",
+  "postsFeedTitle": "Empora पोस्ट",
+  "postsFeedDescription": "हर पोस्ट में Empora टूलकिट का एक हिस्सा, प्रोडक्ट फ़िल्टर से लेकर सब्सक्रिप्शन तक।",
+  "postsFeedCopyright": "Empora टीम ने लिखा है।"
+}

@@ -1,0 +1,9 @@
+/* The desktop bar shows the globe alone, beside the dropdown's caret; its name is read from the hidden label. */
+.globe {
+  vertical-align: middle;
+}
+
+.globeMobile {
+  vertical-align: text-bottom;
+  margin-inline-end: 0.5rem;
+}

@@ -2,8 +2,8 @@ import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import Link from '@docusaurus/Link';
 import useIsBrowser from '@docusaurus/useIsBrowser';
 import { translate } from '@docusaurus/Translate';
-import { shownProducts } from '@site/src/data/ecosystem';
 import { EcosystemCard } from './Card';
+import { useEcosystem } from './useEcosystem';
 import styles from './styles.module.css';
 
 /**
@@ -29,7 +29,7 @@ function usePrefersReducedMotion(): boolean {
 }
 
 export default function EcosystemShowcase(): ReactNode {
-  const items = shownProducts();
+  const items = useEcosystem().cards;
   const total = items.length;
   const browser = useIsBrowser();
   const reduced = usePrefersReducedMotion();

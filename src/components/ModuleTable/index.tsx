@@ -1,5 +1,9 @@
 import React, { useMemo, useState } from 'react';
+import Translate, { translate } from '@docusaurus/Translate';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+import { usePluginData } from '@docusaurus/useGlobalData';
 import data from '@site/src/data/modules.json';
+import { isLocaleData } from '@site/src/data/locales';
 import styles from './styles.module.css';
 
 /**
@@ -9,10 +13,14 @@ import styles from './styles.module.css';
  * data file, and the data file is generated from the plugin's own module
  * manifest and plan catalog. Editing this component cannot change what the
  * catalogue says a module is or which plan it belongs to.
+ *
+ * Module titles come in the build's language from the `locale-data` plugin. Category names are translated here; in
+ * the English build each one must equal the data file's, or the page fails to build rather than drift.
  */
 
 type Module = (typeof data.modules)[number];
 
+/** Plan names are the names on the licence and the invoice: never translated. */
 const PLAN_LABEL: Record<string, string> = {
   free: 'Free',
   starter: 'Starter',
@@ -26,6 +34,34 @@ const PLAN_ORDER = ['free', 'starter', 'professional', 'business', 'enterprise']
 const modules: readonly Module[] = data.modules;
 const categories: Record<string, string> = data.categories;
 
+/** Each category's name in the build's language. One literal call per id, so the translation files can find it. */
+const CATEGORY_NAME: Record<string, () => string> = {
+  discovery: () => translate({ id: 'modules.category.discovery', message: 'Storefront & Discovery' }),
+  pricing: () => translate({ id: 'modules.category.pricing', message: 'Pricing & Promotions' }),
+  checkout: () => translate({ id: 'modules.category.checkout', message: 'Cart, Checkout & Orders' }),
+  catalog: () => translate({ id: 'modules.category.catalog', message: 'Product Configuration' }),
+  shipping: () => translate({ id: 'modules.category.shipping', message: 'Shipping & Fulfilment' }),
+  marketing: () => translate({ id: 'modules.category.marketing', message: 'Marketing & Loyalty' }),
+  ops: () => translate({ id: 'modules.category.ops', message: 'Inventory & Operations' }),
+  integrations: () => translate({ id: 'modules.category.integrations', message: 'Integrations & Payments' }),
+};
+
+/** The category names, checked against the data file: an unknown id, or an English name that drifted, stops the build. */
+function useCategoryNames(english: boolean): Record<string, string> {
+  return useMemo(() => {
+    const names: Record<string, string> = {};
+    for (const [id, source] of Object.entries(categories)) {
+      const name = CATEGORY_NAME[id];
+      if (!name) throw new Error(`ModuleTable: the data file has a category "${id}" this table cannot name.`);
+      names[id] = name();
+      if (english && names[id] !== source) {
+        throw new Error(`ModuleTable: category "${id}" reads "${names[id]}" here but "${source}" in the data file.`);
+      }
+    }
+    return names;
+  }, [english]);
+}
+
 export function ModuleCount(): string {
   return String(modules.length);
 }
@@ -35,23 +71,28 @@ export function AvailableCount(): string {
 }
 
 export default function ModuleTable(): React.JSX.Element {
+  const {
+    i18n: { currentLocale, defaultLocale },
+  } = useDocusaurusContext();
+  const localeData = usePluginData('locale-data');
+  if (!isLocaleData(localeData)) throw new Error('ModuleTable: the locale-data plugin handed over no module titles.');
+  const { moduleTitles } = localeData;
+  const categoryNames = useCategoryNames(currentLocale === defaultLocale);
   const [query, setQuery] = useState('');
   const [plan, setPlan] = useState('all');
   const [category, setCategory] = useState('all');
 
   const rows = useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const q = query.trim().toLocaleLowerCase(currentLocale);
     return modules.filter((m) => {
       if (plan !== 'all' && PLAN_ORDER.indexOf(m.plan) > PLAN_ORDER.indexOf(plan)) return false;
       if (category !== 'all' && m.category !== category) return false;
       if (!q) return true;
-      return (
-        m.title.toLowerCase().includes(q) ||
-        m.key.toLowerCase().includes(q) ||
-        categories[m.category].toLowerCase().includes(q)
-      );
+      // The reader may type the module's name in this language or in English, its key, or its category.
+      return [moduleTitles[m.key] ?? m.title, m.title, m.key, categoryNames[m.category] ?? '']
+        .some((text) => text.toLocaleLowerCase(currentLocale).includes(q));
     });
-  }, [query, plan, category]);
+  }, [query, plan, category, currentLocale, moduleTitles, categoryNames]);
 
   const grouped = useMemo(() => {
     const out = new Map<string, Module[]>();
@@ -60,8 +101,10 @@ export default function ModuleTable(): React.JSX.Element {
       list.push(m);
       out.set(m.category, list);
     }
-    return [...out.entries()].toSorted((a, b) => categories[a[0]].localeCompare(categories[b[0]]));
-  }, [rows]);
+    return [...out.entries()].toSorted((a, b) =>
+      (categoryNames[a[0]] ?? '').localeCompare(categoryNames[b[0]] ?? '', currentLocale),
+    );
+  }, [rows, categoryNames, currentLocale]);
 
   return (
     <div>
@@ -69,33 +112,50 @@ export default function ModuleTable(): React.JSX.Element {
         <input
           type="search"
           className={styles.search}
-          placeholder="Search modules…"
+          placeholder={translate({ id: 'modules.search.placeholder', message: 'Search modules…' })}
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          aria-label="Search modules by name"
+          aria-label={translate({ id: 'modules.search.label', message: 'Search modules by name' })}
         />
         <label className={styles.field}>
-          <span className={styles.label}>Included in</span>
-          <select value={plan} onChange={(e) => setPlan(e.target.value)} aria-label="Filter by plan">
-            <option value="all">Any plan</option>
+          <span className={styles.label}>
+            <Translate id="modules.filter.plan.label">Included in</Translate>
+          </span>
+          <select
+            value={plan}
+            onChange={(e) => setPlan(e.target.value)}
+            aria-label={translate({ id: 'modules.filter.plan.aria', message: 'Filter by plan' })}
+          >
+            <option value="all">{translate({ id: 'modules.filter.plan.any', message: 'Any plan' })}</option>
             {PLAN_ORDER.map((p) => (
               <option key={p} value={p}>
-                {PLAN_LABEL[p]} and below
+                {translate(
+                  {
+                    id: 'modules.filter.plan.andBelow',
+                    message: '{plan} and below',
+                    description: 'A plan filter option; {plan} is a plan name (Free, Starter…), never translated',
+                  },
+                  { plan: PLAN_LABEL[p] },
+                )}
               </option>
             ))}
           </select>
         </label>
         <label className={styles.field}>
-          <span className={styles.label}>Category</span>
+          <span className={styles.label}>
+            <Translate id="modules.filter.category.label">Category</Translate>
+          </span>
           <select
             value={category}
             onChange={(e) => setCategory(e.target.value)}
-            aria-label="Filter by category"
+            aria-label={translate({ id: 'modules.filter.category.aria', message: 'Filter by category' })}
           >
-            <option value="all">All categories</option>
-            {Object.entries(categories).map(([id, name]) => (
+            <option value="all">
+              {translate({ id: 'modules.filter.category.all', message: 'All categories' })}
+            </option>
+            {Object.keys(categories).map((id) => (
               <option key={id} value={id}>
-                {name}
+                {categoryNames[id]}
               </option>
             ))}
           </select>
@@ -103,27 +163,43 @@ export default function ModuleTable(): React.JSX.Element {
       </div>
 
       <p className={styles.count}>
-        Showing <strong>{rows.length}</strong> of {modules.length} modules.
+        <Translate
+          id="modules.count"
+          description="{shown} is a bold number; {total} is the number of modules in the catalogue"
+          values={{ shown: <strong>{rows.length}</strong>, total: modules.length }}
+        >
+          {'Showing {shown} of {total} modules.'}
+        </Translate>
       </p>
 
-      {grouped.length === 0 && <p>No modules match that search.</p>}
+      {grouped.length === 0 && (
+        <p>
+          <Translate id="modules.empty">No modules match that search.</Translate>
+        </p>
+      )}
 
       {grouped.map(([catId, list]) => (
         <section key={catId}>
-          <h3 id={catId}>{categories[catId]}</h3>
+          <h3 id={catId}>{categoryNames[catId]}</h3>
           <table className={styles.table}>
             <thead>
               <tr>
-                <th>Module</th>
-                <th>Lowest plan</th>
-                <th>Status</th>
+                <th>
+                  <Translate id="modules.table.module">Module</Translate>
+                </th>
+                <th>
+                  <Translate id="modules.table.lowestPlan">Lowest plan</Translate>
+                </th>
+                <th>
+                  <Translate id="modules.table.status">Status</Translate>
+                </th>
               </tr>
             </thead>
             <tbody>
               {list.map((m) => (
                 <tr key={m.key}>
                   <td>
-                    <strong>{m.title}</strong>
+                    <strong>{moduleTitles[m.key] ?? m.title}</strong>
                     <br />
                     <code className={styles.key}>{m.key}</code>
                   </td>
@@ -136,9 +212,11 @@ export default function ModuleTable(): React.JSX.Element {
                   </td>
                   <td>
                     {m.available ? (
-                      'Available'
+                      translate({ id: 'modules.status.available', message: 'Available' })
                     ) : (
-                      <span className={styles.pending}>Not in 1.0</span>
+                      <span className={styles.pending}>
+                        <Translate id="modules.status.notInRelease">Not in 1.0</Translate>
+                      </span>
                     )}
                   </td>
                 </tr>

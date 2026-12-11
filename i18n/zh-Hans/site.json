@@ -1,0 +1,12 @@
+{
+  "description": "Empora for WooCommerce 文档。Empora 是一套完整的 WooCommerce 工具包：免费核心（筛选、评价、心愿单、对比、社交分享、SEO、动态定价）加上高级模块。由 Empora 团队打造。",
+  "websiteDescription": "Empora for WooCommerce 文档：安装、全部 {moduleCount} 个模块的参考、套餐、指南、故障排除和 API 参考。免费核心包含 {freeCount} 个模块，高级模块凭许可证解锁。",
+  "offerDescription": "免费核心（{freeCount} 个模块）无需许可证。付费套餐可解锁更多模块，您可以在 Empora 网站通过 Polar 托管的结账页面购买。",
+  "softwareDescription": "一款 WooCommerce 插件，提供 {moduleCount} 个模块，其中 {freeCount} 个为免费核心模块。高级模块需要付费许可证。兼容 HPOS。需要 WordPress {wp}+、WooCommerce {wc}+ 和 PHP {php}+。",
+  "changelogFeedTitle": "Empora for WooCommerce 版本发布",
+  "changelogFeedDescription": "Empora for WooCommerce 的版本说明。Empora 是一款一体化 WooCommerce 插件。",
+  "changelogFeedCopyright": "© {year} Ahsan Mahmood",
+  "postsFeedTitle": "Empora 文章",
+  "postsFeedDescription": "每篇文章介绍 Empora 工具包的一个部分，从商品筛选到订阅。",
+  "postsFeedCopyright": "由 Empora 团队撰写。"
+}

@@ -1,0 +1,12 @@
+{
+  "description": "Documentation d’Empora for WooCommerce, une boîte à outils complète pour WooCommerce. Noyau gratuit (filtres, avis, liste de souhaits, comparateur, partage social, SEO, prix dynamiques) et modules premium. Conçu par l’équipe Empora.",
+  "websiteDescription": "Documentation d’Empora for WooCommerce : installation, référence des {moduleCount} modules, formules, guides, dépannage et référence de l’API. Noyau gratuit de {freeCount} modules et modules premium débloqués par une licence.",
+  "offerDescription": "Le noyau gratuit ({freeCount} modules) ne nécessite aucune licence. Les formules payantes débloquent davantage de modules et s’achètent sur le site d’Empora via le paiement hébergé de Polar.",
+  "softwareDescription": "Une extension WooCommerce qui propose {moduleCount} modules, dont {freeCount} dans le noyau gratuit. Les modules premium nécessitent une licence payante. Compatible HPOS. Nécessite WordPress {wp}+, WooCommerce {wc}+ et PHP {php}+.",
+  "changelogFeedTitle": "Empora for WooCommerce — versions",
+  "changelogFeedDescription": "Notes de version d’Empora for WooCommerce, l’extension tout-en-un pour WooCommerce.",
+  "changelogFeedCopyright": "© {year} Ahsan Mahmood",
+  "postsFeedTitle": "Articles Empora",
+  "postsFeedDescription": "Un élément de la boîte à outils Empora par article, des filtres de produits aux abonnements.",
+  "postsFeedCopyright": "Rédigé par l’équipe Empora."
+}

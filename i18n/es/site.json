@@ -1,0 +1,12 @@
+{
+  "description": "Documentación de Empora for WooCommerce, un conjunto completo de herramientas para WooCommerce. Núcleo gratuito (filtros, reseñas, lista de deseos, comparador, redes sociales, SEO, precios dinámicos) más módulos premium. Hecho por el equipo de Empora.",
+  "websiteDescription": "Documentación de Empora for WooCommerce: instalación, referencia de los {moduleCount} módulos, planes, guías, solución de problemas y referencia de la API. Núcleo gratuito de {freeCount} módulos más módulos premium que se desbloquean con una licencia.",
+  "offerDescription": "El núcleo gratuito ({freeCount} módulos) no requiere licencia. Los planes de pago desbloquean más módulos y se compran en el sitio web de Empora mediante el pago alojado de Polar.",
+  "softwareDescription": "Un plugin para WooCommerce con {moduleCount} módulos, de los cuales {freeCount} forman el núcleo gratuito. Los módulos premium requieren una licencia de pago. Compatible con HPOS. Requiere WordPress {wp}+, WooCommerce {wc}+ y PHP {php}+.",
+  "changelogFeedTitle": "Empora for WooCommerce — versiones",
+  "changelogFeedDescription": "Notas de versión de Empora for WooCommerce, el plugin todo en uno para WooCommerce.",
+  "changelogFeedCopyright": "© {year} Ahsan Mahmood",
+  "postsFeedTitle": "Publicaciones de Empora",
+  "postsFeedDescription": "Una parte de las herramientas de Empora en cada publicación, desde los filtros de productos hasta las suscripciones.",
+  "postsFeedCopyright": "Hecho por el equipo de Empora."
+}

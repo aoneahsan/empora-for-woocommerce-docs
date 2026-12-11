@@ -1,0 +1,80 @@
+---
+id: pricing
+title: 套餐与价格
+description: Empora for WooCommerce 的套餐：包含 8 个模块的免费核心版，以及分别解锁 29 个、50 个、71 个和全部 82 个模块的 Starter、Professional、Business 和 Enterprise。介绍价格、网站数量和各项限制。
+keywords:
+  - empora pricing
+  - woocommerce plugin pricing
+  - empora plans
+  - woocommerce plugin license
+  - empora free tier
+slug: /pricing
+sidebar_position: 8
+---
+
+import PlanTable from '@site/src/components/PlanTable';
+
+# 套餐与价格
+
+Empora 有一个免费套餐和四个付费套餐。免费套餐无需许可证，也无需账户；付费套餐逐级解锁 82 个模块中更多的模块，每个套餐都包含其下各套餐的全部内容。
+
+<PlanTable />
+
+价格按月计算，以美元计价。此表由产品自身的套餐目录生成，插件也读取同一个文件来决定您的许可证解锁哪些内容，因此它不会与软件实际执行的规则脱节。
+
+## 购买套餐 {#buy-a-plan}
+
+在[产品网站](https://empora.aoneahsan.com/pricing)上选择付费套餐。Empora 会为您选择的套餐打开 Polar 托管的结账页面。付款确认后，许可证会出现在您的账户中。免费套餐无需许可证，也无需付款。
+
+## 免费套餐包含什么 {#what-the-free-tier-includes}
+
+八个模块，永久可用，无需许可证：
+
+| 模块 | 用途 |
+|---|---|
+| 商品筛选 | 按价格、属性、分类、标签和评分进行 AJAX 筛选 |
+| 评价增强 | 更丰富的评价展示，带有已验证购买标记 |
+| 心愿单 | 顾客收藏的商品列表 |
+| 商品导入/导出 | 以 CSV 或 XML 导入和导出商品，包含基本字段 |
+| 商品比较 | 并排比较商品 |
+| 社交媒体集成 | 分享按钮和社交 meta 标签 |
+| SEO 与结构化数据 | 输出商品结构化数据和 meta 标签 |
+| 动态定价 | 数量折扣和百分比折扣规则 |
+
+免费套餐不限制 Empora 的模块处理多少商品、订单或顾客：您自己数据库里的一行数据，不会让我们付出任何成本。免费套餐的导入/导出会迁移每件商品的基本信息：名称、SKU、类型、价格、描述、分类、库存和状态。这里的任何内容都不会限制您的 WooCommerce 商店，它会一如既往地正常运行。
+
+## 限制如何计算 {#how-the-limits-work}
+
+- **商品、订单、顾客**：在某个套餐下，Empora 的模块会处理多少条记录。所有套餐（包括免费套餐）显示的都是 `Unlimited`：任何套餐都不限制记录数量。
+- **导入/导出**：一次导入或导出包含哪些内容。Free 套餐迁移基本字段；每个付费套餐都迁移全部字段，包括变体、属性、图片、关联商品、下载文件和自定义字段。任何套餐都不限制运行次数。
+- **网站**：一个许可证可以在多少个独立的 WordPress 安装上激活。停用一个网站会空出它的名额。
+
+## 如何选择套餐 {#choosing-a-plan}
+
+- **Free**：您经营一家小店，只想要更好的筛选、心愿单和商品比较，别的都不需要。
+- **Starter**：一家商店，您需要的是店面和定价类模块，而不是运营类模块。
+- **Professional**：一家商店，有实际的后台运营需求，也需要更多模块。
+- **Business**：最多三家商店，可使用 82 个模块中的 71 个。
+- **Enterprise**：网站数量不限，包含所有模块，专业类模块也在内。
+
+如果在两个套餐之间犹豫，就先选低一级的。更换套餐是在现有许可证上进行的，无需重新安装任何东西，您的设置和数据也不会因更换套餐而受到影响。
+
+:::info 套餐内容仍可能调整
+Empora 1.0 尚未发布。哪些模块属于哪个付费套餐，已在上面的目录中确定，但在正式发布之前仍可能修订。免费套餐的八个模块是固定的。
+:::
+
+## 推荐 {#referrals}
+
+您在 [empora.aoneahsan.com](https://empora.aoneahsan.com) 上的账户有一个**推荐**页面，其中有您专属的邀请链接。朋友通过这个链接创建 Empora 账户后，您会获得积分和徽章；确认的朋友达到一定数量，您还能获得若干个月的付费套餐。页面上会显示当前的数字和您的记录。
+
+这里说的是 Empora 账户。[推荐计划](/modules/reference/referral-program)模块是另一回事：它用于为您自己商店的顾客开展推荐奖励活动。
+
+## 白标许可证与买断 {#white-label-licence-and-buyout}
+
+代理机构、主机托管公司和平台可以用自己的品牌运营 Empora，也可以整体买断它的私有源代码。这部分与上面的套餐分开计价，价格只在一个页面上列出，即[白标价格页面](https://empora.aoneahsan.com/white-label/pricing)，该页面从我们的许可服务读取价格。许可证涵盖的范围见[白标与许可](/white-label)。
+
+## 相关页面 {#related}
+
+- [模块参考](/modules/reference)：全部 82 个模块，以及每个模块所属的套餐。
+- [激活许可证](/getting-started/activating-your-license)：密钥如何解锁模块。
+- [支持与联系](/support)：如何联系作者。

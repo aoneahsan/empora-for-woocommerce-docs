@@ -1,0 +1,12 @@
+{
+  "description": "Empora for WooCommerce のドキュメントです。WooCommerce のための総合ツールキットで、無料のコア機能（フィルター、レビュー、ほしい物リスト、比較、ソーシャル、SEO、ダイナミックプライシング）とプレミアムモジュールを備えています。Empora チームが制作しています。",
+  "websiteDescription": "Empora for WooCommerce のドキュメントです。インストール、全{moduleCount}個のモジュールのリファレンス、プラン、ガイド、トラブルシューティング、API リファレンスを掲載しています。無料のコアは{freeCount}個のモジュールで構成され、プレミアムモジュールはライセンスで利用できるようになります。",
+  "offerDescription": "無料のコア（{freeCount}個のモジュール）にはライセンスは不要です。有料プランではさらに多くのモジュールを利用でき、Empora のウェブサイトで Polar がホストする決済ページから購入できます。",
+  "softwareDescription": "{moduleCount}個のモジュールを備えた WooCommerce 用プラグインで、そのうち{freeCount}個が無料のコアモジュールです。プレミアムモジュールには有料ライセンスが必要です。HPOS に対応しています。WordPress {wp}+、WooCommerce {wc}+、PHP {php}+ が必要です。",
+  "changelogFeedTitle": "Empora for WooCommerce のリリース",
+  "changelogFeedDescription": "オールインワンの WooCommerce プラグイン、Empora for WooCommerce のリリースノートです。",
+  "changelogFeedCopyright": "© {year} Ahsan Mahmood",
+  "postsFeedTitle": "Empora の記事",
+  "postsFeedDescription": "商品フィルターからサブスクリプションまで、Empora のツールキットを1記事につき1つずつ紹介します。",
+  "postsFeedCopyright": "Empora チームが執筆しています。"
+}

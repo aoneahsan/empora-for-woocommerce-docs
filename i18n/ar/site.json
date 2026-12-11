@@ -1,0 +1,12 @@
+{
+  "description": "توثيق Empora for WooCommerce، مجموعة أدوات متكاملة لـWooCommerce: نواة مجانية (الفلاتر والمراجعات وقائمة الأمنيات والمقارنة والمشاركة الاجتماعية وتحسين محركات البحث والتسعير الديناميكي) إلى جانب وحدات مدفوعة. من إعداد فريق Empora.",
+  "websiteDescription": "توثيق Empora for WooCommerce: التثبيت، ومرجع جميع الوحدات وعددها {moduleCount}، والخطط، والأدلة، واستكشاف الأخطاء وإصلاحها، ومرجع API. نواة مجانية عدد وحداتها {freeCount}، ووحدات مدفوعة يفتحها الترخيص.",
+  "offerDescription": "لا تحتاج النواة المجانية (عدد وحداتها {freeCount}) إلى ترخيص. تفتح الخطط المدفوعة وحدات إضافية، ويمكن شراؤها من موقع Empora عبر صفحة الدفع المستضافة لدى Polar.",
+  "softwareDescription": "إضافة لـWooCommerce عدد وحداتها {moduleCount}، منها {freeCount} في النواة المجانية. تتطلب الوحدات المدفوعة ترخيصًا مدفوعًا. متوافقة مع HPOS. تتطلب WordPress {wp}+ وWooCommerce {wc}+ وPHP {php}+.",
+  "changelogFeedTitle": "Empora for WooCommerce: الإصدارات",
+  "changelogFeedDescription": "ملاحظات إصدارات Empora for WooCommerce، الإضافة الشاملة لـWooCommerce.",
+  "changelogFeedCopyright": "© {year} Ahsan Mahmood",
+  "postsFeedTitle": "منشورات Empora",
+  "postsFeedDescription": "جزء واحد من أدوات Empora في كل منشور، من فلاتر المنتجات إلى الاشتراكات.",
+  "postsFeedCopyright": "من إعداد فريق Empora."
+}

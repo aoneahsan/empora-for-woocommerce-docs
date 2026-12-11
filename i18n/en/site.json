@@ -1,0 +1,12 @@
+{
+  "description": "Documentation for Empora for WooCommerce — a comprehensive WooCommerce toolkit. Free core (filters, reviews, wishlist, compare, social, SEO, dynamic pricing) plus premium modules. Made by the Empora team.",
+  "websiteDescription": "Documentation for Empora for WooCommerce: installation, module reference for all {moduleCount} modules, plans, guides, troubleshooting and API reference. Free core of {freeCount} modules plus premium modules unlocked by a license.",
+  "offerDescription": "The free core ({freeCount} modules) requires no license. Paid plans unlock more modules and can be bought on the Empora website through Polar's hosted checkout.",
+  "softwareDescription": "A WooCommerce plugin providing {moduleCount} modules, including {freeCount} free core modules. Premium modules require a paid license. HPOS-compatible. Requires WordPress {wp}+, WooCommerce {wc}+, PHP {php}+.",
+  "changelogFeedTitle": "Empora for WooCommerce — releases",
+  "changelogFeedDescription": "Release notes for Empora for WooCommerce, the all-in-one WooCommerce plugin.",
+  "changelogFeedCopyright": "Copyright © {year} Ahsan Mahmood.",
+  "postsFeedTitle": "Empora posts",
+  "postsFeedDescription": "One part of the Empora toolkit per post, from product filters to subscriptions.",
+  "postsFeedCopyright": "Made by the Empora team."
+}

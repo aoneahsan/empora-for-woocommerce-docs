@@ -38,7 +38,7 @@ export default function feedSelfLinkPlugin(context: LoadContext): Plugin {
         .replace(
           '<channel>',
           `<channel>
-        <atom:link href="${context.siteConfig.url}/changelog/rss.xml" rel="self" type="application/rss+xml"/>`,
+        <atom:link href="${context.siteConfig.url}${context.baseUrl}changelog/rss.xml" rel="self" type="application/rss+xml"/>`,
         )
         .replace(/<guid>/g, '<guid isPermaLink="true">');
 

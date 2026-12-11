@@ -174,6 +174,10 @@ export default function llmsFullPlugin(context: LoadContext): Plugin {
     return [...head, '', out.join('\n').replace(/\n{3,}/g, '\n\n').trim()].join('\n');
   }
 
+  // llms.txt and llms-full.txt describe the site once, in its source language, at the root: a language build
+  // (`/es/`, `/ur/`…) writes no second copy.
+  if (context.i18n.currentLocale !== context.i18n.defaultLocale) return { name: 'llms-full' };
+
   return {
     name: 'llms-full',
     async allContentLoaded({ allContent }) {

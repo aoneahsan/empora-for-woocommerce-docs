@@ -1,0 +1,922 @@
+{
+  "source": "empora apps/web/src/content/ecosystem/fr/ at 08df5b00: the web app's approved fr copy of the same English text; regenerate, never hand-edit",
+  "checked": "2026-12-10",
+  "products": [
+    {
+      "id": "achat",
+      "name": "AchatAI",
+      "url": "https://achat.aoneahsan.com",
+      "docs": "https://achat-docs.aoneahsan.com",
+      "platforms": [
+        "Web",
+        "Android"
+      ],
+      "card": "Imprimez un QR code AchatAI sur le bordereau d’expédition, et un acheteur joint la boutique en un seul scan.",
+      "title": "AchatAI : un QR code sur le bordereau d’expédition",
+      "description": "AchatAI, c’est la messagerie sur le web et sur Android avec les personnes que vous choisissez. On y trouve une boutique par QR code, lien d’invitation ou nom d’utilisateur.",
+      "intro": "AchatAI est une application de messagerie sur le web et sur Android pour les personnes avec qui vous choisissez de parler. Pour une boutique, la porte d’entrée la plus simple est un QR code sur le bordereau d’expédition : l’acheteur le scanne et la conversation commence là.",
+      "sections": [
+        {
+          "heading": "Comment un acheteur trouve-t-il la boutique ?",
+          "body": "En scannant le QR code, en ouvrant un lien d’invitation ou en cherchant votre nom d’utilisateur. Le lien tient dans un e-mail de commande et le code tient sur un bordereau, et aucun des deux ne demande à l’acheteur un numéro de téléphone."
+        },
+        {
+          "heading": "Et si l’acheteur n’a pas de compte ?",
+          "body": "AchatAI propose des salons anonymes qui s’ouvrent sans compte. Ils conviennent à une seule question, comme le retour d’une taille, posée par quelqu’un qui ne recommandera peut-être jamais."
+        },
+        {
+          "heading": "Une conversation est-elle liée à la commande ?",
+          "body": "Non. AchatAI est une application à part et Empora ne lui envoie rien, si bien qu’une conversation y reste séparée de WooCommerce. Demandez le numéro de commande quand les deux doivent se rejoindre."
+        }
+      ],
+      "facts": [
+        {
+          "id": "achat-1",
+          "text": "La messagerie sur le web et sur Android avec les personnes que vous choisissez"
+        },
+        {
+          "id": "achat-2",
+          "text": "Joignable par nom d’utilisateur, lien d’invitation ou QR code, sans numéro de téléphone"
+        },
+        {
+          "id": "achat-3",
+          "text": "Des salons anonymes qui s’ouvrent sans compte"
+        }
+      ]
+    },
+    {
+      "id": "callvault",
+      "name": "CallVault",
+      "url": "https://callvault.aoneahsan.com",
+      "docs": "https://callvault-docs.aoneahsan.com",
+      "platforms": [
+        "Android"
+      ],
+      "card": "Une commande par téléphone semblait claire sur le moment. CallVault vous laisse réécouter l’appel avant d’emballer le colis.",
+      "title": "CallVault : vérifier une commande par l’appel",
+      "description": "CallVault enregistre les appels sur Android et les garde sur le téléphone. Une boutique peut réécouter l’appel d’une commande, le retrouver et l’annoter avant l’emballage.",
+      "intro": "CallVault enregistre les appels sur Android et tient une bibliothèque que vous pouvez réécouter, fouiller et annoter. Quand une commande arrive par téléphone, c’est dans cette bibliothèque que vous vérifiez ce qui a été dit avant que le colis parte.",
+      "sections": [
+        {
+          "heading": "Comment retrouver l’appel d’une commande ?",
+          "body": "Cherchez dans la bibliothèque, puis ajoutez une note avec le numéro de commande pour que la prochaine recherche y mène directement. La lecture et les notes restent sur le téléphone qui a reçu l’appel."
+        },
+        {
+          "heading": "Chaque mot sera-t-il enregistré ?",
+          "body": "Cela dépend du téléphone. CallVault enregistre avec la source audio que chaque téléphone Android met à disposition, et certains en offrent plus que d’autres. Les règles d’enregistrement des appels varient aussi selon les pays : vérifiez d’abord celles du vôtre."
+        },
+        {
+          "heading": "Où vont les enregistrements ?",
+          "body": "Nulle part, sauf si vous activez la sauvegarde privée dans le cloud. L’export existe pour le jour où un enregistrement doit voyager, et rien de tout cela ne passe par Empora."
+        }
+      ],
+      "facts": [
+        {
+          "id": "callvault-1",
+          "text": "Enregistre les appels sur Android avec la source audio que permet le téléphone"
+        },
+        {
+          "id": "callvault-2",
+          "text": "Lecture, recherche, notes et export"
+        },
+        {
+          "id": "callvault-3",
+          "text": "Les enregistrements restent sur le téléphone, sauf si la sauvegarde privée dans le cloud est activée"
+        }
+      ]
+    },
+    {
+      "id": "capacitor-auth-manager",
+      "name": "Capacitor Auth Manager",
+      "url": "https://www.npmjs.com/package/capacitor-auth-manager",
+      "docs": "https://capacitor-auth-manager-docs.aoneahsan.com",
+      "platforms": [
+        "Paquet npm"
+      ],
+      "card": "Les agences qui créent des applications de boutique avec Capacitor peuvent connecter leurs clients avec Google par le même appel dans chaque version.",
+      "title": "Capacitor Auth Manager : la connexion Google dans les applications de boutique",
+      "tabTitle": "Capacitor Auth Manager : Google dans les apps",
+      "description": "Capacitor Auth Manager réunit la connexion Google pour le web, Android et iOS derrière un seul appel, sans Firebase. Le tableau de bord d’Empora connecte les gens avec lui.",
+      "intro": "Capacitor Auth Manager réunit la connexion Google pour le web, Android et iOS derrière un seul appel dans une application Capacitor. Le propre tableau de bord d’Empora l’utilise pour le bouton Google dans le navigateur et dans l’application Android.",
+      "sections": [
+        {
+          "heading": "Pourquoi une agence qui crée des applications de boutique s’y intéresserait-elle ?",
+          "body": "Une application de boutique sort généralement plus d’une fois, en site web et en version pour téléphone. Avec un seul appel de connexion, le code des comptes s’écrit une fois et se comporte de la même façon partout."
+        },
+        {
+          "heading": "Ai-je aussi besoin de Firebase ?",
+          "body": "Non. Le paquet ne dépend pas de Firebase, ce qui compte quand les comptes de la boutique vivent ailleurs. Le tableau de bord d’Empora confie la connexion Google à son propre service Laravel, sans Firebase Auth sur le chemin."
+        },
+        {
+          "heading": "Que laisse de côté la version 4 ?",
+          "body": "Tous les fournisseurs sauf Google. Google est le seul activé en 4.x : une boutique qui veut aussi la connexion par Apple ou par e-mail doit passer par un autre chemin pour ceux-là."
+        }
+      ],
+      "facts": [
+        {
+          "id": "capacitor-auth-manager-1",
+          "text": "Un seul appel de connexion Google pour le web, Android et iOS"
+        },
+        {
+          "id": "capacitor-auth-manager-2",
+          "text": "Firebase n’est pas une dépendance"
+        },
+        {
+          "id": "capacitor-auth-manager-3",
+          "text": "Google est le seul fournisseur activé en 4.x"
+        }
+      ]
+    },
+    {
+      "id": "clearhire",
+      "name": "ClearHire",
+      "url": "https://clearhire.aoneahsan.com",
+      "docs": "https://clearhire-docs.aoneahsan.com",
+      "platforms": [
+        "Web",
+        "Android"
+      ],
+      "card": "Quand un ancien préparateur saisonnier cite votre boutique sur ClearHire, c’est à vous de répondre à l’étape d’emploi vérifié.",
+      "title": "ClearHire : confirmer le poste d’un ancien salarié",
+      "description": "ClearHire crée des CV compatibles ATS à partir de profils structurés et vérifie les emplois. Voici ce que cela demande à une boutique qui a employé quelqu’un.",
+      "intro": "ClearHire est un créateur de CV avec des profils structurés et un parcours d’emploi vérifié. Une boutique le rencontre généralement du côté de l’employeur : quelqu’un qui a un jour préparé vos commandes vous cite, et la confirmation vous revient.",
+      "sections": [
+        {
+          "heading": "Pourquoi un poste confirmé compte-t-il ?",
+          "body": "Un poste sur un CV reste une affirmation jusqu’à ce que l’employeur le confirme. Une fois confirmé, il porte la confiance que le parcours existe pour ajouter, ce qui aide le candidat auprès de la personne qui le lira ensuite."
+        },
+        {
+          "heading": "À quoi ressemble le côté du candidat ?",
+          "body": "Un CV construit à partir d’un profil structuré, écrit pour les logiciels de recrutement comme pour les personnes. C’est sa moitié du dossier ; votre confirmation est l’autre."
+        },
+        {
+          "heading": "ClearHire voit-il les données de ma boutique ?",
+          "body": "Non. ClearHire et Empora ne sont pas reliés, et rien sur votre personnel ou vos commandes ne passe de l’un à l’autre. Ce que vous confirmez dépend de vous."
+        }
+      ],
+      "facts": [
+        {
+          "id": "clearhire-1",
+          "text": "Des CV qui aident les gens à se faire remarquer"
+        },
+        {
+          "id": "clearhire-2",
+          "text": "Un créateur de CV compatible ATS, avec des profils structurés"
+        },
+        {
+          "id": "clearhire-4",
+          "text": "Des parcours d’emploi vérifié qui ajoutent de la confiance"
+        }
+      ]
+    },
+    {
+      "id": "eatthis",
+      "name": "Eat This",
+      "url": "https://eatthis.aoneahsan.com/",
+      "docs": "https://eatthis-docs.aoneahsan.com/",
+      "platforms": [
+        "Web"
+      ],
+      "card": "Vous emballez tard un soir de soldes ? Demandez à Eat This ce qui vaut la peine d’être mangé à cette heure-ci.",
+      "title": "Eat This : manger lors d’une nuit d’emballage",
+      "description": "Eat This propose des aliments pour l’heure, pour une humeur ou pour un nutriment, donne la quantité par portion et dit quand il vaut mieux consulter un médecin.",
+      "intro": "Demandez à Eat This un nutriment, une humeur ou une heure de la journée, et il propose des aliments simples qui correspondent. Le soir où des soldes démarrent et où l’emballage se prolonge après minuit, c’est l’heure qui compte : ce qui vaut la peine d’être mangé maintenant.",
+      "sections": [
+        {
+          "heading": "Une portion suffit-elle pour faire la différence ?",
+          "body": "Chaque suggestion indique la quantité du nutriment dans une seule portion, si bien que vous décidez sur un chiffre plutôt qu’au jugé. Une option bon marché figure à côté."
+        },
+        {
+          "heading": "Peut-il m’aider quand je me sens à plat ?",
+          "body": "Il peut proposer des aliments pour une humeur, et il s’en tient là. Quand une question relève davantage d’un médecin que d’un repas, Eat This vous le dit."
+        },
+        {
+          "heading": "Sait-il quelque chose de ma boutique ?",
+          "body": "Non. Eat This n’a aucun lien avec votre boutique. Il figure ici pour la personne qui tient la boutique, pas pour la boutique elle-même."
+        }
+      ],
+      "facts": [
+        {
+          "id": "eatthis-1",
+          "text": "Des aliments selon le nutriment, l’humeur ou l’heure"
+        },
+        {
+          "id": "eatthis-2",
+          "text": "La quantité d’un nutriment apportée par une portion"
+        },
+        {
+          "id": "eatthis-3",
+          "text": "Une option bon marché, et quand une question relève d’un médecin"
+        }
+      ]
+    },
+    {
+      "id": "habitforge",
+      "name": "HabitForge",
+      "url": "https://habitforge.aoneahsan.com",
+      "docs": "https://habitforge-docs.aoneahsan.com",
+      "platforms": [
+        "Web",
+        "Android, en test"
+      ],
+      "card": "Mettre en ligne trois nouveaux produits par jour, c’est aussi une habitude. HabitForge la montre comme une corde, effilochée là où un jour a manqué.",
+      "title": "HabitForge : l’habitude quotidienne de mettre en ligne, avec d’autres vendeurs",
+      "tabTitle": "HabitForge : une habitude tenue avec d’autres",
+      "description": "HabitForge montre une habitude comme une corde qui s’épaissit à chaque validation et s’effiloche là où vous vous êtes arrêté, avec des amis et des défis pour compagnie.",
+      "intro": "HabitForge représente votre régularité comme une corde. Chaque validation l’épaissit, et les jours où vous vous êtes arrêté apparaissent comme des passages effilochés. Le travail quotidien et discret d’une boutique, comme photographier et mettre en ligne trois nouveaux produits, lui va très bien.",
+      "sections": [
+        {
+          "heading": "Pourquoi une corde et pas un compteur de séries ?",
+          "body": "Un compteur retombe à zéro et cache les mois qui précèdent. La corde garde à la vue les passages épais à côté du passage effiloché, si bien qu’un jour manqué se lit comme un jour manqué."
+        },
+        {
+          "heading": "D’autres vendeurs peuvent-ils se joindre à moi ?",
+          "body": "Oui, avec les amis et les défis. Quelques commerçants pourraient se lancer comme défi un mois de mises en ligne quotidiennes. Un nouveau profil apparaît dans le classement, et un réglage l’en retire."
+        },
+        {
+          "heading": "Compte-t-il mes mises en ligne à ma place ?",
+          "body": "Non. HabitForge n’est pas relié à votre boutique, c’est donc à vous de valider. Il fonctionne dans n’importe quel navigateur, et c’est là que vous validez."
+        }
+      ],
+      "facts": [
+        {
+          "id": "habitforge-1",
+          "text": "La régularité dessinée comme une corde que l’on peut voir"
+        },
+        {
+          "id": "habitforge-2",
+          "text": "La corde s’épaissit à chaque validation et s’effiloche là où vous vous êtes arrêté"
+        },
+        {
+          "id": "habitforge-3",
+          "text": "Des amis, des défis et un classement que l’on peut quitter"
+        }
+      ]
+    },
+    {
+      "id": "labflow",
+      "name": "LabFlow",
+      "url": "https://labflow.aoneahsan.com",
+      "docs": "https://labflow-docs.aoneahsan.com",
+      "platforms": [
+        "Web",
+        "Android"
+      ],
+      "card": "Si votre boutique vend des forfaits d’analyses de laboratoire, LabFlow fait tourner le laboratoire qui est derrière, de l’échantillon au résultat validé.",
+      "title": "LabFlow : le labo derrière une boutique d’analyses",
+      "description": "LabFlow gère un laboratoire d’analyses de bout en bout, des patients et des échantillons jusqu’aux résultats validés et publiés. Voici sa place à côté d’une boutique en ligne.",
+      "intro": "LabFlow gère un laboratoire d’analyses de bout en bout, avec les patients, les demandes, les échantillons et les résultats dans un seul système. Certains laboratoires vendent aussi des forfaits d’analyses dans une boutique en ligne, et LabFlow est le côté où les analyses se font.",
+      "sections": [
+        {
+          "heading": "Que réunit LabFlow au même endroit ?",
+          "body": "Les patients, les demandes, les échantillons et les résultats. Chaque échantillon reste lié à la demande et au patient dont il provient, de l’accueil jusqu’au compte rendu."
+        },
+        {
+          "heading": "Quand un résultat est-il définitif ?",
+          "body": "Quand quelqu’un le valide. Un résultat suit un circuit de validation, du brouillon jusqu’à sa publication, et la publication est une étape volontaire, pas un effet secondaire de la saisie d’un chiffre."
+        },
+        {
+          "heading": "Une commande de la boutique devient-elle une demande LabFlow ?",
+          "body": "Pas d’elle-même. Empora et LabFlow ne sont pas reliés, si bien qu’un forfait vendu en ligne n’arrive au laboratoire que lorsque quelqu’un l’y saisit."
+        }
+      ],
+      "facts": [
+        {
+          "id": "labflow-1",
+          "text": "Gère un laboratoire d’analyses de bout en bout"
+        },
+        {
+          "id": "labflow-2",
+          "text": "Patients, demandes, échantillons et résultats dans un seul système"
+        },
+        {
+          "id": "labflow-3",
+          "text": "Un circuit de validation, du brouillon à la publication"
+        }
+      ]
+    },
+    {
+      "id": "lifewell",
+      "name": "LifeWell",
+      "url": "https://lifewell.aoneahsan.com",
+      "docs": "https://lifewell-docs.aoneahsan.com",
+      "platforms": [
+        "Web",
+        "Android"
+      ],
+      "card": "Les journées de boutique se ressemblent. LifeWell tient un journal quotidien de votre eau et de votre sommeil, avec les parties que vous choisissez d’utiliser.",
+      "title": "LifeWell : un journal quotidien pour la personne qui tient la boutique",
+      "tabTitle": "LifeWell : le journal quotidien de qui vend",
+      "description": "LifeWell suit votre santé à votre façon, comme l’eau et le sommeil, avec les seules parties que vous choisissez. Il note ce que vous lui dites et n’est pas une application médicale.",
+      "intro": "LifeWell suit votre santé à votre façon : vous notez ce qui compte, comme l’eau et le sommeil, et laissez le reste. Pour la personne qui tient une boutique, où une journée déborde sur la suivante, il garde une trace simple de la façon dont ces journées se sont passées.",
+      "sections": [
+        {
+          "heading": "Dois-je utiliser toutes les parties ?",
+          "body": "Non. LifeWell est conçu pour s’utiliser par parties : quelqu’un qui ne note que l’eau et le sommeil l’utilise comme prévu."
+        },
+        {
+          "heading": "Est-ce un avis médical ?",
+          "body": "Non. LifeWell note ce que vous lui dites et vous montre vos propres tendances. Ce n’est pas une application médicale, et il le dit."
+        },
+        {
+          "heading": "Voit-il les données de ma boutique ?",
+          "body": "Non. LifeWell n’a aucun lien avec votre boutique, et Empora ne lui envoie rien. Le journal parle de vous, pas de l’entreprise."
+        }
+      ],
+      "facts": [
+        {
+          "id": "lifewell-1",
+          "text": "Votre santé suivie à votre façon"
+        },
+        {
+          "id": "lifewell-2",
+          "text": "L’eau et le sommeil, parmi ce qu’il note"
+        }
+      ]
+    },
+    {
+      "id": "linux-cleanup",
+      "name": "linux-cleanup",
+      "url": "https://linux-cleanup.aoneahsan.com/",
+      "docs": "https://linux-cleanup-docs.aoneahsan.com/",
+      "platforms": [
+        "Bureau Linux",
+        "Ligne de commande npm"
+      ],
+      "card": "La machine Linux qui compile votre thème accumule des caches, et linux-cleanup liste chaque chemin avant d’en supprimer un seul.",
+      "title": "linux-cleanup : de la place sur la machine Linux qui construit votre boutique",
+      "tabTitle": "linux-cleanup : de la place sur la machine de build",
+      "description": "linux-cleanup affiche d’avance les chemins de cache qu’il peut supprimer sous Linux, fait d’abord un essai à blanc et laisse un reçu. Il convient à une machine qui construit une boutique.",
+      "intro": "linux-cleanup supprime des fichiers de cache sous Linux et montre chaque chemin avant de le supprimer. Si une machine Linux compile le thème ou les extensions de votre boutique, cet aperçu est ce qui permet de la pointer vers le disque en toute sérénité.",
+      "sections": [
+        {
+          "heading": "Que vois-je avant que quoi que ce soit soit supprimé ?",
+          "body": "Les chemins de cache qu’il peut supprimer et les limites dans lesquelles il travaille. Un essai à blanc vient d’abord, et l’application de bureau laisse un reçu après chaque vraie exécution, pour que vous voyiez ce qui est parti."
+        },
+        {
+          "heading": "Application de bureau ou ligne de commande ?",
+          "body": "L’une ou l’autre. L’application de bureau fonctionne sous Linux x86_64 en AppImage ou en paquet .deb. La ligne de commande, sous licence MIT, se lance avec npx, et son analyse comme son essai à blanc ne suppriment jamais rien."
+        },
+        {
+          "heading": "Touche-t-il à la boutique elle-même ?",
+          "body": "Non. Il ne sait rien de votre boutique et ne fonctionne que sur la machine où vous le lancez. Chaque chemin qu’il supprimerait figure d’abord dans l’aperçu."
+        }
+      ],
+      "facts": [
+        {
+          "id": "linux-cleanup-1",
+          "text": "Voir ce qui reste avant que quoi que ce soit parte"
+        },
+        {
+          "id": "linux-cleanup-2",
+          "text": "Un aperçu des chemins de cache supprimables et des limites, puis un essai à blanc"
+        },
+        {
+          "id": "linux-cleanup-3",
+          "text": "Une application de bureau pour Linux x86_64 (AppImage, .deb) avec un reçu"
+        },
+        {
+          "id": "linux-cleanup-4",
+          "text": "Une ligne de commande sous licence MIT via npx ; l’analyse et l’essai à blanc ne suppriment jamais rien"
+        }
+      ]
+    },
+    {
+      "id": "macleanup",
+      "name": "macleanup",
+      "url": "https://github.com/aoneahsan/macleanup",
+      "platforms": [
+        "Bureau macOS",
+        "Ligne de commande"
+      ],
+      "card": "Une séance photo produit demande de l’espace disque. macleanup en libère sur le Mac et vous montre d’abord l’essai à blanc complet.",
+      "title": "macleanup : de la place sur le Mac avant les photos",
+      "description": "macleanup est un nettoyage pour macOS sûr par défaut, qui refuse de toucher aux dossiers personnels et montre un véritable essai à blanc avant toute suppression.",
+      "intro": "macleanup assure le nettoyage et l’entretien de macOS, en toute sécurité par défaut. Avant qu’une journée de photos produit n’arrive sur le Mac, il peut faire de la place, et il montre un véritable essai à blanc avant toute suppression.",
+      "sections": [
+        {
+          "heading": "Que montre l’essai à blanc ?",
+          "body": "Ce qui serait supprimé, avant que quoi que ce soit le soit. Rien ne part tant que vous n’avez pas lu cette liste et choisi de l’exécuter pour de bon."
+        },
+        {
+          "heading": "S’approchera-t-il de mes propres dossiers ?",
+          "body": "Non. macleanup refuse de toucher aux dossiers personnels, sans exception, quels que soient les réglages. Il sert au désordre autour de vos fichiers, pas aux fichiers."
+        },
+        {
+          "heading": "A-t-il un lien avec linux-cleanup ?",
+          "body": "Il partage le même catalogue de sections, conçu pour macOS. Une équipe qui compile sous Linux et photographie sur un Mac verra que les deux se lisent de la même façon."
+        }
+      ],
+      "facts": [
+        {
+          "id": "macleanup-1",
+          "text": "Nettoyage et entretien de macOS, sûrs par défaut"
+        },
+        {
+          "id": "macleanup-2",
+          "text": "Le même catalogue de sections, pour macOS"
+        },
+        {
+          "id": "macleanup-3",
+          "text": "Refuse de toucher aux dossiers personnels, sans condition"
+        },
+        {
+          "id": "macleanup-4",
+          "text": "Un véritable essai à blanc avant toute suppression"
+        }
+      ]
+    },
+    {
+      "id": "native-update",
+      "name": "Native Update",
+      "url": "https://nativeupdate.aoneahsan.com",
+      "docs": "https://nativeupdate-docs.aoneahsan.com",
+      "platforms": [
+        "Paquet npm",
+        "Tableau de bord web"
+      ],
+      "card": "Dans l’application Capacitor d’une boutique, Native Update peut demander un avis à l’acheteur une fois qu’une livraison s’est bien passée.",
+      "title": "Native Update : la demande d’avis dans l’application d’une boutique",
+      "tabTitle": "Native Update : la demande d’avis dans l’app",
+      "description": "Native Update apporte aux applications Capacitor les mises à jour à distance et les invites de mise à jour et d’avis dans l’application. Voici le côté avis, pour les applications de boutique.",
+      "intro": "Native Update est un paquet et un service pour les applications Capacitor : des mises à jour à distance des bundles, plus des invites de mise à jour et d’avis dans l’application. Dans l’application d’une boutique, la demande d’avis est la partie que l’acheteur voit vraiment.",
+      "sections": [
+        {
+          "heading": "Quand une application de boutique doit-elle demander un avis ?",
+          "body": "Après une réussite, comme une commande livrée, et pas au premier lancement. Native Update fournit l’invite ; le choix du moment revient à qui construit l’application."
+        },
+        {
+          "heading": "La fenêtre d’avis apparaîtra-t-elle toujours ?",
+          "body": "Non. La boutique d’applications décide si sa fenêtre d’avis s’affiche, et à quelle fréquence. Native Update peut demander, et la boutique a le dernier mot."
+        },
+        {
+          "heading": "Et les mises à jour de l’application elle-même ?",
+          "body": "Une invite de mise à jour signale à l’acheteur qu’une version plus récente l’attend, et les mises à jour à distance livrent de nouveaux bundles sans publication en boutique. Les changements du code natif passent toujours par la boutique."
+        }
+      ],
+      "facts": [
+        {
+          "id": "native-update-1",
+          "text": "Des mises à jour d’applications Capacitor sans attendre la boutique"
+        },
+        {
+          "id": "native-update-2",
+          "text": "Des mises à jour de bundles à distance, en direct"
+        },
+        {
+          "id": "native-update-3",
+          "text": "Des invites de mise à jour et d’avis dans l’application"
+        }
+      ]
+    },
+    {
+      "id": "netcage",
+      "name": "NetCage",
+      "url": "https://netcage.aoneahsan.com",
+      "docs": "https://netcage-docs.aoneahsan.com",
+      "platforms": [
+        "Android"
+      ],
+      "card": "Les jours de marché, un profil NetCage peut tenir la sauvegarde des photos à l’écart des données mobiles pendant que l’application de caisse reste en ligne.",
+      "title": "NetCage : un profil jour de marché pour la boutique",
+      "description": "NetCage coupe le Wi-Fi ou les données mobiles aux applications Android de votre choix, selon un horaire si vous le souhaitez. Voici un profil jour de marché pour le téléphone d’une boutique.",
+      "intro": "NetCage coupe à une application Android le Wi-Fi, les données mobiles ou les deux, et laisse toutes les autres connectées. Un jour de marché, la sauvegarde des photos attend et l’application de caisse continue de fonctionner sur le même forfait.",
+      "sections": [
+        {
+          "heading": "Puis-je bloquer les données mobiles mais garder le Wi-Fi ?",
+          "body": "Oui. Chaque règle indique la connexion qu’elle bloque : la sauvegarde peut donc rester à l’écart des données mobiles et tourner quand même sur le Wi-Fi à la maison."
+        },
+        {
+          "heading": "Dois-je l’activer chaque samedi ?",
+          "body": "Non. Un profil regroupe plusieurs applications sous un même ensemble de règles assorti d’un horaire : un profil du samedi démarre et s’arrête tout seul."
+        },
+        {
+          "heading": "Change-t-il quelque chose à ma boutique ?",
+          "body": "Non. NetCage agit sur un téléphone Android et n’a aucun lien avec votre boutique. Les commandes continuent d’arriver sur votre site, quoi que le téléphone dans votre poche ait le droit de joindre."
+        }
+      ],
+      "facts": [
+        {
+          "id": "netcage-1",
+          "text": "Refuse le Wi-Fi et les données mobiles à une application Android choisie"
+        },
+        {
+          "id": "netcage-2",
+          "text": "Des règles pour le Wi-Fi, les données mobiles ou les deux"
+        },
+        {
+          "id": "netcage-3",
+          "text": "Des profils qui appliquent les règles les jours et heures choisis"
+        }
+      ]
+    },
+    {
+      "id": "pregnancypal",
+      "name": "PregnancyPal",
+      "url": "https://pregnancypal.aoneahsan.com",
+      "docs": "https://pregnancypal-docs.aoneahsan.com",
+      "platforms": [
+        "Web",
+        "Android"
+      ],
+      "card": "Les semaines où le travail de la boutique et les rendez-vous médicaux partagent l’agenda, PregnancyPal garde une trace sereine de chaque rendez-vous.",
+      "title": "PregnancyPal : un suivi serein entre deux commandes",
+      "description": "PregnancyPal note les constantes, les symptômes et les rendez-vous à chaque semaine de la grossesse, et exporte un PDF lisible par le médecin à emporter en consultation.",
+      "intro": "PregnancyPal est un compagnon serein à chaque semaine de la grossesse, qui garde les constantes, les symptômes et les rendez-vous dans un seul suivi. Pour quelqu’un qui tient une boutique en même temps, il garde ce suivi stable entre deux commandes.",
+      "sections": [
+        {
+          "heading": "Que suit-il ?",
+          "body": "Les constantes comme la tension et le poids, les symptômes et les rendez-vous, chacun dans la semaine qui lui correspond. Le même suivi s’ouvre dans un navigateur et dans l’application Android."
+        },
+        {
+          "heading": "Qu’est-ce que j’apporte à un rendez-vous ?",
+          "body": "Un PDF lisible par le médecin avec ce que vous avez noté. PregnancyPal tient le suivi ; votre médecin donne les conseils."
+        },
+        {
+          "heading": "Quelque chose arrive-t-il jusqu’à Empora ?",
+          "body": "Non. PregnancyPal est un produit à part, et rien de ce qu’il contient ne touche votre boutique."
+        }
+      ],
+      "facts": [
+        {
+          "id": "pregnancypal-1",
+          "text": "Un compagnon serein à chaque semaine"
+        },
+        {
+          "id": "pregnancypal-3",
+          "text": "Constantes, symptômes et rendez-vous notés"
+        },
+        {
+          "id": "pregnancypal-4",
+          "text": "Un export PDF lisible par le médecin"
+        }
+      ]
+    },
+    {
+      "id": "rentparty",
+      "name": "RentParty",
+      "url": "https://rentparty.aoneahsan.com",
+      "docs": "https://rentparty-docs.aoneahsan.com",
+      "platforms": [
+        "Web",
+        "Android"
+      ],
+      "card": "Quand le dernier colis est parti, l’équipe peut faire tourner un téléphone et jouer à RentParty, un jeu d’échange de rues.",
+      "title": "RentParty : un jeu pour après le dernier colis",
+      "description": "RentParty est un jeu d’achat et d’échange de propriétés que l’on peut mettre en pause, joué sur un téléphone qui passe de main en main, contre des personnages de l’ordinateur ou dans un salon en ligne.",
+      "intro": "RentParty est un jeu d’achat et d’échange de propriétés, et on peut le mettre en pause. Après une longue journée d’emballage, l’équipe peut faire tourner un téléphone autour de la table, et le jeu tient la banque pour que personne n’ait à le faire.",
+      "sections": [
+        {
+          "heading": "Et si le téléphone de la boutique sonne en pleine partie ?",
+          "body": "Mettez-la en pause. Les titres de propriété restent où ils étaient quand la partie reprend : un appel pour une commande ne coûte sa rue à personne."
+        },
+        {
+          "heading": "Combien faut-il de joueurs ?",
+          "body": "Un seul suffit. Jouez contre des personnages de l’ordinateur, faites tourner un téléphone, ou ouvrez un salon en ligne pour qui travaille depuis chez soi."
+        },
+        {
+          "heading": "L’argent est-il réel ?",
+          "body": "Non. RentParty est un jeu à part sans aucun lien avec votre boutique, et la seule banque qu’il tient est la sienne."
+        }
+      ],
+      "facts": [
+        {
+          "id": "rentparty-1",
+          "text": "Un jeu d’échange de propriétés que l’on peut mettre en pause"
+        },
+        {
+          "id": "rentparty-2",
+          "text": "Un téléphone qui passe de main en main, des personnages de l’ordinateur ou un salon en ligne"
+        },
+        {
+          "id": "rentparty-3",
+          "text": "Le jeu tient la banque et garde les titres en place à la reprise"
+        }
+      ]
+    },
+    {
+      "id": "smsapp",
+      "name": "SMS App",
+      "url": "https://smsapp.aoneahsan.com",
+      "docs": "https://smsapp-docs.aoneahsan.com",
+      "platforms": [
+        "Android"
+      ],
+      "card": "Au Pakistan, une boutique peut prévenir par SMS qu’une commande est prête à être retirée, envoyé par SMS App depuis la propre carte SIM de la boutique.",
+      "title": "SMS App : des SMS « commande prête » depuis le téléphone de la boutique",
+      "tabTitle": "SMS App : des SMS « commande prête » à envoyer",
+      "description": "SMS App envoie des SMS uniques, groupés et programmés depuis votre propre téléphone Android. Pour les boutiques au Pakistan, voici comment fonctionnent les SMS « commande prête ».",
+      "intro": "SMS App envoie des SMS uniques, groupés et programmés depuis votre propre téléphone Android. Une boutique au Pakistan peut s’en servir pour prévenir les acheteurs qu’une commande est prête à être retirée, envoyé depuis la carte SIM de la boutique.",
+      "sections": [
+        {
+          "heading": "Quels numéros peut-il joindre ?",
+          "body": "Uniquement les numéros mobiles pakistanais. Les messages partent par la carte SIM de votre téléphone enregistré : les tarifs habituels de votre opérateur s’appliquent donc."
+        },
+        {
+          "heading": "Puis-je prévenir tous les retraits du jour en une fois ?",
+          "body": "Oui, en lot, ou en programmant l’envoi pour plus tard. Chaque lot est un envoi que vous relisez avant qu’il parte, et c’est le moment de le comparer aux commandes du jour."
+        },
+        {
+          "heading": "Lit-il mes commandes ?",
+          "body": "Non. SMS App n’est pas relié à votre boutique : les numéros, c’est vous qui les apportez. Empora ne lui transmet aucune donnée d’acheteur."
+        }
+      ],
+      "facts": [
+        {
+          "id": "smsapp-1",
+          "text": "Des SMS envoyés depuis votre propre téléphone Android"
+        },
+        {
+          "id": "smsapp-2",
+          "text": "Des messages uniques, groupés et programmés"
+        }
+      ]
+    },
+    {
+      "id": "strata-storage",
+      "name": "Strata Storage",
+      "url": "https://www.npmjs.com/package/strata-storage",
+      "docs": "https://stratastorage-docs.aoneahsan.com",
+      "platforms": [
+        "Paquet npm"
+      ],
+      "card": "Une application de boutique publiée en site web et en version Android peut garder ce qu’elle enregistre avec un seul appel Strata Storage.",
+      "title": "Strata Storage : un seul appel de stockage pour une application publiée deux fois",
+      "tabTitle": "Strata Storage : un appel pour les deux versions",
+      "description": "Strata Storage réunit localStorage, IndexedDB, les cookies et le stockage natif dans une seule API sans dépendance. Le tableau de bord d’Empora l’utilise.",
+      "intro": "Strata Storage réunit localStorage, IndexedDB, les cookies et le stockage propre au téléphone dans une seule API, sans dépendance. Le propre tableau de bord d’Empora l’utilise dans le navigateur et dans l’application Android.",
+      "sections": [
+        {
+          "heading": "Pourquoi une application de boutique en aurait-elle besoin ?",
+          "body": "Une application de boutique sort souvent en site web et en version pour téléphone. Une seule interface de stockage signifie que le code qui retient un panier ou un réglage s’écrit une fois pour les deux."
+        },
+        {
+          "heading": "Où vont les secrets sur un téléphone ?",
+          "body": "Dans le trousseau Keychain ou le Keystore, par la même interface. Un navigateur n’a pas de trousseau : la version web ne peut donc pas offrir la même protection."
+        },
+        {
+          "heading": "Peut-il contenir les commandes de la boutique ?",
+          "body": "Non, et il ne doit pas essayer. Il enregistre des choses sur un appareil ; les commandes ont leur place sur votre serveur, où WooCommerce les conserve."
+        }
+      ],
+      "facts": [
+        {
+          "id": "strata-storage-1",
+          "text": "Une seule API de stockage au-dessus de localStorage, IndexedDB, des cookies et du natif"
+        },
+        {
+          "id": "strata-storage-2",
+          "text": "Aucune dépendance ; web, iOS et Android"
+        },
+        {
+          "id": "strata-storage-4",
+          "text": "Keychain et Keystore en natif"
+        }
+      ]
+    },
+    {
+      "id": "tilawah",
+      "name": "Tilawah",
+      "url": "https://tilawah.aoneahsan.com",
+      "platforms": [
+        "Web"
+      ],
+      "card": "Tilawah enregistre ses leçons de Tajweed et de Tafseer : chacune attend que la boutique se calme.",
+      "title": "Tilawah : des leçons qui attendent le calme",
+      "description": "Tilawah enseigne le Tajweed et le Tafseer en leçons enregistrées, retient où vous en êtes et propose des séances de récitation individuelles dans votre fuseau horaire.",
+      "intro": "Tilawah enseigne le Tajweed et le Tafseer avec des leçons enregistrées que vous suivez à votre rythme. Quand la journée appartient à la boutique, la leçon qui attend le soir est celle que l’on suit.",
+      "sections": [
+        {
+          "heading": "Puis-je m’arrêter au milieu d’une leçon ?",
+          "body": "Oui. Tilawah retient où vous en êtes : une leçon interrompue par une livraison peut se terminer plus tard."
+        },
+        {
+          "heading": "Y a-t-il un enseignant en direct ?",
+          "body": "Oui, pour la récitation : des séances individuelles, réservées dans votre propre fuseau horaire. Cela compte quand l’enseignant et l’élève n’ont pas les mêmes horaires."
+        },
+        {
+          "heading": "Est-il relié à Empora ?",
+          "body": "Non. Tilawah n’a rien à voir avec votre boutique, et Empora ne lui envoie rien."
+        }
+      ],
+      "facts": [
+        {
+          "id": "tilawah-1",
+          "text": "Des leçons enregistrées de Tajweed et de Tafseer"
+        },
+        {
+          "id": "tilawah-2",
+          "text": "Un suivi de la progression à votre rythme"
+        },
+        {
+          "id": "tilawah-3",
+          "text": "Une récitation individuelle en direct, réservée dans votre fuseau horaire"
+        }
+      ]
+    },
+    {
+      "id": "trizlink",
+      "name": "Trizlink",
+      "url": "https://trizlink.com",
+      "docs": "https://docs.trizlink.com",
+      "platforms": [
+        "Web",
+        "Android"
+      ],
+      "card": "Une seule page de bio Trizlink peut renvoyer vers chaque collection de votre boutique, et compter les clics sur chaque lien.",
+      "title": "Trizlink : une page de bio pour chaque collection",
+      "description": "Trizlink crée des liens courts avec des slugs personnalisés, des pages de liens en bio et des statistiques de clics. Une boutique peut pointer une page de bio vers chaque collection.",
+      "intro": "Trizlink crée des liens courts, des pages de liens en bio et des statistiques de clics. Une boutique peut garder une page de bio avec un lien vers chaque collection, et voir sur quels liens les gens appuient.",
+      "sections": [
+        {
+          "heading": "Que met-on sur la page de bio ?",
+          "body": "Les liens que vous choisissez : un par collection, les soldes en cours, la page de livraison. Une seule adresse dans votre profil mène alors à tous."
+        },
+        {
+          "heading": "Un lien peut-il porter le nom de la collection ?",
+          "body": "Oui. Chaque lien court peut prendre un slug personnalisé, si bien qu’un lien peut se lire comme la collection qu’il ouvre."
+        },
+        {
+          "heading": "Les clics me disent-ils ce qui s’est vendu ?",
+          "body": "Non. Les clics montrent l’intérêt ; les commandes montrent les ventes, et seule votre boutique les a. Trizlink n’est pas relié à Empora : les deux chiffres restent séparés."
+        }
+      ],
+      "facts": [
+        {
+          "id": "trizlink-1",
+          "text": "Liens courts, pages de liens en bio et statistiques de clics"
+        },
+        {
+          "id": "trizlink-2",
+          "text": "Des liens courts avec des slugs personnalisés"
+        }
+      ]
+    },
+    {
+      "id": "video-controls-plus",
+      "name": "Video Controls Plus",
+      "url": "https://vcpeai.aoneahsan.com",
+      "docs": "https://vcpeai-docs.aoneahsan.com",
+      "platforms": [
+        "Chrome",
+        "Edge",
+        "Firefox"
+      ],
+      "card": "La démo produit d’un fournisseur a été enregistrée trop bas ? Video Controls Plus monte le son et répète en boucle le passage dont vous avez besoin.",
+      "title": "Video Controls Plus : entendre une démo",
+      "description": "Video Controls Plus ajoute à la vidéo web le réglage de la vitesse, une boucle A–B, un volume supplémentaire pour les vidéos trop basses et des filtres d’image, dans Chrome, Edge et Firefox.",
+      "intro": "Video Controls Plus est une extension de navigateur qui ajoute à la vidéo web le réglage de la vitesse, une boucle A–B, du volume supplémentaire et des filtres d’image. La démo d’un fournisseur filmée au téléphone, trop basse et trop rapide, est le cas où les trois servent.",
+      "sections": [
+        {
+          "heading": "Comment entendre une démo enregistrée trop bas ?",
+          "body": "Activez le volume supplémentaire, qui donne plus de marge quand une vidéo est trop basse. Il ne peut pas monter la vidéo protégée des plateformes de streaming, et il demande un compte connecté."
+        },
+        {
+          "heading": "Puis-je revoir une étape encore et encore ?",
+          "body": "Oui. Marquez le début et la fin de l’étape, et la boucle A–B rejoue le passage entre les deux. Comme le volume supplémentaire, la boucle demande un compte connecté."
+        },
+        {
+          "heading": "Qu’est-ce qui fonctionne sans compte ?",
+          "body": "La vitesse. Le curseur va jusqu’à 4x et une vitesse saisie au clavier va jusqu’à 16x, dans Chrome, Edge et Firefox. Rien de tout cela n’atteint votre boutique ni Empora."
+        }
+      ],
+      "facts": [
+        {
+          "id": "video-controls-plus-2",
+          "text": "Une vitesse jusqu’à 16x et une boucle A–B"
+        },
+        {
+          "id": "video-controls-plus-3",
+          "text": "Un son plus fort pour les vidéos trop basses, et des filtres d’image"
+        }
+      ]
+    },
+    {
+      "id": "waylock",
+      "name": "Waylock",
+      "url": "https://waylock.aoneahsan.com",
+      "docs": "https://waylock-docs.aoneahsan.com",
+      "platforms": [
+        "Android, en test"
+      ],
+      "card": "Vous faites vos propres livraisons locales ? Waylock, encore en test, garde fixe le dépôt au relais et organise les autres arrêts autour.",
+      "title": "Waylock : des livraisons locales qui arrivent à l’heure au dépôt",
+      "tabTitle": "Waylock : des tournées qui arrivent au dépôt",
+      "description": "Waylock planifie des tournées de livraison sur Android au-dessus de Google Maps, garde les arrêts que vous épinglez et ordonne le reste. Il est encore en test interne.",
+      "intro": "Waylock est un planificateur d’itinéraires pour les chauffeurs et coursiers sur Android, conçu pour fonctionner au-dessus de Google Maps. Une boutique qui livre localement peut garder un arrêt fixe, comme le dépôt au relais avant son heure limite, et laisser le reste s’organiser autour.",
+      "sections": [
+        {
+          "heading": "Puis-je garder un arrêt à un point fixe de la tournée ?",
+          "body": "Oui. Vous choisissez les arrêts à garder fixes, et Waylock ordonne les autres autour : le dépôt chez le transporteur reste là où l’heure limite l’exige."
+        },
+        {
+          "heading": "Et si je rate un virage ?",
+          "body": "Votre itinéraire prévu reste affiché, avec le choix entre le rejoindre et en prendre un nouveau."
+        },
+        {
+          "heading": "Puis-je l’installer dès aujourd’hui ?",
+          "body": "Pas encore. Waylock est en test interne, et l’installation publique n’est pas ouverte. Son site indique ce qui est prévu et ce qui est prêt."
+        }
+      ],
+      "facts": [
+        {
+          "id": "waylock-1",
+          "text": "Une couche de planification Android au-dessus de Google Maps"
+        },
+        {
+          "id": "waylock-2",
+          "text": "Les arrêts choisis restent fixes, le reste s’ordonne autour"
+        },
+        {
+          "id": "waylock-3",
+          "text": "Après une erreur de parcours, l’itinéraire choisi reste affiché"
+        }
+      ]
+    },
+    {
+      "id": "windowsweep",
+      "name": "windowsweep",
+      "url": "https://windowsweep.aoneahsan.com",
+      "platforms": [
+        "Bureau Windows",
+        "Ligne de commande npm"
+      ],
+      "card": "Le PC du poste d’emballage se remplit de vieux PDF d’étiquettes. windowsweep nomme chaque chemin, et les anciens téléchargements ne partent que ligne par ligne.",
+      "title": "windowsweep : le PC du poste d’emballage plein de vieilles étiquettes",
+      "tabTitle": "windowsweep : un PC plein de vieilles étiquettes",
+      "description": "windowsweep nettoie Windows avec d’abord un véritable essai à blanc, nomme chaque chemin, choisit les fichiers personnels ligne par ligne et ne fait aucun appel réseau.",
+      "intro": "windowsweep est un outil de nettoyage pour Windows qui nomme chaque chemin avant d’y toucher. Sur le PC près du poste d’emballage, où des mois d’étiquettes d’expédition s’entassent dans Téléchargements, cette liste est la première chose que vous voulez lire.",
+      "sections": [
+        {
+          "heading": "Supprimera-t-il mes vieilles étiquettes sans demander ?",
+          "body": "Non. Les fichiers personnels se choisissent ligne par ligne : une vieille étiquette ne part que si vous la cochez. L’essai à blanc montre le reste du plan avant qu’une vraie exécution ne change quoi que ce soit."
+        },
+        {
+          "heading": "Dois-je l’installer ?",
+          "body": "Non. Il se lance avec npx windowsweep, ou en application de bureau Windows si vous préférez éviter le terminal."
+        },
+        {
+          "heading": "Envoie-t-il quelque chose quelque part ?",
+          "body": "Non. windowsweep ne fait aucun appel réseau : la liste de ce que contient ce PC reste sur ce PC."
+        }
+      ],
+      "facts": [
+        {
+          "id": "windowsweep-1",
+          "text": "Essai à blanc d’abord ; fichiers personnels choisis ligne par ligne ; se lance avec npx"
+        },
+        {
+          "id": "windowsweep-2",
+          "text": "Nomme chaque chemin avant d’y toucher"
+        },
+        {
+          "id": "windowsweep-3",
+          "text": "Un véritable essai à blanc et aucun appel réseau"
+        },
+        {
+          "id": "windowsweep-4",
+          "text": "npx windowsweep ou une application de bureau Windows"
+        }
+      ]
+    },
+    {
+      "id": "ztools",
+      "name": "ZTools",
+      "url": "https://ztools.zaions.com",
+      "docs": "https://ztools-docs.zaions.com",
+      "platforms": [
+        "Web",
+        "Android",
+        "Chrome"
+      ],
+      "card": "La page d’outils d’Empora vous envoie désormais vers ZTools, où chaque convertisseur et chaque formateur est tenu au même endroit.",
+      "title": "ZTools : là où vivent désormais les outils d’Empora",
+      "description": "ZTools est une boîte à outils pour développeurs et créateurs : formateurs, convertisseurs, encodeurs et générateurs. La page d’outils d’Empora renvoie vers elle.",
+      "intro": "ZTools est une boîte à outils pour développeurs et créateurs, des formateurs et convertisseurs aux encodeurs et générateurs. Empora a eu un temps quelques outils à lui ; ils vivent désormais sur ZTools, et la page d’outils d’Empora y renvoie directement.",
+      "sections": [
+        {
+          "heading": "Pourquoi Empora a-t-il déplacé ses outils ?",
+          "body": "Une équipe qui tient les mêmes outils à deux endroits a deux endroits à réparer. Sur ZTools, chaque outil est maintenu une seule fois, et Empora renvoie vers lui."
+        },
+        {
+          "heading": "Qu’y a-t-il pour une boutique ?",
+          "body": "Le quotidien : des formateurs pour un export en désordre, des convertisseurs, des encodeurs et des générateurs. Chaque carte de la page d’outils d’Empora ouvre la page ZTools correspondante."
+        },
+        {
+          "heading": "Tout fonctionne-t-il dans mon navigateur ?",
+          "body": "Beaucoup d’outils, oui, et certains utilisent un serveur ou un fournisseur. ZTools l’indique sur son propre site : vérifiez un outil avant d’y coller quoi que ce soit de privé."
+        }
+      ],
+      "facts": [
+        {
+          "id": "ztools-1",
+          "text": "Une boîte à outils pour développeurs et créateurs"
+        },
+        {
+          "id": "ztools-2",
+          "text": "Formateurs, convertisseurs, encodeurs et générateurs"
+        }
+      ]
+    }
+  ]
+}

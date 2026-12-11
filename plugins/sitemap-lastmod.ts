@@ -28,12 +28,20 @@ function bare(url: string): string {
  * - the home page takes the last commit of its own source;
  * - /sitemap takes the newest date of every page.
  * Any URL still undated fails the build rather than shipping without a date.
+ *
+ * Each language build has its own sitemap under its own prefix (`/es/sitemap.xml`). There a page's words also
+ * changed when its language file did, so the newer of the two dates stands: the locale's `code.json` for the
+ * home, `/apps`, `/about-developer` and the product pages, and its `ecosystem-products.json` for the product pages.
  * The build must run from a full git checkout (the deploy uses fetch-depth: 0).
  */
 export const createSitemapItems: CreateSitemapItems = async ({ defaultCreateSitemapItems, ...rest }) => {
   const items = await defaultCreateSitemapItems(rest);
-  const site = rest.siteConfig.url;
+  // The language build's base address carries its prefix (`/es/`); the source language's is `/`.
+  const site = bare(`${rest.siteConfig.url}${rest.siteConfig.baseUrl}`);
   const siteDir = process.cwd();
+  const locale = process.env.DOCUSAURUS_CURRENT_LOCALE ?? 'en';
+  const localeDate = (file: string): string | null => (locale === 'en' ? null : gitDate(siteDir, [`i18n/${locale}/${file}`]));
+  const codeDate = localeDate('code.json');
 
   // Each release post's address, from its own front matter slug.
   const changelogDir = path.join(siteDir, 'changelog');
@@ -61,12 +69,14 @@ export const createSitemapItems: CreateSitemapItems = async ({ defaultCreateSite
       item.lastmod = newestBlogPost;
     } else if (url === `${site}/ecosystem` || url.startsWith(`${site}/ecosystem/`) || url === `${site}/about-developer`) {
       // "More from Zaions" and the developer page: their words were set on this day.
-      item.lastmod = ECOSYSTEM_LASTMOD;
+      // Their headings and buttons come from the language's code.json, the products' words from its products file.
+      const productsDate = url === `${site}/about-developer` ? null : localeDate('ecosystem-products.json');
+      item.lastmod = newest([ECOSYSTEM_LASTMOD, codeDate, productsDate]);
     } else if (url === `${site}/apps`) {
       // `/apps` lists the released surfaces; it changes when their proof date does.
-      item.lastmod = APPS_LASTMOD;
+      item.lastmod = newest([APPS_LASTMOD, codeDate]);
     } else if (url === site) {
-      item.lastmod = gitDate(siteDir, ['src/pages/index.tsx', 'src/pages/index.module.css']);
+      item.lastmod = newest([gitDate(siteDir, ['src/pages/index.tsx', 'src/pages/index.module.css']), codeDate]);
     }
   }
 

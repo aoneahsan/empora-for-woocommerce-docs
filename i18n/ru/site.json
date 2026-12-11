@@ -1,0 +1,12 @@
+{
+  "description": "Документация Empora for WooCommerce — полного набора инструментов для WooCommerce. Бесплатное ядро (фильтры, отзывы, список желаний, сравнение, соцсети, SEO, динамические цены) и премиум-модули. Создано командой Empora.",
+  "websiteDescription": "Документация Empora for WooCommerce: установка, справочник по всем модулям (всего: {moduleCount}), тарифы, руководства, устранение неполадок и справочник по API. Бесплатное ядро (модулей: {freeCount}) и премиум-модули, которые открывает лицензия.",
+  "offerDescription": "Для бесплатного ядра (модулей: {freeCount}) лицензия не нужна. Платные тарифы открывают больше модулей; купить их можно на сайте Empora через страницу оплаты Polar.",
+  "softwareDescription": "Плагин для WooCommerce. Модулей: {moduleCount}, из них в бесплатном ядре: {freeCount}. Для премиум-модулей нужна платная лицензия. Совместим с HPOS. Требования: WordPress {wp}+, WooCommerce {wc}+, PHP {php}+.",
+  "changelogFeedTitle": "Empora for WooCommerce — выпуски",
+  "changelogFeedDescription": "Примечания к выпускам Empora for WooCommerce — универсального плагина для WooCommerce.",
+  "changelogFeedCopyright": "© {year} Ahsan Mahmood",
+  "postsFeedTitle": "Публикации Empora",
+  "postsFeedDescription": "В каждой публикации — одна часть набора инструментов Empora, от фильтров товаров до подписок.",
+  "postsFeedCopyright": "Создано командой Empora."
+}

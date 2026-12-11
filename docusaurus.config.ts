@@ -8,14 +8,18 @@ import ecosystemPagesPlugin from './plugins/ecosystem-pages';
 import { createFeedItems } from './plugins/feed-categories';
 import feedSelfLinkPlugin from './plugins/feed-self-link';
 import llmsFullPlugin from './plugins/llms-full';
+import localeDataPlugin from './plugins/locale-data';
 import moduleReferenceParityPlugin from './plugins/module-reference-parity';
 import rehypeLinkRel from './plugins/rehype-link-rel';
 import sitePagesPlugin from './plugins/site-pages';
+import { siteText } from './plugins/site-text';
+import sitemapAlternatesPlugin from './plugins/sitemap-alternates';
 import { createSitemapItems } from './plugins/sitemap-lastmod';
 import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from './src/data/blog';
 import { OTHER_PLATFORMS } from './src/data/platforms';
 import modulesData from './src/data/modules.json';
 import compatibility from './src/data/compatibility.json';
+import { DEFAULT_LOCALE, LOCALES, localeOf } from './src/data/locales';
 
 // ---------------------------------------------------------------------------
 // Empora for WooCommerce — Documentation site config
@@ -25,6 +29,36 @@ import compatibility from './src/data/compatibility.json';
 
 const SITE_URL = 'https://empora-docs.aoneahsan.com';
 const FREE_MODULE_COUNT = modulesData.modules.filter((module) => module.tier === 'free').length;
+
+/**
+ * The language this build writes. Docusaurus sets it for each language while building or starting the site; other
+ * commands (write-translations, typecheck) read the source language. Ten languages, one build each: `/` is English
+ * and every other language lives under its own prefix (`/es/`, `/ur/`).
+ */
+const LOCALE = process.env.DOCUSAURUS_CURRENT_LOCALE ?? DEFAULT_LOCALE;
+/**
+ * The languages this site builds: every ready one (src/data/locales.ts), plus any named in DOCS_LOCALES
+ * (`DOCS_LOCALES=es,ar yarn build`) to build a language on purpose while its pages are still being written.
+ */
+const ASKED = new Set((process.env.DOCS_LOCALES ?? '').split(',').map((code) => code.trim()).filter(Boolean));
+for (const code of ASKED) localeOf(code);
+const BUILT_LOCALES = LOCALES.filter((locale) => locale.ready || ASKED.has(locale.code));
+const CURRENT_LOCALE = localeOf(LOCALE);
+/** This language build's own address. */
+const LOCALE_URL = LOCALE === DEFAULT_LOCALE ? SITE_URL : `${SITE_URL}/${LOCALE}`;
+/** The config's own words in this build's language (`i18n/<locale>/site.json`; a missing key stops the build). */
+const TEXT = siteText(LOCALE, {
+  moduleCount: modulesData.moduleCount,
+  freeCount: FREE_MODULE_COUNT,
+  wp: compatibility.wordpressMinimum,
+  wc: compatibility.woocommerceMinimum,
+  php: compatibility.phpMinimum,
+  year: new Date().getFullYear(),
+});
+// The posts feed's English title and description are the blog's own; the two files must not drift apart.
+if (LOCALE === DEFAULT_LOCALE && (TEXT.postsFeedTitle !== BLOG_TITLE || TEXT.postsFeedDescription !== BLOG_DESCRIPTION)) {
+  throw new Error('i18n/en/site.json: postsFeedTitle and postsFeedDescription must equal src/data/blog.ts.');
+}
 
 /**
  * Whether blog/ holds a post yet. The changelog is the preset's blog instance; posts are a second instance (`posts`),
@@ -60,10 +94,10 @@ const POSTS_BLOG: PluginConfig = [
     feedOptions: {
       type: ['rss', 'atom'],
       xslt: true,
-      title: BLOG_TITLE,
-      description: BLOG_DESCRIPTION,
-      copyright: 'Made by the Empora team.',
-      language: 'en-GB',
+      title: TEXT.postsFeedTitle,
+      description: TEXT.postsFeedDescription,
+      copyright: TEXT.postsFeedCopyright,
+      language: LOCALE,
       createFeedItems,
     },
   } satisfies BlogPluginOptions,
@@ -112,8 +146,8 @@ const config: Config = {
       attributes: {
         rel: 'alternate',
         type: 'application/rss+xml',
-        title: 'Empora for WooCommerce — releases',
-        href: `${SITE_URL}/feed.xml`,
+        title: TEXT.changelogFeedTitle,
+        href: `${LOCALE_URL}/feed.xml`,
       },
     },
     {
@@ -124,8 +158,8 @@ const config: Config = {
         '@type': 'WebSite',
         name: 'Empora for WooCommerce Documentation',
         url: SITE_URL,
-        description: `Documentation for Empora for WooCommerce: installation, module reference for all ${modulesData.moduleCount} modules, plans, guides, troubleshooting and API reference. Free core of ${FREE_MODULE_COUNT} modules plus premium modules unlocked by a license.`,
-        inLanguage: 'en',
+        description: TEXT.websiteDescription,
+        inLanguage: LOCALE,
         publisher: {
           '@type': 'Organization',
           name: 'The Empora team',
@@ -149,7 +183,7 @@ const config: Config = {
           price: '0',
           priceCurrency: 'USD',
           availability: 'https://schema.org/InStock',
-          description: `The free core (${FREE_MODULE_COUNT} modules) requires no license. Paid plans unlock more modules and can be bought on the Empora website through Polar's hosted checkout.`,
+          description: TEXT.offerDescription,
         },
         url: 'https://empora.aoneahsan.com',
         sameAs: ['https://empora.aoneahsan.com'],
@@ -158,7 +192,7 @@ const config: Config = {
           name: 'The Empora team',
           url: 'https://empora.aoneahsan.com',
         },
-        description: `A WooCommerce plugin providing ${modulesData.moduleCount} modules, including ${FREE_MODULE_COUNT} free core modules. Premium modules require a paid license. HPOS-compatible. Requires WordPress ${compatibility.wordpressMinimum}+, WooCommerce ${compatibility.woocommerceMinimum}+, PHP ${compatibility.phpMinimum}+.`,
+        description: TEXT.softwareDescription,
         softwareVersion: '1.0.0',
       }),
     },
@@ -176,9 +210,13 @@ const config: Config = {
     },
   ],
 
+  // The ten languages of the standard, each a full build under its own prefix, joining once all its pages are written.
   i18n: {
-    defaultLocale: 'en',
-    locales: ['en'],
+    defaultLocale: DEFAULT_LOCALE,
+    locales: BUILT_LOCALES.map((locale) => locale.code),
+    localeConfigs: Object.fromEntries(
+      BUILT_LOCALES.map((locale) => [locale.code, { label: locale.name, direction: locale.dir, htmlLang: locale.code }]),
+    ),
   },
 
   // Every page is written as `x/index.html`, so GitHub Pages serves `/x/` and 301s `/x` to it. With `false`, the
@@ -199,6 +237,8 @@ const config: Config = {
       '@easyops-cn/docusaurus-search-local',
       {
         hashed: true,
+        // Each language build indexes its own pages with its own pipelines (src/data/locales.ts).
+        language: [...CURRENT_LOCALE.search],
         indexDocs: true,
         indexBlog: true,
         indexPages: true,
@@ -248,6 +288,10 @@ const config: Config = {
     feedSelfLinkPlugin,
     // build/llms-full.txt: the text of every page and release note.
     llmsFullPlugin,
+    // The module titles in the build's language, for the module table.
+    localeDataPlugin,
+    // Each language's sitemap names every page's other nine languages and x-default.
+    sitemapAlternatesPlugin,
   ],
 
   presets: [
@@ -290,11 +334,10 @@ const config: Config = {
           rehypePlugins: [rehypeLinkRel],
           feedOptions: {
             type: 'all',
-            title: 'Empora for WooCommerce — releases',
-            description:
-              'Release notes for Empora for WooCommerce, the all-in-one WooCommerce plugin.',
-            copyright: `Copyright © ${new Date().getFullYear()} Ahsan Mahmood.`,
-            language: 'en',
+            title: TEXT.changelogFeedTitle,
+            description: TEXT.changelogFeedDescription,
+            copyright: TEXT.changelogFeedCopyright,
+            language: LOCALE,
             createFeedItems,
           },
         },
@@ -319,8 +362,7 @@ const config: Config = {
     metadata: [
       {
         name: 'description',
-        content:
-          'Documentation for Empora for WooCommerce — a comprehensive WooCommerce toolkit. Free core (filters, reviews, wishlist, compare, social, SEO, dynamic pricing) plus premium modules. Made by the Empora team.',
+        content: TEXT.description,
       },
       {
         name: 'keywords',
@@ -332,7 +374,8 @@ const config: Config = {
       { name: 'twitter:card', content: 'summary_large_image' },
       { property: 'og:type', content: 'website' },
       { property: 'og:site_name', content: 'Empora for WooCommerce Docs' },
-      { property: 'og:locale', content: 'en_US' },
+      // The theme writes og:locale from the language code alone (`es`); this tag wins and names the web app's value.
+      { property: 'og:locale', content: CURRENT_LOCALE.og },
       { property: 'og:image:width', content: '1200' },
       { property: 'og:image:height', content: '630' },
       { property: 'article:author', content: 'The Empora team' },
@@ -394,6 +437,8 @@ const config: Config = {
             { label: 'All apps', to: '/apps' },
           ],
         },
+        // The language globe (src/theme/NavbarItem/LocaleDropdownNavbarItem): the same list as the footer's button.
+        { type: 'localeDropdown', position: 'right' },
         {
           href: 'https://github.com/aoneahsan/empora-for-woocommerce-docs',
           label: 'GitHub',

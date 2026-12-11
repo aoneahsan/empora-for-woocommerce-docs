@@ -11,7 +11,8 @@ import {
   ProductLogo,
   VisitProduct,
 } from '@site/src/components/Ecosystem/Card';
-import { shownProducts, type EcosystemProduct } from '@site/src/data/ecosystem';
+import type { ProductCard } from '@site/src/data/ecosystem';
+import { useEcosystem } from '@site/src/components/Ecosystem/useEcosystem';
 import { OWNER } from '@site/src/data/about-developer';
 import styles from '@site/src/components/Ecosystem/styles.module.css';
 
@@ -31,7 +32,7 @@ function viewLabel(view: View): string {
   return translate({ id: 'ecosystem.views.grid', message: 'Grid' });
 }
 
-function itemListLd(products: readonly EcosystemProduct[]) {
+function itemListLd(products: readonly ProductCard[]) {
   return {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
@@ -51,7 +52,7 @@ function itemListLd(products: readonly EcosystemProduct[]) {
   };
 }
 
-function Grid({ products }: { products: readonly EcosystemProduct[] }): ReactNode {
+function Grid({ products }: { products: readonly ProductCard[] }): ReactNode {
   return (
     <ul className={styles.grid}>
       {products.map((product) => (
@@ -63,7 +64,7 @@ function Grid({ products }: { products: readonly EcosystemProduct[] }): ReactNod
   );
 }
 
-function Rows({ products }: { products: readonly EcosystemProduct[] }): ReactNode {
+function Rows({ products }: { products: readonly ProductCard[] }): ReactNode {
   return (
     <ul className={styles.rows}>
       {products.map((product) => (
@@ -84,7 +85,7 @@ function Rows({ products }: { products: readonly EcosystemProduct[] }): ReactNod
   );
 }
 
-function Table({ products }: { products: readonly EcosystemProduct[] }): ReactNode {
+function Table({ products }: { products: readonly ProductCard[] }): ReactNode {
   return (
     <div className={styles.tableWrap}>
       <table className={styles.table}>
@@ -131,7 +132,7 @@ function Table({ products }: { products: readonly EcosystemProduct[] }): ReactNo
 
 /** `/ecosystem`: every other Zaions product as a grid, a list or a table; the view lives in `?view=`. */
 export default function EcosystemPage(): ReactNode {
-  const products = shownProducts();
+  const products = useEcosystem().cards;
   const browser = useIsBrowser();
   const location = useLocation();
   const history = useHistory();

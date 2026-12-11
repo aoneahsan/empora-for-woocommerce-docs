@@ -1,23 +1,20 @@
 import type { ReactNode } from 'react';
 import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
+import useBaseUrl from '@docusaurus/useBaseUrl';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import { translate } from '@docusaurus/Translate';
-import {
-  ECOSYSTEM_CHECKED,
-  hostOf,
-  longDate,
-  productPath,
-  type EcosystemProduct,
-} from '@site/src/data/ecosystem';
+import { hostOf, productPath, type EcosystemProduct } from '@site/src/data/ecosystem';
+import { longDate } from '@site/src/data/locales';
 import { OWNER, ZAIONS } from '@site/src/data/about-developer';
 import { NewTab, PlatformTags, ProductLogo, VisitProduct } from './Card';
+import { useEcosystem } from './useEcosystem';
 import styles from './styles.module.css';
 
-const SITE_URL = 'https://empora-docs.aoneahsan.com';
-
-function structuredData(product: EcosystemProduct) {
-  const url = `${SITE_URL}${productPath(product.id)}/`;
+/** The page's JSON-LD; `home` is this language's home address (`https://…/es/`), so every URL stays in the language. */
+function structuredData(product: EcosystemProduct, home: string) {
+  const url = `${home}${productPath(product.id).slice(1)}/`;
   const listTitle = translate({ id: 'ecosystem.pageTitle', message: 'Products from Zaions' });
   return [
     {
@@ -35,8 +32,13 @@ function structuredData(product: EcosystemProduct) {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
-        { '@type': 'ListItem', position: 2, name: listTitle, item: `${SITE_URL}/ecosystem/` },
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: translate({ id: 'ecosystem.breadcrumb.home', message: 'Home' }),
+          item: home,
+        },
+        { '@type': 'ListItem', position: 2, name: listTitle, item: `${home}ecosystem/` },
         { '@type': 'ListItem', position: 3, name: product.name, item: url },
       ],
     },
@@ -45,10 +47,15 @@ function structuredData(product: EcosystemProduct) {
 
 /** `/ecosystem/<id>` on the docs site: Empora's write-up of one other Zaions product. */
 export default function ProductPage({ product }: { product: EcosystemProduct }): ReactNode {
+  const home = useBaseUrl('/', { absolute: true });
+  const { checked } = useEcosystem();
+  const {
+    i18n: { currentLocale },
+  } = useDocusaurusContext();
   return (
     <Layout title={product.tabTitle ?? product.title} description={product.description}>
       <Head>
-        {structuredData(product).map((node) => (
+        {structuredData(product, home).map((node) => (
           <script key={node['@type']} type="application/ld+json">
             {JSON.stringify(node)}
           </script>
@@ -112,7 +119,7 @@ export default function ProductPage({ product }: { product: EcosystemProduct }):
             <p className={styles.checked}>
               {translate(
                 { id: 'ecosystem.detail.checked', message: 'Checked against {host} on {date}.' },
-                { host: hostOf(product.url), date: longDate(ECOSYSTEM_CHECKED) }
+                { host: hostOf(product.url), date: longDate(checked, currentLocale) }
               )}
             </p>
           </aside>

@@ -21,7 +21,7 @@ Extends WooCommerce reviews with richer widgets and **verified-purchase** indica
 2. Configure display options on **Empora → Settings → Reviews** (where the verified badge shows, review summary widgets, etc.).
 3. Reviews continue to use WooCommerce's native review/comment system underneath, so existing reviews are preserved.
 
-The verified-purchase indicator marks reviews left by customers who actually bought the product, which measurably increases trust.
+The verified-purchase indicator marks reviews left by customers who actually bought the product.
 
 ## Wishlist {#wishlist}
 

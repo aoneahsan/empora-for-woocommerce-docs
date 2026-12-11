@@ -1,0 +1,922 @@
+{
+  "source": "empora apps/web/src/content/ecosystem/ja/ at 08df5b00: the web app's approved ja copy of the same English text; regenerate, never hand-edit",
+  "checked": "2026-12-10",
+  "products": [
+    {
+      "id": "achat",
+      "name": "AchatAI",
+      "url": "https://achat.aoneahsan.com",
+      "docs": "https://achat-docs.aoneahsan.com",
+      "platforms": [
+        "Web",
+        "Android"
+      ],
+      "card": "納品書に AchatAI の QR コードを印刷すれば、購入者は1回のスキャンでショップに連絡できます。",
+      "title": "AchatAI：納品書の QR コード",
+      "description": "AchatAI は、選んだ相手とだけやり取りする Web と Android のメッセージアプリです。ショップは QR コード、招待リンク、ユーザー名で見つけてもらえます。",
+      "intro": "AchatAI は、話したい相手を自分で選んでやり取りする、Web と Android のメッセージアプリです。ショップにとっていちばん簡単な入り口は、納品書の QR コードです。購入者がスキャンすると、そこから会話が始まります。",
+      "sections": [
+        {
+          "heading": "購入者はどうやってショップを見つけますか？",
+          "body": "QR コードを読み取るか、招待リンクを開くか、ユーザー名で検索します。リンクは注文確認メールに、コードは納品書に収まり、どちらも購入者に電話番号を求めません。"
+        },
+        {
+          "heading": "購入者がアカウントを持っていない場合は？",
+          "body": "AchatAI には、アカウントなしで入れる匿名ルームがあります。サイズの再入荷予定のような1つだけの質問を、二度と注文しないかもしれない人から受けるのに向いています。"
+        },
+        {
+          "heading": "チャットは注文と結び付いていますか？",
+          "body": "いいえ。AchatAI は独立したアプリで、Empora は何も送らないため、そこでの会話は WooCommerce とは別のものです。両方を照らし合わせる必要があるときは、注文番号を聞いてください。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "achat-1",
+          "text": "選んだ相手とやり取りする Web と Android のメッセージアプリ"
+        },
+        {
+          "id": "achat-2",
+          "text": "ユーザー名、招待リンク、QR コードで見つけられ、電話番号は不要"
+        },
+        {
+          "id": "achat-3",
+          "text": "アカウントなしで入れる匿名ルーム"
+        }
+      ]
+    },
+    {
+      "id": "callvault",
+      "name": "CallVault",
+      "url": "https://callvault.aoneahsan.com",
+      "docs": "https://callvault-docs.aoneahsan.com",
+      "platforms": [
+        "Android"
+      ],
+      "card": "電話での注文は、そのときは明確に聞こえたもの。CallVault なら、梱包する前に通話を聞き直せます。",
+      "title": "CallVault：電話注文を通話で確認",
+      "description": "CallVault は Android で通話を録音し、スマートフォンに保存します。ショップは注文の電話を再生、検索し、梱包の前にメモを残せます。",
+      "intro": "CallVault は Android で通話を録音し、再生、検索、メモ付けができるライブラリを作ります。電話で注文が入ったとき、荷物を送り出す前に何と言われたかを確認する場所になります。",
+      "sections": [
+        {
+          "heading": "特定の注文の通話はどうやって探しますか？",
+          "body": "ライブラリを検索し、注文番号を書いたメモを付けておけば、次の検索ではすぐに見つかります。再生とメモは、どちらも電話を受けたスマートフォンに残ります。"
+        },
+        {
+          "heading": "すべての言葉が録音されますか？",
+          "body": "スマートフォンによります。CallVault は各 Android 端末が提供する音声ソースで録音するため、通話をより多く録音できる端末もあります。通話の録音に関するルールは国によって異なるので、先にご確認ください。"
+        },
+        {
+          "heading": "録音はどこに保存されますか？",
+          "body": "個人用のクラウドバックアップをオンにしない限り、どこにも送られません。エクスポートは録音を渡す必要がある日のための機能で、いずれも Empora を経由しません。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "callvault-1",
+          "text": "スマートフォンが許可する音声ソースで Android の通話を録音"
+        },
+        {
+          "id": "callvault-2",
+          "text": "再生、検索、メモ、エクスポート"
+        },
+        {
+          "id": "callvault-3",
+          "text": "個人用クラウドバックアップをオンにしない限り、録音はスマートフォンに残る"
+        }
+      ]
+    },
+    {
+      "id": "capacitor-auth-manager",
+      "name": "Capacitor Auth Manager",
+      "url": "https://www.npmjs.com/package/capacitor-auth-manager",
+      "docs": "https://capacitor-auth-manager-docs.aoneahsan.com",
+      "platforms": [
+        "npm パッケージ"
+      ],
+      "card": "Capacitor でショップアプリを作る制作会社は、すべてのビルドで同じ呼び出しを使って、お客様を Google でログインさせられます。",
+      "title": "Capacitor Auth Manager：ショップアプリの Google ログイン",
+      "tabTitle": "Capacitor Auth Manager：Google ログイン",
+      "description": "Capacitor Auth Manager は、Web、Android、iOS の Google ログインを1つの呼び出しにまとめ、Firebase は不要です。Empora のダッシュボードもこれでログインしています。",
+      "intro": "Capacitor Auth Manager は、Capacitor アプリでの Web、Android、iOS の Google ログインを、1つの呼び出しにまとめます。Empora 自身のダッシュボードでも、ブラウザと Android アプリの Google ボタンに使っています。",
+      "sections": [
+        {
+          "heading": "ショップアプリを作る制作会社にとって、なぜ重要ですか？",
+          "body": "ショップアプリは、Web サイトとスマートフォン用ビルドのように、複数回リリースされるのが普通です。ログインの呼び出しが1つなら、アカウントのコードは1回書くだけで、どれでも同じように動きます。"
+        },
+        {
+          "heading": "Firebase も必要ですか？",
+          "body": "いいえ。このパッケージは Firebase に依存しないため、ショップのアカウントが別の場所にある場合に重要です。Empora のダッシュボードは Google ログインを自社の Laravel サービスに渡しており、途中に Firebase Auth はありません。"
+        },
+        {
+          "heading": "バージョン4で対象外のものは？",
+          "body": "Google 以外のすべてのプロバイダーです。4.x で有効なのは Google だけなので、Apple やメールでのログインも必要なショップは、それらに別の方法を用意する必要があります。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "capacitor-auth-manager-1",
+          "text": "Web、Android、iOS の Google ログインを1つの呼び出しで"
+        },
+        {
+          "id": "capacitor-auth-manager-2",
+          "text": "Firebase に依存しない"
+        },
+        {
+          "id": "capacitor-auth-manager-3",
+          "text": "4.x で有効なプロバイダーは Google のみ"
+        }
+      ]
+    },
+    {
+      "id": "clearhire",
+      "name": "ClearHire",
+      "url": "https://clearhire.aoneahsan.com",
+      "docs": "https://clearhire-docs.aoneahsan.com",
+      "platforms": [
+        "Web",
+        "Android"
+      ],
+      "card": "以前の繁忙期に梱包を手伝ってくれた人が ClearHire でショップの名前を挙げたら、在籍確認に答えるのはショップです。",
+      "title": "ClearHire：ショップが在籍確認を求められたら",
+      "description": "ClearHire は構造化されたプロフィールから ATS に対応した履歴書を作り、在籍を確認します。かつて人を雇っていたショップに何が求められるかを説明します。",
+      "intro": "ClearHire は、構造化されたプロフィールと在籍確認のワークフローを備えた履歴書作成ツールです。ショップが ClearHire に出会うのは、たいてい雇用主の側からです。以前注文を梱包していた人がショップの名前を記載し、その確認をショップが行います。",
+      "sections": [
+        {
+          "heading": "確認済みの職歴はなぜ重要ですか？",
+          "body": "履歴書の職歴は、雇用主が確認するまでは自己申告にすぎません。確認されると、このワークフローが加えようとしている信頼が備わり、次にそれを読む人の前で候補者の助けになります。"
+        },
+        {
+          "heading": "候補者側はどのように見えますか？",
+          "body": "構造化されたプロフィールから作られた履歴書で、応募者追跡システムにも人にも読みやすく書かれています。それが記録の半分で、ショップの確認がもう半分です。"
+        },
+        {
+          "heading": "ClearHire はショップの記録を見られますか？",
+          "body": "いいえ。ClearHire と Empora はつながっておらず、スタッフや注文に関する情報がやり取りされることはありません。何を確認するかはショップ次第です。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "clearhire-1",
+          "text": "人が見つけてもらえるための履歴書"
+        },
+        {
+          "id": "clearhire-2",
+          "text": "構造化されたプロフィールによる ATS 対応の履歴書作成"
+        },
+        {
+          "id": "clearhire-4",
+          "text": "信頼を加える在籍確認のワークフロー"
+        }
+      ]
+    },
+    {
+      "id": "eatthis",
+      "name": "Eat This",
+      "url": "https://eatthis.aoneahsan.com/",
+      "docs": "https://eatthis-docs.aoneahsan.com/",
+      "platforms": [
+        "Web"
+      ],
+      "card": "セールの夜、遅くまで梱包していますか？この時間に何を食べるといいか、Eat This に聞いてみましょう。",
+      "title": "Eat This：長い梱包の夜の食事",
+      "description": "Eat This は、時間帯、気分、栄養素に合わせて食べ物を提案し、1人前の量を示し、医師に相談すべきときはそう伝えます。",
+      "intro": "Eat This に栄養素、気分、時間帯を伝えると、それに合った手軽な食べ物を提案してくれます。セールが始まり、梱包が深夜まで続く夜に役立つのは時間帯です。今、何を食べるといいか。",
+      "sections": [
+        {
+          "heading": "1人前で十分な量になりますか？",
+          "body": "提案ごとに1人前に含まれる栄養素の量が示されるので、勘ではなく数字で決められます。隣には手頃な選択肢も並びます。"
+        },
+        {
+          "heading": "疲れているときにも役立ちますか？",
+          "body": "気分に合わせた食べ物を提案でき、その範囲を超えることはありません。食事より医師が必要な質問の場合、Eat This はそう伝えます。"
+        },
+        {
+          "heading": "ショップのことを何か知っていますか？",
+          "body": "いいえ。Eat This はストアとつながっていません。ここに載っているのは、ショップのためではなく、ショップを運営する人のためです。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "eatthis-1",
+          "text": "栄養素、気分、時間帯から食べ物を提案"
+        },
+        {
+          "id": "eatthis-2",
+          "text": "1人前に含まれる栄養素の量"
+        },
+        {
+          "id": "eatthis-3",
+          "text": "手頃な選択肢と、医師に相談すべきときの案内"
+        }
+      ]
+    },
+    {
+      "id": "habitforge",
+      "name": "HabitForge",
+      "url": "https://habitforge.aoneahsan.com",
+      "docs": "https://habitforge-docs.aoneahsan.com",
+      "platforms": [
+        "Web",
+        "Android（テスト中）"
+      ],
+      "card": "毎日3つの新商品を出品するのも習慣です。HabitForge はそれを1本のロープで表し、休んだ日はほつれて見えます。",
+      "title": "HabitForge：ほかの出品者と続ける毎日の出品習慣",
+      "tabTitle": "HabitForge：ほかの出品者と続ける出品習慣",
+      "description": "HabitForge は習慣を、チェックインするたびに太くなり、止まったところでほつれるロープとして表します。友だちやチャレンジも一緒です。",
+      "intro": "HabitForge は、継続をロープとして描きます。チェックインするたびにロープが太くなり、休んだ日はほつれた部分として表示されます。新商品を3つ撮影して出品するといった、ショップの地道な毎日の作業によく合います。",
+      "sections": [
+        {
+          "heading": "連続日数のカウンターではなく、なぜロープなのですか？",
+          "body": "カウンターはゼロに戻ると、それまでの何か月もの積み重ねを隠してしまいます。ロープは太い部分をほつれた部分と並べて見せるので、1日休んだことは1日休んだこととして読めます。"
+        },
+        {
+          "heading": "ほかの出品者も参加できますか？",
+          "body": "はい、友だちとチャレンジで参加できます。何人かのショップオーナーで、1か月毎日出品するチャレンジを設定することもできます。新しいプロフィールは最初からランキングに表示され、設定で外せます。"
+        },
+        {
+          "heading": "出品数を自動で数えてくれますか？",
+          "body": "いいえ。HabitForge はストアとつながっていないため、チェックインはご自身で行います。どのブラウザでも動くので、そこでチェックインします。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "habitforge-1",
+          "text": "目に見えるロープとして描かれる継続"
+        },
+        {
+          "id": "habitforge-2",
+          "text": "チェックインのたびに太くなり、止まったところでほつれるロープ"
+        },
+        {
+          "id": "habitforge-3",
+          "text": "友だち、チャレンジ、抜けることもできるランキング"
+        }
+      ]
+    },
+    {
+      "id": "labflow",
+      "name": "LabFlow",
+      "url": "https://labflow.aoneahsan.com",
+      "docs": "https://labflow-docs.aoneahsan.com",
+      "platforms": [
+        "Web",
+        "Android"
+      ],
+      "card": "ショップで検査パッケージを販売しているなら、LabFlow はその裏側の検査室を、検体から結果の公開まで運営します。",
+      "title": "LabFlow：検査を販売するショップの裏側の検査室",
+      "description": "LabFlow は、患者と検体から、検証されて公開される結果まで、臨床検査室を一貫して運営します。オンラインショップとの関係を説明します。",
+      "intro": "LabFlow は臨床検査室を一貫して運営し、患者、オーダー、検体、結果を1つのシステムで管理します。オンラインショップで検査パッケージを販売する検査室もあり、LabFlow は実際に検査が行われる側を担います。",
+      "sections": [
+        {
+          "heading": "LabFlow は何を1か所で管理しますか？",
+          "body": "患者、オーダー、検体、結果です。各検体は、受付から報告書まで、元のオーダーと患者に結び付いたままです。"
+        },
+        {
+          "heading": "結果はいつ確定しますか？",
+          "body": "誰かが公開したときです。結果は下書きから公開までの検証ワークフローを通り、公開は数値を入力したついでではなく、意図して行う手順です。"
+        },
+        {
+          "heading": "ショップの注文は LabFlow のオーダーになりますか？",
+          "body": "自動ではなりません。Empora と LabFlow はつながっていないため、オンラインで販売したパッケージが検査室に届くのは、検査室の誰かが入力したときです。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "labflow-1",
+          "text": "臨床検査室を一貫して運営"
+        },
+        {
+          "id": "labflow-2",
+          "text": "患者、オーダー、検体、結果を1つのシステムで"
+        },
+        {
+          "id": "labflow-3",
+          "text": "下書きから公開までの検証ワークフロー"
+        }
+      ]
+    },
+    {
+      "id": "lifewell",
+      "name": "LifeWell",
+      "url": "https://lifewell.aoneahsan.com",
+      "docs": "https://lifewell-docs.aoneahsan.com",
+      "platforms": [
+        "Web",
+        "Android"
+      ],
+      "card": "ショップの毎日は、つい1日1日がつながってしまいます。LifeWell は、選んだ項目だけで水分と睡眠を毎日記録します。",
+      "title": "LifeWell：ショップを運営する人の毎日の記録",
+      "tabTitle": "LifeWell：ショップを運営する人の毎日の記録",
+      "description": "LifeWell は、水分や睡眠など、選んだ項目だけを使って自分のやり方で健康を記録します。入力した内容を記録するもので、医療アプリではありません。",
+      "intro": "LifeWell では、水分や睡眠など大切なことだけを記録し、ほかは使わなくてかまいません。毎日が続いていくショップの運営者にとって、その日々がどうだったかを、シンプルに記録しておけます。",
+      "sections": [
+        {
+          "heading": "すべての項目を使う必要がありますか？",
+          "body": "いいえ。LifeWell は一部の項目だけ使うことを前提に作られているので、水分と睡眠だけを記録する使い方も想定どおりです。"
+        },
+        {
+          "heading": "医療アドバイスですか？",
+          "body": "いいえ。LifeWell は入力した内容を記録し、ご自身の傾向を表示します。医療アプリではなく、そのことを明記しています。"
+        },
+        {
+          "heading": "ショップのデータを見られますか？",
+          "body": "いいえ。LifeWell はストアとつながっておらず、Empora は何も送りません。記録はビジネスではなく、ご自身についてのものです。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "lifewell-1",
+          "text": "自分のやり方で健康を記録"
+        },
+        {
+          "id": "lifewell-2",
+          "text": "記録できる項目に水分と睡眠"
+        }
+      ]
+    },
+    {
+      "id": "linux-cleanup",
+      "name": "linux-cleanup",
+      "url": "https://linux-cleanup.aoneahsan.com/",
+      "docs": "https://linux-cleanup-docs.aoneahsan.com/",
+      "platforms": [
+        "Linux デスクトップアプリ",
+        "npm コマンドライン"
+      ],
+      "card": "ショップのテーマをビルドする Linux マシンにはキャッシュがたまります。linux-cleanup は、削除する前にすべてのパスを一覧で示します。",
+      "title": "linux-cleanup：ショップをビルドする Linux マシンに空きを",
+      "tabTitle": "linux-cleanup：Linux ビルドマシンに空きを",
+      "description": "linux-cleanup は、Linux で削除できるキャッシュのパスを事前に示し、まずドライランを行い、記録を残します。ショップをビルドするマシンに向いています。",
+      "intro": "linux-cleanup は Linux のキャッシュファイルを削除し、削除する前にすべてのパスを表示します。ショップのテーマやプラグインを Linux マシンでビルドしているなら、このプレビューがあるからこそ安心してディスクを任せられます。",
+      "sections": [
+        {
+          "heading": "削除する前に何が見えますか？",
+          "body": "削除できるキャッシュのパスと、守る制限です。まずドライランを行い、デスクトップアプリは本番の実行のたびに記録を残すので、何が削除されたかがわかります。"
+        },
+        {
+          "heading": "デスクトップアプリとコマンドライン、どちらですか？",
+          "body": "どちらでも使えます。デスクトップアプリは x86_64 の Linux で AppImage または .deb パッケージとして動きます。MIT ライセンスのコマンドラインは npx で実行でき、スキャンとドライランでは何も削除しません。"
+        },
+        {
+          "heading": "ショップ自体に触れますか？",
+          "body": "いいえ。ストアについては何も知らず、起動したマシンの上でだけ動きます。削除する可能性のあるパスは、すべて先にプレビューに表示されます。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "linux-cleanup-1",
+          "text": "何かを消す前に、何が残るかを確認"
+        },
+        {
+          "id": "linux-cleanup-2",
+          "text": "削除できるキャッシュのパスと制限のプレビュー、続いてドライラン"
+        },
+        {
+          "id": "linux-cleanup-3",
+          "text": "x86_64 Linux 向けデスクトップアプリ（AppImage、.deb）と実行記録"
+        },
+        {
+          "id": "linux-cleanup-4",
+          "text": "npx で使える MIT ライセンスのコマンドライン。スキャンとドライランは削除しない"
+        }
+      ]
+    },
+    {
+      "id": "macleanup",
+      "name": "macleanup",
+      "url": "https://github.com/aoneahsan/macleanup",
+      "platforms": [
+        "macOS デスクトップアプリ",
+        "コマンドライン"
+      ],
+      "card": "商品撮影にはディスクの空きが必要です。macleanup は Mac に空きを作り、まずドライランの全体を見せてくれます。",
+      "title": "macleanup：商品撮影の前に Mac に空きを",
+      "description": "macleanup は、初期設定で安全な macOS のクリーンアップツールです。個人のフォルダには触れず、何かを削除する前に実際のドライランを表示します。",
+      "intro": "macleanup は、初期設定で安全な macOS のクリーンアップとメンテナンスのツールです。1日分の商品写真が Mac に届く前に空きを作り、何かを削除する前に実際のドライランを表示します。",
+      "sections": [
+        {
+          "heading": "ドライランでは何が表示されますか？",
+          "body": "削除されるものが、実際に削除される前に表示されます。その一覧を読んで本番の実行を選ぶまで、何も削除されません。"
+        },
+        {
+          "heading": "自分のフォルダに触れることはありますか？",
+          "body": "いいえ。macleanup は設定にかかわらず、個人のフォルダには一切触れません。対象はファイルの周りにたまった不要なもので、ファイルそのものではありません。"
+        },
+        {
+          "heading": "linux-cleanup と関係がありますか？",
+          "body": "同じセクション構成を macOS 向けに作ったものです。Linux でビルドして Mac で撮影するチームなら、2つが同じように読めることに気づくでしょう。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "macleanup-1",
+          "text": "初期設定で安全な macOS のクリーンアップとメンテナンス"
+        },
+        {
+          "id": "macleanup-2",
+          "text": "同じセクション構成を macOS 向けに"
+        },
+        {
+          "id": "macleanup-3",
+          "text": "個人のフォルダには無条件で触れない"
+        },
+        {
+          "id": "macleanup-4",
+          "text": "何かを削除する前に実際のドライラン"
+        }
+      ]
+    },
+    {
+      "id": "native-update",
+      "name": "Native Update",
+      "url": "https://nativeupdate.aoneahsan.com",
+      "docs": "https://nativeupdate-docs.aoneahsan.com",
+      "platforms": [
+        "npm パッケージ",
+        "Web ダッシュボード"
+      ],
+      "card": "ショップ独自の Capacitor アプリでは、配達がうまくいった後に、Native Update が購入者にストアのレビューを依頼できます。",
+      "title": "Native Update：ショップ独自のアプリのレビュー依頼",
+      "tabTitle": "Native Update：ショップアプリのレビュー依頼",
+      "description": "Native Update は、Capacitor アプリに OTA でのバンドル更新と、アプリ内のストア更新・レビューのプロンプトをもたらします。ショップアプリ向けに、レビューの側面を説明します。",
+      "intro": "Native Update は Capacitor アプリ向けのパッケージとサービスで、OTA でのバンドル更新と、アプリ内のストア更新・レビューのプロンプトを提供します。ショップ独自のアプリで、購入者が実際に目にするのはレビューのプロンプトです。",
+      "sections": [
+        {
+          "heading": "ショップアプリはいつレビューを依頼すべきですか？",
+          "body": "注文が届いたときなど、何かがうまくいった後で、初回起動時ではありません。Native Update はプロンプトを提供し、タイミングの選択はアプリを作る人に委ねられます。"
+        },
+        {
+          "heading": "レビューのダイアログは必ず表示されますか？",
+          "body": "いいえ。レビューのダイアログを表示するか、どのくらいの頻度で表示するかはストアが決めます。Native Update は依頼でき、最終的な判断はストアにあります。"
+        },
+        {
+          "heading": "アプリ自体の更新はどうなりますか？",
+          "body": "ストア更新のプロンプトは購入者に新しいバージョンがあることを伝え、OTA 更新はストアでのリリースなしに新しいバンドルを届けます。ネイティブコードの変更は、引き続きストアを通します。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "native-update-1",
+          "text": "ストアの審査を待たずに Capacitor アプリを更新"
+        },
+        {
+          "id": "native-update-2",
+          "text": "OTA によるバンドル更新をそのまま本番に"
+        },
+        {
+          "id": "native-update-3",
+          "text": "アプリ内のストア更新とレビューのプロンプト"
+        }
+      ]
+    },
+    {
+      "id": "netcage",
+      "name": "NetCage",
+      "url": "https://netcage.aoneahsan.com",
+      "docs": "https://netcage-docs.aoneahsan.com",
+      "platforms": [
+        "Android"
+      ],
+      "card": "出店日には、NetCage のプロファイルで写真のバックアップをモバイルデータから切り離し、レジアプリはオンラインのままにできます。",
+      "title": "NetCage：ショップのスマートフォン用の出店日プロファイル",
+      "description": "NetCage は、選んだ Android アプリの Wi-Fi やモバイルデータの通信を、必要ならスケジュールに沿って遮断します。ショップで使うスマートフォン向けの、出店日のプロファイルを紹介します。",
+      "intro": "NetCage は、1つの Android アプリの Wi-Fi、モバイルデータ、またはその両方を遮断し、ほかのアプリは接続したままにします。出店日には、写真のバックアップは後回しにして、レジアプリは同じデータプランで動き続けます。",
+      "sections": [
+        {
+          "heading": "Wi-Fi は使えるまま、モバイルデータだけを止められますか？",
+          "body": "はい。ルールごとに遮断する接続を指定するので、バックアップはモバイルデータでは止めたまま、自宅の Wi-Fi では動かせます。"
+        },
+        {
+          "heading": "毎週土曜日にオンにする必要がありますか？",
+          "body": "いいえ。プロファイルは複数のアプリを1つのルールのセットにまとめ、スケジュールを付けられるので、土曜日のプロファイルは自動で始まり、自動で終わります。"
+        },
+        {
+          "heading": "ショップに何か影響はありますか？",
+          "body": "いいえ。NetCage は1台の Android スマートフォンの上で動き、ストアとはつながっていません。ポケットのスマートフォンがどこに接続できるかにかかわらず、注文はサイトに届き続けます。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "netcage-1",
+          "text": "選んだ Android アプリの Wi-Fi とモバイル通信を遮断"
+        },
+        {
+          "id": "netcage-2",
+          "text": "Wi-Fi、モバイルデータ、またはその両方を対象にするルール"
+        },
+        {
+          "id": "netcage-3",
+          "text": "選んだ曜日と時間にルールを適用するプロファイル"
+        }
+      ]
+    },
+    {
+      "id": "pregnancypal",
+      "name": "PregnancyPal",
+      "url": "https://pregnancypal.aoneahsan.com",
+      "docs": "https://pregnancypal-docs.aoneahsan.com",
+      "platforms": [
+        "Web",
+        "Android"
+      ],
+      "card": "ショップの仕事と通院が同じ予定表に並ぶ時期に、PregnancyPal は毎回の受診を落ち着いて記録します。",
+      "title": "PregnancyPal：注文の合間に続ける穏やかな記録",
+      "description": "PregnancyPal は、妊娠中の毎週のバイタル、症状、予約を記録し、受診時に持っていける医師向けの PDF を書き出します。",
+      "intro": "PregnancyPal は妊娠期間の毎週に寄り添い、バイタル、症状、予約を1つの記録にまとめます。ショップを運営しながら過ごす方にとって、注文の合間にもその記録を途切れさせずにおけます。",
+      "sections": [
+        {
+          "heading": "何を記録できますか？",
+          "body": "血圧や体重などのバイタル、症状、予約を、それぞれ該当する週に記録します。同じ記録をブラウザでも Android アプリでも開けます。"
+        },
+        {
+          "heading": "受診には何を持っていけばいいですか？",
+          "body": "記録した内容をまとめた、医師向けの PDF です。PregnancyPal は記録を保管し、助言をするのは医師です。"
+        },
+        {
+          "heading": "Empora に何か届きますか？",
+          "body": "いいえ。PregnancyPal は別のプロダクトで、その中のものがストアに触れることはありません。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "pregnancypal-1",
+          "text": "妊娠期間の毎週に寄り添う、穏やかなパートナー"
+        },
+        {
+          "id": "pregnancypal-3",
+          "text": "バイタル、症状、予約の記録"
+        },
+        {
+          "id": "pregnancypal-4",
+          "text": "医師向けの PDF の書き出し"
+        }
+      ]
+    },
+    {
+      "id": "rentparty",
+      "name": "RentParty",
+      "url": "https://rentparty.aoneahsan.com",
+      "docs": "https://rentparty-docs.aoneahsan.com",
+      "platforms": [
+        "Web",
+        "Android"
+      ],
+      "card": "最後の荷物を送り出したら、1台のスマートフォンを回して、通りを売り買いするゲーム RentParty をチームで遊べます。",
+      "title": "RentParty：最後の荷物を送った後のゲーム",
+      "description": "RentParty は一時停止できる不動産取引ゲームです。1台のスマートフォンを回して、CPU キャラクターと、またはオンラインルームで遊べます。",
+      "intro": "RentParty は不動産を買ったり交換したりするゲームで、一時停止できます。梱包で長い1日を終えたら、1台のスマートフォンをテーブルで回して遊べます。銀行役はゲームが務めるので、誰も引き受ける必要はありません。",
+      "sections": [
+        {
+          "heading": "ゲームの途中でショップの電話が鳴ったら？",
+          "body": "一時停止してください。再開しても権利書は元の場所に残っているので、注文の電話のせいで誰かが通りを失うことはありません。"
+        },
+        {
+          "heading": "何人で遊べますか？",
+          "body": "1人でも遊べます。CPU キャラクターと対戦することも、1台のスマートフォンを回すことも、在宅で働く人のためにオンラインルームを開くこともできます。"
+        },
+        {
+          "heading": "お金は本物ですか？",
+          "body": "いいえ。RentParty はストアとつながっていない別のゲームで、管理する銀行はゲームの中の銀行だけです。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "rentparty-1",
+          "text": "一時停止できる不動産取引ゲーム"
+        },
+        {
+          "id": "rentparty-2",
+          "text": "1台のスマートフォンを回して、CPU キャラクターと、またはオンラインルームで"
+        },
+        {
+          "id": "rentparty-3",
+          "text": "銀行役はゲームが務め、再開しても権利書はそのまま"
+        }
+      ]
+    },
+    {
+      "id": "smsapp",
+      "name": "SMS App",
+      "url": "https://smsapp.aoneahsan.com",
+      "docs": "https://smsapp-docs.aoneahsan.com",
+      "platforms": [
+        "Android"
+      ],
+      "card": "パキスタンのショップは、注文の受け取り準備ができたことを、ショップ自身の SIM から SMS App で購入者に知らせられます。",
+      "title": "SMS App：ショップのスマートフォンから送る受け取り案内",
+      "tabTitle": "SMS App：ショップの電話から送る受け取り案内",
+      "description": "SMS App は、ご自身の Android スマートフォンから SMS を1通ずつ、まとめて、または予約して送信します。パキスタンのショップ向けに、受け取り案内の送り方を説明します。",
+      "intro": "SMS App は、ご自身の Android スマートフォンから、テキストメッセージを1通ずつ、まとめて、または予約して送信します。パキスタンのショップなら、注文の受け取り準備ができたことを、ショップ自身の SIM から購入者に知らせられます。",
+      "sections": [
+        {
+          "heading": "どの番号に送れますか？",
+          "body": "パキスタンの携帯電話番号だけです。メッセージは登録したスマートフォンの SIM から送られるため、ご契約の通信会社の通常料金がかかります。"
+        },
+        {
+          "heading": "1日分の受け取り案内をまとめて送れますか？",
+          "body": "はい。一括送信も、後で送る予約もできます。一括送信はそれぞれ送信前に確認する送信ジョブになるので、その日の注文と照らし合わせるのはそのタイミングです。"
+        },
+        {
+          "heading": "注文を読み取りますか？",
+          "body": "いいえ。SMS App はストアとつながっていないので、番号はご自身で用意します。Empora が購入者の情報を SMS App に渡すことはありません。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "smsapp-1",
+          "text": "ご自身の Android スマートフォンから送る SMS"
+        },
+        {
+          "id": "smsapp-2",
+          "text": "1通ずつ、一括、予約のメッセージ"
+        }
+      ]
+    },
+    {
+      "id": "strata-storage",
+      "name": "Strata Storage",
+      "url": "https://www.npmjs.com/package/strata-storage",
+      "docs": "https://stratastorage-docs.aoneahsan.com",
+      "platforms": [
+        "npm パッケージ"
+      ],
+      "card": "Web サイトと Android ビルドの両方で出すショップアプリは、保存するものを Strata Storage の1つの呼び出しで扱えます。",
+      "title": "Strata Storage：2つの形で出すショップアプリの保存を1つの呼び出しで",
+      "tabTitle": "Strata Storage：両方のビルドで使える1つの保存 API",
+      "description": "Strata Storage は、localStorage、IndexedDB、Cookie、ネイティブのストレージを、依存関係ゼロの1つの API にまとめます。Empora のダッシュボードも使っています。",
+      "intro": "Strata Storage は、localStorage、IndexedDB、Cookie、そしてスマートフォン自身のストレージを、依存関係のない1つの API にまとめます。Empora 自身のダッシュボードでも、ブラウザと Android アプリの両方で使っています。",
+      "sections": [
+        {
+          "heading": "ショップアプリになぜ必要なのですか？",
+          "body": "ショップアプリは、Web サイトとスマートフォン用ビルドの両方で出すことがよくあります。保存のインターフェースが1つなら、かごや設定を覚えておくコードは、両方に向けて1回書くだけで済みます。"
+        },
+        {
+          "heading": "スマートフォンでは、秘密情報はどこに保存されますか？",
+          "body": "同じインターフェースを通じて、Keychain または Keystore に保存されます。ブラウザにはキーチェーンがないため、Web 版では同じ保護は提供できません。"
+        },
+        {
+          "heading": "ショップの注文を保存できますか？",
+          "body": "いいえ。そうすべきでもありません。保存するのは端末上のものです。注文は、WooCommerce が管理するサーバーに置くものです。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "strata-storage-1",
+          "text": "localStorage、IndexedDB、Cookie、ネイティブを1つにまとめた保存 API"
+        },
+        {
+          "id": "strata-storage-2",
+          "text": "依存関係ゼロ。Web、iOS、Android に対応"
+        },
+        {
+          "id": "strata-storage-4",
+          "text": "ネイティブでは Keychain と Keystore"
+        }
+      ]
+    },
+    {
+      "id": "tilawah",
+      "name": "Tilawah",
+      "url": "https://tilawah.aoneahsan.com",
+      "platforms": [
+        "Web"
+      ],
+      "card": "Tilawah のタジュウィードとタフスィールのレッスンは録画なので、ショップが落ち着く時間まで待ってくれます。",
+      "title": "Tilawah：ショップが落ち着くまで待ってくれるレッスン",
+      "description": "Tilawah は、録画レッスンでタジュウィードとタフスィールを教え、進み具合を記録し、ご自身のタイムゾーンで受けられる1対1の朗誦レッスンも提供します。",
+      "intro": "Tilawah は、タジュウィードとタフスィールを、自分のペースで受けられる録画レッスンで教えます。1日がショップのためにある日でも、夜まで待ってくれるレッスンなら、ちゃんと受けられます。",
+      "sections": [
+        {
+          "heading": "レッスンを途中で止められますか？",
+          "body": "はい。Tilawah はどこまで進んだかを記録しているので、配達で中断したレッスンも後で最後まで受けられます。"
+        },
+        {
+          "heading": "ライブの先生はいますか？",
+          "body": "はい。朗誦については、ご自身のタイムゾーンで予約できる1対1のセッションがあります。先生と生徒の生活時間が違うときに、これが大切になります。"
+        },
+        {
+          "heading": "Empora とつながっていますか？",
+          "body": "いいえ。Tilawah はストアとは関係がなく、Empora から何かが送られることもありません。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "tilawah-1",
+          "text": "タジュウィードとタフスィールの録画レッスン"
+        },
+        {
+          "id": "tilawah-2",
+          "text": "自分のペースで進められる進捗の記録"
+        },
+        {
+          "id": "tilawah-3",
+          "text": "ご自身のタイムゾーンで予約するライブの1対1朗誦"
+        }
+      ]
+    },
+    {
+      "id": "trizlink",
+      "name": "Trizlink",
+      "url": "https://trizlink.com",
+      "docs": "https://docs.trizlink.com",
+      "platforms": [
+        "Web",
+        "Android"
+      ],
+      "card": "Trizlink のプロフィールページ1つで、ショップの各コレクションにリンクし、リンクごとのクリック数も数えられます。",
+      "title": "Trizlink：各コレクションへつなぐプロフィールページ",
+      "description": "Trizlink は、独自のスラッグ付きの短縮リンク、リンクインバイオのページ、クリック分析を作れます。1つのプロフィールページから、ショップの各コレクションへリンクできます。",
+      "intro": "Trizlink は、短縮リンク、リンクインバイオのページ、クリック分析を作れます。ショップは、各コレクションへのリンクを載せたプロフィールページを1つ持ち、どのリンクがタップされたかを確認できます。",
+      "sections": [
+        {
+          "heading": "プロフィールページには何を載せますか？",
+          "body": "選んだリンクです。コレクションごとに1つ、開催中のセール、配送案内のページなど。プロフィールに載せた1つのアドレスから、そのすべてに行けるようになります。"
+        },
+        {
+          "heading": "リンクにコレクションの名前を入れられますか？",
+          "body": "はい。各短縮リンクには独自のスラッグを付けられるので、開くコレクションがわかるリンクにできます。"
+        },
+        {
+          "heading": "クリック数で何が売れたかわかりますか？",
+          "body": "いいえ。クリックが示すのは関心で、売上を示すのは注文です。注文があるのはストアだけです。Trizlink は Empora とつながっていないので、2つの数字は別々のままです。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "trizlink-1",
+          "text": "短縮リンク、リンクインバイオのページ、クリック分析"
+        },
+        {
+          "id": "trizlink-2",
+          "text": "独自のスラッグを付けられる短縮リンク"
+        }
+      ]
+    },
+    {
+      "id": "video-controls-plus",
+      "name": "Video Controls Plus",
+      "url": "https://vcpeai.aoneahsan.com",
+      "docs": "https://vcpeai-docs.aoneahsan.com",
+      "platforms": [
+        "Chrome",
+        "Edge",
+        "Firefox"
+      ],
+      "card": "仕入れ先の商品デモの音が小さすぎるときは、Video Controls Plus で音量を上げ、必要な部分をくり返し再生できます。",
+      "title": "Video Controls Plus：仕入れ先のデモをしっかり聞く",
+      "description": "Video Controls Plus は、Chrome、Edge、Firefox の Web 動画に、再生速度の調整、A–B ループ、音の小さい動画のための音量の追加、映像フィルターを加えます。",
+      "intro": "Video Controls Plus は、Web 動画に再生速度の調整、A–B ループ、音量の追加、映像フィルターを加えるブラウザ拡張機能です。スマートフォンで撮影された、音が小さくて速すぎる仕入れ先のデモは、この3つがそろって役立つ場面です。",
+      "sections": [
+        {
+          "heading": "小さな音で録音されたデモを聞くには？",
+          "body": "音量の追加をオンにすると、音が小さすぎる動画でも余裕が生まれます。保護されたストリーミング動画の音量は上げられず、接続したアカウントも必要です。"
+        },
+        {
+          "heading": "1つの手順を何度も見返せますか？",
+          "body": "はい。手順の開始と終了に印を付けると、A–B ループがその間をくり返し再生します。音量の追加と同じく、ループにも接続したアカウントが必要です。"
+        },
+        {
+          "heading": "アカウントなしで使えるものは？",
+          "body": "再生速度です。スライダーでは4倍まで、数値を入力すれば16倍まで、Chrome、Edge、Firefox で使えます。ここにあるものが、ストアや Empora に届くことはありません。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "video-controls-plus-2",
+          "text": "最大16倍の再生速度と A–B ループ"
+        },
+        {
+          "id": "video-controls-plus-3",
+          "text": "音の小さい動画の音量アップと映像フィルター"
+        }
+      ]
+    },
+    {
+      "id": "waylock",
+      "name": "Waylock",
+      "url": "https://waylock.aoneahsan.com",
+      "docs": "https://waylock-docs.aoneahsan.com",
+      "platforms": [
+        "Android（テスト中）"
+      ],
+      "card": "地域の配達をご自身で行うなら、テスト中の Waylock で営業所への持ち込みを固定し、残りの配達先をその前後に組み込めます。",
+      "title": "Waylock：営業所への持ち込みに間に合う地域配達",
+      "tabTitle": "Waylock：持ち込みの締め切りに間に合う配達ルート",
+      "description": "Waylock は、Google マップ上で Android の配達ルートを計画し、固定した配達先はそのままに、残りの順番を決めます。現在は内部テスト中です。",
+      "intro": "Waylock は、Google マップ上で動くように作られた、Android のドライバーや配達員のためのルートプランナーです。地域で配達するショップなら、締め切り前の営業所への持ち込みのような1か所を固定し、残りをその前後に組み込めます。",
+      "sections": [
+        {
+          "heading": "ルートの中の決まった位置に、1か所を固定できますか？",
+          "body": "はい。固定する配達先を選ぶと、Waylock がほかの配達先をその前後に並べるので、営業所への持ち込みは締め切りに合う位置に残ります。"
+        },
+        {
+          "heading": "曲がる場所を間違えたら？",
+          "body": "計画したルートは表示されたままで、そのルートに戻るか、新しいルートにするかを選べます。"
+        },
+        {
+          "heading": "今日からインストールできますか？",
+          "body": "まだできません。Waylock は内部テスト中で、一般向けのインストールは始まっていません。予定していることと準備ができていることは、Waylock のサイトに書かれています。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "waylock-1",
+          "text": "Google マップ上で使う Android の計画レイヤー"
+        },
+        {
+          "id": "waylock-2",
+          "text": "選んだ配達先は固定し、残りをその前後に並べる"
+        },
+        {
+          "id": "waylock-3",
+          "text": "道を間違えても、選んだルートは表示されたまま"
+        }
+      ]
+    },
+    {
+      "id": "windowsweep",
+      "name": "windowsweep",
+      "url": "https://windowsweep.aoneahsan.com",
+      "platforms": [
+        "Windows デスクトップアプリ",
+        "npm コマンドライン"
+      ],
+      "card": "梱包台の PC には古い送り状の PDF がたまります。windowsweep はすべてのパスを示し、古いダウンロードは1行ずつ選んだものだけを削除します。",
+      "title": "windowsweep：古い送り状でいっぱいの梱包台の PC",
+      "tabTitle": "windowsweep：古い送り状がたまった梱包台の PC",
+      "description": "windowsweep は、まず実際のドライランを行う Windows のクリーンアップツールです。すべてのパスを示し、個人のファイルは1行ずつ選び、ネットワーク通信は一切行いません。",
+      "intro": "windowsweep は、どのパスにも触れる前に、そのパスを示す Windows のクリーンアップツールです。何か月分もの送り状が「ダウンロード」にたまる梱包台の PC では、まずその一覧を読みたいはずです。",
+      "sections": [
+        {
+          "heading": "古い送り状を確認なしで削除しますか？",
+          "body": "いいえ。個人のファイルは1行ずつ選ぶので、古い送り状が削除されるのはチェックを入れたときだけです。ほかの計画はドライランで示され、本番の実行までは何も変わりません。"
+        },
+        {
+          "heading": "インストールは必要ですか？",
+          "body": "いいえ。npx windowsweep で実行できます。ターミナルを使いたくない場合は、Windows のデスクトップアプリとしても使えます。"
+        },
+        {
+          "heading": "どこかに何かを送信しますか？",
+          "body": "いいえ。windowsweep はネットワーク通信を行わないので、その PC に何があるかの一覧は、その PC の中にとどまります。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "windowsweep-1",
+          "text": "まずドライラン。個人のファイルは1行ずつ選択。npx で実行"
+        },
+        {
+          "id": "windowsweep-2",
+          "text": "どのパスにも触れる前に、そのパスを示す"
+        },
+        {
+          "id": "windowsweep-3",
+          "text": "実際のドライランと、ネットワーク通信なし"
+        },
+        {
+          "id": "windowsweep-4",
+          "text": "npx windowsweep、または Windows のデスクトップアプリ"
+        }
+      ]
+    },
+    {
+      "id": "ztools",
+      "name": "ZTools",
+      "url": "https://ztools.zaions.com",
+      "docs": "https://ztools-docs.zaions.com",
+      "platforms": [
+        "Web",
+        "Android",
+        "Chrome"
+      ],
+      "card": "Empora のツールページは、今は ZTools へ案内しています。各コンバーターやフォーマッターが1か所で管理されている場所です。",
+      "title": "ZTools：Empora のツールページがそこへ案内する理由",
+      "description": "ZTools は、フォーマッター、コンバーター、エンコーダー、ジェネレーターなど、開発者とクリエイターのためのユーティリティを集めたツールボックスです。Empora のツールページからリンクしています。",
+      "intro": "ZTools は、フォーマッターやコンバーターからエンコーダーやジェネレーターまで、開発者とクリエイターのためのユーティリティを集めたツールボックスです。Empora にはかつて独自のツールがいくつかありましたが、今は ZTools にあり、Empora のツールページからそれぞれへ直接リンクしています。",
+      "sections": [
+        {
+          "heading": "Empora はなぜツールを移したのですか？",
+          "body": "1つのチームが同じツールを2か所で管理すると、直す場所も2か所になります。ZTools では各ツールを1回だけ管理し、Empora はそこにリンクしています。"
+        },
+        {
+          "heading": "ショップに役立つものはありますか？",
+          "body": "日常的に使うものです。乱れたエクスポートを整えるフォーマッター、コンバーター、エンコーダー、ジェネレーター。Empora のツールページの各カードから、対応する ZTools のページが開きます。"
+        },
+        {
+          "heading": "すべてブラウザの中で動きますか？",
+          "body": "多くのツールはそうですが、サーバーやプロバイダーを使うものもあります。ZTools は自身のサイトでそれを明記しているので、非公開の情報を貼り付ける前に、そのツールを確認してください。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "ztools-1",
+          "text": "開発者とクリエイターのためのユーティリティを集めたツールボックス"
+        },
+        {
+          "id": "ztools-2",
+          "text": "フォーマッター、コンバーター、エンコーダー、ジェネレーター"
+        }
+      ]
+    }
+  ]
+}

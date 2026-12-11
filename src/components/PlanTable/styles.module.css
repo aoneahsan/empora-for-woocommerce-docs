@@ -10,7 +10,7 @@
 }
 
 .table th[scope='row'] {
-  text-align: left;
+  text-align: start;
   white-space: nowrap;
 }
 
