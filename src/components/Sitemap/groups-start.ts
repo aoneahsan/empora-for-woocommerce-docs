@@ -60,7 +60,7 @@ export const START_GROUPS: readonly Group[] = [
         to: '/getting-started/activating-your-license',
         title: translate({
           id: 'sitemap.page.getting-started.activating-your-license.title',
-          message: 'Activating your license',
+          message: 'Activating your licence',
         }),
         description: translate({
           id: 'sitemap.page.getting-started.activating-your-license.description',
@@ -250,7 +250,7 @@ export const START_GROUPS: readonly Group[] = [
         title: translate({ id: 'sitemap.page.modules.free-core.title', message: 'Free core modules' }),
         description: translate({
           id: 'sitemap.page.modules.free-core.description',
-          message: 'The eight modules that work forever without a license.',
+          message: 'The eight modules that work forever without a licence.',
         }),
         tags: tagList(
           translate({

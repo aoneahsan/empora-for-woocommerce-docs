@@ -33,7 +33,7 @@ export const REFERENCE_GROUPS: readonly Group[] = [
         }),
         description: translate({
           id: 'sitemap.page.guides.reviews-wishlist-compare.description',
-          message: 'The three storefront modules that need no license and the least setup.',
+          message: 'The three storefront modules that need no licence and the least setup.',
         }),
         tags: tagList(
           translate({
@@ -327,10 +327,10 @@ export const REFERENCE_GROUPS: readonly Group[] = [
       },
       {
         to: '/reference/license-api',
-        title: translate({ id: 'sitemap.page.reference.license-api.title', message: 'License API' }),
+        title: translate({ id: 'sitemap.page.reference.license-api.title', message: 'Licence API' }),
         description: translate({
           id: 'sitemap.page.reference.license-api.description',
-          message: 'Activation, validation and deactivation against the license service.',
+          message: 'Activation, validation and deactivation against the licence service.',
         }),
         tags: tagList(
           translate({

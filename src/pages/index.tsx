@@ -38,7 +38,7 @@ const FEATURES: Feature[] = [
     body: translate({
       id: 'home.features.premium.body',
       message:
-        'A paid license unlocks advanced shipping, payment gateways, advanced taxes, bulk edit, every field in import and export, and extended reports — enable only what your store needs.',
+        'A paid licence unlocks advanced shipping, payment gateways, advanced taxes, bulk edit, every field in import and export, and extended reports — enable only what your store needs.',
     }),
   },
   {
