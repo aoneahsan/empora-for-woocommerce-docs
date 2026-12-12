@@ -95,6 +95,7 @@ Two of them are stored as JSON.
 | `schema_organization` | JSON: site name, home URL and an empty logo | The `Organization` graph node                         |
 | `sitemap_post_types`  | JSON: `["product","post","page"]`           | Which types the sitemap covers                        |
 | `auto_redirect_404`   | `false`                                     | Whether a logged 404 becomes a redirect automatically |
+| `replace_woo_schema`  | `true`                                      | Remove WooCommerce's own product and breadcrumb structured data, so this module's schema is the only one |
 
 ## Admin screen {#admin-screen}
 

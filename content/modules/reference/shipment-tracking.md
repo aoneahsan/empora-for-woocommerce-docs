@@ -134,9 +134,9 @@ All endpoints require `manage_woocommerce` capability.
 
 ### Email Settings {#email-settings}
 
-- **Include in Completed Order Email**: Include tracking info in completed order email
-- **Include in Shipped Order Email**: Include tracking in shipped status email
-- **Include in Processing Order Email**: Include tracking in processing email
+- **Completed Order Email**: Include tracking in the order completed email
+- **Shipped Order Email**: Include tracking in the shipped order email (if using shipped status)
+- **Processing Order Email**: Include tracking in the processing order email
 
 ### Display Settings {#display-settings}
 

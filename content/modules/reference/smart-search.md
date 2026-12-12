@@ -78,7 +78,7 @@ A cache row holds a query, its results and an expiry, plus a **hit count** that 
 
 ## Admin screen {#admin-screen}
 
-The **Smart Search** tab has three sections: **Suggestions** manages the suggestion list, adding and removing entries; **Analytics** presents the search record; and **Settings** edits all nine settings above, including `input_selector`. Each is URL-preserved, so a refresh returns to the same one.
+The **Smart Search** tab has three sections: **Suggestions** manages the suggestion list, adding and removing entries; **What people search for** presents the search record; and **Settings** edits all nine settings above, including `input_selector`. Each is URL-preserved, so a refresh returns to the same one.
 
 ## REST API endpoints {#rest-api-endpoints}
 
