@@ -51,7 +51,7 @@ The **Bulk Edit** tab changes prices and stock for many products in one action, 
 
 ## How a run behaves {#how-a-run-behaves}
 
-`POST /bulk-edit/apply` runs synchronously inside the request. In order it: refuses an empty product list or an empty change set; validates the changes; refuses a list longer than `max_products_per_edit`; captures the current value of each changed field for every product when undo is on; writes a `pending` history row holding the fields, the product ids and the captured values; then applies the changes product by product, collecting per-product errors rather than aborting.
+`POST /bulk-edit/apply`, in order: refuses an empty product list or an empty change set; validates the changes; refuses a list longer than `max_products_per_edit`; captures the current value of each changed field for every product when undo is on; and writes a `pending` history row holding the fields, the product ids and the captured values. An edit covering 50 products or fewer is then applied in the same request, product by product, collecting per-product errors rather than aborting. A larger one is handed to `BulkApplyJob` ([Background jobs](#background-jobs)) and the response returns at once with `queued: true`.
 
 Undo reads the history row, refuses when undo is disabled, when the row is not `applied`, or when the row is older than `undo_retention_days`, and otherwise writes the captured values back.
 
