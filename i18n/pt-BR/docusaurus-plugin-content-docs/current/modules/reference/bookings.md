@@ -31,7 +31,7 @@ Ele serve para agendamentos, reservas e locação.
 | Aba de administração | `bookings` |
 | Opção de ativação | `aiowc_module_enabled_bookings` (desligada até ser ligada) |
 | Namespace REST | `aiowc/v1` |
-| Tipo de produto | Reservável |
+| Tipo de produto | Produto reservável |
 
 Ativar o módulo cria as tabelas abaixo e agenda quatro tarefas.
 
@@ -139,7 +139,7 @@ Todas as rotas ficam em `aiowc/v1` e respondem com o envelope `{ success, data, 
 | POST | `/public/bookings/{id}/cancel` | Cancela a própria reserva. | Verificação do cliente | `id` |
 | POST | `/public/bookings/{id}/reschedule` | Remarca a própria reserva. | Verificação do cliente | `id`, `startDatetime`, `endDatetime` |
 
-As quatro rotas do cliente que indicam um id de reserva passam por uma **verificação de permissão do cliente**, então um cliente não consegue ler nem alterar uma reserva que não é dele adivinhando um id.
+As três rotas do cliente que indicam um id de reserva passam por uma **verificação de permissão do cliente**, então um cliente não consegue ler nem alterar uma reserva que não é dele adivinhando um id.
 
 ## Integração com o WooCommerce {#woocommerce-integration}
 

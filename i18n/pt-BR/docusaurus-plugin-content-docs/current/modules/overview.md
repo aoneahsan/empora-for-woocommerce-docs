@@ -174,8 +174,7 @@ combinado e gasta primeiro o crédito emitido. Veja [Carteira](/modules/referenc
 
 :::note
 Esse é o catálogo completo: 82 módulos, 8 gratuitos e 74 premium. Nem todo módulo faz parte de todos os planos. A
-lista oficial do que a **sua** licença libera é sempre a lista de módulos liberados em **Empora → Configurações →
-Licença**.
+lista oficial do que a **sua** licença libera é sempre a lista de módulos liberados em **Empora → Plano**.
 :::
 
 ## A seguir {#next}

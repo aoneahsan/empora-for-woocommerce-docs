@@ -129,6 +129,5 @@ O módulo informa um aviso quando as tabelas dele estão faltando ou o WooCommer
 
 ## Limitações conhecidas {#known-gaps}
 
-- A tabela de ofertas da administração lê um formato de resposta que a rota não devolve, então fica sempre vazia.
-- O controle “Criar oferta” aponta para um tipo de produto que não existe; não há interface para criar, editar ou excluir ofertas, nem tela de teste A/B ou de análise.
+- **Criar oferta** abre um formulário que cria uma oferta; a administração não tem como editar ou excluir uma oferta, nem tela de teste A/B ou de análise.
 - `fbt_algorithm` é gravado e devolvido, mas não escolhe algoritmo nenhum: as sugestões de “comprados juntos com frequência” vêm das ofertas cujos produtos de disparo correspondem, qualquer que seja o valor.

@@ -25,8 +25,8 @@ Compre um plano no site do produto: [empora.aoneahsan.com/pricing](https://empor
 ## Ativar dentro do WordPress {#activate-inside-wordpress}
 
 1. Vá em **Empora → Plano**.
-2. Cole a sua chave de licença.
-3. Clique em **Ativar**.
+2. Cole a sua chave de licença no campo **Chave de API**.
+3. Clique em **Ativar licença**.
 
 O plugin chama o servidor de licenças para ativar a chave neste site. Quando dá certo, a página **Licença** mostra:
 
@@ -54,7 +54,7 @@ Veja a [referência da API de licenças](/reference/license-api) para o contrato
 
 Você pode conectar uma licença a vários sites, até o limite do plano. Para liberar uma vaga:
 
-- **Pelo WordPress:** **Empora → Plano → Desativar** no site que você quer liberar.
+- **Pelo WordPress:** **Empora → Plano → Desativar licença** no site que você quer liberar.
 - **Pela sua conta:** [empora.aoneahsan.com/dashboard/license](https://empora.aoneahsan.com/dashboard/license) → desative um site na lista de sites conectados.
 
 ## Problemas na ativação {#troubleshooting-activation}

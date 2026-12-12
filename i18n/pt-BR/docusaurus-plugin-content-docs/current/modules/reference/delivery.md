@@ -28,7 +28,7 @@ Ele serve para lojas que fazem as próprias entregas e precisam controlar quando
 | Opção de ativação | `aiowc_module_enabled_delivery` (desligada até ser ligada) |
 | Namespace REST | `aiowc/v1` |
 
-Ativar o módulo cria as três tabelas abaixo, grava os valores padrão e agenda as tarefas de limpeza e de lembrete.
+Ativar o módulo cria as três tabelas abaixo, grava os valores padrão e agenda as tarefas de limpeza, de lembrete e do gerador de faixas.
 
 `registerHooks()` não faz nenhuma verificação de licença própria nem lê nenhuma configuração de ativação: ele registra as rotas REST, os handlers da finalização da compra e do pedido e os ouvintes das tarefas sem condição nenhuma. O bloqueio pela licença é aplicado de forma central (o registro de módulos só chama `registerHooks()` para módulos ativados e liberados), então o módulo continua bloqueado como deve, mas não existe uma segunda chave, por configuração, para desligar o campo da finalização da compra e deixar o módulo ligado.
 

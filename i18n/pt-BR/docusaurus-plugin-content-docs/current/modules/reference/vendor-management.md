@@ -13,7 +13,7 @@ format: md
 
 O módulo Gestão de vendedores transforma uma loja única em um marketplace. Os vendedores são donos dos produtos, um pedido é dividido em linhas por vendedor quando é feito, a comissão é calculada quando o pedido é concluído e o saldo devido é quitado por repasses que um administrador abre e marca como concluídos.
 
-Cada vendedor ganha uma página pública de loja em `/vendor/{slug}/`, uma página **Vendor Dashboard** em Minha conta e uma linha de “vendido por” nos produtos dele. As candidaturas podem ser recebidas por um shortcode e aprovadas por um administrador.
+Cada vendedor ganha uma página pública de loja em `/vendor/{slug}/`, uma página **Vendor dashboard** em Minha conta e uma linha de “vendido por” nos produtos dele. As candidaturas podem ser recebidas por um shortcode e aprovadas por um administrador.
 
 Ele serve para lojas que vendem o estoque de outras pessoas. A movimentação de dinheiro é registrada, e não executada: o módulo abre um repasse, registra uma referência de transação e o marca como concluído ou malsucedido. Nenhum provedor de pagamento vem com ele.
 
@@ -108,7 +108,7 @@ Todas as rotas ficam em `aiowc/v1`. As rotas de CRUD de vendedores respondem **s
 | `woocommerce_checkout_order_processed` | 10 | Divide o pedido em linhas por vendedor. |
 | `woocommerce_order_status_completed` | 10 | Calcula a comissão das linhas pendentes desse pedido. |
 | `woocommerce_single_product_summary` | 7 | Mostra a linha de “vendido por” (quando `show_vendor_on_product` está ligado). |
-| `woocommerce_account_menu_items` | 10 | Acrescenta **Vendor Dashboard** a Minha conta. |
+| `woocommerce_account_menu_items` | 10 | Acrescenta **Vendor dashboard** a Minha conta. |
 | `woocommerce_account_vendor-dashboard_endpoint` | 10 | Mostra o painel em Minha conta. |
 | `template_redirect` | 10 | Processa um cadastro de vendedor enviado. |
 | `pre_get_posts` / `posts_join` | 10 | Restringe a listagem `/vendor/{slug}/` aos produtos daquele vendedor. |

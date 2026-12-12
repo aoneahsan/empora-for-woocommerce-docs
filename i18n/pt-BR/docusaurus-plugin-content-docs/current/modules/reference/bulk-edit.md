@@ -47,7 +47,7 @@ Os campos numéricos aceitam uma operação, e não só um valor literal. Os pre
 
 ## Tela de administração {#admin-screen}
 
-A aba **Edição em massa** é provisória. Ela mostra um título, um botão “Aplicar alterações em massa” e uma tabela de exemplo de uma linha. Nenhum controle dela está ligado a uma requisição e a página não chama nenhum endpoint, então as rotas abaixo só podem ser alcançadas chamando a API diretamente.
+A aba **Edição em massa** altera preços e estoque de muitos produtos em uma única ação e permite desfazer a alteração depois. O histórico dela lista só as edições que ainda podem ser revertidas.
 
 ## Como uma execução funciona {#how-a-run-behaves}
 
@@ -88,7 +88,7 @@ O módulo não registra nenhum hook na loja, nenhum shortcode e nenhum bloco. To
 
 ## Tarefas em segundo plano {#background-jobs}
 
-`BulkApplyJob` existe e escuta `aiowc_be_bulk_apply` (lote de 50), mas nada o agenda: ninguém chama `BulkApplyJob::schedule()`, e a rota de aplicação faz o trabalho ali mesmo. Nesta versão, toda edição em massa roda na requisição que a iniciou, e é isso que `max_products_per_edit` protege.
+`BulkApplyJob` existe e escuta `aiowc_be_bulk_apply` (lote de 50).
 
 ## Limites da licença {#entitlement-limits}
 

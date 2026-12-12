@@ -76,7 +76,7 @@ Uma opção específica pode ter o próprio ajuste, que é comparado com o valor
 
 Um complemento de arquivo envia para `/addons/upload`. O serviço recusa um arquivo maior que `max_file_size` e aceita `image/jpeg`, `image/png`, `image/gif`, `image/webp`, `application/pdf` e `text/plain`, além de qualquer outro tipo `image/*`. O tipo MIME é deduzido de novo a partir do nome do arquivo, em vez de ser aceito como veio no envio.
 
-`allow_file_upload` é aplicado onde o formulário é desenhado: com a configuração desligada, o campo de um complemento `file` é **pulado por completo**, em vez de desabilitado, porque um campo desabilitado que também é obrigatório não tem como ser preenchido e bloquearia a finalização da compra. A configuração controla o formulário, não a rota; veja os limites abaixo.
+`allow_file_upload` é aplicado onde o formulário é desenhado: com a configuração desligada, o campo de um complemento `file` é **pulado por completo**, em vez de desabilitado, porque um campo desabilitado que também é obrigatório não tem como ser preenchido e bloquearia a finalização da compra. A rota confere a mesma configuração; veja a mudança registrada abaixo.
 
 Quando a loja tem um armazenamento de arquivos conectado, o envio é entregue a ele pelo filtro `aiowc_fileshub_store_file` e pela action `aiowc_fileshub_store`; caso contrário, o arquivo é guardado pelo próprio `wp_handle_upload()` do WordPress. Os envios que nunca chegam a um pedido são excluídos pela tarefa de limpeza.
 

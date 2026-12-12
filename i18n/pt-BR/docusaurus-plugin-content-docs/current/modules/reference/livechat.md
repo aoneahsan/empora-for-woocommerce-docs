@@ -14,7 +14,9 @@ format: md
 O módulo Chat ao vivo e atendimento cuida das conversas de suporte com os clientes dentro do WordPress, e não
 por um serviço de chat de terceiros. Os visitantes abrem um chat em um widget na loja; a equipe responde pela
 tela de administração do plugin. As mensagens chegam por consulta periódica (polling), e não por websocket,
-então nenhum serviço externo de tempo real entra no caminho, e nada de uma conversa sai do site.
+então nenhum serviço externo de tempo real entra no caminho, e a conversa fica no site. A única exceção é o
+formulário off-line: as mensagens dele são enviadas por e-mail para `offline_email` ou, quando essa
+configuração está vazia, para o e-mail de administração do site.
 
 É um módulo premium. Ative-o em **Empora → Módulos** quando a sua licença incluir `livechat`; ao ser ativado,
 ele cria as três tabelas e grava as configurações padrão.

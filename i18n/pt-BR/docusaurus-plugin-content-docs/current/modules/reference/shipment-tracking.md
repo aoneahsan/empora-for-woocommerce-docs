@@ -26,7 +26,7 @@ O módulo Rastreamento de envios permite que os lojistas acrescentem dados de ra
 
 ### Recursos da administração {#admin-features}
 
-- **Caixa no pedido**: uma caixa, compatível com o HPOS, na tela de edição do pedido
+- **Painel no pedido**: um painel “Rastreamento de envios” na tela de edição do pedido, abaixo do endereço de entrega (compatível com o HPOS)
 - **Página de administração**: uma interface central de gerenciamento, com 4 abas:
   - **Visão geral**: estatísticas e a atividade recente de rastreamento
   - **Transportadoras**: gerencia as transportadoras padrão e as personalizadas
@@ -52,7 +52,7 @@ includes/Modules/ShipmentTracking/
 │   ├── EmailHandler.php                # Email injection
 │   └── AccountHandler.php              # My Account display
 ├── Admin/
-│   └── OrderMetaBox.php                # Order edit screen meta box
+│   └── OrderMetaBox.php                # Order edit screen panel
 ├── Jobs/
 │   └── TrackingCleanupJob.php          # Cleanup orphaned entries
 └── Rest/
@@ -151,7 +151,7 @@ Todos os endpoints exigem a capacidade `manage_woocommerce`.
 
 1. Vá em WooCommerce > Pedidos
 2. Edite um pedido
-3. Encontre a caixa “Rastreamento de envios”
+3. Encontre o painel “Rastreamento de envios” abaixo do endereço de entrega
 4. Escolha uma transportadora, digite o código de rastreamento e, se quiser, defina a data de envio
 5. Clique em “Adicionar rastreamento”
 

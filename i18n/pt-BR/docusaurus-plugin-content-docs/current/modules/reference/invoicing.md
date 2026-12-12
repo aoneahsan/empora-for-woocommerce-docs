@@ -78,7 +78,7 @@ Todas as rotas ficam em `aiowc/v1`. “Gerenciar” significa `manage_woocommerc
 | GET | `/invoicing/settings` | Lê as configurações acima. | – | Gerenciar |
 | PUT / PATCH / POST | `/invoicing/settings` | Atualiza as configurações acima. | – | Gerenciar |
 
-A rota de download tem a própria verificação: um usuário com `manage_woocommerce` tem acesso; fora isso, quem chama precisa estar logado, e a fatura precisa existir. Uma chamada anônima é recusada com 401.
+A rota de download tem a própria verificação: um usuário com `manage_woocommerce` tem acesso; fora isso, quem chama precisa estar logado, a fatura precisa existir e o pedido dela precisa ser de quem chama. Uma chamada anônima é recusada com 401, uma fatura inexistente com 404 e uma fatura do pedido de outra pessoa com 403.
 
 ## Integração com o WooCommerce {#woocommerce-integration}
 

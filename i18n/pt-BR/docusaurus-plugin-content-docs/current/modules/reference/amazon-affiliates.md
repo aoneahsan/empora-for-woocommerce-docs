@@ -83,7 +83,7 @@ seu ID de rastreamento, o endereço da imagem principal, o preço e o horário e
 
 - **Botão de compra**: passa primeiro pelo seu site, que conta o clique, e depois leva o visitante à página do
   produto na Amazon. Só um endereço seguro de marketplace da Amazon é seguido.
-- **Preço**: aparece com “Preço consultado em” e o horário da consulta. Quando fica mais antigo que a configuração
+- **Preço**: aparece com “Preço consultado” e o horário da consulta. Quando fica mais antigo que a configuração
   `price_cache_hours`, é trocado por “Veja o preço atual na Amazon”; um item que a Amazon lista como indisponível
   mostra “No momento, indisponível na Amazon”.
 - **Imagem**: a imagem da Amazon é usada quando o produto não tem uma imagem própria.

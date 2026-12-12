@@ -145,7 +145,7 @@ O módulo informa um aviso quando as tabelas dele estão faltando ou o WooCommer
 ## Limitações conhecidas {#known-gaps}
 
 - **O plugin traz dois módulos de busca, e cada um mantém o próprio índice.** Este e [Busca inteligente de produtos](/modules/reference/smart-search) mantêm, cada um, um índice separado, um registro de buscas separado e uma tarefa de reconstrução separada. Usar os dois significa indexar o catálogo duas vezes e reunir duas visões incompletas do que os clientes buscaram. Uma loja deve escolher um.
-- A tarefa de limpeza do registro **não tem configuração de retenção**: ao contrário dos dois módulos de análise, o tempo de guarda dos registros de busca não aparece como opção.
+- A tarefa de limpeza do registro **não tem configuração de retenção**: ao contrário dos módulos [Busca inteligente de produtos](/modules/reference/smart-search) e [Filtros de produto avançados](/modules/reference/filters-advanced), que têm, cada um, uma configuração `analytics_retention`, o tempo de guarda dos registros de busca não aparece como opção.
 - Os termos buscados são guardados com um id de sessão e, para clientes logados, um id de usuário. São dados de comportamento de pessoas identificáveis e devem constar do aviso de privacidade da loja.
 - Não há filtro de relevância, então a ordem dos resultados só pode ser influenciada pelo peso de cada linha do índice.
 - `weight` fica na linha do índice, mas não há rota nem tela para defini-lo, então destacar um produto significa gravar direto na tabela.

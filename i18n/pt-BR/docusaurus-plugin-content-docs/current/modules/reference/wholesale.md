@@ -15,8 +15,6 @@ O módulo Atacado dá aos clientes de atacado aprovados os próprios preços. El
 
 Ele serve para lojas que vendem ao público e ao atacado com um único catálogo.
 
-A API REST por trás de tudo isso está completa. A tela de administração não está: veja [Tela de administração](#admin-screen) antes de contar com ela.
-
 ## Disponibilidade {#availability}
 
 | Item | Valor |
@@ -27,7 +25,6 @@ A API REST por trás de tudo isso está completa. A tela de administração não
 | Aba de administração | `wholesale`, em **Fidelidade e clientes** |
 | Opção de ativação | `aiowc_module_enabled_wholesale` (desligada até ser ligada) |
 | Namespace REST | `aiowc/v1` |
-| Problema registrado | “página de administração considerada inerte pela auditoria de agosto” |
 
 Ativar o módulo cria as três tabelas abaixo, grava os valores padrão e agenda a tarefa de sincronização de preços pelo Action Scheduler, no grupo `aiowc-wholesale`. Desativá-lo cancela a tarefa.
 

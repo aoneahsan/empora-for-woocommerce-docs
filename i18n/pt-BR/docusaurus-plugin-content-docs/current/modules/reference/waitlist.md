@@ -64,6 +64,8 @@ Todas as rotas ficam em `aiowc/v1` e respondem com o envelope `{ success, data, 
 | GET | `/waitlist/my-items` | As inscrições do próprio usuário logado. | Usuário logado | – |
 | GET | `/waitlist/entries` | Uma página de inscrições, que pode ser restrita por `product_id`. `per_page` tem limite de 50 e padrão de 20. | `manage_woocommerce` | – |
 | POST | `/waitlist/notify-all` | Envia um e-mail a todos que esperam por um produto. Envia na hora; devolve `sent` e `failed`. | `manage_woocommerce` | `product_id` |
+| GET | `/waitlist/settings` | Lê as configurações. | `manage_woocommerce` | – |
+| PUT / PATCH / POST | `/waitlist/settings` | Atualiza as configurações. | `manage_woocommerce` | – |
 
 `notify-all` não faz nada e informa zero quando o produto não está em estoque no momento em que roda.
 

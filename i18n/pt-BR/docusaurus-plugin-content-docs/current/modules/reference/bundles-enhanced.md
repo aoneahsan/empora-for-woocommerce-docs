@@ -64,7 +64,7 @@ Um kit pode ter regras em uma tabela própria, cada uma com um tipo de regra e u
 
 ## Tela de administração {#admin-screen}
 
-A aba **Kits (avançado)** lista os kits com paginação, cria e edita kits e gerencia os itens de cada um. As exclusões são confirmadas antes de acontecer, e a lista tem estados explícitos de vazio, carregando e erro, em vez de uma tabela em branco durante o carregamento.
+A aba **Kits de produtos** lista os kits com paginação, cria e edita kits e gerencia os itens de cada um. As exclusões são confirmadas antes de acontecer, e a lista tem estados explícitos de vazio, carregando e erro, em vez de uma tabela em branco durante o carregamento.
 
 O módulo também acrescenta um painel à **tela de edição do produto** do WooCommerce, para que um kit possa ser configurado a partir do produto a que pertence.
 

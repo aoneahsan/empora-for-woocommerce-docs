@@ -44,7 +44,7 @@ As duas configurações de exibição são lidas uma vez só, quando os hooks s�
 
 ## Tela de administração {#admin-screen}
 
-A aba **Selos** é provisória. Ela mostra um título, um botão “Adicionar selo” e uma tabela de uma linha com um selo de exemplo, “Hot Sale”. Nenhum dos controles está ligado a uma requisição, e a página não chama nenhum endpoint: as rotas de selos, regras e atribuições abaixo só podem ser alcançadas chamando a API diretamente.
+A aba **Selos** lista todos os selos desta loja, com as regras que atribuem cada um. Crie um selo e depois adicione uma regra para que ele apareça nos produtos certos.
 
 ## Registros de selo {#badge-records}
 

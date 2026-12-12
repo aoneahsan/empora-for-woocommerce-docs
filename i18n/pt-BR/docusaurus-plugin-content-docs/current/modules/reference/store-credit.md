@@ -128,7 +128,7 @@ Criadas por `Schema/DatabaseSchema.php` quando o módulo é ativado.
 
 ## Integração com o WooCommerce {#woocommerce-integration}
 
-`CreditDisplayHandler` acrescenta uma faixa com o saldo ao carrinho e à finalização da compra, uma página **Store Credit** em Minha conta, uma opção de crédito no resumo do pedido da finalização da compra, o saldo nos e-mails do pedido e o crédito usado na página de detalhes do pedido. Cada grupo depende da própria configuração de exibição.
+`CreditDisplayHandler` acrescenta uma faixa com o saldo ao carrinho e à finalização da compra, uma página **Store Credit** em Minha conta, uma opção de crédito no resumo do pedido da finalização da compra e o crédito usado nos e-mails do pedido e na página de detalhes do pedido. Cada grupo depende da própria configuração de exibição.
 
 | Hook | Acrescenta |
 | --- | --- |
