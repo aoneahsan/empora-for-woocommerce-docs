@@ -47,7 +47,7 @@ Los campos numéricos aceptan una operación, no solo un valor literal. Los prec
 
 ## Pantalla de administración {#admin-screen}
 
-La pestaña **Edición masiva** es provisional. Muestra un encabezado, un botón “Aplicar cambios masivos” y una tabla de ejemplo de una fila. Ningún control está conectado a una solicitud y la página no llama a ningún endpoint, así que a las rutas de abajo solo se llega llamando directamente a la API.
+La pestaña **Edición masiva** cambia precios y stock de muchos productos en una sola acción, y permite deshacerlo después. Su historial muestra solo las ediciones que todavía se pueden revertir.
 
 ## Cómo se comporta una ejecución {#how-a-run-behaves}
 
@@ -88,7 +88,7 @@ El módulo no registra hooks en la tienda, ni shortcodes, ni bloques. Cada escri
 
 ## Tareas en segundo plano {#background-jobs}
 
-`BulkApplyJob` existe y escucha en `aiowc_be_bulk_apply` (lotes de 50), pero nada lo programa: nada llama a `BulkApplyJob::schedule()` y la ruta de aplicación hace el trabajo en la misma solicitud. En esta versión, cada edición masiva se ejecuta en la solicitud que la inició, y eso es lo que protege `max_products_per_edit`.
+`BulkApplyJob` existe y escucha en `aiowc_be_bulk_apply` (lotes de 50).
 
 ## Límites de la autorización {#entitlement-limits}
 

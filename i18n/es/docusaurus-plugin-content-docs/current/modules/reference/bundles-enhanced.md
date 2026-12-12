@@ -64,7 +64,7 @@ Un paquete puede llevar reglas en su propia tabla, cada una con un tipo de regla
 
 ## Pantalla de administración {#admin-screen}
 
-La pestaña **Paquetes (mejorado)** lista los paquetes con paginación, los crea y edita, y gestiona los artículos de cada paquete. Los borrados se confirman antes de hacerse, y la lista tiene estados explícitos de vacío, de carga y de error, en lugar de una tabla en blanco mientras carga.
+La pestaña **Paquetes de productos** lista los paquetes con paginación, los crea y edita, y gestiona los artículos de cada paquete. Los borrados se confirman antes de hacerse, y la lista tiene estados explícitos de vacío, de carga y de error, en lugar de una tabla en blanco mientras carga.
 
 El módulo también agrega un panel a la **pantalla de edición del producto** de WooCommerce, así que un paquete se puede configurar desde el producto al que pertenece.
 

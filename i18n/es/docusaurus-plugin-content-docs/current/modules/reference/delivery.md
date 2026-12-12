@@ -28,7 +28,7 @@ Está pensado para tiendas que hacen sus propias entregas y necesitan controlar 
 | Opción de activación | `aiowc_module_enabled_delivery` (desactivada hasta que se activa) |
 | Espacio de nombres REST | `aiowc/v1` |
 
-Al activar el módulo se crean las tres tablas de abajo, se cargan los valores predeterminados y se programan las tareas de limpieza y de recordatorios.
+Al activar el módulo se crean las tres tablas de abajo, se cargan los valores predeterminados y se programan las tareas de limpieza, de recordatorios y de generación de franjas.
 
 `registerHooks()` no hace ninguna comprobación de licencia propia ni lee ningún ajuste de activación: registra sin condiciones las rutas REST, los controladores de la página de pago y del pedido, y los listeners de las tareas. La autorización se aplica de forma centralizada (el registro de módulos solo llama a `registerHooks()` en los módulos activados y autorizados), así que el módulo queda bien restringido, pero no hay un segundo interruptor, por ajuste, para desactivar el campo de la página de pago dejando el módulo activado.
 
@@ -57,9 +57,7 @@ El controlador de la página de pago agrega los campos de fecha y franja despué
 
 Una fecha se ofrece cuando se cumple todo esto: su día de la semana figura en `delivery_days`, está al menos a `lead_days` días, no está a más de `max_days_ahead` días y no es una fecha bloqueada. Una franja deja de ofrecerse para una fecha cuando ya recibió `max_orders` pedidos para esa fecha.
 
-Esas cuatro comprobaciones se aplican cuando se **arma el calendario**. La comprobación de la selección **enviada** es más limitada: exige una fecha que se pueda interpretar y que no esté en el pasado, y una franja que exista para ese día de la semana, que no esté bloqueada y que todavía tenga cupo. La antelación mínima, el período de reserva y la lista de días de entrega no se vuelven a comprobar en ese momento; vea las limitaciones de abajo.
-
-Las fechas se calculan en UTC y no en la zona horaria configurada en la tienda, así que una tienda lejos de UTC puede ver que la primera fecha ofrecida cambia a una hora que no es la medianoche local.
+Esas cuatro comprobaciones se aplican cuando se **arma el calendario**. La comprobación de la selección **enviada** exige una fecha que se pueda interpretar y que no esté en el pasado, y una franja que exista para ese día de la semana, que no esté bloqueada y que todavía tenga cupo; `lead_days` y `max_days_ahead` también se vuelven a comprobar ahí, y las fechas se calculan en la zona horaria de la tienda (vea el cambio registrado más abajo).
 
 ## Fechas bloqueadas {#blackout-dates}
 
@@ -67,7 +65,7 @@ Una fecha bloqueada quita un día del calendario y guarda el motivo. Una fecha b
 
 ## Pantalla de administración {#admin-screen}
 
-La pestaña **Entrega** administra las plantillas semanales de franjas, las fechas bloqueadas y los ajustes del módulo, y enumera los pedidos con su entrega asignada. Las franjas se crean por día de la semana, con una hora de inicio, una hora de fin, un cupo y un cargo.
+La pestaña **Franjas de entrega** administra las plantillas semanales de franjas, las fechas bloqueadas y los ajustes del módulo, y enumera los pedidos con su entrega asignada. Las franjas se crean por día de la semana, con una hora de inicio, una hora de fin, un cupo y un cargo.
 
 ## Endpoints de la API REST {#rest-api-endpoints}
 
@@ -123,7 +121,7 @@ Una fila de entrega guarda la franja horaria junto al ID de la franja, así que 
 | --- | --- | --- |
 | `aiowc_delivery_slot_cleanup` | cada día | Borra los registros de entrega más antiguos que `cleanup_days`. |
 | `aiowc_delivery_reminder` | cada hora | Envía un correo a los clientes cuya entrega está a `reminder_hours_before` horas. |
-| `aiowc_delivery_generate_slots` | — | Crearía plantillas de franja predeterminadas para cada día de entrega y borraría las fechas bloqueadas pasadas. **Nunca se programa; vea abajo.** |
+| `aiowc_delivery_generate_slots` | cada día | Crea plantillas de franja predeterminadas para cada día de entrega y borra las fechas bloqueadas pasadas. |
 
 Las tareas se ejecutan con Action Scheduler, en el grupo `aiowc`. Si Action Scheduler no está disponible, las llamadas de programación terminan sin hacer nada.
 

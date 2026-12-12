@@ -34,13 +34,9 @@ Les hooks ne s’enregistrent que si `aiowc_module_enabled_size-guide` est vrai 
 - Les recommandations sont enregistrées avec un identifiant d’utilisateur ou de session, et c’est sur elles que porte le point de terminaison des statistiques.
 - Le guide s’affiche dans le résumé du produit, et n’importe où grâce à un code court.
 
-## L’écran d’administration n’est qu’une maquette statique {#the-admin-screen-is-a-static-mock-up}
+## Écran d’administration {#admin-screen}
 
-L’onglet **Guide des tailles** affiche un titre fixe, un bouton **Créer un guide des tailles** et un tableau d’une ligne contenant les valeurs littérales « Apparel (Standard) » et « T-Shirts, Hoodies, Jackets », avec un bouton **Modifier le tableau**.
-
-Rien de tout cela n’est branché. Le fichier ne contient aucun gestionnaire `onClick`, aucun effet et aucun appel d’API ; il n’existe même aucun client `api/size-guide` dans l’application d’administration. La ligne affichée n’est pas lue dans la base de données, et les boutons ne font rien. Le manifeste du module le consigne sous la forme `admin page named inert by the August audit`.
-
-Les points de terminaison REST ci-dessous sont enregistrés et fonctionnent (la boutique et tout autre client peuvent les utiliser), mais **les guides ne peuvent être ni créés ni modifiés depuis l’écran d’administration de l’extension dans cette version**.
+L’onglet **Guide des tailles** comporte deux sous-onglets, **Guides** et **Réglages**. **Guides** liste les guides des tailles de la boutique. **Ajouter un guide des tailles** en crée un, avec un nom, la catégorie qu’il couvre (colonne **S’applique à** ; 0 applique le guide à tous les produits) et l’interrupteur **Actif** ; un guide inactif reste enregistré, mais les acheteurs ne le voient pas. **Tableau** affiche les lignes de mesures d’un guide, **Modifier** rouvre son formulaire et **Supprimer** le retire. **Réglages** regroupe les options ci-dessous, dont les **Unités par défaut**.
 
 ## Réglages {#settings}
 

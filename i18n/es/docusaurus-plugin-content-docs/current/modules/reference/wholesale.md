@@ -15,8 +15,6 @@ El módulo Venta mayorista da precios propios a los clientes mayoristas aprobado
 
 Está pensado para tiendas que venden al público y a mayoristas desde un mismo catálogo.
 
-La API REST que hay detrás de todo esto está completa. La pantalla de administración no lo está: lea [Pantalla de administración](#admin-screen) antes de contar con ella.
-
 ## Disponibilidad {#availability}
 
 | Elemento | Valor |
@@ -27,7 +25,6 @@ La API REST que hay detrás de todo esto está completa. La pantalla de administ
 | Pestaña de administración | `wholesale`, en **Fidelización y clientes** |
 | Opción de activación | `aiowc_module_enabled_wholesale` (desactivada hasta que se activa) |
 | Espacio de nombres REST | `aiowc/v1` |
-| Problema registrado | “la auditoría de agosto calificó de inerte la página de administración” |
 
 Al activar el módulo se crean las tres tablas de abajo, se cargan los valores predeterminados y se programa la tarea de sincronización de precios mediante Action Scheduler en el grupo `aiowc-wholesale`. Al desactivarlo, la tarea se cancela.
 
@@ -57,9 +54,7 @@ Un cliente mayorista es un usuario de WordPress cuyo metadato de estado mayorist
 
 ## Pantalla de administración {#admin-screen}
 
-**La pestaña Venta mayorista es provisional y no funciona.** Muestra un encabezado, un botón “Agregar rol mayorista” sin controlador y una tabla Roles con una fila de ejemplo fija en el código (“Mayorista Oro, 25% de descuento, Exento de impuestos: Sí”) que no se lee de la base de datos. Sus pestañas _Solicitudes_ y _Ajustes_ no tienen ningún contenido: existen los botones de las pestañas, pero no sus paneles.
-
-La pantalla no llama a ningún endpoint. Hasta que esa pantalla se construya, a todo lo que sigue solo se llega mediante la API REST.
+La pestaña **Venta mayorista** muestra los roles mayoristas con sus propios precios, y los clientes que esperan su aprobación, en tres subpestañas: **Roles**, **Solicitudes** y **Ajustes**.
 
 ## Endpoints de la API REST {#rest-api-endpoints}
 
@@ -149,6 +144,5 @@ El módulo indica una advertencia cuando faltan sus tablas o WooCommerce está i
 
 ## Limitaciones conocidas {#known-gaps}
 
-- **La pantalla de administración es provisional.** Su tabla de roles muestra un ejemplo fijo en el código, su botón no hace nada y sus pestañas de solicitudes y de ajustes no muestran contenido. En la práctica, los roles, los precios, las reglas, las solicitudes y los ajustes solo se manejan por REST.
 - No hay pantalla para fijar el precio mayorista de un producto, así que los precios se tienen que enviar directamente a `/wholesale/prices`.
 - `rule_type` es una cadena libre en la tabla y la ruta de creación acepta cualquier valor, pero la lógica que resuelve el precio solo busca `category_discount`. Una regla de cualquier otro tipo se guarda y nunca se consulta.

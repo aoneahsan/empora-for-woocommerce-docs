@@ -35,7 +35,7 @@ Pasarelas de pago adicionales e integraciones de **compre ahora, pague después 
 
 ## Impuestos {#taxes}
 
-Cálculo automático de impuestos y ayudas para los informes (básico y avanzado), que reducen el mantenimiento manual de las tablas de impuestos.
+Cálculo automático de impuestos y ayudas para los informes, que reducen el mantenimiento manual de las tablas de impuestos.
 
 ## Inventario {#inventory}
 
@@ -85,7 +85,7 @@ Analítica ampliada, más allá de la que trae WooCommerce: pedidos por día, pr
 
 ## Canales y marketing {#channels--marketing}
 
-Correo y automatizaciones, SMS (y SMS avanzado), WhatsApp (y WhatsApp avanzado), **Klaviyo**, **Instagram Shop**, **Google Listings & Ads**, **Feed de Google Shopping**, Inicio de sesión social. Conectan su tienda con los canales donde ya están sus clientes.
+Correo y automatizaciones, Marketing y notificaciones por SMS, Mensajería de WhatsApp Cloud, **Klaviyo**, **Instagram Shop**, **Google Listings & Ads**, **Feed de Google Shopping**, Inicio de sesión social. Conectan su tienda con los canales donde ya están sus clientes.
 
 ## Varias tiendas y B2B {#multi-store--b2b}
 

@@ -28,7 +28,7 @@ Achetez une formule sur le site du produit : [empora.aoneahsan.com/pricing](ht
 2. Collez votre clé de licence dans le champ **Clé API**.
 3. Cliquez sur **Activer la licence**.
 
-L’extension appelle le serveur de licences pour activer la clé sur ce site. En cas de succès, la page **Licence** affiche :
+L’extension appelle le serveur de licences pour activer la clé sur ce site. En cas de succès, la carte **Licence** de l’écran **Formule** affiche :
 
 - le **nom de la formule** active ;
 - le **nombre maximal de sites** autorisés ;

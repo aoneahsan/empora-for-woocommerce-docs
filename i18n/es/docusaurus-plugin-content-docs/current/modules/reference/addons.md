@@ -76,7 +76,7 @@ Una opción individual puede llevar su propio ajuste, que se compara con el valo
 
 Un complemento de archivo envía a `/addons/upload`. El servicio rechaza un archivo más grande que `max_file_size` y acepta `image/jpeg`, `image/png`, `image/gif`, `image/webp`, `application/pdf` y `text/plain`, además de cualquier otro tipo `image/*`. El tipo MIME se vuelve a deducir a partir del nombre del archivo en lugar de confiar en el que declara la subida.
 
-`allow_file_upload` se aplica donde se dibuja el formulario: con el ajuste apagado, el campo de un complemento `file` **se omite por completo** en lugar de desactivarse, porque un campo desactivado que además es obligatorio no se puede completar y bloquearía el pago. El ajuste controla el formulario, no la ruta; vea los límites más abajo.
+`allow_file_upload` se aplica donde se dibuja el formulario: con el ajuste apagado, el campo de un complemento `file` **se omite por completo** en lugar de desactivarse, porque un campo desactivado que además es obligatorio no se puede completar y bloquearía el pago. La ruta comprueba el mismo ajuste; vea el cambio registrado más abajo.
 
 Si la tienda tiene un almacenamiento de archivos conectado, la subida se le entrega mediante el filtro `aiowc_fileshub_store_file` y la acción `aiowc_fileshub_store`; si no, el archivo se guarda con el propio `wp_handle_upload()` de WordPress. La tarea de limpieza borra las subidas que nunca llegan a un pedido.
 

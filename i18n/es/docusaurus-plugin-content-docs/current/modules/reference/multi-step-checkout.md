@@ -43,11 +43,9 @@ Se guardan en la fila de opciones agrupada `aiowc_msc_settings`.
 | `enable_multi_step` | `true` | Si el pago se divide en pasos. |
 | `step_labels` | `['Cart','Shipping','Payment','Review']` | Los nombres de los cuatro pasos que muestra el indicador de progreso. |
 | `show_trust_badges` | `true` | Si se muestran las insignias de confianza. |
-| `trust_badges` | Secure Checkout (lock), Money-Back Guarantee (shield) | Las propias insignias: cada una con un texto y un nombre de icono. |
+| `trust_badges` | Secure Checkout (lock) | Las propias insignias: cada una con un texto y un nombre de icono. |
 | `order_bump_product_id` | `0` | El producto que se ofrece como oferta adicional. `0` significa ninguno. |
 | `session_ttl_days` | `30` | Cuánto tiempo se conserva una sesión de pago guardada. |
-
-🔴 **Las insignias de confianza predeterminadas hacen una afirmación que la tienda quizá no pueda cumplir.** `Money-Back Guarantee` viene como insignia predeterminada y se muestra a los clientes en cuanto el módulo está activado. Si la tienda no ofrece esa garantía, quite esa insignia o cambie su texto antes de poner el módulo en marcha: es una declaración ante el cliente, no un adorno.
 
 ## Pasos y progreso guardado {#steps-and-saved-progress}
 
@@ -126,8 +124,11 @@ El módulo indica una advertencia cuando faltan sus tablas o WooCommerce está i
 
 ## Limitaciones conocidas {#known-gaps}
 
-- **La insignia de confianza predeterminada `Money-Back Guarantee` es una afirmación sobre la tienda** que se muestra de forma predeterminada, y una tienda concreta quizá no ofrezca esa garantía. Conviene revisarla antes de poner el módulo en marcha.
 - **Dos módulos filtran `woocommerce_checkout_fields`**: este y [Campos personalizados del pago](/modules/reference/checkout). Con los dos activados, ambos modifican el mismo arreglo de campos, y nada coordina el resultado ni avisa de que los dos están activos.
 - La cantidad de pasos está fijada en cuatro por los nombres predeterminados; el ajuste cambia el nombre de los pasos, pero no agrega ni quita ninguno.
 - La oferta adicional es un único id de producto, sin segmentación: se ofrece a todos los clientes, tenga lo que tenga el carrito.
 - Una sesión guardada conserva lo que el cliente escribió hasta que vence, a los 30 días de forma predeterminada. Son datos del pago guardados, y conviene tenerlos en cuenta en la política de conservación y de privacidad de la tienda.
+
+## Cambios del 12 de diciembre de 2026 {#changed-on-2026-12-12}
+
+La insignia de confianza `Money-Back Guarantee` ya no viene como predeterminada; la predeterminada es solo **Secure Checkout**.

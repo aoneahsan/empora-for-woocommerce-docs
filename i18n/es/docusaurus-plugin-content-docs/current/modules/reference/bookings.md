@@ -31,7 +31,7 @@ Está pensado para citas, reservas y alquileres.
 | Pestaña de administración | `bookings` |
 | Opción de activación | `aiowc_module_enabled_bookings` (desactivada hasta que se activa) |
 | Espacio de nombres REST | `aiowc/v1` |
-| Tipo de producto | Reservable |
+| Tipo de producto | Producto reservable |
 
 Al activar el módulo se crean las tablas de abajo y se programan cuatro tareas.
 
@@ -139,7 +139,7 @@ Todas las rutas están en `aiowc/v1` y responden con la estructura `{ success, d
 | POST | `/public/bookings/{id}/cancel` | Cancelar su propia reserva. | Comprobación del cliente | `id` |
 | POST | `/public/bookings/{id}/reschedule` | Cambiar de fecha su propia reserva. | Comprobación del cliente | `id`, `startDatetime`, `endDatetime` |
 
-Las cuatro rutas para clientes que indican el identificador de una reserva ejecutan una **comprobación de permisos del cliente**, así que un cliente no puede leer ni cambiar una reserva ajena adivinando un identificador.
+Las tres rutas para clientes que indican el identificador de una reserva ejecutan una **comprobación de permisos del cliente**, así que un cliente no puede leer ni cambiar una reserva ajena adivinando un identificador.
 
 ## Integración con WooCommerce {#woocommerce-integration}
 

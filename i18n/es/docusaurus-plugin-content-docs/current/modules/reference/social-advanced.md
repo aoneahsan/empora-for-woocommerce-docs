@@ -134,6 +134,5 @@ El segundo paso es propio de este módulo: cuando alguien ya inició sesión, la
 ## Limitaciones conocidas {#known-gaps}
 
 - **La lectura pública por producto solo devuelve contenido aprobado.** `listContent` tiene el estado `approved` fijo en el código y no recibe ningún argumento de estado, lo cual es correcto para una página de la tienda. Todo lo demás (pendiente o rechazado) solo se puede ver mediante la ruta de la cola de administración.
-- **No hay ruta de ajustes.** Los nueve ajustes de arriba no tienen ningún endpoint de lectura o escritura ni ningún formulario.
 - **`enable_user_content` no tiene efecto.** Está definido en `DEFAULTS` y no se lee en ninguna parte.
 - Instagram no es una integración aparte: reutiliza la llamada al catálogo de Facebook.

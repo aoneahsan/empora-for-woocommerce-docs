@@ -1,7 +1,7 @@
 ---
 id: tax-advanced
 title: "Calculadora de impuestos avanzada"
-description: "Exenciones de impuestos por cliente, inversión del sujeto pasivo de la UE a partir de un número de IVA verificado y un informe mensual de impuestos consolidado a partir de pedidos reales."
+description: "Exenciones de impuestos por cliente, inversión del sujeto pasivo de la UE a partir de un número de IVA en un formato válido de la UE y un informe mensual de impuestos consolidado a partir de pedidos reales."
 keywords:
   - woocommerce tax
   - eu vat reverse charge
@@ -11,7 +11,7 @@ format: md
 ---
 ## Descripción general {#overview}
 
-El módulo de impuestos agrega tres cosas que WooCommerce no hace por sí solo: exenciones de impuestos por cliente, la inversión del sujeto pasivo de la UE (reverse charge) a partir de un número de IVA verificado y un informe mensual de impuestos consolidado a partir de pedidos reales.
+El módulo de impuestos agrega tres cosas que WooCommerce no hace por sí solo: exenciones de impuestos por cliente, la inversión del sujeto pasivo de la UE (reverse charge) a partir de un número de IVA en un formato válido de la UE y un informe mensual de impuestos consolidado a partir de pedidos reales.
 
 También guarda su propia tabla de reglas de impuestos por ubicación y expone un endpoint de cálculo que las aplica. Ese motor de reglas se puede usar por REST y sirve para el endpoint de cálculo; no reemplaza las tablas de tasas propias de WooCommerce en el carrito (vea [Limitaciones conocidas](#known-gaps)).
 

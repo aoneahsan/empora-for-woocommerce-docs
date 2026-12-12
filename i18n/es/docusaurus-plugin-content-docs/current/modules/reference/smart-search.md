@@ -78,7 +78,7 @@ Una fila de caché guarda una consulta, sus resultados y un vencimiento, más un
 
 ## Pantalla de administración {#admin-screen}
 
-La pestaña **Búsqueda inteligente** tiene tres secciones: **Sugerencias** gestiona la lista de sugerencias, para agregar y quitar entradas; **Analítica** presenta el registro de búsquedas, y **Ajustes** edita los nueve ajustes de arriba, incluido `input_selector`. Cada sección se conserva en la URL, así que al recargar se vuelve a la misma.
+La pestaña **Búsqueda inteligente** tiene tres secciones: **Sugerencias** gestiona la lista de sugerencias, para agregar y quitar entradas; **Lo que busca la gente** presenta el registro de búsquedas, y **Ajustes** edita los nueve ajustes de arriba, incluido `input_selector`. Cada sección se conserva en la URL, así que al recargar se vuelve a la misma.
 
 ## Endpoints de la API REST {#rest-api-endpoints}
 

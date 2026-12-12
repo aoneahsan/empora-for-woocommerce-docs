@@ -33,7 +33,7 @@ Sí. Empora declara compatibilidad total con HPOS de WooCommerce. Puede confirma
 
 ### ¿Qué datos se envían a servicios externos? {#what-data-is-sent-to-external-services}
 
-De forma predeterminada, casi ninguno. El núcleo gratuito no hace llamadas externas. Las licencias premium solo se comunican con el servidor de licencias cuando usted escribe una clave. Las integraciones de cada módulo (Square, Klaviyo, SMS, etc.) están desactivadas hasta que usted las active. Los datos de sus clientes y pedidos se quedan en su sitio, salvo que active expresamente una integración que los envíe. La información completa está en [Privacidad y datos](/reference/privacy-and-data).
+De forma predeterminada, casi ninguno. El núcleo gratuito no hace llamadas externas. Las licencias premium solo se comunican con el servidor de licencias cuando un administrador activa una licencia en **Empora → Plan** y en las revalidaciones programadas. Las integraciones de cada módulo (Square, Klaviyo, SMS, etc.) están desactivadas hasta que usted las active. Los datos de sus clientes y pedidos se quedan en su sitio, salvo que active expresamente una integración que los envíe. La información completa está en [Privacidad y datos](/reference/privacy-and-data).
 
 ### ¿Puedo usar una licencia en varios sitios? {#can-i-use-one-license-on-multiple-sites}
 

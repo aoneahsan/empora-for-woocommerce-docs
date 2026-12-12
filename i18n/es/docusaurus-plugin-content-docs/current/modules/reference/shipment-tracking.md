@@ -26,7 +26,7 @@ El módulo Seguimiento de envíos permite agregar información de seguimiento a 
 
 ### Funciones de administración {#admin-features}
 
-- **Caja meta del pedido**: caja meta compatible con HPOS en la pantalla de edición del pedido
+- **Panel del pedido**: un panel “Seguimiento de envíos” en la pantalla de edición del pedido, debajo de la dirección de envío (compatible con HPOS)
 - **Página del panel de administración**: interfaz central de gestión con 4 pestañas:
   - **Resumen**: estadísticas y actividad reciente de seguimiento
   - **Proveedores**: gestione los proveedores predeterminados y los personalizados
@@ -52,7 +52,7 @@ includes/Modules/ShipmentTracking/
 │   ├── EmailHandler.php                # Email injection
 │   └── AccountHandler.php              # My Account display
 ├── Admin/
-│   └── OrderMetaBox.php                # Order edit screen meta box
+│   └── OrderMetaBox.php                # Order edit screen panel
 ├── Jobs/
 │   └── TrackingCleanupJob.php          # Cleanup orphaned entries
 └── Rest/
@@ -134,9 +134,9 @@ Todos los endpoints requieren la capacidad `manage_woocommerce`.
 
 ### Ajustes de correo {#email-settings}
 
-- **Incluir en el correo de pedido completado**: incluye la información de seguimiento en el correo de pedido completado
-- **Incluir en el correo de pedido enviado**: incluye el seguimiento en el correo del estado enviado
-- **Incluir en el correo de pedido en proceso**: incluye el seguimiento en el correo de pedido en proceso
+- **Correo de pedido completado**: incluye el seguimiento en el correo de pedido completado
+- **Correo de pedido enviado**: incluye el seguimiento en el correo de pedido enviado (si usa el estado enviado)
+- **Correo de pedido en proceso**: incluye el seguimiento en el correo de pedido en proceso
 
 ### Ajustes de visualización {#display-settings}
 
@@ -151,7 +151,7 @@ Todos los endpoints requieren la capacidad `manage_woocommerce`.
 
 1. Vaya a WooCommerce > Pedidos
 2. Edite un pedido
-3. Busque la caja meta “Seguimiento de envíos”
+3. Busque el panel “Seguimiento de envíos” debajo de la dirección de envío
 4. Elija un proveedor, escriba el número de seguimiento y, si quiere, indique la fecha de envío
 5. Haga clic en “Agregar seguimiento”
 

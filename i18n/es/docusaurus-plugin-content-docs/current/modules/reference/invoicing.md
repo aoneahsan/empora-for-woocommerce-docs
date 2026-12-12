@@ -78,7 +78,7 @@ Todas las rutas están en `aiowc/v1`. “Administrar” significa `manage_woocom
 | GET | `/invoicing/settings` | Leer los ajustes de arriba. | – | Administrar |
 | PUT / PATCH / POST | `/invoicing/settings` | Actualizar los ajustes de arriba. | – | Administrar |
 
-La ruta de descarga tiene su propia comprobación: un usuario con `manage_woocommerce` tiene acceso; si no, quien llama debe haber iniciado sesión y la factura debe existir. A quien llama sin sesión se le responde con un 401.
+La ruta de descarga tiene su propia comprobación: un usuario con `manage_woocommerce` tiene acceso; si no, quien llama debe haber iniciado sesión, la factura debe existir y su pedido debe ser de quien llama. Una llamada sin sesión se rechaza con un 401, una factura que no existe con un 404 y una factura del pedido de otra persona con un 403.
 
 ## Integración con WooCommerce {#woocommerce-integration}
 

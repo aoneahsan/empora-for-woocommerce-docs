@@ -175,7 +175,7 @@ combinado y gasta primero el crédito emitido. Vea [Monedero](/modules/reference
 :::note
 Ese es el catálogo completo: 82 módulos, 8 gratuitos y 74 premium. No todos los módulos forman parte de todos los
 planes. La lista oficial de lo que desbloquea **su** licencia es siempre la lista de módulos autorizados en
-**Empora → Ajustes → Licencia**.
+**Empora → Plan**.
 :::
 
 ## A continuación {#next}

@@ -62,7 +62,7 @@ Al crearla, una regla se rechaza si indica un tipo que necesita un destino y no 
 
 ## Pantalla de administración {#admin-screen}
 
-La pestaña **Reglas de cantidad mínima y máxima** lista las reglas y las crea, edita y borra, con una acción masiva para varias a la vez. También tiene un **comprobador**: se indican un producto y una cantidad, y responde si las reglas la permitirían; así es como una tienda confirma una regla antes de que un cliente se tope con ella. El comprobador respeta el interruptor general del propio módulo: con `enable_quantity_rules` desactivado, cualquier cantidad aparece como permitida, porque eso es lo que haría la tienda.
+La pestaña **Reglas de cantidad** lista las reglas y las crea, edita y borra, con una acción masiva para varias a la vez. También tiene un **comprobador**: se indican un producto y una cantidad, y responde si las reglas la permitirían; así es como una tienda confirma una regla antes de que un cliente se tope con ella. El comprobador respeta el interruptor general del propio módulo: con `enable_quantity_rules` desactivado, cualquier cantidad aparece como permitida, porque eso es lo que haría la tienda.
 
 ## Endpoints de la API REST {#rest-api-endpoints}
 

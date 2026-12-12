@@ -64,6 +64,8 @@ Todas las rutas están en `aiowc/v1` y responden con la estructura `{ success, d
 | GET | `/waitlist/my-items` | Las entradas propias del usuario con sesión iniciada. | Usuario con sesión iniciada | – |
 | GET | `/waitlist/entries` | Una página de entradas, que se puede acotar con `product_id`. `per_page` tiene un tope de 50 y un valor predeterminado de 20. | `manage_woocommerce` | – |
 | POST | `/waitlist/notify-all` | Escribir por correo a todos los que esperan un producto. Envía de inmediato; devuelve `sent` y `failed`. | `manage_woocommerce` | `product_id` |
+| GET | `/waitlist/settings` | Leer los ajustes. | `manage_woocommerce` | – |
+| PUT / PATCH / POST | `/waitlist/settings` | Actualizar los ajustes. | `manage_woocommerce` | – |
 
 `notify-all` no hace nada e informa cero cuando el producto no tiene stock en el momento en que se ejecuta.
 

@@ -54,11 +54,11 @@ Se guardan en la fila de opciones agrupada `aiowc_wa_settings`. Los tres secreto
 
 La pestaña **WhatsApp** tiene tres subpestañas.
 
-**Estado** muestra si el módulo está conectado (si hay a la vez un ID de número de teléfono y un token de acceso), la cuenta comercial y el teléfono, la URL de chat `wa.me`, la URL del webhook que hay que registrar en Meta, si el token de verificación y el secreto de la app están configurados, la cantidad de plantillas por estado, cuándo se sincronizaron las plantillas por última vez y la cantidad de contactos por estado.
+**Conexión** muestra si el módulo está conectado (si hay a la vez un ID de número de teléfono y un token de acceso), la cuenta comercial y el teléfono, la URL de chat `wa.me`, la URL del webhook que hay que registrar en Meta, si el token de verificación y el secreto de la app están configurados, la cantidad de plantillas por estado, cuándo se sincronizaron las plantillas por última vez y la cantidad de contactos por estado.
 
 **Plantillas** lista las plantillas sincronizadas y lanza una nueva sincronización.
 
-**Ajustes** reúne los campos de arriba.
+**Automatizaciones** reúne los campos de arriba.
 
 ## Mensajes y contactos {#messages-and-contacts}
 

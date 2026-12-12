@@ -31,7 +31,7 @@ Los datos personales de los clientes, los detalles de los pedidos, su catálogo 
 - **Endpoint:** `https://fileshub.zaions.com`
 - **Qué es:** FilesHub, un **producto hermano operado por Zaions**, la misma organización que
   publica Empora, no un proveedor externo. Guarda los medios que genera un módulo premium o que
-  sube un administrador, y envía los correos transaccionales del plugin.
+  sube un administrador.
 - **Cuándo:** solo cuando un administrador usa una función que sube medios: facturas en PDF, imágenes de tarjetas de
   regalo o adjuntos de importación y exportación. El núcleo gratuito no sube nada, y nada se sube en
   segundo plano.

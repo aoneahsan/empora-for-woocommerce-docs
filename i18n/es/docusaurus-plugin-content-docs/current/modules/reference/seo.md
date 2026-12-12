@@ -25,7 +25,7 @@ objeto, datos estructurados de productos, etiquetas Open Graph, un sitemap XML, 
 | Clave del módulo | `seo` |
 | Prefijo de los ajustes | `aiowc_seo_` |
 
-Es uno de los dos módulos de este grupo que se incluyen en el nivel gratuito. Aun así, los hooks se registran solo
+Es uno de los cinco módulos de este grupo que se incluyen en el nivel gratuito. Aun así, los hooks se registran solo
 cuando `aiowc_module_enabled_seo` es verdadero.
 
 ## Qué hace el código {#what-the-code-does}
@@ -86,7 +86,7 @@ enlaces internos.
 ## Ajustes {#settings}
 
 Se leen con `ModuleSettings` y el prefijo `aiowc_seo_`; los valores predeterminados vienen de `SeoModule::defaults()`.
-Tres de ellos se guardan como JSON.
+Dos de ellos se guardan como JSON.
 
 | Ajuste | Valor predeterminado | Significado |
 | --- | --- | --- |
@@ -98,6 +98,7 @@ Tres de ellos se guardan como JSON.
 | `schema_organization` | JSON: nombre del sitio, URL de inicio y un logotipo vacío | El nodo `Organization` del grafo |
 | `sitemap_post_types` | JSON: `["product","post","page"]` | Qué tipos cubre el sitemap |
 | `auto_redirect_404` | `false` | Si un error 404 registrado se convierte automáticamente en una redirección |
+| `replace_woo_schema` | `true` | Quitar los datos estructurados de producto y de ruta de navegación propios de WooCommerce, para que el esquema de este módulo sea el único |
 
 ## Pantalla de administración {#admin-screen}
 

@@ -1,7 +1,7 @@
 ---
 id: tax-advanced
 title: "Calculateur de taxes avancé"
-description: "Exonérations de taxe par client, autoliquidation de la TVA dans l’UE sur la base d’un numéro de TVA vérifié, et rapport fiscal mensuel agrégé à partir des commandes réelles."
+description: "Exonérations de taxe par client, autoliquidation de la TVA dans l’UE sur la base d’un numéro de TVA au format UE valide, et rapport fiscal mensuel agrégé à partir des commandes réelles."
 keywords:
   - woocommerce tax
   - eu vat reverse charge
@@ -11,7 +11,7 @@ format: md
 ---
 ## Présentation {#overview}
 
-Le module Calculateur de taxes avancé ajoute trois choses que WooCommerce ne fait pas seul : des exonérations de taxe par client, l’autoliquidation de la TVA dans l’UE sur la base d’un numéro de TVA vérifié, et un rapport fiscal mensuel agrégé à partir des commandes réelles.
+Le module Calculateur de taxes avancé ajoute trois choses que WooCommerce ne fait pas seul : des exonérations de taxe par client, l’autoliquidation de la TVA dans l’UE sur la base d’un numéro de TVA au format UE valide, et un rapport fiscal mensuel agrégé à partir des commandes réelles.
 
 Il tient aussi sa propre table de règles de taxe selon la localisation, et expose un point de terminaison de calcul qui les applique. Ce moteur de règles est accessible en REST et sert au point de terminaison de calcul ; il ne remplace pas les tables de taux de WooCommerce dans le panier (voir [Limites connues](#known-gaps)).
 

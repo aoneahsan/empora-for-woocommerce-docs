@@ -95,13 +95,13 @@ Todas las rutas están en `aiowc/v1` y responden con la estructura `{ success, d
 | GET | `/wallet/admin/balance` | El saldo y el historial paginado de un cliente concreto. `per_page` con tope de 50. | `manage_woocommerce` | `user_id` |
 | POST | `/wallet/{user_id}/adjust` | Acreditar o debitar a un cliente. El signo de `amount` es la operación. | `manage_woocommerce` | `user_id`, `amount` |
 
-Las tres lecturas para clientes obtienen el usuario de `get_current_user_id()`, así que siempre describen a quien hace la solicitud y nunca a otro cliente.
+Las dos lecturas para clientes obtienen el usuario de `get_current_user_id()`, así que siempre describen a quien hace la solicitud y nunca a otro cliente.
 
 ## Integración con WooCommerce {#woocommerce-integration}
 
 | Hook | Qué hace el módulo |
 | --- | --- |
-| `woocommerce_review_order_after_payment` | Dibuja la casilla “usar el saldo del monedero” cuando el saldo es positivo. |
+| `woocommerce_review_order_after_payment` | Dibuja la casilla “Usar mi saldo (%s disponible)” cuando el saldo es positivo. |
 | `woocommerce_checkout_order_processed` | Debita el monedero cuando se marcó la casilla. |
 | `woocommerce_order_refunded` | Acredita el reembolso al monedero cuando `refund_as_credit` está activado. |
 | `woocommerce_order_status_completed` | Acredita un pedido de recarga completado. |

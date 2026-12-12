@@ -83,7 +83,7 @@ muestra desde Amazon; no se copia a su sitio.
 
 - **Botón de compra**: pasa primero por su sitio, que cuenta el clic, y luego lleva al visitante a la página del
   producto en Amazon. Solo se sigue una dirección segura de una tienda de Amazon.
-- **Precio**: se muestra con “Precio al” y la hora en que se obtuvo. Cuando es más antiguo que el ajuste
+- **Precio**: se muestra con “Precio consultado” y la hora en que se obtuvo. Cuando es más antiguo que el ajuste
   `price_cache_hours`, se reemplaza por “Vea el precio actual en Amazon”; un artículo que Amazon marca como no
   disponible muestra “No disponible en Amazon por el momento”.
 - **Imagen**: se usa la imagen de Amazon cuando el producto no tiene una propia.

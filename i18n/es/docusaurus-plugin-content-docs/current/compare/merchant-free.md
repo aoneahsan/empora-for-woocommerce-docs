@@ -26,7 +26,7 @@ Las páginas de Merchant (gratuito, WordPress.org) que leímos no mencionan ning
 
 Empora no tiene un importador para los ajustes de Merchant (gratuito, WordPress.org). Tendrá que volver a ingresarlos, módulo por módulo, así que lo más seguro es hacer el cambio en una copia de pruebas de su tienda.
 
-1. Haga una lista de lo que usa en Merchant (gratuito, WordPress.org): la tabla de arriba es un punto de partida, y sus propias pantallas de ajustes tienen la lista completa.
+1. Haga una lista de lo que usa en Merchant (gratuito, WordPress.org): la [referencia de módulos](/modules/reference) es un punto de partida, y sus propias pantallas de ajustes tienen la lista completa.
 2. [Instale Empora](/getting-started/installation) en la copia de pruebas.
 3. Si una tarea necesita un módulo de pago, [active su licencia](/getting-started/activating-your-license).
 4. [Active y configure](/modules/configuring-modules) los módulos de esas tareas, e ingrese sus ajustes a medida que avanza.

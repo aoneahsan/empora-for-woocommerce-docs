@@ -44,7 +44,7 @@ Los dos ajustes de visualización se leen una sola vez, al registrar los hooks: 
 
 ## Pantalla de administración {#admin-screen}
 
-La pestaña **Insignias** es provisional. Muestra un encabezado, un botón “Agregar insignia” y una tabla de una fila con una insignia de ejemplo, “Gran oferta”. Ninguno de los controles está conectado a una solicitud y la página no llama a ningún endpoint: a las rutas de insignias, reglas y asignaciones de abajo solo se llega llamando directamente a la API.
+La pestaña **Insignias** muestra todas las insignias de esta tienda, con las reglas que asignan cada una. Cree una insignia y después agregue una regla para que aparezca en los productos adecuados.
 
 ## Registros de insignias {#badge-records}
 

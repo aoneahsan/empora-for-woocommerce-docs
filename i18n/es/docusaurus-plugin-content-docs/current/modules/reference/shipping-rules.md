@@ -144,6 +144,6 @@ El módulo emite una advertencia cuando faltan sus tablas o WooCommerce está in
 ## Limitaciones conocidas {#known-gaps}
 
 - **Hay dos interfaces de administración para un solo módulo** (la pestaña de Empora y un menú de primer nivel aparte en WordPress), sin ningún enlace entre ellas, así que un administrador puede encontrar una y no enterarse nunca de que existe la otra.
-- El prefijo de los ajustes es `aiowc_as_`, que se lee como “advanced shipping” y no como este módulo. Hoy no hay ningún choque porque el módulo [Reglas de envío avanzadas](/modules/reference/advanced-shipping) no guarda ningún ajuste, pero el nombre no encaja bien y chocaría si ese módulo algún día tuviera una fila de ajustes con el prefijo evidente.
+- El prefijo de los ajustes es `aiowc_as_`, que se lee como “advanced shipping” y no como este módulo. Hoy no hay ningún choque porque el módulo [Reglas de envío avanzadas](/modules/reference/advanced-shipping) guarda sus ajustes con `aiowc_ash_`, pero el nombre no encaja bien y chocaría si ese módulo algún día escribiera con el prefijo evidente.
 - `free_shipping_threshold` se guarda como ajuste en lugar de expresarse como regla, así que se configura en un lugar distinto al de todas las demás condiciones.
 - No hay ningún filtro de condiciones, así que una tienda no puede agregar su propio tipo de condición sin modificar el módulo.

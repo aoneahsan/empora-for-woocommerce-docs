@@ -71,7 +71,7 @@ Un diseño tiene un nombre, una URL de imagen, una plantilla HTML, un indicador 
 
 ## Pantalla de administración {#admin-screen}
 
-La pestaña **Tarjetas de regalo (avanzado)** enumera las tarjetas emitidas, emite una directamente y administra los diseños.
+La pestaña **Tarjetas de regalo y vales** enumera las tarjetas emitidas, emite una directamente y administra los diseños.
 
 ## Endpoints de la API REST {#rest-api-endpoints}
 

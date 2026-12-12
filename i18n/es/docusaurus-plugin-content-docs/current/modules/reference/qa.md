@@ -63,10 +63,9 @@ apagarlo en el formulario nuevo cambia el valor guardado, pero no el comportamie
 
 ## Pantalla de administración {#admin-screen}
 
-Pestaña de administración `product-qa`. Tiene dos pestañas, **Preguntas** y **Respuestas**, y las dos muestran la
-cola de moderación pendiente con las acciones de aprobar, rechazar y marcar como spam, que se apoyan en los endpoints
-de moderación de abajo. La pantalla no tiene ningún formulario de ajustes, en línea con la ausencia de un endpoint de
-ajustes.
+Pestaña de administración `product-qa`. Tiene tres pestañas: **Preguntas pendientes** y **Respuestas pendientes**,
+cada una con su cola de moderación y las acciones de aprobar, rechazar y marcar como spam, que se apoyan en los
+endpoints de moderación de abajo, y **Ajustes**.
 
 ## Esquema de la base de datos {#database-schema}
 

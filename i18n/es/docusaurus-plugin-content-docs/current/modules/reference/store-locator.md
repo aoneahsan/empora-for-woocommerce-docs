@@ -66,7 +66,7 @@ En cualquier caso, cada dirección se envía a un servicio externo de geocodific
 | --- | --- |
 | `name`, `slug`, `description` | Cómo se llama la tienda y cómo se describe. |
 | `address_line_1`, `_2`, `city`, `state`, `postal_code`, `country` | La dirección postal. |
-| `latitude`, `longitude` | Las completa la geocodificación, con ocho y once decimales. |
+| `latitude`, `longitude` | Las completa la geocodificación, con ocho decimales cada una. |
 | `phone`, `email`, `website` | Datos de contacto. |
 | `is_active` | Si la tienda aparece en la lista. |
 | `is_pickup_location` | Si los clientes pueden recoger aquí sus pedidos. **Activado de forma predeterminada.** |
@@ -112,7 +112,7 @@ Las dos rutas públicas son las que usa el mapa de la parte pública: el visitan
 
 **Shortcode** `[empora_store_locator]` muestra el localizador (el mapa, la búsqueda y los resultados) en cualquier página.
 
-Tenga en cuenta que el prefijo del shortcode es `empora_`, y no el `aiowc_` que usan los shortcodes de todos los demás módulos.
+Tenga en cuenta que el prefijo del shortcode es `empora_`, igual que en los dos shortcodes de Gestión de vendedores; los de los demás módulos usan `aiowc_`.
 
 ## Esquema de la base de datos {#database-schema}
 
@@ -152,6 +152,6 @@ El módulo indica una advertencia cuando faltan sus tablas o WooCommerce está i
 
 - **La geocodificación envía cada dirección a un servicio externo**: a Google si hay clave, a Nominatim si no la hay. La política de uso de Nominatim lo vuelve poco adecuado para geocodificar en masa una cadena grande.
 - La tarea de geocodificación se ejecuta cada hora y no tiene un ajuste de intervalo propio, así que, en una tienda con muchas direcciones sin geocodificar, las va procesando de hora en hora.
-- El shortcode es `[empora_store_locator]`, mientras que el de cualquier otro módulo empieza por `aiowc_`, y eso es fácil de confundir al escribirlo de memoria.
+- El shortcode es `[empora_store_locator]`, mientras que el de la mayoría de los módulos empieza por `aiowc_` (los dos de Gestión de vendedores también usan `empora_`), y eso es fácil de confundir al escribirlo de memoria.
 - No hay importación masiva de tiendas, así que una cadena se carga ubicación por ubicación o mediante las rutas REST.
 - El horario de atención no contempla días festivos ni cierres temporales: solo el patrón semanal.

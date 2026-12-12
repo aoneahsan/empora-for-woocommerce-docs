@@ -33,7 +33,7 @@ Los hooks se registran solo cuando `aiowc_module_enabled_quotes` es verdadero y 
 
 - Una lista de cotización por visitante, que funciona con tres acciones de admin-ajax registradas tanto para los
   visitantes con sesión iniciada como para los que no la tienen.
-- Un botón **Solicitar una cotización** que se muestra después del botón de agregar al carrito, en la página individual
+- Un botón **Agregar a la cotización** que se muestra después del botón de agregar al carrito, en la página individual
   del producto y en el listado de la tienda.
 - Solicitudes de cotización con el correo, el nombre, el teléfono, la empresa y las notas del cliente, además de los
   artículos solicitados.

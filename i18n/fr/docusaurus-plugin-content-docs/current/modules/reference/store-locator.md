@@ -112,7 +112,7 @@ Les deux routes publiques sont celles qu’utilise la carte côté boutique : 
 
 Le **code court** `[empora_store_locator]` affiche le localisateur (la carte, la recherche et les résultats) sur n’importe quelle page.
 
-Notez que le préfixe de ce code court est `empora_`, et non le `aiowc_` qu’utilisent les codes courts de tous les autres modules.
+Notez que le préfixe de ce code court est `empora_`, comme pour les deux codes courts du module Gestion des vendeurs ; ceux des autres modules commencent par `aiowc_`.
 
 ## Schéma de base de données {#database-schema}
 
@@ -152,6 +152,6 @@ Le module signale un avertissement quand ses tables manquent ou que WooCommerce 
 
 - **Le géocodage envoie chaque adresse à un service tiers** : Google avec une clé, Nominatim sans clé. La politique d’utilisation de Nominatim le rend inadapté au géocodage en masse des magasins d’une grande enseigne.
 - La tâche de géocodage tourne toutes les heures, sans réglage d’intervalle propre : sur une boutique qui a beaucoup d’adresses non géocodées, elle les traite au rythme d’un passage par heure.
-- Le code court est `[empora_store_locator]`, alors que ceux de tous les autres modules commencent par `aiowc_` : il est facile de se tromper de mémoire.
+- Le code court est `[empora_store_locator]`, alors que ceux de la plupart des modules commencent par `aiowc_` (les deux du module Gestion des vendeurs utilisent aussi `empora_`) : il est facile de se tromper de mémoire.
 - Il n’existe pas d’import groupé des magasins : une enseigne saisit ses points de vente un par un, ou passe par les routes REST.
 - Les horaires d’ouverture ne gèrent ni les jours fériés ni les fermetures temporaires : seulement la semaine type.

@@ -147,8 +147,8 @@ No se registra ningún bloque.
 
 | Acción | Se dispara cuando |
 | --- | --- |
-| `aiowc_award_store_credit` | Se emite una recompensa `store_credit`; el plugin no incluye ningún callback |
-| `aiowc_create_coupon_for_user` | Se emite una recompensa `coupon`; el plugin no incluye ningún callback |
+| `aiowc_award_store_credit` | Se emite una recompensa `store_credit`; la procesa el módulo Monedero, si está activado |
+| `aiowc_create_coupon_for_user` | Se emite una recompensa `coupon`; la procesa el propio módulo Programa de referidos |
 | `aiowc_track_event` con `referral_reward_issued` | Se escribe una fila de recompensa |
 | `aiowc_track_event` con `referral_reward_redeemed` | Se canjea una recompensa |
 

@@ -26,7 +26,7 @@ valoraciones encima de la lista de reseñas.
 | Clave del módulo | `reviews` |
 | Prefijo de los ajustes | `aiowc_rev_` |
 
-Es uno de los dos módulos de este grupo que se incluyen en el nivel gratuito; los demás son premium. Aun así, los
+Es uno de los cinco módulos de este grupo que se incluyen en el nivel gratuito; los demás son premium. Aun así, los
 hooks se registran solo cuando `aiowc_module_enabled_reviews` es verdadero.
 
 ## Qué hace el código {#what-the-code-does}

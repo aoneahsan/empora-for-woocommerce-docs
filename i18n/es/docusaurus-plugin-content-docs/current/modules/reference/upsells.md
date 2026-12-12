@@ -62,12 +62,7 @@ Una prueba empareja dos ID de oferta como variante A y variante B con un reparto
 
 ## Pantalla de administración {#admin-screen}
 
-La pestaña **Ventas adicionales y order bumps** muestra tres recuadros de resumen y una tabla de ofertas, y llama a `GET /upsells/offers`.
-
-Antes de confiar en ella, conviene saber dos cosas:
-
-- **La tabla de ofertas no se llena.** La ruta responde con un objeto paginado (`items`, `total`, `page`, `perPage`, `totalPages`), mientras que el cliente de la administración tipa los datos como un arreglo simple y la página recurre a una lista vacía cuando no lo son. El resultado es una tabla vacía, tenga lo que tenga la base de datos.
-- **El botón “Crear oferta” no crea nada.** Muestra un mensaje que remite a “Productos → Añadir nuevo; elija el tipo de producto Oferta de venta adicional”, y en el módulo no existe ese tipo de producto ni esa pantalla de edición de productos. Las ofertas solo se pueden crear con las rutas REST de abajo.
+La pestaña **Ventas adicionales** muestra tres recuadros de resumen y una tabla de ofertas, y llama a `GET /upsells/offers`. **Crear oferta** abre un editor: las ofertas se crean aquí y las guarda el módulo Ventas adicionales.
 
 ## Endpoints de la API REST {#rest-api-endpoints}
 
@@ -134,6 +129,5 @@ El módulo indica una advertencia cuando faltan sus tablas o WooCommerce está i
 
 ## Limitaciones conocidas {#known-gaps}
 
-- La tabla de ofertas de la administración lee una forma de respuesta que la ruta no devuelve, así que siempre está vacía.
-- El control “Crear oferta” remite a un tipo de producto que no existe; no hay interfaz para crear, editar o borrar ofertas, ni pantalla de pruebas A/B o de analítica.
+- **Crear oferta** abre un formulario que crea una oferta; en la administración no hay forma de editarla ni de borrarla, ni hay una pantalla de pruebas A/B o de analítica.
 - `fbt_algorithm` se guarda y se devuelve, pero no selecciona ningún algoritmo: las sugerencias de “frecuentemente comprados juntos” salen de las ofertas cuyos productos activadores coinciden, sea cual sea el valor.

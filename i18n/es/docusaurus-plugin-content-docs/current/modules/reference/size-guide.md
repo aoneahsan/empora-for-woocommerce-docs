@@ -40,19 +40,15 @@ autorización `size-guide`.
   analítica.
 - La guía se muestra en el resumen del producto, y en cualquier lugar mediante un shortcode.
 
-## La pantalla de administración es una maqueta estática {#the-admin-screen-is-a-static-mock-up}
+## Pantalla de administración {#admin-screen}
 
-La pestaña **Guía de tallas** muestra un encabezado fijo, un botón **Crear guía de tallas**
-y una tabla de una sola fila con los valores literales “Ropa (estándar)” y
-“Camisetas, sudaderas, chaquetas”, con un botón **Editar tabla**.
-
-Nada de eso está conectado. El archivo no tiene ningún controlador `onClick`, ningún efecto ni ninguna llamada a la
-API; en la aplicación de administración no hay ningún cliente `api/size-guide`. La fila que se muestra no se lee de la
-base de datos, y los botones no hacen nada. El manifiesto del módulo lo registra como
-`admin page named inert by the August audit`.
-
-Los endpoints REST de abajo están registrados y funcionan (la tienda y cualquier otro cliente pueden usarlos), pero
-**en esta versión las guías no se pueden crear ni editar desde la pantalla de administración del plugin**.
+La pestaña **Guía de tallas** tiene dos pestañas, **Guías** y **Ajustes**. **Guías** lista las guías de tallas de la
+tienda. **Agregar guía de tallas** crea una: un nombre, la categoría en **Se aplica a** (0 aplica la guía a todos los
+productos) y si está **Activa**; una guía inactiva queda guardada, pero no se muestra a los compradores. **Editar**
+cambia esos datos, **Tabla** muestra las filas de medidas de la guía en cualquiera de los dos sistemas de unidades, y
+**Eliminar** la borra. Las filas en sí se definen con el campo `rows` de las rutas de creación y actualización de
+abajo; la pantalla de administración no tiene un editor de filas. **Ajustes** contiene las opciones de abajo,
+incluidas las **Unidades predeterminadas**.
 
 ## Ajustes {#settings}
 

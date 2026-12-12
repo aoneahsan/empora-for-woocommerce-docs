@@ -145,7 +145,7 @@ El módulo emite una advertencia cuando faltan sus tablas o WooCommerce está in
 ## Limitaciones conocidas {#known-gaps}
 
 - **Se incluyen dos módulos de búsqueda, y cada uno mantiene su propio índice.** Este y [Búsqueda inteligente de productos](/modules/reference/smart-search) tienen cada uno un índice aparte, un registro de consultas aparte y una tarea de reconstrucción aparte. Usar los dos significa indexar el catálogo dos veces y reunir dos imágenes incompletas de lo que buscaron los clientes. Una tienda debe elegir uno.
-- La tarea de limpieza del registro **no tiene un ajuste de conservación**: a diferencia de los dos módulos de analítica, el tiempo que se guardan los registros de búsqueda no se ofrece como opción.
+- La tarea de limpieza del registro **no tiene un ajuste de conservación**: a diferencia de [Búsqueda inteligente de productos](/modules/reference/smart-search) y [Filtros de producto avanzados](/modules/reference/filters-advanced), que tienen cada uno un ajuste `analytics_retention`, el tiempo que se guardan los registros de búsqueda no se ofrece como opción.
 - Las consultas de búsqueda se guardan con un ID de sesión y, en el caso de los clientes con sesión iniciada, con un ID de usuario. Son datos de comportamiento de personas identificables y deben figurar en el aviso de privacidad de la tienda.
 - No hay ningún filtro de relevancia, así que el orden de los resultados solo se puede influir mediante el peso de cada fila del índice.
 - `weight` está en la fila del índice, pero no hay ninguna ruta ni pantalla para definirlo, así que para destacar un producto hay que escribir directamente en la tabla.

@@ -99,7 +99,7 @@ Las crea `Schema/DatabaseSchema.php` al activar el módulo.
 
 ## Integración con WooCommerce {#woocommerce-integration}
 
-`CreditDisplayHandler` agrega un banner con el saldo en el carrito y en la página de pago, una página **Saldo de tienda** en Mi cuenta, una opción de saldo en la revisión del pedido del pago, el saldo en los correos del pedido y el saldo usado en la página de detalles del pedido. Cada grupo depende de su propio ajuste de visualización.
+`CreditDisplayHandler` agrega un banner con el saldo en el carrito y en la página de pago, una página **Saldo de tienda** en Mi cuenta, una opción de saldo en la revisión del pedido del pago, y el saldo usado en los correos del pedido y en la página de detalles del pedido. Cada grupo depende de su propio ajuste de visualización.
 
 | Hook | Agrega |
 | --- | --- |

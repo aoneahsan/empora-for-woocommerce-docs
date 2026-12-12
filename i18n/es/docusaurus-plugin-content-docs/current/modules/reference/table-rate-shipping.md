@@ -147,7 +147,7 @@ El módulo indica una advertencia cuando faltan sus tablas o WooCommerce está i
 
 ## Cambios del 13 de septiembre de 2026 {#changed-on-2026-09-13}
 
-Se corrigieron tres comportamientos de la importación de CSV que esta página registraba antes. Los tres podían dañar o destruir la tabla de tarifas de un comerciante sin avisar de nada:
+Se corrigieron cuatro comportamientos de la importación de CSV que esta página registraba antes. Los tres primeros podían dañar o destruir la tabla de tarifas de un comerciante sin avisar de nada:
 
 - **La primera fila ya no se omite sin condiciones.** El encabezado se detecta por su contenido, así que un archivo que empieza con datos reales conserva esa fila en lugar de perderla en silencio.
 - **Cuando hay encabezado, las columnas se asignan por nombre**, así que un archivo con las columnas en otro orden ya no importa cada valor en el campo equivocado mientras pasa la validación.
