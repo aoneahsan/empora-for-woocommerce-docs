@@ -1,7 +1,7 @@
 ---
 id: what-you-get
 title: "What a white-label licence includes"
-description: "The two parts of Empora you can license under your brand, the WordPress plugin and the dashboard web app, and what each one covers."
+description: "The two parts of Empora you can licence under your brand, the WordPress plugin and the dashboard web app, and what each one covers."
 slug: /white-label/what-you-get
 sidebar_position: 2
 last_update:

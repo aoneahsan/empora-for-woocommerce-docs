@@ -22,7 +22,7 @@ your licence key.
 
 ## Two ways to buy {#two-ways-to-buy}
 
-- **A licence.** Not exclusive: we may license Empora to others as well. You pick the parts you want under your
+- **A licence.** Not exclusive: we may licence Empora to others as well. You pick the parts you want under your
   brand, and two parts together cost less than the two apart.
 - **The buyout.** Exclusive. You receive the private source code of the dashboard and its backend, and we stop
   selling Empora to anyone else. You then pay us a 7% royalty on the gross revenue Empora earns, for as long as

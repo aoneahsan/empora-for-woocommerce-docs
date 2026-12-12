@@ -32,13 +32,13 @@ Empora declares **full HPOS compatibility**. You can run WooCommerce's High-Perf
 
 ## Hosting notes {#hosting-notes}
 
-- **Outbound HTTPS** must be allowed so the plugin can reach the license/update server for activation and validation.
+- **Outbound HTTPS** must be allowed so the plugin can reach the licence/update server for activation and validation.
 - Standard WooCommerce hosting (PHP {compatibility.phpMinimum} or newer, MySQL or MariaDB) is sufficient. The core needs no special PHP extensions; some modules that generate images or barcodes work better where the common image extensions are present.
 - For large catalogues, give PHP enough memory for bulk operations (Bulk Edit, Import/Export).
 
 ## Multisite {#multisite}
 
-Empora runs on a standard single site. On WordPress Multisite, activate per-site as you would any WooCommerce plugin; license site-counting is keyed to site URL.
+Empora runs on a standard single site. On WordPress Multisite, activate per-site as you would any WooCommerce plugin; licence site-counting is keyed to site URL.
 
 ## Browser support (admin) {#browser-support-admin}
 

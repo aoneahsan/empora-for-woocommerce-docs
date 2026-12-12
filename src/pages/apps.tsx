@@ -69,7 +69,7 @@ export default function Apps(): ReactNode {
                 <Heading as="h2" className={styles.title}>{copy.title}</Heading>
                 <p>{copy.text}</p>
                 {current
-                  ? <span className={styles.here}>{translate({id: 'apps.current', message: "You're reading it"})}</span>
+                  ? <span className={styles.here}>{translate({id: 'apps.current', message: 'You are here'})}</span>
                   : <Link className={platform.primary ? 'button button--primary' : 'button button--secondary'} href={platform.href}>{copy.cta}</Link>}
               </article>
             );

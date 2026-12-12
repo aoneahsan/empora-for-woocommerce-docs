@@ -17,7 +17,7 @@ Messages are delivered by polling, not by a websocket, so no external realtime s
 conversation stays on the site. The one exception is the offline form: its messages are emailed to `offline_email`,
 or to the site's admin address when that is empty.
 
-It is a premium module. Enable it from **Empora → Modules** once your license includes `livechat`; enabling
+It is a premium module. Enable it from **Empora → Modules** once your licence includes `livechat`; enabling
 it creates its three tables and writes the default settings.
 
 ## Availability {#availability}

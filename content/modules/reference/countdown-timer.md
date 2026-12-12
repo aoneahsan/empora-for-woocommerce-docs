@@ -18,7 +18,7 @@ for exactly as long as the timer runs.
 Every timer has a real schedule. A timer that has not started or has already ended renders nothing, and a
 countdown never restarts for a shopper who has already seen it end.
 
-It is a premium module. Enable it from **Empora → Modules** once your license includes `countdown-timer`;
+It is a premium module. Enable it from **Empora → Modules** once your licence includes `countdown-timer`;
 enabling it creates its table.
 
 ## Availability {#availability}

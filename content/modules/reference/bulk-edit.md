@@ -88,7 +88,7 @@ The module registers no storefront hooks, no shortcodes and no blocks. Every pro
 
 ## Background jobs {#background-jobs}
 
-`BulkApplyJob` exists and listens on `aiowc_be_bulk_apply` (batch size 50).
+`BulkApplyJob` listens on `aiowc_be_bulk_apply` (batch size 50). An edit covering more than 50 products is queued onto it and applied in batches; a smaller edit runs in the request that started it.
 
 ## Entitlement limits {#entitlement-limits}
 

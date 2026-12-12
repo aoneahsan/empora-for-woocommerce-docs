@@ -16,7 +16,7 @@ value of a return. Beside it sits an append-only transaction ledger. Credit is a
 service that writes the transaction and the resulting balance together, so every movement carries the balance
 it produced.
 
-It is a premium module. Enable it from **Empora → Modules** once your license includes `store_credit`;
+It is a premium module. Enable it from **Empora → Modules** once your licence includes `store_credit`;
 enabling it creates its two tables, writes the default settings and schedules the expiry job.
 
 ## Availability {#availability}
@@ -151,4 +151,4 @@ The **Store Credit** admin page keeps its "Some orders need a look" notice, now 
 
 ## Entitlement limits {#entitlement-limits}
 
-The entitlement is a single on/off grant: without `store_credit` the module stays locked, and while it is absent none of the above loads. No per-customer or per-balance quota is applied by the license.
+The entitlement is a single on/off grant: without `store_credit` the module stays locked, and while it is absent none of the above loads. No per-customer or per-balance quota is applied by the licence.

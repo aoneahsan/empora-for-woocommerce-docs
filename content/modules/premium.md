@@ -1,7 +1,7 @@
 ---
 id: premium
 title: Premium Modules
-description: Empora for WooCommerce premium modules — advanced shipping, payments, taxes, inventory, bulk edit, every-field import/export, reports, subscriptions, gift cards, rewards, and integrations unlocked by a paid license.
+description: Empora for WooCommerce premium modules — advanced shipping, payments, taxes, inventory, bulk edit, every-field import/export, reports, subscriptions, gift cards, rewards, and integrations unlocked by a paid licence.
 keywords:
   - woocommerce premium modules
   - woocommerce advanced shipping
@@ -13,8 +13,8 @@ sidebar_position: 3
 
 # Premium Modules
 
-Premium modules require an active license whose plan includes them. Enable each one under **Empora → Modules**
-after [activating your license](/getting-started/activating-your-license).
+Premium modules require an active licence whose plan includes them. Enable each one under **Empora → Modules**
+after [activating your licence](/getting-started/activating-your-license).
 
 This page describes the headline premium modules in prose. For the **complete list of all 82 modules** and
 which plan each one belongs to, use the **[module reference](/modules/reference)** — that page is generated
@@ -31,7 +31,7 @@ Weight-, destination-, and tier-based rates plus complex shipping logic that goe
 
 ## Payments Hub {#payments-hub}
 
-Additional payment gateways and **Buy-Now-Pay-Later (BNPL)** integrations, with smart routing rules. A dedicated **Square** integration is available as its own module.
+A **buy-now-pay-later** payment gateway (Payments Hub), with eligibility rules for who is offered it. A dedicated **Square** integration is available as its own module.
 
 ## Taxes {#taxes}
 

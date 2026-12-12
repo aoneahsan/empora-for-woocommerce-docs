@@ -18,7 +18,7 @@ Empora keeps configuration in two places: the **Modules** grid (turn features on
 **Empora → Modules** shows every available module grouped by category, with a one-click enable/disable toggle per module.
 
 - **Free-core modules** are always toggleable.
-- **Premium modules** appear once your license unlocks them; if a module is greyed out, your plan does not include it (see [Activating your license](/getting-started/activating-your-license)).
+- **Premium modules** appear once your licence unlocks them; if a module is greyed out, your plan does not include it (see [Activating your licence](/getting-started/activating-your-license)).
 
 Enabling a module registers its hooks, REST routes, and any front-end behaviour immediately. Disabling it unregisters them without deleting your data.
 
@@ -44,7 +44,7 @@ Clear the `todo` items before using the affected modules on your store.
 ## Order of operations for a new store {#order-of-operations-for-a-new-store}
 
 1. Install + activate (WooCommerce first).
-2. Activate your license (if you have one).
+2. Activate your licence (if you have one).
 3. Enable the modules you need on the **Modules** grid — start small.
 4. Configure each on **Settings**.
 5. Clear any `todo` items in **Dashboard Cards**.

@@ -19,7 +19,7 @@ a theme's template overrides.
 The module sends no email of its own apart from the test email an administrator sends to themselves. It
 creates no database table.
 
-It is a premium module. Enable it from **Empora → Modules** once your license includes `email-customizer`.
+It is a premium module. Enable it from **Empora → Modules** once your licence includes `email-customizer`.
 
 ## Availability {#availability}
 

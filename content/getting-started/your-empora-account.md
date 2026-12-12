@@ -12,7 +12,7 @@ sidebar_position: 4
 
 # Your Empora Account and Page Tours
 
-Your Empora account at [empora.aoneahsan.com](https://empora.aoneahsan.com/dashboard) holds your licenses,
+Your Empora account at [empora.aoneahsan.com](https://empora.aoneahsan.com/dashboard) holds your licences,
 downloads, connected stores, billing and settings. You sign in with Google.
 
 ## See it before you sign in {#see-it-before-you-sign-in}
@@ -32,7 +32,7 @@ sheets from the bottom of the screen.
 
 ## A tour on every page {#a-tour-on-every-page}
 
-Overview, License, Downloads, Stores, AI drafts, Billing, Referrals and Settings each have a **map button** in
+Overview, Licence, Downloads, Stores, AI drafts, Billing, Referrals and Settings each have a **map button** in
 the header, labelled **Take a tour of this page**. It walks you through the page you are on:
 
 - Each step highlights one area and explains it in a card.
@@ -50,7 +50,7 @@ in on. It leaves by itself after a few seconds, and the map button starts the to
 | Page | What it is for |
 | --- | --- |
 | **Overview** | Revenue, orders and customers from every connected store, added up in one place. Sync every store from one button, or one store at a time. |
-| **License** | Reveal the key and copy it into Empora on your WordPress site. Every activated site is listed, and staging sites count towards your allowance. See [Activating Your License](./activating-your-license.md). |
+| **License** | Reveal the key and copy it into Empora on your WordPress site. Every activated site is listed, and staging sites count towards your allowance. See [Activating Your Licence](./activating-your-license.md). |
 | **Stores** | Enter the store address; the Empora for WooCommerce plugin must be active on it. Each store shows its orders, products and customers, and when it last synced. Removing a store from the dashboard leaves the store itself untouched. |
 | **Billing** | The modules and limits your plan includes, and the date it renews. It also shows what stays in your WordPress database, and what Empora holds. |
 | **Settings** | Your profile, **Security** and **Other apps**. Security turns on [two-factor sign-in](../developers/two-factor.md) and lists recent sign-ins. Other apps holds [access keys](../developers/access-keys.md), [connected assistants](../developers/assistants.md) and [webhooks](../developers/webhooks.md). Sign this device out from Settings; your other devices stay signed in. |

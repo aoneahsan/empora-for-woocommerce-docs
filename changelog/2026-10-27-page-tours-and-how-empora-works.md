@@ -1,6 +1,6 @@
 ---
 title: Page tours in your account, and a How Empora works walkthrough
-description: Overview, License, Stores, Billing and Settings now have a page tour behind a map button in the header, and How Empora works shows six screens of the account one step at a time.
+description: Overview, Licence, Stores, Billing and Settings now have a page tour behind a map button in the header, and How Empora works shows six screens of the account one step at a time.
 slug: page-tours-and-how-empora-works-2026-10-27
 authors:
   - name: The Empora team
@@ -15,7 +15,7 @@ Your Empora account now shows you around itself.
 
 ## A tour on every page {#a-tour-on-every-page}
 
-Overview, License, Stores, Billing and Settings each have a map button in the header. It walks you through the
+Overview, Licence, Stores, Billing and Settings each have a map button in the header. It walks you through the
 page you are on, one highlighted area at a time. You can skip it, close it or jump to any step, and the button
 starts it again whenever you like. On a phone the steps open in a sheet at the bottom of the screen.
 

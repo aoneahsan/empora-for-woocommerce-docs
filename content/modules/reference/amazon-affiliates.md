@@ -24,7 +24,7 @@ Until all three are saved, the module shows **Not connected**: importing, search
 refused with a `not_connected` response, and no request is ever sent to Amazon.
 :::
 
-It is a premium module. Enable it from **Empora → Modules** once your license includes `amazon-affiliates`;
+It is a premium module. Enable it from **Empora → Modules** once your licence includes `amazon-affiliates`;
 enabling it creates its clicks table and schedules its two jobs.
 
 ## Availability {#availability}

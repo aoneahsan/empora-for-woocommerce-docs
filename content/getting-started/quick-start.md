@@ -23,7 +23,7 @@ WooCommerce {compatibility.woocommerceMinimum} or newer is installed and active,
 
 In the WordPress admin sidebar, click **Empora**. **Home** shows:
 
-- Your license state (Free, or the active plan name and entitlements).
+- Your licence state (Free, or the active plan name and entitlements).
 - Which modules are enabled.
 - The configuration checks in **Dashboard Cards** flag anything still needing setup (they show a `todo` marker until a required step is done).
 
@@ -47,7 +47,7 @@ Open a shop or category page on your site. The filters you enabled now render an
 
 ## 6. (Optional) Unlock premium modules {#6-optional-unlock-premium-modules}
 
-If you have a license, [activate it](/getting-started/activating-your-license), then return to **Empora → Modules** to enable premium modules such as Advanced Shipping, Gift Cards, or Subscriptions.
+If you have a licence, [activate it](/getting-started/activating-your-license), then return to **Empora → Modules** to enable premium modules such as Advanced Shipping, Gift Cards, or Subscriptions.
 
 ## What to read next {#what-to-read-next}
 

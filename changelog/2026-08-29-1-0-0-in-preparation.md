@@ -19,13 +19,13 @@ describe the same thing when it ships.
 ## What 1.0.0 contains {#what-100-contains}
 
 **78 modules**, each independently switchable, all of which register and are usable in this version.
-Seven of them are the free core and need no license: Product Filters, Reviews Enhancement, Wishlist,
+Seven of them are the free core and need no licence: Product Filters, Reviews Enhancement, Wishlist,
 Product Compare, Social Media Integration, SEO & Schema Markup, and Dynamic Pricing. The rest are
 unlocked by a plan. The full list, with the plan each module belongs to, is the
 [module reference](/modules/reference).
 
 **One admin surface.** A single **Empora** menu in WordPress admin holding the Modules grid, a unified
-Settings store, a Dashboard reporting license and module status, and Reports.
+Settings store, a Dashboard reporting licence and module status, and Reports.
 
 **HPOS compatibility.** Empora declares compatibility with WooCommerce High-Performance Order Storage and
 reads orders through the WooCommerce order APIs rather than querying post tables directly, so it runs on

@@ -20,7 +20,7 @@ import compatibility from '@site/src/data/compatibility.json';
 Most reports are resolved faster if you check three things first. They take about a minute between them:
 
 1. **[Troubleshooting](/troubleshooting)** covers the common failures — a module that will not enable, a
-   license that will not activate, a filter that returns nothing.
+   licence that will not activate, a filter that returns nothing.
 2. **Deactivate every other plugin** and re-test. A conflict with another extension is the single most common
    cause, and knowing whether the problem survives a clean slate halves the diagnosis.
 3. **Check your versions** against [Requirements](/reference/requirements). WordPress {compatibility.wordpressMinimum}, WooCommerce {compatibility.woocommerceMinimum} and

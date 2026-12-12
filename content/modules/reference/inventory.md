@@ -16,7 +16,7 @@ more than one place — a shop and a warehouse, several branches — gets a stoc
 that move stock between them with their own lifecycle, an audit log recording every change with its reason,
 and a daily low-stock alert email.
 
-It is a premium module. Enable it from **Empora → Modules** once your license includes `inventory`; enabling
+It is a premium module. Enable it from **Empora → Modules** once your licence includes `inventory`; enabling
 it creates its three tables and seeds its settings.
 
 ## Availability {#availability}
@@ -82,7 +82,7 @@ A transfer moves through `pending`, `in_transit`, `completed` and `cancelled`; o
 
 ## WooCommerce integration {#woocommerce-integration}
 
-Attached by `registerHooks()` when the module is enabled and the license grants it.
+Attached by `registerHooks()` when the module is enabled and the licence grants it.
 
 | Hook                                                                    | Intent                                               |
 | ----------------------------------------------------------------------- | ---------------------------------------------------- |

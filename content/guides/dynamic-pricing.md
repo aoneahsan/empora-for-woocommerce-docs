@@ -35,7 +35,7 @@ The premium **Dynamic Pricing Rules** / **Quantity Rules** modules extend this w
 - **Scheduled** pricing windows (sales that start/stop automatically).
 - **Quantity rules** — minimum/maximum/step quantities per product.
 
-These require an active license. Enable them the same way once your license unlocks them.
+These require an active licence. Enable them the same way once your licence unlocks them.
 
 ## How rules combine {#how-rules-combine}
 

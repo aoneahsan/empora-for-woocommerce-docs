@@ -40,12 +40,12 @@ You sign in to the dashboard with Google; there is no email and password sign-in
 | `GET` | `/v1/auth/user` | Current user profile. |
 | `PATCH` | `/v1/auth/user` | Update profile. |
 
-### Licenses (account-scoped, token required) {#licenses-account-scoped-token-required}
+### Licences (account-scoped, token required) {#licenses-account-scoped-token-required}
 
 | Method | Path | Purpose |
 |---|---|---|
-| `GET` | `/v1/user/licenses` | List your licenses. |
-| `GET` | `/v1/user/licenses/{id}` | One license + connected sites. |
+| `GET` | `/v1/user/licenses` | List your licences. |
+| `GET` | `/v1/user/licenses/{id}` | One licence + connected sites. |
 | `POST` | `/v1/user/licenses/{id}/deactivate-site` | Release a connected site. |
 
 ### Subscription (token required) {#subscription-token-required}
@@ -68,7 +68,7 @@ and status so you can check what a licence is entitled to.
 | `GET` | `/health` | Liveness. |
 | `GET` | `/health/detailed` | Detailed health (rate-limited). |
 
-The **plugin-facing license endpoints** (`/v1/licenses/activate`, `/validate`, `/deactivate`) are documented separately in the [License API reference](/reference/license-api).
+The **plugin-facing license endpoints** (`/v1/licenses/activate`, `/validate`, `/deactivate`) are documented separately in the [Licence API reference](/reference/license-api).
 
 ## Plugin internal REST (WordPress) {#plugin-internal-rest-wordpress}
 
@@ -89,5 +89,5 @@ These internal routes use WordPress nonce/cookie authentication and `manage_wooc
 ## Related {#related}
 
 - [Empora for developers](../developers/index.md): the public API, assistants, webhooks and two-factor sign-in
-- [License API](/reference/license-api)
+- [Licence API](/reference/license-api)
 - [Architecture](/reference/architecture)

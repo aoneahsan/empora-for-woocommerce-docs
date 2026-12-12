@@ -12,7 +12,7 @@ sidebar_position: 4
 
 # Gift Cards & Rewards
 
-These **premium** modules add loyalty and stored-value mechanics. They require an active license that includes them — see [Activating your license](/getting-started/activating-your-license).
+These **premium** modules add loyalty and stored-value mechanics. They require an active licence that includes them — see [Activating your licence](/getting-started/activating-your-license).
 
 ## Gift Cards {#gift-cards}
 

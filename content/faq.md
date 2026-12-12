@@ -17,11 +17,11 @@ import PlanTable from '@site/src/components/PlanTable';
 
 Yes. WooCommerce 8.0 or higher must be installed and active.
 
-### Do I need a paid license to use the plugin? {#do-i-need-a-paid-license-to-use-the-plugin}
+### Do I need a paid licence to use the plugin? {#do-i-need-a-paid-license-to-use-the-plugin}
 
-No. Eight core modules are free and work indefinitely without a license. A paid license is only required to enable premium modules.
+No. Eight core modules are free and work indefinitely without a licence. A paid licence is only required to enable premium modules.
 
-### What license plans are available? {#what-license-plans-are-available}
+### What licence plans are available? {#what-license-plans-are-available}
 
 The [pricing page](https://empora.aoneahsan.com/pricing) shows the current plans, prices, modules and site limits.
 
@@ -33,11 +33,11 @@ Yes. Empora declares full compatibility with WooCommerce HPOS. You can confirm i
 
 ### What data is sent to external services? {#what-data-is-sent-to-external-services}
 
-By default, almost none. The free core makes no external calls. Premium licensing contacts the license server only when an admin activates a licence under **Empora → Plan** and on scheduled re-validations. Per-module integrations (Square, Klaviyo, SMS, etc.) are off until you enable them. Your customer and order data stays on your site unless you actively enable an integration that sends it. Full disclosure: [Privacy & Data](/reference/privacy-and-data).
+By default, almost none. The free core makes no external calls. Premium licensing contacts the licence server only when an admin activates a licence under **Empora → Plan** and on scheduled re-validations. Per-module integrations (Square, Klaviyo, SMS, etc.) are off until you enable them. Your customer and order data stays on your site unless you actively enable an integration that sends it. Full disclosure: [Privacy & Data](/reference/privacy-and-data).
 
-### Can I use one license on multiple sites? {#can-i-use-one-license-on-multiple-sites}
+### Can I use one licence on multiple sites? {#can-i-use-one-license-on-multiple-sites}
 
-Yes, up to your plan's site limit. Activation binds a license to a site URL; deactivate a site to free a slot for another.
+Yes, up to your plan's site limit. Activation binds a licence to a site URL; deactivate a site to free a slot for another.
 
 ### Will enabling lots of modules slow my store down? {#will-enabling-lots-of-modules-slow-my-store-down}
 
@@ -49,7 +49,7 @@ Disabling a module keeps its data so you can re-enable later. Deleting the plugi
 
 ### How do updates work? {#how-do-updates-work}
 
-The free build will update through WordPress.org once it is listed there; it is not listed yet. The premium build uses a bundled updater that checks the license/update server and updates in place once your license is active.
+The free build will update through WordPress.org once it is listed there; it is not listed yet. The premium build uses a bundled updater that checks the licence/update server and updates in place once your licence is active.
 
 ### Where do I get support? {#where-do-i-get-support}
 
@@ -57,4 +57,4 @@ Every plan, free included, uses the same channel — see [Support & contact](/su
 
 ### Is the free core really free forever? {#is-the-free-core-really-free-forever}
 
-Yes. The free core remains fully functional indefinitely without a license. A license only unlocks premium modules.
+Yes. The free core remains fully functional indefinitely without a licence. A licence only unlocks premium modules.

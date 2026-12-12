@@ -1,7 +1,7 @@
 ---
 id: architecture
 title: Architecture
-description: How Empora for WooCommerce is built — the WordPress plugin with its module registry and React admin, the marketing/dashboard web app, and the Laravel license + billing backend.
+description: How Empora for WooCommerce is built — the WordPress plugin with its module registry and React admin, the marketing/dashboard web app, and the Laravel licence + billing backend.
 keywords:
   - empora architecture
   - woocommerce plugin architecture
@@ -55,7 +55,7 @@ A **React 19 + Vite + TanStack Router** application (`empora.aoneahsan.com`) tha
 
 - Marketing pages (home, features, pricing, changelog).
 - Documentation and legal pages.
-- A signed-in **dashboard** to manage your license and connected stores.
+- A signed-in **dashboard** to manage your licence and connected stores.
 - A tools page that links the free utilities on ZTools.
 
 A **Capacitor** wrapper packages this same web build into an Android app (the Android project is committed; the app is a thin wrapper around the web experience).
@@ -70,7 +70,7 @@ A **Laravel 12 + Nova 5** application providing:
 - **Update** checks for the premium plugin build.
 - **Health** endpoints for monitoring.
 
-See the [REST API](/reference/rest-api) and [License API](/reference/license-api) references for the concrete endpoints.
+See the [REST API](/reference/rest-api) and [Licence API](/reference/license-api) references for the concrete endpoints.
 
 ## Shared packages {#shared-packages}
 
@@ -83,4 +83,4 @@ The registry pattern is what lets Empora be "all-in-one" without being a monolit
 ## Related {#related}
 
 - [REST API](/reference/rest-api)
-- [License API](/reference/license-api)
+- [Licence API](/reference/license-api)

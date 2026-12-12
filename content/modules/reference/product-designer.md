@@ -18,7 +18,7 @@ into the order, and appears on the order screen with its preview and production 
 Files stay on your own site, in the WordPress uploads folder. Nothing is sent to an external storage
 service.
 
-It is a premium module. Enable it from **Empora → Modules** once your license includes `product-designer`;
+It is a premium module. Enable it from **Empora → Modules** once your licence includes `product-designer`;
 enabling it creates its two tables and schedules the daily cleanup job.
 
 ## Availability {#availability}

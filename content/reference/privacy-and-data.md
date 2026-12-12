@@ -18,13 +18,13 @@ This page mirrors the plugin's own Privacy Policy disclosure (the canonical vers
 
 Customer personal data, order details, your product catalogue, and store settings live on your own WordPress installation and are **never** transmitted to the author's servers. The only customer/order data that leaves your site is what you actively push through a third-party integration you turn on (for example, syncing an order to Klaviyo).
 
-## 1. License activation & validation (premium only) {#1-license-activation--validation-premium-only}
+## 1. Licence activation & validation (premium only) {#1-license-activation--validation-premium-only}
 
 - **Endpoint:** `https://empora-api.aoneahsan.com`
 - **When:** only when an admin activates a licence under **Empora → Plan** and on scheduled re-validations.
-- **Data sent:** license key, site URL, site name, WordPress version, WooCommerce version, PHP version, plugin version.
-- **Why:** to verify the license and determine which premium modules this site may enable.
-- **Opt-out:** don't enter a license key. With no key, the plugin makes no calls here and the free core works fully.
+- **Data sent:** licence key, site URL, site name, WordPress version, WooCommerce version, PHP version, plugin version.
+- **Why:** to verify the licence and determine which premium modules this site may enable.
+- **Opt-out:** don't enter a licence key. With no key, the plugin makes no calls here and the free core works fully.
 
 ## 2. File / media uploads (premium features only) {#2-file--media-uploads-premium-features-only}
 
@@ -87,5 +87,5 @@ None exists until you add it, and removing it stops it at once.
 
 ## Related {#related}
 
-- [License API](/reference/license-api)
+- [Licence API](/reference/license-api)
 - [FAQ](/faq)

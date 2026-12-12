@@ -1,7 +1,7 @@
 ---
 id: troubleshooting
 title: Troubleshooting
-description: Fixes for common Empora for WooCommerce issues — activation, license, modules not appearing, storefront rendering, and caching.
+description: Fixes for common Empora for WooCommerce issues — activation, licence, modules not appearing, storefront rendering, and caching.
 keywords:
   - empora troubleshooting
   - woocommerce plugin not working
@@ -22,17 +22,17 @@ import compatibility from '@site/src/data/compatibility.json';
 ## A premium module is greyed out / missing {#a-premium-module-is-greyed-out--missing}
 
 - It is not part of your plan. Open **Empora → Plan** and read the entitlement list — only listed modules are unlocked.
-- If you just upgraded, wait for the next license validation or reload the License page to refresh entitlements.
+- If you just upgraded, wait for the next licence validation or reload the Licence page to refresh entitlements.
 
-## License won't activate {#license-wont-activate}
+## Licence won't activate {#license-wont-activate}
 
 | Message | Cause | Fix |
 |---|---|---|
-| Invalid license key | Typo or wrong account | Re-copy from [your dashboard](https://empora.aoneahsan.com/dashboard/license). |
-| License limit reached | All site slots used | Deactivate an unused site or upgrade the plan. |
-| Request failed / timeout | Server can't reach the license API | Allow outbound HTTPS to `empora-api.aoneahsan.com`. |
+| Invalid licence key | Typo or wrong account | Re-copy from [your dashboard](https://empora.aoneahsan.com/dashboard/license). |
+| Licence limit reached | All site slots used | Deactivate an unused site or upgrade the plan. |
+| Request failed / timeout | Server can't reach the licence API | Allow outbound HTTPS to `empora-api.aoneahsan.com`. |
 
-See [Activating your license](/getting-started/activating-your-license).
+See [Activating your licence](/getting-started/activating-your-license).
 
 ## A `todo` keeps showing on the Dashboard {#a-todo-keeps-showing-on-the-dashboard}
 

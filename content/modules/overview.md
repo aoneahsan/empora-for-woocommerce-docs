@@ -13,18 +13,18 @@ sidebar_position: 1
 
 # Modules Overview
 
-Empora is organised as independent **modules**. Each module is a self-contained feature you enable or disable on its own from **Empora → Modules**. Free-core modules work without a license; premium modules require an active license whose plan includes them.
+Empora is organised as independent **modules**. Each module is a self-contained feature you enable or disable on its own from **Empora → Modules**. Free-core modules work without a licence; premium modules require an active licence whose plan includes them.
 
 This page is a tour by area. The **[module reference](/modules/reference)** is the authoritative list — all 82
 modules, searchable, generated from the plugin's own manifest, showing which plan each belongs to. For how
 enabling works, see [Configuring modules](/modules/configuring-modules).
 
 All 82 modules register in 1.0 and can be switched on. What decides whether you can enable one is your plan:
-the free core needs no license, and every other module belongs to a paid tier.
+the free core needs no licence, and every other module belongs to a paid tier.
 
 ## Free core {#free-core}
 
-No license required; these stay functional indefinitely.
+No licence required; these stay functional indefinitely.
 
 | Module | Key | What it does |
 |---|---|---|
@@ -43,7 +43,7 @@ See [Free core](/modules/free-core) for details.
 
 Every module in the plugin's manifest, grouped the same way the [module reference](/modules/reference) groups
 them. The eight free-core modules are marked **Free**; everything else needs a paid plan that includes it.
-(Exact availability per plan is shown on your [License page](/getting-started/activating-your-license).)
+(Exact availability per plan is shown on your [Licence page](/getting-started/activating-your-license).)
 
 ### Storefront & discovery {#storefront--discovery}
 
@@ -174,7 +174,7 @@ issued credit first. See [Wallet](/modules/reference/wallet) and
 
 :::note
 That is the whole catalogue: 82 modules, 8 free and 74 premium. Not every module is part of every plan. The
-authoritative list of what **your** license unlocks is always the entitlement list on **Empora → Plan**.
+authoritative list of what **your** licence unlocks is always the entitlement list on **Empora → Plan**.
 :::
 
 ## Next {#next}

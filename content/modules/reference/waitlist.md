@@ -99,7 +99,7 @@ Email is sent with `wp_mail()`.
 
 ## Entitlement limits {#entitlement-limits}
 
-`waitlist` is an on/off grant with no numeric cap. The one numeric limit is `max_waitlist_size`, a store setting, and the 50-row page cap on the entries route.
+`waitlist` is an on/off grant with no numeric cap. The numeric limits are `max_waitlist_size`, a store setting, and the 50-row page cap on the entries route.
 
 ## Health check {#health-check}
 

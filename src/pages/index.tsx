@@ -43,11 +43,11 @@ const FEATURES: Feature[] = [
   },
   {
     id: 'storefront',
-    title: translate({ id: 'home.features.storefront.title', message: 'Conversion-focused storefront' }),
+    title: translate({ id: 'home.features.storefront.title', message: 'Storefront modules' }),
     body: translate({
       id: 'home.features.storefront.body',
       message:
-        'Gift cards, rewards points, subscriptions, bookings, multi-currency, waitlists, recently-viewed, recommendations, smart coupons, and more — built to lift revenue.',
+        'Gift cards, rewards points, subscriptions, bookings, multi-currency, waitlists, recently-viewed, recommendations, smart coupons, and more.',
     }),
   },
   {
@@ -65,7 +65,7 @@ const FEATURES: Feature[] = [
     body: translate({
       id: 'home.features.hpos.body',
       message:
-        'Empora declares full compatibility with WooCommerce High-Performance Order Storage, so it stays fast on the current WooCommerce data model.',
+        "Empora declares compatibility with WooCommerce High-Performance Order Storage and reads orders through WooCommerce's own order API, never the old post tables.",
     }),
   },
   {
@@ -74,7 +74,7 @@ const FEATURES: Feature[] = [
     body: translate({
       id: 'home.features.admin.body',
       message:
-        'A React-powered admin panel collects every module behind a clean Modules grid and a single Settings store, with a Dashboard that shows license + module status at a glance.',
+        'One admin panel holds every module: a Modules grid to switch them on, Settings for each, and a Dashboard with your licence and module status.',
     }),
   },
 ];

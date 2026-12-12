@@ -1,7 +1,7 @@
 ---
 id: free-core
 title: Free Core Modules
-description: The eight free Empora for WooCommerce core modules — Product Filters, Reviews, Wishlist, Compare, Social, SEO, basic Dynamic Pricing and Product Import/Export — that work without any license.
+description: The eight free Empora for WooCommerce core modules — Product Filters, Reviews, Wishlist, Compare, Social, SEO, basic Dynamic Pricing and Product Import/Export — that work without any licence.
 keywords:
   - free woocommerce plugin
   - woocommerce product filters
@@ -12,7 +12,7 @@ sidebar_position: 2
 
 # Free Core Modules
 
-These eight modules are part of the free core and work indefinitely without a license.
+These eight modules are part of the free core and work indefinitely without a licence.
 
 ## Product Filters {#product-filters}
 
@@ -42,7 +42,7 @@ Basic search-engine helpers: product schema (structured data), meta tags, and si
 
 ## Dynamic Pricing (basic) {#dynamic-pricing-basic}
 
-Two everyday pricing rules with no license:
+Two everyday pricing rules with no licence:
 
 - **Quantity discounts** — buy more, pay less per unit.
 - **Percentage-off** rules.
@@ -57,7 +57,7 @@ A paid plan moves every field instead: images, attributes and each variation as 
 
 ## Enabling free modules {#enabling-free-modules}
 
-All eight are available the moment you install and activate Empora. Toggle each on under **Empora → Modules** and configure it on its tab under **Empora → Settings**. No license, no checkout, no time limit.
+All eight are available the moment you install and activate Empora. Toggle each on under **Empora → Modules** and configure it on its tab under **Empora → Settings**. No licence, no checkout, no time limit.
 
 ## Next {#next}
 

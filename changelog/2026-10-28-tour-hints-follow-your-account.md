@@ -15,7 +15,7 @@ The page tours now remember you, not just the device you used.
 
 ## One offer per page, on every device {#one-offer-per-page-on-every-device}
 
-The first time you open Overview, License, Stores, Billing or Settings, one line offers that page's tour. Once
+The first time you open Overview, Licence, Stores, Billing or Settings, one line offers that page's tour. Once
 your account has seen it, it counts as seen on every device you sign in on. The map button in the header still
 starts the tour whenever you like.
 

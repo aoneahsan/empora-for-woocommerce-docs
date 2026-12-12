@@ -47,12 +47,12 @@ say so and the [changelog](/changelog) will carry the announcement.
 4. Click **Activate**.
 5. Open **Empora** in the admin menu. The free core modules are usable straight away.
 
-To turn on premium modules, [activate your license](/getting-started/activating-your-license) next.
+To turn on premium modules, [activate your licence](/getting-started/activating-your-license) next.
 
 :::tip Free build or premium build
 Both builds install identically; the difference is which modules they contain. The free build carries the
 eight free core modules. The premium build additionally carries the premium modules and the in-plugin
-updater — but which of those it will actually let you enable is decided by your license, not by the ZIP.
+updater — but which of those it will actually let you enable is decided by your licence, not by the ZIP.
 :::
 
 ## What activation does {#what-activation-does}
@@ -80,8 +80,8 @@ Everything else is in [Troubleshooting](/troubleshooting).
 
 ## Updating {#updating}
 
-- **Premium build** — the bundled updater checks the license server and offers updates in place, the same
-  way any other plugin update appears under **Dashboard → Updates**. It needs an active license to see them.
+- **Premium build** — the bundled updater checks the licence server and offers updates in place, the same
+  way any other plugin update appears under **Dashboard → Updates**. It needs an active licence to see them.
 - **Free build** — until the WordPress.org listing exists, updating means uploading the newer ZIP over the
   installed copy. Your settings and data are kept; WordPress replaces the plugin files only.
 
@@ -100,5 +100,5 @@ that data. Export anything you want to keep before using that switch.
 ## Next {#next}
 
 - [Quick start](/getting-started/quick-start) — your first module, configured, in five minutes.
-- [Activate your license](/getting-started/activating-your-license) — unlock the premium modules.
+- [Activate your licence](/getting-started/activating-your-license) — unlock the premium modules.
 - [Module reference](/modules/reference) — all 82 modules and the plan each needs.
