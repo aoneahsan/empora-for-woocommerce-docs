@@ -26,7 +26,7 @@ The Shipment Tracking module allows store owners to add tracking information to 
 
 ### Admin Features {#admin-features}
 
-- **Order Meta Box**: HPOS-compatible meta box on order edit screen
+- **Order panel**: a Shipment Tracking panel on the order edit screen, below the shipping address (HPOS-compatible)
 - **Admin Dashboard Page**: Central management UI with 4 tabs:
   - **Overview**: Statistics and recent tracking activity
   - **Providers**: Manage default and custom providers
@@ -52,7 +52,7 @@ includes/Modules/ShipmentTracking/
 │   ├── EmailHandler.php                # Email injection
 │   └── AccountHandler.php              # My Account display
 ├── Admin/
-│   └── OrderMetaBox.php                # Order edit screen meta box
+│   └── OrderMetaBox.php                # Order edit screen panel
 ├── Jobs/
 │   └── TrackingCleanupJob.php          # Cleanup orphaned entries
 └── Rest/
@@ -151,7 +151,7 @@ All endpoints require `manage_woocommerce` capability.
 
 1. Go to WooCommerce > Orders
 2. Edit an order
-3. Find the "Shipment Tracking" meta box
+3. Find the "Shipment Tracking" panel below the shipping address
 4. Select a provider, enter tracking number, and optionally set ship date
 5. Click "Add Tracking"
 

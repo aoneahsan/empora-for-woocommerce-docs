@@ -13,8 +13,9 @@ format: md
 
 Live Chat handles customer support conversations inside WordPress rather than through a third-party chat
 service. Visitors open a chat from a storefront widget; staff answer it from the plugin's admin screen.
-Messages are delivered by polling, not by a websocket, so no external realtime service is involved and
-nothing about a conversation leaves the site.
+Messages are delivered by polling, not by a websocket, so no external realtime service is involved, and a
+conversation stays on the site. The one exception is the offline form: its messages are emailed to `offline_email`,
+or to the site's admin address when that is empty.
 
 It is a premium module. Enable it from **Empora → Modules** once your license includes `livechat`; enabling
 it creates its three tables and writes the default settings.
