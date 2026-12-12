@@ -36,7 +36,7 @@ Les hooks ne s’enregistrent que si `aiowc_module_enabled_size-guide` est vrai 
 
 ## Écran d’administration {#admin-screen}
 
-L’onglet **Guide des tailles** comporte deux sous-onglets, **Guides** et **Réglages**. **Guides** liste les guides des tailles de la boutique. **Ajouter un guide des tailles** en crée un, avec un nom, la catégorie qu’il couvre (colonne **S’applique à** ; 0 applique le guide à tous les produits) et l’interrupteur **Actif** ; un guide inactif reste enregistré, mais les acheteurs ne le voient pas. **Tableau** affiche les lignes de mesures d’un guide, **Modifier** rouvre son formulaire et **Supprimer** le retire. **Réglages** regroupe les options ci-dessous, dont les **Unités par défaut**.
+L’onglet **Guide des tailles** comporte deux sous-onglets, **Guides** et **Réglages**. **Guides** liste les guides des tailles de la boutique. **Ajouter un guide des tailles** en crée un, avec un nom, la catégorie qu’il couvre (colonne **S’applique à** ; 0 applique le guide à tous les produits) et l’interrupteur **Actif** ; un guide inactif reste enregistré, mais les acheteurs ne le voient pas. **Modifier** permet de changer ces informations, **Tableau** affiche les lignes de mesures du guide dans l’un ou l’autre système d’unités et **Supprimer** retire le guide. Les lignes elles-mêmes se renseignent dans le champ `rows` des routes de création et de mise à jour ci-dessous ; l’écran d’administration ne propose pas d’éditeur de lignes. **Réglages** regroupe les options ci-dessous, dont les **Unités par défaut**.
 
 ## Réglages {#settings}
 

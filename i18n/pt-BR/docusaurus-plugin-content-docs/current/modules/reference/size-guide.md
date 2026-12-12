@@ -34,13 +34,9 @@ Os hooks só são registrados quando `aiowc_module_enabled_size-guide` é verdad
 - As recomendações são registradas com um ID de usuário ou um ID de sessão, e é sobre isso que o endpoint de análise informa.
 - O guia aparece no resumo do produto e, por um shortcode, em qualquer lugar.
 
-## A tela de administração é uma maquete estática {#the-admin-screen-is-a-static-mock-up}
+## Tela de administração {#admin-screen}
 
-A aba **Guia de tamanhos** mostra um título fixo, um botão **Criar guia de tamanhos** e uma tabela de uma linha com os valores literais “Apparel (Standard)” e “T-Shirts, Hoodies, Jackets”, com um botão **Editar tabela**.
-
-Nada disso está ligado. O arquivo não tem nenhum handler `onClick`, nenhum efeito e nenhuma chamada de API; não existe nenhum cliente `api/size-guide` no aplicativo de administração. A linha mostrada não é lida do banco de dados, e os botões não fazem nada. O manifesto do módulo registra isso como `admin page named inert by the August audit`.
-
-Os endpoints REST abaixo estão registrados e funcionam (a loja e qualquer outro cliente podem usá-los), mas **nesta versão não é possível criar nem editar guias pela tela de administração do plugin**.
+A aba **Guia de tamanhos** tem duas subabas, **Guias** e **Configurações**. **Guias** lista os guias de tamanhos da loja. **Adicionar guia de tamanhos** cria um guia: você informa o nome, escolhe a categoria no campo **Aplica-se a** (com 0, o guia vale para todos os produtos) e define se ele fica **Ativo**; um guia inativo continua salvo, mas não aparece para os compradores. **Editar** altera esses dados, **Tabela de medidas** mostra as linhas de medidas do guia no sistema métrico ou no imperial, e **Excluir** apaga o guia. As linhas em si são definidas pelo campo `rows` das rotas de criação e de atualização listadas abaixo; a tela de administração não tem editor de linhas. **Configurações** reúne as opções abaixo, inclusive as **Unidades padrão**.
 
 ## Configurações {#settings}
 

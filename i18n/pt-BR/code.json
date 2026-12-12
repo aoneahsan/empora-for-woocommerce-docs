@@ -144,7 +144,7 @@
     "message": "Gerencie o seu plano do Empora pelo painel e deixe esta documentação aberta em outra aba enquanto configura a sua loja."
   },
   "apps.current": {
-    "message": "É a que você está lendo"
+    "message": "Você está aqui"
   },
   "ecosystem.pageIntro": {
     "message": "O Empora é um dos produtos que Ahsan Mahmood cria na Zaions. Aqui estão os outros, cada um apresentado do ponto de vista de quem cuida de uma loja ou a constrói."
@@ -196,10 +196,10 @@
     "message": "Uma licença paga libera frete avançado, gateways de pagamento, impostos avançados, edição em massa, todos os campos na importação e exportação, e relatórios mais completos. Ative só o que a sua loja precisa."
   },
   "home.features.storefront.title": {
-    "message": "Vitrine feita para converter"
+    "message": "Módulos de vitrine"
   },
   "home.features.storefront.body": {
-    "message": "Vales-presente, pontos de recompensa, assinaturas, reservas, várias moedas, listas de espera, produtos vistos recentemente, recomendações, cupons inteligentes e mais: recursos feitos para aumentar o faturamento."
+    "message": "Vales-presente, pontos de recompensa, assinaturas, reservas, várias moedas, listas de espera, produtos vistos recentemente, recomendações, cupons inteligentes e mais."
   },
   "home.features.backOffice.title": {
     "message": "Automação nos bastidores"
@@ -211,13 +211,13 @@
     "message": "Compatível com HPOS"
   },
   "home.features.hpos.body": {
-    "message": "O Empora declara compatibilidade total com o armazenamento de pedidos de alto desempenho (HPOS) do WooCommerce, então continua rápido no modelo de dados atual."
+    "message": "O Empora declara compatibilidade com o armazenamento de pedidos de alto desempenho (HPOS) do WooCommerce e lê os pedidos pela API de pedidos do próprio WooCommerce, nunca pelas antigas tabelas de posts."
   },
   "home.features.admin.title": {
     "message": "Uma só área de administração"
   },
   "home.features.admin.body": {
-    "message": "A administração, feita em React, reúne todos os módulos em uma grade de Módulos limpa e em uma só página de Configurações. O Painel mostra de relance a situação da licença e dos módulos."
+    "message": "Todos os módulos ficam na mesma área de administração: uma grade de Módulos para ativá-los, as Configurações de cada um e um Painel com a situação da sua licença e dos módulos."
   },
   "home.tagline": {
     "message": "O kit completo para WooCommerce: filtros de produto, avaliações, lista de desejos, frete, pagamentos, vales-presente, assinaturas e mais."

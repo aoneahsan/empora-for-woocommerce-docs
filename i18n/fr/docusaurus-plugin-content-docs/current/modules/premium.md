@@ -27,7 +27,7 @@ Des tarifs selon le poids, la destination ou des paliers, et une logique de livr
 
 ## Centre de paiements {#payments-hub}
 
-Des passerelles de paiement supplémentaires et des intégrations de **paiement fractionné (BNPL, Buy Now Pay Later)**, avec des règles de routage intelligentes. Une intégration **Square** dédiée existe sous la forme d’un module distinct.
+Une passerelle de **paiement fractionné** (Centre de paiements), avec des règles d’éligibilité qui décident à qui elle est proposée. Une intégration **Square** dédiée existe sous la forme d’un module distinct.
 
 ## Taxes {#taxes}
 

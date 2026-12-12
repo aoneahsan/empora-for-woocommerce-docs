@@ -44,7 +44,7 @@ format: md
 | `webhook_verify_token` | ⁦`''`⁩ | لا يحرس إلا مصافحة الاشتراك عبر `GET` التي تجري مرة واحدة. للكتابة فقط. |
 | `app_secret` | ⁦`''`⁩ | سر تطبيق Meta، ويُستخدم للتحقق من توقيع كل حدث وارد. للكتابة فقط. |
 | `enable_chat_button` | `true` | رسم زر الدردشة العائم. |
-| `chat_button_label` | ⁦`''`⁩ | نص الزر؛ والقيمة الفارغة تعني استخدام «Chat on WhatsApp». |
+| `chat_button_label` | ⁦`''`⁩ | نص الزر؛ والقيمة الفارغة تعني استخدام «الدردشة عبر WhatsApp». |
 | `notify_order_status` | `true` | إرسال قالب حين تتغير حالة الطلب. |
 | `status_templates` | `processing → order_confirmed`، و`completed → order_delivered`، و`shipped → order_shipped` | القالب الذي ترسله كل حالة طلب. |
 

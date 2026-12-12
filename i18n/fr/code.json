@@ -144,7 +144,7 @@
     "message": "Gérez votre formule Empora depuis le tableau de bord, et gardez cette documentation ouverte dans un onglet pendant que vous configurez votre boutique."
   },
   "apps.current": {
-    "message": "Vous la lisez en ce moment"
+    "message": "Vous êtes ici"
   },
   "ecosystem.pageIntro": {
     "message": "Empora est l’un des produits qu’Ahsan Mahmood crée chez Zaions. Voici les autres, chacun présenté du point de vue de quelqu’un qui tient ou construit une boutique."
@@ -196,10 +196,10 @@
     "message": "Une licence payante débloque la livraison avancée, les passerelles de paiement, les taxes avancées, la modification groupée, l’import et l’export de tous les champs, et les rapports étendus. N’activez que ce dont votre boutique a besoin."
   },
   "home.features.storefront.title": {
-    "message": "Une vitrine pensée pour vendre"
+    "message": "Des modules pour la vitrine"
   },
   "home.features.storefront.body": {
-    "message": "Cartes cadeaux, points de fidélité, abonnements, réservations, multidevise, listes d’attente, produits consultés récemment, recommandations, coupons intelligents et plus encore, conçus pour augmenter vos ventes."
+    "message": "Cartes cadeaux, points de fidélité, abonnements, réservations, multidevise, listes d’attente, produits consultés récemment, recommandations, coupons intelligents et plus encore."
   },
   "home.features.backOffice.title": {
     "message": "Un back-office automatisé"
@@ -211,13 +211,13 @@
     "message": "Compatible HPOS"
   },
   "home.features.hpos.body": {
-    "message": "Empora déclare une compatibilité complète avec le stockage des commandes haute performance (HPOS) de WooCommerce, et reste donc rapide sur le modèle de données actuel de WooCommerce."
+    "message": "Empora déclare sa compatibilité avec le stockage des commandes haute performance (HPOS) de WooCommerce et lit les commandes par l’API des commandes de WooCommerce, jamais par les anciennes tables des articles WordPress."
   },
   "home.features.admin.title": {
     "message": "Une administration unifiée"
   },
   "home.features.admin.body": {
-    "message": "Une administration en React réunit tous les modules dans une grille Modules claire et une page Réglages unique, avec un tableau de bord qui montre d’un coup d’œil l’état de la licence et des modules."
+    "message": "Un seul panneau d’administration réunit tous les modules : une grille Modules pour les activer, les Réglages de chacun et un tableau de bord qui affiche l’état de votre licence et de vos modules."
   },
   "home.tagline": {
     "message": "La boîte à outils WooCommerce complète : filtres de produits, avis, liste de souhaits, livraison, paiements, cartes cadeaux, abonnements et plus encore."

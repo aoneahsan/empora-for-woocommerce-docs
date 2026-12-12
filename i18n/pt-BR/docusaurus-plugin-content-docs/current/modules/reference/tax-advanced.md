@@ -1,7 +1,7 @@
 ---
 id: tax-advanced
 title: "Calculadora de impostos avançada"
-description: "Isenção de impostos por cliente, reverse charge na UE com base em um número de IVA verificado e um relatório mensal de impostos montado a partir de pedidos reais."
+description: "Isenção de impostos por cliente, reverse charge na UE com base em um número de IVA em formato válido da UE e um relatório mensal de impostos montado a partir de pedidos reais."
 keywords:
   - woocommerce tax
   - eu vat reverse charge
@@ -11,7 +11,7 @@ format: md
 ---
 ## Visão geral {#overview}
 
-O módulo Calculadora de impostos avançada acrescenta três coisas que o WooCommerce não faz sozinho: isenção de impostos por cliente, o reverse charge da UE (a autoliquidação do IVA pelo comprador) com base em um número de IVA verificado e um relatório mensal de impostos montado a partir de pedidos reais.
+O módulo Calculadora de impostos avançada acrescenta três coisas que o WooCommerce não faz sozinho: isenção de impostos por cliente, o reverse charge da UE (a autoliquidação do IVA pelo comprador) com base em um número de IVA em formato válido da UE e um relatório mensal de impostos montado a partir de pedidos reais.
 
 Ele também mantém uma tabela própria de regras de imposto por localização e oferece um endpoint de cálculo que as aplica. Esse mecanismo de regras pode ser acessado pela API REST e é usado pelo endpoint de cálculo; ele não substitui as tabelas de alíquotas do próprio WooCommerce no carrinho. Veja [Limitações conhecidas](#known-gaps).
 

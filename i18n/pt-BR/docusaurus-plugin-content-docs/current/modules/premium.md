@@ -31,7 +31,7 @@ Tarifas por peso, por destino e por faixa, além de uma lógica de frete complex
 
 ## Central de pagamentos {#payments-hub}
 
-Gateways de pagamento adicionais e integrações de **compre agora, pague depois (BNPL)**, com regras de roteamento inteligentes. Uma integração dedicada ao **Square** existe como módulo próprio.
+A Central de pagamentos é um gateway de pagamento de **compre agora, pague depois**, com regras de elegibilidade que decidem a quem ele é oferecido. Uma integração dedicada ao **Square** existe como módulo próprio.
 
 ## Impostos {#taxes}
 

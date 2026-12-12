@@ -31,7 +31,7 @@ Tarifas por peso, por destino y por tramos, además de una lógica de envío com
 
 ## Centro de pagos {#payments-hub}
 
-Pasarelas de pago adicionales e integraciones de **compre ahora, pague después (BNPL)**, con reglas de enrutamiento inteligente. Una integración dedicada con **Square** está disponible como módulo propio.
+Una pasarela de pago de tipo **compra ahora, paga después** (Centro de pagos), con reglas de elegibilidad que deciden a quién se le ofrece. Una integración dedicada con **Square** está disponible como módulo propio.
 
 ## Impuestos {#taxes}
 

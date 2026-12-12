@@ -28,7 +28,7 @@ Compre um plano no site do produto: [empora.aoneahsan.com/pricing](https://empor
 2. Cole a sua chave de licença no campo **Chave de API**.
 3. Clique em **Ativar licença**.
 
-O plugin chama o servidor de licenças para ativar a chave neste site. Quando dá certo, a página **Licença** mostra:
+O plugin chama o servidor de licenças para ativar a chave neste site. Quando dá certo, o cartão **Licença** da tela **Plano** mostra:
 
 - O **nome do plano** ativo.
 - O **número máximo de sites** permitido.

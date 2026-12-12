@@ -112,7 +112,7 @@ As duas rotas públicas são as que o mapa mostrado aos visitantes usa: o visita
 
 **Shortcode**: `[empora_store_locator]` mostra o localizador (o mapa, a busca e os resultados) em qualquer página.
 
-Repare que o prefixo do shortcode é `empora_`, e não o `aiowc_` usado nos shortcodes de todos os outros módulos.
+Repare que o prefixo do shortcode é `empora_`, o mesmo dos dois shortcodes do módulo Gestão de vendedores; os shortcodes dos outros módulos usam `aiowc_`.
 
 ## Esquema do banco de dados {#database-schema}
 
@@ -152,6 +152,6 @@ O módulo informa um aviso quando as tabelas dele estão faltando ou o WooCommer
 
 - **A geocodificação envia cada endereço a um serviço de terceiros**: o Google, com uma chave, ou o Nominatim, sem ela. A política de uso do Nominatim o torna inadequado para geocodificar em massa uma rede grande.
 - A tarefa de geocodificação roda de hora em hora, sem uma configuração de intervalo própria, então, com muitos endereços ainda sem coordenadas, ela avança por eles uma hora de cada vez.
-- O shortcode é `[empora_store_locator]`, enquanto o de todos os outros módulos começa com `aiowc_`, o que é fácil de errar de memória.
+- O shortcode é `[empora_store_locator]`, enquanto os da maioria dos módulos começam com `aiowc_` (os dois do módulo Gestão de vendedores também usam `empora_`), o que é fácil de errar de memória.
 - Não há importação de lojas em massa, então uma rede é cadastrada um endereço de cada vez ou pelas rotas REST.
 - O horário de funcionamento não tem suporte a feriados nem a fechamentos temporários, só ao padrão semanal.

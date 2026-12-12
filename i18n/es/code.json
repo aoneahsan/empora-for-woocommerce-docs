@@ -144,7 +144,7 @@
     "message": "Administre su plan de Empora desde el panel y tenga esta documentación a una pestaña de distancia mientras configura su tienda."
   },
   "apps.current": {
-    "message": "La está leyendo"
+    "message": "Usted está aquí"
   },
   "ecosystem.pageIntro": {
     "message": "Empora es uno de los productos que Ahsan Mahmood crea en Zaions. Estos son los demás, cada uno descrito desde el punto de vista de quien administra o construye una tienda."
@@ -196,10 +196,10 @@
     "message": "Una licencia de pago desbloquea envíos avanzados, pasarelas de pago, impuestos avanzados, edición masiva, todos los campos de la importación y la exportación, e informes ampliados. Active solo lo que su tienda necesita."
   },
   "home.features.storefront.title": {
-    "message": "Tienda orientada a la conversión"
+    "message": "Módulos para la tienda"
   },
   "home.features.storefront.body": {
-    "message": "Tarjetas de regalo, puntos de recompensa, suscripciones, reservas, multimoneda, listas de espera, productos vistos recientemente, recomendaciones, cupones inteligentes y más: todo pensado para aumentar los ingresos."
+    "message": "Tarjetas de regalo, puntos de recompensa, suscripciones, reservas, multimoneda, listas de espera, productos vistos recientemente, recomendaciones, cupones inteligentes y más."
   },
   "home.features.backOffice.title": {
     "message": "Automatización administrativa"
@@ -211,13 +211,13 @@
     "message": "Compatible con HPOS"
   },
   "home.features.hpos.body": {
-    "message": "Empora declara compatibilidad total con el almacenamiento de pedidos de alto rendimiento (HPOS) de WooCommerce, así que sigue siendo rápido con su modelo de datos actual."
+    "message": "Empora declara compatibilidad con el almacenamiento de pedidos de alto rendimiento (HPOS) de WooCommerce y lee los pedidos a través de la API de pedidos del propio WooCommerce, nunca de las antiguas tablas de entradas."
   },
   "home.features.admin.title": {
     "message": "Una sola administración"
   },
   "home.features.admin.body": {
-    "message": "Una administración hecha con React reúne todos los módulos en la cuadrícula Módulos y en un solo almacén de ajustes, y su pantalla Panel muestra de un vistazo el estado de la licencia y de los módulos."
+    "message": "Un solo panel de administración reúne todos los módulos: la cuadrícula de Módulos para activarlos, los Ajustes de cada uno y un Panel con el estado de su licencia y de los módulos."
   },
   "home.tagline": {
     "message": "El conjunto completo de herramientas para WooCommerce: filtros de producto, reseñas, lista de deseos, envíos, pagos, tarjetas de regalo, suscripciones y más."

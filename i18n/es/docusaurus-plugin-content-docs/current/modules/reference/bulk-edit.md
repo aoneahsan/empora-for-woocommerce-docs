@@ -51,7 +51,7 @@ La pestaña **Edición masiva** cambia precios y stock de muchos productos en un
 
 ## Cómo se comporta una ejecución {#how-a-run-behaves}
 
-`POST /bulk-edit/apply` se ejecuta de forma síncrona dentro de la solicitud. En este orden: rechaza una lista de productos vacía o un conjunto de cambios vacío; valida los cambios; rechaza una lista más larga que `max_products_per_edit`; si deshacer está activado, guarda el valor actual de cada campo que cambia en todos los productos; escribe una fila de historial `pending` con los campos, los identificadores de producto y los valores guardados; y después aplica los cambios producto por producto, reuniendo los errores de cada producto en lugar de detenerse.
+`POST /bulk-edit/apply`, en este orden: rechaza una lista de productos vacía o un conjunto de cambios vacío; valida los cambios; rechaza una lista más larga que `max_products_per_edit`; si deshacer está activado, guarda el valor actual de cada campo que cambia en todos los productos; y escribe una fila de historial `pending` con los campos, los identificadores de producto y los valores guardados. Después, si la edición abarca 50 productos o menos, la aplica en la misma solicitud, producto por producto, reuniendo los errores de cada producto en lugar de detenerse. Si abarca más, la pasa a `BulkApplyJob` ([Tareas en segundo plano](#background-jobs)) y responde de inmediato con `queued: true`.
 
 Deshacer lee la fila del historial y se rechaza cuando deshacer está desactivado, cuando la fila no está en `applied` o cuando la fila es más antigua que `undo_retention_days`; en los demás casos, vuelve a escribir los valores guardados.
 
@@ -88,7 +88,7 @@ El módulo no registra hooks en la tienda, ni shortcodes, ni bloques. Cada escri
 
 ## Tareas en segundo plano {#background-jobs}
 
-`BulkApplyJob` existe y escucha en `aiowc_be_bulk_apply` (lotes de 50).
+`BulkApplyJob` escucha en `aiowc_be_bulk_apply` (lotes de 50). Una edición de más de 50 productos se pone en cola para esa tarea, que la aplica por lotes; una edición más pequeña se ejecuta dentro de la solicitud que la inició.
 
 ## Límites de la autorización {#entitlement-limits}
 

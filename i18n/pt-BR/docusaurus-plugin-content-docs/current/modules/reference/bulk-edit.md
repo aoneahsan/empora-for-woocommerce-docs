@@ -51,7 +51,7 @@ A aba **Edição em massa** altera preços e estoque de muitos produtos em uma �
 
 ## Como uma execução funciona {#how-a-run-behaves}
 
-`POST /bulk-edit/apply` roda de forma síncrona, dentro da requisição. Na ordem, ele: recusa uma lista de produtos vazia ou um conjunto de mudanças vazio; valida as mudanças; recusa uma lista maior que `max_products_per_edit`; captura o valor atual de cada campo alterado em todos os produtos, quando desfazer está ligado; grava uma linha de histórico `pending` com os campos, os ids dos produtos e os valores capturados; e então aplica as mudanças produto por produto, juntando os erros de cada produto em vez de abortar.
+`POST /bulk-edit/apply` faz o seguinte, nesta ordem: recusa uma lista de produtos vazia ou um conjunto de mudanças vazio; valida as mudanças; recusa uma lista maior que `max_products_per_edit`; captura o valor atual de cada campo alterado em todos os produtos, quando desfazer está ligado; e grava uma linha de histórico `pending` com os campos, os ids dos produtos e os valores capturados. Uma edição que abrange até 50 produtos é então aplicada na mesma requisição, produto por produto, juntando os erros de cada produto em vez de abortar. Uma edição maior é entregue à tarefa `BulkApplyJob` ([Tarefas em segundo plano](#background-jobs)), e a resposta volta imediatamente, com `queued: true`.
 
 Desfazer lê a linha de histórico e recusa quando o recurso de desfazer está desativado, quando a linha não está `applied` ou quando a linha é mais antiga que `undo_retention_days`; fora isso, grava de volta os valores capturados.
 
@@ -88,7 +88,7 @@ O módulo não registra nenhum hook na loja, nenhum shortcode e nenhum bloco. To
 
 ## Tarefas em segundo plano {#background-jobs}
 
-`BulkApplyJob` existe e escuta `aiowc_be_bulk_apply` (lote de 50).
+`BulkApplyJob` escuta `aiowc_be_bulk_apply` (lote de 50). Uma edição que abrange mais de 50 produtos entra na fila dessa tarefa e é aplicada em lotes; uma edição menor roda na própria requisição que a iniciou.
 
 ## Limites da licença {#entitlement-limits}
 

@@ -99,7 +99,7 @@ El correo se envía con `wp_mail()`.
 
 ## Límites de la autorización {#entitlement-limits}
 
-`waitlist` es un permiso de sí o no, sin tope numérico. Los únicos límites numéricos son `max_waitlist_size`, un ajuste de la tienda, y el tope de 50 filas por página de la ruta de entradas.
+`waitlist` es un permiso de sí o no, sin tope numérico. Los límites numéricos son `max_waitlist_size`, un ajuste de la tienda, y el tope de 50 filas por página de la ruta de entradas.
 
 ## Comprobación de estado {#health-check}
 

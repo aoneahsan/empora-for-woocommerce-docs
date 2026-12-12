@@ -51,7 +51,7 @@ L’onglet **Modification groupée** modifie les prix et le stock de nombreux pr
 
 ## Déroulement d’une exécution {#how-a-run-behaves}
 
-`POST /bulk-edit/apply` s’exécute de façon synchrone dans la requête. Dans l’ordre, il : refuse une liste de produits vide ou un ensemble de modifications vide ; valide les modifications ; refuse une liste plus longue que `max_products_per_edit` ; capture la valeur actuelle de chaque champ modifié pour chaque produit quand l’annulation est activée ; écrit une ligne d’historique `pending` qui contient les champs, les identifiants des produits et les valeurs capturées ; puis applique les modifications produit par produit, en recueillant les erreurs de chaque produit au lieu de tout interrompre.
+`POST /bulk-edit/apply`, dans l’ordre : refuse une liste de produits vide ou un ensemble de modifications vide ; valide les modifications ; refuse une liste plus longue que `max_products_per_edit` ; capture la valeur actuelle de chaque champ modifié pour chaque produit quand l’annulation est activée ; puis écrit une ligne d’historique `pending` qui contient les champs, les identifiants des produits et les valeurs capturées. Si la liste compte 50 produits ou moins, la route applique ensuite les modifications dans la même requête, produit par produit, en recueillant les erreurs de chaque produit au lieu de tout interrompre. Au-delà, les modifications sont confiées à `BulkApplyJob` ([Tâches en arrière-plan](#background-jobs)) et la réponse est renvoyée aussitôt avec `queued: true`.
 
 L’annulation lit la ligne d’historique et refuse quand l’annulation est désactivée, quand la ligne n’est pas `applied` ou quand elle est plus ancienne que `undo_retention_days` ; sinon, elle réécrit les valeurs capturées.
 
@@ -88,7 +88,7 @@ Le module n’enregistre aucun hook côté boutique, aucun code court et aucun b
 
 ## Tâches en arrière-plan {#background-jobs}
 
-`BulkApplyJob` existe et écoute `aiowc_be_bulk_apply` (lots de 50).
+`BulkApplyJob` écoute `aiowc_be_bulk_apply` (lots de 50). Une modification qui porte sur plus de 50 produits est mise en file d’attente pour cette tâche, qui l’applique par lots ; une modification qui en concerne moins s’exécute dans la requête qui l’a lancée.
 
 ## Limites des droits {#entitlement-limits}
 
