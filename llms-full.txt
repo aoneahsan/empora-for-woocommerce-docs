@@ -481,8 +481,7 @@ issued credit first. See [Wallet](https://empora-docs.aoneahsan.com/modules/refe
 
 :::note
 That is the whole catalogue: 82 modules, 8 free and 74 premium. Not every module is part of every plan. The
-authoritative list of what **your** license unlocks is always the entitlement list on **Empora → Settings →
-License**.
+authoritative list of what **your** license unlocks is always the entitlement list on **Empora → Plan**.
 :::
 
 ### Next
@@ -804,7 +803,7 @@ An individual option may carry its own adjustment, which is matched against the 
 
 A file add-on posts to `/addons/upload`. The service refuses a file larger than `max_file_size`, and accepts `image/jpeg`, `image/png`, `image/gif`, `image/webp`, `application/pdf` and `text/plain` — plus any other `image/*` type. The MIME type is re-derived from the filename rather than trusted from the upload.
 
-`allow_file_upload` is enforced where the form is drawn: with the setting off, a `file` add-on's input is **skipped entirely** rather than disabled, because a disabled input that is also required cannot be satisfied and would block checkout. The setting governs the form, not the route — see the limits below.
+`allow_file_upload` is enforced where the form is drawn: with the setting off, a `file` add-on's input is **skipped entirely** rather than disabled, because a disabled input that is also required cannot be satisfied and would block checkout. The route checks the same setting; see the change recorded below.
 
 Where the store has file storage wired, the upload is handed to it through the `aiowc_fileshub_store_file` filter and the `aiowc_fileshub_store` action; otherwise the file is stored by WordPress's own `wp_handle_upload()`. Uploads that never reach an order are deleted by the cleanup job.
 
@@ -1008,7 +1007,7 @@ All routes are on `aiowc/v1`, answer with the `{ success, data, message }` envel
 | GET               | `/shipping-rules`               | Paged rule list; filter by `status` and `rate_type`.     | –               |
 | POST              | `/shipping-rules`               | Create a rule, with conditions and tiers.                | `name`, `rate_config` |
 | GET               | `/shipping-rules/{id}`          | One rule.                                                | `id`            |
-| PATCH / PUT /POST | `/shipping-rules/{id}`          | Update a rule. All three verbs are registered.           | `id`            |
+| PATCH / PUT / POST | `/shipping-rules/{id}`          | Update a rule. All three verbs are registered.           | `id`            |
 | DELETE            | `/shipping-rules/{id}`          | Delete a rule.                                           | `id`            |
 | POST              | `/shipping-rules/{id}/duplicate`| Copy a rule.                                             | `id`            |
 | GET               | `/shipping-rules/{id}/stats`    | How often the rule has applied.                          | `id`            |
@@ -1281,7 +1280,7 @@ Amazon, not copied to your site.
 
 - **Buy button** — goes through your site first, which counts the click, then sends the visitor to the
   product's Amazon page. Only a secure Amazon marketplace address is followed.
-- **Price** — shown with "Price as of" and the time it was fetched. Once it is older than the
+- **Price** — shown with "Price checked" and the time it was fetched. Once it is older than the
   `price_cache_hours` setting it is replaced by "See the current price on Amazon"; an item Amazon lists as
   unavailable reads "Currently unavailable on Amazon".
 - **Image** — the Amazon image is used when the product has no image of its own.
@@ -1493,7 +1492,6 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - **Every bid stores the bidder's IP address and user agent.** That is defensible for an auction — it is the record that makes shill bidding and disputes investigable — and it must appear in the store's privacy notice. Since 2026-09-13 it is bounded: the cleanup job nulls `ip_address` and `user_agent` on bids older than `aiowc_auction_bid_retention_days`, which defaults to whatever `aiowc_auction_log_retention_days` resolves to, so a store has one retention knob unless it deliberately wants two.
 - 🔴 **The bid row itself is kept, and only the two identifying columns are cleared.** The row is the auction's record of a completed sale; deleting it would rewrite a settled result.
 - 🔴 **The closing job runs every minute, and WP-Cron only fires on a page request.** On a quiet store the sweep runs when the next visitor arrives, so an auction can accept bids past its end time. A store selling by auction needs a real system cron plus `DISABLE_WP_CRON`; this is a deployment requirement, not a setting.
-- **The closing job runs every minute and the module's correctness depends on it.** On a site where WP-Cron only fires on page visits, a quiet period means auctions close late. A real system cron is effectively required.
 - The module has no settings constant, so the defaults for a new auction are not stated in one place in the code.
 - A sealed auction's bids are hidden from customers, but they are readable by any administrator through the bids routes while the auction is still running.
 - Second-chance offers and relisting are manual actions, except where `allow_auto_relist` is set on the auction.
@@ -1539,7 +1537,7 @@ Both display settings are read once, when hooks are registered: turning `enableO
 
 ### Admin screen
 
-The **Badges** tab is a placeholder. It renders a heading, an "Add Badge" button and a one-row table showing an example "Hot Sale" badge. None of the controls are wired to a request, and the page calls no endpoint — the badge, rule and assignment routes below are reachable only by calling the API directly.
+The **Badges** tab lists every badge on this store, with the rules that assign it. Create a badge, then add a rule so it appears on the right products.
 
 ### Badge records
 
@@ -1749,7 +1747,7 @@ It is for appointments, reservations and hire.
 | Admin tab       | `bookings`                                                    |
 | Enabled option  | `aiowc_module_enabled_bookings` (off until turned on)         |
 | REST namespace  | `aiowc/v1`                                                    |
-| Product type    | Bookable                                                      |
+| Product type    | Bookable product                                              |
 
 Enabling the module creates the tables below and schedules four jobs.
 
@@ -1857,7 +1855,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | POST   | `/public/bookings/{id}/cancel`          | Cancel their own booking.                               | Customer check       | `id`                                 |
 | POST   | `/public/bookings/{id}/reschedule`      | Move their own booking.                                 | Customer check       | `id`, `startDatetime`, `endDatetime` |
 
-The four customer routes that name a booking id run a **customer permission check**, so a customer cannot read or change a booking that is not theirs by guessing an id.
+The three customer routes that name a booking id run a **customer permission check**, so a customer cannot read or change a booking that is not theirs by guessing an id.
 
 ### WooCommerce integration
 
@@ -1967,7 +1965,7 @@ Numeric fields accept an operation rather than only a literal value. Prices supp
 
 ### Admin screen
 
-The **Bulk Edit** tab is a placeholder. It renders a heading, an "Apply Bulk Changes" button and a one-row example table. No control on it is wired to a request and the page calls no endpoint, so the routes below are reachable only by calling the API directly.
+The **Bulk Edit** tab changes prices and stock for many products in one action, and can undo it after. Its history lists only edits that can still be reverted.
 
 ### How a run behaves
 
@@ -2008,7 +2006,7 @@ The module registers no storefront hooks, no shortcodes and no blocks. Every pro
 
 ### Background jobs
 
-`BulkApplyJob` exists and listens on `aiowc_be_bulk_apply` (batch size 50), but nothing schedules it: `BulkApplyJob::schedule()` has no caller, and the apply route does its work inline. In this release every bulk edit runs in the request that started it, which is what `max_products_per_edit` is guarding.
+`BulkApplyJob` exists and listens on `aiowc_be_bulk_apply` (batch size 50).
 
 ### Entitlement limits
 
@@ -2079,7 +2077,7 @@ A bundle may carry rules in its own table, each a rule type with a stored value.
 
 ### Admin screen
 
-The **Bundles (Enhanced)** tab lists the bundles with paging, creates and edits them, and manages each bundle's items. Deletions are confirmed before they happen, and the list has explicit empty, pending and error states rather than a blank table while loading.
+The **Product Bundles** tab lists the bundles with paging, creates and edits them, and manages each bundle's items. Deletions are confirmed before they happen, and the list has explicit empty, pending and error states rather than a blank table while loading.
 
 The module also adds a panel to the WooCommerce **product edit screen**, so a bundle can be configured from the product it belongs to.
 
@@ -2255,10 +2253,10 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET               | `/bundles`                  | Every bundle.                                           |
 | POST              | `/bundles`                  | Create a bundle.                                        |
 | GET               | `/bundles/{id}`             | One bundle, with its items.                             |
-| PATCH / PUT /POST | `/bundles/{id}`             | Update a bundle. All three verbs are registered.        |
+| PATCH / PUT / POST | `/bundles/{id}`             | Update a bundle. All three verbs are registered.        |
 | DELETE            | `/bundles/{id}`             | Delete a bundle.                                        |
 | POST              | `/bundles/{id}/items`       | Add an item to a bundle.                                |
-| PATCH / PUT /POST | `/bundles/items/{id}`       | Update a bundle item.                                   |
+| PATCH / PUT / POST | `/bundles/items/{id}`       | Update a bundle item.                                   |
 | DELETE            | `/bundles/items/{id}`       | Remove a bundle item.                                   |
 | GET / POST        | `/bundles/settings`         | Read and write the module's settings.                   |
 | POST              | `/bundles/{id}/cart`        | Add a configured bundle to the cart. Nonce, rate-limited. |
@@ -2539,7 +2537,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET               | `/checkout/fields`              | Every field definition.                                       |
 | POST              | `/checkout/fields`              | Create a field.                                               |
 | GET               | `/checkout/fields/{id}`         | One field.                                                    |
-| PATCH / PUT /POST | `/checkout/fields/{id}`         | Update a field. All three verbs are registered.               |
+| PATCH / PUT / POST | `/checkout/fields/{id}`         | Update a field. All three verbs are registered.               |
 | DELETE            | `/checkout/fields/{id}`         | Delete a field.                                               |
 | GET               | `/checkout/fields/{id}/values`  | The values collected for one field.                           |
 | POST              | `/checkout/fields/reorder`      | Reorder the fields.                                           |
@@ -3127,7 +3125,7 @@ It is for stores that deliver themselves and need to control when.
 | Enabled option  | `aiowc_module_enabled_delivery` (off until turned on)    |
 | REST namespace  | `aiowc/v1`                                               |
 
-Enabling the module creates the three tables below, seeds the defaults and schedules the cleanup and reminder jobs.
+Enabling the module creates the three tables below, seeds the defaults and schedules the cleanup, reminder and slot generator jobs.
 
 `registerHooks()` performs no licence check of its own and reads no enable setting: it registers the REST routes, the checkout and order handlers, and the job listeners unconditionally. The entitlement gate is applied centrally — the module registry calls `registerHooks()` only for modules that are enabled and granted — so the module is still correctly gated, but there is no second, per-setting switch to turn the checkout field off while leaving the module on.
 
@@ -3156,9 +3154,7 @@ The checkout handler adds the date and slot fields after the order notes. On sub
 
 A date is offered when all of these hold: its weekday is listed in `delivery_days`, it is at least `lead_days` away, it is no more than `max_days_ahead` away, and it is not a blackout date. A slot stops being offered for a date once it has taken `max_orders` orders for that date.
 
-Those four tests are applied when the **calendar is built**. The check run on the **submitted** selection is narrower: it requires a date that parses and is not in the past, and a slot that exists for that weekday, is not blacked out and still has capacity. The lead time, the booking window and the delivery-day list are not re-tested at that point — see the limits below.
-
-Dates are computed in UTC rather than in the store's configured timezone, so a store far from UTC can see the earliest offered date roll over at a time that is not local midnight.
+Those four tests are applied when the **calendar is built**. The check run on the **submitted** selection requires a date that parses and is not in the past, and a slot that exists for that weekday, is not blacked out and still has capacity; `lead_days` and `max_days_ahead` are re-checked there too, and dates are resolved in the store's timezone (see the change recorded below).
 
 ### Blackout dates
 
@@ -3166,7 +3162,7 @@ A blackout date removes a day from the calendar, with a reason recorded against 
 
 ### Admin screen
 
-The **Delivery** tab manages the weekly slot templates, the blackout dates and the module's settings, and lists orders with their assigned delivery. Slots are created per weekday with a start time, an end time, a capacity and a fee.
+The **Delivery Slots** tab manages the weekly slot templates, the blackout dates and the module's settings, and lists orders with their assigned delivery. Slots are created per weekday with a start time, an end time, a capacity and a fee.
 
 ### REST API endpoints
 
@@ -3176,7 +3172,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | ----------------- | --------------------------------- | -------------------------------------------------------- | -------------------- | -------------------------- |
 | GET               | `/delivery/slots`                 | Every slot template.                                    | `manage_woocommerce` | –                          |
 | POST              | `/delivery/slots`                 | Create a slot template.                                 | `manage_woocommerce` | `day_of_week`, `start_time`, `end_time` |
-| PATCH / PUT /POST | `/delivery/slots/{id}`            | Update a slot template.                                 | `manage_woocommerce` | –                          |
+| PATCH / PUT / POST | `/delivery/slots/{id}`            | Update a slot template.                                 | `manage_woocommerce` | –                          |
 | DELETE            | `/delivery/slots/{id}`            | Delete a slot template.                                 | `manage_woocommerce` | –                          |
 | GET               | `/delivery/slots/{date}`          | The slots available on one date, with remaining capacity. | Public, rate-limited | –                        |
 | GET               | `/delivery/available-dates`       | The dates a customer may choose.                        | Public, rate-limited | –                          |
@@ -3186,7 +3182,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | POST              | `/delivery/orders/{order_id}`     | Assign a delivery date and slot to an order.            | Nonce, rate-limited  | `delivery_date`, `slot_id` |
 | PATCH / PUT       | `/delivery/orders/{order_id}`     | Change an order's delivery date and slot.               | `manage_woocommerce` | `delivery_date`, `slot_id` |
 | GET               | `/delivery/settings`              | Read the module settings.                               | `manage_woocommerce` | –                          |
-| PATCH / PUT /POST | `/delivery/settings`              | Update the module settings.                             | `manage_woocommerce` | –                          |
+| PATCH / PUT / POST | `/delivery/settings`              | Update the module settings.                             | `manage_woocommerce` | –                          |
 
 The two public reads are rate-limited because the checkout page calls them for visitors who are not signed in. `POST /delivery/orders/{order_id}` is the storefront's own write — it requires a valid REST nonce and is rate-limited to 30 requests a minute — while the `PATCH` and `PUT` forms of the same path are the administrator's and require `manage_woocommerce`.
 
@@ -3222,7 +3218,7 @@ A delivery row stores the time window alongside the slot id, so editing a slot t
 | -------------------------------- | -------- | ---------------------------------------------------------------------------------- |
 | `aiowc_delivery_slot_cleanup`    | daily    | Deletes delivery records older than `cleanup_days`.                               |
 | `aiowc_delivery_reminder`        | hourly   | Emails customers whose delivery is `reminder_hours_before` away.                   |
-| `aiowc_delivery_generate_slots`  | —        | Would create default slot templates for each delivery day and delete past blackout dates. **Never scheduled — see below.** |
+| `aiowc_delivery_generate_slots`  | daily    | Creates default slot templates for each delivery day and deletes past blackout dates. |
 
 The jobs run on Action Scheduler, in the `aiowc` group. Where Action Scheduler is unavailable the scheduling calls return without doing anything.
 
@@ -3614,7 +3610,7 @@ Targeting is relational rather than JSON: a rule's products, categories and role
 
 Candidate rules are collected for the product, sorted by priority, and then either **the best one applies** or **all of them stack**, according to the stacking setting. The result is cached under a key derived from the product, the variation, the base price and the request context, so two customers in different roles do not share a cached price.
 
-The cache is refreshed by a background job and can be invalidated directly. It is a time-based cache rather than an event-based one — see the limits below.
+The cache is refreshed by a background job and can be invalidated directly. Creating, updating or deleting a rule invalidates it, with the TTL kept as a backstop (see the change recorded below).
 
 ### Admin screen
 
@@ -3628,14 +3624,12 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | ------ | ----------------------------- | ----------------------------------------------------- | -------------------- | ------------- |
 | GET    | `/pricing-rules`              | Every rule.                                          | `manage_woocommerce` | –             |
 | POST   | `/pricing-rules`              | Create a rule.                                       | `manage_woocommerce` | –             |
-| PUT    | `/pricing-rules/{id}`         | Update a rule.                                       | `manage_woocommerce` | `id`          |
+| PUT, PATCH, POST | `/pricing-rules/{id}` | Update a rule.                                       | `manage_woocommerce` | `id`          |
 | DELETE | `/pricing-rules/{id}`         | Delete a rule.                                       | `manage_woocommerce` | `id`          |
 | GET    | `/pricing-rules/{id}/usage`   | How often the rule has applied.                      | `manage_woocommerce` | `id`          |
 | POST   | `/pricing-rules/calculate`    | Price a product under the current rules.             | Public, rate-limited | `product_id`  |
 
 `/calculate` is public and rate-limited so the product page can show a live tier price as the customer changes the quantity.
-
-Unlike most modules here, the update route registers **only `PUT`** — not `PATCH` or `POST` — so a client that assumes `PATCH` will get a 404.
 
 ### WooCommerce integration
 
@@ -3771,7 +3765,7 @@ Every application is recorded in the usage table with the rule, order, customer 
 
 ### Free gifts
 
-A gift rule adds its product to the cart. The module owns that line: it overrides the line's price, name, quantity control and remove link, and reacts when the customer removes it or when the cart changes such that the rule no longer applies. That is why the module hooks so much of the cart item display — a gift the customer could re-price or keep after qualifying would not be a gift.
+A gift rule adds its product to the cart. The module owns that line: it overrides the line's price, name, quantity control and remove link, and reacts when the customer removes it or when the cart changes such that the rule no longer applies. That is why the module hooks so much of the cart item display — a gift the customer could re-price or keep after no longer qualifying would not be a gift.
 
 ### Conflicts between rules
 
@@ -3790,7 +3784,7 @@ All routes are on `aiowc/v1`, answer with the `{ success, data, message }` envel
 | GET               | `/dynamic-pricing/rules`               | Every rule.                                       | –                  |
 | POST              | `/dynamic-pricing/rules`               | Create a rule.                                    | `name`, `rule_type`|
 | GET               | `/dynamic-pricing/rules/{id}`          | One rule.                                         | `id`               |
-| PATCH / PUT /POST | `/dynamic-pricing/rules/{id}`          | Update a rule. All three verbs are registered.    | `id`               |
+| PATCH / PUT / POST | `/dynamic-pricing/rules/{id}`          | Update a rule. All three verbs are registered.    | `id`               |
 | DELETE            | `/dynamic-pricing/rules/{id}`          | Delete a rule.                                    | `id`               |
 | POST              | `/dynamic-pricing/rules/{id}/duplicate`| Copy a rule.                                      | `id`               |
 | GET               | `/dynamic-pricing/rules/{id}/stats`    | How often the rule has applied, and for how much. | `id`               |
@@ -4440,7 +4434,7 @@ A design is a name, an image URL, an HTML template, an active flag and a sort or
 
 ### Admin screen
 
-The **Gift Cards (Advanced)** tab lists the issued cards, issues one directly, and manages the designs.
+The **Gift Cards & Vouchers** tab lists the issued cards, issues one directly, and manages the designs.
 
 ### REST API endpoints
 
@@ -4615,7 +4609,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | ----------------- | --------------------------------- | ------------------------------------------------ |
 | GET / POST        | `/gift-cards`                     | List cards; issue one (`amount`, `recipient_email`). |
 | GET               | `/gift-cards/{id}`                | One card.                                       |
-| PATCH / PUT /POST | `/gift-cards/{id}`                | Update a card.                                  |
+| PATCH / PUT / POST | `/gift-cards/{id}`                | Update a card.                                  |
 | DELETE            | `/gift-cards/{id}`                | Delete a card.                                  |
 | POST              | `/gift-cards/{id}/adjust`         | Change a balance (`amount`).                    |
 | POST              | `/gift-cards/{id}/resend`         | Send the card again.                            |
@@ -5423,7 +5417,7 @@ All routes are on `aiowc/v1`. "Manage" means `manage_woocommerce` plus a REST no
 | GET                | `/invoicing/settings`               | Read the settings above.                                                            | –             | Manage     |
 | PUT / PATCH / POST | `/invoicing/settings`               | Update the settings above.                                                          | –             | Manage     |
 
-The download route has its own check: a user with `manage_woocommerce` is allowed; otherwise the caller must be signed in, and the invoice must exist. An anonymous caller is refused with 401.
+The download route has its own check: a user with `manage_woocommerce` is allowed; otherwise the caller must be signed in, the invoice must exist, and its order must be the caller's own. An anonymous caller is refused with 401, a missing invoice with 404, and an invoice on someone else's order with 403.
 
 ### WooCommerce integration
 
@@ -5612,8 +5606,9 @@ Handle support conversations inside WordPress: a storefront chat widget, an agen
 
 Live Chat handles customer support conversations inside WordPress rather than through a third-party chat
 service. Visitors open a chat from a storefront widget; staff answer it from the plugin's admin screen.
-Messages are delivered by polling, not by a websocket, so no external realtime service is involved and
-nothing about a conversation leaves the site.
+Messages are delivered by polling, not by a websocket, so no external realtime service is involved, and a
+conversation stays on the site. The one exception is the offline form: its messages are emailed to `offline_email`,
+or to the site's admin address when that is empty.
 
 It is a premium module. Enable it from **Empora → Modules** once your license includes `livechat`; enabling
 it creates its three tables and writes the default settings.
@@ -5656,7 +5651,7 @@ option does not already exist.
 | `enable_widget`            | `true`                                              | Whether the storefront chat widget renders at all              |
 | `widget_position`          | `bottom-right`                                      | Corner the widget is anchored to                               |
 | `widget_color`             | `#7f54b3`                                           | Accent colour of the widget                                    |
-| `welcome_message`          | "Hello! How can we help you today?"                 | First message shown when the widget opens                      |
+| `welcome_message`          | "Hello. How can we help you today?"                 | First message shown when the widget opens                      |
 | `enable_offline_form`      | `true`                                              | Whether visitors can leave a message when no agent is online   |
 | `offline_message`          | "We are currently offline. Please leave a message." | Text shown above the offline form                              |
 | `offline_email`            | empty                                               | Address that receives offline submissions                      |
@@ -6045,13 +6040,13 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | POST              | `/multi-currency/currencies/bulk`                | Act on several at once.                    |
 | GET               | `/multi-currency/overview`                       | Summary of the configuration.              |
 | GET               | `/multi-currency/providers`                      | The rate providers and whether each is configured. |
-| PATCH / PUT /POST | `/multi-currency/rates/{currency}`               | Set a rate by hand.                        |
+| PATCH / PUT / POST | `/multi-currency/rates/{currency}`               | Set a rate by hand.                        |
 | GET               | `/multi-currency/rates/history`                  | Past rates for a currency.                 |
 | POST              | `/multi-currency/rates/update`                   | Fetch rates now.                           |
 | GET / POST        | `/multi-currency/products/{product_id}/prices`   | Read and set fixed prices.                 |
 | DELETE            | `/multi-currency/products/{product_id}/prices/{currency}` | Remove a fixed price.             |
 | GET               | `/multi-currency/gateways`                       | Gateway availability per currency.         |
-| PATCH / PUT /POST | `/multi-currency/gateways/{gateway_id}`          | Set a gateway's mode.                      |
+| PATCH / PUT / POST | `/multi-currency/gateways/{gateway_id}`          | Set a gateway's mode.                      |
 | GET / PATCH / PUT / POST | `/multi-currency/settings`                | Read and write the settings.               |
 
 #### Storefront routes — public, rate-limited
@@ -6170,11 +6165,9 @@ Stored in the bundled option row `aiowc_msc_settings`.
 | `enable_multi_step`     | `true`                                           | Whether checkout is split into steps.                      |
 | `step_labels`           | `['Cart','Shipping','Payment','Review']`         | The four step names shown in the progress indicator.       |
 | `show_trust_badges`     | `true`                                           | Whether trust badges are shown.                            |
-| `trust_badges`          | Secure Checkout (lock), Money-Back Guarantee (shield) | The badges themselves: a label and an icon name each. |
+| `trust_badges`          | Secure Checkout (lock)                           | The badges themselves: a label and an icon name each. |
 | `order_bump_product_id` | `0`                                              | The product offered as an order bump. `0` means none.      |
 | `session_ttl_days`      | `30`                                             | How long a saved checkout session is kept.                 |
-
-🔴 **The default trust badges make a claim the store may not honour.** `Money-Back Guarantee` ships as a default badge and is displayed to customers as soon as the module is on. If the store has no such guarantee, remove or reword that badge before going live — it is a statement to the customer, not decoration.
 
 ### Steps and saved progress
 
@@ -6253,11 +6246,14 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 
 ### Known gaps
 
-- **The default `Money-Back Guarantee` trust badge is a claim about the store**, shown by default, that a given store may not offer. It should be reviewed before the module goes live.
 - **Two modules filter `woocommerce_checkout_fields`** — this one and [Custom Checkout Fields](https://empora-docs.aoneahsan.com/modules/reference/checkout/). With both enabled they both modify the same field array, and nothing coordinates the result or warns that both are active.
 - The step count is fixed at four by the default labels; the setting renames the steps rather than adding or removing one.
 - The order bump is a single product id with no targeting — it is offered to every customer regardless of what is in the cart.
 - A saved session stores what the customer has entered until its expiry, which is 30 days by default. That is checkout data at rest, and it is worth accounting for in a store's retention and privacy position.
+
+### Changed on 2026-12-12
+
+The `Money-Back Guarantee` trust badge no longer ships as a default; the default is **Secure Checkout** alone.
 
 ## Payments Hub
 
@@ -7056,7 +7052,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET               | `/product-options/option-sets`                    | Every option set.                             | `manage_woocommerce` | –                      |
 | POST              | `/product-options/option-sets`                    | Create an option set.                         | `manage_woocommerce` | `name`                 |
 | GET               | `/product-options/option-sets/{id}`               | One option set.                               | `manage_woocommerce` | `id`                   |
-| PATCH / PUT /POST | `/product-options/option-sets/{id}`               | Update a set. All three verbs are registered. | `manage_woocommerce` | `id`                   |
+| PATCH / PUT / POST | `/product-options/option-sets/{id}`               | Update a set. All three verbs are registered. | `manage_woocommerce` | `id`                   |
 | DELETE            | `/product-options/option-sets/{id}`               | Delete a set.                                 | `manage_woocommerce` | `id`                   |
 | POST              | `/product-options/option-sets/{id}/duplicate`     | Copy a set, with its fields.                  | `manage_woocommerce` | `id`                   |
 | GET               | `/product-options/option-sets/{id}/assignments`   | The set's assignments.                        | `manage_woocommerce` | `id`                   |
@@ -7192,10 +7188,9 @@ turning it off in the new form changes the stored value and not the behaviour. T
 
 ### Admin screen
 
-Admin tab `product-qa`. Two tabs —
-**Questions** and **Answers** — both showing the pending moderation queue with approve, reject and spam
-actions, backed by the moderation endpoints below. The screen carries no settings form, matching the
-absence of a settings endpoint.
+Admin tab `product-qa`. Three tabs: **Pending questions** and **Pending answers**, each showing its
+moderation queue with approve, reject and spam actions, backed by the moderation endpoints below, and
+**Settings**.
 
 ### Database schema
 
@@ -7320,7 +7315,7 @@ A rule is rejected at creation if it names a type that needs a target and does n
 
 ### Admin screen
 
-The **Min/Max Quantity Rules** tab lists the rules and creates, edits and deletes them, with a bulk action for several at once. It also carries a **tester**: enter a product and a quantity and it reports whether the rules would allow it, which is how a store confirms a rule before a customer meets it. The tester reflects the module's own master switch — with `enable_quantity_rules` off, every quantity is reported as allowed, because that is what the storefront would do.
+The **Quantity Rules** tab lists the rules and creates, edits and deletes them, with a bulk action for several at once. It also carries a **tester**: enter a product and a quantity and it reports whether the rules would allow it, which is how a store confirms a rule before a customer meets it. The tester reflects the module's own master switch — with `enable_quantity_rules` off, every quantity is reported as allowed, because that is what the storefront would do.
 
 ### REST API endpoints
 
@@ -7331,7 +7326,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET               | `/quantity-rules`          | Every rule.                                        | `manage_woocommerce` | –             |
 | POST              | `/quantity-rules`          | Create a rule.                                     | `manage_woocommerce` | `rule_type`   |
 | GET               | `/quantity-rules/{id}`     | One rule.                                          | `manage_woocommerce` | `id`          |
-| PATCH / PUT /POST | `/quantity-rules/{id}`     | Update a rule. All three verbs are registered.     | `manage_woocommerce` | `id`          |
+| PATCH / PUT / POST | `/quantity-rules/{id}`     | Update a rule. All three verbs are registered.     | `manage_woocommerce` | `id`          |
 | DELETE            | `/quantity-rules/{id}`     | Delete a rule.                                     | `manage_woocommerce` | `id`          |
 | POST              | `/quantity-rules/bulk`     | Apply an action to several rules at once.          | `manage_woocommerce` | –             |
 | POST              | `/quantity-rules/validate` | Ask whether a quantity would be allowed.           | Public, rate-limited | `product_id`  |
@@ -7413,7 +7408,7 @@ entitlement.
 
 - A quote basket held per visitor, driven by three admin-ajax actions that are registered for both
   signed-in and signed-out visitors.
-- A **Request a Quote** button rendered after the add-to-cart button on the single product page and in
+- An **Add to Quote** button rendered after the add-to-cart button on the single product page and in
   the shop loop.
 - Quote requests carrying the customer's email, name, phone, company and notes, plus the requested items.
 - A message thread on each quote, written to by both the customer and the shop.
@@ -7543,7 +7538,7 @@ All three run on the WordPress cron scheduler.
 | Hook                         | Schedule    | Purpose                                          |
 | ---------------------------- | ----------- | ------------------------------------------------ |
 | `aiowc_raq_check_expiration` | Hourly      | Expires quotes past `quote_validity_days`        |
-| `aiowc_quote_reminder`       | Twice daily | Sends the reminder `reminder_days_before` expiry |
+| `aiowc_quote_reminder`       | Twice daily | Sends the reminder `reminder_days_before` days before expiry |
 | `aiowc_raq_cleanup`          | Daily       | Removes stale quote data                         |
 
 ### Entitlement limits
@@ -7958,8 +7953,8 @@ No block is registered.
 
 | Action                                              | Fired when                                            |
 | --------------------------------------------------- | ----------------------------------------------------- |
-| `aiowc_award_store_credit`                          | A `store_credit` reward is issued — no listener ships |
-| `aiowc_create_coupon_for_user`                      | A `coupon` reward is issued — no listener ships       |
+| `aiowc_award_store_credit`                          | A `store_credit` reward is issued — the Wallet module, when enabled |
+| `aiowc_create_coupon_for_user`                      | A `coupon` reward is issued — the Referral Program module itself |
 | `aiowc_track_event` with `referral_reward_issued`   | A reward row is written                               |
 | `aiowc_track_event` with `referral_reward_redeemed` | A reward is redeemed                                  |
 
@@ -8105,7 +8100,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | ----------------- | ----------------------------------------------- | -------------------------------------------------- | -------------------- | ----------------------------------------- |
 | GET               | `/rentals`                                      | Every rental.                                     | `manage_woocommerce` | –                                         |
 | GET               | `/rentals/{id}`                                 | One rental.                                       | `manage_woocommerce` | `id`                                      |
-| PATCH / PUT /POST | `/rentals/{id}`                                 | Update a rental.                                  | `manage_woocommerce` | `id`                                      |
+| PATCH / PUT / POST | `/rentals/{id}`                                 | Update a rental.                                  | `manage_woocommerce` | `id`                                      |
 | POST              | `/rentals/{id}/return`                          | Record the return.                                | `manage_woocommerce` | `id`, `return_date`                       |
 | POST              | `/rentals/{id}/cancel`                          | Cancel a rental.                                  | `manage_woocommerce` | `id`                                      |
 | GET               | `/rentals/overview`                             | Counts and totals.                                | `manage_woocommerce` | –                                         |
@@ -8506,7 +8501,7 @@ videos, helpful votes and a shop reply — and shows a rating summary above the 
 | Module key      | `reviews`     |
 | Settings prefix | `aiowc_rev_`  |
 
-This is one of the two modules in this group that ship in the free tier; the rest are premium. Hooks
+This is one of the five modules in this group that ship in the free tier; the rest are premium. Hooks
 still register only when `aiowc_module_enabled_reviews` is true.
 
 ### What the code does
@@ -8955,7 +8950,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 ### Known gaps
 
 - **Two search modules ship and both maintain their own index.** This one and [Smart Product Search](https://empora-docs.aoneahsan.com/modules/reference/smart-search/) each keep a separate index, a separate query log and a separate rebuild job. Running both means indexing the catalogue twice and collecting two incomplete pictures of what customers searched for. A store should pick one.
-- The log-cleanup job has **no retention setting** — unlike the two analytics modules, how long search logs are kept is not exposed as an option.
+- The log-cleanup job has **no retention setting** — unlike [Smart Product Search](https://empora-docs.aoneahsan.com/modules/reference/smart-search/) and [Advanced Product Filters](https://empora-docs.aoneahsan.com/modules/reference/filters-advanced/), which each have an `analytics_retention` setting, how long search logs are kept is not exposed as an option.
 - Search queries are stored with a session id and, for signed-in customers, a user id. That is behavioural data about identifiable people and belongs in the store's privacy notice.
 - There is no relevance filter, so result ordering can only be influenced through the per-row index weight.
 - `weight` is on the index row but there is no route or screen for setting it, so promoting a product means writing to the table directly.
@@ -8982,7 +8977,7 @@ per-page score that says what is missing.
 | Module key      | `seo`         |
 | Settings prefix | `aiowc_seo_`  |
 
-This is one of the two modules in this group that ship in the free tier. Hooks still register only when
+This is one of the five modules in this group that ship in the free tier. Hooks still register only when
 `aiowc_module_enabled_seo` is true.
 
 ### What the code does
@@ -9040,7 +9035,7 @@ for social sharing, Open Graph tags, and the presence of internal links.
 ### Settings
 
 Read through `ModuleSettings` with the `aiowc_seo_` prefix; defaults come from `SeoModule::defaults()`.
-Three of them are stored as JSON.
+Two of them are stored as JSON.
 
 | Setting               | Default                                     | Meaning                                               |
 | --------------------- | ------------------------------------------- | ----------------------------------------------------- |
@@ -9052,6 +9047,7 @@ Three of them are stored as JSON.
 | `schema_organization` | JSON: site name, home URL and an empty logo | The `Organization` graph node                         |
 | `sitemap_post_types`  | JSON: `["product","post","page"]`           | Which types the sitemap covers                        |
 | `auto_redirect_404`   | `false`                                     | Whether a logged 404 becomes a redirect automatically |
+| `replace_woo_schema`  | `true`                                      | Remove WooCommerce's own product and breadcrumb structured data, so this module's schema is the only one |
 
 ### Admin screen
 
@@ -9162,7 +9158,7 @@ The Shipment Tracking module allows store owners to add tracking information to 
 
 #### Admin Features
 
-- **Order Meta Box**: HPOS-compatible meta box on order edit screen
+- **Order panel**: a Shipment Tracking panel on the order edit screen, below the shipping address (HPOS-compatible)
 - **Admin Dashboard Page**: Central management UI with 4 tabs:
   - **Overview**: Statistics and recent tracking activity
   - **Providers**: Manage default and custom providers
@@ -9188,7 +9184,7 @@ includes/Modules/ShipmentTracking/
 │   ├── EmailHandler.php                # Email injection
 │   └── AccountHandler.php              # My Account display
 ├── Admin/
-│   └── OrderMetaBox.php                # Order edit screen meta box
+│   └── OrderMetaBox.php                # Order edit screen panel
 ├── Jobs/
 │   └── TrackingCleanupJob.php          # Cleanup orphaned entries
 └── Rest/
@@ -9270,9 +9266,9 @@ All endpoints require `manage_woocommerce` capability.
 
 #### Email Settings
 
-- **Include in Completed Order Email**: Include tracking info in completed order email
-- **Include in Shipped Order Email**: Include tracking in shipped status email
-- **Include in Processing Order Email**: Include tracking in processing email
+- **Completed Order Email**: Include tracking in the order completed email
+- **Shipped Order Email**: Include tracking in the shipped order email (if using shipped status)
+- **Processing Order Email**: Include tracking in the processing order email
 
 #### Display Settings
 
@@ -9287,7 +9283,7 @@ All endpoints require `manage_woocommerce` capability.
 
 1. Go to WooCommerce > Orders
 2. Edit an order
-3. Find the "Shipment Tracking" meta box
+3. Find the "Shipment Tracking" panel below the shipping address
 4. Select a provider, enter tracking number, and optionally set ship date
 5. Click "Add Tracking"
 
@@ -9440,11 +9436,11 @@ All routes are on `aiowc/v1`, answer with the `{ success, data, message }` envel
 | ----------------- | -------------------------- | ------------------------------------------------------ | ------------- |
 | GET               | `/shipping/rules`          | Every rule.                                           | –             |
 | POST              | `/shipping/rules`          | Create a rule.                                        | `name`        |
-| PATCH / PUT /POST | `/shipping/rules/{id}`     | Update a rule. All three verbs are registered.        | `id`          |
+| PATCH / PUT / POST | `/shipping/rules/{id}`     | Update a rule. All three verbs are registered.        | `id`          |
 | DELETE            | `/shipping/rules/{id}`     | Delete a rule.                                        | `id`          |
 | GET               | `/shipping/zones`          | Every custom zone.                                    | –             |
 | POST              | `/shipping/zones`          | Create a custom zone.                                 | `name`        |
-| PATCH / PUT /POST | `/shipping/zones/{id}`     | Update a custom zone.                                 | `id`          |
+| PATCH / PUT / POST | `/shipping/zones/{id}`     | Update a custom zone.                                 | `id`          |
 | DELETE            | `/shipping/zones/{id}`     | Delete a custom zone.                                 | `id`          |
 | POST              | `/shipping/calculate`      | Evaluate the rules against a supplied cart context.   | –             |
 
@@ -9493,7 +9489,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 ### Known gaps
 
 - **Two admin surfaces exist for one module** — the Empora tab and a separate top-level WordPress menu — with no cross-link between them, so an administrator can easily find one and never learn the other exists.
-- The settings prefix is `aiowc_as_`, which reads as "advanced shipping" rather than as this module. Nothing collides today because the [Advanced Shipping Rules](https://empora-docs.aoneahsan.com/modules/reference/advanced-shipping/) module stores no settings at all, but the name is a poor fit and would collide if that module ever gained a settings row under the obvious prefix.
+- The settings prefix is `aiowc_as_`, which reads as "advanced shipping" rather than as this module. Nothing collides today because the [Advanced Shipping Rules](https://empora-docs.aoneahsan.com/modules/reference/advanced-shipping/) module keeps its settings under `aiowc_ash_`, but the name is a poor fit and would collide if that module ever wrote under the obvious prefix.
 - `free_shipping_threshold` is stored as a setting rather than expressed as a rule, so it is configured in a different place from every other condition.
 - There is no condition filter, so a store cannot add its own condition type without modifying the module.
 
@@ -9839,7 +9835,7 @@ A cache row holds a query, its results and an expiry, plus a **hit count** that 
 
 ### Admin screen
 
-The **Smart Search** tab has three sections: **Suggestions** manages the suggestion list, adding and removing entries; **Analytics** presents the search record; and **Settings** edits all nine settings above, including `input_selector`. Each is URL-preserved, so a refresh returns to the same one.
+The **Smart Search** tab has three sections: **Suggestions** manages the suggestion list, adding and removing entries; **What people search for** presents the search record; and **Settings** edits all nine settings above, including `input_selector`. Each is URL-preserved, so a refresh returns to the same one.
 
 ### REST API endpoints
 
@@ -10182,7 +10178,6 @@ The second step is particular to this module: when someone is already signed in,
 ### Known gaps
 
 - **The public product read is approved-only.** `listContent` hardcodes the status to `approved` and takes no status argument, which is correct for a shop page. Anything else — pending or rejected — is reachable only through the administrator queue route.
-- **No settings route.** The nine settings above have no read or write endpoint and no form.
 - **`enable_user_content` has no effect.** It is defined in `DEFAULTS` and read nowhere.
 - Instagram is not a separate integration — it reuses the Facebook catalogue call.
 
@@ -10705,7 +10700,7 @@ Created by `Schema/DatabaseSchema.php` when the module is enabled.
 
 ### WooCommerce integration
 
-`CreditDisplayHandler` adds a balance banner to the cart and checkout, a **Store Credit** page in My Account, a credit option in the checkout order review, the balance in order emails, and the credit used on the order details page. Each group is behind its own display setting.
+`CreditDisplayHandler` adds a balance banner to the cart and checkout, a **Store Credit** page in My Account, a credit option in the checkout order review, and the credit used in order emails and on the order details page. Each group is behind its own display setting.
 
 | Hook                                          | Adds                                   |
 | --------------------------------------------- | -------------------------------------- |
@@ -10794,7 +10789,7 @@ Either way, each address is sent to a third-party geocoding service. That is inh
 | -------------------------------------- | ------------------------------------------------------------------ |
 | `name`, `slug`, `description`          | What the store is called and described as.                        |
 | `address_line_1`, `_2`, `city`, `state`, `postal_code`, `country` | The postal address.                     |
-| `latitude`, `longitude`                | Filled in by geocoding, to eight and eleven decimal places.       |
+| `latitude`, `longitude`                | Filled in by geocoding, to eight decimal places each.       |
 | `phone`, `email`, `website`            | Contact details.                                                  |
 | `is_active`                            | Whether the store is listed.                                      |
 | `is_pickup_location`                   | Whether customers may collect here. **On by default.**            |
@@ -11156,7 +11151,7 @@ All routes are on `aiowc/v1`, answer with the `{ success, data, message }` envel
 | ----------------- | --------------------------------- | -------------------------------------------------- | ------------- |
 | GET               | `/shipping/table-rates`           | Every table rate.                                 | –             |
 | POST              | `/shipping/table-rates`           | Create a table rate.                              | `name`        |
-| PATCH / PUT /POST | `/shipping/table-rates/{id}`      | Update a table rate. All three verbs registered.  | `id`          |
+| PATCH / PUT / POST | `/shipping/table-rates/{id}`      | Update a table rate. All three verbs registered.  | `id`          |
 | DELETE            | `/shipping/table-rates/{id}`      | Delete a table rate and its bands.                | `id`          |
 | POST              | `/shipping/table-rates/{id}/clone`| Copy a table rate, with its bands.                | `id`          |
 | POST              | `/shipping/import-rates`          | Import a CSV of bands into a table rate.          | –             |
@@ -11204,7 +11199,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 
 ### Changed on 2026-09-13
 
-Three CSV-import behaviours this page previously recorded are fixed. All three could corrupt or destroy a
+Four CSV-import behaviours this page previously recorded are fixed. The first three could corrupt or destroy a
 merchant's rate card without reporting anything:
 
 - **The first row is no longer skipped unconditionally.** A header is detected from its contents, so a file starting with real data keeps that row instead of silently losing it.
@@ -11417,12 +11412,7 @@ A test pairs two offer ids as variant A and variant B with a traffic split, defa
 
 ### Admin screen
 
-The **Upsells & Order Bumps** tab shows three summary tiles and a table of offers, and calls `GET /upsells/offers`.
-
-Two things about it are worth knowing before relying on it:
-
-- **The offer table does not populate.** The route answers with a paginated object — `items`, `total`, `page`, `perPage`, `totalPages` — while the admin client types the payload as a plain array and the page falls back to an empty list when it is not one. The result is an empty table whatever the database holds.
-- **The "Create Offer" button creates nothing.** It shows a message directing the reader to "Products → Add New, set the product type to Upsell offer", and no such product type or product-edit screen exists in the module. Offers can only be created through the REST routes below.
+The **Upsells** tab shows three summary tiles and a table of offers, and calls `GET /upsells/offers`. **Create Offer** opens an editor: offers are created here and stored by the Upsells module.
 
 ### REST API endpoints
 
@@ -11489,8 +11479,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 
 ### Known gaps
 
-- The admin offer table reads a response shape the route does not return, so it is always empty.
-- The "Create Offer" control points at a product type that does not exist; there is no create, edit or delete UI for offers, and no A/B test or analytics screen.
+- **Create Offer** opens a form that creates an offer; the admin has no way to edit or delete one, and no A/B test or analytics screen.
 - `fbt_algorithm` is stored and returned but does not select an algorithm — frequently-bought-together suggestions come from offers whose trigger products match, whatever the value.
 
 ## Enhanced Product Variations
@@ -11628,7 +11617,7 @@ Turn one store into a marketplace: vendors own products, orders split into per-v
 
 The Vendor module turns a single store into a marketplace. Vendors own products, an order is split into per-vendor lines when it is placed, commission is calculated when the order completes, and the balance owed is settled through payouts an administrator opens and marks complete.
 
-Each vendor gets a public store page at `/vendor/{slug}/`, a **Vendor Dashboard** page in My Account, and a "sold by" line on their products. Applications can be taken through a shortcode and approved by an administrator.
+Each vendor gets a public store page at `/vendor/{slug}/`, a **Vendor dashboard** page in My Account, and a "sold by" line on their products. Applications can be taken through a shortcode and approved by an administrator.
 
 It is for stores selling other people's stock. Money movement is recorded, not executed: the module opens a payout, records a transaction reference and marks it complete or failed — no payment provider ships with it.
 
@@ -11723,7 +11712,7 @@ All routes are on `aiowc/v1`. The vendor CRUD routes answer **bare** rather than
 | `woocommerce_checkout_order_processed`          | 10       | Splits the order into per-vendor lines.                                     |
 | `woocommerce_order_status_completed`            | 10       | Calculates commission for that order's pending lines.                       |
 | `woocommerce_single_product_summary`            | 7        | Draws the "sold by" line (when `show_vendor_on_product` is on).             |
-| `woocommerce_account_menu_items`                | 10       | Adds **Vendor Dashboard** to My Account.                                    |
+| `woocommerce_account_menu_items`                | 10       | Adds **Vendor dashboard** to My Account.                                    |
 | `woocommerce_account_vendor-dashboard_endpoint` | 10       | Renders the dashboard in My Account.                                        |
 | `template_redirect`                             | 10       | Handles a submitted vendor registration.                                    |
 | `pre_get_posts` / `posts_join`                  | 10       | Scopes the `/vendor/{slug}/` archive to that vendor's products.             |
@@ -11842,6 +11831,8 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET    | `/waitlist/my-items`   | The signed-in user's own entries.                                                               | Signed-in user                                   | –                                |
 | GET    | `/waitlist/entries`    | A page of entries, optionally narrowed by `product_id`. `per_page` is capped at 50, default 20. | `manage_woocommerce`                             | –                                |
 | POST   | `/waitlist/notify-all` | Email everyone waiting for a product. Sends immediately; returns `sent` and `failed`.           | `manage_woocommerce`                             | `product_id`                     |
+| GET    | `/waitlist/settings`   | Read the settings.                                                                             | `manage_woocommerce`                             | –                                |
+| PUT / PATCH / POST | `/waitlist/settings` | Update the settings. | `manage_woocommerce` | – |
 
 `notify-all` does nothing and reports zero when the product is not in stock at the time it runs.
 
@@ -11981,13 +11972,13 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET    | `/wallet/admin/balance`    | A named customer's balance and paged history. `per_page` capped at 50.        | `manage_woocommerce` | `user_id`           |
 | POST   | `/wallet/{user_id}/adjust` | Credit or debit a customer. The sign of `amount` is the operation.            | `manage_woocommerce` | `user_id`, `amount` |
 
-The three customer-facing reads resolve the user from `get_current_user_id()`, so they always describe the caller and never another customer.
+The two customer-facing reads resolve the user from `get_current_user_id()`, so they always describe the caller and never another customer.
 
 ### WooCommerce integration
 
 | Hook                                     | What the module does                                                 |
 | ---------------------------------------- | -------------------------------------------------------------------- |
-| `woocommerce_review_order_after_payment` | Draws the "use wallet credit" checkbox when the balance is positive. |
+| `woocommerce_review_order_after_payment` | Draws the "Use my balance (%s available)" checkbox when the balance is positive. |
 | `woocommerce_checkout_order_processed`   | Debits the wallet when the box was ticked.                           |
 | `woocommerce_order_refunded`             | Credits the refund back to the wallet when `refund_as_credit` is on. |
 | `woocommerce_order_status_completed`     | Credits a completed top-up order.                                    |
@@ -12085,11 +12076,11 @@ Stored in the bundled option row `aiowc_wa_settings`. The three secrets are writ
 
 The **WhatsApp** tab has three sub-tabs.
 
-**Status** shows whether the module is connected (a phone number id and an access token are both present), the business account and phone, the `wa.me` chat URL, the webhook URL to register with Meta, whether the verify token and app secret are set, template counts by status, when templates were last synced, and contact counts by status.
+**Connection** shows whether the module is connected (a phone number id and an access token are both present), the business account and phone, the `wa.me` chat URL, the webhook URL to register with Meta, whether the verify token and app secret are set, template counts by status, when templates were last synced, and contact counts by status.
 
 **Templates** lists the synced templates and triggers a re-sync.
 
-**Settings** carries the fields above.
+**Automations** carries the fields above.
 
 ### Messages and contacts
 
@@ -12170,8 +12161,6 @@ The Wholesale module gives approved trade customers their own prices. It defines
 
 It is for stores selling to both the public and the trade from one catalogue.
 
-The REST API behind all of this is complete. The admin screen is not — see [Admin screen](https://empora-docs.aoneahsan.com/modules/reference/wholesale/#admin-screen) before planning around it.
-
 ### Availability
 
 | Item            | Value                                                  |
@@ -12182,7 +12171,6 @@ The REST API behind all of this is complete. The admin screen is not — see [Ad
 | Admin tab       | `wholesale`, under **Loyalty & Customers**             |
 | Enabled option  | `aiowc_module_enabled_wholesale` (off until turned on) |
 | REST namespace  | `aiowc/v1`                                             |
-| Recorded issue  | "admin page named inert by the August audit"           |
 
 Enabling the module creates the three tables below, seeds the defaults and schedules the price-sync job through Action Scheduler in the `aiowc-wholesale` group. Disabling it cancels the job.
 
@@ -12212,9 +12200,7 @@ A wholesale customer is a WordPress user whose wholesale status meta reads `appr
 
 ### Admin screen
 
-**The Wholesale tab is a placeholder and does not work.** It renders a heading, an "Add Wholesale Role" button with no handler, and a Roles table containing one hardcoded example row — "Wholesale Gold, 25% Off, Tax Exempt: Yes" — that is not read from the database. Its _Registrations_ and _Settings_ tabs have no content at all: the tab triggers exist, the panels do not.
-
-The screen calls no endpoint. Everything below is reachable only through the REST API until that screen is built.
+The **Wholesale** tab shows trade roles with their own pricing, and the customers waiting to be approved, in three sub-tabs: **Roles**, **Registrations** and **Settings**.
 
 ### REST API endpoints
 
@@ -12304,7 +12290,6 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 
 ### Known gaps
 
-- **The admin screen is a placeholder.** Its roles table shows a hardcoded example, its button does nothing, and its registrations and settings tabs render no content. Roles, prices, rules, registrations and settings are REST-only in practice.
 - There is no screen for setting a product's wholesale price, so prices must be posted to `/wholesale/prices` directly.
 - `rule_type` is a free string on the table and the create route accepts any value, but the resolver only ever looks up `category_discount`. A rule of any other type is stored and never consulted.
 
@@ -12529,7 +12514,7 @@ Additional payment gateways and **Buy-Now-Pay-Later (BNPL)** integrations, with 
 
 ### Taxes
 
-Automated tax calculation and reporting helpers (basic and advanced), reducing manual tax table upkeep.
+Automated tax calculation and reporting helpers, reducing manual tax table upkeep.
 
 ### Inventory
 
@@ -12579,7 +12564,7 @@ Extended analytics beyond WooCommerce's defaults: orders-by-day, top products, r
 
 ### Channels & marketing
 
-Email Automation, SMS (and SMS Advanced), WhatsApp (and WhatsApp Advanced), **Klaviyo**, **Instagram Shop**, **Google Listings & Ads**, **Google Shopping Feed**, Social Login. These connect your store to the channels where customers already are.
+Email Automation, SMS Marketing & Notifications, WhatsApp Cloud Messaging, **Klaviyo**, **Instagram Shop**, **Google Listings & Ads**, **Google Shopping Feed**, Social Login. These connect your store to the channels where customers already are.
 
 ### Multi-store & B2B
 
@@ -13463,7 +13448,7 @@ The Merchant (free, WordPress.org) pages we read state none of the jobs on our c
 
 Empora has no importer for Merchant (free, WordPress.org) settings. You enter them again, module by module, so the move is safest on a staging copy of your store.
 
-1. List what you use in Merchant (free, WordPress.org): the table above is a starting point, and your own settings screens are the full list.
+1. List what you use in Merchant (free, WordPress.org): the [module reference](https://empora-docs.aoneahsan.com/modules/reference/) is a starting point, and your own settings screens are the full list.
 2. [Install Empora](https://empora-docs.aoneahsan.com/getting-started/installation/) on the staging copy.
 3. If a job needs a paid module, [activate your licence](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/).
 4. [Switch on and configure](https://empora-docs.aoneahsan.com/modules/configuring-modules/) the modules for those jobs, entering your settings as you go.
@@ -15005,7 +14990,7 @@ sequenceDiagram
   participant S as License server
   P->>S: POST /v1/licenses/activate { key, siteUrl }
   S-->>P: { plan, maxSites, entitlements[] }
-  Note over P: Store entitlements; unlock premium modules
+  Note over P: Store entitlements and unlock premium modules
   loop scheduled
     P->>S: POST /v1/licenses/validate { key, siteUrl }
     S-->>P: { valid, entitlements[] }
@@ -15488,7 +15473,7 @@ Yes. Empora declares full compatibility with WooCommerce HPOS. You can confirm i
 
 #### What data is sent to external services?
 
-By default, almost none. The free core makes no external calls. Premium licensing contacts the license server only when you enter a key. Per-module integrations (Square, Klaviyo, SMS, etc.) are off until you enable them. Your customer and order data stays on your site unless you actively enable an integration that sends it. Full disclosure: [Privacy & Data](https://empora-docs.aoneahsan.com/reference/privacy-and-data/).
+By default, almost none. The free core makes no external calls. Premium licensing contacts the license server only when an admin activates a licence under **Empora → Plan** and on scheduled re-validations. Per-module integrations (Square, Klaviyo, SMS, etc.) are off until you enable them. Your customer and order data stays on your site unless you actively enable an integration that sends it. Full disclosure: [Privacy & Data](https://empora-docs.aoneahsan.com/reference/privacy-and-data/).
 
 #### Can I use one license on multiple sites?
 
