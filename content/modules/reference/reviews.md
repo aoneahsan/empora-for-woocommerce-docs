@@ -25,7 +25,7 @@ videos, helpful votes and a shop reply — and shows a rating summary above the 
 | Module key      | `reviews`     |
 | Settings prefix | `aiowc_rev_`  |
 
-This is one of the two modules in this group that ship in the free tier; the rest are premium. Hooks
+This is one of the five modules in this group that ship in the free tier; the rest are premium. Hooks
 still register only when `aiowc_module_enabled_reviews` is true.
 
 ## What the code does {#what-the-code-does}

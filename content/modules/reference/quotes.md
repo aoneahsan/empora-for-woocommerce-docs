@@ -163,7 +163,7 @@ All three run on the WordPress cron scheduler.
 | Hook                         | Schedule    | Purpose                                          |
 | ---------------------------- | ----------- | ------------------------------------------------ |
 | `aiowc_raq_check_expiration` | Hourly      | Expires quotes past `quote_validity_days`        |
-| `aiowc_quote_reminder`       | Twice daily | Sends the reminder `reminder_days_before` expiry |
+| `aiowc_quote_reminder`       | Twice daily | Sends the reminder `reminder_days_before` days before expiry |
 | `aiowc_raq_cleanup`          | Daily       | Removes stale quote data                         |
 
 ## Entitlement limits {#entitlement-limits}

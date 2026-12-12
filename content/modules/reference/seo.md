@@ -25,7 +25,7 @@ per-page score that says what is missing.
 | Module key      | `seo`         |
 | Settings prefix | `aiowc_seo_`  |
 
-This is one of the two modules in this group that ship in the free tier. Hooks still register only when
+This is one of the five modules in this group that ship in the free tier. Hooks still register only when
 `aiowc_module_enabled_seo` is true.
 
 ## What the code does {#what-the-code-does}
@@ -83,7 +83,7 @@ for social sharing, Open Graph tags, and the presence of internal links.
 ## Settings {#settings}
 
 Read through `ModuleSettings` with the `aiowc_seo_` prefix; defaults come from `SeoModule::defaults()`.
-Three of them are stored as JSON.
+Two of them are stored as JSON.
 
 | Setting               | Default                                     | Meaning                                               |
 | --------------------- | ------------------------------------------- | ----------------------------------------------------- |

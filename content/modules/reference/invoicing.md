@@ -78,7 +78,7 @@ All routes are on `aiowc/v1`. "Manage" means `manage_woocommerce` plus a REST no
 | GET                | `/invoicing/settings`               | Read the settings above.                                                            | –             | Manage     |
 | PUT / PATCH / POST | `/invoicing/settings`               | Update the settings above.                                                          | –             | Manage     |
 
-The download route has its own check: a user with `manage_woocommerce` is allowed; otherwise the caller must be signed in, and the invoice must exist. An anonymous caller is refused with 401.
+The download route has its own check: a user with `manage_woocommerce` is allowed; otherwise the caller must be signed in, the invoice must exist, and its order must be the caller's own. An anonymous caller is refused with 401, a missing invoice with 404, and an invoice on someone else's order with 403.
 
 ## WooCommerce integration {#woocommerce-integration}
 
