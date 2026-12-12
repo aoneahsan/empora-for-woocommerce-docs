@@ -64,6 +64,8 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET    | `/waitlist/my-items`   | The signed-in user's own entries.                                                               | Signed-in user                                   | –                                |
 | GET    | `/waitlist/entries`    | A page of entries, optionally narrowed by `product_id`. `per_page` is capped at 50, default 20. | `manage_woocommerce`                             | –                                |
 | POST   | `/waitlist/notify-all` | Email everyone waiting for a product. Sends immediately; returns `sent` and `failed`.           | `manage_woocommerce`                             | `product_id`                     |
+| GET    | `/waitlist/settings`   | Read the settings.                                                                             | `manage_woocommerce`                             | –                                |
+| PUT / PATCH / POST | `/waitlist/settings` | Update the settings. | `manage_woocommerce` | – |
 
 `notify-all` does nothing and reports zero when the product is not in stock at the time it runs.
 

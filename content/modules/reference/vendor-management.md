@@ -13,7 +13,7 @@ format: md
 
 The Vendor module turns a single store into a marketplace. Vendors own products, an order is split into per-vendor lines when it is placed, commission is calculated when the order completes, and the balance owed is settled through payouts an administrator opens and marks complete.
 
-Each vendor gets a public store page at `/vendor/{slug}/`, a **Vendor Dashboard** page in My Account, and a "sold by" line on their products. Applications can be taken through a shortcode and approved by an administrator.
+Each vendor gets a public store page at `/vendor/{slug}/`, a **Vendor dashboard** page in My Account, and a "sold by" line on their products. Applications can be taken through a shortcode and approved by an administrator.
 
 It is for stores selling other people's stock. Money movement is recorded, not executed: the module opens a payout, records a transaction reference and marks it complete or failed — no payment provider ships with it.
 
@@ -108,7 +108,7 @@ All routes are on `aiowc/v1`. The vendor CRUD routes answer **bare** rather than
 | `woocommerce_checkout_order_processed`          | 10       | Splits the order into per-vendor lines.                                     |
 | `woocommerce_order_status_completed`            | 10       | Calculates commission for that order's pending lines.                       |
 | `woocommerce_single_product_summary`            | 7        | Draws the "sold by" line (when `show_vendor_on_product` is on).             |
-| `woocommerce_account_menu_items`                | 10       | Adds **Vendor Dashboard** to My Account.                                    |
+| `woocommerce_account_menu_items`                | 10       | Adds **Vendor dashboard** to My Account.                                    |
 | `woocommerce_account_vendor-dashboard_endpoint` | 10       | Renders the dashboard in My Account.                                        |
 | `template_redirect`                             | 10       | Handles a submitted vendor registration.                                    |
 | `pre_get_posts` / `posts_join`                  | 10       | Scopes the `/vendor/{slug}/` archive to that vendor's products.             |

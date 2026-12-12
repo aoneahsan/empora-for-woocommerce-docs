@@ -127,7 +127,7 @@ Created by `Schema/DatabaseSchema.php` when the module is enabled.
 
 ## WooCommerce integration {#woocommerce-integration}
 
-`CreditDisplayHandler` adds a balance banner to the cart and checkout, a **Store Credit** page in My Account, a credit option in the checkout order review, the balance in order emails, and the credit used on the order details page. Each group is behind its own display setting.
+`CreditDisplayHandler` adds a balance banner to the cart and checkout, a **Store Credit** page in My Account, a credit option in the checkout order review, and the credit used in order emails and on the order details page. Each group is behind its own display setting.
 
 | Hook                                          | Adds                                   |
 | --------------------------------------------- | -------------------------------------- |

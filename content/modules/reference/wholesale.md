@@ -15,8 +15,6 @@ The Wholesale module gives approved trade customers their own prices. It defines
 
 It is for stores selling to both the public and the trade from one catalogue.
 
-The REST API behind all of this is complete. The admin screen is not — see [Admin screen](#admin-screen) before planning around it.
-
 ## Availability {#availability}
 
 | Item            | Value                                                  |
@@ -27,7 +25,6 @@ The REST API behind all of this is complete. The admin screen is not — see [Ad
 | Admin tab       | `wholesale`, under **Loyalty & Customers**             |
 | Enabled option  | `aiowc_module_enabled_wholesale` (off until turned on) |
 | REST namespace  | `aiowc/v1`                                             |
-| Recorded issue  | "admin page named inert by the August audit"           |
 
 Enabling the module creates the three tables below, seeds the defaults and schedules the price-sync job through Action Scheduler in the `aiowc-wholesale` group. Disabling it cancels the job.
 

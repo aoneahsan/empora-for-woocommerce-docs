@@ -129,6 +129,5 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 
 ## Known gaps {#known-gaps}
 
-- The admin offer table reads a response shape the route does not return, so it is always empty.
-- The "Create Offer" control points at a product type that does not exist; there is no create, edit or delete UI for offers, and no A/B test or analytics screen.
+- **Create Offer** opens a form that creates an offer; the admin has no way to edit or delete one, and no A/B test or analytics screen.
 - `fbt_algorithm` is stored and returned but does not select an algorithm — frequently-bought-together suggestions come from offers whose trigger products match, whatever the value.
