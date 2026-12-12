@@ -62,7 +62,7 @@ A rule is rejected at creation if it names a type that needs a target and does n
 
 ## Admin screen {#admin-screen}
 
-The **Min/Max Quantity Rules** tab lists the rules and creates, edits and deletes them, with a bulk action for several at once. It also carries a **tester**: enter a product and a quantity and it reports whether the rules would allow it, which is how a store confirms a rule before a customer meets it. The tester reflects the module's own master switch — with `enable_quantity_rules` off, every quantity is reported as allowed, because that is what the storefront would do.
+The **Quantity Rules** tab lists the rules and creates, edits and deletes them, with a bulk action for several at once. It also carries a **tester**: enter a product and a quantity and it reports whether the rules would allow it, which is how a store confirms a rule before a customer meets it. The tester reflects the module's own master switch — with `enable_quantity_rules` off, every quantity is reported as allowed, because that is what the storefront would do.
 
 ## REST API endpoints {#rest-api-endpoints}
 

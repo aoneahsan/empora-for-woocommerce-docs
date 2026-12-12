@@ -62,12 +62,7 @@ A test pairs two offer ids as variant A and variant B with a traffic split, defa
 
 ## Admin screen {#admin-screen}
 
-The **Upsells & Order Bumps** tab shows three summary tiles and a table of offers, and calls `GET /upsells/offers`.
-
-Two things about it are worth knowing before relying on it:
-
-- **The offer table does not populate.** The route answers with a paginated object — `items`, `total`, `page`, `perPage`, `totalPages` — while the admin client types the payload as a plain array and the page falls back to an empty list when it is not one. The result is an empty table whatever the database holds.
-- **The "Create Offer" button creates nothing.** It shows a message directing the reader to "Products → Add New, set the product type to Upsell offer", and no such product type or product-edit screen exists in the module. Offers can only be created through the REST routes below.
+The **Upsells** tab shows three summary tiles and a table of offers, and calls `GET /upsells/offers`. **Create Offer** opens an editor: offers are created here and stored by the Upsells module.
 
 ## REST API endpoints {#rest-api-endpoints}
 

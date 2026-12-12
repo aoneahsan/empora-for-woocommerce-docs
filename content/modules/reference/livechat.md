@@ -57,7 +57,7 @@ option does not already exist.
 | `enable_widget`            | `true`                                              | Whether the storefront chat widget renders at all              |
 | `widget_position`          | `bottom-right`                                      | Corner the widget is anchored to                               |
 | `widget_color`             | `#7f54b3`                                           | Accent colour of the widget                                    |
-| `welcome_message`          | "Hello! How can we help you today?"                 | First message shown when the widget opens                      |
+| `welcome_message`          | "Hello. How can we help you today?"                 | First message shown when the widget opens                      |
 | `enable_offline_form`      | `true`                                              | Whether visitors can leave a message when no agent is online   |
 | `offline_message`          | "We are currently offline. Please leave a message." | Text shown above the offline form                              |
 | `offline_email`            | empty                                               | Address that receives offline submissions                      |

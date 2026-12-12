@@ -54,11 +54,11 @@ Stored in the bundled option row `aiowc_wa_settings`. The three secrets are writ
 
 The **WhatsApp** tab has three sub-tabs.
 
-**Status** shows whether the module is connected (a phone number id and an access token are both present), the business account and phone, the `wa.me` chat URL, the webhook URL to register with Meta, whether the verify token and app secret are set, template counts by status, when templates were last synced, and contact counts by status.
+**Connection** shows whether the module is connected (a phone number id and an access token are both present), the business account and phone, the `wa.me` chat URL, the webhook URL to register with Meta, whether the verify token and app secret are set, template counts by status, when templates were last synced, and contact counts by status.
 
 **Templates** lists the synced templates and triggers a re-sync.
 
-**Settings** carries the fields above.
+**Automations** carries the fields above.
 
 ## Messages and contacts {#messages-and-contacts}
 

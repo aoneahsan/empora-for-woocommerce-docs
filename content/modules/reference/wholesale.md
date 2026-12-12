@@ -57,9 +57,7 @@ A wholesale customer is a WordPress user whose wholesale status meta reads `appr
 
 ## Admin screen {#admin-screen}
 
-**The Wholesale tab is a placeholder and does not work.** It renders a heading, an "Add Wholesale Role" button with no handler, and a Roles table containing one hardcoded example row — "Wholesale Gold, 25% Off, Tax Exempt: Yes" — that is not read from the database. Its _Registrations_ and _Settings_ tabs have no content at all: the tab triggers exist, the panels do not.
-
-The screen calls no endpoint. Everything below is reachable only through the REST API until that screen is built.
+The **Wholesale** tab shows trade roles with their own pricing, and the customers waiting to be approved, in three sub-tabs: **Roles**, **Registrations** and **Settings**.
 
 ## REST API endpoints {#rest-api-endpoints}
 
@@ -149,6 +147,5 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 
 ## Known gaps {#known-gaps}
 
-- **The admin screen is a placeholder.** Its roles table shows a hardcoded example, its button does nothing, and its registrations and settings tabs render no content. Roles, prices, rules, registrations and settings are REST-only in practice.
 - There is no screen for setting a product's wholesale price, so prices must be posted to `/wholesale/prices` directly.
 - `rule_type` is a free string on the table and the create route accepts any value, but the resolver only ever looks up `category_discount`. A rule of any other type is stored and never consulted.

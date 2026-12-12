@@ -26,7 +26,7 @@ The Merchant (free, WordPress.org) pages we read state none of the jobs on our c
 
 Empora has no importer for Merchant (free, WordPress.org) settings. You enter them again, module by module, so the move is safest on a staging copy of your store.
 
-1. List what you use in Merchant (free, WordPress.org): the table above is a starting point, and your own settings screens are the full list.
+1. List what you use in Merchant (free, WordPress.org): the [module reference](/modules/reference) is a starting point, and your own settings screens are the full list.
 2. [Install Empora](/getting-started/installation) on the staging copy.
 3. If a job needs a paid module, [activate your licence](/getting-started/activating-your-license).
 4. [Switch on and configure](/modules/configuring-modules) the modules for those jobs, entering your settings as you go.

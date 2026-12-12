@@ -66,7 +66,7 @@ Either way, each address is sent to a third-party geocoding service. That is inh
 | -------------------------------------- | ------------------------------------------------------------------ |
 | `name`, `slug`, `description`          | What the store is called and described as.                        |
 | `address_line_1`, `_2`, `city`, `state`, `postal_code`, `country` | The postal address.                     |
-| `latitude`, `longitude`                | Filled in by geocoding, to eight and eleven decimal places.       |
+| `latitude`, `longitude`                | Filled in by geocoding, to eight decimal places each.       |
 | `phone`, `email`, `website`            | Contact details.                                                  |
 | `is_active`                            | Whether the store is listed.                                      |
 | `is_pickup_location`                   | Whether customers may collect here. **On by default.**            |
