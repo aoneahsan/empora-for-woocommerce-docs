@@ -44,9 +44,10 @@ Hooks register only when `aiowc_module_enabled_size-guide` is true and the licen
 
 The **Size Guide** tab has two tabs, **Guides** and **Settings**. **Guides** lists the store's size guides.
 **Add size guide** creates one: a name, the category it **Applies to** (0 applies the guide to every product)
-and whether it is **Active**; an inactive guide stays saved but is not shown to shoppers. **Edit** opens a guide's
-**Chart**, where its measurement rows are added, and **Delete** removes it. **Settings** holds the options below,
-including the **Default units**.
+and whether it is **Active**; an inactive guide stays saved but is not shown to shoppers. **Edit** changes those
+details, **Chart** shows the guide's measurement rows in either unit system, and **Delete** removes it. The rows
+themselves are set through the `rows` field of the create and update routes below; the admin screen has no row
+editor. **Settings** holds the options below, including the **Default units**.
 
 ## Settings {#settings}
 
