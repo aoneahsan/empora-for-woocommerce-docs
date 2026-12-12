@@ -31,7 +31,7 @@ Customer personal data, order details, your product catalogue, and store setting
 - **Endpoint:** `https://fileshub.zaions.com`
 - **What:** FilesHub — a **sister product operated by Zaions**, the same organisation that
   publishes Empora, not a third-party vendor. It holds media a premium module generates or that
-  an admin uploads, and sends the plugin transactional email.
+  an admin uploads. The plugin's own email goes out through WordPress (`wp_mail`), on your site.
 - **When:** only when an admin uses a feature that uploads media — PDF invoices, gift-card images, or
   import/export attachments. Nothing is uploaded in the free core, and nothing is uploaded in the
   background.

@@ -25,8 +25,8 @@ Buy a plan on the product website: [empora.aoneahsan.com/pricing](https://empora
 ## Activate inside WordPress {#activate-inside-wordpress}
 
 1. Go to **Empora → Plan**.
-2. Paste your license key.
-3. Click **Activate**.
+2. Paste your license key into **API Key**.
+3. Click **Connect License**.
 
 The plugin calls the license server to activate the key for this site. On success the **License** page shows:
 
@@ -54,7 +54,7 @@ See the [License API reference](/reference/license-api) for the full contract.
 
 You can connect a license to multiple sites up to the plan limit. To free a slot:
 
-- **From WordPress:** **Empora → Plan → Deactivate** on the site you want to release.
+- **From WordPress:** **Empora → Plan → Disconnect License** on the site you want to release.
 - **From your account:** [empora.aoneahsan.com/dashboard/license](https://empora.aoneahsan.com/dashboard/license) → deactivate a site from the connected-sites list.
 
 ## Troubleshooting activation {#troubleshooting-activation}
