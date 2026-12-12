@@ -244,8 +244,18 @@ const config: Config = {
   i18n: {
     defaultLocale: DEFAULT_LOCALE,
     locales: BUILT_LOCALES.map((locale) => locale.code),
+    // Each language is built in its own process (package.json `build`). A one-locale build drops the language from
+    // the inferred address, so every language names its own: the files land in build/<code>/, not over English.
     localeConfigs: Object.fromEntries(
-      BUILT_LOCALES.map((locale) => [locale.code, { label: locale.name, direction: locale.dir, htmlLang: locale.code }]),
+      BUILT_LOCALES.map((locale) => [
+        locale.code,
+        {
+          label: locale.name,
+          direction: locale.dir,
+          htmlLang: locale.code,
+          baseUrl: locale.code === DEFAULT_LOCALE ? '/' : `/${locale.code}/`,
+        },
+      ]),
     ),
   },
 
