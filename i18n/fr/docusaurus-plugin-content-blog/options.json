@@ -1,14 +1,14 @@
 {
   "title": {
-    "message": "Empora changelog",
+    "message": "Journal des modifications d’Empora",
     "description": "The title for the blog used in SEO"
   },
   "description": {
-    "message": "Release notes for Empora for WooCommerce — every version, what changed, and what it affects.",
+    "message": "Les notes de version d’Empora for WooCommerce : chaque version, ce qui a changé et ce que cela touche.",
     "description": "The description for the blog used in SEO"
   },
   "sidebar.title": {
-    "message": "Releases",
+    "message": "Versions",
     "description": "The label for the left sidebar"
   }
 }

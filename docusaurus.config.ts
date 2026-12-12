@@ -457,6 +457,8 @@ const config: Config = {
           to: '/changelog',
           label: 'Changelog',
           position: 'left',
+          // Between 997 and 1279 px the bar is too narrow for every item: this one waits in the footer (custom.css).
+          className: 'navbar-item-wide',
         },
         ...(HAS_POSTS ? [{ to: BLOG_PATH, label: 'Blog', position: 'left' as const }] : []),
         {
@@ -474,6 +476,7 @@ const config: Config = {
           href: 'https://github.com/aoneahsan/empora-for-woocommerce-docs',
           label: 'GitHub',
           position: 'right',
+          className: 'navbar-item-wide',
         },
       ],
     },
@@ -527,6 +530,7 @@ const config: Config = {
             { label: 'About the developer', to: '/about-developer' },
             { label: 'Email the team', href: 'mailto:hi@aoneahsan.com' },
             { label: 'empora.aoneahsan.com', href: 'https://empora.aoneahsan.com' },
+            { label: 'GitHub', href: 'https://github.com/aoneahsan/empora-for-woocommerce-docs' },
           ],
         },
       ],

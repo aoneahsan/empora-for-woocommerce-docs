@@ -90,3 +90,103 @@
   white-space: nowrap;
   border: 0;
 }
+
+/* ---------------------------------------------------------------------------
+ * Every device (wave 10). On a touch screen each control is a 44 px hit box (RED-EMP-01); prose keeps to about
+ * 80 characters a line, the measure set in the text's own size so it holds in every language (RED-EMP-03).
+ * ------------------------------------------------------------------------- */
+@media (pointer: coarse) {
+  .navbar__toggle {
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .navbar__search-input {
+    min-height: 2.75rem;
+  }
+  .breadcrumbs__link,
+  .footer__link-item,
+  .theme-edit-this-page {
+    min-height: 2.75rem;
+    display: inline-flex;
+    align-items: center;
+  }
+  /* A short word ("FAQ", "Home page") still gets the whole box; the text stays at the start. */
+  .breadcrumbs__link,
+  .footer__link-item {
+    min-width: 2.75rem;
+  }
+  .navbar__brand,
+  .theme-doc-toc-mobile > button,
+  .menu__link,
+  .menu__caret {
+    min-height: 2.75rem;
+  }
+  [class*='colorModeToggle'] button {
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+  }
+  [class*='collapseSidebarButton'] {
+    min-height: 2.75rem;
+  }
+  .table-of-contents__link {
+    display: flex;
+    min-height: 2.75rem;
+    align-items: center;
+  }
+  /* A link that is a list item on its own (an index of pages) is a target, not a word in a sentence. */
+  .markdown li > a:only-child {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+  }
+}
+
+/* The desktop navbar (from 997 px, where Docusaurus shows its items) on a touch screen: every item a full box. Below
+   997 px the items live in the sidebar, and their display stays Docusaurus's own. */
+@media (pointer: coarse) and (min-width: 997px) {
+  .navbar .navbar__brand,
+  .navbar__item.navbar__link,
+  .navbar__item.dropdown > .navbar__link {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+  }
+}
+
+/* From 997 px Docusaurus shows the whole bar; until 1280 px it cannot hold every item and the brand was squeezed out
+   of sight. Changelog and GitHub step out of the bar there; both stay in the footer. */
+@media (min-width: 997px) and (max-width: 1279.98px) {
+  .navbar .navbar__inner .navbar__item.navbar-item-wide {
+    display: none;
+  }
+}
+
+/* A plain markdown table holds prose in its cells: on wide screens it stops at a readable width instead of stretching
+   its lines past 80 characters. Component tables (they carry a class) size themselves. */
+.markdown table:not([class]) {
+  max-width: 48rem;
+}
+
+/* Phones: nothing a person reads is under 16 px; from 40rem the components' own sizes apply (every-device rule).
+   Component stylesheets write their small sizes as max(var(--phone-text-floor), size). */
+:root {
+  --phone-text-floor: 1rem;
+}
+
+@media (min-width: 40rem) {
+  :root {
+    --phone-text-floor: 0px;
+  }
+}
+
+.markdown :where(p, li) {
+  max-inline-size: min(38rem, 32em);
+}
+
+.footer__copyright {
+  max-inline-size: min(38rem, 32em);
+  margin-inline: auto;
+}

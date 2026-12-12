@@ -1,38 +1,38 @@
 {
   "version.label": {
-    "message": "Next",
+    "message": "Следующая",
     "description": "The label for version current"
   },
   "sidebar.mainSidebar.category.Getting Started": {
-    "message": "Getting Started",
+    "message": "С чего начать",
     "description": "The label for category 'Getting Started' in sidebar 'mainSidebar'"
   },
   "sidebar.mainSidebar.category.Modules": {
-    "message": "Modules",
+    "message": "Модули",
     "description": "The label for category 'Modules' in sidebar 'mainSidebar'"
   },
   "sidebar.mainSidebar.category.Module reference": {
-    "message": "Module reference",
+    "message": "Справочник модулей",
     "description": "The label for category 'Module reference' in sidebar 'mainSidebar'"
   },
   "sidebar.mainSidebar.category.Guides": {
-    "message": "Guides",
+    "message": "Руководства",
     "description": "The label for category 'Guides' in sidebar 'mainSidebar'"
   },
   "sidebar.mainSidebar.category.Moving to Empora": {
-    "message": "Moving to Empora",
+    "message": "Переход на Empora",
     "description": "The label for category 'Moving to Empora' in sidebar 'mainSidebar'"
   },
   "sidebar.mainSidebar.category.Developers": {
-    "message": "Developers",
+    "message": "Для разработчиков",
     "description": "The label for category 'Developers' in sidebar 'mainSidebar'"
   },
   "sidebar.mainSidebar.category.Reference": {
-    "message": "Reference",
+    "message": "Справочник",
     "description": "The label for category 'Reference' in sidebar 'mainSidebar'"
   },
   "sidebar.mainSidebar.category.White-label & licensing": {
-    "message": "White-label & licensing",
+    "message": "White-label и лицензирование",
     "description": "The label for category 'White-label & licensing' in sidebar 'mainSidebar'"
   }
 }

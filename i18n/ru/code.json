@@ -99,7 +99,7 @@
     "message": "Чего пока нет"
   },
   "aboutDeveloper.idea.notYet": {
-    "message": "Единой цены. Тарифов {plans}, и все {modules} модулей есть только в Enterprise."
+    "message": "Единой цены. Тарифов {plans}, и все модули ({modules}) есть только в Enterprise."
   },
   "aboutDeveloper.timeline.heading": {
     "message": "Как Empora пришёл сюда"
@@ -126,25 +126,25 @@
     "message": "Контакты"
   },
   "aboutDeveloper.contact.body": {
-    "message": "Questions about Empora reach the team through the {support}. For anything else, use the {contact}."
+    "message": "Вопросы об Empora попадают к команде через {support}. По всему остальному пишите через {contact}."
   },
   "aboutDeveloper.contact.support": {
-    "message": "support page"
+    "message": "страницу поддержки"
   },
   "aboutDeveloper.contact.contact": {
-    "message": "contact page"
+    "message": "страницу контактов"
   },
   "apps.title": {
     "message": "Получить Empora"
   },
   "apps.description": {
-    "message": "Every place Empora is released: the dashboard and these docs."
+    "message": "Все места, где опубликован Empora: панель и эта документация."
   },
   "apps.lead": {
-    "message": "Run your Empora plan from the dashboard, and keep these docs a tab away while you set up your store."
+    "message": "Управляйте тарифом Empora в панели, а эту документацию держите в соседней вкладке, пока настраиваете магазин."
   },
   "apps.current": {
-    "message": "You're reading it"
+    "message": "Вы её сейчас читаете"
   },
   "ecosystem.pageIntro": {
     "message": "Empora — один из продуктов, которые Ahsan Mahmood делает в Zaions. Вот остальные, каждый описан с точки зрения того, кто ведёт или создаёт магазин."
@@ -174,142 +174,142 @@
     "message": "Ссылки"
   },
   "ecosystem.views.announce": {
-    "message": "{view} view, {count} products."
+    "message": "Вид «{view}», продуктов: {count}."
   },
   "ecosystem.views.label": {
     "message": "Вид"
   },
   "ecosystem.count": {
-    "message": "{count} products, in alphabetical order."
+    "message": "Продуктов: {count}, по алфавиту."
   },
   "home.features.freeCore.title": {
-    "message": "Free core, no licence needed"
+    "message": "Бесплатное ядро: лицензия не нужна"
   },
   "home.features.freeCore.body": {
-    "message": "{count} core modules work indefinitely without a licence. They run on your WordPress install and do not expire.",
+    "message": "Модули ядра ({count}) работают без лицензии. Они выполняются на вашем сайте WordPress, и у них нет срока действия.",
     "description": "{count} is the number of free core modules"
   },
   "home.features.premium.title": {
-    "message": "Premium modules on demand"
+    "message": "Премиум-модули, когда они нужны"
   },
   "home.features.premium.body": {
-    "message": "A paid license unlocks advanced shipping, payment gateways, advanced taxes, bulk edit, every field in import and export, and extended reports — enable only what your store needs."
+    "message": "Платная лицензия открывает расширенную доставку, платежи, расширенный расчёт налогов, массовое редактирование, все поля в импорте и экспорте и расширенные отчёты. Включайте только то, что нужно вашему магазину."
   },
   "home.features.storefront.title": {
-    "message": "Conversion-focused storefront"
+    "message": "Витрина, работающая на конверсию"
   },
   "home.features.storefront.body": {
-    "message": "Gift cards, rewards points, subscriptions, bookings, multi-currency, waitlists, recently-viewed, recommendations, smart coupons, and more — built to lift revenue."
+    "message": "Подарочные карты, бонусные баллы, подписки, бронирование, мультивалютность, листы ожидания, недавно просмотренные товары, рекомендации, умные купоны и многое другое — всё для роста продаж."
   },
   "home.features.backOffice.title": {
-    "message": "Back-office automation"
+    "message": "Автоматизация бэк-офиса"
   },
   "home.features.backOffice.body": {
-    "message": "Email automation, shipment tracking, invoicing, abandoned-cart recovery, scheduled reports, and bulk product/order tooling reduce manual work."
+    "message": "Автоматизация писем, отслеживание отправлений, выставление счетов, возврат брошенных корзин, отчёты по расписанию и массовые операции с товарами и заказами сокращают ручную работу."
   },
   "home.features.hpos.title": {
-    "message": "HPOS-compatible"
+    "message": "Совместимость с HPOS"
   },
   "home.features.hpos.body": {
-    "message": "Empora declares full compatibility with WooCommerce High-Performance Order Storage, so it stays fast on the current WooCommerce data model."
+    "message": "Empora заявляет полную совместимость с высокопроизводительным хранилищем заказов WooCommerce (High-Performance Order Storage), поэтому остаётся быстрым на текущей модели данных WooCommerce."
   },
   "home.features.admin.title": {
-    "message": "One unified admin"
+    "message": "Единая админка"
   },
   "home.features.admin.body": {
-    "message": "A React-powered admin panel collects every module behind a clean Modules grid and a single Settings store, with a Dashboard that shows license + module status at a glance."
+    "message": "Админка на React собирает все модули в сетке «Модули» и одном хранилище настроек, а на карточках консоли сразу видно состояние лицензии и модулей."
   },
   "home.tagline": {
-    "message": "The complete WooCommerce toolkit — product filters, reviews, wishlist, shipping, payments, gift cards, subscriptions, and more."
+    "message": "Полный набор инструментов для WooCommerce: фильтры товаров, отзывы, список желаний, доставка, платежи, подарочные карты, подписки и многое другое."
   },
   "home.cta.quickStart": {
-    "message": "Quick Start — 5 min"
+    "message": "Быстрый старт — 5 минут"
   },
   "home.cta.installation": {
-    "message": "Installation"
+    "message": "Установка"
   },
   "home.cta.allModules": {
-    "message": "All {count} modules",
+    "message": "Все модули ({count})",
     "description": "{count} is the number of modules in the catalogue"
   },
   "home.getEmpora": {
     "message": "Получить Empora"
   },
   "home.allApps": {
-    "message": "All apps →",
+    "message": "Все места →",
     "description": "The arrow points the way the text reads: right-to-left languages turn it round (←)"
   },
   "home.madeBy": {
-    "message": "Made by {team} — {site}",
+    "message": "Сделано {team} — {site}",
     "description": "{team} links to the team page; {site} is the product's address, never translated"
   },
   "home.madeBy.team": {
-    "message": "the Empora team"
+    "message": "командой Empora"
   },
   "home.title": {
-    "message": "{site} — the complete WooCommerce toolkit",
+    "message": "{site} — полный набор инструментов для WooCommerce",
     "description": "{site} is the site name"
   },
   "home.description": {
-    "message": "Documentation for Empora for WooCommerce: install the free plugin, activate a premium license, and configure {count} modules covering filters, reviews, wishlist, shipping, payments, gift cards, subscriptions, and more.",
+    "message": "Документация Empora for WooCommerce: установка бесплатного плагина, активация премиум-лицензии и настройка модулей (всего: {count}) — фильтров, отзывов, списка желаний, доставки, платежей, подарочных карт, подписок и других.",
     "description": "{count} is the number of modules in the catalogue"
   },
   "sitemap.blog.title": {
-    "message": "Empora posts"
+    "message": "Публикации Empora"
   },
   "sitemap.blog.description": {
-    "message": "One part of the Empora toolkit per post, from product filters to subscriptions."
+    "message": "В каждой публикации — одна часть набора инструментов Empora, от фильтров товаров до подписок."
   },
   "sitemap.blog.tag": {
-    "message": "blog"
+    "message": "блог"
   },
   "sitemap.blog.name": {
-    "message": "Blog"
+    "message": "Блог"
   },
   "sitemap.blog.tags": {
-    "message": "blog, posts"
+    "message": "блог, публикации"
   },
   "sitemap.title": {
     "message": "Карта сайта"
   },
   "sitemap.description": {
-    "message": "Every page on the Empora for WooCommerce documentation site, grouped and searchable, plus the machine-readable sitemap and RSS feed."
+    "message": "Все страницы сайта документации Empora for WooCommerce, по группам и с поиском, а также машиночитаемые карта сайта и RSS-лента."
   },
   "sitemap.lede": {
-    "message": "Every page on this documentation site, grouped by what you are trying to do. {count} pages in total.",
+    "message": "Все страницы этого сайта документации, сгруппированные по задачам. Всего страниц: {count}.",
     "description": "{count} is the number of pages listed"
   },
   "sitemap.machine.heading": {
-    "message": "Machine-readable versions"
+    "message": "Машиночитаемые версии"
   },
   "sitemap.machine.sitemap": {
-    "message": "the XML sitemap search engines read to discover every URL on this site. Regenerated on every build."
+    "message": "XML-карта сайта, по которой поисковые системы находят все адреса этого сайта. Обновляется при каждой сборке."
   },
   "sitemap.machine.feed": {
-    "message": "the RSS feed of release notes. Subscribe in any feed reader to get new versions without checking back. {page}.",
+    "message": "RSS-лента примечаний к выпускам. Подпишитесь на неё в любой программе для чтения лент, чтобы узнавать о новых версиях, не заходя сюда. {page}.",
     "description": "{page} is a link to the feed as a page"
   },
   "sitemap.machine.feedPage": {
-    "message": "Read it as a page"
+    "message": "Открыть как страницу"
   },
   "sitemap.machine.llms": {
-    "message": "a plain-text map of this site written for AI assistants and coding agents."
+    "message": "текстовая карта этого сайта для ИИ-ассистентов и агентов, которые пишут код."
   },
   "sitemap.machine.robots": {
-    "message": "the crawl policy, including which AI crawlers are permitted."
+    "message": "правила обхода сайта, в том числе какие ИИ-роботы к нему допущены."
   },
   "sitemap.search.placeholder": {
-    "message": "Search these pages…"
+    "message": "Поиск по этим страницам…"
   },
   "sitemap.search.label": {
-    "message": "Search the sitemap"
+    "message": "Поиск по карте сайта"
   },
   "sitemap.search.count": {
-    "message": "{shown} of {total} pages match.",
+    "message": "Найдено страниц: {shown} из {total}.",
     "description": "{shown} pages match the search, out of {total}"
   },
   "sitemap.search.none": {
-    "message": "No pages match that search."
+    "message": "Под этот запрос не подходит ни одна страница."
   },
   "ui.link.opensInNewTab": {
     "message": "(откроется в новой вкладке)"
@@ -390,11 +390,11 @@
     "message": "Покупатели"
   },
   "plans.price.free": {
-    "message": "Free",
+    "message": "Бесплатно",
     "description": "The price cell of a plan that costs nothing"
   },
   "plans.price.perMonth": {
-    "message": "{price}/month"
+    "message": "{price} в месяц"
   },
   "plans.limit.unlimited": {
     "message": "Без ограничений"
@@ -406,20 +406,20 @@
     "message": "Сайты без ограничений"
   },
   "plans.sites.count": {
-    "message": "1 site|{count} sites",
+    "message": "{count} сайт|{count} сайта|{count} сайтов|{count} сайта",
     "description": "Plural forms joined by |, in the order of the language’s plural categories; {count} is a number"
   },
   "plans.table.plan": {
-    "message": "Plan"
+    "message": "Тариф"
   },
   "plans.table.price": {
-    "message": "Price"
+    "message": "Цена"
   },
   "plans.table.modules": {
-    "message": "Modules included"
+    "message": "Модулей в тарифе"
   },
   "plans.table.sites": {
-    "message": "Sites"
+    "message": "Сайты"
   },
   "plans.table.importExport": {
     "message": "Импорт и экспорт"
@@ -431,617 +431,617 @@
     "message": "Все поля"
   },
   "feed.files.rss": {
-    "message": "RSS 2.0 — paste this address into any feed reader."
+    "message": "RSS 2.0: вставьте этот адрес в любую программу для чтения лент."
   },
   "feed.files.atom": {
-    "message": "the same releases as an Atom feed."
+    "message": "те же выпуски в формате Atom."
   },
   "feed.files.json": {
-    "message": "the same releases as JSON Feed."
+    "message": "те же выпуски в формате JSON Feed."
   },
   "feed.files.posts": {
-    "message": "the posts, as RSS."
+    "message": "публикации в формате RSS."
   },
   "feed.title": {
     "message": "Лента"
   },
   "feed.description": {
-    "message": "Every Empora for WooCommerce release note, newest first, with the RSS, Atom and JSON feeds to subscribe to."
+    "message": "Все примечания к выпускам Empora for WooCommerce, от новых к старым, и ленты RSS, Atom и JSON, на которые можно подписаться."
   },
   "feed.lede": {
-    "message": "Every release note for Empora for WooCommerce, newest first. Subscribe to a feed below to hear about new versions without checking back."
+    "message": "Все примечания к выпускам Empora for WooCommerce, от новых к старым. Подпишитесь на одну из лент ниже, чтобы узнавать о новых версиях, не заходя сюда."
   },
   "feed.subscribe": {
-    "message": "Subscribe"
+    "message": "Подписка"
   },
   "feed.posts": {
-    "message": "Posts"
+    "message": "Публикации"
   },
   "feed.releases": {
-    "message": "Releases ({count})",
+    "message": "Выпуски ({count})",
     "description": "{count} is the number of release notes"
   },
   "feed.category.release": {
-    "message": "release"
+    "message": "выпуск"
   },
   "feed.category.documentation": {
-    "message": "documentation"
+    "message": "документация"
   },
   "feed.category.modules": {
-    "message": "modules"
+    "message": "модули"
   },
   "modules.category.discovery": {
-    "message": "Storefront & Discovery"
+    "message": "Витрина и поиск товаров"
   },
   "modules.category.pricing": {
-    "message": "Pricing & Promotions"
+    "message": "Цены и акции"
   },
   "modules.category.checkout": {
-    "message": "Cart, Checkout & Orders"
+    "message": "Корзина, оформление и обработка заказов"
   },
   "modules.category.catalog": {
-    "message": "Product Configuration"
+    "message": "Настройка товаров"
   },
   "modules.category.shipping": {
-    "message": "Shipping & Fulfilment"
+    "message": "Доставка и выполнение заказов"
   },
   "modules.category.marketing": {
-    "message": "Marketing & Loyalty"
+    "message": "Маркетинг и лояльность"
   },
   "modules.category.ops": {
-    "message": "Inventory & Operations"
+    "message": "Запасы и управление магазином"
   },
   "modules.category.integrations": {
-    "message": "Integrations & Payments"
+    "message": "Интеграции и платежи"
   },
   "modules.search.placeholder": {
-    "message": "Search modules…"
+    "message": "Поиск модулей…"
   },
   "modules.search.label": {
-    "message": "Search modules by name"
+    "message": "Поиск модулей по названию"
   },
   "modules.filter.plan.label": {
-    "message": "Included in"
+    "message": "Входит в тариф"
   },
   "modules.filter.plan.aria": {
-    "message": "Filter by plan"
+    "message": "Фильтр по тарифу"
   },
   "modules.filter.plan.any": {
-    "message": "Any plan"
+    "message": "Любой тариф"
   },
   "modules.filter.plan.andBelow": {
-    "message": "{plan} and below",
+    "message": "{plan} и ниже",
     "description": "A plan filter option; {plan} is a plan name (Free, Starter…), never translated"
   },
   "modules.filter.category.label": {
     "message": "Категория"
   },
   "modules.filter.category.aria": {
-    "message": "Filter by category"
+    "message": "Фильтр по категории"
   },
   "modules.filter.category.all": {
     "message": "Все категории"
   },
   "modules.count": {
-    "message": "Showing {shown} of {total} modules.",
+    "message": "Показано модулей: {shown} из {total}.",
     "description": "{shown} is a bold number; {total} is the number of modules in the catalogue"
   },
   "modules.empty": {
-    "message": "No modules match that search."
+    "message": "Под этот запрос не подходит ни один модуль."
   },
   "modules.table.module": {
-    "message": "Module"
+    "message": "Модуль"
   },
   "modules.table.lowestPlan": {
-    "message": "Lowest plan"
+    "message": "Минимальный тариф"
   },
   "modules.table.status": {
-    "message": "Status"
+    "message": "Статус"
   },
   "modules.status.available": {
-    "message": "Available"
+    "message": "Доступен"
   },
   "modules.status.notInRelease": {
-    "message": "Not in 1.0"
+    "message": "Нет в версии 1.0"
   },
   "languageSwitch.footer.prefix": {
-    "message": "Language:",
+    "message": "Язык:",
     "description": "Read aloud before the current language on the footer language button"
   },
   "platforms.web.name": {
     "message": "Панель Empora"
   },
   "platforms.web.title": {
-    "message": "Your Empora account"
+    "message": "Ваш аккаунт Empora"
   },
   "platforms.web.text": {
-    "message": "Plans, licences and the modules you switch on for your WooCommerce store, in one dashboard."
+    "message": "Тарифы, лицензии и модули, которые вы включаете в своём магазине WooCommerce, — в одной панели."
   },
   "platforms.web.cta": {
-    "message": "Open Empora"
+    "message": "Открыть Empora"
   },
   "platforms.docs.name": {
     "message": "Документация"
   },
   "platforms.docs.title": {
-    "message": "These docs"
+    "message": "Эта документация"
   },
   "platforms.docs.text": {
-    "message": "Installation, a quick start, and a page for each of the {count} modules.",
+    "message": "Установка, быстрый старт и отдельная страница для каждого модуля (всего {count}).",
     "description": "{count} is the number of modules in the catalogue"
   },
   "platforms.docs.cta": {
     "message": "Читать документацию"
   },
   "sitemap.group.guides.name": {
-    "message": "Guides"
+    "message": "Руководства"
   },
   "sitemap.group.guides.blurb": {
-    "message": "Task-shaped walkthroughs for the modules people set up first."
+    "message": "Пошаговые разборы для модулей, которые обычно настраивают первыми."
   },
   "sitemap.page.guides.product-filters.title": {
-    "message": "Product filters"
+    "message": "Фильтры товаров"
   },
   "sitemap.page.guides.product-filters.description": {
-    "message": "Set up AJAX filtering on shop and category pages."
+    "message": "Настройка AJAX-фильтров на странице магазина и в категориях."
   },
   "sitemap.page.guides.product-filters.tags": {
-    "message": "filters, ajax, shop page, facets",
+    "message": "фильтры, ajax, страница магазина, фасеты",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.guides.reviews-wishlist-compare.title": {
-    "message": "Reviews, wishlist & compare"
+    "message": "Отзывы, список желаний и сравнение"
   },
   "sitemap.page.guides.reviews-wishlist-compare.description": {
-    "message": "The three storefront modules that need no license and the least setup."
+    "message": "Три модуля витрины, которым не нужна лицензия и почти не нужна настройка."
   },
   "sitemap.page.guides.reviews-wishlist-compare.tags": {
-    "message": "reviews, wishlist, compare",
+    "message": "отзывы, список желаний, сравнение",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.guides.dynamic-pricing.title": {
-    "message": "Dynamic pricing"
+    "message": "Динамические цены"
   },
   "sitemap.page.guides.dynamic-pricing.description": {
-    "message": "Quantity discounts, percentage rules, and how rules resolve together."
+    "message": "Скидки за количество, процентные правила и как правила сочетаются друг с другом."
   },
   "sitemap.page.guides.dynamic-pricing.tags": {
-    "message": "pricing, discounts, bulk, rules",
+    "message": "цены, скидки, опт, правила",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.guides.gift-cards-and-rewards.title": {
-    "message": "Gift cards & rewards"
+    "message": "Подарочные карты и награды"
   },
   "sitemap.page.guides.gift-cards-and-rewards.description": {
-    "message": "Issuing gift cards and running a points programme."
+    "message": "Выпуск подарочных карт и программа с бонусными баллами."
   },
   "sitemap.page.guides.gift-cards-and-rewards.tags": {
-    "message": "gift cards, vouchers, rewards, loyalty, points",
+    "message": "подарочные карты, ваучеры, награды, лояльность, баллы",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.group.plans-help.name": {
-    "message": "Plans & help"
+    "message": "Тарифы и помощь"
   },
   "sitemap.group.plans-help.blurb": {
-    "message": "What things cost, what to do when something breaks, and how to reach a human."
+    "message": "Сколько это стоит, что делать, если что-то сломалось, и как связаться с живым человеком."
   },
   "sitemap.page.pricing.title": {
-    "message": "Plans & pricing"
+    "message": "Тарифы и цены"
   },
   "sitemap.page.pricing.description": {
-    "message": "The five tiers, their module counts, site counts and limits."
+    "message": "Пять тарифов, число модулей и сайтов в каждом и их лимиты."
   },
   "sitemap.page.pricing.tags": {
-    "message": "pricing, plans, cost, license, free tier",
+    "message": "цены, тарифы, стоимость, лицензия, бесплатный тариф",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.troubleshooting.title": {
     "message": "Решение проблем"
   },
   "sitemap.page.troubleshooting.description": {
-    "message": "Fixes for the failures that come up most, in diagnosis order."
+    "message": "Как исправить самые частые сбои — в том порядке, в каком их стоит проверять."
   },
   "sitemap.page.troubleshooting.tags": {
-    "message": "problems, errors, fix, debug, conflict",
+    "message": "проблемы, ошибки, исправление, отладка, конфликт",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.faq.title": {
-    "message": "FAQ"
+    "message": "Частые вопросы"
   },
   "sitemap.page.faq.description": {
-    "message": "Short answers to the questions asked most often."
+    "message": "Короткие ответы на вопросы, которые задают чаще всего."
   },
   "sitemap.page.faq.tags": {
-    "message": "faq, questions, answers",
+    "message": "faq, вопросы, ответы",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.support.title": {
-    "message": "Support & contact"
+    "message": "Поддержка и контакты"
   },
   "sitemap.page.support.description": {
-    "message": "Where to write, what to include, and how to arrange a paid plan."
+    "message": "Куда писать, что указать в письме и как подключить платный тариф."
   },
   "sitemap.page.support.tags": {
-    "message": "support, contact, help, bug report",
+    "message": "поддержка, контакты, помощь, сообщение об ошибке",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.changelog.title": {
     "message": "Список изменений"
   },
   "sitemap.page.changelog.description": {
-    "message": "Release notes for every version, newest first."
+    "message": "Примечания к выпускам каждой версии, от новых к старым."
   },
   "sitemap.page.changelog.tags": {
-    "message": "changelog, releases, versions, updates",
+    "message": "список изменений, выпуски, версии, обновления",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.group.for-developers.name": {
-    "message": "For developers"
+    "message": "Для разработчиков"
   },
   "sitemap.group.for-developers.blurb": {
-    "message": "Your own Empora account from a script, an assistant or a server of yours, and two-factor sign-in."
+    "message": "Доступ к вашему аккаунту Empora из скрипта, ассистента или собственного сервера и двухфакторный вход."
   },
   "sitemap.page.developers.title": {
-    "message": "Empora for developers"
+    "message": "Empora для разработчиков"
   },
   "sitemap.page.developers.description": {
-    "message": "The three ways in, what each reaches and never reaches, and the limits on each plan."
+    "message": "Три способа подключения: к чему каждый даёт доступ, к чему никогда, и лимиты на каждом тарифе."
   },
   "sitemap.page.developers.tags": {
-    "message": "developers, api, mcp, webhooks",
+    "message": "разработчики, api, mcp, вебхуки",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.developers.access-keys.title": {
-    "message": "Access keys"
+    "message": "Ключи доступа"
   },
   "sitemap.page.developers.access-keys.description": {
-    "message": "Make a key that reads only what you tick, replace it, and move from older keys."
+    "message": "Как создать ключ, который читает только отмеченное, заменить его и перейти со старых ключей."
   },
   "sitemap.page.developers.access-keys.tags": {
-    "message": "access key, em_pat, scopes",
+    "message": "ключ доступа, em_pat, права доступа",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.developers.api.title": {
-    "message": "The Empora API"
+    "message": "API Empora"
   },
   "sitemap.page.developers.api.description": {
-    "message": "Every route with curl examples: licences, sites, plan and store connections."
+    "message": "Все маршруты с примерами curl: лицензии, сайты, тариф и подключения магазинов."
   },
   "sitemap.page.developers.api.tags": {
-    "message": "api, rest, openapi, curl",
+    "message": "api, rest, openapi, curl, маршруты",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.developers.assistants.title": {
-    "message": "Assistants"
+    "message": "Ассистенты"
   },
   "sitemap.page.developers.assistants.description": {
-    "message": "Connect Claude, ChatGPT, Claude Code or Cursor, and choose what each may do."
+    "message": "Подключите Claude, ChatGPT, Claude Code или Cursor и решите, что можно каждому."
   },
   "sitemap.page.developers.assistants.tags": {
-    "message": "mcp, claude, chatgpt, cursor",
+    "message": "mcp, claude, chatgpt, cursor, ассистенты",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.developers.webhooks.title": {
-    "message": "Webhooks"
+    "message": "Вебхуки"
   },
   "sitemap.page.developers.webhooks.description": {
-    "message": "Every event, sample deliveries, and checking the signature in Node or PHP."
+    "message": "Все события, примеры доставок и проверка подписи в Node или PHP."
   },
   "sitemap.page.developers.webhooks.tags": {
-    "message": "webhooks, signature, php, node",
+    "message": "вебхуки, подпись, php, node",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.developers.two-factor.title": {
-    "message": "Two-factor sign-in"
+    "message": "Двухфакторный вход"
   },
   "sitemap.page.developers.two-factor.description": {
-    "message": "Codes from your phone, recovery codes, a remembered browser and a lost phone."
+    "message": "Коды с телефона, коды восстановления, запомненный браузер и потеря телефона."
   },
   "sitemap.page.developers.two-factor.tags": {
-    "message": "two-factor, 2fa, security, recovery codes",
+    "message": "двухфакторный вход, 2fa, безопасность, коды восстановления",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.developers.changelog.title": {
-    "message": "Developers changelog"
+    "message": "Список изменений для разработчиков"
   },
   "sitemap.page.developers.changelog.description": {
-    "message": "What changed in the API, assistants, webhooks and two-factor, and when."
+    "message": "Что и когда менялось в API, ассистентах, вебхуках и двухфакторном входе."
   },
   "sitemap.page.developers.changelog.tags": {
-    "message": "changelog, api changes",
+    "message": "список изменений, изменения api",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.group.reference.name": {
-    "message": "Reference"
+    "message": "Справочник"
   },
   "sitemap.group.reference.blurb": {
-    "message": "The technical detail: versions, architecture, APIs and data handling."
+    "message": "Технические подробности: версии, архитектура, API и обработка данных."
   },
   "sitemap.page.reference.requirements.title": {
-    "message": "Requirements & compatibility"
+    "message": "Требования и совместимость"
   },
   "sitemap.page.reference.requirements.description": {
-    "message": "Version floors, HPOS, hosting, multisite and browser support."
+    "message": "Минимальные версии, HPOS, хостинг, мультисайт и поддержка браузеров."
   },
   "sitemap.page.reference.requirements.tags": {
-    "message": "requirements, php, wordpress, woocommerce, hpos",
+    "message": "требования, php, wordpress, woocommerce, hpos",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.reference.architecture.title": {
-    "message": "Architecture"
+    "message": "Архитектура"
   },
   "sitemap.page.reference.architecture.description": {
-    "message": "How the plugin is put together and why modules load the way they do."
+    "message": "Как устроен плагин и почему модули загружаются именно так."
   },
   "sitemap.page.reference.architecture.tags": {
-    "message": "architecture, internals, design, performance",
+    "message": "архитектура, внутреннее устройство, проектирование, производительность",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.reference.rest-api.title": {
     "message": "REST API"
   },
   "sitemap.page.reference.rest-api.description": {
-    "message": "The plugin REST namespace, authentication and response shape."
+    "message": "Пространство имён REST плагина, аутентификация и формат ответа."
   },
   "sitemap.page.reference.rest-api.tags": {
-    "message": "rest, api, endpoints, developers",
+    "message": "rest, api, эндпоинты, разработчики",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.reference.license-api.title": {
-    "message": "License API"
+    "message": "API лицензий"
   },
   "sitemap.page.reference.license-api.description": {
-    "message": "Activation, validation and deactivation against the license service."
+    "message": "Активация, проверка и деактивация через сервис лицензий."
   },
   "sitemap.page.reference.license-api.tags": {
-    "message": "license api, activation, entitlements",
+    "message": "api лицензий, активация, права лицензии",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.reference.privacy-and-data.title": {
-    "message": "Privacy & data handling"
+    "message": "Конфиденциальность и обработка данных"
   },
   "sitemap.page.reference.privacy-and-data.description": {
-    "message": "What data the plugin stores, what leaves the site, and what is removed."
+    "message": "Какие данные хранит плагин, что уходит с сайта и что удаляется."
   },
   "sitemap.page.reference.privacy-and-data.tags": {
-    "message": "privacy, gdpr, data, external services",
+    "message": "конфиденциальность, gdpr, данные, внешние сервисы",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.about-the-team.title": {
-    "message": "About the Empora team"
+    "message": "О команде Empora"
   },
   "sitemap.page.about-the-team.description": {
-    "message": "Who makes Empora and how to reach the team."
+    "message": "Кто делает Empora и как связаться с командой."
   },
   "sitemap.page.about-the-team.tags": {
-    "message": "team, about, contact",
+    "message": "команда, о нас, контакты",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.about-developer.title": {
     "message": "О разработчике"
   },
   "sitemap.page.about-developer.description": {
-    "message": "Ahsan built Empora so a WooCommerce shop could run on one plugin instead of dozens."
+    "message": "Ahsan создал Empora, чтобы магазин на WooCommerce работал на одном плагине вместо десятков."
   },
   "sitemap.page.about-developer.tags": {
-    "message": "developer, ahsan mahmood, aoneahsan, zaions, about",
+    "message": "разработчик, ahsan mahmood, aoneahsan, zaions, о разработчике",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.ecosystem.title": {
     "message": "Продукты Zaions"
   },
   "sitemap.page.ecosystem.description": {
-    "message": "The other products Ahsan Mahmood builds at Zaions, each written up from a shop’s side."
+    "message": "Другие продукты, которые Ahsan Mahmood делает в Zaions, и каждый описан с точки зрения магазина."
   },
   "sitemap.page.ecosystem.tags": {
-    "message": "zaions, products, ecosystem, more from zaions",
+    "message": "zaions, продукты, экосистема, ещё от zaions",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.group.getting-started.name": {
     "message": "С чего начать"
   },
   "sitemap.group.getting-started.blurb": {
-    "message": "Install the plugin, switch on your first module, and unlock the premium ones."
+    "message": "Установите плагин, включите первый модуль и откройте премиум-модули."
   },
   "sitemap.page.intro.title": {
-    "message": "Introduction"
+    "message": "Введение"
   },
   "sitemap.page.intro.description": {
-    "message": "What Empora is, who it is for, and how the plugin, site and API fit together."
+    "message": "Что такое Empora, кому он подходит и как связаны плагин, сайт и API."
   },
   "sitemap.page.intro.tags": {
-    "message": "overview, about, start here",
+    "message": "обзор, о продукте, начать здесь",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.getting-started.installation.title": {
-    "message": "Installation"
+    "message": "Установка"
   },
   "sitemap.page.getting-started.installation.description": {
-    "message": "Requirements and the ZIP upload install, plus what happens on activation."
+    "message": "Требования, установка из ZIP-архива и что происходит при активации."
   },
   "sitemap.page.getting-started.installation.tags": {
-    "message": "install, setup, zip, requirements",
+    "message": "установка, настройка, zip, требования",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.getting-started.quick-start.title": {
-    "message": "Quick start"
+    "message": "Быстрый старт"
   },
   "sitemap.page.getting-started.quick-start.description": {
-    "message": "Enable and configure your first module in about five minutes."
+    "message": "Включите и настройте первый модуль примерно за пять минут."
   },
   "sitemap.page.getting-started.quick-start.tags": {
-    "message": "quick start, first steps, tutorial",
+    "message": "быстрый старт, первые шаги, обучение",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.getting-started.activating-your-license.title": {
-    "message": "Activating your license"
+    "message": "Активация лицензии"
   },
   "sitemap.page.getting-started.activating-your-license.description": {
-    "message": "Enter a key, unlock premium modules, and manage which sites use a seat."
+    "message": "Введите ключ, откройте премиум-модули и решайте, какие сайты занимают места лицензии."
   },
   "sitemap.page.getting-started.activating-your-license.tags": {
-    "message": "license, activation, key, sites",
+    "message": "лицензия, активация, ключ, сайты",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.group.moving-to-empora.name": {
-    "message": "Moving to Empora"
+    "message": "Переход на Empora"
   },
   "sitemap.group.moving-to-empora.blurb": {
-    "message": "Coming from another plugin: what it costs there, where each job goes here, and the steps."
+    "message": "Если вы переходите с другого плагина: сколько это стоит там, где здесь каждая задача и какие нужны шаги."
   },
   "sitemap.page.compare.title": {
-    "message": "Moving to Empora from another plugin"
+    "message": "Переход на Empora с другого плагина"
   },
   "sitemap.page.compare.description": {
-    "message": "Fourteen other plugins and bundles, with dated prices read from their own pages."
+    "message": "Четырнадцать плагинов и наборов с ценами, взятыми с их собственных страниц, и датой проверки."
   },
   "sitemap.page.compare.tags": {
-    "message": "compare, alternatives, migrate, switch",
+    "message": "сравнение, альтернативы, миграция, переход",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.group.white-label-licensing.name": {
-    "message": "White-label & licensing"
+    "message": "White-label и лицензирование"
   },
   "sitemap.group.white-label-licensing.blurb": {
-    "message": "Running Empora under your own brand, or buying its private source outright."
+    "message": "Empora под вашим брендом или полный выкуп его закрытого исходного кода."
   },
   "sitemap.page.white-label.title": {
-    "message": "White-label & licensing"
+    "message": "White-label и лицензирование"
   },
   "sitemap.page.white-label.description": {
-    "message": "What a licence covers, what stays GPL, and the buyout. Prices live on the website."
+    "message": "Что покрывает лицензия, что остаётся под GPL и как устроен выкуп. Цены — на сайте."
   },
   "sitemap.page.white-label.tags": {
-    "message": "white label, licence, buyout, resell",
+    "message": "white label, лицензия, выкуп, перепродажа",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.white-label.what-you-get.title": {
-    "message": "What you get, part by part"
+    "message": "Что вы получаете, по частям"
   },
   "sitemap.page.white-label.what-you-get.description": {
-    "message": "The WordPress plugin and the dashboard web app, and what each covers."
+    "message": "Плагин для WordPress и веб-приложение панели: что покрывает каждая часть."
   },
   "sitemap.page.white-label.what-you-get.tags": {
-    "message": "plugin, dashboard, parts",
+    "message": "плагин, панель, части",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.white-label.setup.title": {
-    "message": "Setting up your deployment"
+    "message": "Настройка вашего развёртывания"
   },
   "sitemap.page.white-label.setup.description": {
-    "message": "Domain, brand, build and the licence file a deployment serves."
+    "message": "Домен, бренд, сборка и файл лицензии, который отдаёт развёртывание."
   },
   "sitemap.page.white-label.setup.tags": {
-    "message": "setup, domain, brand",
+    "message": "настройка, домен, бренд",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.white-label.updates-and-renewals.title": {
     "message": "Обновления и продление"
   },
   "sitemap.page.white-label.updates-and-renewals.description": {
-    "message": "What an update is, when the included months end, and how renewals count."
+    "message": "Что считается обновлением, когда заканчиваются включённые месяцы и как учитывается продление."
   },
   "sitemap.page.white-label.updates-and-renewals.tags": {
-    "message": "updates, renewal",
+    "message": "обновления, продление",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.white-label.verify-a-licence.title": {
-    "message": "Verifying a licence"
+    "message": "Проверка лицензии"
   },
   "sitemap.page.white-label.verify-a-licence.description": {
-    "message": "Check a licence by key or by domain, and what each answer means."
+    "message": "Как проверить лицензию по ключу или по домену и что означает каждый ответ."
   },
   "sitemap.page.white-label.verify-a-licence.tags": {
-    "message": "verify, key, domain",
+    "message": "проверка, ключ, домен",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.white-label.faq.title": {
-    "message": "White-label questions"
+    "message": "Вопросы о white-label"
   },
   "sitemap.page.white-label.faq.description": {
-    "message": "The questions agencies, hosts and platforms ask before licensing Empora."
+    "message": "Вопросы, которые агентства, хостинги и платформы задают, прежде чем лицензировать Empora."
   },
   "sitemap.page.white-label.faq.tags": {
-    "message": "faq, questions",
+    "message": "faq, вопросы",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.group.modules.name": {
-    "message": "Modules"
+    "message": "Модули"
   },
   "sitemap.group.modules.blurb": {
-    "message": "The {count} modules: what exists, what each plan unlocks, and how to switch them on."
+    "message": "Все модули (всего {count}): что есть, что открывает каждый тариф и как их включить."
   },
   "sitemap.page.modules.overview.title": {
-    "message": "Modules overview"
+    "message": "Обзор модулей"
   },
   "sitemap.page.modules.overview.description": {
-    "message": "How modules work and a tour of the catalogue by area."
+    "message": "Как работают модули и обзор каталога по разделам."
   },
   "sitemap.page.modules.overview.tags": {
-    "message": "modules, features, catalogue",
+    "message": "модули, функции, каталог",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.modules.reference.title": {
-    "message": "Module reference"
+    "message": "Справочник модулей"
   },
   "sitemap.page.modules.reference.description": {
-    "message": "All {count} modules with search and filters, and the plan each one belongs to."
+    "message": "Все модули (всего {count}) с поиском, фильтрами и тарифом, к которому относится каждый."
   },
   "sitemap.page.modules.reference.tags": {
-    "message": "module list, reference, search, plans",
+    "message": "список модулей, справочник, поиск, тарифы",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.modules.free-core.title": {
-    "message": "Free core modules"
+    "message": "Модули бесплатного ядра"
   },
   "sitemap.page.modules.free-core.description": {
-    "message": "The eight modules that work forever without a license."
+    "message": "Восемь модулей, которые работают без лицензии и бессрочно."
   },
   "sitemap.page.modules.free-core.tags": {
-    "message": "free, core, no license",
+    "message": "бесплатно, ядро, без лицензии",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.modules.premium.title": {
     "message": "Премиум-модули"
   },
   "sitemap.page.modules.premium.description": {
-    "message": "The headline modules a paid plan unlocks, and what each is for."
+    "message": "Главные модули, которые открывает платный тариф, и для чего нужен каждый."
   },
   "sitemap.page.modules.premium.tags": {
-    "message": "premium, paid, license",
+    "message": "премиум, платный, лицензия",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.modules.configuring-modules.title": {
     "message": "Настройка модулей"
   },
   "sitemap.page.modules.configuring-modules.description": {
-    "message": "The Modules grid, the unified Settings page, and enabling safely."
+    "message": "Сетка «Модули», общая страница «Настройки» и как безопасно включать модули."
   },
   "sitemap.page.modules.configuring-modules.tags": {
-    "message": "settings, configuration, enable, disable",
+    "message": "настройки, конфигурация, включить, выключить",
     "description": "Search words for this page, comma-separated"
   },
   "blogList.dateRange": {
-    "message": "from {first} to {last}",
+    "message": "с {first} по {last}",
     "description": "The first and last post dates a list page covers"
   },
   "blogList.pageTitle": {
-    "message": "{blog}, page {page} of {total}",
+    "message": "{blog}, страница {page} из {total}",
     "description": "A later list page’s title; {blog} is the blog’s title"
   },
   "blogList.pageDescription.dated": {
-    "message": "{description} Page {page} of {total}, {dates}.",
+    "message": "{description} Страница {page} из {total}, {dates}",
     "description": "{description} is the blog’s description; {dates} is one date or a range"
   },
   "blogList.pageDescription": {
-    "message": "{description} Page {page} of {total}."
+    "message": "{description} Страница {page} из {total}."
   },
   "theme.navbar.mobileLanguageDropdown.label": {
     "message": "Языки",
     "description": "The label for the mobile language switcher dropdown"
   },
   "languageSwitch.header.label": {
-    "message": "Language: {language}",
+    "message": "Язык: {language}",
     "description": "The header globe, read aloud: the word \"Language\" and the current language in its own script"
   },
   "theme.ErrorPageContent.title": {
@@ -1049,7 +1049,7 @@
     "description": "The title of the fallback page when the page crashed"
   },
   "theme.BackToTopButton.buttonAriaLabel": {
-    "message": "Прокрутка к началу",
+    "message": "Прокрутить к началу",
     "description": "The ARIA label for the back to top button"
   },
   "theme.blog.archive.title": {
@@ -1061,7 +1061,7 @@
     "description": "The page & hero description of the blog archive page"
   },
   "theme.blog.paginator.navAriaLabel": {
-    "message": "Навигация по странице списка блогов",
+    "message": "Навигация по страницам блога",
     "description": "The ARIA label for the blog pagination"
   },
   "theme.blog.paginator.newerEntries": {
@@ -1089,7 +1089,7 @@
     "description": "The label of the link targeting the tag list page"
   },
   "theme.colorToggle.ariaLabel.mode.system": {
-    "message": "system mode",
+    "message": "Как в системе",
     "description": "The name for the system color mode"
   },
   "theme.colorToggle.ariaLabel.mode.light": {
@@ -1101,7 +1101,7 @@
     "description": "The name for the dark color mode"
   },
   "theme.colorToggle.ariaLabel": {
-    "message": "Переключение между темным и светлым режимом (сейчас используется {mode})",
+    "message": "Переключить тёмный и светлый режим (сейчас: {mode})",
     "description": "The ARIA label for the color mode toggle"
   },
   "theme.docs.breadcrumbs.navAriaLabel": {
@@ -1121,11 +1121,11 @@
     "description": "The label used to navigate to the next doc"
   },
   "theme.docs.tagDocListPageTitle.nDocsTagged": {
-    "message": "Одна страница|{count} страницы|{count} страниц",
+    "message": "{count} страница|{count} страницы|{count} страниц|{count} страницы",
     "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.docs.tagDocListPageTitle": {
-    "message": "{nDocsTagged} с тегом \"{tagName}\"",
+    "message": "{nDocsTagged} с тегом «{tagName}»",
     "description": "The title of the page for a docs tag"
   },
   "theme.docs.versionBadge.label": {
@@ -1152,7 +1152,7 @@
     "description": "The link label to edit the current page"
   },
   "theme.common.headingLinkTitle": {
-    "message": "Прямая ссылка на {heading}",
+    "message": "Прямая ссылка на раздел «{heading}»",
     "description": "Title for link to heading"
   },
   "theme.lastUpdated.atDate": {
@@ -1200,7 +1200,7 @@
     "description": "The default label used for the Tip admonition (:::tip)"
   },
   "theme.admonition.warning": {
-    "message": "warning",
+    "message": "внимание",
     "description": "The default label used for the Warning admonition (:::warning)"
   },
   "theme.AnnouncementBar.closeButtonAriaLabel": {
@@ -1212,19 +1212,19 @@
     "description": "The ARIA label for recent posts in the blog sidebar"
   },
   "theme.DocSidebarItem.expandCategoryAriaLabel": {
-    "message": "Expand sidebar category '{label}'",
+    "message": "Развернуть раздел боковой панели «{label}»",
     "description": "The ARIA label to expand the sidebar category"
   },
   "theme.DocSidebarItem.collapseCategoryAriaLabel": {
-    "message": "Collapse sidebar category '{label}'",
+    "message": "Свернуть раздел боковой панели «{label}»",
     "description": "The ARIA label to collapse the sidebar category"
   },
   "theme.IconExternalLink.ariaLabel": {
-    "message": "(opens in new tab)",
+    "message": "(откроется в новой вкладке)",
     "description": "The ARIA label for the external link icon"
   },
   "theme.NavBar.navAriaLabel": {
-    "message": "Main",
+    "message": "Основная навигация",
     "description": "The ARIA label for the main navigation"
   },
   "theme.NotFound.p1": {
@@ -1244,11 +1244,11 @@
     "description": "The label used in blog post item excerpts to link to full blog posts"
   },
   "theme.blog.post.readMoreLabel": {
-    "message": "Подробнее о {title}",
+    "message": "Читать запись «{title}» полностью",
     "description": "The ARIA label for the link to full blog posts from excerpts"
   },
   "theme.blog.post.readingTime.plurals": {
-    "message": "{readingTime} мин. чтения|{readingTime} мин. чтения|{readingTime} мин. чтения",
+    "message": "{readingTime} мин. чтения|{readingTime} мин. чтения|{readingTime} мин. чтения|{readingTime} мин. чтения",
     "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.CodeBlock.copy": {
@@ -1272,15 +1272,15 @@
     "description": "The ARIA label for the home page in the breadcrumbs"
   },
   "theme.docs.sidebar.collapseButtonTitle": {
-    "message": "Свернуть сайдбар",
+    "message": "Свернуть боковую панель",
     "description": "The title attribute for collapse button of doc sidebar"
   },
   "theme.docs.sidebar.collapseButtonAriaLabel": {
-    "message": "Свернуть сайдбар",
+    "message": "Свернуть боковую панель",
     "description": "The title attribute for collapse button of doc sidebar"
   },
   "theme.docs.sidebar.navAriaLabel": {
-    "message": "Docs sidebar",
+    "message": "Боковая панель документации",
     "description": "The ARIA label for the sidebar navigation"
   },
   "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
@@ -1296,102 +1296,102 @@
     "description": "The ARIA label for hamburger menu button of mobile navigation"
   },
   "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
-    "message": "Expand the dropdown",
+    "message": "Развернуть список",
     "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
   },
   "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
-    "message": "Collapse the dropdown",
+    "message": "Свернуть список",
     "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
   },
   "theme.docs.sidebar.expandButtonTitle": {
-    "message": "Развернуть сайдбар",
+    "message": "Развернуть боковую панель",
     "description": "The ARIA label and title attribute for expand button of doc sidebar"
   },
   "theme.docs.sidebar.expandButtonAriaLabel": {
-    "message": "Развернуть сайдбар",
+    "message": "Развернуть боковую панель",
     "description": "The ARIA label and title attribute for expand button of doc sidebar"
   },
   "theme.SearchBar.noResultsText": {
-    "message": "No results"
+    "message": "Ничего не найдено"
   },
   "theme.SearchBar.seeAllOutsideContext": {
-    "message": "See all results outside \"{context}\""
+    "message": "Показать все результаты вне раздела «{context}»"
   },
   "theme.SearchBar.searchInContext": {
-    "message": "See all results within \"{context}\""
+    "message": "Показать все результаты в разделе «{context}»"
   },
   "theme.SearchBar.seeAll": {
-    "message": "See all results"
+    "message": "Показать все результаты"
   },
   "theme.SearchBar.label": {
-    "message": "Search",
+    "message": "Поиск",
     "description": "The ARIA label and placeholder for search button"
   },
   "theme.SearchPage.existingResultsTitle": {
-    "message": "Search results for \"{query}\"",
+    "message": "Результаты поиска по запросу «{query}»",
     "description": "The search page title for non-empty query"
   },
   "theme.SearchPage.emptyResultsTitle": {
-    "message": "Search the documentation",
+    "message": "Поиск по документации",
     "description": "The search page title for empty query"
   },
   "theme.SearchPage.searchContext.everywhere": {
-    "message": "Everywhere"
+    "message": "Везде"
   },
   "theme.SearchPage.documentsFound.plurals": {
-    "message": "1 document found|{count} documents found",
+    "message": "Найден {count} результат|Найдено {count} результата|Найдено {count} результатов|Найдено {count} результата",
     "description": "Pluralized label for \"{count} documents found\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.SearchPage.noResultsText": {
-    "message": "No documents were found",
+    "message": "По этому запросу ничего не найдено",
     "description": "The paragraph for empty search result"
   },
   "theme.blog.post.plurals": {
-    "message": "{count} запись|{count} записи|{count} записей",
+    "message": "{count} запись|{count} записи|{count} записей|{count} записи",
     "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.blog.tagTitle": {
-    "message": "{nPosts} с тегом \"{tagName}\"",
+    "message": "{nPosts} с тегом «{tagName}»",
     "description": "The title of the page for a blog tag"
   },
   "theme.blog.author.pageTitle": {
-    "message": "{authorName} - {nPosts}",
+    "message": "{authorName} — {nPosts}",
     "description": "The title of the page for a blog author"
   },
   "theme.blog.authorsList.pageTitle": {
-    "message": "Authors",
+    "message": "Авторы",
     "description": "The title of the authors page"
   },
   "theme.blog.authorsList.viewAll": {
-    "message": "View All Authors",
+    "message": "Посмотреть всех авторов",
     "description": "The label of the link targeting the blog authors page"
   },
   "theme.blog.author.noPosts": {
-    "message": "This author has not written any posts yet.",
+    "message": "У этого автора пока нет записей.",
     "description": "The text for authors with 0 blog post"
   },
   "theme.contentVisibility.unlistedBanner.title": {
-    "message": "Unlisted page",
+    "message": "Скрытая страница",
     "description": "The unlisted content banner title"
   },
   "theme.contentVisibility.unlistedBanner.message": {
-    "message": "This page is unlisted. Search engines will not index it, and only users having a direct link can access it.",
+    "message": "Эта страница скрыта из списков. Поисковые системы её не индексируют, а открыть её можно только по прямой ссылке.",
     "description": "The unlisted content banner message"
   },
   "theme.contentVisibility.draftBanner.title": {
-    "message": "Draft page",
+    "message": "Черновик",
     "description": "The draft content banner title"
   },
   "theme.contentVisibility.draftBanner.message": {
-    "message": "This page is a draft. It will only be visible in dev and be excluded from the production build.",
+    "message": "Это черновик. Он виден только при локальной разработке и не попадёт в рабочую сборку.",
     "description": "The draft content banner message"
   },
   "theme.docs.DocCard.categoryDescription.plurals": {
-    "message": "{count} элемент|{count} элемента|{count} элементов",
+    "message": "{count} элемент|{count} элемента|{count} элементов|{count} элемента",
     "description": "The default description for a category card in the generated index about how many items this category includes"
   },
   "theme.ErrorPageContent.tryAgain": {
-    "message": "Попробуйте ещё раз",
+    "message": "Попробовать ещё раз",
     "description": "The label of the button to try again rendering when the React error boundary captures an error"
   },
   "theme.common.skipToMainContent": {

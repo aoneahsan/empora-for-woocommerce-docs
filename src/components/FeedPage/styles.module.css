@@ -33,7 +33,7 @@
 
 .date {
   color: var(--ifm-color-emphasis-700);
-  font-size: 0.9rem;
+  font-size: max(var(--phone-text-floor, 0px), 0.9rem);
   margin-bottom: 0.25rem;
 }
 
@@ -54,7 +54,7 @@
 }
 
 .tag {
-  font-size: 0.8rem;
+  font-size: max(var(--phone-text-floor, 0px), 0.8rem);
   padding: 0.1rem 0.55rem;
   border-radius: 999px;
   background: var(--ifm-color-emphasis-200);

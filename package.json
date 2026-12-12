@@ -20,7 +20,7 @@
   "scripts": {
     "docusaurus": "docusaurus",
     "start": "docusaurus start --port 5962 --host 0.0.0.0",
-    "build": "NODE_OPTIONS=--no-experimental-webstorage docusaurus build",
+    "build": "NODE_OPTIONS=--no-experimental-webstorage node -e \"import('./src/data/locales.ts').then(({ LOCALES }) => { const asked = new Set((process.env.DOCS_LOCALES ?? '').split(',').map((c) => c.trim()).filter(Boolean)); for (const l of LOCALES.filter((x) => x.ready || asked.has(x.code))) require('node:child_process').execFileSync('docusaurus', ['build', '--locale', l.code, ...process.argv.slice(1)], { stdio: 'inherit', shell: true }); })\" --",
     "swizzle": "docusaurus swizzle",
     "clear": "docusaurus clear",
     "serve": "docusaurus serve --port 5963",

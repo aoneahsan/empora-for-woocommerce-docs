@@ -1,70 +1,70 @@
 {
   "link.title.Get Empora": {
-    "message": "Get Empora",
+    "message": "Получить Empora",
     "description": "The title of the footer links column with title=Get Empora in the footer"
   },
   "link.title.Documentation": {
-    "message": "Documentation",
+    "message": "Документация",
     "description": "The title of the footer links column with title=Documentation in the footer"
   },
   "link.title.Product": {
-    "message": "Product",
+    "message": "Продукт",
     "description": "The title of the footer links column with title=Product in the footer"
   },
   "link.title.Discover": {
-    "message": "Discover",
+    "message": "Навигация",
     "description": "The title of the footer links column with title=Discover in the footer"
   },
   "link.title.The Empora team": {
-    "message": "The Empora team",
+    "message": "Команда Empora",
     "description": "The title of the footer links column with title=The Empora team in the footer"
   },
   "link.item.label.Empora dashboard": {
-    "message": "Empora dashboard",
+    "message": "Панель Empora",
     "description": "The label of footer link with label=Empora dashboard linking to https://empora.aoneahsan.com"
   },
   "link.item.label.All apps": {
-    "message": "All apps",
+    "message": "Все места",
     "description": "The label of footer link with label=All apps linking to /apps"
   },
   "link.item.label.Introduction": {
-    "message": "Introduction",
+    "message": "Введение",
     "description": "The label of footer link with label=Introduction linking to /intro"
   },
   "link.item.label.Installation": {
-    "message": "Installation",
+    "message": "Установка",
     "description": "The label of footer link with label=Installation linking to /getting-started/installation"
   },
   "link.item.label.Quick Start": {
-    "message": "Quick Start",
+    "message": "Быстрый старт",
     "description": "The label of footer link with label=Quick Start linking to /getting-started/quick-start"
   },
   "link.item.label.Module reference": {
-    "message": "Module reference",
+    "message": "Справочник модулей",
     "description": "The label of footer link with label=Module reference linking to /modules/reference"
   },
   "link.item.label.Plans": {
-    "message": "Plans",
+    "message": "Тарифы",
     "description": "The label of footer link with label=Plans linking to /pricing"
   },
   "link.item.label.For developers": {
-    "message": "For developers",
+    "message": "Для разработчиков",
     "description": "The label of footer link with label=For developers linking to /developers"
   },
   "link.item.label.Changelog": {
-    "message": "Changelog",
+    "message": "Список изменений",
     "description": "The label of footer link with label=Changelog linking to /changelog"
   },
   "link.item.label.Support & contact": {
-    "message": "Support & contact",
+    "message": "Поддержка и контакты",
     "description": "The label of footer link with label=Support & contact linking to /support"
   },
   "link.item.label.FAQ": {
-    "message": "FAQ",
+    "message": "Частые вопросы",
     "description": "The label of footer link with label=FAQ linking to /faq"
   },
   "link.item.label.Sitemap": {
-    "message": "Sitemap",
+    "message": "Карта сайта",
     "description": "The label of footer link with label=Sitemap linking to /sitemap"
   },
   "link.item.label.sitemap.xml": {
@@ -72,7 +72,7 @@
     "description": "The label of footer link with label=sitemap.xml linking to https://empora-docs.aoneahsan.com/sitemap.xml"
   },
   "link.item.label.Feed": {
-    "message": "Feed",
+    "message": "Лента",
     "description": "The label of footer link with label=Feed linking to /feed"
   },
   "link.item.label.feed.xml": {
@@ -84,19 +84,19 @@
     "description": "The label of footer link with label=llms.txt linking to https://empora-docs.aoneahsan.com/llms.txt"
   },
   "link.item.label.About the team": {
-    "message": "About the team",
+    "message": "О команде",
     "description": "The label of footer link with label=About the team linking to /about-the-team"
   },
   "link.item.label.Products from Zaions": {
-    "message": "Products from Zaions",
+    "message": "Продукты Zaions",
     "description": "The label of footer link with label=Products from Zaions linking to /ecosystem"
   },
   "link.item.label.About the developer": {
-    "message": "About the developer",
+    "message": "О разработчике",
     "description": "The label of footer link with label=About the developer linking to /about-developer"
   },
   "link.item.label.Email the team": {
-    "message": "Email the team",
+    "message": "Написать команде",
     "description": "The label of footer link with label=Email the team linking to mailto:hi@aoneahsan.com"
   },
   "link.item.label.empora.aoneahsan.com": {
@@ -104,7 +104,7 @@
     "description": "The label of footer link with label=empora.aoneahsan.com linking to https://empora.aoneahsan.com"
   },
   "copyright": {
-    "message": "© 2026 Empora for WooCommerce. Empora — developed with love by <a href=\"https://zaions.com\" target=\"_blank\" rel=\"noopener\">the Zaions team<span class=\"sr-only\"> (opens in a new tab)</span></a>. The free core is GPLv2; premium modules require a licence.",
+    "message": "© 2026 Empora for WooCommerce. Empora — сделано с любовью <a href=\"https://zaions.com\" target=\"_blank\" rel=\"noopener\">командой Zaions<span class=\"sr-only\"> (откроется в новой вкладке)</span></a>. Бесплатное ядро распространяется под GPLv2; премиум-модулям нужна лицензия.",
     "description": "The footer copyright"
   }
 }

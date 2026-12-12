@@ -126,25 +126,25 @@
     "message": "التواصل"
   },
   "aboutDeveloper.contact.body": {
-    "message": "Questions about Empora reach the team through the {support}. For anything else, use the {contact}."
+    "message": "تصل الأسئلة عن Empora إلى الفريق عبر {support}، ولأي أمر آخر يُرجى استخدام {contact}."
   },
   "aboutDeveloper.contact.support": {
-    "message": "support page"
+    "message": "صفحة الدعم"
   },
   "aboutDeveloper.contact.contact": {
-    "message": "contact page"
+    "message": "صفحة التواصل"
   },
   "apps.title": {
     "message": "احصل على Empora"
   },
   "apps.description": {
-    "message": "Every place Empora is released: the dashboard and these docs."
+    "message": "كل مكان تُنشر فيه Empora: لوحة التحكم وهذا التوثيق."
   },
   "apps.lead": {
-    "message": "Run your Empora plan from the dashboard, and keep these docs a tab away while you set up your store."
+    "message": "تُدار خطتك في Empora من لوحة التحكم، ويبقى هذا التوثيق مفتوحًا في علامة تبويب مجاورة أثناء إعداد متجرك."
   },
   "apps.current": {
-    "message": "You're reading it"
+    "message": "أنت هنا الآن"
   },
   "ecosystem.pageIntro": {
     "message": "Empora واحد من المنتجات التي يبنيها Ahsan Mahmood في Zaions. وهذه بقيتها، وكلٌّ منها مكتوب من زاوية من يدير متجرًا أو يبنيه."
@@ -174,142 +174,142 @@
     "message": "الروابط"
   },
   "ecosystem.views.announce": {
-    "message": "{view} view, {count} products."
+    "message": "عرض {view}، وعدد المنتجات {count}."
   },
   "ecosystem.views.label": {
     "message": "طريقة العرض"
   },
   "ecosystem.count": {
-    "message": "{count} products, in alphabetical order."
+    "message": "عدد المنتجات {count}، مرتّبة أبجديًا."
   },
   "home.features.freeCore.title": {
-    "message": "Free core, no licence needed"
+    "message": "نواة مجانية لا تحتاج إلى ترخيص"
   },
   "home.features.freeCore.body": {
-    "message": "{count} core modules work indefinitely without a licence. They run on your WordPress install and do not expire.",
+    "message": "تعمل وحدات النواة، وعددها {count}، دون ترخيص وبلا مدة محددة. وهي تبقى على موقع WordPress الخاص بك، ولا تنتهي صلاحيتها.",
     "description": "{count} is the number of free core modules"
   },
   "home.features.premium.title": {
-    "message": "Premium modules on demand"
+    "message": "وحدات مميزة عند الحاجة"
   },
   "home.features.premium.body": {
-    "message": "A paid license unlocks advanced shipping, payment gateways, advanced taxes, bulk edit, every field in import and export, and extended reports — enable only what your store needs."
+    "message": "يتيح الترخيص المدفوع الشحن المتقدم، وبوابات الدفع، والضرائب المتقدمة، والتعديل بالجملة، وكل الحقول في الاستيراد والتصدير، والتقارير الموسّعة. ولا يُفعَّل منها إلا ما يحتاجه متجرك."
   },
   "home.features.storefront.title": {
-    "message": "Conversion-focused storefront"
+    "message": "واجهة متجر تركّز على التحويل"
   },
   "home.features.storefront.body": {
-    "message": "Gift cards, rewards points, subscriptions, bookings, multi-currency, waitlists, recently-viewed, recommendations, smart coupons, and more — built to lift revenue."
+    "message": "بطاقات الهدايا، ونقاط المكافآت، والاشتراكات، والحجوزات، وتعدد العملات، وقوائم الانتظار، والمنتجات المعروضة مؤخرًا، والتوصيات، والقسائم الذكية، وغيرها، وكلها مصمَّمة لرفع الإيرادات."
   },
   "home.features.backOffice.title": {
-    "message": "Back-office automation"
+    "message": "أتمتة العمليات الإدارية"
   },
   "home.features.backOffice.body": {
-    "message": "Email automation, shipment tracking, invoicing, abandoned-cart recovery, scheduled reports, and bulk product/order tooling reduce manual work."
+    "message": "أتمتة البريد الإلكتروني، وتتبع الشحنات، والفواتير، واسترداد السلات المتروكة، والتقارير المجدولة، وأدوات العمل بالجملة على المنتجات والطلبات، وكلها تخفف العمل اليدوي."
   },
   "home.features.hpos.title": {
-    "message": "HPOS-compatible"
+    "message": "متوافقة مع HPOS"
   },
   "home.features.hpos.body": {
-    "message": "Empora declares full compatibility with WooCommerce High-Performance Order Storage, so it stays fast on the current WooCommerce data model."
+    "message": "تعلن Empora توافقها الكامل مع تخزين الطلبات عالي الأداء (HPOS) في WooCommerce، فتبقى سريعة على نموذج بيانات WooCommerce الحالي."
   },
   "home.features.admin.title": {
-    "message": "One unified admin"
+    "message": "لوحة إدارة موحّدة"
   },
   "home.features.admin.body": {
-    "message": "A React-powered admin panel collects every module behind a clean Modules grid and a single Settings store, with a Dashboard that shows license + module status at a glance."
+    "message": "تجمع لوحة إدارة مبنية بـReact كل الوحدات في شبكة «الوحدات»، والإعدادات كلها في مكان واحد، مع «لوحة المعلومات» التي تعرض حالة الترخيص والوحدات بنظرة واحدة."
   },
   "home.tagline": {
-    "message": "The complete WooCommerce toolkit — product filters, reviews, wishlist, shipping, payments, gift cards, subscriptions, and more."
+    "message": "مجموعة أدوات متكاملة لـWooCommerce: فلاتر المنتجات، والمراجعات، وقائمة الأمنيات، والشحن، والمدفوعات، وبطاقات الهدايا، والاشتراكات، وغيرها."
   },
   "home.cta.quickStart": {
-    "message": "Quick Start — 5 min"
+    "message": "البدء السريع (5 دقائق)"
   },
   "home.cta.installation": {
-    "message": "Installation"
+    "message": "التثبيت"
   },
   "home.cta.allModules": {
-    "message": "All {count} modules",
+    "message": "الوحدات الـ{count} كلها",
     "description": "{count} is the number of modules in the catalogue"
   },
   "home.getEmpora": {
     "message": "احصل على Empora"
   },
   "home.allApps": {
-    "message": "All apps →",
+    "message": "كل الأماكن ←",
     "description": "The arrow points the way the text reads: right-to-left languages turn it round (←)"
   },
   "home.madeBy": {
-    "message": "Made by {team} — {site}",
+    "message": "من صنع {team} — {site}",
     "description": "{team} links to the team page; {site} is the product's address, never translated"
   },
   "home.madeBy.team": {
-    "message": "the Empora team"
+    "message": "فريق Empora"
   },
   "home.title": {
-    "message": "{site} — the complete WooCommerce toolkit",
+    "message": "{site} — مجموعة أدوات متكاملة لـWooCommerce",
     "description": "{site} is the site name"
   },
   "home.description": {
-    "message": "Documentation for Empora for WooCommerce: install the free plugin, activate a premium license, and configure {count} modules covering filters, reviews, wishlist, shipping, payments, gift cards, subscriptions, and more.",
+    "message": "توثيق Empora for WooCommerce: تثبيت الإضافة المجانية، وتفعيل ترخيص مميز، وإعداد الوحدات الـ{count} التي تغطي الفلاتر، والمراجعات، وقائمة الأمنيات، والشحن، والمدفوعات، وبطاقات الهدايا، والاشتراكات، وغيرها.",
     "description": "{count} is the number of modules in the catalogue"
   },
   "sitemap.blog.title": {
-    "message": "Empora posts"
+    "message": "منشورات Empora"
   },
   "sitemap.blog.description": {
-    "message": "One part of the Empora toolkit per post, from product filters to subscriptions."
+    "message": "جزء واحد من أدوات Empora في كل منشور، من فلاتر المنتجات إلى الاشتراكات."
   },
   "sitemap.blog.tag": {
-    "message": "blog"
+    "message": "مدونة"
   },
   "sitemap.blog.name": {
-    "message": "Blog"
+    "message": "المدونة"
   },
   "sitemap.blog.tags": {
-    "message": "blog, posts"
+    "message": "مدونة، منشورات"
   },
   "sitemap.title": {
     "message": "خريطة الموقع"
   },
   "sitemap.description": {
-    "message": "Every page on the Empora for WooCommerce documentation site, grouped and searchable, plus the machine-readable sitemap and RSS feed."
+    "message": "كل صفحة في موقع توثيق Empora for WooCommerce، مجمّعة وقابلة للبحث، إلى جانب خريطة الموقع وخلاصة RSS بصيغتهما المقروءة آليًا."
   },
   "sitemap.lede": {
-    "message": "Every page on this documentation site, grouped by what you are trying to do. {count} pages in total.",
+    "message": "كل صفحة في موقع التوثيق هذا، مجمّعة حسب المهمة. عدد الصفحات: {count}.",
     "description": "{count} is the number of pages listed"
   },
   "sitemap.machine.heading": {
-    "message": "Machine-readable versions"
+    "message": "نسخ مقروءة آليًا"
   },
   "sitemap.machine.sitemap": {
-    "message": "the XML sitemap search engines read to discover every URL on this site. Regenerated on every build."
+    "message": "خريطة الموقع بصيغة XML التي تقرؤها محركات البحث لاكتشاف كل عنوان URL في هذا الموقع. تُنشأ من جديد مع كل بناء."
   },
   "sitemap.machine.feed": {
-    "message": "the RSS feed of release notes. Subscribe in any feed reader to get new versions without checking back. {page}.",
+    "message": "خلاصة RSS لملاحظات الإصدارات. يكفي الاشتراك فيها من أي قارئ خلاصات لتصلك الإصدارات الجديدة دون الحاجة إلى العودة للتحقق. {page}.",
     "description": "{page} is a link to the feed as a page"
   },
   "sitemap.machine.feedPage": {
-    "message": "Read it as a page"
+    "message": "عرض الخلاصة كصفحة"
   },
   "sitemap.machine.llms": {
-    "message": "a plain-text map of this site written for AI assistants and coding agents."
+    "message": "خريطة نصية بسيطة لهذا الموقع، مكتوبة لمساعدي الذكاء الاصطناعي ووكلاء البرمجة."
   },
   "sitemap.machine.robots": {
-    "message": "the crawl policy, including which AI crawlers are permitted."
+    "message": "سياسة الزحف، بما في ذلك برامج زحف الذكاء الاصطناعي المسموح بها."
   },
   "sitemap.search.placeholder": {
-    "message": "Search these pages…"
+    "message": "البحث في هذه الصفحات…"
   },
   "sitemap.search.label": {
-    "message": "Search the sitemap"
+    "message": "البحث في خريطة الموقع"
   },
   "sitemap.search.count": {
-    "message": "{shown} of {total} pages match.",
+    "message": "الصفحات المطابقة: {shown} من {total}.",
     "description": "{shown} pages match the search, out of {total}"
   },
   "sitemap.search.none": {
-    "message": "No pages match that search."
+    "message": "لا توجد صفحة تطابق هذا البحث."
   },
   "ui.link.opensInNewTab": {
     "message": "(يفتح في علامة تبويب جديدة)"
@@ -381,122 +381,122 @@
     "message": "{current} من {total}: {name}"
   },
   "feed.files.rss": {
-    "message": "RSS 2.0 — paste this address into any feed reader."
+    "message": "RSS 2.0 — يكفي لصق هذا العنوان في أي قارئ خلاصات."
   },
   "feed.files.atom": {
-    "message": "the same releases as an Atom feed."
+    "message": "الإصدارات نفسها كخلاصة Atom."
   },
   "feed.files.json": {
-    "message": "the same releases as JSON Feed."
+    "message": "الإصدارات نفسها بصيغة JSON Feed."
   },
   "feed.files.posts": {
-    "message": "the posts, as RSS."
+    "message": "المنشورات بصيغة RSS."
   },
   "feed.title": {
     "message": "الخلاصة"
   },
   "feed.description": {
-    "message": "Every Empora for WooCommerce release note, newest first, with the RSS, Atom and JSON feeds to subscribe to."
+    "message": "كل ملاحظات إصدارات Empora for WooCommerce، الأحدث أولًا، مع خلاصات RSS وAtom وJSON للاشتراك فيها."
   },
   "feed.lede": {
-    "message": "Every release note for Empora for WooCommerce, newest first. Subscribe to a feed below to hear about new versions without checking back."
+    "message": "كل ملاحظات إصدارات Empora for WooCommerce، الأحدث أولًا. بالاشتراك في إحدى الخلاصات أدناه، تصلك أخبار الإصدارات الجديدة دون الحاجة إلى العودة للتحقق."
   },
   "feed.subscribe": {
-    "message": "Subscribe"
+    "message": "الاشتراك"
   },
   "feed.posts": {
-    "message": "Posts"
+    "message": "المنشورات"
   },
   "feed.releases": {
-    "message": "Releases ({count})",
+    "message": "الإصدارات ({count})",
     "description": "{count} is the number of release notes"
   },
   "feed.category.release": {
-    "message": "release"
+    "message": "إصدار"
   },
   "feed.category.documentation": {
-    "message": "documentation"
+    "message": "توثيق"
   },
   "feed.category.modules": {
-    "message": "modules"
+    "message": "وحدات"
   },
   "languageSwitch.footer.prefix": {
-    "message": "Language:",
+    "message": "اللغة:",
     "description": "Read aloud before the current language on the footer language button"
   },
   "modules.category.discovery": {
-    "message": "Storefront & Discovery"
+    "message": "واجهة المتجر واستكشاف المنتجات"
   },
   "modules.category.pricing": {
-    "message": "Pricing & Promotions"
+    "message": "التسعير والعروض"
   },
   "modules.category.checkout": {
-    "message": "Cart, Checkout & Orders"
+    "message": "السلة وإتمام الطلب والطلبات"
   },
   "modules.category.catalog": {
-    "message": "Product Configuration"
+    "message": "تكوين المنتجات"
   },
   "modules.category.shipping": {
-    "message": "Shipping & Fulfilment"
+    "message": "الشحن وتنفيذ الطلبات"
   },
   "modules.category.marketing": {
-    "message": "Marketing & Loyalty"
+    "message": "التسويق وولاء العملاء"
   },
   "modules.category.ops": {
-    "message": "Inventory & Operations"
+    "message": "المخزون والعمليات"
   },
   "modules.category.integrations": {
-    "message": "Integrations & Payments"
+    "message": "التكاملات والمدفوعات"
   },
   "modules.search.placeholder": {
-    "message": "Search modules…"
+    "message": "البحث في الوحدات…"
   },
   "modules.search.label": {
-    "message": "Search modules by name"
+    "message": "البحث في الوحدات بالاسم"
   },
   "modules.filter.plan.label": {
-    "message": "Included in"
+    "message": "مضمّنة في"
   },
   "modules.filter.plan.aria": {
-    "message": "Filter by plan"
+    "message": "التصفية حسب الخطة"
   },
   "modules.filter.plan.any": {
-    "message": "Any plan"
+    "message": "أي خطة"
   },
   "modules.filter.plan.andBelow": {
-    "message": "{plan} and below",
+    "message": "خطة {plan} فما دونها",
     "description": "A plan filter option; {plan} is a plan name (Free, Starter…), never translated"
   },
   "modules.filter.category.label": {
     "message": "الفئة"
   },
   "modules.filter.category.aria": {
-    "message": "Filter by category"
+    "message": "التصفية حسب الفئة"
   },
   "modules.filter.category.all": {
     "message": "كل الفئات"
   },
   "modules.count": {
-    "message": "Showing {shown} of {total} modules.",
+    "message": "الوحدات المعروضة: {shown} من {total}.",
     "description": "{shown} is a bold number; {total} is the number of modules in the catalogue"
   },
   "modules.empty": {
-    "message": "No modules match that search."
+    "message": "لا توجد وحدة تطابق هذا البحث."
   },
   "modules.table.module": {
-    "message": "Module"
+    "message": "الوحدة"
   },
   "modules.table.lowestPlan": {
-    "message": "Lowest plan"
+    "message": "أدنى خطة"
   },
   "modules.table.status": {
-    "message": "Status"
+    "message": "الحالة"
   },
   "modules.status.available": {
-    "message": "Available"
+    "message": "متاحة"
   },
   "modules.status.notInRelease": {
-    "message": "Not in 1.0"
+    "message": "ليست ضمن الإصدار 1.0"
   },
   "plans.limit.products": {
     "message": "المنتجات"
@@ -508,11 +508,11 @@
     "message": "العملاء"
   },
   "plans.price.free": {
-    "message": "Free",
+    "message": "مجانًا",
     "description": "The price cell of a plan that costs nothing"
   },
   "plans.price.perMonth": {
-    "message": "{price}/month"
+    "message": "{price}/شهر"
   },
   "plans.limit.unlimited": {
     "message": "غير محدود"
@@ -524,20 +524,20 @@
     "message": "مواقع غير محدودة"
   },
   "plans.sites.count": {
-    "message": "1 site|{count} sites",
+    "message": "لا مواقع|موقع واحد|موقعان|{count} مواقع|{count} موقعًا|{count} موقع",
     "description": "Plural forms joined by |, in the order of the language’s plural categories; {count} is a number"
   },
   "plans.table.plan": {
-    "message": "Plan"
+    "message": "الخطة"
   },
   "plans.table.price": {
-    "message": "Price"
+    "message": "السعر"
   },
   "plans.table.modules": {
-    "message": "Modules included"
+    "message": "الوحدات المضمّنة"
   },
   "plans.table.sites": {
-    "message": "Sites"
+    "message": "المواقع"
   },
   "plans.table.importExport": {
     "message": "الاستيراد/التصدير"
@@ -552,496 +552,496 @@
     "message": "لوحة تحكم Empora"
   },
   "platforms.web.title": {
-    "message": "Your Empora account"
+    "message": "حسابك على Empora"
   },
   "platforms.web.text": {
-    "message": "Plans, licences and the modules you switch on for your WooCommerce store, in one dashboard."
+    "message": "الخطط والتراخيص والوحدات المفعّلة في متجر WooCommerce الخاص بك، في لوحة تحكم واحدة."
   },
   "platforms.web.cta": {
-    "message": "Open Empora"
+    "message": "فتح Empora"
   },
   "platforms.docs.name": {
     "message": "التوثيق"
   },
   "platforms.docs.title": {
-    "message": "These docs"
+    "message": "هذا التوثيق"
   },
   "platforms.docs.text": {
-    "message": "Installation, a quick start, and a page for each of the {count} modules.",
+    "message": "التثبيت، والبدء السريع، وصفحة لكل وحدة من الوحدات الـ{count}.",
     "description": "{count} is the number of modules in the catalogue"
   },
   "platforms.docs.cta": {
     "message": "قراءة التوثيق"
   },
   "sitemap.group.guides.name": {
-    "message": "Guides"
+    "message": "الأدلة"
   },
   "sitemap.group.guides.blurb": {
-    "message": "Task-shaped walkthroughs for the modules people set up first."
+    "message": "شروح عملية، كلٌّ منها حول مهمة، للوحدات التي يبدأ بها معظم أصحاب المتاجر."
   },
   "sitemap.page.guides.product-filters.title": {
-    "message": "Product filters"
+    "message": "فلاتر المنتجات"
   },
   "sitemap.page.guides.product-filters.description": {
-    "message": "Set up AJAX filtering on shop and category pages."
+    "message": "إعداد الفلترة بتقنية AJAX في صفحات المتجر والتصنيفات."
   },
   "sitemap.page.guides.product-filters.tags": {
-    "message": "filters, ajax, shop page, facets",
+    "message": "فلاتر، فلترة، ajax، صفحة المتجر، خصائص المنتج",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.guides.reviews-wishlist-compare.title": {
-    "message": "Reviews, wishlist & compare"
+    "message": "المراجعات وقائمة الأمنيات والمقارنة"
   },
   "sitemap.page.guides.reviews-wishlist-compare.description": {
-    "message": "The three storefront modules that need no license and the least setup."
+    "message": "ثلاث وحدات لواجهة المتجر لا تحتاج إلى ترخيص، وإعدادها أبسط من غيرها."
   },
   "sitemap.page.guides.reviews-wishlist-compare.tags": {
-    "message": "reviews, wishlist, compare",
+    "message": "مراجعات، قائمة الأمنيات، مقارنة",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.guides.dynamic-pricing.title": {
-    "message": "Dynamic pricing"
+    "message": "التسعير الديناميكي"
   },
   "sitemap.page.guides.dynamic-pricing.description": {
-    "message": "Quantity discounts, percentage rules, and how rules resolve together."
+    "message": "خصومات الكميات، وقواعد النسبة المئوية، وكيف تُطبَّق القواعد معًا."
   },
   "sitemap.page.guides.dynamic-pricing.tags": {
-    "message": "pricing, discounts, bulk, rules",
+    "message": "تسعير، خصومات، جملة، قواعد",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.guides.gift-cards-and-rewards.title": {
-    "message": "Gift cards & rewards"
+    "message": "بطاقات الهدايا والمكافآت"
   },
   "sitemap.page.guides.gift-cards-and-rewards.description": {
-    "message": "Issuing gift cards and running a points programme."
+    "message": "إصدار بطاقات الهدايا وإدارة برنامج نقاط."
   },
   "sitemap.page.guides.gift-cards-and-rewards.tags": {
-    "message": "gift cards, vouchers, rewards, loyalty, points",
+    "message": "بطاقات الهدايا، قسائم، مكافآت، ولاء، نقاط",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.group.plans-help.name": {
-    "message": "Plans & help"
+    "message": "الخطط والمساعدة"
   },
   "sitemap.group.plans-help.blurb": {
-    "message": "What things cost, what to do when something breaks, and how to reach a human."
+    "message": "كم تكلّف الخطط، وما العمل حين يتعطل شيء، وكيف يمكنك التواصل مع شخص حقيقي."
   },
   "sitemap.page.pricing.title": {
-    "message": "Plans & pricing"
+    "message": "الخطط والأسعار"
   },
   "sitemap.page.pricing.description": {
-    "message": "The five tiers, their module counts, site counts and limits."
+    "message": "الخطط الخمس، وعدد الوحدات والمواقع في كلٍّ منها، وحدودها."
   },
   "sitemap.page.pricing.tags": {
-    "message": "pricing, plans, cost, license, free tier",
+    "message": "أسعار، خطط، تكلفة، ترخيص، الخطة المجانية",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.troubleshooting.title": {
     "message": "حل المشكلات"
   },
   "sitemap.page.troubleshooting.description": {
-    "message": "Fixes for the failures that come up most, in diagnosis order."
+    "message": "حلول للأعطال الأكثر شيوعًا، مرتّبة بترتيب التشخيص."
   },
   "sitemap.page.troubleshooting.tags": {
-    "message": "problems, errors, fix, debug, conflict",
+    "message": "مشكلات، أخطاء، إصلاح، تشخيص، تعارض",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.faq.title": {
-    "message": "FAQ"
+    "message": "الأسئلة الشائعة"
   },
   "sitemap.page.faq.description": {
-    "message": "Short answers to the questions asked most often."
+    "message": "إجابات قصيرة عن أكثر الأسئلة تكرارًا."
   },
   "sitemap.page.faq.tags": {
-    "message": "faq, questions, answers",
+    "message": "أسئلة شائعة، أسئلة، إجابات، faq",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.support.title": {
-    "message": "Support & contact"
+    "message": "الدعم والتواصل"
   },
   "sitemap.page.support.description": {
-    "message": "Where to write, what to include, and how to arrange a paid plan."
+    "message": "إلى أين تُرسَل رسالتك، وما تتضمنه، وطريقة ترتيب خطة مدفوعة."
   },
   "sitemap.page.support.tags": {
-    "message": "support, contact, help, bug report",
+    "message": "دعم، تواصل، مساعدة، الإبلاغ عن خطأ",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.changelog.title": {
     "message": "سجل التغييرات"
   },
   "sitemap.page.changelog.description": {
-    "message": "Release notes for every version, newest first."
+    "message": "ملاحظات كل إصدار، الأحدث أولًا."
   },
   "sitemap.page.changelog.tags": {
-    "message": "changelog, releases, versions, updates",
+    "message": "سجل التغييرات، إصدارات، نسخ، تحديثات",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.group.for-developers.name": {
-    "message": "For developers"
+    "message": "للمطورين"
   },
   "sitemap.group.for-developers.blurb": {
-    "message": "Your own Empora account from a script, an assistant or a server of yours, and two-factor sign-in."
+    "message": "حسابك في Empora من نص برمجي أو مساعد أو خادم خاص بك، وتسجيل الدخول بخطوتين."
   },
   "sitemap.page.developers.title": {
-    "message": "Empora for developers"
+    "message": "Empora للمطورين"
   },
   "sitemap.page.developers.description": {
-    "message": "The three ways in, what each reaches and never reaches, and the limits on each plan."
+    "message": "الطرق الثلاث للوصول، وما تصل إليه كلٌّ منها وما لا تصل إليه أبدًا، والحدود في كل خطة."
   },
   "sitemap.page.developers.tags": {
-    "message": "developers, api, mcp, webhooks",
+    "message": "مطورون، api، mcp، webhooks",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.developers.access-keys.title": {
-    "message": "Access keys"
+    "message": "مفاتيح الوصول"
   },
   "sitemap.page.developers.access-keys.description": {
-    "message": "Make a key that reads only what you tick, replace it, and move from older keys."
+    "message": "إنشاء مفتاح لا يقرأ إلا الأجزاء المحددة له، واستبداله، والانتقال من المفاتيح الأقدم."
   },
   "sitemap.page.developers.access-keys.tags": {
-    "message": "access key, em_pat, scopes",
+    "message": "مفتاح وصول، em_pat، نطاقات",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.developers.api.title": {
-    "message": "The Empora API"
+    "message": "واجهة Empora البرمجية"
   },
   "sitemap.page.developers.api.description": {
-    "message": "Every route with curl examples: licences, sites, plan and store connections."
+    "message": "كل مسار مع أمثلة curl: التراخيص، والمواقع، والخطة، واتصالات المتاجر."
   },
   "sitemap.page.developers.api.tags": {
-    "message": "api, rest, openapi, curl",
+    "message": "api، rest، openapi، curl، مسارات",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.developers.assistants.title": {
-    "message": "Assistants"
+    "message": "المساعدون"
   },
   "sitemap.page.developers.assistants.description": {
-    "message": "Connect Claude, ChatGPT, Claude Code or Cursor, and choose what each may do."
+    "message": "ربط Claude أو ChatGPT أو Claude Code أو Cursor، واختيار ما يُسمح لكلٍّ منها بفعله."
   },
   "sitemap.page.developers.assistants.tags": {
-    "message": "mcp, claude, chatgpt, cursor",
+    "message": "mcp، claude، chatgpt، cursor، مساعدون",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.developers.webhooks.title": {
     "message": "Webhooks"
   },
   "sitemap.page.developers.webhooks.description": {
-    "message": "Every event, sample deliveries, and checking the signature in Node or PHP."
+    "message": "كل الأحداث، ونماذج للإرسال، والتحقق من التوقيع في Node أو PHP."
   },
   "sitemap.page.developers.webhooks.tags": {
-    "message": "webhooks, signature, php, node",
+    "message": "webhooks، توقيع، php، node",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.developers.two-factor.title": {
-    "message": "Two-factor sign-in"
+    "message": "تسجيل الدخول بخطوتين"
   },
   "sitemap.page.developers.two-factor.description": {
-    "message": "Codes from your phone, recovery codes, a remembered browser and a lost phone."
+    "message": "رموز من هاتفك، ورموز الاسترداد، والمتصفح المحفوظ، وما العمل عند فقدان الهاتف."
   },
   "sitemap.page.developers.two-factor.tags": {
-    "message": "two-factor, 2fa, security, recovery codes",
+    "message": "التحقق بخطوتين، 2fa، أمان، رموز الاسترداد",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.developers.changelog.title": {
-    "message": "Developers changelog"
+    "message": "سجل تغييرات المطورين"
   },
   "sitemap.page.developers.changelog.description": {
-    "message": "What changed in the API, assistants, webhooks and two-factor, and when."
+    "message": "ما تغيّر في الواجهة البرمجية والمساعدين وWebhooks وتسجيل الدخول بخطوتين، ومتى."
   },
   "sitemap.page.developers.changelog.tags": {
-    "message": "changelog, api changes",
+    "message": "سجل التغييرات، تغييرات api",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.group.reference.name": {
-    "message": "Reference"
+    "message": "المرجع"
   },
   "sitemap.group.reference.blurb": {
-    "message": "The technical detail: versions, architecture, APIs and data handling."
+    "message": "التفاصيل التقنية: الإصدارات، والبنية، وواجهات API، والتعامل مع البيانات."
   },
   "sitemap.page.reference.requirements.title": {
-    "message": "Requirements & compatibility"
+    "message": "المتطلبات والتوافق"
   },
   "sitemap.page.reference.requirements.description": {
-    "message": "Version floors, HPOS, hosting, multisite and browser support."
+    "message": "أدنى الإصدارات المطلوبة، وHPOS، والاستضافة، والشبكات متعددة المواقع، ودعم المتصفحات."
   },
   "sitemap.page.reference.requirements.tags": {
-    "message": "requirements, php, wordpress, woocommerce, hpos",
+    "message": "متطلبات، php، wordpress، woocommerce، hpos",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.reference.architecture.title": {
-    "message": "Architecture"
+    "message": "البنية"
   },
   "sitemap.page.reference.architecture.description": {
-    "message": "How the plugin is put together and why modules load the way they do."
+    "message": "كيف بُنيت الإضافة، ولماذا تُحمَّل الوحدات على هذا النحو."
   },
   "sitemap.page.reference.architecture.tags": {
-    "message": "architecture, internals, design, performance",
+    "message": "بنية، آلية العمل الداخلية، تصميم، أداء",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.reference.rest-api.title": {
-    "message": "REST API"
+    "message": "واجهة REST API"
   },
   "sitemap.page.reference.rest-api.description": {
-    "message": "The plugin REST namespace, authentication and response shape."
+    "message": "مساحة أسماء REST في الإضافة، والمصادقة، وشكل الردود."
   },
   "sitemap.page.reference.rest-api.tags": {
-    "message": "rest, api, endpoints, developers",
+    "message": "rest، api، نقاط النهاية، مطورون",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.reference.license-api.title": {
-    "message": "License API"
+    "message": "واجهة API للتراخيص"
   },
   "sitemap.page.reference.license-api.description": {
-    "message": "Activation, validation and deactivation against the license service."
+    "message": "التفعيل والتحقق وإلغاء التفعيل عبر خدمة التراخيص."
   },
   "sitemap.page.reference.license-api.tags": {
-    "message": "license api, activation, entitlements",
+    "message": "api التراخيص، تفعيل، الاستحقاقات",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.reference.privacy-and-data.title": {
-    "message": "Privacy & data handling"
+    "message": "الخصوصية والتعامل مع البيانات"
   },
   "sitemap.page.reference.privacy-and-data.description": {
-    "message": "What data the plugin stores, what leaves the site, and what is removed."
+    "message": "ما تخزنه الإضافة من بيانات، وما يغادر الموقع، وما يُحذف."
   },
   "sitemap.page.reference.privacy-and-data.tags": {
-    "message": "privacy, gdpr, data, external services",
+    "message": "خصوصية، gdpr، بيانات، خدمات خارجية",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.about-the-team.title": {
-    "message": "About the Empora team"
+    "message": "عن فريق Empora"
   },
   "sitemap.page.about-the-team.description": {
-    "message": "Who makes Empora and how to reach the team."
+    "message": "من يصنع Empora، وكيف يمكن التواصل مع الفريق."
   },
   "sitemap.page.about-the-team.tags": {
-    "message": "team, about, contact",
+    "message": "فريق، من نحن، تواصل",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.about-developer.title": {
     "message": "عن المطوّر"
   },
   "sitemap.page.about-developer.description": {
-    "message": "Ahsan built Empora so a WooCommerce shop could run on one plugin instead of dozens."
+    "message": "بنى Ahsan منصة Empora لكي يعمل متجر WooCommerce بإضافة واحدة بدلًا من العشرات."
   },
   "sitemap.page.about-developer.tags": {
-    "message": "developer, ahsan mahmood, aoneahsan, zaions, about",
+    "message": "مطوّر، ahsan mahmood، aoneahsan، zaions، نبذة",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.ecosystem.title": {
     "message": "منتجات Zaions"
   },
   "sitemap.page.ecosystem.description": {
-    "message": "The other products Ahsan Mahmood builds at Zaions, each written up from a shop’s side."
+    "message": "المنتجات الأخرى التي يبنيها Ahsan Mahmood في Zaions، وكلٌّ منها مكتوب من زاوية المتجر."
   },
   "sitemap.page.ecosystem.tags": {
-    "message": "zaions, products, ecosystem, more from zaions",
+    "message": "zaions، منتجات، منظومة، المزيد من zaions",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.group.getting-started.name": {
     "message": "البدء"
   },
   "sitemap.group.getting-started.blurb": {
-    "message": "Install the plugin, switch on your first module, and unlock the premium ones."
+    "message": "تثبيت الإضافة، وتشغيل أول وحدة، وفتح الوحدات المميزة."
   },
   "sitemap.page.intro.title": {
-    "message": "Introduction"
+    "message": "مقدمة"
   },
   "sitemap.page.intro.description": {
-    "message": "What Empora is, who it is for, and how the plugin, site and API fit together."
+    "message": "ما هي Empora، ولمن صُمّمت، وكيف تترابط الإضافة والموقع والواجهة البرمجية."
   },
   "sitemap.page.intro.tags": {
-    "message": "overview, about, start here",
+    "message": "نظرة عامة، نبذة، نقطة البداية",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.getting-started.installation.title": {
-    "message": "Installation"
+    "message": "التثبيت"
   },
   "sitemap.page.getting-started.installation.description": {
-    "message": "Requirements and the ZIP upload install, plus what happens on activation."
+    "message": "المتطلبات، والتثبيت برفع ملف ZIP، وما يحدث عند التفعيل."
   },
   "sitemap.page.getting-started.installation.tags": {
-    "message": "install, setup, zip, requirements",
+    "message": "تثبيت، إعداد، zip، متطلبات",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.getting-started.quick-start.title": {
-    "message": "Quick start"
+    "message": "البدء السريع"
   },
   "sitemap.page.getting-started.quick-start.description": {
-    "message": "Enable and configure your first module in about five minutes."
+    "message": "تفعيل أول وحدة وإعدادها في نحو خمس دقائق."
   },
   "sitemap.page.getting-started.quick-start.tags": {
-    "message": "quick start, first steps, tutorial",
+    "message": "البدء السريع، الخطوات الأولى، شرح",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.getting-started.activating-your-license.title": {
-    "message": "Activating your license"
+    "message": "تفعيل ترخيصك"
   },
   "sitemap.page.getting-started.activating-your-license.description": {
-    "message": "Enter a key, unlock premium modules, and manage which sites use a seat."
+    "message": "إدخال المفتاح، وفتح الوحدات المميزة، وإدارة المواقع المفعَّل عليها الترخيص."
   },
   "sitemap.page.getting-started.activating-your-license.tags": {
-    "message": "license, activation, key, sites",
+    "message": "ترخيص، تفعيل، مفتاح، مواقع",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.group.moving-to-empora.name": {
-    "message": "Moving to Empora"
+    "message": "الانتقال إلى Empora"
   },
   "sitemap.group.moving-to-empora.blurb": {
-    "message": "Coming from another plugin: what it costs there, where each job goes here, and the steps."
+    "message": "للقادمين من إضافة أخرى: كم تكلّف هناك، وأي وحدة تتولى كل مهمة هنا، وخطوات الانتقال."
   },
   "sitemap.page.compare.title": {
-    "message": "Moving to Empora from another plugin"
+    "message": "الانتقال إلى Empora من إضافة أخرى"
   },
   "sitemap.page.compare.description": {
-    "message": "Fourteen other plugins and bundles, with dated prices read from their own pages."
+    "message": "أربع عشرة إضافة وحزمة أخرى، بأسعار مؤرّخة قرأناها في صفحاتها."
   },
   "sitemap.page.compare.tags": {
-    "message": "compare, alternatives, migrate, switch",
+    "message": "مقارنة، بدائل، ترحيل، انتقال",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.group.white-label-licensing.name": {
-    "message": "White-label & licensing"
+    "message": "العلامة البيضاء والترخيص"
   },
   "sitemap.group.white-label-licensing.blurb": {
-    "message": "Running Empora under your own brand, or buying its private source outright."
+    "message": "تشغيل Empora تحت علامتك التجارية، أو شراء شيفرتها المصدرية الخاصة بالكامل."
   },
   "sitemap.page.white-label.title": {
-    "message": "White-label & licensing"
+    "message": "العلامة البيضاء والترخيص"
   },
   "sitemap.page.white-label.description": {
-    "message": "What a licence covers, what stays GPL, and the buyout. Prices live on the website."
+    "message": "ما يغطيه الترخيص، وما يبقى بموجب GPL، والشراء الكامل. الأسعار منشورة على الموقع."
   },
   "sitemap.page.white-label.tags": {
-    "message": "white label, licence, buyout, resell",
+    "message": "علامة بيضاء، ترخيص، الشراء الكامل، إعادة البيع",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.white-label.what-you-get.title": {
-    "message": "What you get, part by part"
+    "message": "ما يتضمنه الترخيص، جزءًا جزءًا"
   },
   "sitemap.page.white-label.what-you-get.description": {
-    "message": "The WordPress plugin and the dashboard web app, and what each covers."
+    "message": "إضافة WordPress وتطبيق لوحة التحكم على الويب، وما يغطيه كلٌّ منهما."
   },
   "sitemap.page.white-label.what-you-get.tags": {
-    "message": "plugin, dashboard, parts",
+    "message": "إضافة، لوحة التحكم، أجزاء",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.white-label.setup.title": {
-    "message": "Setting up your deployment"
+    "message": "إعداد نسختك المنشورة"
   },
   "sitemap.page.white-label.setup.description": {
-    "message": "Domain, brand, build and the licence file a deployment serves."
+    "message": "النطاق، والعلامة التجارية، والبناء، وملف الترخيص الذي تقدّمه النسخة المنشورة."
   },
   "sitemap.page.white-label.setup.tags": {
-    "message": "setup, domain, brand",
+    "message": "إعداد، نطاق، علامة تجارية",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.white-label.updates-and-renewals.title": {
     "message": "التحديثات والتجديدات"
   },
   "sitemap.page.white-label.updates-and-renewals.description": {
-    "message": "What an update is, when the included months end, and how renewals count."
+    "message": "ما يُعد تحديثًا، ومتى تنتهي الأشهر المشمولة، وكيف تُحتسب التجديدات."
   },
   "sitemap.page.white-label.updates-and-renewals.tags": {
-    "message": "updates, renewal",
+    "message": "تحديثات، تجديد",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.white-label.verify-a-licence.title": {
-    "message": "Verifying a licence"
+    "message": "التحقق من ترخيص"
   },
   "sitemap.page.white-label.verify-a-licence.description": {
-    "message": "Check a licence by key or by domain, and what each answer means."
+    "message": "التحقق من ترخيص بمفتاحه أو بنطاقه، ومعنى كل إجابة."
   },
   "sitemap.page.white-label.verify-a-licence.tags": {
-    "message": "verify, key, domain",
+    "message": "تحقق، مفتاح، نطاق",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.white-label.faq.title": {
-    "message": "White-label questions"
+    "message": "أسئلة العلامة البيضاء"
   },
   "sitemap.page.white-label.faq.description": {
-    "message": "The questions agencies, hosts and platforms ask before licensing Empora."
+    "message": "الأسئلة التي تطرحها الوكالات وشركات الاستضافة والمنصات قبل ترخيص Empora."
   },
   "sitemap.page.white-label.faq.tags": {
-    "message": "faq, questions",
+    "message": "أسئلة شائعة، أسئلة",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.group.modules.name": {
-    "message": "Modules"
+    "message": "الوحدات"
   },
   "sitemap.group.modules.blurb": {
-    "message": "The {count} modules: what exists, what each plan unlocks, and how to switch them on."
+    "message": "الوحدات الـ{count}: ما يوجد منها، وما تفتحه كل خطة، وطريقة تشغيلها."
   },
   "sitemap.page.modules.overview.title": {
-    "message": "Modules overview"
+    "message": "نظرة عامة على الوحدات"
   },
   "sitemap.page.modules.overview.description": {
-    "message": "How modules work and a tour of the catalogue by area."
+    "message": "كيف تعمل الوحدات، وجولة في الكتالوج حسب المجال."
   },
   "sitemap.page.modules.overview.tags": {
-    "message": "modules, features, catalogue",
+    "message": "وحدات، ميزات، كتالوج",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.modules.reference.title": {
-    "message": "Module reference"
+    "message": "مرجع الوحدات"
   },
   "sitemap.page.modules.reference.description": {
-    "message": "All {count} modules with search and filters, and the plan each one belongs to."
+    "message": "الوحدات الـ{count} كلها مع البحث والفلاتر، والخطة التي تنتمي إليها كلٌّ منها."
   },
   "sitemap.page.modules.reference.tags": {
-    "message": "module list, reference, search, plans",
+    "message": "قائمة الوحدات، مرجع، بحث، خطط",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.modules.free-core.title": {
-    "message": "Free core modules"
+    "message": "وحدات النواة المجانية"
   },
   "sitemap.page.modules.free-core.description": {
-    "message": "The eight modules that work forever without a license."
+    "message": "الوحدات الثماني التي تعمل دائمًا دون ترخيص."
   },
   "sitemap.page.modules.free-core.tags": {
-    "message": "free, core, no license",
+    "message": "مجاني، النواة، بلا ترخيص",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.modules.premium.title": {
     "message": "الوحدات المميزة"
   },
   "sitemap.page.modules.premium.description": {
-    "message": "The headline modules a paid plan unlocks, and what each is for."
+    "message": "أبرز الوحدات التي تفتحها خطة مدفوعة، والغرض من كلٍّ منها."
   },
   "sitemap.page.modules.premium.tags": {
-    "message": "premium, paid, license",
+    "message": "مميزة، مدفوعة، ترخيص",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.modules.configuring-modules.title": {
     "message": "إعداد الوحدات"
   },
   "sitemap.page.modules.configuring-modules.description": {
-    "message": "The Modules grid, the unified Settings page, and enabling safely."
+    "message": "شبكة «الوحدات»، وصفحة «الإعدادات» الموحّدة، والتفعيل الآمن."
   },
   "sitemap.page.modules.configuring-modules.tags": {
-    "message": "settings, configuration, enable, disable",
+    "message": "إعدادات، تهيئة، تفعيل، تعطيل",
     "description": "Search words for this page, comma-separated"
   },
   "blogList.dateRange": {
-    "message": "from {first} to {last}",
+    "message": "من {first} إلى {last}",
     "description": "The first and last post dates a list page covers"
   },
   "blogList.pageTitle": {
-    "message": "{blog}, page {page} of {total}",
+    "message": "{blog}، الصفحة {page} من {total}",
     "description": "A later list page’s title; {blog} is the blog’s title"
   },
   "blogList.pageDescription.dated": {
-    "message": "{description} Page {page} of {total}, {dates}.",
+    "message": "{description} الصفحة {page} من {total}، {dates}.",
     "description": "{description} is the blog’s description; {dates} is one date or a range"
   },
   "blogList.pageDescription": {
-    "message": "{description} Page {page} of {total}."
+    "message": "{description} الصفحة {page} من {total}."
   },
   "theme.navbar.mobileLanguageDropdown.label": {
-    "message": "اللُغـات",
+    "message": "اللغات",
     "description": "The label for the mobile language switcher dropdown"
   },
   "languageSwitch.header.label": {
-    "message": "Language: {language}",
+    "message": "اللغة: {language}",
     "description": "The header globe, read aloud: the word \"Language\" and the current language in its own script"
   },
   "theme.ErrorPageContent.title": {
@@ -1049,7 +1049,7 @@
     "description": "The title of the fallback page when the page crashed"
   },
   "theme.BackToTopButton.buttonAriaLabel": {
-    "message": "إنتقل للأعلى",
+    "message": "العودة إلى أعلى الصفحة",
     "description": "The ARIA label for the back to top button"
   },
   "theme.blog.archive.title": {
@@ -1065,23 +1065,23 @@
     "description": "The ARIA label for the blog pagination"
   },
   "theme.blog.paginator.newerEntries": {
-    "message": "أحدث الإدخالات",
+    "message": "المنشورات الأحدث",
     "description": "The label used to navigate to the newer blog posts page (previous page)"
   },
   "theme.blog.paginator.olderEntries": {
-    "message": "أقدم الإدخالات",
+    "message": "المنشورات الأقدم",
     "description": "The label used to navigate to the older blog posts page (next page)"
   },
   "theme.blog.post.paginator.navAriaLabel": {
-    "message": "التنقل في صفحة مقالات المدونة",
+    "message": "التنقل بين منشورات المدونة",
     "description": "The ARIA label for the blog posts pagination"
   },
   "theme.blog.post.paginator.newerPost": {
-    "message": "أحدث المقالات",
+    "message": "المنشور الأحدث",
     "description": "The blog post button label to navigate to the newer/previous post"
   },
   "theme.blog.post.paginator.olderPost": {
-    "message": "أقدم المقالات",
+    "message": "المنشور الأقدم",
     "description": "The blog post button label to navigate to the older/next post"
   },
   "theme.tags.tagsPageLink": {
@@ -1089,7 +1089,7 @@
     "description": "The label of the link targeting the tag list page"
   },
   "theme.colorToggle.ariaLabel.mode.system": {
-    "message": "system mode",
+    "message": "حسب إعداد الجهاز",
     "description": "The name for the system color mode"
   },
   "theme.colorToggle.ariaLabel.mode.light": {
@@ -1101,15 +1101,15 @@
     "description": "The name for the dark color mode"
   },
   "theme.colorToggle.ariaLabel": {
-    "message": "التبديل بين الوضع الداكن والفاتح (الحالي {mode})",
+    "message": "التبديل بين الوضع الداكن والفاتح (الحالي: {mode})",
     "description": "The ARIA label for the color mode toggle"
   },
   "theme.docs.breadcrumbs.navAriaLabel": {
-    "message": "التنقل التفصيلي",
+    "message": "مسار التنقل",
     "description": "The ARIA label for the breadcrumbs"
   },
   "theme.docs.paginator.navAriaLabel": {
-    "message": "صفحة التوثيق",
+    "message": "التنقل بين صفحات التوثيق",
     "description": "The ARIA label for the docs pagination"
   },
   "theme.docs.paginator.previous": {
@@ -1121,30 +1121,30 @@
     "description": "The label used to navigate to the next doc"
   },
   "theme.docs.tagDocListPageTitle.nDocsTagged": {
-    "message": "مستند موسوم واحد|{count} مستندات موسومة",
+    "message": "لا مستندات|مستند واحد|مستندان|{count} مستندات|{count} مستندًا|{count} مستند",
     "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.docs.tagDocListPageTitle": {
-    "message": "{nDocsTagged} مستند موسوم بـ \"{tagName}\"",
+    "message": "{nDocsTagged} بالوسم «{tagName}»",
     "description": "The title of the page for a docs tag"
   },
   "theme.docs.versionBadge.label": {
     "message": "الإصدار: {versionLabel}"
   },
   "theme.docs.versions.unreleasedVersionLabel": {
-    "message": "هذه الوثائق لم يتم طرحها بَعـد للإصدار {siteTitle} {versionLabel}.",
+    "message": "هذا توثيق لإصدار لم يُطرح بعد: {siteTitle} {versionLabel}.",
     "description": "The label used to tell the user that he's browsing an unreleased doc version"
   },
   "theme.docs.versions.unmaintainedVersionLabel": {
-    "message": "هذه هي وثائق {siteTitle} {versionLabel}، التي لم تعد تتم صيانتها بشكل نشط.",
+    "message": "هذا توثيق {siteTitle} {versionLabel}، وهو إصدار لم يعد يُحدَّث.",
     "description": "The label used to tell the user that he's browsing an unmaintained doc version"
   },
   "theme.docs.versions.latestVersionSuggestionLabel": {
-    "message": "للحصول على أحدث الوثائق، راجع {latestVersionLink} ({versionLabel}).",
+    "message": "للاطلاع على التوثيق المحدَّث، يمكنك الانتقال إلى {latestVersionLink} ({versionLabel}).",
     "description": "The label used to tell the user to check the latest version"
   },
   "theme.docs.versions.latestVersionLinkLabel": {
-    "message": "احدث إصدار",
+    "message": "أحدث إصدار",
     "description": "The label used for the latest version suggestion link label"
   },
   "theme.common.editThisPage": {
@@ -1152,7 +1152,7 @@
     "description": "The link label to edit the current page"
   },
   "theme.common.headingLinkTitle": {
-    "message": "إرتباط مُبـاشر بالعنوان {heading}",
+    "message": "رابط مباشر إلى {heading}",
     "description": "Title for link to heading"
   },
   "theme.lastUpdated.atDate": {
@@ -1200,7 +1200,7 @@
     "description": "The default label used for the Tip admonition (:::tip)"
   },
   "theme.admonition.warning": {
-    "message": "warning",
+    "message": "تحذير",
     "description": "The default label used for the Warning admonition (:::warning)"
   },
   "theme.AnnouncementBar.closeButtonAriaLabel": {
@@ -1208,47 +1208,47 @@
     "description": "The ARIA label for close button of announcement bar"
   },
   "theme.blog.sidebar.navAriaLabel": {
-    "message": "أحدث مُشـاركات المدونة",
+    "message": "أحدث منشورات المدونة",
     "description": "The ARIA label for recent posts in the blog sidebar"
   },
   "theme.DocSidebarItem.expandCategoryAriaLabel": {
-    "message": "Expand sidebar category '{label}'",
+    "message": "توسيع فئة الشريط الجانبي «{label}»",
     "description": "The ARIA label to expand the sidebar category"
   },
   "theme.DocSidebarItem.collapseCategoryAriaLabel": {
-    "message": "Collapse sidebar category '{label}'",
+    "message": "طي فئة الشريط الجانبي «{label}»",
     "description": "The ARIA label to collapse the sidebar category"
   },
   "theme.IconExternalLink.ariaLabel": {
-    "message": "(opens in new tab)",
+    "message": "(يفتح في علامة تبويب جديدة)",
     "description": "The ARIA label for the external link icon"
   },
   "theme.NavBar.navAriaLabel": {
-    "message": "Main",
+    "message": "التنقل الرئيسي",
     "description": "The ARIA label for the main navigation"
   },
   "theme.NotFound.p1": {
-    "message": "لم نتمكن من العثور على ما كنت تبحث عنه.",
+    "message": "تعذّر العثور على الصفحة المطلوبة.",
     "description": "The first paragraph of the 404 page"
   },
   "theme.NotFound.p2": {
-    "message": "يُـرجى الإتصال بمالك الموقع الذي ربطك بعنوان URL الأصلي وإخباره بأن الارتباط الخاص به مُعطل.",
+    "message": "يُرجى التواصل مع صاحب الموقع الذي أحالك إلى هذا العنوان، وإبلاغه بأن الرابط معطّل.",
     "description": "The 2nd paragraph of the 404 page"
   },
   "theme.TOCCollapsible.toggleButtonLabel": {
-    "message": "مُحتويات هذه الصفحة",
+    "message": "محتويات هذه الصفحة",
     "description": "The label used by the button on the collapsible TOC component"
   },
   "theme.blog.post.readMore": {
-    "message": "اقرأ المزيد",
+    "message": "قراءة المزيد",
     "description": "The label used in blog post item excerpts to link to full blog posts"
   },
   "theme.blog.post.readMoreLabel": {
-    "message": "اقرأ المزيد {title}",
+    "message": "قراءة المزيد عن {title}",
     "description": "The ARIA label for the link to full blog posts from excerpts"
   },
   "theme.blog.post.readingTime.plurals": {
-    "message": "{readingTime} دقائق قراءة|{readingTime} دقائق قراءة",
+    "message": "أقل من دقيقة للقراءة|دقيقة واحدة للقراءة|دقيقتان للقراءة|{readingTime} دقائق للقراءة|{readingTime} دقيقة للقراءة|{readingTime} دقيقة للقراءة",
     "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.CodeBlock.copy": {
@@ -1260,7 +1260,7 @@
     "description": "The copied button label on code blocks"
   },
   "theme.CodeBlock.copyButtonAriaLabel": {
-    "message": "نسخ الرمز إلى الحافظة",
+    "message": "نسخ الشيفرة إلى الحافظة",
     "description": "The ARIA label for copy code blocks button"
   },
   "theme.CodeBlock.wordWrapToggle": {
@@ -1280,11 +1280,11 @@
     "description": "The title attribute for collapse button of doc sidebar"
   },
   "theme.docs.sidebar.navAriaLabel": {
-    "message": "Docs sidebar",
+    "message": "الشريط الجانبي للتوثيق",
     "description": "The ARIA label for the sidebar navigation"
   },
   "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
-    "message": "Close navigation bar",
+    "message": "إغلاق قائمة التنقل",
     "description": "The ARIA label for close button of mobile sidebar"
   },
   "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
@@ -1292,15 +1292,15 @@
     "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
   },
   "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
-    "message": "Toggle navigation bar",
+    "message": "فتح قائمة التنقل أو إغلاقها",
     "description": "The ARIA label for hamburger menu button of mobile navigation"
   },
   "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
-    "message": "Expand the dropdown",
+    "message": "توسيع القائمة المنسدلة",
     "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
   },
   "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
-    "message": "Collapse the dropdown",
+    "message": "طي القائمة المنسدلة",
     "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
   },
   "theme.docs.sidebar.expandButtonTitle": {
@@ -1315,31 +1315,31 @@
     "message": "لا توجد نتائج"
   },
   "theme.SearchBar.seeAllOutsideContext": {
-    "message": "عرض النتائج خارج \"{context}\""
+    "message": "عرض كل النتائج خارج «{context}»"
   },
   "theme.SearchBar.searchInContext": {
-    "message": "عرض النتائج ضمن \"{context}\""
+    "message": "عرض كل النتائج ضمن «{context}»"
   },
   "theme.SearchBar.seeAll": {
     "message": "عرض كل النتائج"
   },
   "theme.SearchBar.label": {
-    "message": "بحث...",
+    "message": "بحث",
     "description": "The ARIA label and placeholder for search button"
   },
   "theme.SearchPage.existingResultsTitle": {
-    "message": "النتائج لـ \"{query}\"",
+    "message": "نتائج البحث عن «{query}»",
     "description": "The search page title for non-empty query"
   },
   "theme.SearchPage.emptyResultsTitle": {
-    "message": "ابحث في المستندات",
+    "message": "البحث في التوثيق",
     "description": "The search page title for empty query"
   },
   "theme.SearchPage.searchContext.everywhere": {
     "message": "كل الأماكن"
   },
   "theme.SearchPage.documentsFound.plurals": {
-    "message": "{count} نتيجة",
+    "message": "لا توجد نتائج|نتيجة واحدة|نتيجتان|{count} نتائج|{count} نتيجة|{count} نتيجة",
     "description": "Pluralized label for \"{count} documents found\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.SearchPage.noResultsText": {
@@ -1347,55 +1347,55 @@
     "description": "The paragraph for empty search result"
   },
   "theme.blog.post.plurals": {
-    "message": "مقالة واحدة|{count} مقالات",
+    "message": "لا منشورات|منشور واحد|منشوران|{count} منشورات|{count} منشورًا|{count} منشور",
     "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.blog.tagTitle": {
-    "message": "{nPosts} موسومة بـ \"{tagName}\"",
+    "message": "{nPosts} بالوسم «{tagName}»",
     "description": "The title of the page for a blog tag"
   },
   "theme.blog.author.pageTitle": {
-    "message": "{authorName} - {nPosts}",
+    "message": "{authorName}، {nPosts}",
     "description": "The title of the page for a blog author"
   },
   "theme.blog.authorsList.pageTitle": {
-    "message": "Authors",
+    "message": "الكتّاب",
     "description": "The title of the authors page"
   },
   "theme.blog.authorsList.viewAll": {
-    "message": "View All Authors",
+    "message": "عرض كل الكتّاب",
     "description": "The label of the link targeting the blog authors page"
   },
   "theme.blog.author.noPosts": {
-    "message": "This author has not written any posts yet.",
+    "message": "لا توجد منشورات لهذا الكاتب بعد.",
     "description": "The text for authors with 0 blog post"
   },
   "theme.contentVisibility.unlistedBanner.title": {
-    "message": "Unlisted page",
+    "message": "صفحة غير مدرجة",
     "description": "The unlisted content banner title"
   },
   "theme.contentVisibility.unlistedBanner.message": {
-    "message": "This page is unlisted. Search engines will not index it, and only users having a direct link can access it.",
+    "message": "هذه الصفحة غير مدرجة. لا تفهرسها محركات البحث، ولا يصل إليها إلا من لديه رابطها المباشر.",
     "description": "The unlisted content banner message"
   },
   "theme.contentVisibility.draftBanner.title": {
-    "message": "Draft page",
+    "message": "صفحة مسودة",
     "description": "The draft content banner title"
   },
   "theme.contentVisibility.draftBanner.message": {
-    "message": "This page is a draft. It will only be visible in dev and be excluded from the production build.",
+    "message": "هذه الصفحة مسودة. تظهر في بيئة التطوير فقط، ولا تدخل في نسخة الإنتاج.",
     "description": "The draft content banner message"
   },
   "theme.docs.DocCard.categoryDescription.plurals": {
-    "message": "{count} مواد",
+    "message": "لا عناصر|عنصر واحد|عنصران|{count} عناصر|{count} عنصرًا|{count} عنصر",
     "description": "The default description for a category card in the generated index about how many items this category includes"
   },
   "theme.ErrorPageContent.tryAgain": {
-    "message": "المُحاولة مجددًا",
+    "message": "إعادة المحاولة",
     "description": "The label of the button to try again rendering when the React error boundary captures an error"
   },
   "theme.common.skipToMainContent": {
-    "message": "إنتقل إلى المحتوى الرئيسي",
+    "message": "الانتقال إلى المحتوى الرئيسي",
     "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
   },
   "theme.tags.tagsPageTitle": {

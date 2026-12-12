@@ -126,25 +126,25 @@
     "message": "お問い合わせ"
   },
   "aboutDeveloper.contact.body": {
-    "message": "Questions about Empora reach the team through the {support}. For anything else, use the {contact}."
+    "message": "Empora についてのご質問は{support}からチームへどうぞ。そのほかのご用件は{contact}をご利用ください。"
   },
   "aboutDeveloper.contact.support": {
-    "message": "support page"
+    "message": "サポートページ"
   },
   "aboutDeveloper.contact.contact": {
-    "message": "contact page"
+    "message": "お問い合わせページ"
   },
   "apps.title": {
     "message": "Empora を入手"
   },
   "apps.description": {
-    "message": "Every place Empora is released: the dashboard and these docs."
+    "message": "Empora の公開先は、ダッシュボードとこのドキュメントです。"
   },
   "apps.lead": {
-    "message": "Run your Empora plan from the dashboard, and keep these docs a tab away while you set up your store."
+    "message": "Empora のプランはダッシュボードで管理できます。ストアの設定中は、このドキュメントを別のタブで開いておくと便利です。"
   },
   "apps.current": {
-    "message": "You're reading it"
+    "message": "現在ご覧いただいています"
   },
   "ecosystem.pageIntro": {
     "message": "Empora は、Ahsan Mahmood が Zaions で開発しているプロダクトのひとつです。ほかのプロダクトも、ショップを運営・構築する方の視点で紹介しています。"
@@ -174,182 +174,182 @@
     "message": "リンク"
   },
   "ecosystem.views.announce": {
-    "message": "{view} view, {count} products."
+    "message": "{view}表示、{count}件のプロダクト。"
   },
   "ecosystem.views.label": {
     "message": "表示"
   },
   "ecosystem.count": {
-    "message": "{count} products, in alphabetical order."
+    "message": "{count}件のプロダクト（アルファベット順）。"
   },
   "home.features.freeCore.title": {
-    "message": "Free core, no licence needed"
+    "message": "ライセンス不要の無料コア"
   },
   "home.features.freeCore.body": {
-    "message": "{count} core modules work indefinitely without a licence. They run on your WordPress install and do not expire.",
+    "message": "{count}個のコアモジュールは、ライセンスがなくてもずっと使えます。ご自身の WordPress 上で動作し、期限切れになることはありません。",
     "description": "{count} is the number of free core modules"
   },
   "home.features.premium.title": {
-    "message": "Premium modules on demand"
+    "message": "プレミアムモジュールは必要な分だけ"
   },
   "home.features.premium.body": {
-    "message": "A paid license unlocks advanced shipping, payment gateways, advanced taxes, bulk edit, every field in import and export, and extended reports — enable only what your store needs."
+    "message": "有料ライセンスで、高度な配送ルール、決済ゲートウェイ、高度な税計算、一括編集、インポート/エクスポートのすべての項目、拡張レポートが使えるようになります。有効にするのは、ストアに必要なものだけで構いません。"
   },
   "home.features.storefront.title": {
-    "message": "Conversion-focused storefront"
+    "message": "購入につながるストアフロント"
   },
   "home.features.storefront.body": {
-    "message": "Gift cards, rewards points, subscriptions, bookings, multi-currency, waitlists, recently-viewed, recommendations, smart coupons, and more — built to lift revenue."
+    "message": "ギフトカード、リワードポイント、サブスクリプション、予約、多通貨、入荷待ちリスト、最近見た商品、おすすめ商品、スマートクーポンなど、売上を伸ばすための機能をそろえています。"
   },
   "home.features.backOffice.title": {
-    "message": "Back-office automation"
+    "message": "バックオフィスの自動化"
   },
   "home.features.backOffice.body": {
-    "message": "Email automation, shipment tracking, invoicing, abandoned-cart recovery, scheduled reports, and bulk product/order tooling reduce manual work."
+    "message": "メールの自動化、配送の追跡、請求書の発行、かご落ち回復、定期レポート、商品と注文の一括処理で、手作業を減らせます。"
   },
   "home.features.hpos.title": {
-    "message": "HPOS-compatible"
+    "message": "HPOS 対応"
   },
   "home.features.hpos.body": {
-    "message": "Empora declares full compatibility with WooCommerce High-Performance Order Storage, so it stays fast on the current WooCommerce data model."
+    "message": "Empora は WooCommerce の高パフォーマンス注文ストレージ（HPOS）との完全な互換性を宣言しているため、現在の WooCommerce のデータモデルでも高速に動作します。"
   },
   "home.features.admin.title": {
-    "message": "One unified admin"
+    "message": "1つにまとまった管理画面"
   },
   "home.features.admin.body": {
-    "message": "A React-powered admin panel collects every module behind a clean Modules grid and a single Settings store, with a Dashboard that shows license + module status at a glance."
+    "message": "React で作られた管理画面では、すべてのモジュールが見やすい「モジュール」一覧と1つの「設定」画面にまとまっています。「ダッシュボード」では、ライセンスとモジュールの状態をひと目で確認できます。"
   },
   "home.tagline": {
-    "message": "The complete WooCommerce toolkit — product filters, reviews, wishlist, shipping, payments, gift cards, subscriptions, and more."
+    "message": "商品フィルター、レビュー、ほしい物リスト、配送、決済、ギフトカード、サブスクリプションなどをそろえた、完全な WooCommerce ツールキット。"
   },
   "home.cta.quickStart": {
-    "message": "Quick Start — 5 min"
+    "message": "クイックスタート（5分）"
   },
   "home.cta.installation": {
-    "message": "Installation"
+    "message": "インストール"
   },
   "home.cta.allModules": {
-    "message": "All {count} modules",
+    "message": "全{count}モジュール",
     "description": "{count} is the number of modules in the catalogue"
   },
   "home.getEmpora": {
     "message": "Empora を入手"
   },
   "home.allApps": {
-    "message": "All apps →",
+    "message": "すべての場所 →",
     "description": "The arrow points the way the text reads: right-to-left languages turn it round (←)"
   },
   "home.madeBy": {
-    "message": "Made by {team} — {site}",
+    "message": "{team}が開発 — {site}",
     "description": "{team} links to the team page; {site} is the product's address, never translated"
   },
   "home.madeBy.team": {
-    "message": "the Empora team"
+    "message": "Empora チーム"
   },
   "home.title": {
-    "message": "{site} — the complete WooCommerce toolkit",
+    "message": "{site} — 完全な WooCommerce ツールキット",
     "description": "{site} is the site name"
   },
   "home.description": {
-    "message": "Documentation for Empora for WooCommerce: install the free plugin, activate a premium license, and configure {count} modules covering filters, reviews, wishlist, shipping, payments, gift cards, subscriptions, and more.",
+    "message": "Empora for WooCommerce のドキュメントです。無料プラグインのインストール、プレミアムライセンスの有効化、そしてフィルター、レビュー、ほしい物リスト、配送、決済、ギフトカード、サブスクリプションなど{count}個のモジュールの設定方法を説明します。",
     "description": "{count} is the number of modules in the catalogue"
   },
   "sitemap.blog.title": {
-    "message": "Empora posts"
+    "message": "Empora の記事"
   },
   "sitemap.blog.description": {
-    "message": "One part of the Empora toolkit per post, from product filters to subscriptions."
+    "message": "商品フィルターからサブスクリプションまで、Empora のツールキットを1記事につき1つずつ紹介します。"
   },
   "sitemap.blog.tag": {
-    "message": "blog"
+    "message": "ブログ"
   },
   "sitemap.blog.name": {
-    "message": "Blog"
+    "message": "ブログ"
   },
   "sitemap.blog.tags": {
-    "message": "blog, posts"
+    "message": "ブログ、記事"
   },
   "sitemap.title": {
     "message": "サイトマップ"
   },
   "sitemap.description": {
-    "message": "Every page on the Empora for WooCommerce documentation site, grouped and searchable, plus the machine-readable sitemap and RSS feed."
+    "message": "Empora for WooCommerce ドキュメントサイトの全ページを、グループに分けて検索できる形で掲載しています。機械が読み取れるサイトマップと RSS フィードもあります。"
   },
   "sitemap.lede": {
-    "message": "Every page on this documentation site, grouped by what you are trying to do. {count} pages in total.",
+    "message": "このドキュメントサイトの全ページを、目的別にまとめています。全部で{count}ページです。",
     "description": "{count} is the number of pages listed"
   },
   "sitemap.machine.heading": {
-    "message": "Machine-readable versions"
+    "message": "機械が読み取れる形式"
   },
   "sitemap.machine.sitemap": {
-    "message": "the XML sitemap search engines read to discover every URL on this site. Regenerated on every build."
+    "message": "検索エンジンがこのサイトのすべての URL を見つけるために読む XML サイトマップです。ビルドのたびに作り直されます。"
   },
   "sitemap.machine.feed": {
-    "message": "the RSS feed of release notes. Subscribe in any feed reader to get new versions without checking back. {page}.",
+    "message": "リリースノートの RSS フィードです。フィードリーダーで購読すれば、見に来なくても新しいバージョンがわかります。{page}。",
     "description": "{page} is a link to the feed as a page"
   },
   "sitemap.machine.feedPage": {
-    "message": "Read it as a page"
+    "message": "ページとして読む"
   },
   "sitemap.machine.llms": {
-    "message": "a plain-text map of this site written for AI assistants and coding agents."
+    "message": "AI アシスタントやコーディングエージェント向けに書いた、このサイトのプレーンテキストの案内図です。"
   },
   "sitemap.machine.robots": {
-    "message": "the crawl policy, including which AI crawlers are permitted."
+    "message": "クロールのポリシーです。どの AI クローラーを許可しているかも記載しています。"
   },
   "sitemap.search.placeholder": {
-    "message": "Search these pages…"
+    "message": "ページを検索…"
   },
   "sitemap.search.label": {
-    "message": "Search the sitemap"
+    "message": "サイトマップを検索"
   },
   "sitemap.search.count": {
-    "message": "{shown} of {total} pages match.",
+    "message": "{total}ページ中{shown}ページが一致します。",
     "description": "{shown} pages match the search, out of {total}"
   },
   "sitemap.search.none": {
-    "message": "No pages match that search."
+    "message": "検索に一致するページはありません。"
   },
   "feed.files.rss": {
-    "message": "RSS 2.0 — paste this address into any feed reader."
+    "message": "RSS 2.0 形式です。このアドレスを、お使いのフィードリーダーに貼り付けてください。"
   },
   "feed.files.atom": {
-    "message": "the same releases as an Atom feed."
+    "message": "同じリリース情報の Atom フィードです。"
   },
   "feed.files.json": {
-    "message": "the same releases as JSON Feed."
+    "message": "同じリリース情報の JSON Feed です。"
   },
   "feed.files.posts": {
-    "message": "the posts, as RSS."
+    "message": "記事の RSS フィードです。"
   },
   "feed.title": {
     "message": "フィード"
   },
   "feed.description": {
-    "message": "Every Empora for WooCommerce release note, newest first, with the RSS, Atom and JSON feeds to subscribe to."
+    "message": "Empora for WooCommerce のすべてのリリースノートを新しい順に掲載しています。購読できる RSS、Atom、JSON のフィードもあります。"
   },
   "feed.lede": {
-    "message": "Every release note for Empora for WooCommerce, newest first. Subscribe to a feed below to hear about new versions without checking back."
+    "message": "Empora for WooCommerce のすべてのリリースノートを、新しい順に掲載しています。下のフィードを購読すれば、見に来なくても新しいバージョンがわかります。"
   },
   "feed.subscribe": {
-    "message": "Subscribe"
+    "message": "購読"
   },
   "feed.posts": {
-    "message": "Posts"
+    "message": "記事"
   },
   "feed.releases": {
-    "message": "Releases ({count})",
+    "message": "リリース（{count}）",
     "description": "{count} is the number of release notes"
   },
   "feed.category.release": {
-    "message": "release"
+    "message": "リリース"
   },
   "feed.category.documentation": {
-    "message": "documentation"
+    "message": "ドキュメント"
   },
   "feed.category.modules": {
-    "message": "modules"
+    "message": "モジュール"
   },
   "ui.link.opensInNewTab": {
     "message": "（新しいタブで開きます）"
@@ -421,7 +421,7 @@
     "message": "{current} / {total}：{name}"
   },
   "languageSwitch.footer.prefix": {
-    "message": "Language:",
+    "message": "言語：",
     "description": "Read aloud before the current language on the footer language button"
   },
   "plans.limit.products": {
@@ -438,7 +438,7 @@
     "description": "The price cell of a plan that costs nothing"
   },
   "plans.price.perMonth": {
-    "message": "{price}/month"
+    "message": "{price}/月"
   },
   "plans.limit.unlimited": {
     "message": "無制限"
@@ -450,20 +450,20 @@
     "message": "サイト数無制限"
   },
   "plans.sites.count": {
-    "message": "1 site|{count} sites",
+    "message": "{count}サイト",
     "description": "Plural forms joined by |, in the order of the language’s plural categories; {count} is a number"
   },
   "plans.table.plan": {
-    "message": "Plan"
+    "message": "プラン"
   },
   "plans.table.price": {
-    "message": "Price"
+    "message": "料金"
   },
   "plans.table.modules": {
-    "message": "Modules included"
+    "message": "含まれるモジュール数"
   },
   "plans.table.sites": {
-    "message": "Sites"
+    "message": "サイト数"
   },
   "plans.table.importExport": {
     "message": "インポート/エクスポート"
@@ -478,570 +478,570 @@
     "message": "Empora ダッシュボード"
   },
   "platforms.web.title": {
-    "message": "Your Empora account"
+    "message": "Empora アカウント"
   },
   "platforms.web.text": {
-    "message": "Plans, licences and the modules you switch on for your WooCommerce store, in one dashboard."
+    "message": "プラン、ライセンス、WooCommerce ストアで有効にするモジュールを、1つのダッシュボードで。"
   },
   "platforms.web.cta": {
-    "message": "Open Empora"
+    "message": "Empora を開く"
   },
   "platforms.docs.name": {
     "message": "ドキュメント"
   },
   "platforms.docs.title": {
-    "message": "These docs"
+    "message": "このドキュメント"
   },
   "platforms.docs.text": {
-    "message": "Installation, a quick start, and a page for each of the {count} modules.",
+    "message": "インストール、クイックスタート、そして{count}個のモジュールそれぞれのページ。",
     "description": "{count} is the number of modules in the catalogue"
   },
   "platforms.docs.cta": {
     "message": "ドキュメントを読む"
   },
   "modules.category.discovery": {
-    "message": "Storefront & Discovery"
+    "message": "ストアフロントと商品探し"
   },
   "modules.category.pricing": {
-    "message": "Pricing & Promotions"
+    "message": "価格設定とプロモーション"
   },
   "modules.category.checkout": {
-    "message": "Cart, Checkout & Orders"
+    "message": "カート、購入手続き、注文"
   },
   "modules.category.catalog": {
-    "message": "Product Configuration"
+    "message": "商品構成"
   },
   "modules.category.shipping": {
-    "message": "Shipping & Fulfilment"
+    "message": "配送と出荷"
   },
   "modules.category.marketing": {
-    "message": "Marketing & Loyalty"
+    "message": "マーケティングとロイヤルティ"
   },
   "modules.category.ops": {
-    "message": "Inventory & Operations"
+    "message": "在庫と業務"
   },
   "modules.category.integrations": {
-    "message": "Integrations & Payments"
+    "message": "外部連携と決済"
   },
   "modules.search.placeholder": {
-    "message": "Search modules…"
+    "message": "モジュールを検索…"
   },
   "modules.search.label": {
-    "message": "Search modules by name"
+    "message": "モジュール名で検索"
   },
   "modules.filter.plan.label": {
-    "message": "Included in"
+    "message": "含まれるプラン"
   },
   "modules.filter.plan.aria": {
-    "message": "Filter by plan"
+    "message": "プランで絞り込む"
   },
   "modules.filter.plan.any": {
-    "message": "Any plan"
+    "message": "すべてのプラン"
   },
   "modules.filter.plan.andBelow": {
-    "message": "{plan} and below",
+    "message": "{plan} まで",
     "description": "A plan filter option; {plan} is a plan name (Free, Starter…), never translated"
   },
   "modules.filter.category.label": {
     "message": "カテゴリー"
   },
   "modules.filter.category.aria": {
-    "message": "Filter by category"
+    "message": "カテゴリーで絞り込む"
   },
   "modules.filter.category.all": {
     "message": "すべてのカテゴリー"
   },
   "modules.count": {
-    "message": "Showing {shown} of {total} modules.",
+    "message": "全{total}個のモジュールのうち、{shown}個を表示しています。",
     "description": "{shown} is a bold number; {total} is the number of modules in the catalogue"
   },
   "modules.empty": {
-    "message": "No modules match that search."
+    "message": "検索に一致するモジュールはありません。"
   },
   "modules.table.module": {
-    "message": "Module"
+    "message": "モジュール"
   },
   "modules.table.lowestPlan": {
-    "message": "Lowest plan"
+    "message": "必要なプラン"
   },
   "modules.table.status": {
-    "message": "Status"
+    "message": "状態"
   },
   "modules.status.available": {
-    "message": "Available"
+    "message": "利用可能"
   },
   "modules.status.notInRelease": {
-    "message": "Not in 1.0"
+    "message": "1.0 には未収録"
   },
   "sitemap.group.guides.name": {
-    "message": "Guides"
+    "message": "ガイド"
   },
   "sitemap.group.guides.blurb": {
-    "message": "Task-shaped walkthroughs for the modules people set up first."
+    "message": "最初に設定されることの多いモジュールを、作業の流れに沿って説明します。"
   },
   "sitemap.page.guides.product-filters.title": {
-    "message": "Product filters"
+    "message": "商品フィルター"
   },
   "sitemap.page.guides.product-filters.description": {
-    "message": "Set up AJAX filtering on shop and category pages."
+    "message": "ショップページとカテゴリーページに、AJAX の絞り込みを設定します。"
   },
   "sitemap.page.guides.product-filters.tags": {
-    "message": "filters, ajax, shop page, facets",
+    "message": "フィルター、絞り込み、ajax、ショップページ、ファセット",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.guides.reviews-wishlist-compare.title": {
-    "message": "Reviews, wishlist & compare"
+    "message": "レビュー、ほしい物リスト、商品比較"
   },
   "sitemap.page.guides.reviews-wishlist-compare.description": {
-    "message": "The three storefront modules that need no license and the least setup."
+    "message": "ライセンスが不要で、設定の手間も最も少ない3つのストアフロント向けモジュールです。"
   },
   "sitemap.page.guides.reviews-wishlist-compare.tags": {
-    "message": "reviews, wishlist, compare",
+    "message": "レビュー、ほしい物リスト、比較",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.guides.dynamic-pricing.title": {
-    "message": "Dynamic pricing"
+    "message": "ダイナミックプライシング"
   },
   "sitemap.page.guides.dynamic-pricing.description": {
-    "message": "Quantity discounts, percentage rules, and how rules resolve together."
+    "message": "数量割引、割引率のルール、そして複数のルールが重なったときの扱い。"
   },
   "sitemap.page.guides.dynamic-pricing.tags": {
-    "message": "pricing, discounts, bulk, rules",
+    "message": "価格設定、割引、まとめ買い、ルール",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.guides.gift-cards-and-rewards.title": {
-    "message": "Gift cards & rewards"
+    "message": "ギフトカードとリワード"
   },
   "sitemap.page.guides.gift-cards-and-rewards.description": {
-    "message": "Issuing gift cards and running a points programme."
+    "message": "ギフトカードの発行と、ポイントプログラムの運用。"
   },
   "sitemap.page.guides.gift-cards-and-rewards.tags": {
-    "message": "gift cards, vouchers, rewards, loyalty, points",
+    "message": "ギフトカード、商品券、リワード、ロイヤルティ、ポイント",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.group.plans-help.name": {
-    "message": "Plans & help"
+    "message": "プランとヘルプ"
   },
   "sitemap.group.plans-help.blurb": {
-    "message": "What things cost, what to do when something breaks, and how to reach a human."
+    "message": "料金のこと、うまく動かないときの対処、そして人に直接相談する方法。"
   },
   "sitemap.page.pricing.title": {
-    "message": "Plans & pricing"
+    "message": "プランと料金"
   },
   "sitemap.page.pricing.description": {
-    "message": "The five tiers, their module counts, site counts and limits."
+    "message": "5つのプランと、それぞれのモジュール数、サイト数、制限。"
   },
   "sitemap.page.pricing.tags": {
-    "message": "pricing, plans, cost, license, free tier",
+    "message": "料金、プラン、費用、ライセンス、無料プラン",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.troubleshooting.title": {
     "message": "トラブルシューティング"
   },
   "sitemap.page.troubleshooting.description": {
-    "message": "Fixes for the failures that come up most, in diagnosis order."
+    "message": "よくある不具合の直し方を、確認する順番に並べています。"
   },
   "sitemap.page.troubleshooting.tags": {
-    "message": "problems, errors, fix, debug, conflict",
+    "message": "問題、エラー、修正、デバッグ、競合",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.faq.title": {
-    "message": "FAQ"
+    "message": "よくある質問"
   },
   "sitemap.page.faq.description": {
-    "message": "Short answers to the questions asked most often."
+    "message": "よく寄せられる質問への短い回答。"
   },
   "sitemap.page.faq.tags": {
-    "message": "faq, questions, answers",
+    "message": "faq、よくある質問、質問、回答",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.support.title": {
-    "message": "Support & contact"
+    "message": "サポートとお問い合わせ"
   },
   "sitemap.page.support.description": {
-    "message": "Where to write, what to include, and how to arrange a paid plan."
+    "message": "連絡先、書き添えていただきたい内容、有料プランの手配方法。"
   },
   "sitemap.page.support.tags": {
-    "message": "support, contact, help, bug report",
+    "message": "サポート、問い合わせ、ヘルプ、不具合報告",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.changelog.title": {
     "message": "更新履歴"
   },
   "sitemap.page.changelog.description": {
-    "message": "Release notes for every version, newest first."
+    "message": "すべてのバージョンのリリースノートを、新しい順に。"
   },
   "sitemap.page.changelog.tags": {
-    "message": "changelog, releases, versions, updates",
+    "message": "更新履歴、リリース、バージョン、アップデート",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.group.for-developers.name": {
-    "message": "For developers"
+    "message": "開発者向け"
   },
   "sitemap.group.for-developers.blurb": {
-    "message": "Your own Empora account from a script, an assistant or a server of yours, and two-factor sign-in."
+    "message": "スクリプト、アシスタント、ご自身のサーバーから Empora アカウントを使う方法と、2段階認証ログイン。"
   },
   "sitemap.page.developers.title": {
-    "message": "Empora for developers"
+    "message": "開発者向けの Empora"
   },
   "sitemap.page.developers.description": {
-    "message": "The three ways in, what each reaches and never reaches, and the limits on each plan."
+    "message": "3つの接続方法、それぞれがアクセスできるもの・決してアクセスできないもの、プランごとの上限。"
   },
   "sitemap.page.developers.tags": {
-    "message": "developers, api, mcp, webhooks",
+    "message": "開発者、api、mcp、webhook",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.developers.access-keys.title": {
-    "message": "Access keys"
+    "message": "アクセスキー"
   },
   "sitemap.page.developers.access-keys.description": {
-    "message": "Make a key that reads only what you tick, replace it, and move from older keys."
+    "message": "チェックを入れた項目だけを読み取るキーの作成、置き換え、古いキーからの移行。"
   },
   "sitemap.page.developers.access-keys.tags": {
-    "message": "access key, em_pat, scopes",
+    "message": "アクセスキー、em_pat、スコープ",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.developers.api.title": {
-    "message": "The Empora API"
+    "message": "Empora API"
   },
   "sitemap.page.developers.api.description": {
-    "message": "Every route with curl examples: licences, sites, plan and store connections."
+    "message": "curl の例付きの全ルート：ライセンス、サイト、プラン、ストアの接続。"
   },
   "sitemap.page.developers.api.tags": {
-    "message": "api, rest, openapi, curl",
+    "message": "api、rest、openapi、curl",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.developers.assistants.title": {
-    "message": "Assistants"
+    "message": "アシスタント"
   },
   "sitemap.page.developers.assistants.description": {
-    "message": "Connect Claude, ChatGPT, Claude Code or Cursor, and choose what each may do."
+    "message": "Claude、ChatGPT、Claude Code、Cursor を接続し、それぞれに許可する操作を選びます。"
   },
   "sitemap.page.developers.assistants.tags": {
-    "message": "mcp, claude, chatgpt, cursor",
+    "message": "mcp、claude、chatgpt、cursor",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.developers.webhooks.title": {
-    "message": "Webhooks"
+    "message": "Webhook"
   },
   "sitemap.page.developers.webhooks.description": {
-    "message": "Every event, sample deliveries, and checking the signature in Node or PHP."
+    "message": "すべてのイベント、配信の例、Node や PHP での署名の確認。"
   },
   "sitemap.page.developers.webhooks.tags": {
-    "message": "webhooks, signature, php, node",
+    "message": "webhook、署名、php、node",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.developers.two-factor.title": {
-    "message": "Two-factor sign-in"
+    "message": "2段階認証ログイン"
   },
   "sitemap.page.developers.two-factor.description": {
-    "message": "Codes from your phone, recovery codes, a remembered browser and a lost phone."
+    "message": "スマートフォンのコード、リカバリーコード、記憶されたブラウザー、スマートフォンをなくしたとき。"
   },
   "sitemap.page.developers.two-factor.tags": {
-    "message": "two-factor, 2fa, security, recovery codes",
+    "message": "2段階認証、2fa、セキュリティ、リカバリーコード",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.developers.changelog.title": {
-    "message": "Developers changelog"
+    "message": "開発者向けの更新履歴"
   },
   "sitemap.page.developers.changelog.description": {
-    "message": "What changed in the API, assistants, webhooks and two-factor, and when."
+    "message": "API、アシスタント、Webhook、2段階認証で、いつ何が変わったか。"
   },
   "sitemap.page.developers.changelog.tags": {
-    "message": "changelog, api changes",
+    "message": "更新履歴、api の変更",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.group.reference.name": {
-    "message": "Reference"
+    "message": "リファレンス"
   },
   "sitemap.group.reference.blurb": {
-    "message": "The technical detail: versions, architecture, APIs and data handling."
+    "message": "技術的な詳細：バージョン、アーキテクチャ、API、データの扱い。"
   },
   "sitemap.page.reference.requirements.title": {
-    "message": "Requirements & compatibility"
+    "message": "動作要件と互換性"
   },
   "sitemap.page.reference.requirements.description": {
-    "message": "Version floors, HPOS, hosting, multisite and browser support."
+    "message": "必要な最低バージョン、HPOS、ホスティング、マルチサイト、対応ブラウザー。"
   },
   "sitemap.page.reference.requirements.tags": {
-    "message": "requirements, php, wordpress, woocommerce, hpos",
+    "message": "動作要件、php、wordpress、woocommerce、hpos",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.reference.architecture.title": {
-    "message": "Architecture"
+    "message": "アーキテクチャ"
   },
   "sitemap.page.reference.architecture.description": {
-    "message": "How the plugin is put together and why modules load the way they do."
+    "message": "プラグインの組み立て方と、モジュールが今の方法で読み込まれる理由。"
   },
   "sitemap.page.reference.architecture.tags": {
-    "message": "architecture, internals, design, performance",
+    "message": "アーキテクチャ、内部構造、設計、パフォーマンス",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.reference.rest-api.title": {
     "message": "REST API"
   },
   "sitemap.page.reference.rest-api.description": {
-    "message": "The plugin REST namespace, authentication and response shape."
+    "message": "プラグインの REST 名前空間、認証、レスポンスの形式。"
   },
   "sitemap.page.reference.rest-api.tags": {
-    "message": "rest, api, endpoints, developers",
+    "message": "rest、api、エンドポイント、開発者",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.reference.license-api.title": {
-    "message": "License API"
+    "message": "ライセンス API"
   },
   "sitemap.page.reference.license-api.description": {
-    "message": "Activation, validation and deactivation against the license service."
+    "message": "ライセンスサービスに対する有効化、検証、無効化。"
   },
   "sitemap.page.reference.license-api.tags": {
-    "message": "license api, activation, entitlements",
+    "message": "ライセンス api、有効化、利用権",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.reference.privacy-and-data.title": {
-    "message": "Privacy & data handling"
+    "message": "プライバシーとデータの扱い"
   },
   "sitemap.page.reference.privacy-and-data.description": {
-    "message": "What data the plugin stores, what leaves the site, and what is removed."
+    "message": "プラグインが保存するデータ、サイトの外に送られるデータ、削除されるデータ。"
   },
   "sitemap.page.reference.privacy-and-data.tags": {
-    "message": "privacy, gdpr, data, external services",
+    "message": "プライバシー、gdpr、データ、外部サービス",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.about-the-team.title": {
-    "message": "About the Empora team"
+    "message": "Empora チームについて"
   },
   "sitemap.page.about-the-team.description": {
-    "message": "Who makes Empora and how to reach the team."
+    "message": "Empora を作っているのは誰か、そしてチームへの連絡方法。"
   },
   "sitemap.page.about-the-team.tags": {
-    "message": "team, about, contact",
+    "message": "チーム、概要、連絡先",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.about-developer.title": {
     "message": "開発者について"
   },
   "sitemap.page.about-developer.description": {
-    "message": "Ahsan built Empora so a WooCommerce shop could run on one plugin instead of dozens."
+    "message": "Ahsan は、WooCommerce ショップが何十ものプラグインではなく、1つのプラグインで運営できるように Empora を作りました。"
   },
   "sitemap.page.about-developer.tags": {
-    "message": "developer, ahsan mahmood, aoneahsan, zaions, about",
+    "message": "開発者、ahsan mahmood、aoneahsan、zaions、概要",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.ecosystem.title": {
     "message": "Zaions のプロダクト"
   },
   "sitemap.page.ecosystem.description": {
-    "message": "The other products Ahsan Mahmood builds at Zaions, each written up from a shop’s side."
+    "message": "Ahsan Mahmood が Zaions で開発しているほかのプロダクトを、それぞれショップの視点で紹介しています。"
   },
   "sitemap.page.ecosystem.tags": {
-    "message": "zaions, products, ecosystem, more from zaions",
+    "message": "zaions、プロダクト、エコシステム、zaions のその他のプロダクト",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.group.getting-started.name": {
-    "message": "はじめに"
+    "message": "導入"
   },
   "sitemap.group.getting-started.blurb": {
-    "message": "Install the plugin, switch on your first module, and unlock the premium ones."
+    "message": "プラグインをインストールし、最初のモジュールを有効にして、プレミアムモジュールを使えるようにします。"
   },
   "sitemap.page.intro.title": {
-    "message": "Introduction"
+    "message": "はじめに"
   },
   "sitemap.page.intro.description": {
-    "message": "What Empora is, who it is for, and how the plugin, site and API fit together."
+    "message": "Empora とは何か、誰のためのものか、そしてプラグイン、サイト、API の関係。"
   },
   "sitemap.page.intro.tags": {
-    "message": "overview, about, start here",
+    "message": "概要、empora について、はじめに",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.getting-started.installation.title": {
-    "message": "Installation"
+    "message": "インストール"
   },
   "sitemap.page.getting-started.installation.description": {
-    "message": "Requirements and the ZIP upload install, plus what happens on activation."
+    "message": "動作要件、ZIP ファイルのアップロードによるインストール、有効化したときに起こること。"
   },
   "sitemap.page.getting-started.installation.tags": {
-    "message": "install, setup, zip, requirements",
+    "message": "インストール、セットアップ、zip、動作要件",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.getting-started.quick-start.title": {
-    "message": "Quick start"
+    "message": "クイックスタート"
   },
   "sitemap.page.getting-started.quick-start.description": {
-    "message": "Enable and configure your first module in about five minutes."
+    "message": "最初のモジュールを、5分ほどで有効にして設定します。"
   },
   "sitemap.page.getting-started.quick-start.tags": {
-    "message": "quick start, first steps, tutorial",
+    "message": "クイックスタート、最初の手順、チュートリアル",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.getting-started.activating-your-license.title": {
-    "message": "Activating your license"
+    "message": "ライセンスの有効化"
   },
   "sitemap.page.getting-started.activating-your-license.description": {
-    "message": "Enter a key, unlock premium modules, and manage which sites use a seat."
+    "message": "キーを入力してプレミアムモジュールを使えるようにし、どのサイトがライセンスの枠を使うかを管理します。"
   },
   "sitemap.page.getting-started.activating-your-license.tags": {
-    "message": "license, activation, key, sites",
+    "message": "ライセンス、有効化、キー、サイト",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.group.moving-to-empora.name": {
-    "message": "Moving to Empora"
+    "message": "Empora への移行"
   },
   "sitemap.group.moving-to-empora.blurb": {
-    "message": "Coming from another plugin: what it costs there, where each job goes here, and the steps."
+    "message": "ほかのプラグインから移る方へ：そちらでの費用、各機能の移り先、そして移行の手順。"
   },
   "sitemap.page.compare.title": {
-    "message": "Moving to Empora from another plugin"
+    "message": "ほかのプラグインから Empora への移行"
   },
   "sitemap.page.compare.description": {
-    "message": "Fourteen other plugins and bundles, with dated prices read from their own pages."
+    "message": "ほかの14のプラグインとバンドル。価格は各社のページから読み取り、確認した日付を添えています。"
   },
   "sitemap.page.compare.tags": {
-    "message": "compare, alternatives, migrate, switch",
+    "message": "比較、代替、移行、乗り換え",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.group.white-label-licensing.name": {
-    "message": "White-label & licensing"
+    "message": "ホワイトラベルとライセンス"
   },
   "sitemap.group.white-label-licensing.blurb": {
-    "message": "Running Empora under your own brand, or buying its private source outright."
+    "message": "Empora を自社のブランドで運営する方法と、非公開のソースコードを買い取る方法。"
   },
   "sitemap.page.white-label.title": {
-    "message": "White-label & licensing"
+    "message": "ホワイトラベルとライセンス"
   },
   "sitemap.page.white-label.description": {
-    "message": "What a licence covers, what stays GPL, and the buyout. Prices live on the website."
+    "message": "ライセンスの対象範囲、GPL のままの部分、そして買い取り。価格は Web サイトに掲載しています。"
   },
   "sitemap.page.white-label.tags": {
-    "message": "white label, licence, buyout, resell",
+    "message": "ホワイトラベル、ライセンス、買い取り、再販",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.white-label.what-you-get.title": {
-    "message": "What you get, part by part"
+    "message": "構成ごとの提供内容"
   },
   "sitemap.page.white-label.what-you-get.description": {
-    "message": "The WordPress plugin and the dashboard web app, and what each covers."
+    "message": "WordPress プラグインとダッシュボードの Web アプリ、そしてそれぞれの対象範囲。"
   },
   "sitemap.page.white-label.what-you-get.tags": {
-    "message": "plugin, dashboard, parts",
+    "message": "プラグイン、ダッシュボード、構成",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.white-label.setup.title": {
-    "message": "Setting up your deployment"
+    "message": "デプロイのセットアップ"
   },
   "sitemap.page.white-label.setup.description": {
-    "message": "Domain, brand, build and the licence file a deployment serves."
+    "message": "ドメイン、ブランド、ビルド、そしてデプロイが提供するライセンスファイル。"
   },
   "sitemap.page.white-label.setup.tags": {
-    "message": "setup, domain, brand",
+    "message": "セットアップ、ドメイン、ブランド",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.white-label.updates-and-renewals.title": {
     "message": "アップデートと更新"
   },
   "sitemap.page.white-label.updates-and-renewals.description": {
-    "message": "What an update is, when the included months end, and how renewals count."
+    "message": "アップデートとは何か、含まれる期間がいつ終わるか、更新期間の数え方。"
   },
   "sitemap.page.white-label.updates-and-renewals.tags": {
-    "message": "updates, renewal",
+    "message": "アップデート、更新",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.white-label.verify-a-licence.title": {
-    "message": "Verifying a licence"
+    "message": "ライセンスの確認"
   },
   "sitemap.page.white-label.verify-a-licence.description": {
-    "message": "Check a licence by key or by domain, and what each answer means."
+    "message": "キーまたはドメインでライセンスを確認する方法と、それぞれの結果の意味。"
   },
   "sitemap.page.white-label.verify-a-licence.tags": {
-    "message": "verify, key, domain",
+    "message": "確認、キー、ドメイン",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.white-label.faq.title": {
-    "message": "White-label questions"
+    "message": "ホワイトラベルについての質問"
   },
   "sitemap.page.white-label.faq.description": {
-    "message": "The questions agencies, hosts and platforms ask before licensing Empora."
+    "message": "制作会社、ホスティング事業者、プラットフォームが、Empora のライセンスを受ける前によく尋ねる質問。"
   },
   "sitemap.page.white-label.faq.tags": {
-    "message": "faq, questions",
+    "message": "faq、質問",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.group.modules.name": {
-    "message": "Modules"
+    "message": "モジュール"
   },
   "sitemap.group.modules.blurb": {
-    "message": "The {count} modules: what exists, what each plan unlocks, and how to switch them on."
+    "message": "{count}個のモジュール：どんなモジュールがあるか、各プランで何が使えるか、そして有効にする方法。"
   },
   "sitemap.page.modules.overview.title": {
-    "message": "Modules overview"
+    "message": "モジュールの概要"
   },
   "sitemap.page.modules.overview.description": {
-    "message": "How modules work and a tour of the catalogue by area."
+    "message": "モジュールの仕組みと、分野別のカタログ紹介。"
   },
   "sitemap.page.modules.overview.tags": {
-    "message": "modules, features, catalogue",
+    "message": "モジュール、機能、カタログ",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.modules.reference.title": {
-    "message": "Module reference"
+    "message": "モジュールリファレンス"
   },
   "sitemap.page.modules.reference.description": {
-    "message": "All {count} modules with search and filters, and the plan each one belongs to."
+    "message": "全{count}個のモジュールを検索・絞り込みでき、それぞれが含まれるプランもわかります。"
   },
   "sitemap.page.modules.reference.tags": {
-    "message": "module list, reference, search, plans",
+    "message": "モジュール一覧、リファレンス、検索、プラン",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.modules.free-core.title": {
-    "message": "Free core modules"
+    "message": "無料コアのモジュール"
   },
   "sitemap.page.modules.free-core.description": {
-    "message": "The eight modules that work forever without a license."
+    "message": "ライセンスなしでずっと使える8つのモジュール。"
   },
   "sitemap.page.modules.free-core.tags": {
-    "message": "free, core, no license",
+    "message": "無料、コア、ライセンス不要",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.modules.premium.title": {
     "message": "プレミアムモジュール"
   },
   "sitemap.page.modules.premium.description": {
-    "message": "The headline modules a paid plan unlocks, and what each is for."
+    "message": "有料プランで使えるようになる主なモジュールと、それぞれの用途。"
   },
   "sitemap.page.modules.premium.tags": {
-    "message": "premium, paid, license",
+    "message": "プレミアム、有料、ライセンス",
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.modules.configuring-modules.title": {
     "message": "モジュールの設定"
   },
   "sitemap.page.modules.configuring-modules.description": {
-    "message": "The Modules grid, the unified Settings page, and enabling safely."
+    "message": "「モジュール」の一覧、まとめられた「設定」ページ、そして安全に有効にする方法。"
   },
   "sitemap.page.modules.configuring-modules.tags": {
-    "message": "settings, configuration, enable, disable",
+    "message": "設定、構成、有効化、無効化",
     "description": "Search words for this page, comma-separated"
   },
   "blogList.dateRange": {
-    "message": "from {first} to {last}",
+    "message": "{first}〜{last}",
     "description": "The first and last post dates a list page covers"
   },
   "blogList.pageTitle": {
-    "message": "{blog}, page {page} of {total}",
+    "message": "{blog}（{total}ページ中{page}ページ目）",
     "description": "A later list page’s title; {blog} is the blog’s title"
   },
   "blogList.pageDescription.dated": {
-    "message": "{description} Page {page} of {total}, {dates}.",
+    "message": "{description}{total}ページ中{page}ページ目（{dates}）です。",
     "description": "{description} is the blog’s description; {dates} is one date or a range"
   },
   "blogList.pageDescription": {
-    "message": "{description} Page {page} of {total}."
+    "message": "{description}{total}ページ中{page}ページ目です。"
   },
   "theme.navbar.mobileLanguageDropdown.label": {
     "message": "他の言語",
     "description": "The label for the mobile language switcher dropdown"
   },
   "languageSwitch.header.label": {
-    "message": "Language: {language}",
+    "message": "言語：{language}",
     "description": "The header globe, read aloud: the word \"Language\" and the current language in its own script"
   },
   "theme.ErrorPageContent.title": {
@@ -1085,7 +1085,7 @@
     "description": "The blog post button label to navigate to the older/next post"
   },
   "theme.tags.tagsPageLink": {
-    "message": "全てのタグを見る",
+    "message": "すべてのタグを見る",
     "description": "The label of the link targeting the tag list page"
   },
   "theme.colorToggle.ariaLabel.mode.system": {
@@ -1101,7 +1101,7 @@
     "description": "The name for the dark color mode"
   },
   "theme.colorToggle.ariaLabel": {
-    "message": "ダークモードを切り替える(現在は{mode})",
+    "message": "ダークモードを切り替える（現在は{mode}）",
     "description": "The ARIA label for the color mode toggle"
   },
   "theme.docs.breadcrumbs.navAriaLabel": {
@@ -1129,18 +1129,18 @@
     "description": "The title of the page for a docs tag"
   },
   "theme.docs.versionBadge.label": {
-    "message": "バージョン: {versionLabel}"
+    "message": "バージョン：{versionLabel}"
   },
   "theme.docs.versions.unreleasedVersionLabel": {
-    "message": "これはリリース前のバージョン{versionLabel}の{siteTitle}のドキュメントです。",
+    "message": "これはリリース前のバージョン{versionLabel}の {siteTitle} のドキュメントです。",
     "description": "The label used to tell the user that he's browsing an unreleased doc version"
   },
   "theme.docs.versions.unmaintainedVersionLabel": {
-    "message": "これはバージョン{versionLabel}の{siteTitle}のドキュメントで現在はメンテナンスされていません",
+    "message": "これはバージョン{versionLabel}の {siteTitle} のドキュメントで、現在はメンテナンスされていません。",
     "description": "The label used to tell the user that he's browsing an unmaintained doc version"
   },
   "theme.docs.versions.latestVersionSuggestionLabel": {
-    "message": "最新のドキュメントは{latestVersionLink} ({versionLabel}) を見てください",
+    "message": "最新のドキュメントは{latestVersionLink}（{versionLabel}）をご覧ください。",
     "description": "The label used to tell the user to check the latest version"
   },
   "theme.docs.versions.latestVersionLinkLabel": {
@@ -1176,7 +1176,7 @@
     "description": "The label for the navbar versions dropdown on mobile view"
   },
   "theme.tags.tagsListLabel": {
-    "message": "タグ:",
+    "message": "タグ：",
     "description": "The label alongside a tag list"
   },
   "theme.AnnouncementBar.closeButtonAriaLabel": {
@@ -1212,15 +1212,15 @@
     "description": "The ARIA label for recent posts in the blog sidebar"
   },
   "theme.DocSidebarItem.expandCategoryAriaLabel": {
-    "message": "'{label}'の目次を開く",
+    "message": "「{label}」の目次を開く",
     "description": "The ARIA label to expand the sidebar category"
   },
   "theme.DocSidebarItem.collapseCategoryAriaLabel": {
-    "message": "'{label}'の目次を隠す",
+    "message": "「{label}」の目次を隠す",
     "description": "The ARIA label to collapse the sidebar category"
   },
   "theme.IconExternalLink.ariaLabel": {
-    "message": "(opens in new tab)",
+    "message": "（新しいタブで開きます）",
     "description": "The ARIA label for the external link icon"
   },
   "theme.NavBar.navAriaLabel": {
@@ -1228,11 +1228,11 @@
     "description": "The ARIA label for the main navigation"
   },
   "theme.NotFound.p1": {
-    "message": "お探しのページが見つかりませんでした",
+    "message": "お探しのページが見つかりませんでした。",
     "description": "The first paragraph of the 404 page"
   },
   "theme.NotFound.p2": {
-    "message": "このページにリンクしているサイトの所有者にリンクが壊れていることを伝えてください",
+    "message": "このページにリンクしているサイトの所有者に、リンクが壊れていることを伝えてください。",
     "description": "The 2nd paragraph of the 404 page"
   },
   "theme.TOCCollapsible.toggleButtonLabel": {
@@ -1288,11 +1288,11 @@
     "description": "The ARIA label for close button of mobile sidebar"
   },
   "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
-    "message": "Expand the dropdown",
+    "message": "ドロップダウンを開く",
     "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
   },
   "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
-    "message": "Collapse the dropdown",
+    "message": "ドロップダウンを閉じる",
     "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
   },
   "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
@@ -1351,7 +1351,7 @@
     "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.blog.tagTitle": {
-    "message": "「{tagName}」タグの記事が{nPosts}件あります",
+    "message": "「{tagName}」タグの記事が{nPosts}あります",
     "description": "The title of the page for a blog tag"
   },
   "theme.blog.author.pageTitle": {
@@ -1375,7 +1375,7 @@
     "description": "The unlisted content banner title"
   },
   "theme.contentVisibility.unlistedBanner.message": {
-    "message": "このページは非公開です。 検索対象外となり、このページのリンクに直接アクセスできるユーザーのみに公開されます。",
+    "message": "このページは非公開です。検索対象外となり、このページのリンクに直接アクセスできるユーザーのみに公開されます。",
     "description": "The unlisted content banner message"
   },
   "theme.contentVisibility.draftBanner.title": {
@@ -1391,11 +1391,11 @@
     "description": "The default description for a category card in the generated index about how many items this category includes"
   },
   "theme.ErrorPageContent.tryAgain": {
-    "message": "もう一度試してください",
+    "message": "再試行",
     "description": "The label of the button to try again rendering when the React error boundary captures an error"
   },
   "theme.common.skipToMainContent": {
-    "message": "メインコンテンツまでスキップ",
+    "message": "メインコンテンツへスキップ",
     "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
   },
   "theme.tags.tagsPageTitle": {

@@ -4,19 +4,19 @@
  * them outrank the page's own h1.
  */
 .header h1 {
-  font-size: 3rem;
-}
-
-.posts article header h2 {
   font-size: 2rem;
 }
 
-@media (max-width: 576px) {
+.posts article header h2 {
+  font-size: 1.5rem;
+}
+
+@media (min-width: 577px) {
   .header h1 {
-    font-size: 2rem;
+    font-size: 3rem;
   }
 
   .posts article header h2 {
-    font-size: 1.5rem;
+    font-size: 2rem;
   }
 }

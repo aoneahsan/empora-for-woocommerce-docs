@@ -1,10 +1,10 @@
 {
   "version.label": {
-    "message": "Next",
+    "message": "Prochaine",
     "description": "The label for version current"
   },
   "sidebar.mainSidebar.category.Getting Started": {
-    "message": "Getting Started",
+    "message": "Bien démarrer",
     "description": "The label for category 'Getting Started' in sidebar 'mainSidebar'"
   },
   "sidebar.mainSidebar.category.Modules": {
@@ -12,7 +12,7 @@
     "description": "The label for category 'Modules' in sidebar 'mainSidebar'"
   },
   "sidebar.mainSidebar.category.Module reference": {
-    "message": "Module reference",
+    "message": "Référence des modules",
     "description": "The label for category 'Module reference' in sidebar 'mainSidebar'"
   },
   "sidebar.mainSidebar.category.Guides": {
@@ -20,19 +20,19 @@
     "description": "The label for category 'Guides' in sidebar 'mainSidebar'"
   },
   "sidebar.mainSidebar.category.Moving to Empora": {
-    "message": "Moving to Empora",
+    "message": "Passer à Empora",
     "description": "The label for category 'Moving to Empora' in sidebar 'mainSidebar'"
   },
   "sidebar.mainSidebar.category.Developers": {
-    "message": "Developers",
+    "message": "Développeurs",
     "description": "The label for category 'Developers' in sidebar 'mainSidebar'"
   },
   "sidebar.mainSidebar.category.Reference": {
-    "message": "Reference",
+    "message": "Référence",
     "description": "The label for category 'Reference' in sidebar 'mainSidebar'"
   },
   "sidebar.mainSidebar.category.White-label & licensing": {
-    "message": "White-label & licensing",
+    "message": "Marque blanche et licences",
     "description": "The label for category 'White-label & licensing' in sidebar 'mainSidebar'"
   }
 }

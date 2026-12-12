@@ -4,31 +4,31 @@
     "description": "The title in the navbar"
   },
   "logo.alt": {
-    "message": "Empora for WooCommerce logo",
+    "message": "شعار Empora for WooCommerce",
     "description": "The alt text of navbar logo"
   },
   "item.label.Docs": {
-    "message": "Docs",
+    "message": "التوثيق",
     "description": "Navbar item with label Docs"
   },
   "item.label.Quick Start": {
-    "message": "Quick Start",
+    "message": "البدء السريع",
     "description": "Navbar item with label Quick Start"
   },
   "item.label.Modules": {
-    "message": "Modules",
+    "message": "الوحدات",
     "description": "Navbar item with label Modules"
   },
   "item.label.Plans": {
-    "message": "Plans",
+    "message": "الخطط",
     "description": "Navbar item with label Plans"
   },
   "item.label.Changelog": {
-    "message": "Changelog",
+    "message": "سجل التغييرات",
     "description": "Navbar item with label Changelog"
   },
   "item.label.Get Empora": {
-    "message": "Get Empora",
+    "message": "احصل على Empora",
     "description": "Navbar item with label Get Empora"
   },
   "item.label.GitHub": {
@@ -36,11 +36,11 @@
     "description": "Navbar item with label GitHub"
   },
   "item.label.Empora dashboard": {
-    "message": "Empora dashboard",
+    "message": "لوحة تحكم Empora",
     "description": "Navbar item with label Empora dashboard"
   },
   "item.label.All apps": {
-    "message": "All apps",
+    "message": "كل الأماكن",
     "description": "Navbar item with label All apps"
   }
 }

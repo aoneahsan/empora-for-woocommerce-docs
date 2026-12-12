@@ -1,70 +1,70 @@
 {
   "link.title.Get Empora": {
-    "message": "Get Empora",
+    "message": "احصل على Empora",
     "description": "The title of the footer links column with title=Get Empora in the footer"
   },
   "link.title.Documentation": {
-    "message": "Documentation",
+    "message": "التوثيق",
     "description": "The title of the footer links column with title=Documentation in the footer"
   },
   "link.title.Product": {
-    "message": "Product",
+    "message": "المنتج",
     "description": "The title of the footer links column with title=Product in the footer"
   },
   "link.title.Discover": {
-    "message": "Discover",
+    "message": "الاستكشاف",
     "description": "The title of the footer links column with title=Discover in the footer"
   },
   "link.title.The Empora team": {
-    "message": "The Empora team",
+    "message": "فريق Empora",
     "description": "The title of the footer links column with title=The Empora team in the footer"
   },
   "link.item.label.Empora dashboard": {
-    "message": "Empora dashboard",
+    "message": "لوحة تحكم Empora",
     "description": "The label of footer link with label=Empora dashboard linking to https://empora.aoneahsan.com"
   },
   "link.item.label.All apps": {
-    "message": "All apps",
+    "message": "كل الأماكن",
     "description": "The label of footer link with label=All apps linking to /apps"
   },
   "link.item.label.Introduction": {
-    "message": "Introduction",
+    "message": "مقدمة",
     "description": "The label of footer link with label=Introduction linking to /intro"
   },
   "link.item.label.Installation": {
-    "message": "Installation",
+    "message": "التثبيت",
     "description": "The label of footer link with label=Installation linking to /getting-started/installation"
   },
   "link.item.label.Quick Start": {
-    "message": "Quick Start",
+    "message": "البدء السريع",
     "description": "The label of footer link with label=Quick Start linking to /getting-started/quick-start"
   },
   "link.item.label.Module reference": {
-    "message": "Module reference",
+    "message": "مرجع الوحدات",
     "description": "The label of footer link with label=Module reference linking to /modules/reference"
   },
   "link.item.label.Plans": {
-    "message": "Plans",
+    "message": "الخطط",
     "description": "The label of footer link with label=Plans linking to /pricing"
   },
   "link.item.label.For developers": {
-    "message": "For developers",
+    "message": "للمطورين",
     "description": "The label of footer link with label=For developers linking to /developers"
   },
   "link.item.label.Changelog": {
-    "message": "Changelog",
+    "message": "سجل التغييرات",
     "description": "The label of footer link with label=Changelog linking to /changelog"
   },
   "link.item.label.Support & contact": {
-    "message": "Support & contact",
+    "message": "الدعم والتواصل",
     "description": "The label of footer link with label=Support & contact linking to /support"
   },
   "link.item.label.FAQ": {
-    "message": "FAQ",
+    "message": "الأسئلة الشائعة",
     "description": "The label of footer link with label=FAQ linking to /faq"
   },
   "link.item.label.Sitemap": {
-    "message": "Sitemap",
+    "message": "خريطة الموقع",
     "description": "The label of footer link with label=Sitemap linking to /sitemap"
   },
   "link.item.label.sitemap.xml": {
@@ -72,7 +72,7 @@
     "description": "The label of footer link with label=sitemap.xml linking to https://empora-docs.aoneahsan.com/sitemap.xml"
   },
   "link.item.label.Feed": {
-    "message": "Feed",
+    "message": "الخلاصة",
     "description": "The label of footer link with label=Feed linking to /feed"
   },
   "link.item.label.feed.xml": {
@@ -84,19 +84,19 @@
     "description": "The label of footer link with label=llms.txt linking to https://empora-docs.aoneahsan.com/llms.txt"
   },
   "link.item.label.About the team": {
-    "message": "About the team",
+    "message": "عن الفريق",
     "description": "The label of footer link with label=About the team linking to /about-the-team"
   },
   "link.item.label.Products from Zaions": {
-    "message": "Products from Zaions",
+    "message": "منتجات Zaions",
     "description": "The label of footer link with label=Products from Zaions linking to /ecosystem"
   },
   "link.item.label.About the developer": {
-    "message": "About the developer",
+    "message": "عن المطوّر",
     "description": "The label of footer link with label=About the developer linking to /about-developer"
   },
   "link.item.label.Email the team": {
-    "message": "Email the team",
+    "message": "مراسلة الفريق",
     "description": "The label of footer link with label=Email the team linking to mailto:hi@aoneahsan.com"
   },
   "link.item.label.empora.aoneahsan.com": {
@@ -104,7 +104,7 @@
     "description": "The label of footer link with label=empora.aoneahsan.com linking to https://empora.aoneahsan.com"
   },
   "copyright": {
-    "message": "© 2026 Empora for WooCommerce. Empora — developed with love by <a href=\"https://zaions.com\" target=\"_blank\" rel=\"noopener\">the Zaions team<span class=\"sr-only\"> (opens in a new tab)</span></a>. The free core is GPLv2; premium modules require a licence.",
+    "message": "© 2026 Empora for WooCommerce. Empora — طُوِّر بحبّ على يد <a href=\"https://zaions.com\" target=\"_blank\" rel=\"noopener\">فريق Zaions<span class=\"sr-only\"> (يفتح في علامة تبويب جديدة)</span></a>. النواة المجانية مرخّصة بموجب GPLv2، أما الوحدات المميزة فتحتاج إلى ترخيص.",
     "description": "The footer copyright"
   }
 }

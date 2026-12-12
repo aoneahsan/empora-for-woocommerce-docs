@@ -1,5 +1,5 @@
 .heroBanner {
-  padding: 5rem 1rem 4rem;
+  padding: 3rem 1rem 2rem;
   text-align: center;
   position: relative;
   overflow: hidden;
@@ -14,7 +14,7 @@
 
 .heroTagline {
   font-size: clamp(1rem, 2vw, 1.25rem);
-  max-width: 720px;
+  max-width: min(38rem, 32em);
   margin: 0 auto 2rem;
   color: var(--ifm-color-emphasis-700);
 }
@@ -55,7 +55,7 @@
 
 .featureBody {
   color: var(--ifm-color-emphasis-700);
-  font-size: 0.95rem;
+  font-size: 1rem;
 }
 
 .authorStrip {
@@ -68,9 +68,9 @@
   font-weight: 600;
 }
 
-@media (max-width: 996px) {
+@media (min-width: 997px) {
   .heroBanner {
-    padding: 3rem 1rem 2rem;
+    padding: 5rem 1rem 4rem;
   }
 }
 
