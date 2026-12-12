@@ -19,23 +19,23 @@ Address: https://empora-docs.aoneahsan.com/intro/
 
 Empora for WooCommerce is a comprehensive WooCommerce toolkit — a free core plus optional premium modules. Learn what it does, who it is for, and how the pieces fit together.
 
-**Empora for WooCommerce** (formerly *All-In-One WooCommerce*) is a comprehensive toolkit that extends WooCommerce with conversion-focused storefront features and back-office automation. It ships with a freely usable core and a set of optional premium modules unlocked by a paid license.
+**Empora for WooCommerce** (formerly *All-In-One WooCommerce*) is a comprehensive toolkit that extends WooCommerce with conversion-focused storefront features and back-office automation. It ships with a freely usable core and a set of optional premium modules unlocked by a paid licence.
 
-A license is **only** required to enable premium modules. The free core stays fully functional indefinitely without one.
+A licence is **only** required to enable premium modules. The free core stays fully functional indefinitely without one.
 
 ### What you get
 
 - **82 modules in total**, each switched on or off by itself, so a store only loads the code for what it uses. The full list is the [module reference](https://empora-docs.aoneahsan.com/modules/reference/).
-- **Free core (no license required)** — eight modules: Product Filters, Reviews, Wishlist, Compare, Social, SEO, Dynamic Pricing and Product Import/Export with the core fields.
-- **Premium modules (license required)** — the remaining 74, covering advanced shipping, payments, advanced taxes, bulk edit, reports, subscriptions, bookings, gift cards, rewards points, multi-currency, email automation, shipment tracking, and integrations such as Square, Google Listings & Ads and Klaviyo, plus countdown timers, an email template customizer, a product designer and Amazon affiliate imports.
-- **One unified admin** — a React-powered admin panel with a Modules grid, a single Settings store, a Dashboard showing license and module status, and a Reports view.
+- **Free core (no licence required)** — eight modules: Product Filters, Reviews, Wishlist, Compare, Social, SEO, Dynamic Pricing and Product Import/Export with the core fields.
+- **Premium modules (licence required)** — the remaining 74, covering advanced shipping, payments, advanced taxes, bulk edit, reports, subscriptions, bookings, gift cards, rewards points, multi-currency, email automation, shipment tracking, and integrations such as Square, Google Listings & Ads and Klaviyo, plus countdown timers, an email template customizer, a product designer and Amazon affiliate imports.
+- **One unified admin** — a React-powered admin panel with a Modules grid, a single Settings store, a Dashboard showing licence and module status, and a Reports view.
 - **HPOS-compatible** — declares full compatibility with WooCommerce High-Performance Order Storage.
 
 ### Who it is for
 
 - Store owners who want a single, well-maintained plugin instead of stitching together ten single-purpose plugins.
 - Developers who want a clean, modular codebase (each feature is an isolated module that can be enabled or disabled independently).
-- Agencies that need a consistent toolkit across many client stores, with a license model that scales by number of sites.
+- Agencies that need a consistent toolkit across many client stores, with a licence model that scales by number of sites.
 
 ### How the product fits together
 
@@ -44,25 +44,25 @@ Empora is a small ecosystem, not just a plugin:
 | Surface | What it is |
 |---|---|
 | **WordPress plugin** | The store extension itself. Installs on any WooCommerce site. Contains the free core and all premium modules. |
-| **Marketing + dashboard site** | [empora.aoneahsan.com](https://empora.aoneahsan.com) — manage your license and connected stores. |
-| **Backend API** | The license service the plugin and dashboard talk to — activation, validation and entitlements. |
+| **Marketing + dashboard site** | [empora.aoneahsan.com](https://empora.aoneahsan.com) — manage your licence and connected stores. |
+| **Backend API** | The licence service the plugin and dashboard talk to — activation, validation and entitlements. |
 
 You only ever install the **plugin**. The site and API are hosted services that the plugin and your account use behind the scenes.
 
 ### Buying a plan
 
 On [the product website](https://empora.aoneahsan.com/pricing), sign in with Google, open Billing, choose a paid
-plan and complete the secure Polar checkout. Your license updates after payment is confirmed. The plans are real and
+plan and complete the secure Polar checkout. Your licence updates after payment is confirmed. The plans are real and
 the software enforces their limits. All 82 modules register and can be switched on in 1.0; which of them your
-license unlocks is decided by your plan, and every one is listed in the [module reference](https://empora-docs.aoneahsan.com/modules/reference/).
+licence unlocks is decided by your plan, and every one is listed in the [module reference](https://empora-docs.aoneahsan.com/modules/reference/).
 
-The free core is unaffected by any of that: eight modules, no license, no account, no payment.
+The free core is unaffected by any of that: eight modules, no licence, no account, no payment.
 
 ### Next steps
 
 - [Install the plugin](https://empora-docs.aoneahsan.com/getting-started/installation/)
 - [Quick start (5 minutes)](https://empora-docs.aoneahsan.com/getting-started/quick-start/)
-- [Activate your license](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/)
+- [Activate your licence](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/)
 - [Browse all 82 modules](https://empora-docs.aoneahsan.com/modules/reference/)
 - [Plans & pricing](https://empora-docs.aoneahsan.com/pricing/)
 
@@ -104,12 +104,12 @@ say so and the [changelog](https://empora-docs.aoneahsan.com/changelog/) will ca
 4. Click **Activate**.
 5. Open **Empora** in the admin menu. The free core modules are usable straight away.
 
-To turn on premium modules, [activate your license](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/) next.
+To turn on premium modules, [activate your licence](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/) next.
 
 :::tip Free build or premium build
 Both builds install identically; the difference is which modules they contain. The free build carries the
 eight free core modules. The premium build additionally carries the premium modules and the in-plugin
-updater — but which of those it will actually let you enable is decided by your license, not by the ZIP.
+updater — but which of those it will actually let you enable is decided by your licence, not by the ZIP.
 :::
 
 ### What activation does
@@ -137,8 +137,8 @@ Everything else is in [Troubleshooting](https://empora-docs.aoneahsan.com/troubl
 
 ### Updating
 
-- **Premium build** — the bundled updater checks the license server and offers updates in place, the same
-  way any other plugin update appears under **Dashboard → Updates**. It needs an active license to see them.
+- **Premium build** — the bundled updater checks the licence server and offers updates in place, the same
+  way any other plugin update appears under **Dashboard → Updates**. It needs an active licence to see them.
 - **Free build** — until the WordPress.org listing exists, updating means uploading the newer ZIP over the
   installed copy. Your settings and data are kept; WordPress replaces the plugin files only.
 
@@ -157,7 +157,7 @@ that data. Export anything you want to keep before using that switch.
 ### Next
 
 - [Quick start](https://empora-docs.aoneahsan.com/getting-started/quick-start/) — your first module, configured, in five minutes.
-- [Activate your license](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/) — unlock the premium modules.
+- [Activate your licence](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/) — unlock the premium modules.
 - [Module reference](https://empora-docs.aoneahsan.com/modules/reference/) — all 82 modules and the plan each needs.
 
 ## Quick Start
@@ -176,7 +176,7 @@ WooCommerce 8.0 or newer is installed and active, and you are on WordPress 6.6 o
 
 In the WordPress admin sidebar, click **Empora**. **Home** shows:
 
-- Your license state (Free, or the active plan name and entitlements).
+- Your licence state (Free, or the active plan name and entitlements).
 - Which modules are enabled.
 - The configuration checks in **Dashboard Cards** flag anything still needing setup (they show a `todo` marker until a required step is done).
 
@@ -200,7 +200,7 @@ Open a shop or category page on your site. The filters you enabled now render an
 
 ### 6. (Optional) Unlock premium modules
 
-If you have a license, [activate it](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/), then return to **Empora → Modules** to enable premium modules such as Advanced Shipping, Gift Cards, or Subscriptions.
+If you have a licence, [activate it](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/), then return to **Empora → Modules** to enable premium modules such as Advanced Shipping, Gift Cards, or Subscriptions.
 
 ### What to read next
 
@@ -208,15 +208,15 @@ If you have a license, [activate it](https://empora-docs.aoneahsan.com/getting-s
 - [Configuring modules](https://empora-docs.aoneahsan.com/modules/configuring-modules/) — how enable/disable and per-module settings work.
 - [Product Filters guide](https://empora-docs.aoneahsan.com/guides/product-filters/) — a deeper walkthrough.
 
-## Activating Your License
+## Activating Your Licence
 
 Address: https://empora-docs.aoneahsan.com/getting-started/activating-your-license/
 
-Enter and activate an Empora premium license to unlock premium modules, manage connected sites, and understand plan entitlements.
+Enter and activate an Empora premium licence to unlock premium modules, manage connected sites, and understand plan entitlements.
 
-A license is **only** required to enable premium modules. The free core never needs one.
+A licence is **only** required to enable premium modules. The free core never needs one.
 
-### Where licenses come from
+### Where licences come from
 
 Buy a plan on the product website: [empora.aoneahsan.com/pricing](https://empora.aoneahsan.com/pricing). The pricing page shows the current plans and what each one includes. After purchase, your licence key appears in [your account](https://empora.aoneahsan.com/dashboard/license).
 
@@ -229,20 +229,20 @@ Buy a plan on the product website: [empora.aoneahsan.com/pricing](https://empora
 ### Activate inside WordPress
 
 1. Go to **Empora → Plan**.
-2. Paste your license key into **API Key**.
+2. Paste your licence key into **API Key**.
 3. Click **Connect License**.
 
-The plugin calls the license server to activate the key for this site. On success the **License** page shows:
+The plugin calls the licence server to activate the key for this site. On success the **License** card on the **Plan** screen shows:
 
 - The active **plan name**.
 - The **maximum sites** allowed.
-- The live **entitlement list** — exactly which premium modules this license unlocks.
+- The live **entitlement list** — exactly which premium modules this licence unlocks.
 
 Once activated, premium modules become available to toggle on under **Empora → Modules**.
 
 ### How activation works (under the hood)
 
-The plugin talks to the backend License API:
+The plugin talks to the backend Licence API:
 
 | Action | Endpoint (plugin → server) |
 |---|---|
@@ -250,13 +250,13 @@ The plugin talks to the backend License API:
 | Re-validate periodically | `POST /api/v1/licenses/validate` |
 | Release this site | `POST /api/v1/licenses/deactivate` |
 
-Activation binds the license to your site URL and counts against the plan's site limit. Validation runs on a schedule so entitlements stay current if you upgrade or downgrade.
+Activation binds the licence to your site URL and counts against the plan's site limit. Validation runs on a schedule so entitlements stay current if you upgrade or downgrade.
 
-See the [License API reference](https://empora-docs.aoneahsan.com/reference/license-api/) for the full contract.
+See the [Licence API reference](https://empora-docs.aoneahsan.com/reference/license-api/) for the full contract.
 
 ### Managing sites
 
-You can connect a license to multiple sites up to the plan limit. To free a slot:
+You can connect a licence to multiple sites up to the plan limit. To free a slot:
 
 - **From WordPress:** **Empora → Plan → Disconnect License** on the site you want to release.
 - **From your account:** [empora.aoneahsan.com/dashboard/license](https://empora.aoneahsan.com/dashboard/license) → deactivate a site from the connected-sites list.
@@ -265,10 +265,10 @@ You can connect a license to multiple sites up to the plan limit. To free a slot
 
 | Symptom | Likely cause | Fix |
 |---|---|---|
-| "License limit reached" | All site slots are in use | Deactivate a site you no longer use, or upgrade the plan. |
-| "Invalid license key" | Typo, or key belongs to a different account | Re-copy the key from your dashboard. |
-| Premium modules still hidden | License activated but page cached | Reload **Empora → Modules**; the entitlement list refreshes on validation. |
-| Activation request fails | Site cannot reach the license server | Confirm outbound HTTPS is allowed from your server. |
+| "Licence limit reached" | All site slots are in use | Deactivate a site you no longer use, or upgrade the plan. |
+| "Invalid licence key" | Typo, or key belongs to a different account | Re-copy the key from your dashboard. |
+| Premium modules still hidden | Licence activated but page cached | Reload **Empora → Modules**; the entitlement list refreshes on validation. |
+| Activation request fails | Site cannot reach the licence server | Confirm outbound HTTPS is allowed from your server. |
 
 More: [Troubleshooting](https://empora-docs.aoneahsan.com/troubleshooting/).
 
@@ -320,18 +320,18 @@ Address: https://empora-docs.aoneahsan.com/modules/overview/
 
 The full Empora for WooCommerce module catalogue — free core modules plus premium modules across storefront, marketing, shipping, payments, and back-office automation.
 
-Empora is organised as independent **modules**. Each module is a self-contained feature you enable or disable on its own from **Empora → Modules**. Free-core modules work without a license; premium modules require an active license whose plan includes them.
+Empora is organised as independent **modules**. Each module is a self-contained feature you enable or disable on its own from **Empora → Modules**. Free-core modules work without a licence; premium modules require an active licence whose plan includes them.
 
 This page is a tour by area. The **[module reference](https://empora-docs.aoneahsan.com/modules/reference/)** is the authoritative list — all 82
 modules, searchable, generated from the plugin's own manifest, showing which plan each belongs to. For how
 enabling works, see [Configuring modules](https://empora-docs.aoneahsan.com/modules/configuring-modules/).
 
 All 82 modules register in 1.0 and can be switched on. What decides whether you can enable one is your plan:
-the free core needs no license, and every other module belongs to a paid tier.
+the free core needs no licence, and every other module belongs to a paid tier.
 
 ### Free core
 
-No license required; these stay functional indefinitely.
+No licence required; these stay functional indefinitely.
 
 | Module | Key | What it does |
 |---|---|---|
@@ -350,7 +350,7 @@ See [Free core](https://empora-docs.aoneahsan.com/modules/free-core/) for detail
 
 Every module in the plugin's manifest, grouped the same way the [module reference](https://empora-docs.aoneahsan.com/modules/reference/) groups
 them. The eight free-core modules are marked **Free**; everything else needs a paid plan that includes it.
-(Exact availability per plan is shown on your [License page](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/).)
+(Exact availability per plan is shown on your [Licence page](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/).)
 
 #### Storefront & discovery
 
@@ -481,7 +481,7 @@ issued credit first. See [Wallet](https://empora-docs.aoneahsan.com/modules/refe
 
 :::note
 That is the whole catalogue: 82 modules, 8 free and 74 premium. Not every module is part of every plan. The
-authoritative list of what **your** license unlocks is always the entitlement list on **Empora → Plan**.
+authoritative list of what **your** licence unlocks is always the entitlement list on **Empora → Plan**.
 :::
 
 ### Next
@@ -500,7 +500,7 @@ Empora ships **82 modules**. Each one is a self-contained feature you switch on 
 **Empora → Modules** in your WordPress admin, so a store only ever loads the code for what it uses.
 
 This page is generated from the plugin's own module manifest and plan catalog — the same files the plugin
-reads at runtime to decide what to register and what a license unlocks. It cannot list a module the plugin
+reads at runtime to decide what to register and what a licence unlocks. It cannot list a module the plugin
 does not have, and it cannot put a module in a plan the catalog does not put it in.
 
 ### How to read this table
@@ -603,7 +603,7 @@ and known gaps — are listed under **Module reference** in the sidebar, startin
 
 - [Plans and pricing](https://empora-docs.aoneahsan.com/pricing/) — what each plan costs and which modules it unlocks.
 - [Configuring modules](https://empora-docs.aoneahsan.com/modules/configuring-modules/) — enabling, disabling and settings.
-- [Activating your license](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/) — unlocking premium modules.
+- [Activating your licence](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/) — unlocking premium modules.
 
 ## Abandoned Cart Recovery
 
@@ -1223,7 +1223,7 @@ Until all three are saved, the module shows **Not connected**: importing, search
 refused with a `not_connected` response, and no request is ever sent to Amazon.
 :::
 
-It is a premium module. Enable it from **Empora → Modules** once your license includes `amazon-affiliates`;
+It is a premium module. Enable it from **Empora → Modules** once your licence includes `amazon-affiliates`;
 enabling it creates its clicks table and schedules its two jobs.
 
 ### Availability
@@ -1969,7 +1969,7 @@ The **Bulk Edit** tab changes prices and stock for many products in one action, 
 
 ### How a run behaves
 
-`POST /bulk-edit/apply` runs synchronously inside the request. In order it: refuses an empty product list or an empty change set; validates the changes; refuses a list longer than `max_products_per_edit`; captures the current value of each changed field for every product when undo is on; writes a `pending` history row holding the fields, the product ids and the captured values; then applies the changes product by product, collecting per-product errors rather than aborting.
+`POST /bulk-edit/apply`, in order: refuses an empty product list or an empty change set; validates the changes; refuses a list longer than `max_products_per_edit`; captures the current value of each changed field for every product when undo is on; and writes a `pending` history row holding the fields, the product ids and the captured values. An edit covering 50 products or fewer is then applied in the same request, product by product, collecting per-product errors rather than aborting. A larger one is handed to `BulkApplyJob` ([Background jobs](https://empora-docs.aoneahsan.com/modules/reference/bulk-edit/#background-jobs)) and the response returns at once with `queued: true`.
 
 Undo reads the history row, refuses when undo is disabled, when the row is not `applied`, or when the row is older than `undo_retention_days`, and otherwise writes the captured values back.
 
@@ -2006,7 +2006,7 @@ The module registers no storefront hooks, no shortcodes and no blocks. Every pro
 
 ### Background jobs
 
-`BulkApplyJob` exists and listens on `aiowc_be_bulk_apply` (batch size 50).
+`BulkApplyJob` listens on `aiowc_be_bulk_apply` (batch size 50). An edit covering more than 50 products is queued onto it and applied in batches; a smaller edit runs in the request that started it.
 
 ### Entitlement limits
 
@@ -2863,7 +2863,7 @@ for exactly as long as the timer runs.
 Every timer has a real schedule. A timer that has not started or has already ended renders nothing, and a
 countdown never restarts for a shopper who has already seen it end.
 
-It is a premium module. Enable it from **Empora → Modules** once your license includes `countdown-timer`;
+It is a premium module. Enable it from **Empora → Modules** once your licence includes `countdown-timer`;
 enabling it creates its table.
 
 ### Availability
@@ -3537,7 +3537,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 ### Known gaps
 
 - Supplier API keys and secrets are **encrypted at rest** (AES-256-GCM, keyed from the site's `AUTH_KEY`). They are never returned by the REST API — a supplier reads back as `api_key_set` / `api_secret_set` booleans instead — and submitting a blank value keeps the stored one rather than wiping it. A credential that cannot be decrypted, because the site was re-keyed or the row was tampered with, is refused rather than used, and the supplier reports as having no API integration.
-- 🔴 The encryption is keyed from `AUTH_KEY`. **Changing that constant makes every stored supplier credential unreadable**, and they must be re-entered. That is the same trade the license credential already makes, and it is the reason a site's salts should be treated as part of its backup rather than rotated casually.
+- 🔴 The encryption is keyed from `AUTH_KEY`. **Changing that constant makes every stored supplier credential unreadable**, and they must be re-entered. That is the same trade the licence credential already makes, and it is the reason a site's salts should be treated as part of its backup rather than rotated casually.
 - **No marketplace integration ships.** The module is generic supplier management: there is no AliExpress, Spocket or CJ importer, and no product import at all. Products are created in WooCommerce as usual and then mapped to a supplier.
 - **Customer data is sent to suppliers** when an order is forwarded — a shipping address at minimum, since the supplier posts the parcel. That is a transfer of personal data to a third party and belongs in the store's privacy notice.
 - No lifecycle hooks are fired, so an integration cannot observe forwarding or tracking without polling the tables.
@@ -4031,7 +4031,7 @@ a theme's template overrides.
 The module sends no email of its own apart from the test email an administrator sends to themselves. It
 creates no database table.
 
-It is a premium module. Enable it from **Empora → Modules** once your license includes `email-customizer`.
+It is a premium module. Enable it from **Empora → Modules** once your licence includes `email-customizer`.
 
 ### Availability
 
@@ -5232,7 +5232,7 @@ more than one place — a shop and a warehouse, several branches — gets a stoc
 that move stock between them with their own lifecycle, an audit log recording every change with its reason,
 and a daily low-stock alert email.
 
-It is a premium module. Enable it from **Empora → Modules** once your license includes `inventory`; enabling
+It is a premium module. Enable it from **Empora → Modules** once your licence includes `inventory`; enabling
 it creates its three tables and seeds its settings.
 
 ### Availability
@@ -5298,7 +5298,7 @@ A transfer moves through `pending`, `in_transit`, `completed` and `cancelled`; o
 
 ### WooCommerce integration
 
-Attached by `registerHooks()` when the module is enabled and the license grants it.
+Attached by `registerHooks()` when the module is enabled and the licence grants it.
 
 | Hook                                                                    | Intent                                               |
 | ----------------------------------------------------------------------- | ---------------------------------------------------- |
@@ -5610,7 +5610,7 @@ Messages are delivered by polling, not by a websocket, so no external realtime s
 conversation stays on the site. The one exception is the offline form: its messages are emailed to `offline_email`,
 or to the site's admin address when that is empty.
 
-It is a premium module. Enable it from **Empora → Modules** once your license includes `livechat`; enabling
+It is a premium module. Enable it from **Empora → Modules** once your licence includes `livechat`; enabling
 it creates its three tables and writes the default settings.
 
 ### Availability
@@ -6701,7 +6701,7 @@ into the order, and appears on the order screen with its preview and production 
 Files stay on your own site, in the WordPress uploads folder. Nothing is sent to an external storage
 service.
 
-It is a premium module. Enable it from **Empora → Modules** once your license includes `product-designer`;
+It is a premium module. Enable it from **Empora → Modules** once your licence includes `product-designer`;
 enabling it creates its two tables and schedules the daily cleanup job.
 
 ### Availability
@@ -9530,18 +9530,14 @@ Hooks register only when `aiowc_module_enabled_size-guide` is true and the licen
   reports on.
 - The guide renders in the product summary, and anywhere through a shortcode.
 
-### The admin screen is a static mock-up
+### Admin screen
 
-The **Size Guide** tab renders a fixed heading, a **Create Size Guide**
-button and a one-row table containing the literal values "Apparel (Standard)" and
-"T-Shirts, Hoodies, Jackets", with an **Edit Table** button.
-
-None of it is connected. The file contains no `onClick` handler, no effect, and no API call; there is no
-`api/size-guide` client in the admin app at all. The row shown is not read from the database, and the
-buttons do nothing. The module manifest records this as `admin page named inert by the August audit`.
-
-The REST endpoints below are registered and functional — the storefront and any other client can use
-them — but **guides cannot be created or edited from the plugin's admin screen in this release**.
+The **Size Guide** tab has two tabs, **Guides** and **Settings**. **Guides** lists the store's size guides.
+**Add size guide** creates one: a name, the category it **Applies to** (0 applies the guide to every product)
+and whether it is **Active**; an inactive guide stays saved but is not shown to shoppers. **Edit** changes those
+details, **Chart** shows the guide's measurement rows in either unit system, and **Delete** removes it. The rows
+themselves are set through the `rows` field of the create and update routes below; the admin screen has no row
+editor. **Settings** holds the options below, including the **Default units**.
 
 ### Settings
 
@@ -10589,7 +10585,7 @@ value of a return. Beside it sits an append-only transaction ledger. Credit is a
 service that writes the transaction and the resulting balance together, so every movement carries the balance
 it produced.
 
-It is a premium module. Enable it from **Empora → Modules** once your license includes `store_credit`;
+It is a premium module. Enable it from **Empora → Modules** once your licence includes `store_credit`;
 enabling it creates its two tables, writes the default settings and schedules the expiry job.
 
 ### Availability
@@ -10724,7 +10720,7 @@ The **Store Credit** admin page keeps its "Some orders need a look" notice, now 
 
 ### Entitlement limits
 
-The entitlement is a single on/off grant: without `store_credit` the module stays locked, and while it is absent none of the above loads. No per-customer or per-balance quota is applied by the license.
+The entitlement is a single on/off grant: without `store_credit` the module stays locked, and while it is absent none of the above loads. No per-customer or per-balance quota is applied by the licence.
 
 ## Store Locator
 
@@ -10835,7 +10831,7 @@ The two public routes are what the storefront map uses: the visitor types a plac
 
 **Shortcode** `[empora_store_locator]` renders the locator — the map, the search and the results — on any page.
 
-Note the shortcode's prefix is `empora_`, not the `aiowc_` used by every other module's shortcode.
+Note the shortcode's prefix is `empora_`, as Vendor Management's two are; the other modules' shortcodes use `aiowc_`.
 
 ### Database schema
 
@@ -10875,7 +10871,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 
 - **Geocoding sends each address to a third-party service** — Google with a key, Nominatim without one. Nominatim's usage policy makes it unsuitable for bulk geocoding a large chain.
 - The geocode job runs hourly with no interval setting of its own, so on a store with many un-geocoded addresses it works through them an hour at a time.
-- The shortcode is `[empora_store_locator]` while every other module's is `aiowc_`-prefixed, which is easy to get wrong from memory.
+- The shortcode is `[empora_store_locator]` while most modules' are `aiowc_`-prefixed (Vendor Management's two also use `empora_`), which is easy to get wrong from memory.
 - There is no bulk import of stores, so a chain is entered one location at a time or through the REST routes.
 - Opening hours have no support for holidays or temporary closures — only the weekly pattern.
 
@@ -11211,11 +11207,11 @@ merchant's rate card without reporting anything:
 
 Address: https://empora-docs.aoneahsan.com/modules/reference/tax-advanced/
 
-Per-customer tax exemptions, EU reverse charge based on a verified VAT number, and a monthly tax report aggregated from real orders.
+Per-customer tax exemptions, EU reverse charge based on a VAT number in valid EU format, and a monthly tax report aggregated from real orders.
 
 ### Overview
 
-The Tax module adds three things WooCommerce does not do on its own: per-customer tax exemptions, EU reverse charge based on a verified VAT number, and a monthly tax report aggregated from real orders.
+The Tax module adds three things WooCommerce does not do on its own: per-customer tax exemptions, EU reverse charge based on a VAT number in valid EU format, and a monthly tax report aggregated from real orders.
 
 It also keeps its own table of location-based tax rules, and exposes a calculation endpoint that applies them. That rules engine is reachable over REST and is used for the calculation endpoint; it does not replace WooCommerce's own rate tables in the cart — see [Known gaps](https://empora-docs.aoneahsan.com/modules/reference/tax-advanced/#known-gaps).
 
@@ -11866,7 +11862,7 @@ Email is sent with `wp_mail()`.
 
 ### Entitlement limits
 
-`waitlist` is an on/off grant with no numeric cap. The one numeric limit is `max_waitlist_size`, a store setting, and the 50-row page cap on the entries route.
+`waitlist` is an on/off grant with no numeric cap. The numeric limits are `max_waitlist_size`, a store setting, and the 50-row page cap on the entries route.
 
 ### Health check
 
@@ -12432,9 +12428,9 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 
 Address: https://empora-docs.aoneahsan.com/modules/free-core/
 
-The eight free Empora for WooCommerce core modules — Product Filters, Reviews, Wishlist, Compare, Social, SEO, basic Dynamic Pricing and Product Import/Export — that work without any license.
+The eight free Empora for WooCommerce core modules — Product Filters, Reviews, Wishlist, Compare, Social, SEO, basic Dynamic Pricing and Product Import/Export — that work without any licence.
 
-These eight modules are part of the free core and work indefinitely without a license.
+These eight modules are part of the free core and work indefinitely without a licence.
 
 ### Product Filters
 
@@ -12464,7 +12460,7 @@ Basic search-engine helpers: product schema (structured data), meta tags, and si
 
 ### Dynamic Pricing (basic)
 
-Two everyday pricing rules with no license:
+Two everyday pricing rules with no licence:
 
 - **Quantity discounts** — buy more, pay less per unit.
 - **Percentage-off** rules.
@@ -12479,7 +12475,7 @@ A paid plan moves every field instead: images, attributes and each variation as 
 
 ### Enabling free modules
 
-All eight are available the moment you install and activate Empora. Toggle each on under **Empora → Modules** and configure it on its tab under **Empora → Settings**. No license, no checkout, no time limit.
+All eight are available the moment you install and activate Empora. Toggle each on under **Empora → Modules** and configure it on its tab under **Empora → Settings**. No licence, no checkout, no time limit.
 
 ### Next
 
@@ -12490,10 +12486,10 @@ All eight are available the moment you install and activate Empora. Toggle each 
 
 Address: https://empora-docs.aoneahsan.com/modules/premium/
 
-Empora for WooCommerce premium modules — advanced shipping, payments, taxes, inventory, bulk edit, every-field import/export, reports, subscriptions, gift cards, rewards, and integrations unlocked by a paid license.
+Empora for WooCommerce premium modules — advanced shipping, payments, taxes, inventory, bulk edit, every-field import/export, reports, subscriptions, gift cards, rewards, and integrations unlocked by a paid licence.
 
-Premium modules require an active license whose plan includes them. Enable each one under **Empora → Modules**
-after [activating your license](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/).
+Premium modules require an active licence whose plan includes them. Enable each one under **Empora → Modules**
+after [activating your licence](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/).
 
 This page describes the headline premium modules in prose. For the **complete list of all 82 modules** and
 which plan each one belongs to, use the **[module reference](https://empora-docs.aoneahsan.com/modules/reference/)** — that page is generated
@@ -12510,7 +12506,7 @@ Weight-, destination-, and tier-based rates plus complex shipping logic that goe
 
 ### Payments Hub
 
-Additional payment gateways and **Buy-Now-Pay-Later (BNPL)** integrations, with smart routing rules. A dedicated **Square** integration is available as its own module.
+A **buy-now-pay-later** payment gateway (Payments Hub), with eligibility rules for who is offered it. A dedicated **Square** integration is available as its own module.
 
 ### Taxes
 
@@ -12592,7 +12588,7 @@ Empora keeps configuration in two places: the **Modules** grid (turn features on
 **Empora → Modules** shows every available module grouped by category, with a one-click enable/disable toggle per module.
 
 - **Free-core modules** are always toggleable.
-- **Premium modules** appear once your license unlocks them; if a module is greyed out, your plan does not include it (see [Activating your license](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/)).
+- **Premium modules** appear once your licence unlocks them; if a module is greyed out, your plan does not include it (see [Activating your licence](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/)).
 
 Enabling a module registers its hooks, REST routes, and any front-end behaviour immediately. Disabling it unregisters them without deleting your data.
 
@@ -12618,7 +12614,7 @@ Clear the `todo` items before using the affected modules on your store.
 ### Order of operations for a new store
 
 1. Install + activate (WooCommerce first).
-2. Activate your license (if you have one).
+2. Activate your licence (if you have one).
 3. Enable the modules you need on the **Modules** grid — start small.
 4. Configure each on **Settings**.
 5. Clear any `todo` items in **Dashboard Cards**.
@@ -12762,7 +12758,7 @@ The premium **Dynamic Pricing Rules** / **Quantity Rules** modules extend this w
 - **Scheduled** pricing windows (sales that start/stop automatically).
 - **Quantity rules** — minimum/maximum/step quantities per product.
 
-These require an active license. Enable them the same way once your license unlocks them.
+These require an active licence. Enable them the same way once your licence unlocks them.
 
 ### How rules combine
 
@@ -12792,7 +12788,7 @@ Address: https://empora-docs.aoneahsan.com/guides/gift-cards-and-rewards/
 
 Set up Empora's premium Gift Cards, Rewards Points and Wallet modules for WooCommerce to drive loyalty and repeat purchases.
 
-These **premium** modules add loyalty and stored-value mechanics. They require an active license that includes them — see [Activating your license](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/).
+These **premium** modules add loyalty and stored-value mechanics. They require an active licence that includes them — see [Activating your licence](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/).
 
 ### Gift Cards
 
@@ -14780,13 +14776,13 @@ Empora declares **full HPOS compatibility**. You can run WooCommerce's High-Perf
 
 ### Hosting notes
 
-- **Outbound HTTPS** must be allowed so the plugin can reach the license/update server for activation and validation.
+- **Outbound HTTPS** must be allowed so the plugin can reach the licence/update server for activation and validation.
 - Standard WooCommerce hosting (PHP 8.1 or newer, MySQL or MariaDB) is sufficient. The core needs no special PHP extensions; some modules that generate images or barcodes work better where the common image extensions are present.
 - For large catalogues, give PHP enough memory for bulk operations (Bulk Edit, Import/Export).
 
 ### Multisite
 
-Empora runs on a standard single site. On WordPress Multisite, activate per-site as you would any WooCommerce plugin; license site-counting is keyed to site URL.
+Empora runs on a standard single site. On WordPress Multisite, activate per-site as you would any WooCommerce plugin; licence site-counting is keyed to site URL.
 
 ### Browser support (admin)
 
@@ -14801,7 +14797,7 @@ The admin panel is a modern React application and targets current evergreen brow
 
 Address: https://empora-docs.aoneahsan.com/reference/architecture/
 
-How Empora for WooCommerce is built — the WordPress plugin with its module registry and React admin, the marketing/dashboard web app, and the Laravel license + billing backend.
+How Empora for WooCommerce is built — the WordPress plugin with its module registry and React admin, the marketing/dashboard web app, and the Laravel licence + billing backend.
 
 Empora is a small ecosystem. This page explains how the pieces fit together so developers and technical store owners know what runs where.
 
@@ -14846,7 +14842,7 @@ A **React 19 + Vite + TanStack Router** application (`empora.aoneahsan.com`) tha
 
 - Marketing pages (home, features, pricing, changelog).
 - Documentation and legal pages.
-- A signed-in **dashboard** to manage your license and connected stores.
+- A signed-in **dashboard** to manage your licence and connected stores.
 - A tools page that links the free utilities on ZTools.
 
 A **Capacitor** wrapper packages this same web build into an Android app (the Android project is committed; the app is a thin wrapper around the web experience).
@@ -14861,7 +14857,7 @@ A **Laravel 12 + Nova 5** application providing:
 - **Update** checks for the premium plugin build.
 - **Health** endpoints for monitoring.
 
-See the [REST API](https://empora-docs.aoneahsan.com/reference/rest-api/) and [License API](https://empora-docs.aoneahsan.com/reference/license-api/) references for the concrete endpoints.
+See the [REST API](https://empora-docs.aoneahsan.com/reference/rest-api/) and [Licence API](https://empora-docs.aoneahsan.com/reference/license-api/) references for the concrete endpoints.
 
 ### Shared packages
 
@@ -14874,7 +14870,7 @@ The registry pattern is what lets Empora be "all-in-one" without being a monolit
 ### Related
 
 - [REST API](https://empora-docs.aoneahsan.com/reference/rest-api/)
-- [License API](https://empora-docs.aoneahsan.com/reference/license-api/)
+- [Licence API](https://empora-docs.aoneahsan.com/reference/license-api/)
 
 ## REST API
 
@@ -14910,12 +14906,12 @@ You sign in to the dashboard with Google; there is no email and password sign-in
 | `GET` | `/v1/auth/user` | Current user profile. |
 | `PATCH` | `/v1/auth/user` | Update profile. |
 
-#### Licenses (account-scoped, token required)
+#### Licences (account-scoped, token required)
 
 | Method | Path | Purpose |
 |---|---|---|
-| `GET` | `/v1/user/licenses` | List your licenses. |
-| `GET` | `/v1/user/licenses/{id}` | One license + connected sites. |
+| `GET` | `/v1/user/licenses` | List your licences. |
+| `GET` | `/v1/user/licenses/{id}` | One licence + connected sites. |
 | `POST` | `/v1/user/licenses/{id}/deactivate-site` | Release a connected site. |
 
 #### Subscription (token required)
@@ -14938,7 +14934,7 @@ and status so you can check what a licence is entitled to.
 | `GET` | `/health` | Liveness. |
 | `GET` | `/health/detailed` | Detailed health (rate-limited). |
 
-The **plugin-facing license endpoints** (`/v1/licenses/activate`, `/validate`, `/deactivate`) are documented separately in the [License API reference](https://empora-docs.aoneahsan.com/reference/license-api/).
+The **plugin-facing license endpoints** (`/v1/licenses/activate`, `/validate`, `/deactivate`) are documented separately in the [Licence API reference](https://empora-docs.aoneahsan.com/reference/license-api/).
 
 ### Plugin internal REST (WordPress)
 
@@ -14959,28 +14955,28 @@ These internal routes use WordPress nonce/cookie authentication and `manage_wooc
 ### Related
 
 - [Empora for developers](https://empora-docs.aoneahsan.com/developers/): the public API, assistants, webhooks and two-factor sign-in
-- [License API](https://empora-docs.aoneahsan.com/reference/license-api/)
+- [Licence API](https://empora-docs.aoneahsan.com/reference/license-api/)
 - [Architecture](https://empora-docs.aoneahsan.com/reference/architecture/)
 
-## License API
+## Licence API
 
 Address: https://empora-docs.aoneahsan.com/reference/license-api/
 
-The plugin-facing license activation, validation, and deactivation endpoints Empora's WordPress plugin uses to unlock premium modules.
+The plugin-facing licence activation, validation, and deactivation endpoints Empora's WordPress plugin uses to unlock premium modules.
 
-The **License API** is the contract between the Empora plugin on a store and the backend license server. It governs how a license is bound to a site and which premium modules that site may enable.
+The **License API** is the contract between the Empora plugin on a store and the backend licence server. It governs how a licence is bound to a site and which premium modules that site may enable.
 
 The plugin calls these endpoints for you — this page documents the contract for transparency and for anyone self-hosting or auditing.
 
-Base URL: `https://empora-api.aoneahsan.com/api`. These plugin-facing endpoints are rate-limited and identified by license key + site URL (not by a user token).
+Base URL: `https://empora-api.aoneahsan.com/api`. These plugin-facing endpoints are rate-limited and identified by licence key + site URL (not by a user token).
 
 ### Endpoints
 
 | Method | Path | Purpose |
 |---|---|---|
-| `POST` | `/v1/licenses/activate` | Bind this license key to this site URL. Counts against the plan's site limit. Returns the plan + entitlement list. |
-| `POST` | `/v1/licenses/validate` | Re-check that the license is still valid for this site and refresh entitlements. Runs on a schedule. |
-| `POST` | `/v1/licenses/deactivate` | Release this site from the license, freeing a slot. |
+| `POST` | `/v1/licenses/activate` | Bind this licence key to this site URL. Counts against the plan's site limit. Returns the plan + entitlement list. |
+| `POST` | `/v1/licenses/validate` | Re-check that the licence is still valid for this site and refresh entitlements. Runs on a schedule. |
+| `POST` | `/v1/licenses/deactivate` | Release this site from the licence, freeing a slot. |
 
 ### Activation flow
 
@@ -15001,7 +14997,7 @@ sequenceDiagram
 
 ### What entitlements control
 
-The response carries an **entitlement list** — the set of premium module ids this license unlocks. The plugin uses it to:
+The response carries an **entitlement list** — the set of premium module ids this licence unlocks. The plugin uses it to:
 
 - Show/enable exactly those premium modules on the **Modules** grid.
 - Hide or disable modules the plan does not include.
@@ -15009,7 +15005,7 @@ The response carries an **entitlement list** — the set of premium module ids t
 
 ### Site counting
 
-Activation binds the license to your **site URL**. Each active site counts against the plan's `maxSites`. To move a license to a new site, deactivate an old one (from the plugin's License page or your account dashboard) to free a slot.
+Activation binds the licence to your **site URL**. Each active site counts against the plan's `maxSites`. To move a licence to a new site, deactivate an old one (from the plugin's Licence page or your account dashboard) to free a slot.
 
 ### Failure behaviour
 
@@ -15018,11 +15014,11 @@ Activation binds the license to your **site URL**. Each active site counts again
 
 ### Self-hosting note
 
-The license server is the Laravel backend in the Empora monorepo. If you self-host it, point the plugin's update/license base URL at your deployment and keep the same endpoint contract above.
+The licence server is the Laravel backend in the Empora monorepo. If you self-host it, point the plugin's update/license base URL at your deployment and keep the same endpoint contract above.
 
 ### Related
 
-- [Activating your license](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/)
+- [Activating your licence](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/)
 - [REST API](https://empora-docs.aoneahsan.com/reference/rest-api/)
 
 ## Privacy & Data Handling
@@ -15037,13 +15033,13 @@ This page mirrors the plugin's own Privacy Policy disclosure (the canonical vers
 
 Customer personal data, order details, your product catalogue, and store settings live on your own WordPress installation and are **never** transmitted to the author's servers. The only customer/order data that leaves your site is what you actively push through a third-party integration you turn on (for example, syncing an order to Klaviyo).
 
-### 1. License activation & validation (premium only)
+### 1. Licence activation & validation (premium only)
 
 - **Endpoint:** `https://empora-api.aoneahsan.com`
 - **When:** only when an admin activates a licence under **Empora → Plan** and on scheduled re-validations.
-- **Data sent:** license key, site URL, site name, WordPress version, WooCommerce version, PHP version, plugin version.
-- **Why:** to verify the license and determine which premium modules this site may enable.
-- **Opt-out:** don't enter a license key. With no key, the plugin makes no calls here and the free core works fully.
+- **Data sent:** licence key, site URL, site name, WordPress version, WooCommerce version, PHP version, plugin version.
+- **Why:** to verify the licence and determine which premium modules this site may enable.
+- **Opt-out:** don't enter a licence key. With no key, the plugin makes no calls here and the free core works fully.
 
 ### 2. File / media uploads (premium features only)
 
@@ -15106,7 +15102,7 @@ None exists until you add it, and removing it stops it at once.
 
 ### Related
 
-- [License API](https://empora-docs.aoneahsan.com/reference/license-api/)
+- [Licence API](https://empora-docs.aoneahsan.com/reference/license-api/)
 - [FAQ](https://empora-docs.aoneahsan.com/faq/)
 
 ## Plans & Pricing
@@ -15115,7 +15111,7 @@ Address: https://empora-docs.aoneahsan.com/pricing/
 
 Empora for WooCommerce plans — a free core of 8 modules, then Starter, Professional, Business and Enterprise unlocking 29, 50, 71 and all 82 modules. Prices, site counts and limits.
 
-Empora has one free tier and four paid plans. The free tier needs no license and no account; the paid plans
+Empora has one free tier and four paid plans. The free tier needs no licence and no account; the paid plans
 unlock progressively more of the 82 modules, and each one includes everything below it.
 
 - Free: $0 a month, 8 modules, 1 site.
@@ -15125,7 +15121,7 @@ unlock progressively more of the 82 modules, and each one includes everything be
 - Enterprise: $299 a month, 82 modules, unlimited sites.
 
 Prices are per month, in US dollars. This table is generated from the product's own plan catalog — the same
-file the plugin reads to decide what your license unlocks — so it cannot drift from what the software
+file the plugin reads to decide what your licence unlocks — so it cannot drift from what the software
 actually enforces.
 
 ### Buy a plan
@@ -15136,7 +15132,7 @@ The free tier needs no licence or payment.
 
 ### What the free tier includes
 
-Eight modules, permanently, with no license:
+Eight modules, permanently, with no licence:
 
 | Module | What it does |
 |---|---|
@@ -15161,7 +15157,7 @@ working exactly as it did.
 - **Import/Export** — what an import or export carries. Free moves the core fields; every paid plan moves every
   field, with variations, attributes, images, linked products, downloads and custom fields. No plan caps how
   many runs you make.
-- **Sites** — how many separate WordPress installations one license may be activated on. Deactivating a site
+- **Sites** — how many separate WordPress installations one licence may be activated on. Deactivating a site
   frees its slot.
 
 ### Choosing a plan
@@ -15172,7 +15168,7 @@ working exactly as it did.
 - **Business** — up to three stores and 71 of the 82 modules.
 - **Enterprise** — unlimited sites and every module, including the specialist ones.
 
-If you are between two plans, start lower. Plans are changed on an existing license without reinstalling
+If you are between two plans, start lower. Plans are changed on an existing licence without reinstalling
 anything, and your settings and data are untouched by a plan change.
 
 :::info Plan contents may still change
@@ -15199,7 +15195,7 @@ service. What a licence covers is in [White-label & licensing](https://empora-do
 ### Related
 
 - [Module reference](https://empora-docs.aoneahsan.com/modules/reference/) — all 82 modules and the plan each belongs to.
-- [Activating your license](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/) — how a key unlocks modules.
+- [Activating your licence](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/) — how a key unlocks modules.
 - [Support & contact](https://empora-docs.aoneahsan.com/support/) — how to reach the author.
 
 ## White-label & licensing
@@ -15394,7 +15390,7 @@ full text, payments included, is section 15 of the
 
 Address: https://empora-docs.aoneahsan.com/troubleshooting/
 
-Fixes for common Empora for WooCommerce issues — activation, license, modules not appearing, storefront rendering, and caching.
+Fixes for common Empora for WooCommerce issues — activation, licence, modules not appearing, storefront rendering, and caching.
 
 ### The Empora menu doesn't appear
 
@@ -15405,17 +15401,17 @@ Fixes for common Empora for WooCommerce issues — activation, license, modules 
 ### A premium module is greyed out / missing
 
 - It is not part of your plan. Open **Empora → Plan** and read the entitlement list — only listed modules are unlocked.
-- If you just upgraded, wait for the next license validation or reload the License page to refresh entitlements.
+- If you just upgraded, wait for the next licence validation or reload the Licence page to refresh entitlements.
 
-### License won't activate
+### Licence won't activate
 
 | Message | Cause | Fix |
 |---|---|---|
-| Invalid license key | Typo or wrong account | Re-copy from [your dashboard](https://empora.aoneahsan.com/dashboard/license). |
-| License limit reached | All site slots used | Deactivate an unused site or upgrade the plan. |
-| Request failed / timeout | Server can't reach the license API | Allow outbound HTTPS to `empora-api.aoneahsan.com`. |
+| Invalid licence key | Typo or wrong account | Re-copy from [your dashboard](https://empora.aoneahsan.com/dashboard/license). |
+| Licence limit reached | All site slots used | Deactivate an unused site or upgrade the plan. |
+| Request failed / timeout | Server can't reach the licence API | Allow outbound HTTPS to `empora-api.aoneahsan.com`. |
 
-See [Activating your license](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/).
+See [Activating your licence](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/).
 
 ### A `todo` keeps showing on the Dashboard
 
@@ -15453,11 +15449,11 @@ Frequently asked questions about Empora for WooCommerce — licensing, WooCommer
 
 Yes. WooCommerce 8.0 or higher must be installed and active.
 
-#### Do I need a paid license to use the plugin?
+#### Do I need a paid licence to use the plugin?
 
-No. Eight core modules are free and work indefinitely without a license. A paid license is only required to enable premium modules.
+No. Eight core modules are free and work indefinitely without a licence. A paid licence is only required to enable premium modules.
 
-#### What license plans are available?
+#### What licence plans are available?
 
 The [pricing page](https://empora.aoneahsan.com/pricing) shows the current plans, prices, modules and site limits.
 
@@ -15473,11 +15469,11 @@ Yes. Empora declares full compatibility with WooCommerce HPOS. You can confirm i
 
 #### What data is sent to external services?
 
-By default, almost none. The free core makes no external calls. Premium licensing contacts the license server only when an admin activates a licence under **Empora → Plan** and on scheduled re-validations. Per-module integrations (Square, Klaviyo, SMS, etc.) are off until you enable them. Your customer and order data stays on your site unless you actively enable an integration that sends it. Full disclosure: [Privacy & Data](https://empora-docs.aoneahsan.com/reference/privacy-and-data/).
+By default, almost none. The free core makes no external calls. Premium licensing contacts the licence server only when an admin activates a licence under **Empora → Plan** and on scheduled re-validations. Per-module integrations (Square, Klaviyo, SMS, etc.) are off until you enable them. Your customer and order data stays on your site unless you actively enable an integration that sends it. Full disclosure: [Privacy & Data](https://empora-docs.aoneahsan.com/reference/privacy-and-data/).
 
-#### Can I use one license on multiple sites?
+#### Can I use one licence on multiple sites?
 
-Yes, up to your plan's site limit. Activation binds a license to a site URL; deactivate a site to free a slot for another.
+Yes, up to your plan's site limit. Activation binds a licence to a site URL; deactivate a site to free a slot for another.
 
 #### Will enabling lots of modules slow my store down?
 
@@ -15489,7 +15485,7 @@ Disabling a module keeps its data so you can re-enable later. Deleting the plugi
 
 #### How do updates work?
 
-The free build will update through WordPress.org once it is listed there; it is not listed yet. The premium build uses a bundled updater that checks the license/update server and updates in place once your license is active.
+The free build will update through WordPress.org once it is listed there; it is not listed yet. The premium build uses a bundled updater that checks the licence/update server and updates in place once your licence is active.
 
 #### Where do I get support?
 
@@ -15497,7 +15493,7 @@ Every plan, free included, uses the same channel — see [Support & contact](htt
 
 #### Is the free core really free forever?
 
-Yes. The free core remains fully functional indefinitely without a license. A license only unlocks premium modules.
+Yes. The free core remains fully functional indefinitely without a licence. A licence only unlocks premium modules.
 
 ## Support & Contact
 
@@ -15510,7 +15506,7 @@ How to get help with Empora for WooCommerce — what to send, where to send it, 
 Most reports are resolved faster if you check three things first. They take about a minute between them:
 
 1. **[Troubleshooting](https://empora-docs.aoneahsan.com/troubleshooting/)** covers the common failures — a module that will not enable, a
-   license that will not activate, a filter that returns nothing.
+   licence that will not activate, a filter that returns nothing.
 2. **Deactivate every other plugin** and re-test. A conflict with another extension is the single most common
    cause, and knowing whether the problem survives a clean slate halves the diagnosis.
 3. **Check your versions** against [Requirements](https://empora-docs.aoneahsan.com/reference/requirements/). WordPress 6.6, WooCommerce 8.0 and
@@ -15596,7 +15592,7 @@ Address: https://empora-docs.aoneahsan.com/getting-started/your-empora-account/
 
 What each page of your Empora account at empora.aoneahsan.com does, and how the page tours and the How Empora works walkthrough show you around.
 
-Your Empora account at [empora.aoneahsan.com](https://empora.aoneahsan.com/dashboard) holds your licenses,
+Your Empora account at [empora.aoneahsan.com](https://empora.aoneahsan.com/dashboard) holds your licences,
 downloads, connected stores, billing and settings. You sign in with Google.
 
 ### See it before you sign in
@@ -15616,7 +15612,7 @@ sheets from the bottom of the screen.
 
 ### A tour on every page
 
-Overview, License, Downloads, Stores, AI drafts, Billing, Referrals and Settings each have a **map button** in
+Overview, Licence, Downloads, Stores, AI drafts, Billing, Referrals and Settings each have a **map button** in
 the header, labelled **Take a tour of this page**. It walks you through the page you are on:
 
 - Each step highlights one area and explains it in a card.
@@ -15634,7 +15630,7 @@ in on. It leaves by itself after a few seconds, and the map button starts the to
 | Page | What it is for |
 | --- | --- |
 | **Overview** | Revenue, orders and customers from every connected store, added up in one place. Sync every store from one button, or one store at a time. |
-| **License** | Reveal the key and copy it into Empora on your WordPress site. Every activated site is listed, and staging sites count towards your allowance. See [Activating Your License](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/). |
+| **License** | Reveal the key and copy it into Empora on your WordPress site. Every activated site is listed, and staging sites count towards your allowance. See [Activating Your Licence](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/). |
 | **Stores** | Enter the store address; the Empora for WooCommerce plugin must be active on it. Each store shows its orders, products and customers, and when it last synced. Removing a store from the dashboard leaves the store itself untouched. |
 | **Billing** | The modules and limits your plan includes, and the date it renews. It also shows what stays in your WordPress database, and what Empora holds. |
 | **Settings** | Your profile, **Security** and **Other apps**. Security turns on [two-factor sign-in](https://empora-docs.aoneahsan.com/developers/two-factor/) and lists recent sign-ins. Other apps holds [access keys](https://empora-docs.aoneahsan.com/developers/access-keys/), [connected assistants](https://empora-docs.aoneahsan.com/developers/assistants/) and [webhooks](https://empora-docs.aoneahsan.com/developers/webhooks/). Sign this device out from Settings; your other devices stay signed in. |
@@ -15767,7 +15763,7 @@ The page tours now remember you, not just the device you used.
 
 ### One offer per page, on every device
 
-The first time you open Overview, License, Stores, Billing or Settings, one line offers that page's tour. Once
+The first time you open Overview, Licence, Stores, Billing or Settings, one line offers that page's tour. Once
 your account has seen it, it counts as seen on every device you sign in on. The map button in the header still
 starts the tour whenever you like.
 
@@ -15784,13 +15780,13 @@ Details: [Your Empora Account and Page Tours](https://empora-docs.aoneahsan.com/
 Address: https://empora-docs.aoneahsan.com/changelog/page-tours-and-how-empora-works-2026-10-27/
 Published: 2026-10-27
 
-Overview, License, Stores, Billing and Settings now have a page tour behind a map button in the header, and How Empora works shows six screens of the account one step at a time.
+Overview, Licence, Stores, Billing and Settings now have a page tour behind a map button in the header, and How Empora works shows six screens of the account one step at a time.
 
 Your Empora account now shows you around itself.
 
 ### A tour on every page
 
-Overview, License, Stores, Billing and Settings each have a map button in the header. It walks you through the
+Overview, Licence, Stores, Billing and Settings each have a map button in the header. It walks you through the
 page you are on, one highlighted area at a time. You can skip it, close it or jump to any step, and the button
 starts it again whenever you like. On a phone the steps open in a sheet at the bottom of the screen.
 
@@ -15903,13 +15899,13 @@ describe the same thing when it ships.
 ### What 1.0.0 contains
 
 **78 modules**, each independently switchable, all of which register and are usable in this version.
-Seven of them are the free core and need no license: Product Filters, Reviews Enhancement, Wishlist,
+Seven of them are the free core and need no licence: Product Filters, Reviews Enhancement, Wishlist,
 Product Compare, Social Media Integration, SEO & Schema Markup, and Dynamic Pricing. The rest are
 unlocked by a plan. The full list, with the plan each module belongs to, is the
 [module reference](https://empora-docs.aoneahsan.com/modules/reference/).
 
 **One admin surface.** A single **Empora** menu in WordPress admin holding the Modules grid, a unified
-Settings store, a Dashboard reporting license and module status, and Reports.
+Settings store, a Dashboard reporting licence and module status, and Reports.
 
 **HPOS compatibility.** Empora declares compatibility with WooCommerce High-Performance Order Storage and
 reads orders through the WooCommerce order APIs rather than querying post tables directly, so it runs on

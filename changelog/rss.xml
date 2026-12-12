@@ -123,7 +123,7 @@ open as sheets from the bottom of the screen, and the page tours run on the phon
             <description><![CDATA[The one-line tour offer now shows once for your account on every device, and the home page links straight to the How Empora works walkthrough.]]></description>
             <content:encoded><![CDATA[<p>The page tours now remember you, not just the device you used.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="one-offer-per-page-on-every-device">One offer per page, on every device<a href="https://empora-docs.aoneahsan.com/changelog/tour-hints-follow-your-account-2026-10-28/#one-offer-per-page-on-every-device" class="hash-link" aria-label="Direct link to One offer per page, on every device" title="Direct link to One offer per page, on every device" translate="no">​</a></h2>
-<p>The first time you open Overview, License, Stores, Billing or Settings, one line offers that page's tour. Once
+<p>The first time you open Overview, Licence, Stores, Billing or Settings, one line offers that page's tour. Once
 your account has seen it, it counts as seen on every device you sign in on. The map button in the header still
 starts the tour whenever you like.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-empora-works-from-the-home-page">How Empora works, from the home page<a href="https://empora-docs.aoneahsan.com/changelog/tour-hints-follow-your-account-2026-10-28/#how-empora-works-from-the-home-page" class="hash-link" aria-label="Direct link to How Empora works, from the home page" title="Direct link to How Empora works, from the home page" translate="no">​</a></h2>
@@ -138,10 +138,10 @@ account, one step at a time, before you sign in.</p>
             <link>https://empora-docs.aoneahsan.com/changelog/page-tours-and-how-empora-works-2026-10-27/</link>
             <guid isPermaLink="true">https://empora-docs.aoneahsan.com/changelog/page-tours-and-how-empora-works-2026-10-27/</guid>
             <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Overview, License, Stores, Billing and Settings now have a page tour behind a map button in the header, and How Empora works shows six screens of the account one step at a time.]]></description>
+            <description><![CDATA[Overview, Licence, Stores, Billing and Settings now have a page tour behind a map button in the header, and How Empora works shows six screens of the account one step at a time.]]></description>
             <content:encoded><![CDATA[<p>Your Empora account now shows you around itself.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="a-tour-on-every-page">A tour on every page<a href="https://empora-docs.aoneahsan.com/changelog/page-tours-and-how-empora-works-2026-10-27/#a-tour-on-every-page" class="hash-link" aria-label="Direct link to A tour on every page" title="Direct link to A tour on every page" translate="no">​</a></h2>
-<p>Overview, License, Stores, Billing and Settings each have a map button in the header. It walks you through the
+<p>Overview, Licence, Stores, Billing and Settings each have a map button in the header. It walks you through the
 page you are on, one highlighted area at a time. You can skip it, close it or jump to any step, and the button
 starts it again whenever you like. On a phone the steps open in a sheet at the bottom of the screen.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-empora-works">How Empora works<a href="https://empora-docs.aoneahsan.com/changelog/page-tours-and-how-empora-works-2026-10-27/#how-empora-works" class="hash-link" aria-label="Direct link to How Empora works" title="Direct link to How Empora works" translate="no">​</a></h2>
@@ -236,12 +236,12 @@ appear in, and this first entry records what 1.0.0 contains so the documentation
 describe the same thing when it ships.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-100-contains">What 1.0.0 contains<a href="https://empora-docs.aoneahsan.com/changelog/1-0-0-in-preparation/#what-100-contains" class="hash-link" aria-label="Direct link to What 1.0.0 contains" title="Direct link to What 1.0.0 contains" translate="no">​</a></h2>
 <p><strong>78 modules</strong>, each independently switchable, all of which register and are usable in this version.
-Seven of them are the free core and need no license: Product Filters, Reviews Enhancement, Wishlist,
+Seven of them are the free core and need no licence: Product Filters, Reviews Enhancement, Wishlist,
 Product Compare, Social Media Integration, SEO &amp; Schema Markup, and Dynamic Pricing. The rest are
 unlocked by a plan. The full list, with the plan each module belongs to, is the
 <a class="" href="https://empora-docs.aoneahsan.com/modules/reference/">module reference</a>.</p>
 <p><strong>One admin surface.</strong> A single <strong>Empora</strong> menu in WordPress admin holding the Modules grid, a unified
-Settings store, a Dashboard reporting license and module status, and Reports.</p>
+Settings store, a Dashboard reporting licence and module status, and Reports.</p>
 <p><strong>HPOS compatibility.</strong> Empora declares compatibility with WooCommerce High-Performance Order Storage and
 reads orders through the WooCommerce order APIs rather than querying post tables directly, so it runs on
 stores that have made the switch.</p>
