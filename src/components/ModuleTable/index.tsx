@@ -181,48 +181,51 @@ export default function ModuleTable(): React.JSX.Element {
       {grouped.map(([catId, list]) => (
         <section key={catId}>
           <h3 id={catId}>{categoryNames[catId]}</h3>
-          <table className={styles.table}>
-            <thead>
-              <tr>
-                <th>
-                  <Translate id="modules.table.module">Module</Translate>
-                </th>
-                <th>
-                  <Translate id="modules.table.lowestPlan">Lowest plan</Translate>
-                </th>
-                <th>
-                  <Translate id="modules.table.status">Status</Translate>
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              {list.map((m) => (
-                <tr key={m.key}>
-                  <td>
-                    <strong>{moduleTitles[m.key] ?? m.title}</strong>
-                    <br />
-                    <code className={styles.key}>{m.key}</code>
-                  </td>
-                  <td>
-                    <span
-                      className={`${styles.badge} ${m.tier === 'free' ? styles.free : styles.paid}`}
-                    >
-                      {PLAN_LABEL[m.plan]}
-                    </span>
-                  </td>
-                  <td>
-                    {m.available ? (
-                      translate({ id: 'modules.status.available', message: 'Available' })
-                    ) : (
-                      <span className={styles.pending}>
-                        <Translate id="modules.status.notInRelease">Not in 1.0</Translate>
-                      </span>
-                    )}
-                  </td>
+          {/* Focusable so a keyboard can scroll it when it is wider than the screen. */}
+          <div className={styles.tableScroll} role="region" aria-labelledby={catId} tabIndex={0}>
+            <table className={styles.table}>
+              <thead>
+                <tr>
+                  <th>
+                    <Translate id="modules.table.module">Module</Translate>
+                  </th>
+                  <th>
+                    <Translate id="modules.table.lowestPlan">Lowest plan</Translate>
+                  </th>
+                  <th>
+                    <Translate id="modules.table.status">Status</Translate>
+                  </th>
                 </tr>
-              ))}
-            </tbody>
-          </table>
+              </thead>
+              <tbody>
+                {list.map((m) => (
+                  <tr key={m.key}>
+                    <td>
+                      <strong>{moduleTitles[m.key] ?? m.title}</strong>
+                      <br />
+                      <code className={styles.key}>{m.key}</code>
+                    </td>
+                    <td>
+                      <span
+                        className={`${styles.badge} ${m.tier === 'free' ? styles.free : styles.paid}`}
+                      >
+                        {PLAN_LABEL[m.plan]}
+                      </span>
+                    </td>
+                    <td>
+                      {m.available ? (
+                        translate({ id: 'modules.status.available', message: 'Available' })
+                      ) : (
+                        <span className={styles.pending}>
+                          <Translate id="modules.status.notInRelease">Not in 1.0</Translate>
+                        </span>
+                      )}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         </section>
       ))}
     </div>

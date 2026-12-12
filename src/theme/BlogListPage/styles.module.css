@@ -7,6 +7,11 @@
   font-size: 2rem;
 }
 
+/* The description keeps a reading measure on a wide screen. */
+.header p {
+  max-width: 38rem;
+}
+
 .posts article header h2 {
   font-size: 1.5rem;
 }

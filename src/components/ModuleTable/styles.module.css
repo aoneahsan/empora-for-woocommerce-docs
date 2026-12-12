@@ -46,10 +46,16 @@
   font-size: max(var(--phone-text-floor, 0px), 0.9rem);
 }
 
+/* A narrow screen scrolls the table inside this box, never the page. */
+.tableScroll {
+  overflow-x: auto;
+  margin-bottom: 2rem;
+}
+
 .table {
   display: table;
   width: 100%;
-  margin-bottom: 2rem;
+  margin-bottom: 0;
 }
 
 .key {
@@ -90,5 +96,13 @@
   .controls {
     flex-direction: row;
     align-items: flex-end;
+  }
+}
+
+/* The two filters are full targets on a touch screen. */
+@media (pointer: coarse) {
+  .field select,
+  .field input {
+    min-height: 2.75rem;
   }
 }

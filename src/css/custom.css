@@ -136,9 +136,17 @@
     min-height: 2.75rem;
     align-items: center;
   }
+  /* The changelog list: each post's author and its "Read more" are links on their own. */
+  .avatar__name > a,
+  article footer.row a {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+  }
   /* A link that is a list item on its own (an index of pages) is a target, not a word in a sentence. */
   .markdown li > a:only-child {
     display: inline-flex;
+    min-width: 2.75rem;
     min-height: 2.75rem;
     align-items: center;
   }
