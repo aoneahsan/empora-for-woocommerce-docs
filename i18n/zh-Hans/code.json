@@ -144,7 +144,7 @@
     "message": "在控制面板中管理您的 Empora 套餐；设置商店时，把这份文档开在另一个标签页里随时查阅。"
   },
   "apps.current": {
-    "message": "您正在阅读"
+    "message": "您在这里"
   },
   "ecosystem.pageIntro": {
     "message": "Empora 是 Ahsan Mahmood 在 Zaions 打造的产品之一。下面是其他产品，每一款都从经营或搭建网店的人的角度来写。"
@@ -196,10 +196,10 @@
     "message": "付费许可证可以解锁高级配送、支付网关、高级税费、批量编辑、导入导出的全部字段和扩展报表。只开启您的商店需要的模块即可。"
   },
   "home.features.storefront.title": {
-    "message": "注重转化的店面"
+    "message": "店面模块"
   },
   "home.features.storefront.body": {
-    "message": "礼品卡、奖励积分、订阅、预订、多币种、候补名单、最近浏览、商品推荐、智能优惠券等，帮助提升收入。"
+    "message": "礼品卡、奖励积分、订阅、预订、多币种、候补名单、最近浏览、商品推荐、智能优惠券等。"
   },
   "home.features.backOffice.title": {
     "message": "后台自动化"
@@ -211,13 +211,13 @@
     "message": "兼容 HPOS"
   },
   "home.features.hpos.body": {
-    "message": "Empora 声明完全兼容 WooCommerce 高性能订单存储（HPOS），在 WooCommerce 当前的数据模型上依然运行迅速。"
+    "message": "Empora 声明兼容 WooCommerce 高性能订单存储（HPOS），并通过 WooCommerce 自己的订单 API 读取订单，从不直接读取旧的文章表。"
   },
   "home.features.admin.title": {
     "message": "统一的管理后台"
   },
   "home.features.admin.body": {
-    "message": "基于 React 的管理后台把每个模块都放进简洁的“模块”网格和统一的“设置”页面，在“仪表盘”上一眼就能看到许可证和模块状态。"
+    "message": "所有模块都集中在一个管理后台里：在“模块”网格中启用，在“设置”中分别配置，在“仪表盘”上查看您的许可证和模块状态。"
   },
   "home.tagline": {
     "message": "完整的 WooCommerce 工具包：商品筛选、评价、心愿单、配送、支付、礼品卡、订阅等。"

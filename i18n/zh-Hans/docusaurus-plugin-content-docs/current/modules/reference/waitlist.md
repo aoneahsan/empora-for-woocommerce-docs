@@ -99,7 +99,7 @@ format: md
 
 ## 权益限制 {#entitlement-limits}
 
-`waitlist` 是开关式的授权，没有数量上限。唯一的数值限制是商店设置 `max_waitlist_size`，另外还有登记路由每页 50 行的上限。
+`waitlist` 是开关式的授权，没有数量上限。数值限制有两项：商店设置 `max_waitlist_size`，以及登记路由每页 50 行的上限。
 
 ## 健康检查 {#health-check}
 

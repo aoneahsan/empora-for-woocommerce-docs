@@ -51,7 +51,7 @@ format: md
 
 ## 一次运行的过程 {#how-a-run-behaves}
 
-`POST /bulk-edit/apply` 在请求内同步运行。它依次执行：拒绝空的商品列表或空的修改集；验证修改内容；拒绝长度超过 `max_products_per_edit` 的列表；如果开启了撤销，记录每个商品每个待修改字段的当前值；写入一条 `pending` 历史记录行，其中包含字段、商品 ID 和记录下来的值；然后逐个商品应用修改，某个商品出错时收集错误，而不是中止运行。
+`POST /bulk-edit/apply` 依次执行：拒绝空的商品列表或空的修改集；验证修改内容；拒绝长度超过 `max_products_per_edit` 的列表；如果开启了撤销，记录每个商品每个待修改字段的当前值；写入一条 `pending` 历史记录行，其中包含字段、商品 ID 和记录下来的值。如果一次编辑涉及的商品不超过 50 个，接下来就在同一个请求中逐个商品应用修改，某个商品出错时收集错误，而不是中止运行。超过 50 个时，编辑会交给 `BulkApplyJob`（见[后台任务](#background-jobs)），响应立即返回，并带有 `queued: true`。
 
 撤销时会读取历史记录行。如果撤销功能已关闭、该行的状态不是 `applied`，或该行早于 `undo_retention_days`，就会拒绝撤销；否则把记录下来的值写回去。
 
@@ -88,7 +88,7 @@ format: md
 
 ## 后台任务 {#background-jobs}
 
-模块包含 `BulkApplyJob`，它监听 `aiowc_be_bulk_apply`（批量大小 50）。
+`BulkApplyJob` 监听 `aiowc_be_bulk_apply`（批量大小 50）。涉及超过 50 个商品的编辑会排入队列，由这个任务分批应用；较小的编辑则在发起它的那个请求中运行。
 
 ## 权益限制 {#entitlement-limits}
 
