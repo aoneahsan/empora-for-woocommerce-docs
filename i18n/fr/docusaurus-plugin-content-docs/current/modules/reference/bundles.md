@@ -103,10 +103,10 @@ Toutes les routes sont dans `aiowc/v1` et répondent avec l’enveloppe `{ succe
 | GET | `/bundles` | Tous les lots. |
 | POST | `/bundles` | Crée un lot. |
 | GET | `/bundles/{id}` | Un lot, avec ses articles. |
-| PATCH / PUT /POST | `/bundles/{id}` | Met à jour un lot. Les trois verbes sont enregistrés. |
+| PATCH / PUT / POST | `/bundles/{id}` | Met à jour un lot. Les trois verbes sont enregistrés. |
 | DELETE | `/bundles/{id}` | Supprime un lot. |
 | POST | `/bundles/{id}/items` | Ajoute un article à un lot. |
-| PATCH / PUT /POST | `/bundles/items/{id}` | Met à jour un article de lot. |
+| PATCH / PUT / POST | `/bundles/items/{id}` | Met à jour un article de lot. |
 | DELETE | `/bundles/items/{id}` | Retire un article de lot. |
 | GET / POST | `/bundles/settings` | Lit et écrit les réglages du module. |
 | POST | `/bundles/{id}/cart` | Ajoute un lot configuré au panier. Nonce, avec limite de débit. |

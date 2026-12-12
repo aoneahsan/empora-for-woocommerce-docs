@@ -111,7 +111,7 @@ All routes are on `aiowc/v1`, answer with the `{ success, data, message }` envel
 | GET               | `/shipping-rules`               | Paged rule list; filter by `status` and `rate_type`.     | –               |
 | POST              | `/shipping-rules`               | Create a rule, with conditions and tiers.                | `name`, `rate_config` |
 | GET               | `/shipping-rules/{id}`          | One rule.                                                | `id`            |
-| PATCH / PUT /POST | `/shipping-rules/{id}`          | Update a rule. All three verbs are registered.           | `id`            |
+| PATCH / PUT / POST | `/shipping-rules/{id}`          | Update a rule. All three verbs are registered.           | `id`            |
 | DELETE            | `/shipping-rules/{id}`          | Delete a rule.                                           | `id`            |
 | POST              | `/shipping-rules/{id}/duplicate`| Copy a rule.                                             | `id`            |
 | GET               | `/shipping-rules/{id}/stats`    | How often the rule has applied.                          | `id`            |

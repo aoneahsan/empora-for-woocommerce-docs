@@ -73,7 +73,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET               | `/quantity-rules`          | Every rule.                                        | `manage_woocommerce` | –             |
 | POST              | `/quantity-rules`          | Create a rule.                                     | `manage_woocommerce` | `rule_type`   |
 | GET               | `/quantity-rules/{id}`     | One rule.                                          | `manage_woocommerce` | `id`          |
-| PATCH / PUT /POST | `/quantity-rules/{id}`     | Update a rule. All three verbs are registered.     | `manage_woocommerce` | `id`          |
+| PATCH / PUT / POST | `/quantity-rules/{id}`     | Update a rule. All three verbs are registered.     | `manage_woocommerce` | `id`          |
 | DELETE            | `/quantity-rules/{id}`     | Delete a rule.                                     | `manage_woocommerce` | `id`          |
 | POST              | `/quantity-rules/bulk`     | Apply an action to several rules at once.          | `manage_woocommerce` | –             |
 | POST              | `/quantity-rules/validate` | Ask whether a quantity would be allowed.           | Public, rate-limited | `product_id`  |

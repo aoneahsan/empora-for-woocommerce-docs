@@ -95,13 +95,13 @@ Todas las rutas están en `aiowc/v1` y responden con el sobre `{ success, data, 
 | POST | `/multi-currency/currencies/bulk` | Actuar sobre varias a la vez. |
 | GET | `/multi-currency/overview` | Resumen de la configuración. |
 | GET | `/multi-currency/providers` | Los proveedores de tipos de cambio y si cada uno está configurado. |
-| PATCH / PUT /POST | `/multi-currency/rates/{currency}` | Fijar un tipo de cambio a mano. |
+| PATCH / PUT / POST | `/multi-currency/rates/{currency}` | Fijar un tipo de cambio a mano. |
 | GET | `/multi-currency/rates/history` | Tipos de cambio anteriores de una moneda. |
 | POST | `/multi-currency/rates/update` | Traer los tipos de cambio ahora. |
 | GET / POST | `/multi-currency/products/{product_id}/prices` | Leer y fijar precios fijos. |
 | DELETE | `/multi-currency/products/{product_id}/prices/{currency}` | Quitar un precio fijo. |
 | GET | `/multi-currency/gateways` | Disponibilidad de las pasarelas por moneda. |
-| PATCH / PUT /POST | `/multi-currency/gateways/{gateway_id}` | Fijar el modo de una pasarela. |
+| PATCH / PUT / POST | `/multi-currency/gateways/{gateway_id}` | Fijar el modo de una pasarela. |
 | GET / PATCH / PUT / POST | `/multi-currency/settings` | Leer y escribir los ajustes. |
 
 ### Rutas de la tienda (públicas, con límite de solicitudes) {#storefront-routes--public-rate-limited}

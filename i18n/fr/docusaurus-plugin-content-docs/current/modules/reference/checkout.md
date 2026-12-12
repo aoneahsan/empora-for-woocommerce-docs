@@ -82,7 +82,7 @@ Toutes les routes sont dans `aiowc/v1` et répondent avec l’enveloppe `{ succe
 | GET | `/checkout/fields` | Toutes les définitions de champs. |
 | POST | `/checkout/fields` | Crée un champ. |
 | GET | `/checkout/fields/{id}` | Un champ. |
-| PATCH / PUT /POST | `/checkout/fields/{id}` | Met à jour un champ. Les trois verbes sont enregistrés. |
+| PATCH / PUT / POST | `/checkout/fields/{id}` | Met à jour un champ. Les trois verbes sont enregistrés. |
 | DELETE | `/checkout/fields/{id}` | Supprime un champ. |
 | GET | `/checkout/fields/{id}/values` | Les valeurs recueillies pour un champ. |
 | POST | `/checkout/fields/reorder` | Réordonne les champs. |

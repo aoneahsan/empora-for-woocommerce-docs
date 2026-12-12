@@ -82,7 +82,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET               | `/checkout/fields`              | Every field definition.                                       |
 | POST              | `/checkout/fields`              | Create a field.                                               |
 | GET               | `/checkout/fields/{id}`         | One field.                                                    |
-| PATCH / PUT /POST | `/checkout/fields/{id}`         | Update a field. All three verbs are registered.               |
+| PATCH / PUT / POST | `/checkout/fields/{id}`         | Update a field. All three verbs are registered.               |
 | DELETE            | `/checkout/fields/{id}`         | Delete a field.                                               |
 | GET               | `/checkout/fields/{id}/values`  | The values collected for one field.                           |
 | POST              | `/checkout/fields/reorder`      | Reorder the fields.                                           |

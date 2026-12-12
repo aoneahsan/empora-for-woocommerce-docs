@@ -103,10 +103,10 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET               | `/bundles`                  | Every bundle.                                           |
 | POST              | `/bundles`                  | Create a bundle.                                        |
 | GET               | `/bundles/{id}`             | One bundle, with its items.                             |
-| PATCH / PUT /POST | `/bundles/{id}`             | Update a bundle. All three verbs are registered.        |
+| PATCH / PUT / POST | `/bundles/{id}`             | Update a bundle. All three verbs are registered.        |
 | DELETE            | `/bundles/{id}`             | Delete a bundle.                                        |
 | POST              | `/bundles/{id}/items`       | Add an item to a bundle.                                |
-| PATCH / PUT /POST | `/bundles/items/{id}`       | Update a bundle item.                                   |
+| PATCH / PUT / POST | `/bundles/items/{id}`       | Update a bundle item.                                   |
 | DELETE            | `/bundles/items/{id}`       | Remove a bundle item.                                   |
 | GET / POST        | `/bundles/settings`         | Read and write the module's settings.                   |
 | POST              | `/bundles/{id}/cart`        | Add a configured bundle to the cart. Nonce, rate-limited. |

@@ -82,7 +82,7 @@ format: md
 | GET | `/checkout/fields` | 所有字段定义。 |
 | POST | `/checkout/fields` | 创建字段。 |
 | GET | `/checkout/fields/{id}` | 单个字段。 |
-| PATCH / PUT /POST | `/checkout/fields/{id}` | 更新字段。三种方法都已注册。 |
+| PATCH / PUT / POST | `/checkout/fields/{id}` | 更新字段。三种方法都已注册。 |
 | DELETE | `/checkout/fields/{id}` | 删除字段。 |
 | GET | `/checkout/fields/{id}/values` | 某个字段收集到的值。 |
 | POST | `/checkout/fields/reorder` | 调整字段顺序。 |

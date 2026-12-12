@@ -73,7 +73,7 @@ Todas las rutas están en `aiowc/v1` y responden con el sobre `{ success, data, 
 | GET | `/quantity-rules` | Todas las reglas. | `manage_woocommerce` | – |
 | POST | `/quantity-rules` | Crear una regla. | `manage_woocommerce` | `rule_type` |
 | GET | `/quantity-rules/{id}` | Una regla. | `manage_woocommerce` | `id` |
-| PATCH / PUT /POST | `/quantity-rules/{id}` | Actualizar una regla. Los tres verbos están registrados. | `manage_woocommerce` | `id` |
+| PATCH / PUT / POST | `/quantity-rules/{id}` | Actualizar una regla. Los tres verbos están registrados. | `manage_woocommerce` | `id` |
 | DELETE | `/quantity-rules/{id}` | Borrar una regla. | `manage_woocommerce` | `id` |
 | POST | `/quantity-rules/bulk` | Aplicar una acción a varias reglas a la vez. | `manage_woocommerce` | – |
 | POST | `/quantity-rules/validate` | Consultar si una cantidad estaría permitida. | Público, con límite de solicitudes | `product_id` |

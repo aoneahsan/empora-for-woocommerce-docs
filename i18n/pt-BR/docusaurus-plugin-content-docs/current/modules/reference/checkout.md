@@ -82,7 +82,7 @@ Todas as rotas ficam em `aiowc/v1` e respondem com o envelope `{ success, data, 
 | GET | `/checkout/fields` | Todas as definições de campo. |
 | POST | `/checkout/fields` | Cria um campo. |
 | GET | `/checkout/fields/{id}` | Um campo. |
-| PATCH / PUT /POST | `/checkout/fields/{id}` | Atualiza um campo. Os três verbos estão registrados. |
+| PATCH / PUT / POST | `/checkout/fields/{id}` | Atualiza um campo. Os três verbos estão registrados. |
 | DELETE | `/checkout/fields/{id}` | Exclui um campo. |
 | GET | `/checkout/fields/{id}/values` | Os valores coletados para um campo. |
 | POST | `/checkout/fields/reorder` | Reordena os campos. |

@@ -77,7 +77,7 @@ Todas las rutas están en `aiowc/v1` y responden con la estructura `{ success, d
 | --- | --- | --- | --- | --- |
 | GET | `/delivery/slots` | Todas las plantillas de franja. | `manage_woocommerce` | – |
 | POST | `/delivery/slots` | Crear una plantilla de franja. | `manage_woocommerce` | `day_of_week`, `start_time`, `end_time` |
-| PATCH / PUT /POST | `/delivery/slots/{id}` | Actualizar una plantilla de franja. | `manage_woocommerce` | – |
+| PATCH / PUT / POST | `/delivery/slots/{id}` | Actualizar una plantilla de franja. | `manage_woocommerce` | – |
 | DELETE | `/delivery/slots/{id}` | Eliminar una plantilla de franja. | `manage_woocommerce` | – |
 | GET | `/delivery/slots/{date}` | Las franjas disponibles en una fecha, con el cupo restante. | Pública, con límite de solicitudes | – |
 | GET | `/delivery/available-dates` | Las fechas que puede elegir un cliente. | Pública, con límite de solicitudes | – |
@@ -87,7 +87,7 @@ Todas las rutas están en `aiowc/v1` y responden con la estructura `{ success, d
 | POST | `/delivery/orders/{order_id}` | Asignar una fecha y una franja de entrega a un pedido. | Nonce, con límite de solicitudes | `delivery_date`, `slot_id` |
 | PATCH / PUT | `/delivery/orders/{order_id}` | Cambiar la fecha y la franja de entrega de un pedido. | `manage_woocommerce` | `delivery_date`, `slot_id` |
 | GET | `/delivery/settings` | Leer los ajustes del módulo. | `manage_woocommerce` | – |
-| PATCH / PUT /POST | `/delivery/settings` | Actualizar los ajustes del módulo. | `manage_woocommerce` | – |
+| PATCH / PUT / POST | `/delivery/settings` | Actualizar los ajustes del módulo. | `manage_woocommerce` | – |
 
 Las dos lecturas públicas tienen límite de solicitudes porque la página de pago las llama para visitantes que no iniciaron sesión. `POST /delivery/orders/{order_id}` es la escritura propia de la tienda: requiere un nonce REST válido y tiene un límite de 30 solicitudes por minuto, mientras que las formas `PATCH` y `PUT` de la misma ruta son del administrador y requieren `manage_woocommerce`.
 

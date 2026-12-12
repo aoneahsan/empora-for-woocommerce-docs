@@ -103,7 +103,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET               | `/product-options/option-sets`                    | Every option set.                             | `manage_woocommerce` | –                      |
 | POST              | `/product-options/option-sets`                    | Create an option set.                         | `manage_woocommerce` | `name`                 |
 | GET               | `/product-options/option-sets/{id}`               | One option set.                               | `manage_woocommerce` | `id`                   |
-| PATCH / PUT /POST | `/product-options/option-sets/{id}`               | Update a set. All three verbs are registered. | `manage_woocommerce` | `id`                   |
+| PATCH / PUT / POST | `/product-options/option-sets/{id}`               | Update a set. All three verbs are registered. | `manage_woocommerce` | `id`                   |
 | DELETE            | `/product-options/option-sets/{id}`               | Delete a set.                                 | `manage_woocommerce` | `id`                   |
 | POST              | `/product-options/option-sets/{id}/duplicate`     | Copy a set, with its fields.                  | `manage_woocommerce` | `id`                   |
 | GET               | `/product-options/option-sets/{id}/assignments`   | The set's assignments.                        | `manage_woocommerce` | `id`                   |

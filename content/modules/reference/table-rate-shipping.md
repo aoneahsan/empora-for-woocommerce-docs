@@ -99,7 +99,7 @@ All routes are on `aiowc/v1`, answer with the `{ success, data, message }` envel
 | ----------------- | --------------------------------- | -------------------------------------------------- | ------------- |
 | GET               | `/shipping/table-rates`           | Every table rate.                                 | –             |
 | POST              | `/shipping/table-rates`           | Create a table rate.                              | `name`        |
-| PATCH / PUT /POST | `/shipping/table-rates/{id}`      | Update a table rate. All three verbs registered.  | `id`          |
+| PATCH / PUT / POST | `/shipping/table-rates/{id}`      | Update a table rate. All three verbs registered.  | `id`          |
 | DELETE            | `/shipping/table-rates/{id}`      | Delete a table rate and its bands.                | `id`          |
 | POST              | `/shipping/table-rates/{id}/clone`| Copy a table rate, with its bands.                | `id`          |
 | POST              | `/shipping/import-rates`          | Import a CSV of bands into a table rate.          | –             |

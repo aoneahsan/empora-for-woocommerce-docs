@@ -75,7 +75,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | ----------------- | --------------------------------- | -------------------------------------------------------- | -------------------- | -------------------------- |
 | GET               | `/delivery/slots`                 | Every slot template.                                    | `manage_woocommerce` | –                          |
 | POST              | `/delivery/slots`                 | Create a slot template.                                 | `manage_woocommerce` | `day_of_week`, `start_time`, `end_time` |
-| PATCH / PUT /POST | `/delivery/slots/{id}`            | Update a slot template.                                 | `manage_woocommerce` | –                          |
+| PATCH / PUT / POST | `/delivery/slots/{id}`            | Update a slot template.                                 | `manage_woocommerce` | –                          |
 | DELETE            | `/delivery/slots/{id}`            | Delete a slot template.                                 | `manage_woocommerce` | –                          |
 | GET               | `/delivery/slots/{date}`          | The slots available on one date, with remaining capacity. | Public, rate-limited | –                        |
 | GET               | `/delivery/available-dates`       | The dates a customer may choose.                        | Public, rate-limited | –                          |
@@ -85,7 +85,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | POST              | `/delivery/orders/{order_id}`     | Assign a delivery date and slot to an order.            | Nonce, rate-limited  | `delivery_date`, `slot_id` |
 | PATCH / PUT       | `/delivery/orders/{order_id}`     | Change an order's delivery date and slot.               | `manage_woocommerce` | `delivery_date`, `slot_id` |
 | GET               | `/delivery/settings`              | Read the module settings.                               | `manage_woocommerce` | –                          |
-| PATCH / PUT /POST | `/delivery/settings`              | Update the module settings.                             | `manage_woocommerce` | –                          |
+| PATCH / PUT / POST | `/delivery/settings`              | Update the module settings.                             | `manage_woocommerce` | –                          |
 
 The two public reads are rate-limited because the checkout page calls them for visitors who are not signed in. `POST /delivery/orders/{order_id}` is the storefront's own write — it requires a valid REST nonce and is rate-limited to 30 requests a minute — while the `PATCH` and `PUT` forms of the same path are the administrator's and require `manage_woocommerce`.
 

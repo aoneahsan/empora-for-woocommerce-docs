@@ -126,7 +126,7 @@ Todas las rutas están en `aiowc/v1` y responden con la estructura `{ success, d
 | --- | --- | --- | --- | --- |
 | GET | `/rentals` | Todos los alquileres. | `manage_woocommerce` | – |
 | GET | `/rentals/{id}` | Un alquiler. | `manage_woocommerce` | `id` |
-| PATCH / PUT /POST | `/rentals/{id}` | Actualizar un alquiler. | `manage_woocommerce` | `id` |
+| PATCH / PUT / POST | `/rentals/{id}` | Actualizar un alquiler. | `manage_woocommerce` | `id` |
 | POST | `/rentals/{id}/return` | Registrar la devolución. | `manage_woocommerce` | `id`, `return_date` |
 | POST | `/rentals/{id}/cancel` | Cancelar un alquiler. | `manage_woocommerce` | `id` |
 | GET | `/rentals/overview` | Conteos y totales. | `manage_woocommerce` | – |

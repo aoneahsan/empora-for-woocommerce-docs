@@ -111,7 +111,7 @@ Todas las rutas están en `aiowc/v1`, responden con la estructura `{ success, da
 | GET | `/shipping-rules` | Lista paginada de reglas; se puede filtrar por `status` y `rate_type`. | – |
 | POST | `/shipping-rules` | Crear una regla, con condiciones y tramos. | `name`, `rate_config` |
 | GET | `/shipping-rules/{id}` | Una regla. | `id` |
-| PATCH / PUT /POST | `/shipping-rules/{id}` | Actualizar una regla. Los tres verbos están registrados. | `id` |
+| PATCH / PUT / POST | `/shipping-rules/{id}` | Actualizar una regla. Los tres verbos están registrados. | `id` |
 | DELETE | `/shipping-rules/{id}` | Borrar una regla. | `id` |
 | POST | `/shipping-rules/{id}/duplicate` | Copiar una regla. | `id` |
 | GET | `/shipping-rules/{id}/stats` | Cuántas veces se aplicó la regla. | `id` |

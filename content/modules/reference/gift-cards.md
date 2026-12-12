@@ -101,7 +101,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | ----------------- | --------------------------------- | ------------------------------------------------ |
 | GET / POST        | `/gift-cards`                     | List cards; issue one (`amount`, `recipient_email`). |
 | GET               | `/gift-cards/{id}`                | One card.                                       |
-| PATCH / PUT /POST | `/gift-cards/{id}`                | Update a card.                                  |
+| PATCH / PUT / POST | `/gift-cards/{id}`                | Update a card.                                  |
 | DELETE            | `/gift-cards/{id}`                | Delete a card.                                  |
 | POST              | `/gift-cards/{id}/adjust`         | Change a balance (`amount`).                    |
 | POST              | `/gift-cards/{id}/resend`         | Send the card again.                            |

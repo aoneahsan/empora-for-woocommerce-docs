@@ -103,7 +103,7 @@ Todas las rutas están en `aiowc/v1` y responden con el sobre `{ success, data, 
 | GET | `/product-options/option-sets` | Todos los conjuntos de opciones. | `manage_woocommerce` | – |
 | POST | `/product-options/option-sets` | Crear un conjunto de opciones. | `manage_woocommerce` | `name` |
 | GET | `/product-options/option-sets/{id}` | Un conjunto de opciones. | `manage_woocommerce` | `id` |
-| PATCH / PUT /POST | `/product-options/option-sets/{id}` | Actualizar un conjunto. Los tres verbos están registrados. | `manage_woocommerce` | `id` |
+| PATCH / PUT / POST | `/product-options/option-sets/{id}` | Actualizar un conjunto. Los tres verbos están registrados. | `manage_woocommerce` | `id` |
 | DELETE | `/product-options/option-sets/{id}` | Borrar un conjunto. | `manage_woocommerce` | `id` |
 | POST | `/product-options/option-sets/{id}/duplicate` | Copiar un conjunto, con sus campos. | `manage_woocommerce` | `id` |
 | GET | `/product-options/option-sets/{id}/assignments` | Las asignaciones del conjunto. | `manage_woocommerce` | `id` |

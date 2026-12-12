@@ -111,7 +111,7 @@ format: md
 | GET | `/shipping-rules` | 分页的规则列表；可按 `status` 和 `rate_type` 筛选。 | – |
 | POST | `/shipping-rules` | 创建规则，包括条件和阶梯。 | `name`、`rate_config` |
 | GET | `/shipping-rules/{id}` | 单条规则。 | `id` |
-| PATCH / PUT /POST | `/shipping-rules/{id}` | 更新规则。三种方法都已注册。 | `id` |
+| PATCH / PUT / POST | `/shipping-rules/{id}` | 更新规则。三种方法都已注册。 | `id` |
 | DELETE | `/shipping-rules/{id}` | 删除规则。 | `id` |
 | POST | `/shipping-rules/{id}/duplicate` | 复制规则。 | `id` |
 | GET | `/shipping-rules/{id}/stats` | 规则被应用的次数。 | `id` |

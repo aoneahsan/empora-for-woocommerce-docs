@@ -96,7 +96,7 @@ Todas las rutas están en `aiowc/v1`, responden con la estructura `{ success, da
 | GET | `/dynamic-pricing/rules` | Todas las reglas. | – |
 | POST | `/dynamic-pricing/rules` | Crear una regla. | `name`, `rule_type` |
 | GET | `/dynamic-pricing/rules/{id}` | Una regla. | `id` |
-| PATCH / PUT /POST | `/dynamic-pricing/rules/{id}` | Actualizar una regla. Los tres verbos están registrados. | `id` |
+| PATCH / PUT / POST | `/dynamic-pricing/rules/{id}` | Actualizar una regla. Los tres verbos están registrados. | `id` |
 | DELETE | `/dynamic-pricing/rules/{id}` | Eliminar una regla. | `id` |
 | POST | `/dynamic-pricing/rules/{id}/duplicate` | Copiar una regla. | `id` |
 | GET | `/dynamic-pricing/rules/{id}/stats` | Cuántas veces se aplicó la regla y por cuánto. | `id` |

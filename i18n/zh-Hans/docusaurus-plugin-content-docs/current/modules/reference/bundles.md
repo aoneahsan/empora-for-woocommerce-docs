@@ -103,10 +103,10 @@ format: md
 | GET | `/bundles` | 所有组合。 |
 | POST | `/bundles` | 创建组合。 |
 | GET | `/bundles/{id}` | 单个组合及其各项。 |
-| PATCH / PUT /POST | `/bundles/{id}` | 更新组合。三种方法都已注册。 |
+| PATCH / PUT / POST | `/bundles/{id}` | 更新组合。三种方法都已注册。 |
 | DELETE | `/bundles/{id}` | 删除组合。 |
 | POST | `/bundles/{id}/items` | 向组合添加一项。 |
-| PATCH / PUT /POST | `/bundles/items/{id}` | 更新组合项。 |
+| PATCH / PUT / POST | `/bundles/items/{id}` | 更新组合项。 |
 | DELETE | `/bundles/items/{id}` | 删除组合项。 |
 | GET / POST | `/bundles/settings` | 读写模块的设置。 |
 | POST | `/bundles/{id}/cart` | 把配置好的组合加入购物车。需要 nonce，有速率限制。 |

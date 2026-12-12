@@ -82,7 +82,7 @@ Todas las rutas están en `aiowc/v1` y responden con la estructura `{ success, d
 | GET | `/checkout/fields` | Todas las definiciones de campos. |
 | POST | `/checkout/fields` | Crear un campo. |
 | GET | `/checkout/fields/{id}` | Un campo. |
-| PATCH / PUT /POST | `/checkout/fields/{id}` | Actualizar un campo. Los tres verbos están registrados. |
+| PATCH / PUT / POST | `/checkout/fields/{id}` | Actualizar un campo. Los tres verbos están registrados. |
 | DELETE | `/checkout/fields/{id}` | Borrar un campo. |
 | GET | `/checkout/fields/{id}/values` | Los valores recogidos para un campo. |
 | POST | `/checkout/fields/reorder` | Reordenar los campos. |

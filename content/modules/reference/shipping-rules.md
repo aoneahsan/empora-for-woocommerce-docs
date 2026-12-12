@@ -91,11 +91,11 @@ All routes are on `aiowc/v1`, answer with the `{ success, data, message }` envel
 | ----------------- | -------------------------- | ------------------------------------------------------ | ------------- |
 | GET               | `/shipping/rules`          | Every rule.                                           | –             |
 | POST              | `/shipping/rules`          | Create a rule.                                        | `name`        |
-| PATCH / PUT /POST | `/shipping/rules/{id}`     | Update a rule. All three verbs are registered.        | `id`          |
+| PATCH / PUT / POST | `/shipping/rules/{id}`     | Update a rule. All three verbs are registered.        | `id`          |
 | DELETE            | `/shipping/rules/{id}`     | Delete a rule.                                        | `id`          |
 | GET               | `/shipping/zones`          | Every custom zone.                                    | –             |
 | POST              | `/shipping/zones`          | Create a custom zone.                                 | `name`        |
-| PATCH / PUT /POST | `/shipping/zones/{id}`     | Update a custom zone.                                 | `id`          |
+| PATCH / PUT / POST | `/shipping/zones/{id}`     | Update a custom zone.                                 | `id`          |
 | DELETE            | `/shipping/zones/{id}`     | Delete a custom zone.                                 | `id`          |
 | POST              | `/shipping/calculate`      | Evaluate the rules against a supplied cart context.   | –             |
 

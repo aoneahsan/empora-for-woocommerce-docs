@@ -94,7 +94,7 @@ Toutes les routes sont dans `aiowc/v1` et exigent `manage_woocommerce`, plus un 
 
 ## Tâches en arrière-plan {#background-jobs}
 
-| Hook | Calendrier | Travail |
+| Hook | Fréquence | Travail |
 | --- | --- | --- |
 | `aiowc_barcodes_generate_missing` | Quotidien | S’arrête aussitôt quand `auto_generate` est désactivé. Sinon, génère des codes pour un maximum de 200 produits qui n’en ont pas et, quand `include_variations` est activé, pour un maximum de 200 variations par produit variable. Les échecs sont journalisés, pas remontés. |
 

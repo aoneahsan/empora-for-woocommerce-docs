@@ -111,7 +111,7 @@ Toutes les routes sont dans `aiowc/v1`, répondent avec l’enveloppe `{ success
 | GET | `/shipping-rules` | Liste paginée des règles ; filtre par `status` et `rate_type`. | – |
 | POST | `/shipping-rules` | Crée une règle, avec ses conditions et ses paliers. | `name`, `rate_config` |
 | GET | `/shipping-rules/{id}` | Une règle. | `id` |
-| PATCH / PUT /POST | `/shipping-rules/{id}` | Met à jour une règle. Les trois verbes sont enregistrés. | `id` |
+| PATCH / PUT / POST | `/shipping-rules/{id}` | Met à jour une règle. Les trois verbes sont enregistrés. | `id` |
 | DELETE | `/shipping-rules/{id}` | Supprime une règle. | `id` |
 | POST | `/shipping-rules/{id}/duplicate` | Copie une règle. | `id` |
 | GET | `/shipping-rules/{id}/stats` | Le nombre de fois où la règle s’est appliquée. | `id` |
@@ -147,7 +147,7 @@ La table des règles s’appelle `aiowc_advanced_shipping_rules` et non `aiowc_s
 
 ## Tâches en arrière-plan {#background-jobs}
 
-| Hook | Calendrier | Travail |
+| Hook | Fréquence | Travail |
 | --- | --- | --- |
 | `aiowc_advanced_shipping_cleanup` | tous les jours, à partir de 1 heure du matin | Marque comme expirées les règles dont la date de fin est passée, supprime les lignes d’utilisation plus anciennes que la période de conservation et vide les caches de tarifs périmés. |
 

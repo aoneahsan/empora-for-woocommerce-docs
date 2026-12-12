@@ -96,7 +96,7 @@ All routes are on `aiowc/v1`, answer with the `{ success, data, message }` envel
 | GET               | `/dynamic-pricing/rules`               | Every rule.                                       | –                  |
 | POST              | `/dynamic-pricing/rules`               | Create a rule.                                    | `name`, `rule_type`|
 | GET               | `/dynamic-pricing/rules/{id}`          | One rule.                                         | `id`               |
-| PATCH / PUT /POST | `/dynamic-pricing/rules/{id}`          | Update a rule. All three verbs are registered.    | `id`               |
+| PATCH / PUT / POST | `/dynamic-pricing/rules/{id}`          | Update a rule. All three verbs are registered.    | `id`               |
 | DELETE            | `/dynamic-pricing/rules/{id}`          | Delete a rule.                                    | `id`               |
 | POST              | `/dynamic-pricing/rules/{id}/duplicate`| Copy a rule.                                      | `id`               |
 | GET               | `/dynamic-pricing/rules/{id}/stats`    | How often the rule has applied, and for how much. | `id`               |

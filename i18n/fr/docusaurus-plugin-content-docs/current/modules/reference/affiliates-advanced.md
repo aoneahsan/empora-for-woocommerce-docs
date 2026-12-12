@@ -117,7 +117,7 @@ La commission est calculée sur le total de la commande. Quand `exclude_coupon_o
 
 Des événements WP-Cron, planifiés à l’activation et retirés à la désactivation.
 
-| Hook | Calendrier | Travail |
+| Hook | Fréquence | Travail |
 | --- | --- | --- |
 | `aiowc_affiliate_process_commissions` | Quotidien | Approuve les commissions en attente dont la commande est terminée, par lots de 500. Ne fait rien du tout tant que `require_approval` est activé. |
 | `aiowc_affiliate_payouts` | Hebdomadaire | Compte les versements demandés et déclenche `aiowc_affiliate_payouts_pending_notice`. Aucun argent n’est déplacé, et l’état des versements ne change pas. |

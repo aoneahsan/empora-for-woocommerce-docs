@@ -91,11 +91,11 @@ Todas las rutas están en `aiowc/v1`, responden con la estructura `{ success, da
 | --- | --- | --- | --- |
 | GET | `/shipping/rules` | Todas las reglas. | – |
 | POST | `/shipping/rules` | Crear una regla. | `name` |
-| PATCH / PUT /POST | `/shipping/rules/{id}` | Actualizar una regla. Los tres verbos están registrados. | `id` |
+| PATCH / PUT / POST | `/shipping/rules/{id}` | Actualizar una regla. Los tres verbos están registrados. | `id` |
 | DELETE | `/shipping/rules/{id}` | Borrar una regla. | `id` |
 | GET | `/shipping/zones` | Todas las zonas personalizadas. | – |
 | POST | `/shipping/zones` | Crear una zona personalizada. | `name` |
-| PATCH / PUT /POST | `/shipping/zones/{id}` | Actualizar una zona personalizada. | `id` |
+| PATCH / PUT / POST | `/shipping/zones/{id}` | Actualizar una zona personalizada. | `id` |
 | DELETE | `/shipping/zones/{id}` | Borrar una zona personalizada. | `id` |
 | POST | `/shipping/calculate` | Evaluar las reglas con un contexto de carrito que se envía en la solicitud. | – |
 

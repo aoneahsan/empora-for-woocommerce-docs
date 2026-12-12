@@ -95,13 +95,13 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | POST              | `/multi-currency/currencies/bulk`                | Act on several at once.                    |
 | GET               | `/multi-currency/overview`                       | Summary of the configuration.              |
 | GET               | `/multi-currency/providers`                      | The rate providers and whether each is configured. |
-| PATCH / PUT /POST | `/multi-currency/rates/{currency}`               | Set a rate by hand.                        |
+| PATCH / PUT / POST | `/multi-currency/rates/{currency}`               | Set a rate by hand.                        |
 | GET               | `/multi-currency/rates/history`                  | Past rates for a currency.                 |
 | POST              | `/multi-currency/rates/update`                   | Fetch rates now.                           |
 | GET / POST        | `/multi-currency/products/{product_id}/prices`   | Read and set fixed prices.                 |
 | DELETE            | `/multi-currency/products/{product_id}/prices/{currency}` | Remove a fixed price.             |
 | GET               | `/multi-currency/gateways`                       | Gateway availability per currency.         |
-| PATCH / PUT /POST | `/multi-currency/gateways/{gateway_id}`          | Set a gateway's mode.                      |
+| PATCH / PUT / POST | `/multi-currency/gateways/{gateway_id}`          | Set a gateway's mode.                      |
 | GET / PATCH / PUT / POST | `/multi-currency/settings`                | Read and write the settings.               |
 
 ### Storefront routes — public, rate-limited {#storefront-routes--public-rate-limited}

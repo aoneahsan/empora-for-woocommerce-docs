@@ -103,10 +103,10 @@ Todas as rotas ficam em `aiowc/v1` e respondem com o envelope `{ success, data, 
 | GET | `/bundles` | Todos os kits. |
 | POST | `/bundles` | Cria um kit. |
 | GET | `/bundles/{id}` | Um kit, com os itens dele. |
-| PATCH / PUT /POST | `/bundles/{id}` | Atualiza um kit. Os três verbos estão registrados. |
+| PATCH / PUT / POST | `/bundles/{id}` | Atualiza um kit. Os três verbos estão registrados. |
 | DELETE | `/bundles/{id}` | Exclui um kit. |
 | POST | `/bundles/{id}/items` | Acrescenta um item a um kit. |
-| PATCH / PUT /POST | `/bundles/items/{id}` | Atualiza um item do kit. |
+| PATCH / PUT / POST | `/bundles/items/{id}` | Atualiza um item do kit. |
 | DELETE | `/bundles/items/{id}` | Remove um item do kit. |
 | GET / POST | `/bundles/settings` | Lê e grava as configurações do módulo. |
 | POST | `/bundles/{id}/cart` | Coloca um kit configurado no carrinho. Nonce, com limite de requisições. |

@@ -101,7 +101,7 @@ Todas las rutas están en `aiowc/v1` y responden con la estructura `{ success, d
 | --- | --- | --- |
 | GET / POST | `/gift-cards` | Listar las tarjetas; emitir una (`amount`, `recipient_email`). |
 | GET | `/gift-cards/{id}` | Una tarjeta. |
-| PATCH / PUT /POST | `/gift-cards/{id}` | Actualizar una tarjeta. |
+| PATCH / PUT / POST | `/gift-cards/{id}` | Actualizar una tarjeta. |
 | DELETE | `/gift-cards/{id}` | Eliminar una tarjeta. |
 | POST | `/gift-cards/{id}/adjust` | Cambiar un saldo (`amount`). |
 | POST | `/gift-cards/{id}/resend` | Volver a enviar la tarjeta. |
