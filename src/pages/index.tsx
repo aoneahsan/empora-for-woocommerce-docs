@@ -125,7 +125,7 @@ function HomepageHeader(): ReactNode {
           <Link to="/apps">
             {translate({
               id: 'home.allApps',
-              message: 'All apps →',
+              message: 'All places →',
               description: 'The arrow points the way the text reads: right-to-left languages turn it round (←)',
             })}
           </Link>

@@ -174,8 +174,7 @@ issued credit first. See [Wallet](/modules/reference/wallet) and
 
 :::note
 That is the whole catalogue: 82 modules, 8 free and 74 premium. Not every module is part of every plan. The
-authoritative list of what **your** license unlocks is always the entitlement list on **Empora → Settings →
-License**.
+authoritative list of what **your** license unlocks is always the entitlement list on **Empora → Plan**.
 :::
 
 ## Next {#next}

@@ -71,7 +71,7 @@ A design is a name, an image URL, an HTML template, an active flag and a sort or
 
 ## Admin screen {#admin-screen}
 
-The **Gift Cards (Advanced)** tab lists the issued cards, issues one directly, and manages the designs.
+The **Gift Cards & Vouchers** tab lists the issued cards, issues one directly, and manages the designs.
 
 ## REST API endpoints {#rest-api-endpoints}
 

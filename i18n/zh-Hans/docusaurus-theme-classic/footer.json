@@ -23,9 +23,9 @@
     "message": "Empora 控制面板",
     "description": "The label of footer link with label=Empora dashboard linking to https://empora.aoneahsan.com"
   },
-  "link.item.label.All apps": {
+  "link.item.label.All places": {
     "message": "全部应用",
-    "description": "The label of footer link with label=All apps linking to /apps"
+    "description": "The label of footer link with label=All places linking to /apps"
   },
   "link.item.label.Introduction": {
     "message": "简介",

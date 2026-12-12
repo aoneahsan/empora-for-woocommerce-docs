@@ -39,8 +39,8 @@
     "message": "لوحة تحكم Empora",
     "description": "Navbar item with label Empora dashboard"
   },
-  "item.label.All apps": {
+  "item.label.All places": {
     "message": "كل الأماكن",
-    "description": "Navbar item with label All apps"
+    "description": "Navbar item with label All places"
   }
 }

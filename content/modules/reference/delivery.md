@@ -57,9 +57,7 @@ The checkout handler adds the date and slot fields after the order notes. On sub
 
 A date is offered when all of these hold: its weekday is listed in `delivery_days`, it is at least `lead_days` away, it is no more than `max_days_ahead` away, and it is not a blackout date. A slot stops being offered for a date once it has taken `max_orders` orders for that date.
 
-Those four tests are applied when the **calendar is built**. The check run on the **submitted** selection is narrower: it requires a date that parses and is not in the past, and a slot that exists for that weekday, is not blacked out and still has capacity. The lead time, the booking window and the delivery-day list are not re-tested at that point — see the limits below.
-
-Dates are computed in UTC rather than in the store's configured timezone, so a store far from UTC can see the earliest offered date roll over at a time that is not local midnight.
+Those four tests are applied when the **calendar is built**. The check run on the **submitted** selection requires a date that parses and is not in the past, and a slot that exists for that weekday, is not blacked out and still has capacity; `lead_days` and `max_days_ahead` are re-checked there too, and dates are resolved in the store's timezone (see the change recorded below).
 
 ## Blackout dates {#blackout-dates}
 
@@ -67,7 +65,7 @@ A blackout date removes a day from the calendar, with a reason recorded against 
 
 ## Admin screen {#admin-screen}
 
-The **Delivery** tab manages the weekly slot templates, the blackout dates and the module's settings, and lists orders with their assigned delivery. Slots are created per weekday with a start time, an end time, a capacity and a fee.
+The **Delivery Slots** tab manages the weekly slot templates, the blackout dates and the module's settings, and lists orders with their assigned delivery. Slots are created per weekday with a start time, an end time, a capacity and a fee.
 
 ## REST API endpoints {#rest-api-endpoints}
 
@@ -123,7 +121,7 @@ A delivery row stores the time window alongside the slot id, so editing a slot t
 | -------------------------------- | -------- | ---------------------------------------------------------------------------------- |
 | `aiowc_delivery_slot_cleanup`    | daily    | Deletes delivery records older than `cleanup_days`.                               |
 | `aiowc_delivery_reminder`        | hourly   | Emails customers whose delivery is `reminder_hours_before` away.                   |
-| `aiowc_delivery_generate_slots`  | —        | Would create default slot templates for each delivery day and delete past blackout dates. **Never scheduled — see below.** |
+| `aiowc_delivery_generate_slots`  | daily    | Creates default slot templates for each delivery day and deletes past blackout dates. |
 
 The jobs run on Action Scheduler, in the `aiowc` group. Where Action Scheduler is unavailable the scheduling calls return without doing anything.
 

@@ -33,7 +33,7 @@ Yes. Empora declares full compatibility with WooCommerce HPOS. You can confirm i
 
 ### What data is sent to external services? {#what-data-is-sent-to-external-services}
 
-By default, almost none. The free core makes no external calls. Premium licensing contacts the license server only when you enter a key. Per-module integrations (Square, Klaviyo, SMS, etc.) are off until you enable them. Your customer and order data stays on your site unless you actively enable an integration that sends it. Full disclosure: [Privacy & Data](/reference/privacy-and-data).
+By default, almost none. The free core makes no external calls. Premium licensing contacts the license server only when an admin activates a licence under **Empora → Plan** and on scheduled re-validations. Per-module integrations (Square, Klaviyo, SMS, etc.) are off until you enable them. Your customer and order data stays on your site unless you actively enable an integration that sends it. Full disclosure: [Privacy & Data](/reference/privacy-and-data).
 
 ### Can I use one license on multiple sites? {#can-i-use-one-license-on-multiple-sites}
 

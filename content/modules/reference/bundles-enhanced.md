@@ -64,7 +64,7 @@ A bundle may carry rules in its own table, each a rule type with a stored value.
 
 ## Admin screen {#admin-screen}
 
-The **Bundles (Enhanced)** tab lists the bundles with paging, creates and edits them, and manages each bundle's items. Deletions are confirmed before they happen, and the list has explicit empty, pending and error states rather than a blank table while loading.
+The **Product Bundles** tab lists the bundles with paging, creates and edits them, and manages each bundle's items. Deletions are confirmed before they happen, and the list has explicit empty, pending and error states rather than a blank table while loading.
 
 The module also adds a panel to the WooCommerce **product edit screen**, so a bundle can be configured from the product it belongs to.
 

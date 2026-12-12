@@ -39,8 +39,8 @@
     "message": "Tableau de bord Empora",
     "description": "Navbar item with label Empora dashboard"
   },
-  "item.label.All apps": {
+  "item.label.All places": {
     "message": "Tous les emplacements",
-    "description": "Navbar item with label All apps"
+    "description": "Navbar item with label All places"
   }
 }

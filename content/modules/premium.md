@@ -35,7 +35,7 @@ Additional payment gateways and **Buy-Now-Pay-Later (BNPL)** integrations, with 
 
 ## Taxes {#taxes}
 
-Automated tax calculation and reporting helpers (basic and advanced), reducing manual tax table upkeep.
+Automated tax calculation and reporting helpers, reducing manual tax table upkeep.
 
 ## Inventory {#inventory}
 
@@ -85,7 +85,7 @@ Extended analytics beyond WooCommerce's defaults: orders-by-day, top products, r
 
 ## Channels & marketing {#channels--marketing}
 
-Email Automation, SMS (and SMS Advanced), WhatsApp (and WhatsApp Advanced), **Klaviyo**, **Instagram Shop**, **Google Listings & Ads**, **Google Shopping Feed**, Social Login. These connect your store to the channels where customers already are.
+Email Automation, SMS Marketing & Notifications, WhatsApp Cloud Messaging, **Klaviyo**, **Instagram Shop**, **Google Listings & Ads**, **Google Shopping Feed**, Social Login. These connect your store to the channels where customers already are.
 
 ## Multi-store & B2B {#multi-store--b2b}
 

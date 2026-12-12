@@ -477,7 +477,7 @@ const config: Config = {
           position: 'right',
           items: [
             ...OTHER_PLATFORMS.map((platform) => ({ label: platform.name, href: platform.href })),
-            { label: 'All apps', to: '/apps' },
+            { label: 'All places', to: '/apps' },
           ],
         },
         // The language globe (src/theme/NavbarItem/LocaleDropdownNavbarItem): the same list as the footer's button.
@@ -497,7 +497,7 @@ const config: Config = {
           title: 'Get Empora',
           items: [
             ...OTHER_PLATFORMS.map((platform) => ({ label: platform.name, href: platform.href })),
-            { label: 'All apps', to: '/apps' },
+            { label: 'All places', to: '/apps' },
           ],
         },
         {

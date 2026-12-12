@@ -81,7 +81,7 @@ Amazon, not copied to your site.
 
 - **Buy button** — goes through your site first, which counts the click, then sends the visitor to the
   product's Amazon page. Only a secure Amazon marketplace address is followed.
-- **Price** — shown with "Price as of" and the time it was fetched. Once it is older than the
+- **Price** — shown with "Price checked" and the time it was fetched. Once it is older than the
   `price_cache_hours` setting it is replaced by "See the current price on Amazon"; an item Amazon lists as
   unavailable reads "Currently unavailable on Amazon".
 - **Image** — the Amazon image is used when the product has no image of its own.

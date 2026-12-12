@@ -39,8 +39,8 @@
     "message": "Empora ダッシュボード",
     "description": "Navbar item with label Empora dashboard"
   },
-  "item.label.All apps": {
+  "item.label.All places": {
     "message": "すべての場所",
-    "description": "Navbar item with label All apps"
+    "description": "Navbar item with label All places"
   }
 }

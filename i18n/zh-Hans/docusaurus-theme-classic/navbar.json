@@ -39,8 +39,8 @@
     "message": "Empora 控制面板",
     "description": "Navbar item with label Empora dashboard"
   },
-  "item.label.All apps": {
+  "item.label.All places": {
     "message": "全部应用",
-    "description": "Navbar item with label All apps"
+    "description": "Navbar item with label All places"
   }
 }

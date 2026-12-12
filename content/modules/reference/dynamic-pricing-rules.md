@@ -68,7 +68,7 @@ Targeting is relational rather than JSON: a rule's products, categories and role
 
 Candidate rules are collected for the product, sorted by priority, and then either **the best one applies** or **all of them stack**, according to the stacking setting. The result is cached under a key derived from the product, the variation, the base price and the request context, so two customers in different roles do not share a cached price.
 
-The cache is refreshed by a background job and can be invalidated directly. It is a time-based cache rather than an event-based one — see the limits below.
+The cache is refreshed by a background job and can be invalidated directly. Creating, updating or deleting a rule invalidates it, with the TTL kept as a backstop (see the change recorded below).
 
 ## Admin screen {#admin-screen}
 
@@ -82,14 +82,12 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | ------ | ----------------------------- | ----------------------------------------------------- | -------------------- | ------------- |
 | GET    | `/pricing-rules`              | Every rule.                                          | `manage_woocommerce` | –             |
 | POST   | `/pricing-rules`              | Create a rule.                                       | `manage_woocommerce` | –             |
-| PUT    | `/pricing-rules/{id}`         | Update a rule.                                       | `manage_woocommerce` | `id`          |
+| PUT, PATCH, POST | `/pricing-rules/{id}` | Update a rule.                                       | `manage_woocommerce` | `id`          |
 | DELETE | `/pricing-rules/{id}`         | Delete a rule.                                       | `manage_woocommerce` | `id`          |
 | GET    | `/pricing-rules/{id}/usage`   | How often the rule has applied.                      | `manage_woocommerce` | `id`          |
 | POST   | `/pricing-rules/calculate`    | Price a product under the current rules.             | Public, rate-limited | `product_id`  |
 
 `/calculate` is public and rate-limited so the product page can show a live tier price as the customer changes the quantity.
-
-Unlike most modules here, the update route registers **only `PUT`** — not `PATCH` or `POST` — so a client that assumes `PATCH` will get a 404.
 
 ## WooCommerce integration {#woocommerce-integration}
 

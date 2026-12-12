@@ -76,7 +76,7 @@ An individual option may carry its own adjustment, which is matched against the 
 
 A file add-on posts to `/addons/upload`. The service refuses a file larger than `max_file_size`, and accepts `image/jpeg`, `image/png`, `image/gif`, `image/webp`, `application/pdf` and `text/plain` — plus any other `image/*` type. The MIME type is re-derived from the filename rather than trusted from the upload.
 
-`allow_file_upload` is enforced where the form is drawn: with the setting off, a `file` add-on's input is **skipped entirely** rather than disabled, because a disabled input that is also required cannot be satisfied and would block checkout. The setting governs the form, not the route — see the limits below.
+`allow_file_upload` is enforced where the form is drawn: with the setting off, a `file` add-on's input is **skipped entirely** rather than disabled, because a disabled input that is also required cannot be satisfied and would block checkout. The route checks the same setting; see the change recorded below.
 
 Where the store has file storage wired, the upload is handed to it through the `aiowc_fileshub_store_file` filter and the `aiowc_fileshub_store` action; otherwise the file is stored by WordPress's own `wp_handle_upload()`. Uploads that never reach an order are deleted by the cleanup job.
 

@@ -44,7 +44,7 @@ Both display settings are read once, when hooks are registered: turning `enableO
 
 ## Admin screen {#admin-screen}
 
-The **Badges** tab is a placeholder. It renders a heading, an "Add Badge" button and a one-row table showing an example "Hot Sale" badge. None of the controls are wired to a request, and the page calls no endpoint — the badge, rule and assignment routes below are reachable only by calling the API directly.
+The **Badges** tab lists every badge on this store, with the rules that assign it. Create a badge, then add a rule so it appears on the right products.
 
 ## Badge records {#badge-records}
 

@@ -39,8 +39,8 @@
     "message": "Painel do Empora",
     "description": "Navbar item with label Empora dashboard"
   },
-  "item.label.All apps": {
+  "item.label.All places": {
     "message": "Todos os aplicativos",
-    "description": "Navbar item with label All apps"
+    "description": "Navbar item with label All places"
   }
 }

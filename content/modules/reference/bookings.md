@@ -31,7 +31,7 @@ It is for appointments, reservations and hire.
 | Admin tab       | `bookings`                                                    |
 | Enabled option  | `aiowc_module_enabled_bookings` (off until turned on)         |
 | REST namespace  | `aiowc/v1`                                                    |
-| Product type    | Bookable                                                      |
+| Product type    | Bookable product                                              |
 
 Enabling the module creates the tables below and schedules four jobs.
 
@@ -139,7 +139,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | POST   | `/public/bookings/{id}/cancel`          | Cancel their own booking.                               | Customer check       | `id`                                 |
 | POST   | `/public/bookings/{id}/reschedule`      | Move their own booking.                                 | Customer check       | `id`, `startDatetime`, `endDatetime` |
 
-The four customer routes that name a booking id run a **customer permission check**, so a customer cannot read or change a booking that is not theirs by guessing an id.
+The three customer routes that name a booking id run a **customer permission check**, so a customer cannot read or change a booking that is not theirs by guessing an id.
 
 ## WooCommerce integration {#woocommerce-integration}
 

@@ -47,7 +47,7 @@ Numeric fields accept an operation rather than only a literal value. Prices supp
 
 ## Admin screen {#admin-screen}
 
-The **Bulk Edit** tab is a placeholder. It renders a heading, an "Apply Bulk Changes" button and a one-row example table. No control on it is wired to a request and the page calls no endpoint, so the routes below are reachable only by calling the API directly.
+The **Bulk Edit** tab changes prices and stock for many products in one action, and can undo it after. Its history lists only edits that can still be reverted.
 
 ## How a run behaves {#how-a-run-behaves}
 
@@ -88,7 +88,7 @@ The module registers no storefront hooks, no shortcodes and no blocks. Every pro
 
 ## Background jobs {#background-jobs}
 
-`BulkApplyJob` exists and listens on `aiowc_be_bulk_apply` (batch size 50), but nothing schedules it: `BulkApplyJob::schedule()` has no caller, and the apply route does its work inline. In this release every bulk edit runs in the request that started it, which is what `max_products_per_edit` is guarding.
+`BulkApplyJob` exists and listens on `aiowc_be_bulk_apply` (batch size 50).
 
 ## Entitlement limits {#entitlement-limits}
 
