@@ -33,7 +33,7 @@ sequenceDiagram
   participant S as License server
   P->>S: POST /v1/licenses/activate { key, siteUrl }
   S-->>P: { plan, maxSites, entitlements[] }
-  Note over P: Store entitlements; unlock premium modules
+  Note over P: Store entitlements and unlock premium modules
   loop scheduled
     P->>S: POST /v1/licenses/validate { key, siteUrl }
     S-->>P: { valid, entitlements[] }

@@ -3,6 +3,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import type { LoadContext, Plugin } from '@docusaurus/types';
 import { postCategories } from './feed-categories';
+import { applyContentSecurityPolicy } from './content-security-policy';
 import { notFoundHead } from './not-found-head';
 
 /**
@@ -89,7 +90,24 @@ async function waitForFile(file: string, mustInclude: string): Promise<string> {
   throw new Error(`site-pages: ${file} did not appear (with "${mustInclude}") within 5 minutes.`);
 }
 
-export default function sitePagesPlugin(context: LoadContext): Plugin {
+/** The old addresses the client-redirects plugin writes a page for, so the policy waits for them. */
+export interface SitePagesOptions {
+  redirectFrom: readonly string[];
+}
+
+function isSitePagesOptions(value: unknown): value is SitePagesOptions {
+  return (
+    typeof value === 'object' &&
+    value !== null &&
+    'redirectFrom' in value &&
+    Array.isArray(value.redirectFrom) &&
+    value.redirectFrom.every((from: unknown) => typeof from === 'string')
+  );
+}
+
+export default function sitePagesPlugin(context: LoadContext, options: unknown): Plugin {
+  if (!isSitePagesOptions(options)) throw new Error('site-pages: options.redirectFrom must list the redirect pages.');
+  const { redirectFrom } = options;
   return {
     name: 'site-pages',
     async allContentLoaded({ allContent, actions }) {
@@ -165,6 +183,13 @@ export default function sitePagesPlugin(context: LoadContext): Plugin {
         throw new Error('site-pages: feed.xml has no <category> on its items.');
       }
       await fs.writeFile(path.join(outDir, 'feed.xml'), feedXml, 'utf8');
+
+      // The Content-Security-Policy goes into every page last: after 404.html above, and once the client-redirects
+      // plugin has written each of its pages, whose one-line script needs its own hash.
+      for (const from of redirectFrom) {
+        await waitForFile(path.join(outDir, from, 'index.html'), '</html>');
+      }
+      await applyContentSecurityPolicy(outDir);
     },
   };
 }

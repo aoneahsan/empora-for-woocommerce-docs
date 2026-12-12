@@ -33,7 +33,7 @@ sequenceDiagram
   participant S as लाइसेंस सर्वर
   P->>S: POST /v1/licenses/activate { key, siteUrl }
   S-->>P: { plan, maxSites, entitlements[] }
-  Note over P: शामिल मॉड्यूल की सूची सहेजता है; प्रीमियम मॉड्यूल खोलता है
+  Note over P: शामिल मॉड्यूल की सूची सहेजता है और प्रीमियम मॉड्यूल खोलता है
   loop तय समय पर
     P->>S: POST /v1/licenses/validate { key, siteUrl }
     S-->>P: { valid, entitlements[] }

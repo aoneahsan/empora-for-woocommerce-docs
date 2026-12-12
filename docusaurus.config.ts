@@ -133,6 +133,22 @@ const ENTITY_GRAPH = {
   ],
 };
 
+// The founder page became the team page (team voice, D-144); the changelog's tag and author pages were retired
+// (SA-EMPORA-014). Every old URL keeps working, and site-pages waits for these pages before it writes the policy.
+const REDIRECTS: { from: string | string[]; to: string }[] = [
+  { from: '/about-the-author', to: '/about-the-team' },
+  {
+    from: [
+      '/changelog/tags',
+      '/changelog/tags/release',
+      '/changelog/tags/documentation',
+      '/changelog/tags/modules',
+      '/changelog/authors',
+    ],
+    to: '/changelog',
+  },
+];
+
 const config: Config = {
   title: 'Empora for WooCommerce Docs',
   tagline:
@@ -297,29 +313,16 @@ const config: Config = {
 
   plugins: [
     // The readable /feed page and the /feed.xml copy of the changelog RSS.
-    sitePagesPlugin,
+    [sitePagesPlugin, { redirectFrom: REDIRECTS.flatMap(({ from }) => from) }],
     // One page per product listed on /ecosystem ("More from Zaions").
     ecosystemPagesPlugin,
     // The posts blog, a second blog instance beside the changelog: loaded only once blog/ has a post.
     ...(HAS_POSTS ? [POSTS_BLOG] : []),
-    // The founder page became the team page (team voice, D-144); the changelog's tag and author pages were retired
-    // (SA-EMPORA-014). Every old URL keeps working.
+    // The old addresses (REDIRECTS above) keep working.
     [
       '@docusaurus/plugin-client-redirects',
       {
-        redirects: [
-          { from: '/about-the-author', to: '/about-the-team' },
-          {
-            from: [
-              '/changelog/tags',
-              '/changelog/tags/release',
-              '/changelog/tags/documentation',
-              '/changelog/tags/modules',
-              '/changelog/authors',
-            ],
-            to: '/changelog',
-          },
-        ],
+        redirects: REDIRECTS,
       },
     ],
     // Fails the build when the module manifest and content/modules/reference/ disagree.

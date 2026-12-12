@@ -78,6 +78,11 @@ one on purpose while it is being written.
   `i18n/<locale>/module-titles.json`.
 - Every translation is written by hand (no translation service, no machine translation).
 
+The build runs one Docusaurus process per language. Its loop imports `src/data/locales.ts` from a package with no
+module type, so it disables Node's `MODULE_TYPELESS_PACKAGE_JSON` warning for itself: declaring `"type": "module"`
+breaks the build (webpack then rejects Docusaurus's `require.resolveWeak`, measured 2026-12-12). Recheck when
+Docusaurus builds as an ES module package.
+
 ## Verify
 
 ```bash
