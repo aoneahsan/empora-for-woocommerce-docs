@@ -1,0 +1,36 @@
+---
+id: reference
+title: Référence des modules — les 82 modules
+description: La référence complète des modules d’Empora for WooCommerce. Chacun des 82 modules, son nom, sa catégorie et la formule minimale qui l’inclut.
+keywords:
+  - empora module list
+  - woocommerce modules
+  - woocommerce plugin features
+  - empora plans
+  - woocommerce module reference
+sidebar_position: 2
+---
+
+import ModuleTable from '@site/src/components/ModuleTable';
+
+# Référence des modules
+
+Empora comprend **82 modules**. Chacun est une fonctionnalité autonome que vous activez ou désactivez séparément dans **Empora → Modules**, depuis l’administration WordPress : une boutique ne charge ainsi que le code de ce qu’elle utilise.
+
+Cette page est générée à partir du manifeste des modules et du catalogue des formules de l’extension elle-même, c’est-à-dire les fichiers que l’extension lit à l’exécution pour décider ce qu’elle enregistre et ce qu’une licence débloque. Elle ne peut pas lister un module que l’extension n’a pas, ni placer un module dans une formule où le catalogue ne le met pas.
+
+## Comment lire ce tableau {#how-to-read-this-table}
+
+- **Module** : le nom affiché dans l’administration, avec la clé interne en dessous. Cette clé est celle qui apparaît dans les réglages, dans les données REST et dans les demandes d’assistance : mieux vaut la citer quand vous signalez un problème.
+- **Formule minimale** : la formule la moins chère qui inclut le module. Toutes les formules supérieures l’incluent aussi, car les formules sont cumulatives : Professional contient tout ce que contient Starter, et ainsi de suite.
+- **Statut** : indique si le module est livré dans la version 1.0. Les 82 affichent **Disponible**. Chaque module du manifeste s’enregistre : la seule chose qui vous sépare d’un module est la formule à laquelle il appartient.
+
+Les modules qui ont leur propre page de référence (réglages, écran d’administration, points de terminaison REST, hooks WooCommerce et limites connues) sont listés sous **Référence des modules** dans la barre latérale, à commencer par [Récupération des paniers abandonnés](/modules/reference/abandoned-cart).
+
+<ModuleTable />
+
+## Voir aussi {#related}
+
+- [Formules et tarifs](/pricing) : ce que coûte chaque formule et les modules qu’elle débloque.
+- [Configurer les modules](/modules/configuring-modules) : activation, désactivation et réglages.
+- [Activer votre licence](/getting-started/activating-your-license) : débloquer les modules premium.
