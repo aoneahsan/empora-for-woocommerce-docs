@@ -144,6 +144,6 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 ## Known gaps {#known-gaps}
 
 - **Two admin surfaces exist for one module** — the Empora tab and a separate top-level WordPress menu — with no cross-link between them, so an administrator can easily find one and never learn the other exists.
-- The settings prefix is `aiowc_as_`, which reads as "advanced shipping" rather than as this module. Nothing collides today because the [Advanced Shipping Rules](/modules/reference/advanced-shipping) module stores no settings at all, but the name is a poor fit and would collide if that module ever gained a settings row under the obvious prefix.
+- The settings prefix is `aiowc_as_`, which reads as "advanced shipping" rather than as this module. Nothing collides today because the [Advanced Shipping Rules](/modules/reference/advanced-shipping) module keeps its settings under `aiowc_ash_`, but the name is a poor fit and would collide if that module ever wrote under the obvious prefix.
 - `free_shipping_threshold` is stored as a setting rather than expressed as a rule, so it is configured in a different place from every other condition.
 - There is no condition filter, so a store cannot add its own condition type without modifying the module.

@@ -95,13 +95,13 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET    | `/wallet/admin/balance`    | A named customer's balance and paged history. `per_page` capped at 50.        | `manage_woocommerce` | `user_id`           |
 | POST   | `/wallet/{user_id}/adjust` | Credit or debit a customer. The sign of `amount` is the operation.            | `manage_woocommerce` | `user_id`, `amount` |
 
-The three customer-facing reads resolve the user from `get_current_user_id()`, so they always describe the caller and never another customer.
+The two customer-facing reads resolve the user from `get_current_user_id()`, so they always describe the caller and never another customer.
 
 ## WooCommerce integration {#woocommerce-integration}
 
 | Hook                                     | What the module does                                                 |
 | ---------------------------------------- | -------------------------------------------------------------------- |
-| `woocommerce_review_order_after_payment` | Draws the "use wallet credit" checkbox when the balance is positive. |
+| `woocommerce_review_order_after_payment` | Draws the "Use my balance (%s available)" checkbox when the balance is positive. |
 | `woocommerce_checkout_order_processed`   | Debits the wallet when the box was ticked.                           |
 | `woocommerce_order_refunded`             | Credits the refund back to the wallet when `refund_as_credit` is on. |
 | `woocommerce_order_status_completed`     | Credits a completed top-up order.                                    |

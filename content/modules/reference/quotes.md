@@ -33,7 +33,7 @@ entitlement.
 
 - A quote basket held per visitor, driven by three admin-ajax actions that are registered for both
   signed-in and signed-out visitors.
-- A **Request a Quote** button rendered after the add-to-cart button on the single product page and in
+- An **Add to Quote** button rendered after the add-to-cart button on the single product page and in
   the shop loop.
 - Quote requests carrying the customer's email, name, phone, company and notes, plus the requested items.
 - A message thread on each quote, written to by both the customer and the shop.

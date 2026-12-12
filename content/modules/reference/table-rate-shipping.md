@@ -147,7 +147,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 
 ## Changed on 2026-09-13 {#changed-on-2026-09-13}
 
-Three CSV-import behaviours this page previously recorded are fixed. All three could corrupt or destroy a
+Four CSV-import behaviours this page previously recorded are fixed. The first three could corrupt or destroy a
 merchant's rate card without reporting anything:
 
 - **The first row is no longer skipped unconditionally.** A header is detected from its contents, so a file starting with real data keeps that row instead of silently losing it.

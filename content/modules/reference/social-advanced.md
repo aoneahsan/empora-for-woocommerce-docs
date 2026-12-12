@@ -134,6 +134,5 @@ The second step is particular to this module: when someone is already signed in,
 ## Known gaps {#known-gaps}
 
 - **The public product read is approved-only.** `listContent` hardcodes the status to `approved` and takes no status argument, which is correct for a shop page. Anything else — pending or rejected — is reachable only through the administrator queue route.
-- **No settings route.** The nine settings above have no read or write endpoint and no form.
 - **`enable_user_content` has no effect.** It is defined in `DEFAULTS` and read nowhere.
 - Instagram is not a separate integration — it reuses the Facebook catalogue call.

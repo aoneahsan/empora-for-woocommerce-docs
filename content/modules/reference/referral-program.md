@@ -147,8 +147,8 @@ No block is registered.
 
 | Action                                              | Fired when                                            |
 | --------------------------------------------------- | ----------------------------------------------------- |
-| `aiowc_award_store_credit`                          | A `store_credit` reward is issued — no listener ships |
-| `aiowc_create_coupon_for_user`                      | A `coupon` reward is issued — no listener ships       |
+| `aiowc_award_store_credit`                          | A `store_credit` reward is issued — the Wallet module, when enabled |
+| `aiowc_create_coupon_for_user`                      | A `coupon` reward is issued — the Referral Program module itself |
 | `aiowc_track_event` with `referral_reward_issued`   | A reward row is written                               |
 | `aiowc_track_event` with `referral_reward_redeemed` | A reward is redeemed                                  |
 

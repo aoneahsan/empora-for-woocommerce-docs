@@ -63,10 +63,9 @@ turning it off in the new form changes the stored value and not the behaviour. T
 
 ## Admin screen {#admin-screen}
 
-Admin tab `product-qa`. Two tabs —
-**Questions** and **Answers** — both showing the pending moderation queue with approve, reject and spam
-actions, backed by the moderation endpoints below. The screen carries no settings form, matching the
-absence of a settings endpoint.
+Admin tab `product-qa`. Three tabs: **Pending questions** and **Pending answers**, each showing its
+moderation queue with approve, reject and spam actions, backed by the moderation endpoints below, and
+**Settings**.
 
 ## Database schema {#database-schema}
 
