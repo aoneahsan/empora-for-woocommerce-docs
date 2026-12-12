@@ -28,7 +28,7 @@ Buy a plan on the product website: [empora.aoneahsan.com/pricing](https://empora
 2. Paste your license key into **API Key**.
 3. Click **Connect License**.
 
-The plugin calls the license server to activate the key for this site. On success the **License** page shows:
+The plugin calls the license server to activate the key for this site. On success the **License** card on the **Plan** screen shows:
 
 - The active **plan name**.
 - The **maximum sites** allowed.

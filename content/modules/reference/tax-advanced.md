@@ -1,7 +1,7 @@
 ---
 id: tax-advanced
 title: "Advanced Tax Calculator"
-description: "Per-customer tax exemptions, EU reverse charge based on a verified VAT number, and a monthly tax report aggregated from real orders."
+description: "Per-customer tax exemptions, EU reverse charge based on a VAT number in valid EU format, and a monthly tax report aggregated from real orders."
 keywords:
   - woocommerce tax
   - eu vat reverse charge
@@ -11,7 +11,7 @@ format: md
 ---
 ## Overview {#overview}
 
-The Tax module adds three things WooCommerce does not do on its own: per-customer tax exemptions, EU reverse charge based on a verified VAT number, and a monthly tax report aggregated from real orders.
+The Tax module adds three things WooCommerce does not do on its own: per-customer tax exemptions, EU reverse charge based on a VAT number in valid EU format, and a monthly tax report aggregated from real orders.
 
 It also keeps its own table of location-based tax rules, and exposes a calculation endpoint that applies them. That rules engine is reachable over REST and is used for the calculation endpoint; it does not replace WooCommerce's own rate tables in the cart — see [Known gaps](#known-gaps).
 

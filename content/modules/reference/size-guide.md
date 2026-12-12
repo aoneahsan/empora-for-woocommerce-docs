@@ -40,18 +40,13 @@ Hooks register only when `aiowc_module_enabled_size-guide` is true and the licen
   reports on.
 - The guide renders in the product summary, and anywhere through a shortcode.
 
-## The admin screen is a static mock-up {#the-admin-screen-is-a-static-mock-up}
+## Admin screen {#admin-screen}
 
-The **Size Guide** tab renders a fixed heading, a **Create Size Guide**
-button and a one-row table containing the literal values "Apparel (Standard)" and
-"T-Shirts, Hoodies, Jackets", with an **Edit Table** button.
-
-None of it is connected. The file contains no `onClick` handler, no effect, and no API call; there is no
-`api/size-guide` client in the admin app at all. The row shown is not read from the database, and the
-buttons do nothing. The module manifest records this as `admin page named inert by the August audit`.
-
-The REST endpoints below are registered and functional — the storefront and any other client can use
-them — but **guides cannot be created or edited from the plugin's admin screen in this release**.
+The **Size Guide** tab has two tabs, **Guides** and **Settings**. **Guides** lists the store's size guides.
+**Add size guide** creates one: a name, the category it **Applies to** (0 applies the guide to every product)
+and whether it is **Active**; an inactive guide stays saved but is not shown to shoppers. **Edit** opens a guide's
+**Chart**, where its measurement rows are added, and **Delete** removes it. **Settings** holds the options below,
+including the **Default units**.
 
 ## Settings {#settings}
 

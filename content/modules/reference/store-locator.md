@@ -112,7 +112,7 @@ The two public routes are what the storefront map uses: the visitor types a plac
 
 **Shortcode** `[empora_store_locator]` renders the locator — the map, the search and the results — on any page.
 
-Note the shortcode's prefix is `empora_`, not the `aiowc_` used by every other module's shortcode.
+Note the shortcode's prefix is `empora_`, as Vendor Management's two are; the other modules' shortcodes use `aiowc_`.
 
 ## Database schema {#database-schema}
 
@@ -152,6 +152,6 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 
 - **Geocoding sends each address to a third-party service** — Google with a key, Nominatim without one. Nominatim's usage policy makes it unsuitable for bulk geocoding a large chain.
 - The geocode job runs hourly with no interval setting of its own, so on a store with many un-geocoded addresses it works through them an hour at a time.
-- The shortcode is `[empora_store_locator]` while every other module's is `aiowc_`-prefixed, which is easy to get wrong from memory.
+- The shortcode is `[empora_store_locator]` while most modules' are `aiowc_`-prefixed (Vendor Management's two also use `empora_`), which is easy to get wrong from memory.
 - There is no bulk import of stores, so a chain is entered one location at a time or through the REST routes.
 - Opening hours have no support for holidays or temporary closures — only the weekly pattern.
