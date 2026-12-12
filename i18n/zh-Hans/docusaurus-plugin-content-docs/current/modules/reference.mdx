@@ -1,0 +1,36 @@
+---
+id: reference
+title: 模块参考：全部 82 个模块
+description: Empora for WooCommerce 的完整模块参考：全部 82 个模块的名称、所属类别，以及包含该模块的最低套餐。
+keywords:
+  - empora module list
+  - woocommerce modules
+  - woocommerce plugin features
+  - empora plans
+  - woocommerce module reference
+sidebar_position: 2
+---
+
+import ModuleTable from '@site/src/components/ModuleTable';
+
+# 模块参考
+
+Empora 提供 **82 个模块**。每个模块都是一项自成一体的功能，您可以在 WordPress 后台的 **Empora → 模块**中单独开启或关闭，因此商店只会加载它实际用到的功能的代码。
+
+本页根据插件自身的模块清单和套餐目录生成：插件在运行时正是读取这两个文件，来决定注册哪些模块、许可证解锁哪些模块。因此，本页不可能列出插件没有的模块，也不可能把某个模块放进套餐目录没有将它放入的套餐。
+
+## 如何阅读此表 {#how-to-read-this-table}
+
+- **模块**：后台中显示的名称，以及其下方的内部键。设置、REST 请求数据和支持请求中出现的都是这个键，因此报告问题时最好附上它。
+- **最低套餐**：包含该模块的最便宜的套餐。更高的每个套餐也都包含它：套餐是逐级累加的，Professional 包含 Starter 的全部内容，以此类推。
+- **状态**：该模块是否随 1.0 版本提供。82 个模块全部显示为**可用**：清单中的每个模块都会注册，因此您能否使用某个模块，只取决于它所属的套餐。
+
+拥有独立参考页面（涵盖设置、管理界面、REST 端点、WooCommerce 钩子和已知不足）的模块，列在侧边栏的**模块参考**下，第一个是[弃购挽回](/modules/reference/abandoned-cart)。
+
+<ModuleTable />
+
+## 相关页面 {#related}
+
+- [套餐与价格](/pricing)：每个套餐的价格，以及它解锁哪些模块。
+- [配置模块](/modules/configuring-modules)：启用、停用和设置。
+- [激活许可证](/getting-started/activating-your-license)：解锁高级模块。

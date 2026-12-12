@@ -1,0 +1,44 @@
+---
+id: reference
+title: Referência de módulos — todos os 82 módulos
+description: A referência completa dos módulos do Empora for WooCommerce. Cada um dos 82 módulos, o nome dele, a categoria a que pertence e o plano mínimo que o inclui.
+keywords:
+  - empora module list
+  - woocommerce modules
+  - woocommerce plugin features
+  - empora plans
+  - woocommerce module reference
+sidebar_position: 2
+---
+
+import ModuleTable from '@site/src/components/ModuleTable';
+
+# Referência de módulos
+
+O Empora traz **82 módulos**. Cada um é um recurso completo em si, que você liga ou desliga separadamente em
+**Empora → Módulos**, na administração do WordPress, então a loja só carrega o código do que de fato usa.
+
+Esta página é gerada a partir do manifesto de módulos e do catálogo de planos do próprio plugin, os mesmos arquivos
+que o plugin lê durante a execução para decidir o que registrar e o que uma licença libera. Ela não tem como listar
+um módulo que o plugin não tem, nem colocar um módulo em um plano em que o catálogo não o coloca.
+
+## Como ler esta tabela {#how-to-read-this-table}
+
+- **Módulo**: o nome mostrado na administração e, logo abaixo, a chave interna. A chave é o que aparece nas
+  configurações, nos payloads REST e nos pedidos de suporte, então vale a pena citá-la ao relatar um problema.
+- **Plano mínimo**: o plano mais barato que inclui o módulo. Todos os planos acima dele também o incluem: os planos
+  são cumulativos, então o Professional contém tudo o que o Starter tem, e assim por diante.
+- **Situação**: se o módulo vem na versão 1.0. Os 82 mostram **Disponível**: todo módulo do manifesto é registrado,
+  então a única coisa entre você e um módulo é o plano a que ele pertence.
+
+Os módulos com uma página de referência própria (configurações, tela de administração, endpoints REST, hooks do
+WooCommerce e limitações conhecidas) aparecem em **Referência de módulos**, na barra lateral, a começar por
+[Recuperação de carrinhos abandonados](/modules/reference/abandoned-cart).
+
+<ModuleTable />
+
+## Veja também {#related}
+
+- [Planos e preços](/pricing): quanto custa cada plano e quais módulos ele libera.
+- [Configurar os módulos](/modules/configuring-modules): ativar, desativar e configurar.
+- [Ativar sua licença](/getting-started/activating-your-license): liberar os módulos premium.
