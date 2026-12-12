@@ -28,7 +28,7 @@ It is for stores that deliver themselves and need to control when.
 | Enabled option  | `aiowc_module_enabled_delivery` (off until turned on)    |
 | REST namespace  | `aiowc/v1`                                               |
 
-Enabling the module creates the three tables below, seeds the defaults and schedules the cleanup and reminder jobs.
+Enabling the module creates the three tables below, seeds the defaults and schedules the cleanup, reminder and slot generator jobs.
 
 `registerHooks()` performs no licence check of its own and reads no enable setting: it registers the REST routes, the checkout and order handlers, and the job listeners unconditionally. The entitlement gate is applied centrally — the module registry calls `registerHooks()` only for modules that are enabled and granted — so the module is still correctly gated, but there is no second, per-setting switch to turn the checkout field off while leaving the module on.
 

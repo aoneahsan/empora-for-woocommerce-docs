@@ -77,7 +77,7 @@ Every application is recorded in the usage table with the rule, order, customer 
 
 ## Free gifts {#free-gifts}
 
-A gift rule adds its product to the cart. The module owns that line: it overrides the line's price, name, quantity control and remove link, and reacts when the customer removes it or when the cart changes such that the rule no longer applies. That is why the module hooks so much of the cart item display — a gift the customer could re-price or keep after qualifying would not be a gift.
+A gift rule adds its product to the cart. The module owns that line: it overrides the line's price, name, quantity control and remove link, and reacts when the customer removes it or when the cart changes such that the rule no longer applies. That is why the module hooks so much of the cart item display — a gift the customer could re-price or keep after no longer qualifying would not be a gift.
 
 ## Conflicts between rules {#conflicts-between-rules}
 
