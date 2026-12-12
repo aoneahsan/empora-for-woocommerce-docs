@@ -31,7 +31,7 @@ Des passerelles de paiement supplémentaires et des intégrations de **paiement 
 
 ## Taxes {#taxes}
 
-Un calcul automatique des taxes et des aides au reporting fiscal (de base et avancées), qui allègent la mise à jour manuelle des tableaux de taux.
+Un calcul automatique des taxes et des aides au reporting fiscal, qui allègent la mise à jour manuelle des tableaux de taux.
 
 ## Stocks {#inventory}
 
@@ -77,7 +77,7 @@ Des statistiques qui vont au-delà de celles de WooCommerce : commandes par jo
 
 ## Canaux et marketing {#channels--marketing}
 
-Automatisation des e-mails, SMS (et SMS avancé), WhatsApp (et WhatsApp avancé), **Klaviyo**, **Instagram Shop**, **Google Listings & Ads**, **Flux Google Shopping**, Connexion par réseau social. Ils relient votre boutique aux canaux où se trouvent déjà vos clients.
+Automatisation des e-mails, Marketing et notifications par SMS, Messagerie WhatsApp Cloud, **Klaviyo**, **Instagram Shop**, **Google Listings & Ads**, **Flux Google Shopping**, Connexion par réseau social. Ils relient votre boutique aux canaux où se trouvent déjà vos clients.
 
 ## Multiboutique et B2B {#multi-store--b2b}
 

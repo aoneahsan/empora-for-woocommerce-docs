@@ -28,7 +28,7 @@ Il s’adresse aux boutiques qui livrent elles-mêmes et doivent maîtriser le m
 | Option d’activation | `aiowc_module_enabled_delivery` (désactivée tant que vous ne l’activez pas) |
 | Espace de noms REST | `aiowc/v1` |
 
-Activer le module crée les trois tables ci-dessous, enregistre les valeurs par défaut et planifie les tâches de nettoyage et de rappel.
+Activer le module crée les trois tables ci-dessous, enregistre les valeurs par défaut et planifie les tâches de nettoyage, de rappel et de génération des créneaux.
 
 `registerHooks()` ne fait aucune vérification de licence par lui-même et ne lit aucun réglage d’activation : il enregistre sans condition les routes REST, les gestionnaires du paiement et des commandes, et les écouteurs des tâches. Le contrôle du droit s’applique de façon centralisée (le registre des modules n’appelle `registerHooks()` que pour les modules activés et accordés) : le module reste donc correctement verrouillé, mais il n’existe pas de second interrupteur, lié à un réglage, pour désactiver le champ du paiement tout en laissant le module actif.
 
@@ -57,9 +57,7 @@ Le gestionnaire du paiement ajoute les champs de date et de créneau après les 
 
 Une date est proposée quand toutes ces conditions sont réunies : son jour de la semaine figure dans `delivery_days`, elle se situe à au moins `lead_days` jours et à au plus `max_days_ahead` jours, et ce n’est pas une date bloquée. Un créneau cesse d’être proposé pour une date dès qu’il a reçu `max_orders` commandes pour cette date.
 
-Ces quatre tests s’appliquent quand le **calendrier est construit**. La vérification faite sur la sélection **envoyée** est plus étroite : elle exige une date lisible qui n’est pas passée, et un créneau qui existe pour ce jour de la semaine, n’est pas bloqué et a encore de la place. Le délai minimum, la fenêtre de réservation et la liste des jours de livraison ne sont pas revérifiés à ce stade (voir les limites plus bas).
-
-Les dates sont calculées en UTC et non dans le fuseau horaire configuré de la boutique : une boutique éloignée d’UTC peut donc voir la première date proposée changer à une heure qui n’est pas minuit, heure locale.
+Ces quatre tests s’appliquent quand le **calendrier est construit**. La vérification faite sur la sélection **envoyée** exige une date lisible qui n’est pas passée, et un créneau qui existe pour ce jour de la semaine, n’est pas bloqué et a encore de la place ; `lead_days` et `max_days_ahead` y sont aussi revérifiés, et les dates sont déterminées dans le fuseau horaire de la boutique (voir le changement consigné plus bas).
 
 ## Dates bloquées {#blackout-dates}
 

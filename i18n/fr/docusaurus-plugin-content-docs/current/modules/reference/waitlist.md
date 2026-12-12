@@ -64,6 +64,8 @@ Toutes les routes sont dans `aiowc/v1` et répondent avec l’enveloppe `{ succe
 | GET | `/waitlist/my-items` | Les inscriptions de l’utilisateur connecté. | Utilisateur connecté | – |
 | GET | `/waitlist/entries` | Une page d’inscriptions, éventuellement restreinte par `product_id`. `per_page` est plafonné à 50, 20 par défaut. | `manage_woocommerce` | – |
 | POST | `/waitlist/notify-all` | Écrit à toutes les personnes qui attendent un produit. Envoie immédiatement ; renvoie `sent` et `failed`. | `manage_woocommerce` | `product_id` |
+| GET | `/waitlist/settings` | Lit les réglages. | `manage_woocommerce` | – |
+| PUT / PATCH / POST | `/waitlist/settings` | Met à jour les réglages. | `manage_woocommerce` | – |
 
 `notify-all` ne fait rien et renvoie zéro si le produit n’est pas en stock au moment où la route s’exécute.
 

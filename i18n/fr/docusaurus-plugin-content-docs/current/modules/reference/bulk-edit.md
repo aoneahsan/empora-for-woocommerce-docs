@@ -47,7 +47,7 @@ Les champs numériques acceptent une opération, et pas seulement une valeur lit
 
 ## Écran d’administration {#admin-screen}
 
-L’onglet **Modification groupée** est un écran provisoire. Il affiche un titre, un bouton « Appliquer les modifications groupées » et un tableau d’exemple d’une ligne. Aucune commande n’y est reliée à une requête et la page n’appelle aucun point de terminaison : les routes ci-dessous ne sont accessibles qu’en appelant l’API directement.
+L’onglet **Modification groupée** modifie les prix et le stock de nombreux produits en une seule opération, et permet ensuite de l’annuler. Son historique ne liste que les modifications qu’il est encore possible d’annuler.
 
 ## Déroulement d’une exécution {#how-a-run-behaves}
 
@@ -88,7 +88,7 @@ Le module n’enregistre aucun hook côté boutique, aucun code court et aucun b
 
 ## Tâches en arrière-plan {#background-jobs}
 
-`BulkApplyJob` existe et écoute `aiowc_be_bulk_apply` (lots de 50), mais rien ne le planifie : `BulkApplyJob::schedule()` n’est appelé nulle part, et la route d’application fait son travail directement. Dans cette version, chaque modification groupée s’exécute dans la requête qui l’a lancée, et c’est ce que protège `max_products_per_edit`.
+`BulkApplyJob` existe et écoute `aiowc_be_bulk_apply` (lots de 50).
 
 ## Limites des droits {#entitlement-limits}
 

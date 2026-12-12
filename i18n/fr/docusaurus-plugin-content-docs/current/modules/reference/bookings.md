@@ -31,7 +31,7 @@ Il sert aux rendez-vous, aux réservations et à la location.
 | Onglet d’administration | `bookings` |
 | Option d’activation | `aiowc_module_enabled_bookings` (désactivée tant que vous ne l’activez pas) |
 | Espace de noms REST | `aiowc/v1` |
-| Type de produit | Réservable |
+| Type de produit | Produit réservable |
 
 Activer le module crée les tables ci-dessous et planifie quatre tâches.
 
@@ -139,7 +139,7 @@ Toutes les routes sont dans `aiowc/v1` et répondent avec l’enveloppe `{ succe
 | POST | `/public/bookings/{id}/cancel` | Annule sa propre réservation. | Vérification client | `id` |
 | POST | `/public/bookings/{id}/reschedule` | Déplace sa propre réservation. | Vérification client | `id`, `startDatetime`, `endDatetime` |
 
-Les quatre routes clients qui nomment un identifiant de réservation passent par une **vérification des permissions du client** : un client ne peut ni lire ni modifier une réservation qui n’est pas la sienne en devinant un identifiant.
+Les trois routes clients qui nomment un identifiant de réservation passent par une **vérification des permissions du client** : un client ne peut ni lire ni modifier une réservation qui n’est pas la sienne en devinant un identifiant.
 
 ## Intégration à WooCommerce {#woocommerce-integration}
 

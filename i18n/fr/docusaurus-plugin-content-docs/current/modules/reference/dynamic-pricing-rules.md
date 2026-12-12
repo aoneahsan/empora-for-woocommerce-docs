@@ -68,7 +68,7 @@ Le ciblage est relationnel et non en JSON : les produits, les catégories et l
 
 Les règles candidates sont réunies pour le produit et triées par priorité ; ensuite, selon le réglage de cumul, soit **la meilleure s’applique**, soit **toutes se cumulent**. Le résultat est mis en cache sous une clé dérivée du produit, de la variation, du prix de base et du contexte de la requête : deux clients de rôles différents ne partagent donc pas un prix en cache.
 
-Le cache est actualisé par une tâche en arrière-plan et peut être invalidé directement. C’est un cache fondé sur le temps et non sur les événements (voir les limites plus bas).
+Le cache est actualisé par une tâche en arrière-plan et peut être invalidé directement. Créer, modifier ou supprimer une règle l’invalide, et la durée de vie (TTL) est conservée comme filet de sécurité (voir le changement consigné plus bas).
 
 ## Écran d’administration {#admin-screen}
 
@@ -82,14 +82,12 @@ Toutes les routes sont dans `aiowc/v1` et répondent avec l’enveloppe `{ succe
 | --- | --- | --- | --- | --- |
 | GET | `/pricing-rules` | Toutes les règles. | `manage_woocommerce` | – |
 | POST | `/pricing-rules` | Crée une règle. | `manage_woocommerce` | – |
-| PUT | `/pricing-rules/{id}` | Met à jour une règle. | `manage_woocommerce` | `id` |
+| PUT, PATCH, POST | `/pricing-rules/{id}` | Met à jour une règle. | `manage_woocommerce` | `id` |
 | DELETE | `/pricing-rules/{id}` | Supprime une règle. | `manage_woocommerce` | `id` |
 | GET | `/pricing-rules/{id}/usage` | Combien de fois la règle s’est appliquée. | `manage_woocommerce` | `id` |
 | POST | `/pricing-rules/calculate` | Calcule le prix d’un produit selon les règles actuelles. | Publique, avec limite de débit | `product_id` |
 
 `/calculate` est public et limité en débit, pour que la page produit puisse afficher en direct le prix du palier quand le client change la quantité.
-
-Contrairement à la plupart des modules, la route de mise à jour n’enregistre **que `PUT`**, ni `PATCH` ni `POST` : un client qui suppose `PATCH` recevra une 404.
 
 ## Intégration à WooCommerce {#woocommerce-integration}
 

@@ -44,7 +44,7 @@ Les deux réglages d’affichage sont lus une seule fois, à l’enregistrement 
 
 ## Écran d’administration {#admin-screen}
 
-L’onglet **Badges** est un écran provisoire. Il affiche un titre, un bouton « Ajouter un badge » et un tableau d’une ligne montrant un badge d’exemple « Hot Sale ». Aucune commande n’est reliée à une requête, et la page n’appelle aucun point de terminaison : les routes des badges, des règles et des attributions ci-dessous ne sont accessibles qu’en appelant l’API directement.
+L’onglet **Badges** liste tous les badges de la boutique, avec les règles qui les attribuent. Créez un badge, puis ajoutez une règle pour qu’il apparaisse sur les bons produits.
 
 ## Fiches des badges {#badge-records}
 

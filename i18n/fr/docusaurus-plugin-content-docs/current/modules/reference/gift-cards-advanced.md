@@ -71,7 +71,7 @@ Un visuel se compose d’un nom, d’une URL d’image, d’un modèle HTML, d�
 
 ## Écran d’administration {#admin-screen}
 
-L’onglet **Cartes cadeaux (avancé)** liste les cartes émises, permet d’en émettre une directement et gère les visuels.
+L’onglet **Cartes cadeaux et bons d’achat** liste les cartes émises, permet d’en émettre une directement et gère les visuels.
 
 ## Points de terminaison de l’API REST {#rest-api-endpoints}
 

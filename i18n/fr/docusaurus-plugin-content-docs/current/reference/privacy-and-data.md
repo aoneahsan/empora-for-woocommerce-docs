@@ -29,7 +29,7 @@ Les données personnelles des clients, le détail des commandes, votre catalogue
 ## 2. Envoi de fichiers et de médias (fonctions premium uniquement) {#2-file--media-uploads-premium-features-only}
 
 - **Point de terminaison :** `https://fileshub.zaions.com`
-- **De quoi il s’agit :** FilesHub, un **produit associé exploité par Zaions**, la même organisation qui publie Empora, et non un fournisseur tiers. Il conserve les médias qu’un module premium génère ou qu’un administrateur envoie, et il expédie les e-mails transactionnels de l’extension.
+- **De quoi il s’agit :** FilesHub, un **produit associé exploité par Zaions**, la même organisation qui publie Empora, et non un fournisseur tiers. Il conserve les médias qu’un module premium génère ou qu’un administrateur envoie.
 - **Quand :** uniquement quand un administrateur utilise une fonction qui envoie des médias : factures PDF, images de cartes cadeaux ou pièces jointes d’import et d’export. Rien n’est envoyé avec le noyau gratuit, et rien n’est envoyé en arrière-plan.
 - **Données envoyées :** le fichier que vous choisissez d’envoyer, plus un jeton d’authentification qui identifie le site. Aucune fiche client et aucune donnée de commande ne passent par ce chemin.
 - **Pour refuser :** n’activez pas les modules premium qui envoient des fichiers. Ils sont désactivés par défaut.

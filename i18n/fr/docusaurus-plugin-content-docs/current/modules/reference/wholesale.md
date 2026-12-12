@@ -15,8 +15,6 @@ Le module Vente en gros donne aux clients professionnels approuvés leurs propre
 
 Il s’adresse aux boutiques qui vendent à la fois au grand public et aux professionnels à partir d’un même catalogue.
 
-L’API REST qui sous-tend tout cela est complète. L’écran d’administration ne l’est pas : lisez [Écran d’administration](#admin-screen) avant de vous organiser autour de lui.
-
 ## Disponibilité {#availability}
 
 | Élément | Valeur |
@@ -27,7 +25,6 @@ L’API REST qui sous-tend tout cela est complète. L’écran d’administratio
 | Onglet d’administration | `wholesale`, dans **Fidélité et clients** |
 | Option d’activation | `aiowc_module_enabled_wholesale` (désactivée tant que vous ne l’activez pas) |
 | Espace de noms REST | `aiowc/v1` |
-| Problème consigné | « page d’administration déclarée inerte par l’audit d’août » |
 
 Activer le module crée les trois tables ci-dessous, enregistre les valeurs par défaut et planifie la tâche de synchronisation des prix via Action Scheduler, dans le groupe `aiowc-wholesale`. Le désactiver annule cette tâche.
 

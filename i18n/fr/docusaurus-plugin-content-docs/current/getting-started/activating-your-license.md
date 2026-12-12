@@ -25,8 +25,8 @@ Achetez une formule sur le site du produit : [empora.aoneahsan.com/pricing](ht
 ## Activer dans WordPress {#activate-inside-wordpress}
 
 1. Allez dans **Empora → Formule**.
-2. Collez votre clé de licence.
-3. Cliquez sur **Activer**.
+2. Collez votre clé de licence dans le champ **Clé API**.
+3. Cliquez sur **Activer la licence**.
 
 L’extension appelle le serveur de licences pour activer la clé sur ce site. En cas de succès, la page **Licence** affiche :
 
@@ -54,7 +54,7 @@ Consultez la [référence de l’API de licence](/reference/license-api) pour le
 
 Vous pouvez associer une licence à plusieurs sites, dans la limite de votre formule. Pour libérer une place :
 
-- **Depuis WordPress :** **Empora → Formule → Désactiver** sur le site à libérer.
+- **Depuis WordPress :** **Empora → Formule → Désactiver la licence** sur le site à libérer.
 - **Depuis votre compte :** [empora.aoneahsan.com/dashboard/license](https://empora.aoneahsan.com/dashboard/license) → désactivez un site dans la liste des sites connectés.
 
 ## Résoudre les problèmes d’activation {#troubleshooting-activation}

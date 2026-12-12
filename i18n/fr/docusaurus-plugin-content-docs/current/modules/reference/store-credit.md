@@ -99,7 +99,7 @@ Créées par `Schema/DatabaseSchema.php` à l’activation du module.
 
 ## Intégration à WooCommerce {#woocommerce-integration}
 
-`CreditDisplayHandler` ajoute un bandeau de solde au panier et au paiement, une page **Avoir boutique** dans Mon compte, une option d’avoir dans le récapitulatif de la commande au paiement, le solde dans les e-mails de commande, et l’avoir utilisé sur la page de détail de la commande. Chaque groupe dépend de son propre réglage d’affichage.
+`CreditDisplayHandler` ajoute un bandeau de solde au panier et au paiement, une page **Avoir boutique** dans Mon compte, une option d’avoir dans le récapitulatif de la commande au paiement, et l’avoir utilisé dans les e-mails de commande et sur la page de détail de la commande. Chaque groupe dépend de son propre réglage d’affichage.
 
 | Hook | Ajoute |
 | --- | --- |

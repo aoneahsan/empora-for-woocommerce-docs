@@ -11,7 +11,7 @@ format: md
 ---
 ## Présentation {#overview}
 
-Le module Chat en direct traite les conversations d’assistance client dans WordPress, et non par un service de chat tiers. Les visiteurs ouvrent une conversation depuis un widget affiché sur la boutique ; l’équipe y répond depuis l’écran d’administration de l’extension. Les messages sont relevés par interrogation périodique, pas par une connexion WebSocket : aucun service temps réel externe n’intervient, et rien d’une conversation ne quitte le site.
+Le module Chat en direct traite les conversations d’assistance client dans WordPress, et non par un service de chat tiers. Les visiteurs ouvrent une conversation depuis un widget affiché sur la boutique ; l’équipe y répond depuis l’écran d’administration de l’extension. Les messages sont relevés par interrogation périodique, pas par une connexion WebSocket : aucun service temps réel externe n’intervient, et une conversation reste sur le site. La seule exception est le formulaire hors ligne : ses messages sont envoyés à `offline_email`, ou à l’adresse e-mail d’administration du site quand ce réglage est vide.
 
 C’est un module premium. Activez-le depuis **Empora → Modules** dès que votre licence inclut `livechat` ; son activation crée ses trois tables et enregistre les réglages par défaut.
 

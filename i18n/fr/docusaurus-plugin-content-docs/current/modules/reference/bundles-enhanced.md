@@ -64,7 +64,7 @@ Un lot peut porter des règles dans sa propre table, chacune étant un type de r
 
 ## Écran d’administration {#admin-screen}
 
-L’onglet **Lots (amélioré)** liste les lots avec une pagination, les crée et les modifie, et gère les articles de chaque lot. Les suppressions sont confirmées avant d’avoir lieu, et la liste a des états explicites (vide, en attente, en erreur) au lieu d’un tableau vide pendant le chargement.
+L’onglet **Lots de produits** liste les lots avec une pagination, les crée et les modifie, et gère les articles de chaque lot. Les suppressions sont confirmées avant d’avoir lieu, et la liste a des états explicites (vide, en attente, en erreur) au lieu d’un tableau vide pendant le chargement.
 
 Le module ajoute aussi un panneau à l’**écran de modification du produit** de WooCommerce : un lot peut ainsi se configurer depuis le produit auquel il appartient.
 

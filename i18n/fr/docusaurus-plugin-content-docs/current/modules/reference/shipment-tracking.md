@@ -26,7 +26,7 @@ Le module Suivi des expéditions permet aux marchands d’ajouter des informatio
 
 ### Fonctionnalités d’administration {#admin-features}
 
-- **Boîte méta de commande** : une boîte méta compatible HPOS sur l’écran de modification de la commande
+- **Panneau de commande** : un panneau « Suivi des expéditions » sur l’écran de modification de la commande, sous l’adresse de livraison (compatible HPOS)
 - **Page du tableau de bord d’administration** : une interface de gestion centrale à 4 onglets :
   - **Vue d’ensemble** : les statistiques et l’activité de suivi récente
   - **Transporteurs** : la gestion des transporteurs par défaut et personnalisés
@@ -52,7 +52,7 @@ includes/Modules/ShipmentTracking/
 │   ├── EmailHandler.php                # Email injection
 │   └── AccountHandler.php              # My Account display
 ├── Admin/
-│   └── OrderMetaBox.php                # Order edit screen meta box
+│   └── OrderMetaBox.php                # Order edit screen panel
 ├── Jobs/
 │   └── TrackingCleanupJob.php          # Cleanup orphaned entries
 └── Rest/
@@ -134,9 +134,9 @@ Tous les points de terminaison exigent la capacité `manage_woocommerce`.
 
 ### Réglages des e-mails {#email-settings}
 
-- **Inclure dans l’e-mail de commande terminée** : ajoute les informations de suivi à l’e-mail de commande terminée
-- **Inclure dans l’e-mail de commande expédiée** : ajoute le suivi à l’e-mail de l’état expédié
-- **Inclure dans l’e-mail de commande en cours** : ajoute le suivi à l’e-mail de commande en cours
+- **E-mail de commande terminée** : ajoute le suivi à l’e-mail de commande terminée
+- **E-mail de commande expédiée** : ajoute le suivi à l’e-mail de commande expédiée (si vous utilisez l’état expédié)
+- **E-mail de commande en cours** : ajoute le suivi à l’e-mail de commande en cours
 
 ### Réglages d’affichage {#display-settings}
 
@@ -151,7 +151,7 @@ Tous les points de terminaison exigent la capacité `manage_woocommerce`.
 
 1. Allez dans WooCommerce > Commandes
 2. Modifiez une commande
-3. Repérez la boîte méta « Suivi des expéditions »
+3. Repérez le panneau « Suivi des expéditions » sous l’adresse de livraison
 4. Choisissez un transporteur, saisissez le numéro de suivi et, si vous le souhaitez, la date d’expédition
 5. Cliquez sur « Ajouter le suivi »
 

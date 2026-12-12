@@ -129,6 +129,5 @@ Le module signale un avertissement quand ses tables manquent ou que WooCommerce 
 
 ## Limites connues {#known-gaps}
 
-- Le tableau des offres de l’administration lit une structure de réponse que la route ne renvoie pas : il est donc toujours vide.
-- Le bouton « Créer une offre » renvoie vers un type de produit qui n’existe pas ; il n’existe aucune interface pour créer, modifier ou supprimer des offres, ni d’écran pour les tests A/B ou les statistiques.
+- **Créer une offre** ouvre un formulaire qui crée une offre ; l’administration ne permet ni de la modifier ni de la supprimer, et ne propose aucun écran de tests A/B ni de statistiques.
 - `fbt_algorithm` est stocké et renvoyé, mais ne sélectionne aucun algorithme : les suggestions « Souvent achetés ensemble » viennent des offres dont les produits déclencheurs correspondent, quelle que soit la valeur.

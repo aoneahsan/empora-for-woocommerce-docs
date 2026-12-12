@@ -78,7 +78,7 @@ Toutes les routes sont dans `aiowc/v1`. « Gestion » signifie `manage_wooco
 | GET | `/invoicing/settings` | Lit les réglages ci-dessus. | – | Gestion |
 | PUT / PATCH / POST | `/invoicing/settings` | Met à jour les réglages ci-dessus. | – | Gestion |
 
-La route de téléchargement a son propre contrôle : un utilisateur qui a `manage_woocommerce` est autorisé ; sinon, l’appelant doit être connecté et la facture doit exister. Un appelant anonyme est refusé avec une erreur 401.
+La route de téléchargement a son propre contrôle : un utilisateur qui a `manage_woocommerce` est autorisé ; sinon, l’appelant doit être connecté, et la facture doit exister et concerner une commande qui lui appartient. Un appelant anonyme est refusé avec une erreur 401, une facture introuvable avec une erreur 404, et une facture liée à la commande de quelqu’un d’autre avec une erreur 403.
 
 ## Intégration à WooCommerce {#woocommerce-integration}
 

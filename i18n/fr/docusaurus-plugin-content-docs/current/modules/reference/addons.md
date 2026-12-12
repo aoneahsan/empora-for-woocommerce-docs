@@ -76,7 +76,7 @@ Un choix peut porter son propre ajustement, comparé à la valeur envoyée et ut
 
 Une option supplémentaire de type fichier envoie le fichier à `/addons/upload`. Le service refuse un fichier plus gros que `max_file_size` et accepte `image/jpeg`, `image/png`, `image/gif`, `image/webp`, `application/pdf` et `text/plain`, ainsi que tout autre type `image/*`. Le type MIME est déduit à nouveau du nom du fichier, au lieu de faire confiance à celui du téléversement.
 
-`allow_file_upload` s’applique là où le formulaire est affiché : quand le réglage est désactivé, le champ d’une option supplémentaire `file` est **entièrement omis** au lieu d’être désactivé, car un champ désactivé et obligatoire ne peut jamais être rempli et bloquerait le paiement. Le réglage régit le formulaire, pas la route : voir les limites plus bas.
+`allow_file_upload` s’applique là où le formulaire est affiché : quand le réglage est désactivé, le champ d’une option supplémentaire `file` est **entièrement omis** au lieu d’être désactivé, car un champ désactivé et obligatoire ne peut jamais être rempli et bloquerait le paiement. La route vérifie le même réglage ; voir le changement consigné plus bas.
 
 Si la boutique a branché un stockage de fichiers, le téléversement lui est confié par le filtre `aiowc_fileshub_store_file` et l’action `aiowc_fileshub_store` ; sinon, le fichier est stocké par la fonction `wp_handle_upload()` de WordPress. Les téléversements qui n’aboutissent jamais à une commande sont supprimés par la tâche de nettoyage.
 

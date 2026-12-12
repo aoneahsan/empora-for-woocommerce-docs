@@ -78,7 +78,7 @@ Une ligne de cache contient une requête, ses résultats et une date d’expirat
 
 ## Écran d’administration {#admin-screen}
 
-L’onglet **Recherche intelligente** compte trois sections : **Suggestions** gère la liste des suggestions, en ajoutant et en retirant des entrées ; **Statistiques** présente l’historique des recherches ; et **Réglages** modifie les neuf réglages ci-dessus, `input_selector` compris. Chacune est conservée dans l’URL : une actualisation ramène à la même section.
+L’onglet **Recherche intelligente** compte trois sections : **Suggestions** gère la liste des suggestions, en ajoutant et en retirant des entrées ; **Ce que les gens recherchent** présente l’historique des recherches ; et **Réglages** modifie les neuf réglages ci-dessus, `input_selector` compris. Chacune est conservée dans l’URL : une actualisation ramène à la même section.
 
 ## Points de terminaison de l’API REST {#rest-api-endpoints}
 

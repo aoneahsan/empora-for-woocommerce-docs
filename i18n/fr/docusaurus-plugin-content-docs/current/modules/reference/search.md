@@ -145,7 +145,7 @@ Le module signale un avertissement quand ses tables manquent ou que WooCommerce 
 ## Limites connues {#known-gaps}
 
 - **Deux modules de recherche sont livrés, et chacun tient son propre index.** Celui-ci et [Recherche de produits intelligente](/modules/reference/smart-search) gèrent chacun un index distinct, un journal de requêtes distinct et une tâche de reconstruction distincte. Faire tourner les deux revient à indexer le catalogue deux fois et à recueillir deux images incomplètes de ce que les clients ont cherché. Une boutique devrait en choisir un.
-- La tâche de nettoyage du journal n’a **aucun réglage de conservation** : contrairement aux deux modules de statistiques, la durée de conservation des journaux de recherche n’est pas proposée comme option.
+- La tâche de nettoyage du journal n’a **aucun réglage de conservation** : contrairement à [Recherche de produits intelligente](/modules/reference/smart-search) et à [Filtres de produits avancés](/modules/reference/filters-advanced), qui ont chacun un réglage `analytics_retention`, la durée de conservation des journaux de recherche n’est pas proposée comme option.
 - Les requêtes de recherche sont stockées avec un identifiant de session et, pour les clients connectés, un identifiant d’utilisateur. Ce sont des données comportementales sur des personnes identifiables, qui ont leur place dans la politique de confidentialité de la boutique.
 - Il n’existe pas de filtre de pertinence : l’ordre des résultats ne peut donc être influencé que par le poids de chaque ligne de l’index.
 - `weight` figure sur la ligne d’index, mais aucune route ni aucun écran ne permet de le définir : mettre un produit en avant oblige à écrire directement dans la table.

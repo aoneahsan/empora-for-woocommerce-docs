@@ -66,7 +66,7 @@ Importez par ASIN (un à la fois ou jusqu’à dix ensemble, chacun avec son pro
 ## Sur la boutique {#on-the-storefront}
 
 - **Bouton d’achat** : il passe d’abord par votre site, qui compte le clic, puis envoie le visiteur sur la page Amazon du produit. Seule une adresse sécurisée d’une place de marché Amazon est suivie.
-- **Prix** : affiché avec « Prix relevé le » et l’heure à laquelle il a été récupéré. Une fois plus ancien que le réglage `price_cache_hours`, il est remplacé par « Voir le prix actuel sur Amazon » ; un article qu’Amazon indique comme indisponible affiche « Actuellement indisponible sur Amazon ».
+- **Prix** : affiché avec « Prix vérifié » et l’heure à laquelle il a été récupéré. Une fois plus ancien que le réglage `price_cache_hours`, il est remplacé par « Voir le prix actuel sur Amazon » ; un article qu’Amazon indique comme indisponible affiche « Actuellement indisponible sur Amazon ».
 - **Image** : l’image Amazon est utilisée quand le produit n’a pas d’image propre.
 
 ## Points de terminaison de l’API REST {#rest-api-endpoints}

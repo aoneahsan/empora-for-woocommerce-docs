@@ -165,7 +165,7 @@ Porte-monnaie et Avoir boutique sont deux registres distincts, et non deux versi
 | Synchronisation avec Square | `square` |
 
 :::note
-Voilà le catalogue complet : 82 modules, 8 gratuits et 74 premium. Tous les modules ne font pas partie de toutes les formules. La liste qui fait foi pour ce que **votre** licence débloque est toujours la liste des droits, dans **Empora → Réglages → Licence**.
+Voilà le catalogue complet : 82 modules, 8 gratuits et 74 premium. Tous les modules ne font pas partie de toutes les formules. La liste qui fait foi pour ce que **votre** licence débloque est toujours la liste des droits, dans **Empora → Formule**.
 :::
 
 ## Ensuite {#next}
