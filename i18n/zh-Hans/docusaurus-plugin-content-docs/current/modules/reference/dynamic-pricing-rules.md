@@ -68,7 +68,7 @@ format: md
 
 模块为商品收集候选规则，按优先级排序，然后根据叠加设置，要么**只应用最优的一条**，要么**全部叠加**。结果会以由商品、变体、基础价格和请求上下文派生的键缓存起来，因此角色不同的两位顾客不会共用同一个缓存价格。
 
-缓存由后台任务刷新，也可以直接让它失效。它是基于时间的缓存，而不是基于事件的缓存，详见下文的限制。
+缓存由后台任务刷新，也可以直接让它失效。创建、更新或删除规则时，缓存都会随之失效，TTL 则保留为兜底（见下文记录的变更）。
 
 ## 管理界面 {#admin-screen}
 
@@ -82,14 +82,12 @@ format: md
 | --- | --- | --- | --- | --- |
 | GET | `/pricing-rules` | 所有规则。 | `manage_woocommerce` | – |
 | POST | `/pricing-rules` | 创建规则。 | `manage_woocommerce` | – |
-| PUT | `/pricing-rules/{id}` | 更新规则。 | `manage_woocommerce` | `id` |
+| PUT, PATCH, POST | `/pricing-rules/{id}` | 更新规则。 | `manage_woocommerce` | `id` |
 | DELETE | `/pricing-rules/{id}` | 删除规则。 | `manage_woocommerce` | `id` |
 | GET | `/pricing-rules/{id}/usage` | 规则应用过多少次。 | `manage_woocommerce` | `id` |
 | POST | `/pricing-rules/calculate` | 按当前规则计算商品价格。 | 公开，有速率限制 | `product_id` |
 
 `/calculate` 是公开的，有速率限制，这样顾客更改数量时，商品页面就能实时显示阶梯价格。
-
-与这里的大多数模块不同，更新路由**只注册了 `PUT`**，没有 `PATCH` 或 `POST`，因此默认使用 `PATCH` 的客户端会得到 404。
 
 ## WooCommerce 集成 {#woocommerce-integration}
 

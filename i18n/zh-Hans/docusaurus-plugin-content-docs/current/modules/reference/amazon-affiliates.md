@@ -66,7 +66,7 @@ Amazon 要求您告知访客：您会从符合条件的购买中赚取收入。�
 ## 店面上的显示 {#on-the-storefront}
 
 - **购买按钮**：先经过您的网站计入点击，再把访客送到该商品的 Amazon 页面。只会跳转到安全的 Amazon 站点地址。
-- **价格**：与“价格截至”及获取时间一起显示。一旦价格的获取时间超过 `price_cache_hours` 的设置，就会改为显示“在 Amazon 上查看当前价格”；Amazon 列为无货的商品会显示“Amazon 上暂时无货”。
+- **价格**：与“Price checked”（价格查询于）及获取时间一起显示。一旦价格的获取时间超过 `price_cache_hours` 的设置，就会改为显示“在 Amazon 上查看当前价格”；Amazon 列为无货的商品会显示“Amazon 上暂时无货”。
 - **图片**：商品没有自己的图片时，使用 Amazon 的图片。
 
 ## REST API 端点 {#rest-api-endpoints}

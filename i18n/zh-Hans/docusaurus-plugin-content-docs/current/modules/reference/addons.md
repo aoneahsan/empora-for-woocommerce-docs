@@ -76,7 +76,7 @@ format: md
 
 文件类型的附加项会提交到 `/addons/upload`。服务会拒绝大于 `max_file_size` 的文件，接受 `image/jpeg`、`image/png`、`image/gif`、`image/webp`、`application/pdf` 和 `text/plain`，以及其他任何 `image/*` 类型。MIME 类型会根据文件名重新推断，而不是直接相信上传时声明的类型。
 
-`allow_file_upload` 在绘制表单时生效：关闭这个设置后，`file` 附加项的输入框会被**完全跳过**，而不是显示为禁用，因为一个既被禁用又是必填的输入框永远无法填写，会导致无法结账。这个设置控制的是表单，而不是路由，见下文的限制。
+`allow_file_upload` 在绘制表单时生效：关闭这个设置后，`file` 附加项的输入框会被**完全跳过**，而不是显示为禁用，因为一个既被禁用又是必填的输入框永远无法填写，会导致无法结账。路由也会检查同一个设置，见下文记录的变更。
 
 如果商店接入了文件存储，上传的文件会通过 `aiowc_fileshub_store_file` 过滤器和 `aiowc_fileshub_store` 动作交给它；否则由 WordPress 自带的 `wp_handle_upload()` 保存。始终没有进入订单的上传文件会由清理任务删除。
 

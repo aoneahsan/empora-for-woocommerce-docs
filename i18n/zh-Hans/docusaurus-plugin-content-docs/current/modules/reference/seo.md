@@ -23,7 +23,7 @@ format: md
 | 模块键 | `seo` |
 | 设置前缀 | `aiowc_seo_` |
 
-它是这一组中随免费层级提供的两个模块之一。钩子仍然只在 `aiowc_module_enabled_seo` 为 true 时才会注册。
+它是这一组中随免费层级提供的五个模块之一。钩子仍然只在 `aiowc_module_enabled_seo` 为 true 时才会注册。
 
 ## 代码的实际作用 {#what-the-code-does}
 
@@ -67,7 +67,7 @@ add_filter('woocommerce_structured_data_breadcrumblist', '__return_empty_array')
 
 ## 设置 {#settings}
 
-通过 `ModuleSettings` 以 `aiowc_seo_` 前缀读取；默认值来自 `SeoModule::defaults()`。其中三项以 JSON 存储。
+通过 `ModuleSettings` 以 `aiowc_seo_` 前缀读取；默认值来自 `SeoModule::defaults()`。其中两项以 JSON 存储。
 
 | 设置 | 默认值 | 含义 |
 | --- | --- | --- |
@@ -79,6 +79,7 @@ add_filter('woocommerce_structured_data_breadcrumblist', '__return_empty_array')
 | `schema_organization` | JSON：网站名称、首页 URL 和一个空的徽标 | `Organization` 数据图节点 |
 | `sitemap_post_types` | JSON：`["product","post","page"]` | 站点地图涵盖哪些类型 |
 | `auto_redirect_404` | `false` | 记录下来的 404 是否自动变成重定向 |
+| `replace_woo_schema` | `true` | 移除 WooCommerce 自带的商品和面包屑结构化数据，只保留本模块的结构化数据 |
 
 ## 管理界面 {#admin-screen}
 

@@ -78,7 +78,7 @@ PDF 发票与装箱单模块会根据模板为每个订单生成一张单据（�
 | GET | `/invoicing/settings` | 读取上述设置。 | – | 管理 |
 | PUT / PATCH / POST | `/invoicing/settings` | 更新上述设置。 | – | 管理 |
 
-下载路由有自己的检查：拥有 `manage_woocommerce` 权限的用户可以访问；否则调用方必须已登录，而且发票必须存在。匿名调用方会被拒绝，返回 401。
+下载路由有自己的检查：拥有 `manage_woocommerce` 权限的用户可以访问；否则调用方必须已登录，发票必须存在，而且发票所属的订单必须是调用方自己的。匿名调用方会被拒绝并返回 401，发票不存在时返回 404，发票属于他人的订单时返回 403。
 
 ## WooCommerce 集成 {#woocommerce-integration}
 

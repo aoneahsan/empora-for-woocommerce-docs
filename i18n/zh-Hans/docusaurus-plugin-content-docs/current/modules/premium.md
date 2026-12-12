@@ -31,7 +31,7 @@ sidebar_position: 3
 
 ## 税费 {#taxes}
 
-自动计算税费，并提供报表辅助功能（基础和高级），减少手动维护税率表的工作。
+自动计算税费，并提供报表辅助功能，减少手动维护税率表的工作。
 
 ## 库存 {#inventory}
 
@@ -77,7 +77,7 @@ sidebar_position: 3
 
 ## 渠道与营销 {#channels--marketing}
 
-邮件与自动化、短信（以及高级短信）、WhatsApp（以及高级 WhatsApp）、**Klaviyo**、**Instagram 商店**、**Google 商品信息与广告**、**Google 购物数据源**、社交账号登录。它们把您的商店连接到顾客已经在使用的渠道。
+邮件与自动化、短信营销与通知、WhatsApp Cloud 消息、**Klaviyo**、**Instagram 商店**、**Google 商品信息与广告**、**Google 购物数据源**、社交账号登录。它们把您的商店连接到顾客已经在使用的渠道。
 
 ## 多商店与 B2B {#multi-store--b2b}
 

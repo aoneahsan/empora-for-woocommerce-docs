@@ -47,7 +47,7 @@ format: md
 
 ## 管理界面 {#admin-screen}
 
-**批量编辑**标签页只是一个占位页面。它显示一个标题、一个“应用批量更改”按钮，以及一个只有一行的示例表格。页面上没有任何控件连接到请求，页面也不调用任何端点，因此下文的路由只能直接调用 API 来访问。
+**批量编辑**标签页一次操作即可修改多个商品的价格和库存，事后也可以撤销。它的历史记录只列出仍可撤销的编辑。
 
 ## 一次运行的过程 {#how-a-run-behaves}
 
@@ -88,7 +88,7 @@ format: md
 
 ## 后台任务 {#background-jobs}
 
-`BulkApplyJob` 确实存在，并监听 `aiowc_be_bulk_apply`（批量大小 50），但没有任何地方安排它：`BulkApplyJob::schedule()` 没有调用方，应用路由会直接在请求中完成工作。在这个版本中，每次批量编辑都在发起它的请求中运行，`max_products_per_edit` 防范的正是这一点。
+模块包含 `BulkApplyJob`，它监听 `aiowc_be_bulk_apply`（批量大小 50）。
 
 ## 权益限制 {#entitlement-limits}
 

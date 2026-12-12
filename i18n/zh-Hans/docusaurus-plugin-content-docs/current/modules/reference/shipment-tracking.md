@@ -26,7 +26,7 @@ format: md
 
 ### 管理功能 {#admin-features}
 
-- **订单元框**：订单编辑界面上兼容 HPOS 的元框
+- **订单面板**：订单编辑界面上位于收货地址下方的物流跟踪面板（兼容 HPOS）
 - **管理仪表盘页面**：集中管理的界面，包含 4 个标签页：
   - **概览**：统计数据和近期的跟踪动态
   - **物流商**：管理默认物流商和自定义物流商
@@ -52,7 +52,7 @@ includes/Modules/ShipmentTracking/
 │   ├── EmailHandler.php                # Email injection
 │   └── AccountHandler.php              # My Account display
 ├── Admin/
-│   └── OrderMetaBox.php                # Order edit screen meta box
+│   └── OrderMetaBox.php                # Order edit screen panel
 ├── Jobs/
 │   └── TrackingCleanupJob.php          # Cleanup orphaned entries
 └── Rest/
@@ -134,9 +134,9 @@ includes/Modules/ShipmentTracking/
 
 ### 邮件设置 {#email-settings}
 
-- **包含在已完成订单邮件中**：在已完成订单邮件中包含跟踪信息
-- **包含在已发货订单邮件中**：在已发货状态的邮件中包含跟踪信息
-- **包含在处理中订单邮件中**：在处理中订单邮件中包含跟踪信息
+- **已完成订单邮件**：在订单完成邮件中包含跟踪信息
+- **已发货订单邮件**：在已发货订单邮件中包含跟踪信息（如果使用已发货状态）
+- **处理中订单邮件**：在处理中订单邮件中包含跟踪信息
 
 ### 显示设置 {#display-settings}
 
@@ -151,7 +151,7 @@ includes/Modules/ShipmentTracking/
 
 1. 进入 WooCommerce > 订单
 2. 编辑一个订单
-3. 找到“物流跟踪”元框
+3. 找到收货地址下方的“物流跟踪”面板
 4. 选择物流商，输入物流单号，并视需要设置发货日期
 5. 点击“添加跟踪信息”
 

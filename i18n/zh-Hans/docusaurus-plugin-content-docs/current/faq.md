@@ -33,7 +33,7 @@ import PlanTable from '@site/src/components/PlanTable';
 
 ### 哪些数据会发送到外部服务？ {#what-data-is-sent-to-external-services}
 
-默认情况下几乎没有。免费核心版不会发起任何外部请求。高级版的许可证功能只有在您输入密钥时才会联系许可证服务器。各模块的集成（Square、Klaviyo、SMS 等）在您启用之前都处于关闭状态。您的顾客和订单数据会留在您的网站上，除非您主动启用了会发送这些数据的集成。完整说明见[隐私与数据](/reference/privacy-and-data)。
+默认情况下几乎没有。免费核心版不会发起任何外部请求。高级版的许可证功能只在管理员于 **Empora → 套餐**中激活许可证时，以及按计划重新验证时，才会联系许可证服务器。各模块的集成（Square、Klaviyo、SMS 等）在您启用之前都处于关闭状态。您的顾客和订单数据会留在您的网站上，除非您主动启用了会发送这些数据的集成。完整说明见[隐私与数据](/reference/privacy-and-data)。
 
 ### 一个许可证可以用在多个网站上吗？ {#can-i-use-one-license-on-multiple-sites}
 

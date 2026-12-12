@@ -23,7 +23,7 @@ format: md
 | 模块键 | `reviews` |
 | 设置前缀 | `aiowc_rev_` |
 
-它是这一组中随免费层级提供的两个模块之一，其余都属于高级模块。钩子仍然只在 `aiowc_module_enabled_reviews` 为 true 时才会注册。
+它是这一组中随免费层级提供的五个模块之一，其余都属于高级模块。钩子仍然只在 `aiowc_module_enabled_reviews` 为 true 时才会注册。
 
 ## 代码的实际作用 {#what-the-code-does}
 

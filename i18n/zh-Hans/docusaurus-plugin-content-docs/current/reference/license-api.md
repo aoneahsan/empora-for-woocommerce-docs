@@ -33,7 +33,7 @@ sequenceDiagram
   participant S as 许可证服务器
   P->>S: POST /v1/licenses/activate { key, siteUrl }
   S-->>P: { plan, maxSites, entitlements[] }
-  Note over P: 保存权益；解锁高级模块
+  Note over P: 保存权益并解锁高级模块
   loop 定期
     P->>S: POST /v1/licenses/validate { key, siteUrl }
     S-->>P: { valid, entitlements[] }

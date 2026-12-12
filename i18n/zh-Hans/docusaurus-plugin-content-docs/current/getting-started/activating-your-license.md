@@ -25,8 +25,8 @@ import PlanTable from '@site/src/components/PlanTable';
 ## 在 WordPress 中激活 {#activate-inside-wordpress}
 
 1. 打开 **Empora → 套餐**。
-2. 粘贴您的许可证密钥。
-3. 点击**激活**。
+2. 将您的许可证密钥粘贴到 **API 密钥**字段中。
+3. 点击**激活许可证**。
 
 插件会请求许可证服务器，为此网站激活该密钥。成功后，**许可证**页面会显示：
 
@@ -54,7 +54,7 @@ import PlanTable from '@site/src/components/PlanTable';
 
 一个许可证可以连接多个网站，最多不超过套餐的上限。要空出一个名额：
 
-- **在 WordPress 中**：在您要释放的网站上，点击 **Empora → 套餐 → 停用**。
+- **在 WordPress 中**：在您要释放的网站上，点击 **Empora → 套餐 → 停用许可证**。
 - **在您的账户中**：[empora.aoneahsan.com/dashboard/license](https://empora.aoneahsan.com/dashboard/license) → 在已连接网站列表中停用一个网站。
 
 ## 激活问题排查 {#troubleshooting-activation}

@@ -26,7 +26,7 @@ Empora 自己的套餐见[价格页面](/pricing)。
 
 Empora 无法导入 Merchant（免费，WordPress.org）的设置。您需要逐个模块重新输入，因此最稳妥的做法是先在商店的测试副本上迁移。
 
-1. 列出您在 Merchant（免费，WordPress.org）中用到的功能：上面的表格可以作为起点，您自己的设置页面才是完整清单。
+1. 列出您在 Merchant（免费，WordPress.org）中用到的功能：[模块参考](/modules/reference)可以作为起点，您自己的设置页面才是完整清单。
 2. 在测试副本上[安装 Empora](/getting-started/installation)。
 3. 如果某项功能需要付费模块，请[激活许可证](/getting-started/activating-your-license)。
 4. 为这些功能[启用并配置](/modules/configuring-modules)对应的模块，边配置边填入您的设置。

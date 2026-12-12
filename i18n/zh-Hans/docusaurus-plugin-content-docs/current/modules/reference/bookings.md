@@ -139,7 +139,7 @@ format: md
 | POST | `/public/bookings/{id}/cancel` | 取消自己的预订。 | 顾客检查 | `id` |
 | POST | `/public/bookings/{id}/reschedule` | 为自己的预订改期。 | 顾客检查 | `id`、`startDatetime`、`endDatetime` |
 
-四个带有预订 ID 的顾客路由都会执行**顾客权限检查**，因此顾客无法通过猜测 ID 来读取或修改不属于自己的预订。
+三个带有预订 ID 的顾客路由都会执行**顾客权限检查**，因此顾客无法通过猜测 ID 来读取或修改不属于自己的预订。
 
 ## WooCommerce 集成 {#woocommerce-integration}
 
