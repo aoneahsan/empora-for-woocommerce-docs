@@ -65,6 +65,8 @@ The free core is unaffected by any of that: eight modules, no licence, no accoun
 - [Activate your licence](https://empora-docs.aoneahsan.com/getting-started/activating-your-license/)
 - [Browse all 82 modules](https://empora-docs.aoneahsan.com/modules/reference/)
 - [Plans & pricing](https://empora-docs.aoneahsan.com/pricing/)
+- [Search the list of every page on this site](https://empora-docs.aoneahsan.com/sitemap/)
+- [Fix a module that won’t show or a licence that won’t activate](https://empora-docs.aoneahsan.com/troubleshooting/)
 
 ## Installation
 
@@ -207,6 +209,7 @@ If you have a licence, [activate it](https://empora-docs.aoneahsan.com/getting-s
 - [All modules](https://empora-docs.aoneahsan.com/modules/overview/) — the full catalogue.
 - [Configuring modules](https://empora-docs.aoneahsan.com/modules/configuring-modules/) — how enable/disable and per-module settings work.
 - [Product Filters guide](https://empora-docs.aoneahsan.com/guides/product-filters/) — a deeper walkthrough.
+- [Ask the team for help](https://empora-docs.aoneahsan.com/support/) — where to write and what to put in the message.
 
 ## Activating Your Licence
 
@@ -616,6 +619,9 @@ Record carts left before checkout and email the shopper a link that restores it,
 The Abandoned Cart Recovery module records carts that shoppers leave without checking out and emails those shoppers a link that restores the cart, optionally with a single-use WooCommerce coupon. The follow-up runs on a schedule the store owner sets.
 
 It is for stores that want to chase unfinished checkouts without adding an external service. Capture, scheduling, sending and cleanup all run inside the store's own WordPress installation, and the mail goes out through `wp_mail`.
+
+It sends cart reminders and nothing else. To email customers after other events, such as a first order, a refund or a
+product coming back into stock, build a workflow in [Email & Automations](https://empora-docs.aoneahsan.com/modules/reference/email-automation/).
 
 ### Availability
 
@@ -1225,6 +1231,9 @@ refused with a `not_connected` response, and no request is ever sent to Amazon.
 
 It is a premium module. Enable it from **Empora → Modules** once your licence includes `amazon-affiliates`;
 enabling it creates its clicks table and schedules its two jobs.
+
+These links send shoppers to Amazon. To pay people who send shoppers to your own store, see
+[running your own affiliate programme](https://empora-docs.aoneahsan.com/modules/reference/affiliates-advanced/).
 
 ### Availability
 
@@ -2168,6 +2177,9 @@ The discount is expressed on the bundle: a percentage off, a fixed amount off, o
 The cart treats a bundle as a group: the child lines are tied to their parent, removing the parent removes the children, and the bundle's own quantity control governs the whole group.
 
 It is for stores selling kits, hampers and build-your-own sets.
+
+A bundle is a product of its own. To offer one more item beside a product, under the cart or at checkout, use
+[Sales Funnels & Upsells](https://empora-docs.aoneahsan.com/modules/reference/upsells/) instead.
 
 ### Availability
 
@@ -3114,6 +3126,9 @@ Slots are weekly templates rather than dated rows: a slot says "Tuesdays, 09:00 
 
 It is for stores that deliver themselves and need to control when.
 
+Delivery records when an order should arrive, not where the parcel is. To put a carrier and a tracking number in the
+order emails and the customer’s account, add [Shipment Tracking](https://empora-docs.aoneahsan.com/modules/reference/shipment-tracking/).
+
 ### Availability
 
 | Item            | Value                                                   |
@@ -3869,7 +3884,6 @@ Provide store owners with customizable email templates and automation workflows 
 
 ### Available Plans
 
-- Professional
 - Business
 - Enterprise
 
@@ -5235,6 +5249,9 @@ and a daily low-stock alert email.
 It is a premium module. Enable it from **Empora → Modules** once your licence includes `inventory`; enabling
 it creates its three tables and seeds its settings.
 
+To find a product by scanning its box, add [Barcode & SKU Management](https://empora-docs.aoneahsan.com/modules/reference/barcode/). It stores one code
+per product or variation and looks the product up from a scan.
+
 ### Availability
 
 | Item            | Value                                                 |
@@ -5613,6 +5630,9 @@ or to the site's admin address when that is empty.
 It is a premium module. Enable it from **Empora → Modules** once your licence includes `livechat`; enabling
 it creates its three tables and writes the default settings.
 
+Chats here start and stay on your site. To message customers on WhatsApp, with your own Business account, use
+[WhatsApp Cloud Messaging](https://empora-docs.aoneahsan.com/modules/reference/whatsapp-advanced/).
+
 ### Availability
 
 | Item            | Value                                                |
@@ -5776,6 +5796,9 @@ Restrict content and products to members of a tier. A membership ties a WordPres
 period; the module then filters post content, excerpts and WooCommerce product purchasability against
 that membership. It is for stores that sell tiered access — a members' area, member-only products, or
 content released on a schedule.
+
+To limit how many times a bought file can be downloaded, rather than who can read a page, use
+[Digital Downloads](https://empora-docs.aoneahsan.com/modules/reference/digital-downloads/).
 
 ### Tier and entitlement
 
@@ -7391,6 +7414,9 @@ products in a quote basket, submits a request, exchanges messages with the shop,
 prices. An accepted quote is converted into a real WooCommerce order. It is for trade, wholesale and
 made-to-order stores.
 
+If trade customers always pay the same lower price, there is nothing to negotiate:
+[Wholesale](https://empora-docs.aoneahsan.com/modules/reference/wholesale/) shows it to them as soon as they sign in.
+
 ### Tier and entitlement
 
 | Field           | Value       |
@@ -7820,6 +7846,9 @@ Give each customer a referral code, attribute signups and orders back to the ref
 Give each customer a referral code, attribute signups and orders back to whoever sent them, and record a
 reward for the referrer. It is for shops that want customers recruiting customers, with a leaderboard and
 optional tiers.
+
+To pay partners who promote the shop, rather than reward customers who bring friends, use
+[Affiliates](https://empora-docs.aoneahsan.com/modules/reference/affiliates-advanced/). It keeps a commission balance and payout requests for each partner.
 
 ### Tier and entitlement
 
@@ -9925,6 +9954,9 @@ It is for stores that already have a Twilio account. The module holds no credent
 
 Inbound messages are handled as well: a customer texting a registered keyword to the sending number can opt in, opt out, or be answered with a coupon code or a fixed reply.
 
+If your customers would rather get order updates on WhatsApp, that is a separate module with its own account and message
+templates: [WhatsApp Cloud Messaging](https://empora-docs.aoneahsan.com/modules/reference/whatsapp-advanced/).
+
 ### Availability
 
 | Item            | Value                                                     |
@@ -11217,6 +11249,9 @@ It also keeps its own table of location-based tax rules, and exposes a calculati
 
 It is for stores selling business-to-business, or across EU borders, where some customers must not be charged tax and the store needs an auditable record of why.
 
+The monthly report covers tax only. Sales, customer and stock figures are in
+[Advanced Reports & Analytics](https://empora-docs.aoneahsan.com/modules/reference/reporting/).
+
 ### Availability
 
 | Item            | Value                                                     |
@@ -12303,6 +12338,9 @@ It is for stores where people browse long before they buy, and where a saved-ite
 
 This is a free-tier module: it is granted by the default entitlements, so it works without a licence.
 
+For shoppers choosing between a few similar products, the free
+[Product Compare](https://empora-docs.aoneahsan.com/modules/reference/compare/) module puts them side by side.
+
 ### Availability
 
 | Item            | Value                                                 |
@@ -12502,7 +12540,7 @@ The headline premium modules:
 
 ### Advanced Shipping
 
-Weight-, destination-, and tier-based rates plus complex shipping logic that goes well beyond WooCommerce's built-in flat/free rates. Pairs with **Table-Rate Shipping** and **Shipping Rules** for fine-grained control, and **Shipment Tracking** for post-purchase visibility.
+Weight-, destination-, and tier-based rates plus complex shipping logic that goes well beyond WooCommerce's built-in flat/free rates. Pairs with **Table-Rate Shipping** and **Shipping Rules** for fine-grained control, and [**Shipment Tracking**](https://empora-docs.aoneahsan.com/modules/reference/shipment-tracking/) for post-purchase visibility.
 
 ### Payments Hub
 
@@ -12518,7 +12556,8 @@ Automated tax calculation and reporting helpers, reducing manual tax table upkee
 held across a shop and a warehouse, transfers between locations with their own lifecycle, an audit log of
 every change with its reason, and a daily low-stock alert email. It is part of the Professional plan's module
 set. Back-in-Stock Notifications and Waitlist cover the customer-facing alerting side separately. Full detail:
-[Advanced Inventory Management](https://empora-docs.aoneahsan.com/modules/reference/inventory/).
+[Advanced Inventory Management](https://empora-docs.aoneahsan.com/modules/reference/inventory/). To find a product from a scan, see
+[generating and scanning barcodes](https://empora-docs.aoneahsan.com/modules/reference/barcode/).
 
 ### Bulk Edit
 
@@ -12530,7 +12569,7 @@ Import/Export itself is free, with the core fields. A paid plan moves every prod
 
 ### Reports
 
-Extended analytics beyond WooCommerce's defaults: orders-by-day, top products, refund summaries, dashboard widgets, and **scheduled email reports** so you get trends without logging in.
+Extended analytics beyond WooCommerce's defaults: orders-by-day, top products, refund summaries, dashboard widgets, and **scheduled email reports** so you get trends without logging in. The [reports page](https://empora-docs.aoneahsan.com/modules/reference/reporting/) lists all eleven report types and says what an export really produces.
 
 ### Selling models
 
@@ -12542,7 +12581,7 @@ Extended analytics beyond WooCommerce's defaults: orders-by-day, top products, r
 | **Auctions** | Bid-based selling. |
 | **Pre-Orders** | Sell before stock arrives. |
 | **Quotes** | Request-for-quote flows for B2B. |
-| **Digital Downloads** | Enhanced digital product delivery. |
+| [**Digital Downloads**](https://empora-docs.aoneahsan.com/modules/reference/digital-downloads/) | A download link of its own for each file in a paid order, with a limit, an expiry and a log of every attempt. |
 
 ### Conversion & loyalty
 
@@ -12555,16 +12594,17 @@ Extended analytics beyond WooCommerce's defaults: orders-by-day, top products, r
 | **Smart Coupons** | Advanced coupon logic. |
 | **Waitlist / Stock Alerts** | Back-in-stock notifications. |
 | **Abandoned Cart** | Recover incomplete checkouts. |
-| **Referral Program / Affiliates** | Word-of-mouth growth. |
+| [**Referral Program**](https://empora-docs.aoneahsan.com/modules/reference/referral-program/) | A reward for a customer whose friend orders. |
+| [**Affiliates**](https://empora-docs.aoneahsan.com/modules/reference/affiliates-advanced/) | Commission for partners who send you orders, which you pay out yourself. |
 | **Popups** | On-site campaigns with A/B testing. |
 
 ### Channels & marketing
 
-Email Automation, SMS Marketing & Notifications, WhatsApp Cloud Messaging, **Klaviyo**, **Instagram Shop**, **Google Listings & Ads**, **Google Shopping Feed**, Social Login. These connect your store to the channels where customers already are.
+[Email & Automations](https://empora-docs.aoneahsan.com/modules/reference/email-automation/), [SMS Marketing & Notifications](https://empora-docs.aoneahsan.com/modules/reference/sms-advanced/), [WhatsApp Cloud Messaging](https://empora-docs.aoneahsan.com/modules/reference/whatsapp-advanced/), **Klaviyo**, **Instagram Shop**, **Google Listings & Ads**, **Google Shopping Feed**, Social Login. These connect your store to the channels where customers already are.
 
 ### Multi-store & B2B
 
-Multi-Currency, Wholesale pricing, Membership, Vendor Management (multi-vendor marketplaces), Custom Fields, Store Locator.
+Multi-Currency, [Wholesale pricing](https://empora-docs.aoneahsan.com/modules/reference/wholesale/), Membership, Vendor Management (multi-vendor marketplaces), Custom Fields, Store Locator.
 
 :::tip
 The exact modules your licence unlocks are listed under **Empora → Plan**. If a module you expect is hidden, confirm it is part of your plan there first.
@@ -12703,11 +12743,13 @@ Lets customers save products for later.
 2. On **Settings → Wishlist**, choose whether guests can use a wishlist (stored per session) or whether an account is required (stored to the user).
 3. A "Add to wishlist" control appears on product and listing pages; customers view their list from their account area.
 
-Wishlists are a strong signal for win-back email campaigns — pair with the **Email Automation** premium module to nudge customers about saved items.
+Wishlists are a strong signal for win-back email campaigns — pair with the premium [**Email & Automations**](https://empora-docs.aoneahsan.com/modules/reference/email-automation/) module to nudge customers about saved items.
 
 ### Compare List
 
 Side-by-side product comparison.
+
+Every setting, the shortcode and the known gaps are in the [Product Compare reference](https://empora-docs.aoneahsan.com/modules/reference/compare/).
 
 1. Enable **Compare List**.
 2. On **Settings → Compare**, pick which fields appear in the comparison table (price, attributes, stock, rating, …).
@@ -12754,7 +12796,7 @@ To set it up:
 The premium **Dynamic Pricing Rules** / **Quantity Rules** modules extend this with:
 
 - **Tiered** rules across multiple thresholds and product groups.
-- **Role-based** pricing (e.g. wholesale customers via the **Wholesale** module).
+- **Role-based** pricing (e.g. wholesale customers through the [**Wholesale**](https://empora-docs.aoneahsan.com/modules/reference/wholesale/) module).
 - **Scheduled** pricing windows (sales that start/stop automatically).
 - **Quantity rules** — minimum/maximum/step quantities per product.
 
@@ -12906,7 +12948,7 @@ Empora has no importer for Booster for WooCommerce settings. You enter them agai
 - A store that wants a free all-in-one toolkit from WordPress.org today: Booster's free core is listed there, and Empora's free core is not on WordPress.org yet.
 - A store that counts modules: the vendor states 140 or more in Elite against Empora's 82.
 
-## Moving from WooCommerce.com extensions (bought one by one) to Empora
+## Moving from WooCommerce.com extensions to Empora
 
 Address: https://empora-docs.aoneahsan.com/compare/woocommerce-marketplace-extensions/
 
@@ -15029,6 +15071,9 @@ Exactly what data Empora for WooCommerce sends, to which endpoints, and under wh
 
 This page mirrors the plugin's own Privacy Policy disclosure (the canonical version ships inside the plugin `readme.txt` and at [empora.aoneahsan.com/privacy](https://empora.aoneahsan.com/privacy)). The principle: **your store data stays on your site** unless you actively enable an integration that sends it somewhere.
 
+The policies were read against the code on 6 November 2026 and corrected. The release note lists
+[what the plugin sends and what it never did](https://empora-docs.aoneahsan.com/changelog/update-screen-and-corrected-policies-2026-11-06/).
+
 ### What never leaves your site
 
 Customer personal data, order details, your product catalogue, and store settings live on your own WordPress installation and are **never** transmitted to the author's servers. The only customer/order data that leaves your site is what you actively push through a third-party integration you turn on (for example, syncing an order to Klaviyo).
@@ -15553,6 +15598,7 @@ response time, say so when you write and it can be discussed.
 
 - [Troubleshooting](https://empora-docs.aoneahsan.com/troubleshooting/) — fixes for the common failures.
 - [FAQ](https://empora-docs.aoneahsan.com/faq/) — the questions that come up most.
+- [Every page in these docs](https://empora-docs.aoneahsan.com/sitemap/) — search it by name when you know the topic and not the page.
 - [Plans & pricing](https://empora-docs.aoneahsan.com/pricing/) — what each plan includes.
 
 ## About the Empora team
@@ -15609,6 +15655,11 @@ along the bottom holds **Overview**, **Licences**, **Stores**, **AI drafts** and
 Downloads, Billing, Referrals and Settings, as well as How Empora works, notifications, appearance settings and
 signing out. Each page's main action sits just above the bar, within reach of your thumb, and dialogs open as
 sheets from the bottom of the screen.
+
+### When Empora asks you to update
+
+If a fix matters, a full screen gives the reason and one **Update now** button. The release note says
+[how urgent and normal updates differ](https://empora-docs.aoneahsan.com/changelog/update-screen-and-corrected-policies-2026-11-06/).
 
 ### A tour on every page
 
