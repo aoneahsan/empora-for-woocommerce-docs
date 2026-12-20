@@ -19,7 +19,6 @@ Ofrecer a quienes administran tiendas plantillas de correo personalizables y flu
 
 ## Planes que lo incluyen {#available-plans}
 
-- Professional
 - Business
 - Enterprise
 

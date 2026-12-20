@@ -95,6 +95,10 @@
     "message": "開発者について",
     "description": "The label of footer link with label=About the developer linking to /about-developer"
   },
+  "link.item.label.The Empora project page": {
+    "message": "Empora のプロジェクトページ",
+    "description": "The label of footer link with label=The Empora project page linking to https://aoneahsan.com/projects/com.aoneahsan.empora"
+  },
   "link.item.label.Email the team": {
     "message": "チームにメールする",
     "description": "The label of footer link with label=Email the team linking to mailto:hi@aoneahsan.com"

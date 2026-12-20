@@ -4,6 +4,7 @@ title: "ホワイトラベルについての質問"
 description: "制作会社、ホスティング会社、プラットフォームが、Empora を自社ブランドでライセンス取得する前によく寄せる質問への回答です。"
 slug: /white-label/faq
 sidebar_position: 6
+faq: true
 last_update:
   date: 2026-11-14
 keywords:

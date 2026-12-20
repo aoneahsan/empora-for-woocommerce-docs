@@ -1,5 +1,6 @@
 ---
 title: Documentation corrections — all 78 modules, and the new plan limits
+title_meta: "Documentation corrections and new plan limits"
 description: Three modules were documented as unavailable in 1.0 after they had already been enabled. That is corrected across the site, along with the free, Starter and Professional record limits.
 slug: documentation-corrections-2026-09-12
 authors:
@@ -7,6 +8,8 @@ authors:
     url: https://empora.aoneahsan.com
 categories: [documentation]
 date: 2026-09-12
+last_update:
+  date: 2026-12-11
 ---
 
 This site said three modules could not be enabled in version 1.0. That stopped being true when they were

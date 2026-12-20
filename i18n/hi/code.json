@@ -180,47 +180,7 @@
     "message": "व्यू"
   },
   "ecosystem.count": {
-    "message": "{count} प्रोडक्ट, नामों के वर्णक्रम में।"
-  },
-  "home.features.freeCore.title": {
-    "message": "फ़्री कोर, लाइसेंस की ज़रूरत नहीं"
-  },
-  "home.features.freeCore.body": {
-    "message": "{count} कोर मॉड्यूल बिना लाइसेंस के काम करते हैं, और इनकी कोई समय सीमा नहीं है। ये आपके WordPress इंस्टॉल पर चलते हैं।",
-    "description": "{count} is the number of free core modules"
-  },
-  "home.features.premium.title": {
-    "message": "ज़रूरत के हिसाब से प्रीमियम मॉड्यूल"
-  },
-  "home.features.premium.body": {
-    "message": "पेड लाइसेंस से उन्नत शिपिंग, पेमेंट गेटवे, उन्नत टैक्स, बल्क एडिट, इंपोर्ट और एक्सपोर्ट में हर फ़ील्ड और विस्तृत रिपोर्ट खुलती हैं। चालू सिर्फ़ वही करें जिसकी आपके स्टोर को ज़रूरत है।"
-  },
-  "home.features.storefront.title": {
-    "message": "बिक्री पर केंद्रित स्टोरफ़्रंट"
-  },
-  "home.features.storefront.body": {
-    "message": "गिफ़्ट कार्ड, रिवॉर्ड पॉइंट, सब्सक्रिप्शन, बुकिंग, कई करेंसी, वेटलिस्ट, हाल में देखे गए प्रोडक्ट, सुझाव, स्मार्ट कूपन और भी बहुत कुछ, कमाई बढ़ाने के लिए बनाए गए।"
-  },
-  "home.features.backOffice.title": {
-    "message": "बैक-ऑफ़िस का काम अपने-आप"
-  },
-  "home.features.backOffice.body": {
-    "message": "ईमेल ऑटोमेशन, शिपमेंट ट्रैकिंग, इनवॉइस, छोड़ी गई कार्ट की रिकवरी, तय समय पर बनने वाली रिपोर्ट, और प्रोडक्ट व ऑर्डर पर एक साथ काम करने वाले टूल हाथ से होने वाला काम घटाते हैं।"
-  },
-  "home.features.hpos.title": {
-    "message": "HPOS के साथ संगत"
-  },
-  "home.features.hpos.body": {
-    "message": "Empora, WooCommerce के High-Performance Order Storage (HPOS) के साथ पूरी संगतता घोषित करता है, इसलिए WooCommerce के मौजूदा डेटा मॉडल पर भी यह तेज़ बना रहता है।"
-  },
-  "home.features.admin.title": {
-    "message": "सब कुछ एक ही एडमिन में"
-  },
-  "home.features.admin.body": {
-    "message": "React से बना एडमिन पैनल हर मॉड्यूल को एक साफ़ मॉड्यूल ग्रिड में और उनकी सेटिंग्स को एक ही जगह रखता है, और उसका डैशबोर्ड लाइसेंस और मॉड्यूल की स्थिति एक नज़र में दिखाता है।"
-  },
-  "home.tagline": {
-    "message": "WooCommerce का पूरा टूलकिट — प्रोडक्ट फ़िल्टर, रिव्यू, विशलिस्ट, शिपिंग, पेमेंट, गिफ़्ट कार्ड, सब्सक्रिप्शन और भी बहुत कुछ।"
+    "message": "{count} प्रोडक्ट।"
   },
   "home.cta.quickStart": {
     "message": "झटपट शुरुआत — 5 मिनट"
@@ -239,20 +199,8 @@
     "message": "सभी जगहें →",
     "description": "The arrow points the way the text reads: right-to-left languages turn it round (←)"
   },
-  "home.madeBy": {
-    "message": "{team} ने बनाया — {site}",
-    "description": "{team} links to the team page; {site} is the product's address, never translated"
-  },
   "home.madeBy.team": {
     "message": "Empora टीम"
-  },
-  "home.title": {
-    "message": "{site} — WooCommerce का पूरा टूलकिट",
-    "description": "{site} is the site name"
-  },
-  "home.description": {
-    "message": "Empora for WooCommerce के दस्तावेज़: फ़्री प्लगइन इंस्टॉल करें, प्रीमियम लाइसेंस चालू करें, और फ़िल्टर, रिव्यू, विशलिस्ट, शिपिंग, पेमेंट, गिफ़्ट कार्ड, सब्सक्रिप्शन जैसे कामों के {count} मॉड्यूल कॉन्फ़िगर करें।",
-    "description": "{count} is the number of modules in the catalogue"
   },
   "sitemap.blog.title": {
     "message": "Empora पोस्ट"

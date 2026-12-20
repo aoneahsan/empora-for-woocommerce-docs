@@ -6,7 +6,7 @@ import styles from './styles.module.css';
 
 /**
  * One product from the Zaions roster, as the band and `/ecosystem` draw it on the docs site: logo, name,
- * Empora's one line, where it runs, and the Visit and Details actions. Visit leaves for one of our own
+ * one line, where it runs, and the Visit and Details actions. Visit leaves for one of our own
  * products, so it is followed, opens a new tab and says so to a screen reader.
  */
 
@@ -76,7 +76,7 @@ export function VisitProduct({
     <Link href={product.url} className={outline ? styles.visitOutline : styles.visit}>
       {translate(
         { id: 'promotions.visit', message: 'Visit {name}' },
-        { name: product.name }
+        { name: product.visitName ?? product.name }
       )}
       <NewTab />
     </Link>

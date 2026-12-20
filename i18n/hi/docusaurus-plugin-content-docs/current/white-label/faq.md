@@ -4,6 +4,7 @@ title: "व्हाइट-लेबल से जुड़े सवाल"
 description: "एजेंसियां, होस्टिंग कंपनियां और प्लेटफ़ॉर्म Empora को अपने ब्रांड के तहत लाइसेंस करने से पहले जो सवाल पूछते हैं, उनके जवाब।"
 slug: /white-label/faq
 sidebar_position: 6
+faq: true
 last_update:
   date: 2026-11-14
 keywords:

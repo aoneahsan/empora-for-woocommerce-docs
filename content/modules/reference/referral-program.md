@@ -15,6 +15,9 @@ Give each customer a referral code, attribute signups and orders back to whoever
 reward for the referrer. It is for shops that want customers recruiting customers, with a leaderboard and
 optional tiers.
 
+To pay partners who promote the shop, rather than reward customers who bring friends, use
+[Affiliates](/modules/reference/affiliates-advanced). It keeps a commission balance and payout requests for each partner.
+
 ## Tier and entitlement {#tier-and-entitlement}
 
 | Field           | Value              |

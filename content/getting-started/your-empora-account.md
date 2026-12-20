@@ -30,6 +30,11 @@ Downloads, Billing, Referrals and Settings, as well as How Empora works, notific
 signing out. Each page's main action sits just above the bar, within reach of your thumb, and dialogs open as
 sheets from the bottom of the screen.
 
+## When Empora asks you to update {#when-empora-asks-you-to-update}
+
+If a fix matters, a full screen gives the reason and one **Update now** button. The release note says
+[how urgent and normal updates differ](/changelog/update-screen-and-corrected-policies-2026-11-06).
+
 ## A tour on every page {#a-tour-on-every-page}
 
 Overview, Licence, Downloads, Stores, AI drafts, Billing, Referrals and Settings each have a **map button** in

@@ -4,6 +4,7 @@ title: "白标常见问题"
 description: "代理机构、主机托管公司和平台在以自己的品牌获得 Empora 许可之前常问的问题及解答。"
 slug: /white-label/faq
 sidebar_position: 6
+faq: true
 last_update:
   date: 2026-11-14
 keywords:

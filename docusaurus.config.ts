@@ -10,6 +10,7 @@ import feedSelfLinkPlugin from './plugins/feed-self-link';
 import llmsFullPlugin from './plugins/llms-full';
 import localeDataPlugin from './plugins/locale-data';
 import moduleReferenceParityPlugin from './plugins/module-reference-parity';
+import rehypeFaqData from './plugins/rehype-faq-data';
 import rehypeLinkRel from './plugins/rehype-link-rel';
 import sitePagesPlugin from './plugins/site-pages';
 import { siteText } from './plugins/site-text';
@@ -20,6 +21,7 @@ import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from './src/data/blog';
 import { OTHER_PLATFORMS } from './src/data/platforms';
 import modulesData from './src/data/modules.json';
 import compatibility from './src/data/compatibility.json';
+import plansData from './src/data/plans.json';
 import { DEFAULT_LOCALE, LOCALES, localeOf } from './src/data/locales';
 
 // ---------------------------------------------------------------------------
@@ -149,8 +151,29 @@ const REDIRECTS: { from: string | string[]; to: string }[] = [
   },
 ];
 
+/** The product, under the `@id` its own site gives it. */
+const PRODUCT_ID = 'https://empora.aoneahsan.com/#app';
+/** One offer for each plan on sale, from the plan catalogue. Every paid plan is a monthly price. */
+const PLAN_OFFERS = plansData.plans.map((plan) => {
+  const price = String(plan.priceCents / 100);
+  return {
+    '@type': 'Offer',
+    name: plan.name,
+    price,
+    priceCurrency: plan.currency,
+    availability: 'https://schema.org/InStock',
+    url: 'https://empora.aoneahsan.com/pricing',
+    ...(plan.priceCents === 0
+      ? { description: TEXT.offerDescription }
+      : {
+          priceSpecification: { '@type': 'UnitPriceSpecification', price, priceCurrency: plan.currency, unitText: 'MONTH' },
+        }),
+  };
+});
+
 const config: Config = {
-  title: 'Empora for WooCommerce Docs',
+  // Also the end of every page's tab title, so it stays short: a search result cuts a title near 60 characters.
+  title: 'Empora Docs',
   tagline:
     'The complete WooCommerce toolkit — product filters, reviews, wishlist, shipping, payments, gift cards, subscriptions, and more.',
   favicon: 'img/favicon.svg',
@@ -221,17 +244,12 @@ const config: Config = {
       innerHTML: JSON.stringify({
         '@context': 'https://schema.org',
         '@type': 'SoftwareApplication',
+        '@id': PRODUCT_ID,
         name: 'Empora for WooCommerce',
         alternateName: 'All-In-One WooCommerce',
         applicationCategory: 'BusinessApplication',
         operatingSystem: 'WordPress, WooCommerce',
-        offers: {
-          '@type': 'Offer',
-          price: '0',
-          priceCurrency: 'USD',
-          availability: 'https://schema.org/InStock',
-          description: TEXT.offerDescription,
-        },
+        offers: PLAN_OFFERS,
         url: 'https://empora.aoneahsan.com',
         sameAs: ['https://empora.aoneahsan.com'],
         author: { '@id': PERSON_ID },
@@ -354,7 +372,7 @@ const config: Config = {
           editUrl: 'https://github.com/aoneahsan/empora-for-woocommerce-docs/edit/main/',
           showLastUpdateTime: true,
           breadcrumbs: true,
-          rehypePlugins: [rehypeLinkRel],
+          rehypePlugins: [rehypeLinkRel, rehypeFaqData],
         },
         blog: {
           // The changelog is a blog in Docusaurus terms; that is what generates
@@ -541,6 +559,7 @@ const config: Config = {
             { label: 'About the team', to: '/about-the-team' },
             { label: 'Products from Zaions', to: '/ecosystem' },
             { label: 'About the developer', to: '/about-developer' },
+            { label: 'The Empora project page', href: OWNER.emporaProjectUrl },
             { label: 'Email the team', href: 'mailto:hi@aoneahsan.com' },
             { label: 'empora.aoneahsan.com', href: 'https://empora.aoneahsan.com' },
             { label: 'GitHub', href: 'https://github.com/aoneahsan/empora-for-woocommerce-docs' },

@@ -180,47 +180,7 @@
     "message": "طريقة العرض"
   },
   "ecosystem.count": {
-    "message": "عدد المنتجات {count}، مرتّبة أبجديًا."
-  },
-  "home.features.freeCore.title": {
-    "message": "نواة مجانية لا تحتاج إلى ترخيص"
-  },
-  "home.features.freeCore.body": {
-    "message": "تعمل وحدات النواة، وعددها {count}، دون ترخيص وبلا مدة محددة. وهي تبقى على موقع WordPress الخاص بك، ولا تنتهي صلاحيتها.",
-    "description": "{count} is the number of free core modules"
-  },
-  "home.features.premium.title": {
-    "message": "وحدات مميزة عند الحاجة"
-  },
-  "home.features.premium.body": {
-    "message": "يتيح الترخيص المدفوع الشحن المتقدم، وبوابات الدفع، والضرائب المتقدمة، والتعديل بالجملة، وكل الحقول في الاستيراد والتصدير، والتقارير الموسّعة. ولا يُفعَّل منها إلا ما يحتاجه متجرك."
-  },
-  "home.features.storefront.title": {
-    "message": "وحدات واجهة المتجر"
-  },
-  "home.features.storefront.body": {
-    "message": "بطاقات الهدايا، ونقاط المكافآت، والاشتراكات، والحجوزات، وتعدد العملات، وقوائم الانتظار، والمنتجات المعروضة مؤخرًا، والتوصيات، والقسائم الذكية، وغيرها."
-  },
-  "home.features.backOffice.title": {
-    "message": "أتمتة العمليات الإدارية"
-  },
-  "home.features.backOffice.body": {
-    "message": "أتمتة البريد الإلكتروني، وتتبع الشحنات، والفواتير، واسترداد السلات المتروكة، والتقارير المجدولة، وأدوات العمل بالجملة على المنتجات والطلبات، وكلها تخفف العمل اليدوي."
-  },
-  "home.features.hpos.title": {
-    "message": "متوافقة مع HPOS"
-  },
-  "home.features.hpos.body": {
-    "message": "تعلن Empora توافقها مع تخزين الطلبات عالي الأداء (HPOS) في WooCommerce، وتقرأ الطلبات عبر واجهة WooCommerce البرمجية للطلبات، لا من جداول المقالات القديمة أبدًا."
-  },
-  "home.features.admin.title": {
-    "message": "لوحة إدارة موحّدة"
-  },
-  "home.features.admin.body": {
-    "message": "لوحة إدارة واحدة تضم كل الوحدات: شبكة «الوحدات» لتشغيلها، و«الإعدادات» لكلٍّ منها، و«لوحة المعلومات» التي تعرض حالة ترخيصك ووحداتك."
-  },
-  "home.tagline": {
-    "message": "مجموعة أدوات متكاملة لـWooCommerce: فلاتر المنتجات، والمراجعات، وقائمة الأمنيات، والشحن، والمدفوعات، وبطاقات الهدايا، والاشتراكات، وغيرها."
+    "message": "عدد المنتجات {count}."
   },
   "home.cta.quickStart": {
     "message": "البدء السريع (5 دقائق)"
@@ -239,20 +199,8 @@
     "message": "كل الأماكن ←",
     "description": "The arrow points the way the text reads: right-to-left languages turn it round (←)"
   },
-  "home.madeBy": {
-    "message": "من صنع {team} — {site}",
-    "description": "{team} links to the team page; {site} is the product's address, never translated"
-  },
   "home.madeBy.team": {
     "message": "فريق Empora"
-  },
-  "home.title": {
-    "message": "{site} — مجموعة أدوات متكاملة لـWooCommerce",
-    "description": "{site} is the site name"
-  },
-  "home.description": {
-    "message": "توثيق Empora for WooCommerce: تثبيت الإضافة المجانية، وتفعيل ترخيص مميز، وإعداد الوحدات الـ{count} التي تغطي الفلاتر، والمراجعات، وقائمة الأمنيات، والشحن، والمدفوعات، وبطاقات الهدايا، والاشتراكات، وغيرها.",
-    "description": "{count} is the number of modules in the catalogue"
   },
   "sitemap.blog.title": {
     "message": "منشورات Empora"

@@ -54,3 +54,4 @@ If you have a licence, [activate it](/getting-started/activating-your-license), 
 - [All modules](/modules/overview) — the full catalogue.
 - [Configuring modules](/modules/configuring-modules) — how enable/disable and per-module settings work.
 - [Product Filters guide](/guides/product-filters) — a deeper walkthrough.
+- [Ask the team for help](/support) — where to write and what to put in the message.

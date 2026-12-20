@@ -19,6 +19,9 @@ and a daily low-stock alert email.
 It is a premium module. Enable it from **Empora → Modules** once your licence includes `inventory`; enabling
 it creates its three tables and seeds its settings.
 
+To find a product by scanning its box, add [Barcode & SKU Management](/modules/reference/barcode). It stores one code
+per product or variation and looks the product up from a scan.
+
 ## Availability {#availability}
 
 | Item            | Value                                                 |

@@ -180,47 +180,7 @@
     "message": "Affichage"
   },
   "ecosystem.count": {
-    "message": "{count} produits, par ordre alphabétique."
-  },
-  "home.features.freeCore.title": {
-    "message": "Un noyau gratuit, sans licence"
-  },
-  "home.features.freeCore.body": {
-    "message": "{count} modules du noyau fonctionnent sans licence, sans limite de durée. Ils s’exécutent sur votre installation WordPress et n’expirent pas.",
-    "description": "{count} is the number of free core modules"
-  },
-  "home.features.premium.title": {
-    "message": "Des modules premium à la demande"
-  },
-  "home.features.premium.body": {
-    "message": "Une licence payante débloque la livraison avancée, les passerelles de paiement, les taxes avancées, la modification groupée, l’import et l’export de tous les champs, et les rapports étendus. N’activez que ce dont votre boutique a besoin."
-  },
-  "home.features.storefront.title": {
-    "message": "Des modules pour la vitrine"
-  },
-  "home.features.storefront.body": {
-    "message": "Cartes cadeaux, points de fidélité, abonnements, réservations, multidevise, listes d’attente, produits consultés récemment, recommandations, coupons intelligents et plus encore."
-  },
-  "home.features.backOffice.title": {
-    "message": "Un back-office automatisé"
-  },
-  "home.features.backOffice.body": {
-    "message": "L’automatisation des e-mails, le suivi des expéditions, la facturation, la récupération des paniers abandonnés, les rapports programmés et le traitement groupé des produits et des commandes réduisent le travail manuel."
-  },
-  "home.features.hpos.title": {
-    "message": "Compatible HPOS"
-  },
-  "home.features.hpos.body": {
-    "message": "Empora déclare sa compatibilité avec le stockage des commandes haute performance (HPOS) de WooCommerce et lit les commandes par l’API des commandes de WooCommerce, jamais par les anciennes tables des articles WordPress."
-  },
-  "home.features.admin.title": {
-    "message": "Une administration unifiée"
-  },
-  "home.features.admin.body": {
-    "message": "Un seul panneau d’administration réunit tous les modules : une grille Modules pour les activer, les Réglages de chacun et un tableau de bord qui affiche l’état de votre licence et de vos modules."
-  },
-  "home.tagline": {
-    "message": "La boîte à outils WooCommerce complète : filtres de produits, avis, liste de souhaits, livraison, paiements, cartes cadeaux, abonnements et plus encore."
+    "message": "{count} produits."
   },
   "home.cta.quickStart": {
     "message": "Démarrage rapide — 5 min"
@@ -239,20 +199,8 @@
     "message": "Où trouver Empora →",
     "description": "The arrow points the way the text reads: right-to-left languages turn it round (←)"
   },
-  "home.madeBy": {
-    "message": "Créé par {team} — {site}",
-    "description": "{team} links to the team page; {site} is the product's address, never translated"
-  },
   "home.madeBy.team": {
     "message": "l’équipe Empora"
-  },
-  "home.title": {
-    "message": "{site} — la boîte à outils WooCommerce complète",
-    "description": "{site} is the site name"
-  },
-  "home.description": {
-    "message": "Documentation d’Empora for WooCommerce : installez l’extension gratuite, activez une licence premium et configurez {count} modules (filtres, avis, liste de souhaits, livraison, paiements, cartes cadeaux, abonnements et plus encore).",
-    "description": "{count} is the number of modules in the catalogue"
   },
   "sitemap.blog.title": {
     "message": "Articles Empora"

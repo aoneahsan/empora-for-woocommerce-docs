@@ -16,6 +16,9 @@ products in a quote basket, submits a request, exchanges messages with the shop,
 prices. An accepted quote is converted into a real WooCommerce order. It is for trade, wholesale and
 made-to-order stores.
 
+If trade customers always pay the same lower price, there is nothing to negotiate:
+[Wholesale](/modules/reference/wholesale) shows it to them as soon as they sign in.
+
 ## Tier and entitlement {#tier-and-entitlement}
 
 | Field           | Value       |

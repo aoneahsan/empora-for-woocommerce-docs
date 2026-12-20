@@ -19,7 +19,6 @@ Provide store owners with customizable email templates and automation workflows 
 
 ## Available Plans {#available-plans}
 
-- Professional
 - Business
 - Enterprise
 

@@ -4,6 +4,7 @@ title: "Preguntas sobre la marca blanca"
 description: "Respuestas a las preguntas que hacen las agencias, las empresas de alojamiento y las plataformas antes de licenciar Empora con su marca."
 slug: /white-label/faq
 sidebar_position: 6
+faq: true
 last_update:
   date: 2026-11-14
 keywords:

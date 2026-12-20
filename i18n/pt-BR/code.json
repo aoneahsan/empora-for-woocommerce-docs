@@ -180,47 +180,7 @@
     "message": "Visualização"
   },
   "ecosystem.count": {
-    "message": "{count} produtos, em ordem alfabética."
-  },
-  "home.features.freeCore.title": {
-    "message": "Núcleo gratuito, sem licença"
-  },
-  "home.features.freeCore.body": {
-    "message": "{count} módulos do núcleo funcionam por tempo indeterminado, sem licença. Eles rodam na sua instalação do WordPress e não expiram.",
-    "description": "{count} is the number of free core modules"
-  },
-  "home.features.premium.title": {
-    "message": "Módulos premium quando você precisar"
-  },
-  "home.features.premium.body": {
-    "message": "Uma licença paga libera frete avançado, gateways de pagamento, impostos avançados, edição em massa, todos os campos na importação e exportação, e relatórios mais completos. Ative só o que a sua loja precisa."
-  },
-  "home.features.storefront.title": {
-    "message": "Módulos de vitrine"
-  },
-  "home.features.storefront.body": {
-    "message": "Vales-presente, pontos de recompensa, assinaturas, reservas, várias moedas, listas de espera, produtos vistos recentemente, recomendações, cupons inteligentes e mais."
-  },
-  "home.features.backOffice.title": {
-    "message": "Automação nos bastidores"
-  },
-  "home.features.backOffice.body": {
-    "message": "Automação de e-mails, rastreamento de envios, faturas, recuperação de carrinhos abandonados, relatórios agendados e ferramentas em massa para produtos e pedidos reduzem o trabalho manual."
-  },
-  "home.features.hpos.title": {
-    "message": "Compatível com HPOS"
-  },
-  "home.features.hpos.body": {
-    "message": "O Empora declara compatibilidade com o armazenamento de pedidos de alto desempenho (HPOS) do WooCommerce e lê os pedidos pela API de pedidos do próprio WooCommerce, nunca pelas antigas tabelas de posts."
-  },
-  "home.features.admin.title": {
-    "message": "Uma só área de administração"
-  },
-  "home.features.admin.body": {
-    "message": "Todos os módulos ficam na mesma área de administração: uma grade de Módulos para ativá-los, as Configurações de cada um e um Painel com a situação da sua licença e dos módulos."
-  },
-  "home.tagline": {
-    "message": "O kit completo para WooCommerce: filtros de produto, avaliações, lista de desejos, frete, pagamentos, vales-presente, assinaturas e mais."
+    "message": "{count} produtos."
   },
   "home.cta.quickStart": {
     "message": "Início rápido — 5 min"
@@ -239,20 +199,8 @@
     "message": "Todos os aplicativos →",
     "description": "The arrow points the way the text reads: right-to-left languages turn it round (←)"
   },
-  "home.madeBy": {
-    "message": "Feito pela {team} — {site}",
-    "description": "{team} links to the team page; {site} is the product's address, never translated"
-  },
   "home.madeBy.team": {
     "message": "equipe do Empora"
-  },
-  "home.title": {
-    "message": "{site} — o kit completo para WooCommerce",
-    "description": "{site} is the site name"
-  },
-  "home.description": {
-    "message": "Documentação do Empora for WooCommerce: instale o plugin gratuito, ative uma licença premium e configure {count} módulos que cobrem filtros, avaliações, lista de desejos, frete, pagamentos, vales-presente, assinaturas e mais.",
-    "description": "{count} is the number of modules in the catalogue"
   },
   "sitemap.blog.title": {
     "message": "Publicações do Empora"

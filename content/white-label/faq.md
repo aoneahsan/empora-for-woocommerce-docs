@@ -4,6 +4,7 @@ title: "White-label questions"
 description: "Answers to the questions agencies, hosts and platforms ask before licensing Empora under their brand."
 slug: /white-label/faq
 sidebar_position: 6
+faq: true
 last_update:
   date: 2026-11-14
 keywords:

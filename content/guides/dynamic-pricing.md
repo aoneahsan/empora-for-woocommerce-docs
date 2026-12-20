@@ -31,7 +31,7 @@ To set it up:
 The premium **Dynamic Pricing Rules** / **Quantity Rules** modules extend this with:
 
 - **Tiered** rules across multiple thresholds and product groups.
-- **Role-based** pricing (e.g. wholesale customers via the **Wholesale** module).
+- **Role-based** pricing (e.g. wholesale customers through the [**Wholesale**](/modules/reference/wholesale) module).
 - **Scheduled** pricing windows (sales that start/stop automatically).
 - **Quantity rules** — minimum/maximum/step quantities per product.
 

@@ -180,47 +180,7 @@
     "message": "Вид"
   },
   "ecosystem.count": {
-    "message": "Продуктов: {count}, по алфавиту."
-  },
-  "home.features.freeCore.title": {
-    "message": "Бесплатное ядро: лицензия не нужна"
-  },
-  "home.features.freeCore.body": {
-    "message": "Модули ядра ({count}) работают без лицензии. Они выполняются на вашем сайте WordPress, и у них нет срока действия.",
-    "description": "{count} is the number of free core modules"
-  },
-  "home.features.premium.title": {
-    "message": "Премиум-модули, когда они нужны"
-  },
-  "home.features.premium.body": {
-    "message": "Платная лицензия открывает расширенную доставку, платежи, расширенный расчёт налогов, массовое редактирование, все поля в импорте и экспорте и расширенные отчёты. Включайте только то, что нужно вашему магазину."
-  },
-  "home.features.storefront.title": {
-    "message": "Витрина, работающая на конверсию"
-  },
-  "home.features.storefront.body": {
-    "message": "Подарочные карты, бонусные баллы, подписки, бронирование, мультивалютность, листы ожидания, недавно просмотренные товары, рекомендации, умные купоны и многое другое — всё для роста продаж."
-  },
-  "home.features.backOffice.title": {
-    "message": "Автоматизация бэк-офиса"
-  },
-  "home.features.backOffice.body": {
-    "message": "Автоматизация писем, отслеживание отправлений, выставление счетов, возврат брошенных корзин, отчёты по расписанию и массовые операции с товарами и заказами сокращают ручную работу."
-  },
-  "home.features.hpos.title": {
-    "message": "Совместимость с HPOS"
-  },
-  "home.features.hpos.body": {
-    "message": "Empora заявляет полную совместимость с высокопроизводительным хранилищем заказов WooCommerce (High-Performance Order Storage), поэтому остаётся быстрым на текущей модели данных WooCommerce."
-  },
-  "home.features.admin.title": {
-    "message": "Единая админка"
-  },
-  "home.features.admin.body": {
-    "message": "Админка на React собирает все модули в сетке «Модули» и одном хранилище настроек, а на карточках консоли сразу видно состояние лицензии и модулей."
-  },
-  "home.tagline": {
-    "message": "Полный набор инструментов для WooCommerce: фильтры товаров, отзывы, список желаний, доставка, платежи, подарочные карты, подписки и многое другое."
+    "message": "Продуктов: {count}."
   },
   "home.cta.quickStart": {
     "message": "Быстрый старт — 5 минут"
@@ -239,20 +199,8 @@
     "message": "Все места →",
     "description": "The arrow points the way the text reads: right-to-left languages turn it round (←)"
   },
-  "home.madeBy": {
-    "message": "Сделано {team} — {site}",
-    "description": "{team} links to the team page; {site} is the product's address, never translated"
-  },
   "home.madeBy.team": {
     "message": "командой Empora"
-  },
-  "home.title": {
-    "message": "{site} — полный набор инструментов для WooCommerce",
-    "description": "{site} is the site name"
-  },
-  "home.description": {
-    "message": "Документация Empora for WooCommerce: установка бесплатного плагина, активация премиум-лицензии и настройка модулей (всего: {count}) — фильтров, отзывов, списка желаний, доставки, платежей, подарочных карт, подписок и других.",
-    "description": "{count} is the number of modules in the catalogue"
   },
   "sitemap.blog.title": {
     "message": "Публикации Empora"

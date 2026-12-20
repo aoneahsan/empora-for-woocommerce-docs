@@ -14,7 +14,7 @@ import {
  * that product's write-up. `/ecosystem` and `/about-developer` themselves are ordinary pages in src/pages.
  *
  * Each language build reads its own words: English from `src/data/ecosystem-products.json`, every other language
- * from `i18n/<locale>/ecosystem-products.json` (generated from the web app's approved copy of the same text). The
+ * from `i18n/<locale>/ecosystem-products.json` (the product site's approved copy). The
  * band and `/ecosystem` get only the card fields, through this plugin's global data; each product page gets its
  * own write-up as its route module.
  *
@@ -42,7 +42,7 @@ function readProducts(file: string): ProductFile {
 
 /** What may never differ between languages: which products, in which order, under which name and addresses. */
 function fixedFields(product: EcosystemProduct): string {
-  return JSON.stringify([product.id, product.name, product.url, product.docs ?? null, product.platforms.length]);
+  return JSON.stringify([product.id, product.name, product.visitName ?? null, product.main ?? false, product.url, product.docs ?? null, product.platforms.length]);
 }
 
 /**
@@ -83,7 +83,7 @@ export default function ecosystemPagesPlugin(context: LoadContext): Plugin {
       const shown = shownProducts(products);
       const data: EcosystemData = {
         checked,
-        cards: shown.map(({ id, name, url, docs, platforms, card }) => ({ id, name, url, docs, platforms, card })),
+        cards: shown.map(({ id, name, visitName, main, url, docs, platforms, card }) => ({ id, name, visitName, main, url, docs, platforms, card })),
       };
       actions.setGlobalData(data);
 

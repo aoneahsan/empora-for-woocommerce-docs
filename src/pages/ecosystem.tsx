@@ -11,7 +11,7 @@ import {
   ProductLogo,
   VisitProduct,
 } from '@site/src/components/Ecosystem/Card';
-import type { ProductCard } from '@site/src/data/ecosystem';
+import { OWNER_SITE_ID, type ProductCard } from '@site/src/data/ecosystem';
 import { useEcosystem } from '@site/src/components/Ecosystem/useEcosystem';
 import { OWNER } from '@site/src/data/about-developer';
 import styles from '@site/src/components/Ecosystem/styles.module.css';
@@ -23,7 +23,7 @@ const PAGE_TITLE = translate({ id: 'ecosystem.pageTitle', message: 'Products fro
 const PAGE_INTRO = translate({
   id: 'ecosystem.pageIntro',
   message:
-    'Empora is one of the products Ahsan Mahmood builds at Zaions. Here are the others, each written up from the side of someone who runs or builds a shop.',
+    'Empora is one of the products Ahsan Mahmood builds at Zaions. Here are the others, with a line on each for whoever sets up or looks after a shop’s site, and a page on what each one does.',
 });
 
 function viewLabel(view: View): string {
@@ -42,11 +42,11 @@ function itemListLd(products: readonly ProductCard[]) {
       '@type': 'ListItem',
       position: index + 1,
       item: {
-        '@type': 'SoftwareApplication',
+        '@type': product.id === OWNER_SITE_ID ? 'WebSite' : 'SoftwareApplication',
         name: product.name,
         url: product.url,
         description: product.card,
-        creator: { '@type': 'Person', name: OWNER.name, url: OWNER.url },
+        [product.id === OWNER_SITE_ID ? 'about' : 'creator']: { '@type': 'Person', name: OWNER.name, url: OWNER.url },
       },
     })),
   };
@@ -181,7 +181,7 @@ export default function EcosystemPage(): ReactNode {
           </fieldset>
           <p className={styles.count}>
             {translate(
-              { id: 'ecosystem.count', message: '{count} products, in alphabetical order.' },
+              { id: 'ecosystem.count', message: '{count} products, the main ones first.' },
               { count: products.length }
             )}
           </p>

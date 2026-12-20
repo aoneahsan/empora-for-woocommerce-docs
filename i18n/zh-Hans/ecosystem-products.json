@@ -1,10 +1,358 @@
 {
-  "source": "empora apps/web/src/content/ecosystem/zh-Hans/ at 08df5b00: the web app's approved zh-Hans copy of the same English text; regenerate, never hand-edit",
+  "source": "The product site's approved zh-Hans copy of the same write-ups. Regenerate it, never edit it by hand.",
   "checked": "2026-12-10",
   "products": [
     {
+      "id": "rentparty",
+      "name": "Rent Party",
+      "main": true,
+      "url": "https://rentparty.aoneahsan.com",
+      "docs": "https://rentparty-docs.aoneahsan.com",
+      "platforms": [
+        "网页",
+        "Android"
+      ],
+      "card": "最后一个包裹寄出后，团队可以传着一部手机，一起玩 Rent Party，一款交易街道的游戏。",
+      "title": "Rent Party：寄完最后一个包裹后的游戏",
+      "description": "Rent Party 是一款可以暂停的房产交易游戏，可以传着一部手机玩，也可以对战电脑角色或在在线房间中玩。",
+      "intro": "Rent Party 是一款买卖和交易房产的游戏，而且可以暂停。打包了一整天之后，团队可以围着桌子传一部手机，银行由游戏来管，谁都不用当庄家。",
+      "sections": [
+        {
+          "heading": "游戏中途店里电话响了怎么办？",
+          "body": "暂停就好。继续游戏时，地契都还在原来的位置，所以接一个订单电话不会让任何人丢掉街道。"
+        },
+        {
+          "heading": "需要几个人玩？",
+          "body": "一个人就够了。可以对战电脑角色，可以传着一部手机玩，也可以为在家工作的同事开一个在线房间。"
+        },
+        {
+          "heading": "钱是真的吗？",
+          "body": "不是。Rent Party 是一款独立的游戏，和您的商店没有任何关联，它管理的唯一一家银行是游戏自己的。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "rentparty-1",
+          "text": "可以暂停的房产交易游戏"
+        },
+        {
+          "id": "rentparty-2",
+          "text": "传一部手机、电脑角色或在线房间"
+        },
+        {
+          "id": "rentparty-3",
+          "text": "游戏管理银行，继续时地契保持原位"
+        }
+      ]
+    },
+    {
+      "id": "lifewell",
+      "name": "LifeWell",
+      "main": true,
+      "url": "https://lifewell.aoneahsan.com",
+      "docs": "https://lifewell-docs.aoneahsan.com",
+      "checked": "2026-12-20",
+      "platforms": [
+        "网页",
+        "Android"
+      ],
+      "card": "促销季一忙，就顾不上身边的人。LifeWell 为每个重要的人保留一页，记下对方说过的话和喜欢的东西。",
+      "title": "LifeWell：旺季里顾不上的人",
+      "description": "LifeWell 为每个重要的人保留一页，还有家谱，以及和当天放在一起的照片和笔记。可在网页和 Android 上使用。",
+      "intro": "LifeWell 记录您生活中的人和时刻。当促销季占满每个晚上时，朋友说过的话、姐妹喜欢的东西都还在那里，您随时可以接着来。",
+      "sections": [
+        {
+          "heading": "一个人的页面上有什么？",
+          "body": "对方说过的话和喜欢的东西。照片和笔记与相关的人和日子放在一起，家谱会一代代延伸。"
+        },
+        {
+          "heading": "它是健康应用吗？",
+          "body": "只有您需要那一部分时才是。日常、健康、心情和人生阶段都在，需要时再用，人始终排在第一位。"
+        },
+        {
+          "heading": "它能看到我店铺的数据吗？",
+          "body": "不能。LifeWell 和您的商店没有任何连接，Empora 也不会向它发送任何数据。这份记录关于您本人，而不是生意。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "lifewell-1",
+          "text": "您生活中的人和时刻，集中在一处"
+        },
+        {
+          "id": "lifewell-2",
+          "text": "每个重要的人都有一页"
+        },
+        {
+          "id": "lifewell-3",
+          "text": "家谱，以及与相关的人和日子放在一起的照片和笔记"
+        }
+      ]
+    },
+    {
+      "id": "native-update",
+      "name": "Native Update",
+      "main": true,
+      "url": "https://nativeupdate.aoneahsan.com",
+      "docs": "https://nativeupdate-docs.aoneahsan.com",
+      "platforms": [
+        "npm 包",
+        "网页控制面板"
+      ],
+      "card": "在店铺自己的 Capacitor 应用中，Native Update 可以在一次顺利送达之后，请买家在应用商店留下评价。",
+      "title": "Native Update：店铺自有应用中的评价请求",
+      "tabTitle": "Native Update：店铺应用中的评价请求",
+      "description": "Native Update 为 Capacitor 应用带来 OTA 包更新，以及应用内的商店更新和评价提示。这里介绍店铺应用中的评价这一面。",
+      "intro": "Native Update 是面向 Capacitor 应用的软件包和服务：提供 OTA 包更新，以及应用内的商店更新和评价提示。在店铺自己的应用中，买家真正看到的是评价提示。",
+      "sections": [
+        {
+          "heading": "店铺应用应该什么时候请求评价？",
+          "body": "在事情顺利之后，比如订单已经送达，而不是第一次打开应用时。Native Update 提供提示功能，选择时机仍由开发应用的人决定。"
+        },
+        {
+          "heading": "评价对话框一定会出现吗？",
+          "body": "不一定。是否显示评价对话框、多久显示一次，由应用商店决定。Native Update 可以发出请求，最终决定权在应用商店。"
+        },
+        {
+          "heading": "应用本身的更新呢？",
+          "body": "商店更新提示会告诉买家有新版本在等着，OTA 更新则无需在应用商店发布就能送达新的程序包。原生代码的改动仍然需要通过应用商店发布。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "native-update-1",
+          "text": "Capacitor 应用无需等待应用商店即可更新"
+        },
+        {
+          "id": "native-update-2",
+          "text": "实时的 OTA 包更新"
+        },
+        {
+          "id": "native-update-3",
+          "text": "应用内的商店更新和评价提示"
+        }
+      ]
+    },
+    {
+      "id": "aoneahsan-portfolio",
+      "name": "Ahsan Mahmood",
+      "visitName": "aoneahsan.com",
+      "main": true,
+      "url": "https://aoneahsan.com",
+      "docs": "https://docs.aoneahsan.com",
+      "checked": "2026-12-20",
+      "platforms": [
+        "网页",
+        "Android"
+      ],
+      "card": "您的店铺需要 Empora 没有的功能？开发它的人也接受定制开发，这是他的网站。",
+      "title": "Ahsan Mahmood：插件之外的定制开发",
+      "description": "Ahsan Mahmood 的网站，他是 Empora 的开发者：这里有他发布过的产品，以及店铺可以委托他完成的开发服务。",
+      "intro": "Ahsan Mahmood 是一位在拉合尔的全栈开发者，客户遍布世界各地，Empora 是他的产品之一。他的网站展示了其他产品，也写明了可以委托他做什么。",
+      "sections": [
+        {
+          "heading": "什么时候插件不够用？",
+          "body": "当需求只属于您的店铺时，比如市面上买不到的员工界面，或给老顾客用的应用。他用同一套 React 和 TypeScript 代码做出网页应用、Android 应用和浏览器扩展。"
+        },
+        {
+          "heading": "做一个项目要多少钱？",
+          "body": "要看具体项目。他提供九项服务，每一项都先通话确定范围再报价。范围明确的小功能从 800 美元起。"
+        },
+        {
+          "heading": "最后我会得到什么？",
+          "body": "带完整历史的代码仓库、另一位开发者可以直接上手的 README，以及三十天免费修复错误。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "aoneahsan-portfolio-1",
+          "text": "在拉合尔的全栈开发者，客户遍布世界各地"
+        },
+        {
+          "id": "aoneahsan-portfolio-4",
+          "text": "九项服务，先通话确定范围；小功能从 800 美元起"
+        },
+        {
+          "id": "aoneahsan-portfolio-5",
+          "text": "每个项目都附代码仓库、README 和三十天错误修复"
+        }
+      ]
+    },
+    {
+      "id": "labflow",
+      "name": "LabFlow",
+      "main": true,
+      "url": "https://labflow.aoneahsan.com",
+      "docs": "https://labflow-docs.aoneahsan.com",
+      "platforms": [
+        "网页",
+        "Android"
+      ],
+      "card": "如果您的店铺销售检测套餐，LabFlow 负责背后的实验室工作，从样本一直到发布结果。",
+      "title": "LabFlow：网上销售检测套餐背后的实验室",
+      "description": "LabFlow 从头到尾管理诊断实验室，从患者和样本到经过审核并发布的结果。这里说明它与网店之间的关系。",
+      "intro": "LabFlow 从头到尾管理诊断实验室，患者、订单、样本和结果都在一个系统中。有些实验室也通过网店销售检测套餐，而 LabFlow 就是真正进行检测的那一端。",
+      "sections": [
+        {
+          "heading": "LabFlow 把哪些内容放在一起？",
+          "body": "患者、订单、样本和结果。每个样本从前台到报告，始终与它所属的订单和患者关联。"
+        },
+        {
+          "heading": "结果什么时候才算最终结果？",
+          "body": "在有人发布它的时候。结果要经过从草稿到发布的审核流程，发布是一个有意执行的步骤，而不是录入数字后的附带结果。"
+        },
+        {
+          "heading": "网店的订单会自动变成 LabFlow 的订单吗？",
+          "body": "不会。Empora 和 LabFlow 之间没有连接，所以网上售出的套餐只有在实验室人员录入后才会到达实验室。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "labflow-1",
+          "text": "从头到尾管理诊断实验室"
+        },
+        {
+          "id": "labflow-2",
+          "text": "患者、订单、样本和结果集中在一个系统中"
+        },
+        {
+          "id": "labflow-3",
+          "text": "从草稿到发布的审核流程"
+        }
+      ]
+    },
+    {
+      "id": "video-controls-plus",
+      "name": "Video Controls Plus",
+      "main": true,
+      "url": "https://vcpeai.aoneahsan.com",
+      "docs": "https://vcpeai-docs.aoneahsan.com",
+      "platforms": [
+        "Chrome",
+        "Edge",
+        "Firefox"
+      ],
+      "card": "供应商的商品演示视频录得太小声？Video Controls Plus 可以把声音放大，并循环播放您需要的那一段。",
+      "title": "Video Controls Plus：听得清的供应商演示",
+      "description": "Video Controls Plus 为 Chrome、Edge 和 Firefox 中的网页视频添加倍速控制、A–B 循环、小声视频的额外音量和画面滤镜。",
+      "intro": "Video Controls Plus 是一款浏览器扩展，为网页视频添加倍速控制、A–B 循环、额外音量和画面滤镜。一段用手机拍的供应商演示，声音太小、讲得太快，正好用得上这三项。",
+      "sections": [
+        {
+          "heading": "演示录得太小声，怎样才能听清？",
+          "body": "打开额外音量，视频太小声时它能提供更大的余量。它无法放大受保护的流媒体视频，而且需要连接账户。"
+        },
+        {
+          "heading": "可以反复观看某一个步骤吗？",
+          "body": "可以。标记这个步骤的开头和结尾，A–B 循环就会反复播放两者之间的片段。和额外音量一样，循环也需要连接账户。"
+        },
+        {
+          "heading": "不登录账户能用哪些功能？",
+          "body": "倍速。滑块最高 4x，手动输入的倍速最高可达 16x，支持 Chrome、Edge 和 Firefox。这里的任何功能都不会触及您的商店或 Empora。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "video-controls-plus-2",
+          "text": "最高 16x 倍速和 A–B 循环"
+        },
+        {
+          "id": "video-controls-plus-3",
+          "text": "为小声的视频放大音量，以及画面滤镜"
+        }
+      ]
+    },
+    {
+      "id": "ztools",
+      "name": "ZTools",
+      "main": true,
+      "url": "https://ztools.zaions.com",
+      "docs": "https://ztools-docs.zaions.com",
+      "platforms": [
+        "网页",
+        "Android",
+        "Chrome"
+      ],
+      "card": "Empora 自己的工具页面现在会把您带到 ZTools，那里的每个转换器和格式化工具都集中在一处。",
+      "title": "ZTools：为什么 Empora 的工具页面会带您去那里",
+      "description": "ZTools 是面向开发者和创作者的实用工具集：格式化工具、转换器、编码器和生成器。Empora 的工具页面链接到这里。",
+      "intro": "ZTools 是面向开发者和创作者的实用工具集，从格式化工具、转换器到编码器和生成器都有。Empora 过去自己维护过几个工具，现在它们都在 ZTools 上，Empora 的工具页面直接链接过去。",
+      "sections": [
+        {
+          "heading": "Empora 为什么把工具搬走？",
+          "body": "同一个团队在两个地方维护同样的工具，就意味着要在两个地方修复。在 ZTools 上，每个工具只维护一次，Empora 直接链接过去。"
+        },
+        {
+          "heading": "里面有什么适合店铺的？",
+          "body": "日常用得到的那些：整理杂乱导出文件的格式化工具、转换器、编码器和生成器。Empora 工具页面上的每张卡片都会打开对应的 ZTools 页面。"
+        },
+        {
+          "heading": "所有工具都在我的浏览器中运行吗？",
+          "body": "很多工具是这样，也有一些会用到服务器或第三方服务。ZTools 在自己的网站上会说明，所以在把任何私密内容粘贴进去之前，请先查看该工具的说明。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "ztools-1",
+          "text": "面向开发者和创作者的实用工具集"
+        },
+        {
+          "id": "ztools-2",
+          "text": "格式化工具、转换器、编码器和生成器"
+        }
+      ]
+    },
+    {
+      "id": "windowsweep",
+      "name": "windowsweep",
+      "main": true,
+      "url": "https://windowsweep.aoneahsan.com",
+      "checked": "2026-12-20",
+      "platforms": [
+        "Windows 桌面应用",
+        "npm 命令行"
+      ],
+      "card": "打包台旁边的电脑塞满了旧的标签 PDF。windowsweep 会说明每一个路径，旧下载文件只能逐行勾选后删除。",
+      "title": "windowsweep：打包台旁边塞满旧标签的电脑",
+      "tabTitle": "windowsweep：塞满旧标签的打包台电脑",
+      "description": "windowsweep 清理 Windows 时会先进行真实的模拟运行，说明每一个路径，个人文件需逐行勾选，并且不发出任何网络请求。",
+      "intro": "windowsweep 是一款 Windows 清理工具，在触碰任何路径之前都会先说明它。打包台旁边的那台电脑，“下载”文件夹里堆积了几个月的物流标签，这份清单正是您应该先看的。",
+      "sections": [
+        {
+          "heading": "它会不经询问就删除我的旧标签吗？",
+          "body": "不会。个人文件需要逐行勾选，所以只有您勾选后，旧标签才会被删除。在真正运行改动任何内容之前，模拟运行会展示计划的其余部分。"
+        },
+        {
+          "heading": "需要安装吗？",
+          "body": "不需要。可以用 npx windowsweep 运行；如果您不想用终端，也可以使用 Windows 桌面应用。"
+        },
+        {
+          "heading": "它会把任何内容发送到别处吗？",
+          "body": "不会。windowsweep 不发出任何网络请求，所以那台电脑上有什么，这份清单就只留在那台电脑上。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "windowsweep-1",
+          "text": "先模拟运行；个人文件逐行勾选；通过 npx 运行"
+        },
+        {
+          "id": "windowsweep-2",
+          "text": "在触碰任何路径之前都先说明它"
+        },
+        {
+          "id": "windowsweep-3",
+          "text": "模拟运行不删除任何东西，清理本身也不发出网络请求"
+        },
+        {
+          "id": "windowsweep-4",
+          "text": "npx windowsweep 或 Windows 桌面应用"
+        }
+      ]
+    },
+    {
       "id": "achat",
       "name": "AchatAI",
+      "main": true,
       "url": "https://achat.aoneahsan.com",
       "docs": "https://achat-docs.aoneahsan.com",
       "platforms": [
@@ -45,8 +393,178 @@
       ]
     },
     {
+      "id": "clearhire",
+      "name": "ClearHire",
+      "main": true,
+      "url": "https://clearhire.aoneahsan.com",
+      "docs": "https://clearhire-docs.aoneahsan.com",
+      "checked": "2026-12-20",
+      "platforms": [
+        "网页",
+        "Android"
+      ],
+      "card": "当一位季节性打包员在 ClearHire 上填写了您的店铺，工作经历的核实就由您来答复。",
+      "title": "ClearHire：店铺被请求确认一段工作经历时",
+      "description": "ClearHire 用结构化资料生成适合 ATS 的简历，并核实工作经历。这里说明它会请曾经雇用过某人的店铺做什么。",
+      "intro": "ClearHire 是一款简历生成工具，提供结构化资料和工作经历核实流程。店铺通常是从雇主一方接触到它：曾为您打包订单的人填写了您的店铺，确认就由您来给出。",
+      "sections": [
+        {
+          "heading": "为什么经过确认的工作经历很重要？",
+          "body": "在雇主确认之前，简历上的职位只是一种说法。确认之后，它就带上了这个流程想要增加的可信度，对候选人在下一位阅读者面前很有帮助。"
+        },
+        {
+          "heading": "候选人那一边是什么样的？",
+          "body": "一份由结构化资料生成的简历，既写给招聘管理系统，也写给人看。那是他们的一半记录，您的确认是另一半。"
+        },
+        {
+          "heading": "ClearHire 能看到我店铺的记录吗？",
+          "body": "不能。ClearHire 和 Empora 之间没有连接，关于您员工或订单的任何信息都不会在两者之间传递。确认什么，由您决定。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "clearhire-1",
+          "text": "求职工具、简历生成工具，以及可由公司确认的工作经历"
+        },
+        {
+          "id": "clearhire-2",
+          "text": "使用结构化资料、适合 ATS 的简历生成工具"
+        },
+        {
+          "id": "clearhire-4",
+          "text": "前雇主可以确认公司、职位和任职日期"
+        }
+      ]
+    },
+    {
+      "id": "netcage",
+      "name": "NetCage",
+      "main": true,
+      "url": "https://netcage.aoneahsan.com",
+      "docs": "https://netcage-docs.aoneahsan.com",
+      "platforms": [
+        "Android"
+      ],
+      "card": "集市摆摊那天，NetCage 的配置方案可以让照片备份不走移动数据，收银应用照常在线。",
+      "title": "NetCage：店铺手机的集市日配置方案",
+      "description": "NetCage 可以让选定的 Android 应用断开 Wi-Fi 或移动数据，也可以按计划进行。这里介绍店铺所用手机的集市日配置方案。",
+      "intro": "NetCage 可以让某一个 Android 应用断开 Wi-Fi、移动数据或两者，其他应用都保持联网。在集市摆摊那天，照片备份先等着，收银应用继续用同一个流量套餐工作。",
+      "sections": [
+        {
+          "heading": "可以只禁用移动数据、保留 Wi-Fi 吗？",
+          "body": "可以。每条规则都会写明它禁用哪种连接，所以可以让备份不走移动数据，回家后仍通过 Wi-Fi 运行。"
+        },
+        {
+          "heading": "每个星期六都要手动开启吗？",
+          "body": "不用。一个配置方案可以把多个应用归到同一组规则下，并附带时间表，所以星期六的方案会自动开始和结束。"
+        },
+        {
+          "heading": "它会改动我店铺里的任何东西吗？",
+          "body": "不会。NetCage 只在一部 Android 手机上运行，和您的商店没有任何连接。无论您口袋里的手机被允许访问什么，订单都会照常进入您的网站。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "netcage-1",
+          "text": "为选定的 Android 应用禁用 Wi-Fi 和移动连接"
+        },
+        {
+          "id": "netcage-2",
+          "text": "针对 Wi-Fi、移动数据或两者的规则"
+        },
+        {
+          "id": "netcage-3",
+          "text": "在选定的日期和时间应用规则的配置方案"
+        }
+      ]
+    },
+    {
+      "id": "habitforge",
+      "name": "HabitForge",
+      "main": true,
+      "url": "https://habitforge.aoneahsan.com",
+      "docs": "https://habitforge-docs.aoneahsan.com",
+      "platforms": [
+        "网页",
+        "Android（测试中）"
+      ],
+      "card": "每天上架三件新品也是一种习惯。HabitForge 把它画成一根绳子，哪天中断了，哪里就会磨损。",
+      "title": "HabitForge：和其他卖家一起坚持每天上架的习惯",
+      "tabTitle": "HabitForge：和其他卖家一起坚持上架",
+      "description": "HabitForge 把习惯画成一根绳子：每次打卡都让它更粗，在您停下的地方会磨损，还有好友和挑战相伴。",
+      "intro": "HabitForge 把您的坚持画成一根绳子。每次打卡都会让它变粗，您中断的日子会显示为磨损的地方。店铺日常那些不起眼的工作，比如拍摄并上架三件新品，很适合用它来坚持。",
+      "sections": [
+        {
+          "heading": "为什么用绳子，而不是连续天数计数器？",
+          "body": "计数器一归零，就把之前几个月的努力都藏起来了。绳子会把粗壮的部分和磨损的部分一起留在眼前，所以错过一天就只是错过一天。"
+        },
+        {
+          "heading": "其他卖家可以一起参加吗？",
+          "body": "可以，通过好友和挑战。几位店主可以把一个月每天上架设为挑战。新的个人资料一开始就会出现在排行榜上，可以在设置中退出。"
+        },
+        {
+          "heading": "它会自动统计我的上架数量吗？",
+          "body": "不会。HabitForge 没有连接到您的店铺，所以打卡要您自己来。它可以在任何浏览器中运行，您就在那里打卡。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "habitforge-1",
+          "text": "把坚持画成一根看得见的绳子"
+        },
+        {
+          "id": "habitforge-2",
+          "text": "绳子随每次打卡变粗，在您停下的地方磨损"
+        },
+        {
+          "id": "habitforge-3",
+          "text": "好友、挑战，以及可以退出的排行榜"
+        }
+      ]
+    },
+    {
+      "id": "trizlink",
+      "name": "Trizlink",
+      "main": true,
+      "url": "https://trizlink.com",
+      "docs": "https://docs.trizlink.com",
+      "platforms": [
+        "网页",
+        "Android"
+      ],
+      "card": "一个 Trizlink 简介页面就能链接到您店铺的每个商品系列，并统计每个链接的点击量。",
+      "title": "Trizlink：链接到每个商品系列的简介页面",
+      "description": "Trizlink 提供自定义后缀的短链接、简介链接页面和点击统计。店铺可以用一个简介页面链接到每个商品系列。",
+      "intro": "Trizlink 提供短链接、简介链接页面和点击统计。店铺可以维护一个简介页面，为每个商品系列放一个链接，并查看人们点击了哪些链接。",
+      "sections": [
+        {
+          "heading": "简介页面上放什么？",
+          "body": "您选择的链接：每个商品系列一个，再加上当前促销和配送说明页面。您个人资料中的一个地址就能通往所有这些页面。"
+        },
+        {
+          "heading": "链接可以带上商品系列的名称吗？",
+          "body": "可以。每个短链接都可以使用自定义后缀，让链接读起来就像它打开的那个商品系列。"
+        },
+        {
+          "heading": "点击量能告诉我卖出了什么吗？",
+          "body": "不能。点击量反映的是兴趣，订单反映的才是销量，而订单只在您的商店里。Trizlink 没有连接到 Empora，所以这两个数字各自独立。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "trizlink-1",
+          "text": "短链接、简介链接页面和点击统计"
+        },
+        {
+          "id": "trizlink-2",
+          "text": "可自定义后缀的短链接"
+        }
+      ]
+    },
+    {
       "id": "callvault",
       "name": "CallVault",
+      "main": true,
       "url": "https://callvault.aoneahsan.com",
       "docs": "https://callvault-docs.aoneahsan.com",
       "platforms": [
@@ -82,6 +600,229 @@
         {
           "id": "callvault-3",
           "text": "除非开启私人云备份，录音都保留在手机上"
+        }
+      ]
+    },
+    {
+      "id": "pregnancypal",
+      "name": "PregnancyPal",
+      "main": true,
+      "url": "https://pregnancypal.aoneahsan.com",
+      "docs": "https://pregnancypal-docs.aoneahsan.com",
+      "checked": "2026-12-20",
+      "platforms": [
+        "网页",
+        "Android"
+      ],
+      "card": "在店铺工作和产检共用一本日程的那些星期里，PregnancyPal 平静地记录每一次就诊。",
+      "title": "PregnancyPal：订单之间平静的记录",
+      "description": "PregnancyPal 记录孕期每一周的血压、症状、胎动和就诊。付费方案还提供一页给医生看的报告。",
+      "intro": "PregnancyPal 是孕期每一周的平静陪伴，把体征、症状和预约放在一份记录里。对于同时还在经营店铺的人，它让这份记录在订单之间保持井井有条。",
+      "sections": [
+        {
+          "heading": "它记录哪些内容？",
+          "body": "血压、体重等体征，以及症状和预约，每一项都归在对应的那一周。同一份记录可以在浏览器和 Android 应用中打开。"
+        },
+        {
+          "heading": "就诊时我该带什么？",
+          "body": "一页报告，内容是您记录的信息，包含在 Plus 和 Family 方案中。PregnancyPal 负责记录，建议由您的医生给出。"
+        },
+        {
+          "heading": "这些内容会进入 Empora 吗？",
+          "body": "不会。PregnancyPal 是一个独立的产品，其中的任何内容都不会触及您的商店。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "pregnancypal-1",
+          "text": "每一周的平静陪伴"
+        },
+        {
+          "id": "pregnancypal-3",
+          "text": "记录血压、症状、胎动和就诊"
+        },
+        {
+          "id": "pregnancypal-4",
+          "text": "Plus 和 Family 方案提供一页就诊报告"
+        }
+      ]
+    },
+    {
+      "id": "tilawah",
+      "name": "Tilawah",
+      "main": true,
+      "url": "https://tilawah.aoneahsan.com",
+      "platforms": [
+        "网页"
+      ],
+      "card": "Tilawah 的泰吉威德和经注课程都是录好的，每一节课都会等到店里安静下来。",
+      "title": "Tilawah：等店里安静下来再上的课",
+      "description": "Tilawah 通过录播课程讲授泰吉威德和经注，记住您的学习进度，并提供按您所在时区预约的一对一诵读课。",
+      "intro": "Tilawah 通过录播课程讲授泰吉威德和经注，您可以按自己的节奏学习。当一天都属于店铺时，能等到晚上的那节课，才是真正会去上的课。",
+      "sections": [
+        {
+          "heading": "可以在课程中途停下来吗？",
+          "body": "可以。Tilawah 会记住您学到了哪里，所以被一次送货打断的课程，可以之后再学完。"
+        },
+        {
+          "heading": "有真人老师吗？",
+          "body": "有，用于诵读：一对一课程，按您所在的时区预约。当老师和学员作息时间不同时，这一点很重要。"
+        },
+        {
+          "heading": "它和 Empora 有关联吗？",
+          "body": "没有。Tilawah 和您的商店毫无关系，Empora 也不会向它发送任何数据。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "tilawah-1",
+          "text": "泰吉威德和经注的录播课程"
+        },
+        {
+          "id": "tilawah-2",
+          "text": "按自己的节奏学习，记录进度"
+        },
+        {
+          "id": "tilawah-3",
+          "text": "按您的时区预约的一对一真人诵读课"
+        }
+      ]
+    },
+    {
+      "id": "macleanup",
+      "name": "macleanup",
+      "main": true,
+      "url": "https://macleanup.aoneahsan.com",
+      "checked": "2026-12-20",
+      "platforms": [
+        "macOS 桌面应用",
+        "命令行"
+      ],
+      "card": "拍商品照片需要磁盘空间。macleanup 会先列出打算从 Mac 上清理的内容，再动手清理。",
+      "title": "macleanup：商品拍摄前给 Mac 腾空间",
+      "description": "macleanup 用 28 个编号分类为 Mac 腾出空间，您可以先逐一查看。模拟运行会显示哪些内容会被清理，并且不删除任何东西。",
+      "intro": "macleanup 按 28 个编号分类清理 Mac，每一类都可以在运行前先查看。在一天的商品照片存进磁盘之前，模拟运行会告诉您哪些内容可以清理。",
+      "sections": [
+        {
+          "heading": "模拟运行会显示什么？",
+          "body": "会被清理的内容，而且运行期间不删除任何东西。先读完清单，再选择要真正运行哪些分类。"
+        },
+        {
+          "heading": "删除之前会询问吗？",
+          "body": "默认会。删除文件的分类会先询问。有些会把文件移到废纸篓，有些会永久删除，所以在存放商品照片的 Mac 上，请看清问题再回答。"
+        },
+        {
+          "heading": "它和 linux-cleanup 有关系吗？",
+          "body": "它们共用同一套清理分类，只是为 macOS 构建。一个在 Linux 上构建、在 Mac 上拍摄的团队，会发现两者用起来一样。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "macleanup-1",
+          "text": "28 个编号分类，运行前都可以查看"
+        },
+        {
+          "id": "macleanup-2",
+          "text": "同一套清理分类，适用于 macOS"
+        },
+        {
+          "id": "macleanup-3",
+          "text": "删除文件的分类默认先询问"
+        },
+        {
+          "id": "macleanup-4",
+          "text": "不删除任何东西的模拟运行"
+        }
+      ]
+    },
+    {
+      "id": "linux-cleanup",
+      "name": "linux-cleanup",
+      "main": true,
+      "url": "https://linux-cleanup.aoneahsan.com/",
+      "docs": "https://linux-cleanup-docs.aoneahsan.com/",
+      "platforms": [
+        "Linux 桌面应用",
+        "npm 命令行"
+      ],
+      "card": "构建店铺主题的那台 Linux 机器会积累缓存，linux-cleanup 在删除任何路径之前都会先列出来。",
+      "title": "linux-cleanup：为构建店铺的 Linux 机器腾出空间",
+      "tabTitle": "linux-cleanup：给 Linux 构建机腾空间",
+      "description": "linux-cleanup 预先列出它在 Linux 上可以删除的缓存路径，先进行模拟运行，并留下清理记录。适合用来构建店铺的机器。",
+      "intro": "linux-cleanup 在 Linux 上删除缓存文件，并在删除每个路径之前先把它显示出来。如果您店铺的主题或插件是在一台 Linux 机器上构建的，正是这个预览让您可以放心地让它处理磁盘。",
+      "sections": [
+        {
+          "heading": "删除任何内容之前，我能看到什么？",
+          "body": "它可以删除的缓存路径，以及它遵守的限制。首先进行模拟运行，桌面应用在每次真正运行后都会留下一份清理记录，让您看到删除了什么。"
+        },
+        {
+          "heading": "用桌面应用还是命令行？",
+          "body": "都可以。桌面应用以 AppImage 或 .deb 包的形式运行在 x86_64 Linux 上。采用 MIT 许可的命令行通过 npx 运行，它的扫描和模拟运行从不删除任何内容。"
+        },
+        {
+          "heading": "它会动到店铺本身吗？",
+          "body": "不会。它对您的商店一无所知，只在您启动它的那台机器上运行。它可能删除的每个路径都会先在预览中列出。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "linux-cleanup-1",
+          "text": "先看清保留什么，再删除任何内容"
+        },
+        {
+          "id": "linux-cleanup-2",
+          "text": "预览可删除的缓存路径和限制，然后进行模拟运行"
+        },
+        {
+          "id": "linux-cleanup-3",
+          "text": "适用于 x86_64 Linux 的桌面应用（AppImage、.deb），附清理记录"
+        },
+        {
+          "id": "linux-cleanup-4",
+          "text": "采用 MIT 许可、通过 npx 运行的命令行；扫描和模拟运行从不删除"
+        }
+      ]
+    },
+    {
+      "id": "waylock",
+      "name": "Waylock",
+      "main": true,
+      "url": "https://waylock.aoneahsan.com",
+      "docs": "https://waylock-docs.aoneahsan.com",
+      "checked": "2026-12-20",
+      "platforms": [
+        "Android（测试中）"
+      ],
+      "card": "自己负责同城配送？仍在测试中的 Waylock 会为站点排好顺序，并在 Google Maps 中打开。",
+      "title": "Waylock：规划一趟同城配送",
+      "description": "Waylock 是一款 Android 路线规划工具，为配送站点排好顺序，并在 Google Maps 中打开。目前仍在内部测试中。",
+      "intro": "Waylock 是一款 Android 路线规划工具，为您的站点排好顺序，并在 Google Maps 中打开。它目前处于内部测试阶段，做同城配送的店铺可以先了解，以后再使用。",
+      "sections": [
+        {
+          "heading": "可以把某一站固定在路线中的某个位置吗？",
+          "body": "这项功能在计划中。您可以把截止时间之前到转运站交件这一站固定住，Waylock 会围绕它重新排列其余站点。"
+        },
+        {
+          "heading": "如果我错过了一个转弯呢？",
+          "body": "按计划，您选定的路线会留在地图上，旁边可以选择回到原路线，或换一条新路线。"
+        },
+        {
+          "heading": "今天就能安装吗？",
+          "body": "还不能。Waylock 目前处于内部测试阶段，尚未开放公开安装。它的网站上写明了哪些是计划中的、哪些已经就绪。"
+        }
+      ],
+      "facts": [
+        {
+          "id": "waylock-1",
+          "text": "一款在 Google Maps 中打开站点的 Android 路线规划工具"
+        },
+        {
+          "id": "waylock-2",
+          "text": "计划中：固定选定的站点，其余站点重新排序"
+        },
+        {
+          "id": "waylock-3",
+          "text": "计划中：转错弯之后，选定的路线仍留在地图上"
         }
       ]
     },
@@ -128,48 +869,6 @@
       ]
     },
     {
-      "id": "clearhire",
-      "name": "ClearHire",
-      "url": "https://clearhire.aoneahsan.com",
-      "docs": "https://clearhire-docs.aoneahsan.com",
-      "platforms": [
-        "网页",
-        "Android"
-      ],
-      "card": "当一位季节性打包员在 ClearHire 上填写了您的店铺，工作经历的核实就由您来答复。",
-      "title": "ClearHire：店铺被请求确认一段工作经历时",
-      "description": "ClearHire 用结构化资料生成适合 ATS 的简历，并核实工作经历。这里说明它会请曾经雇用过某人的店铺做什么。",
-      "intro": "ClearHire 是一款简历生成工具，提供结构化资料和工作经历核实流程。店铺通常是从雇主一方接触到它：曾为您打包订单的人填写了您的店铺，确认就由您来给出。",
-      "sections": [
-        {
-          "heading": "为什么经过确认的工作经历很重要？",
-          "body": "在雇主确认之前，简历上的职位只是一种说法。确认之后，它就带上了这个流程想要增加的可信度，对候选人在下一位阅读者面前很有帮助。"
-        },
-        {
-          "heading": "候选人那一边是什么样的？",
-          "body": "一份由结构化资料生成的简历，既写给招聘管理系统，也写给人看。那是他们的一半记录，您的确认是另一半。"
-        },
-        {
-          "heading": "ClearHire 能看到我店铺的记录吗？",
-          "body": "不能。ClearHire 和 Empora 之间没有连接，关于您员工或订单的任何信息都不会在两者之间传递。确认什么，由您决定。"
-        }
-      ],
-      "facts": [
-        {
-          "id": "clearhire-1",
-          "text": "帮助人们被发现的简历"
-        },
-        {
-          "id": "clearhire-2",
-          "text": "使用结构化资料、适合 ATS 的简历生成工具"
-        },
-        {
-          "id": "clearhire-4",
-          "text": "增加可信度的工作经历核实流程"
-        }
-      ]
-    },
-    {
       "id": "eatthis",
       "name": "Eat This",
       "url": "https://eatthis.aoneahsan.com/",
@@ -211,386 +910,49 @@
       ]
     },
     {
-      "id": "habitforge",
-      "name": "HabitForge",
-      "url": "https://habitforge.aoneahsan.com",
-      "docs": "https://habitforge-docs.aoneahsan.com",
+      "id": "slackvault",
+      "name": "SlackVault",
+      "url": "https://slackvault.aoneahsan.com",
+      "docs": "https://slackvault-docs.aoneahsan.com",
+      "checked": "2026-12-20",
       "platforms": [
-        "网页",
-        "Android（测试中）"
+        "浏览器扩展",
+        "网页"
       ],
-      "card": "每天上架三件新品也是一种习惯。HabitForge 把它画成一根绳子，哪天中断了，哪里就会磨损。",
-      "title": "HabitForge：和其他卖家一起坚持每天上架的习惯",
-      "tabTitle": "HabitForge：和其他卖家一起坚持上架",
-      "description": "HabitForge 把习惯画成一根绳子：每次打卡都让它更粗，在您停下的地方会磨损，还有好友和挑战相伴。",
-      "intro": "HabitForge 把您的坚持画成一根绳子。每次打卡都会让它变粗，您中断的日子会显示为磨损的地方。店铺日常那些不起眼的工作，比如拍摄并上架三件新品，很适合用它来坚持。",
+      "card": "如果您的店铺在 Slack 上和供应商沟通，SlackVault 会把这些消息复制一份，存进您自己的项目。",
+      "title": "SlackVault：留住在 Slack 里谈定的事",
+      "description": "SlackVault 把团队的 Slack 消息、消息列和表情回应复制到团队自己的 Firebase 项目中，只需只读权限，不收费用。",
+      "intro": "SlackVault 把您的 Slack 方案仍能返回的消息、消息列和表情回应，复制到您团队自己的 Firebase 项目中。对店铺来说，供应商的报价或一次延迟交货可能就是在那里谈定的。",
       "sections": [
         {
-          "heading": "为什么用绳子，而不是连续天数计数器？",
-          "body": "计数器一归零，就把之前几个月的努力都藏起来了。绳子会把粗壮的部分和磨损的部分一起留在眼前，所以错过一天就只是错过一天。"
+          "heading": "它能找回 Slack 已经不显示的消息吗？",
+          "body": "单靠它不行。它复制的是您的方案仍能返回的内容，所以请在需要的消息看不到之前开始。如果您有 Slack 的官方导出文件，它也可以导入。"
         },
         {
-          "heading": "其他卖家可以一起参加吗？",
-          "body": "可以，通过好友和挑战。几位店主可以把一个月每天上架设为挑战。新的个人资料一开始就会出现在排行榜上，可以在设置中退出。"
+          "heading": "这份副本有多新？",
+          "body": "浏览器打开时，每 15 分钟同步一次。如果店里的电脑整晚关机，下一次运行会补上漏掉的内容。"
         },
         {
-          "heading": "它会自动统计我的上架数量吗？",
-          "body": "不会。HabitForge 没有连接到您的店铺，所以打卡要您自己来。它可以在任何浏览器中运行，您就在那里打卡。"
+          "heading": "它能在我们的 Slack 里做什么？",
+          "body": "只能读取。它申请的每一项权限都是只读的，所以不能发布、编辑或删除。您可以把一个频道或整个存档导出为 JSON、CSV、HTML 或 Markdown。"
         }
       ],
       "facts": [
         {
-          "id": "habitforge-1",
-          "text": "把坚持画成一根看得见的绳子"
+          "id": "slackvault-1",
+          "text": "消息、消息列和表情回应复制到团队自己的 Firebase 项目"
         },
         {
-          "id": "habitforge-2",
-          "text": "绳子随每次打卡变粗，在您停下的地方磨损"
+          "id": "slackvault-2",
+          "text": "浏览器打开时每 15 分钟同步一次"
         },
         {
-          "id": "habitforge-3",
-          "text": "好友、挑战，以及可以退出的排行榜"
-        }
-      ]
-    },
-    {
-      "id": "labflow",
-      "name": "LabFlow",
-      "url": "https://labflow.aoneahsan.com",
-      "docs": "https://labflow-docs.aoneahsan.com",
-      "platforms": [
-        "网页",
-        "Android"
-      ],
-      "card": "如果您的店铺销售检测套餐，LabFlow 负责背后的实验室工作，从样本一直到发布结果。",
-      "title": "LabFlow：网上销售检测套餐背后的实验室",
-      "description": "LabFlow 从头到尾管理诊断实验室，从患者和样本到经过审核并发布的结果。这里说明它与网店之间的关系。",
-      "intro": "LabFlow 从头到尾管理诊断实验室，患者、订单、样本和结果都在一个系统中。有些实验室也通过网店销售检测套餐，而 LabFlow 就是真正进行检测的那一端。",
-      "sections": [
-        {
-          "heading": "LabFlow 把哪些内容放在一起？",
-          "body": "患者、订单、样本和结果。每个样本从前台到报告，始终与它所属的订单和患者关联。"
+          "id": "slackvault-3",
+          "text": "只读的 Slack 权限"
         },
         {
-          "heading": "结果什么时候才算最终结果？",
-          "body": "在有人发布它的时候。结果要经过从草稿到发布的审核流程，发布是一个有意执行的步骤，而不是录入数字后的附带结果。"
-        },
-        {
-          "heading": "网店的订单会自动变成 LabFlow 的订单吗？",
-          "body": "不会。Empora 和 LabFlow 之间没有连接，所以网上售出的套餐只有在实验室人员录入后才会到达实验室。"
-        }
-      ],
-      "facts": [
-        {
-          "id": "labflow-1",
-          "text": "从头到尾管理诊断实验室"
-        },
-        {
-          "id": "labflow-2",
-          "text": "患者、订单、样本和结果集中在一个系统中"
-        },
-        {
-          "id": "labflow-3",
-          "text": "从草稿到发布的审核流程"
-        }
-      ]
-    },
-    {
-      "id": "lifewell",
-      "name": "LifeWell",
-      "url": "https://lifewell.aoneahsan.com",
-      "docs": "https://lifewell-docs.aoneahsan.com",
-      "platforms": [
-        "网页",
-        "Android"
-      ],
-      "card": "店里的日子一天连着一天。LifeWell 记录您每天的饮水和睡眠，只用您选择的部分。",
-      "title": "LifeWell：给经营店铺的人的每日记录",
-      "tabTitle": "LifeWell：店主的每日记录",
-      "description": "LifeWell 按您的方式记录健康状况，例如饮水和睡眠，只使用您选择的部分。它记录您告诉它的内容，并不是医疗应用。",
-      "intro": "LifeWell 按您的方式记录健康：您记录重要的内容，例如饮水和睡眠，其余的可以不管。对于经营店铺、日子一天接一天的人来说，它把这些日子过得怎样简单地记下来。",
-      "sections": [
-        {
-          "heading": "必须使用每个部分吗？",
-          "body": "不必。LifeWell 本来就设计成按部分使用，所以只记录饮水和睡眠的人，正是按预期在使用它。"
-        },
-        {
-          "heading": "这是医疗建议吗？",
-          "body": "不是。LifeWell 记录您告诉它的内容，并向您展示您自己的规律。它不是医疗应用，并且明确这样说明。"
-        },
-        {
-          "heading": "它能看到我店铺的数据吗？",
-          "body": "不能。LifeWell 和您的商店没有任何连接，Empora 也不会向它发送任何数据。这份记录关于您本人，而不是生意。"
-        }
-      ],
-      "facts": [
-        {
-          "id": "lifewell-1",
-          "text": "按您的方式记录健康"
-        },
-        {
-          "id": "lifewell-2",
-          "text": "可记录的内容包括饮水和睡眠"
-        }
-      ]
-    },
-    {
-      "id": "linux-cleanup",
-      "name": "linux-cleanup",
-      "url": "https://linux-cleanup.aoneahsan.com/",
-      "docs": "https://linux-cleanup-docs.aoneahsan.com/",
-      "platforms": [
-        "Linux 桌面应用",
-        "npm 命令行"
-      ],
-      "card": "构建店铺主题的那台 Linux 机器会积累缓存，linux-cleanup 在删除任何路径之前都会先列出来。",
-      "title": "linux-cleanup：为构建店铺的 Linux 机器腾出空间",
-      "tabTitle": "linux-cleanup：给 Linux 构建机腾空间",
-      "description": "linux-cleanup 预先列出它在 Linux 上可以删除的缓存路径，先进行模拟运行，并留下清理记录。适合用来构建店铺的机器。",
-      "intro": "linux-cleanup 在 Linux 上删除缓存文件，并在删除每个路径之前先把它显示出来。如果您店铺的主题或插件是在一台 Linux 机器上构建的，正是这个预览让您可以放心地让它处理磁盘。",
-      "sections": [
-        {
-          "heading": "删除任何内容之前，我能看到什么？",
-          "body": "它可以删除的缓存路径，以及它遵守的限制。首先进行模拟运行，桌面应用在每次真正运行后都会留下一份清理记录，让您看到删除了什么。"
-        },
-        {
-          "heading": "用桌面应用还是命令行？",
-          "body": "都可以。桌面应用以 AppImage 或 .deb 包的形式运行在 x86_64 Linux 上。采用 MIT 许可的命令行通过 npx 运行，它的扫描和模拟运行从不删除任何内容。"
-        },
-        {
-          "heading": "它会动到店铺本身吗？",
-          "body": "不会。它对您的商店一无所知，只在您启动它的那台机器上运行。它可能删除的每个路径都会先在预览中列出。"
-        }
-      ],
-      "facts": [
-        {
-          "id": "linux-cleanup-1",
-          "text": "先看清保留什么，再删除任何内容"
-        },
-        {
-          "id": "linux-cleanup-2",
-          "text": "预览可删除的缓存路径和限制，然后进行模拟运行"
-        },
-        {
-          "id": "linux-cleanup-3",
-          "text": "适用于 x86_64 Linux 的桌面应用（AppImage、.deb），附清理记录"
-        },
-        {
-          "id": "linux-cleanup-4",
-          "text": "采用 MIT 许可、通过 npx 运行的命令行；扫描和模拟运行从不删除"
-        }
-      ]
-    },
-    {
-      "id": "macleanup",
-      "name": "macleanup",
-      "url": "https://github.com/aoneahsan/macleanup",
-      "platforms": [
-        "macOS 桌面应用",
-        "命令行"
-      ],
-      "card": "拍商品照片需要磁盘空间。macleanup 在 Mac 上腾出空间，并且先把完整的模拟运行展示给您看。",
-      "title": "macleanup：商品拍摄前给 Mac 腾空间",
-      "description": "macleanup 是默认安全的 macOS 清理工具，绝不触碰个人文件夹，并在删除任何内容之前展示真实的模拟运行。",
-      "intro": "macleanup 是一款默认安全的 macOS 清理和维护工具。在一天的商品照片导入 Mac 之前，它可以先腾出空间，并在删除任何内容之前展示真实的模拟运行。",
-      "sections": [
-        {
-          "heading": "模拟运行会显示什么？",
-          "body": "会被删除的内容，而且是在删除任何东西之前。在您读完这份清单并选择真正运行之前，什么都不会被删除。"
-        },
-        {
-          "heading": "它会碰我自己的文件夹吗？",
-          "body": "不会。无论设置如何，macleanup 都绝不触碰个人文件夹。它清理的是您文件周围的杂物，而不是文件本身。"
-        },
-        {
-          "heading": "它和 linux-cleanup 有关系吗？",
-          "body": "它们共用同一套清理分类，只是为 macOS 构建。一个在 Linux 上构建、在 Mac 上拍摄的团队，会发现两者用起来一样。"
-        }
-      ],
-      "facts": [
-        {
-          "id": "macleanup-1",
-          "text": "默认安全的 macOS 清理和维护"
-        },
-        {
-          "id": "macleanup-2",
-          "text": "同一套清理分类，适用于 macOS"
-        },
-        {
-          "id": "macleanup-3",
-          "text": "无条件拒绝触碰个人文件夹"
-        },
-        {
-          "id": "macleanup-4",
-          "text": "删除任何内容之前进行真实的模拟运行"
-        }
-      ]
-    },
-    {
-      "id": "native-update",
-      "name": "Native Update",
-      "url": "https://nativeupdate.aoneahsan.com",
-      "docs": "https://nativeupdate-docs.aoneahsan.com",
-      "platforms": [
-        "npm 包",
-        "网页控制面板"
-      ],
-      "card": "在店铺自己的 Capacitor 应用中，Native Update 可以在一次顺利送达之后，请买家在应用商店留下评价。",
-      "title": "Native Update：店铺自有应用中的评价请求",
-      "tabTitle": "Native Update：店铺应用中的评价请求",
-      "description": "Native Update 为 Capacitor 应用带来 OTA 包更新，以及应用内的商店更新和评价提示。这里介绍店铺应用中的评价这一面。",
-      "intro": "Native Update 是面向 Capacitor 应用的软件包和服务：提供 OTA 包更新，以及应用内的商店更新和评价提示。在店铺自己的应用中，买家真正看到的是评价提示。",
-      "sections": [
-        {
-          "heading": "店铺应用应该什么时候请求评价？",
-          "body": "在事情顺利之后，比如订单已经送达，而不是第一次打开应用时。Native Update 提供提示功能，选择时机仍由开发应用的人决定。"
-        },
-        {
-          "heading": "评价对话框一定会出现吗？",
-          "body": "不一定。是否显示评价对话框、多久显示一次，由应用商店决定。Native Update 可以发出请求，最终决定权在应用商店。"
-        },
-        {
-          "heading": "应用本身的更新呢？",
-          "body": "商店更新提示会告诉买家有新版本在等着，OTA 更新则无需在应用商店发布就能送达新的程序包。原生代码的改动仍然需要通过应用商店发布。"
-        }
-      ],
-      "facts": [
-        {
-          "id": "native-update-1",
-          "text": "Capacitor 应用无需等待应用商店即可更新"
-        },
-        {
-          "id": "native-update-2",
-          "text": "实时的 OTA 包更新"
-        },
-        {
-          "id": "native-update-3",
-          "text": "应用内的商店更新和评价提示"
-        }
-      ]
-    },
-    {
-      "id": "netcage",
-      "name": "NetCage",
-      "url": "https://netcage.aoneahsan.com",
-      "docs": "https://netcage-docs.aoneahsan.com",
-      "platforms": [
-        "Android"
-      ],
-      "card": "集市摆摊那天，NetCage 的配置方案可以让照片备份不走移动数据，收银应用照常在线。",
-      "title": "NetCage：店铺手机的集市日配置方案",
-      "description": "NetCage 可以让选定的 Android 应用断开 Wi-Fi 或移动数据，也可以按计划进行。这里介绍店铺所用手机的集市日配置方案。",
-      "intro": "NetCage 可以让某一个 Android 应用断开 Wi-Fi、移动数据或两者，其他应用都保持联网。在集市摆摊那天，照片备份先等着，收银应用继续用同一个流量套餐工作。",
-      "sections": [
-        {
-          "heading": "可以只禁用移动数据、保留 Wi-Fi 吗？",
-          "body": "可以。每条规则都会写明它禁用哪种连接，所以可以让备份不走移动数据，回家后仍通过 Wi-Fi 运行。"
-        },
-        {
-          "heading": "每个星期六都要手动开启吗？",
-          "body": "不用。一个配置方案可以把多个应用归到同一组规则下，并附带时间表，所以星期六的方案会自动开始和结束。"
-        },
-        {
-          "heading": "它会改动我店铺里的任何东西吗？",
-          "body": "不会。NetCage 只在一部 Android 手机上运行，和您的商店没有任何连接。无论您口袋里的手机被允许访问什么，订单都会照常进入您的网站。"
-        }
-      ],
-      "facts": [
-        {
-          "id": "netcage-1",
-          "text": "为选定的 Android 应用禁用 Wi-Fi 和移动连接"
-        },
-        {
-          "id": "netcage-2",
-          "text": "针对 Wi-Fi、移动数据或两者的规则"
-        },
-        {
-          "id": "netcage-3",
-          "text": "在选定的日期和时间应用规则的配置方案"
-        }
-      ]
-    },
-    {
-      "id": "pregnancypal",
-      "name": "PregnancyPal",
-      "url": "https://pregnancypal.aoneahsan.com",
-      "docs": "https://pregnancypal-docs.aoneahsan.com",
-      "platforms": [
-        "网页",
-        "Android"
-      ],
-      "card": "在店铺工作和产检共用一本日程的那些星期里，PregnancyPal 平静地记录每一次就诊。",
-      "title": "PregnancyPal：订单之间平静的记录",
-      "description": "PregnancyPal 记录孕期每一周的体征、症状和预约，并导出方便医生查看的 PDF，可以带去就诊。",
-      "intro": "PregnancyPal 是孕期每一周的平静陪伴，把体征、症状和预约放在一份记录里。对于同时还在经营店铺的人，它让这份记录在订单之间保持井井有条。",
-      "sections": [
-        {
-          "heading": "它记录哪些内容？",
-          "body": "血压、体重等体征，以及症状和预约，每一项都归在对应的那一周。同一份记录可以在浏览器和 Android 应用中打开。"
-        },
-        {
-          "heading": "就诊时我该带什么？",
-          "body": "一份方便医生查看的 PDF，内容是您记录的信息。PregnancyPal 负责记录，建议由您的医生给出。"
-        },
-        {
-          "heading": "这些内容会进入 Empora 吗？",
-          "body": "不会。PregnancyPal 是一个独立的产品，其中的任何内容都不会触及您的商店。"
-        }
-      ],
-      "facts": [
-        {
-          "id": "pregnancypal-1",
-          "text": "每一周的平静陪伴"
-        },
-        {
-          "id": "pregnancypal-3",
-          "text": "记录体征、症状和预约"
-        },
-        {
-          "id": "pregnancypal-4",
-          "text": "方便医生查看的 PDF 导出"
-        }
-      ]
-    },
-    {
-      "id": "rentparty",
-      "name": "RentParty",
-      "url": "https://rentparty.aoneahsan.com",
-      "docs": "https://rentparty-docs.aoneahsan.com",
-      "platforms": [
-        "网页",
-        "Android"
-      ],
-      "card": "最后一个包裹寄出后，团队可以传着一部手机，一起玩 RentParty，一款交易街道的游戏。",
-      "title": "RentParty：寄完最后一个包裹后的游戏",
-      "description": "RentParty 是一款可以暂停的房产交易游戏，可以传着一部手机玩，也可以对战电脑角色或在在线房间中玩。",
-      "intro": "RentParty 是一款买卖和交易房产的游戏，而且可以暂停。打包了一整天之后，团队可以围着桌子传一部手机，银行由游戏来管，谁都不用当庄家。",
-      "sections": [
-        {
-          "heading": "游戏中途店里电话响了怎么办？",
-          "body": "暂停就好。继续游戏时，地契都还在原来的位置，所以接一个订单电话不会让任何人丢掉街道。"
-        },
-        {
-          "heading": "需要几个人玩？",
-          "body": "一个人就够了。可以对战电脑角色，可以传着一部手机玩，也可以为在家工作的同事开一个在线房间。"
-        },
-        {
-          "heading": "钱是真的吗？",
-          "body": "不是。RentParty 是一款独立的游戏，和您的商店没有任何关联，它管理的唯一一家银行是游戏自己的。"
-        }
-      ],
-      "facts": [
-        {
-          "id": "rentparty-1",
-          "text": "可以暂停的房产交易游戏"
-        },
-        {
-          "id": "rentparty-2",
-          "text": "传一部手机、电脑角色或在线房间"
-        },
-        {
-          "id": "rentparty-3",
-          "text": "游戏管理银行，继续时地契保持原位"
+          "id": "slackvault-5",
+          "text": "0 美元，只有一种方案"
         }
       ]
     },
@@ -599,14 +961,15 @@
       "name": "SMS App",
       "url": "https://smsapp.aoneahsan.com",
       "docs": "https://smsapp-docs.aoneahsan.com",
+      "checked": "2026-12-20",
       "platforms": [
         "Android"
       ],
       "card": "巴基斯坦的店铺可以用店铺自己的 SIM 卡，通过 SMS App 发短信通知买家订单可以自取了。",
       "title": "SMS App：从店铺自己的手机发送取货短信",
       "tabTitle": "SMS App：从店铺手机发送取货短信",
-      "description": "SMS App 从您自己的 Android 手机发送单条、批量和定时短信。这里介绍巴基斯坦的店铺如何发送取货通知短信。",
-      "intro": "SMS App 从您自己的 Android 手机发送单条、批量和定时短信。巴基斯坦的店铺可以用它通知买家订单已可自取，短信从店铺自己的 SIM 卡发出。",
+      "description": "SMS App 从您自己的 Android 手机，把同一条短信发给许多巴基斯坦手机号码。这里介绍店铺如何发送取货通知短信。",
+      "intro": "SMS App 从您自己的 Android 手机，把同一条短信发给许多巴基斯坦手机号码。店铺可以用它通知买家订单已可自取，短信从店铺自己的 SIM 卡发出。",
       "sections": [
         {
           "heading": "可以发给哪些号码？",
@@ -614,7 +977,7 @@
         },
         {
           "heading": "可以一次性通知当天所有来取货的人吗？",
-          "body": "可以，用批量发送，或安排稍后发送。每一批都是一个发送任务，发出前由您审核，这正是对照当天订单核对的时机。"
+          "body": "可以，作为一个发送任务。用联系人、CSV 文件或手动输入的号码建好任务，对照当天的订单核对，然后放行。手机会在每条短信之间留出间隔，您可以暂停、继续或取消。"
         },
         {
           "heading": "它会读取我的订单吗？",
@@ -624,19 +987,20 @@
       "facts": [
         {
           "id": "smsapp-1",
-          "text": "从您自己的 Android 手机发送短信"
+          "text": "从您自己的 Android 手机，把同一条短信发给许多巴基斯坦手机号码"
         },
         {
           "id": "smsapp-2",
-          "text": "单条、批量和定时短信"
+          "text": "在您放行任务之前，什么都不会发出"
         }
       ]
     },
     {
       "id": "strata-storage",
       "name": "Strata Storage",
-      "url": "https://www.npmjs.com/package/strata-storage",
+      "url": "https://stratastorage.aoneahsan.com",
       "docs": "https://stratastorage-docs.aoneahsan.com",
+      "checked": "2026-12-20",
       "platforms": [
         "npm 包"
       ],
@@ -652,7 +1016,7 @@
         },
         {
           "heading": "在手机上，机密信息存在哪里？",
-          "body": "通过同一个接口存入 Keychain 或 Keystore。浏览器没有钥匙串，所以网页版无法提供同等的保护。"
+          "body": "通过同一个接口，存入 iOS 的 Keychain 或 Android 的加密偏好设置。浏览器两者都没有，所以网页版无法提供同等的保护。"
         },
         {
           "heading": "它能存放店铺的订单吗？",
@@ -670,251 +1034,7 @@
         },
         {
           "id": "strata-storage-4",
-          "text": "原生端使用 Keychain 和 Keystore"
-        }
-      ]
-    },
-    {
-      "id": "tilawah",
-      "name": "Tilawah",
-      "url": "https://tilawah.aoneahsan.com",
-      "platforms": [
-        "网页"
-      ],
-      "card": "Tilawah 的泰吉威德和经注课程都是录好的，每一节课都会等到店里安静下来。",
-      "title": "Tilawah：等店里安静下来再上的课",
-      "description": "Tilawah 通过录播课程讲授泰吉威德和经注，记住您的学习进度，并提供按您所在时区预约的一对一诵读课。",
-      "intro": "Tilawah 通过录播课程讲授泰吉威德和经注，您可以按自己的节奏学习。当一天都属于店铺时，能等到晚上的那节课，才是真正会去上的课。",
-      "sections": [
-        {
-          "heading": "可以在课程中途停下来吗？",
-          "body": "可以。Tilawah 会记住您学到了哪里，所以被一次送货打断的课程，可以之后再学完。"
-        },
-        {
-          "heading": "有真人老师吗？",
-          "body": "有，用于诵读：一对一课程，按您所在的时区预约。当老师和学员作息时间不同时，这一点很重要。"
-        },
-        {
-          "heading": "它和 Empora 有关联吗？",
-          "body": "没有。Tilawah 和您的商店毫无关系，Empora 也不会向它发送任何数据。"
-        }
-      ],
-      "facts": [
-        {
-          "id": "tilawah-1",
-          "text": "泰吉威德和经注的录播课程"
-        },
-        {
-          "id": "tilawah-2",
-          "text": "按自己的节奏学习，记录进度"
-        },
-        {
-          "id": "tilawah-3",
-          "text": "按您的时区预约的一对一真人诵读课"
-        }
-      ]
-    },
-    {
-      "id": "trizlink",
-      "name": "Trizlink",
-      "url": "https://trizlink.com",
-      "docs": "https://docs.trizlink.com",
-      "platforms": [
-        "网页",
-        "Android"
-      ],
-      "card": "一个 Trizlink 简介页面就能链接到您店铺的每个商品系列，并统计每个链接的点击量。",
-      "title": "Trizlink：链接到每个商品系列的简介页面",
-      "description": "Trizlink 提供自定义后缀的短链接、简介链接页面和点击统计。店铺可以用一个简介页面链接到每个商品系列。",
-      "intro": "Trizlink 提供短链接、简介链接页面和点击统计。店铺可以维护一个简介页面，为每个商品系列放一个链接，并查看人们点击了哪些链接。",
-      "sections": [
-        {
-          "heading": "简介页面上放什么？",
-          "body": "您选择的链接：每个商品系列一个，再加上当前促销和配送说明页面。您个人资料中的一个地址就能通往所有这些页面。"
-        },
-        {
-          "heading": "链接可以带上商品系列的名称吗？",
-          "body": "可以。每个短链接都可以使用自定义后缀，让链接读起来就像它打开的那个商品系列。"
-        },
-        {
-          "heading": "点击量能告诉我卖出了什么吗？",
-          "body": "不能。点击量反映的是兴趣，订单反映的才是销量，而订单只在您的商店里。Trizlink 没有连接到 Empora，所以这两个数字各自独立。"
-        }
-      ],
-      "facts": [
-        {
-          "id": "trizlink-1",
-          "text": "短链接、简介链接页面和点击统计"
-        },
-        {
-          "id": "trizlink-2",
-          "text": "可自定义后缀的短链接"
-        }
-      ]
-    },
-    {
-      "id": "video-controls-plus",
-      "name": "Video Controls Plus",
-      "url": "https://vcpeai.aoneahsan.com",
-      "docs": "https://vcpeai-docs.aoneahsan.com",
-      "platforms": [
-        "Chrome",
-        "Edge",
-        "Firefox"
-      ],
-      "card": "供应商的商品演示视频录得太小声？Video Controls Plus 可以把声音放大，并循环播放您需要的那一段。",
-      "title": "Video Controls Plus：听得清的供应商演示",
-      "description": "Video Controls Plus 为 Chrome、Edge 和 Firefox 中的网页视频添加倍速控制、A–B 循环、小声视频的额外音量和画面滤镜。",
-      "intro": "Video Controls Plus 是一款浏览器扩展，为网页视频添加倍速控制、A–B 循环、额外音量和画面滤镜。一段用手机拍的供应商演示，声音太小、讲得太快，正好用得上这三项。",
-      "sections": [
-        {
-          "heading": "演示录得太小声，怎样才能听清？",
-          "body": "打开额外音量，视频太小声时它能提供更大的余量。它无法放大受保护的流媒体视频，而且需要连接账户。"
-        },
-        {
-          "heading": "可以反复观看某一个步骤吗？",
-          "body": "可以。标记这个步骤的开头和结尾，A–B 循环就会反复播放两者之间的片段。和额外音量一样，循环也需要连接账户。"
-        },
-        {
-          "heading": "不登录账户能用哪些功能？",
-          "body": "倍速。滑块最高 4x，手动输入的倍速最高可达 16x，支持 Chrome、Edge 和 Firefox。这里的任何功能都不会触及您的商店或 Empora。"
-        }
-      ],
-      "facts": [
-        {
-          "id": "video-controls-plus-2",
-          "text": "最高 16x 倍速和 A–B 循环"
-        },
-        {
-          "id": "video-controls-plus-3",
-          "text": "为小声的视频放大音量，以及画面滤镜"
-        }
-      ]
-    },
-    {
-      "id": "waylock",
-      "name": "Waylock",
-      "url": "https://waylock.aoneahsan.com",
-      "docs": "https://waylock-docs.aoneahsan.com",
-      "platforms": [
-        "Android（测试中）"
-      ],
-      "card": "自己负责同城配送？仍在测试中的 Waylock 会固定送往转运站的那一站，再把其余站点排在它周围。",
-      "title": "Waylock：准时赶上转运站交件的同城配送",
-      "tabTitle": "Waylock：同城配送，准时到转运站交件",
-      "description": "Waylock 在 Google Maps 之上为 Android 规划配送路线，保留您固定的站点，并为其余站点排序。目前仍在内部测试中。",
-      "intro": "Waylock 是一款面向 Android 司机和快递员的路线规划工具，构建在 Google Maps 之上。做同城配送的店铺可以固定其中一站，比如截止时间之前到转运站交件，其余站点会围绕它排好。",
-      "sections": [
-        {
-          "heading": "可以把某一站固定在路线中的某个位置吗？",
-          "body": "可以。您选择要固定的站点，Waylock 会围绕它们安排其余站点，让快递交件这一站始终处在截止时间所需的位置。"
-        },
-        {
-          "heading": "如果我错过了一个转弯呢？",
-          "body": "您规划好的路线会一直显示在屏幕上，您可以选择回到原路线，或重新规划一条。"
-        },
-        {
-          "heading": "今天就能安装吗？",
-          "body": "还不能。Waylock 目前处于内部测试阶段，尚未开放公开安装。它的网站上写明了哪些是计划中的、哪些已经就绪。"
-        }
-      ],
-      "facts": [
-        {
-          "id": "waylock-1",
-          "text": "构建在 Google Maps 之上的 Android 规划层"
-        },
-        {
-          "id": "waylock-2",
-          "text": "固定选定的站点，其余站点围绕它们排序"
-        },
-        {
-          "id": "waylock-3",
-          "text": "转错弯之后，选定的路线仍然可见"
-        }
-      ]
-    },
-    {
-      "id": "windowsweep",
-      "name": "windowsweep",
-      "url": "https://windowsweep.aoneahsan.com",
-      "platforms": [
-        "Windows 桌面应用",
-        "npm 命令行"
-      ],
-      "card": "打包台旁边的电脑塞满了旧的标签 PDF。windowsweep 会说明每一个路径，旧下载文件只能逐行勾选后删除。",
-      "title": "windowsweep：打包台旁边塞满旧标签的电脑",
-      "tabTitle": "windowsweep：塞满旧标签的打包台电脑",
-      "description": "windowsweep 清理 Windows 时会先进行真实的模拟运行，说明每一个路径，个人文件需逐行勾选，并且不发出任何网络请求。",
-      "intro": "windowsweep 是一款 Windows 清理工具，在触碰任何路径之前都会先说明它。打包台旁边的那台电脑，“下载”文件夹里堆积了几个月的物流标签，这份清单正是您应该先看的。",
-      "sections": [
-        {
-          "heading": "它会不经询问就删除我的旧标签吗？",
-          "body": "不会。个人文件需要逐行勾选，所以只有您勾选后，旧标签才会被删除。在真正运行改动任何内容之前，模拟运行会展示计划的其余部分。"
-        },
-        {
-          "heading": "需要安装吗？",
-          "body": "不需要。可以用 npx windowsweep 运行；如果您不想用终端，也可以使用 Windows 桌面应用。"
-        },
-        {
-          "heading": "它会把任何内容发送到别处吗？",
-          "body": "不会。windowsweep 不发出任何网络请求，所以那台电脑上有什么，这份清单就只留在那台电脑上。"
-        }
-      ],
-      "facts": [
-        {
-          "id": "windowsweep-1",
-          "text": "先模拟运行；个人文件逐行勾选；通过 npx 运行"
-        },
-        {
-          "id": "windowsweep-2",
-          "text": "在触碰任何路径之前都先说明它"
-        },
-        {
-          "id": "windowsweep-3",
-          "text": "真实的模拟运行，且不发出网络请求"
-        },
-        {
-          "id": "windowsweep-4",
-          "text": "npx windowsweep 或 Windows 桌面应用"
-        }
-      ]
-    },
-    {
-      "id": "ztools",
-      "name": "ZTools",
-      "url": "https://ztools.zaions.com",
-      "docs": "https://ztools-docs.zaions.com",
-      "platforms": [
-        "网页",
-        "Android",
-        "Chrome"
-      ],
-      "card": "Empora 自己的工具页面现在会把您带到 ZTools，那里的每个转换器和格式化工具都集中在一处。",
-      "title": "ZTools：为什么 Empora 的工具页面会带您去那里",
-      "description": "ZTools 是面向开发者和创作者的实用工具集：格式化工具、转换器、编码器和生成器。Empora 的工具页面链接到这里。",
-      "intro": "ZTools 是面向开发者和创作者的实用工具集，从格式化工具、转换器到编码器和生成器都有。Empora 过去自己维护过几个工具，现在它们都在 ZTools 上，Empora 的工具页面直接链接过去。",
-      "sections": [
-        {
-          "heading": "Empora 为什么把工具搬走？",
-          "body": "同一个团队在两个地方维护同样的工具，就意味着要在两个地方修复。在 ZTools 上，每个工具只维护一次，Empora 直接链接过去。"
-        },
-        {
-          "heading": "里面有什么适合店铺的？",
-          "body": "日常用得到的那些：整理杂乱导出文件的格式化工具、转换器、编码器和生成器。Empora 工具页面上的每张卡片都会打开对应的 ZTools 页面。"
-        },
-        {
-          "heading": "所有工具都在我的浏览器中运行吗？",
-          "body": "很多工具是这样，也有一些会用到服务器或第三方服务。ZTools 在自己的网站上会说明，所以在把任何私密内容粘贴进去之前，请先查看该工具的说明。"
-        }
-      ],
-      "facts": [
-        {
-          "id": "ztools-1",
-          "text": "面向开发者和创作者的实用工具集"
-        },
-        {
-          "id": "ztools-2",
-          "text": "格式化工具、转换器、编码器和生成器"
+          "text": "机密信息存入 iOS 的 Keychain 和 Android 的加密偏好设置"
         }
       ]
     }

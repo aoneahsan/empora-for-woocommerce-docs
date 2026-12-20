@@ -19,6 +19,9 @@ The cart treats a bundle as a group: the child lines are tied to their parent, r
 
 It is for stores selling kits, hampers and build-your-own sets.
 
+A bundle is a product of its own. To offer one more item beside a product, under the cart or at checkout, use
+[Sales Funnels & Upsells](/modules/reference/upsells) instead.
+
 ## Availability {#availability}
 
 | Item            | Value                                                   |

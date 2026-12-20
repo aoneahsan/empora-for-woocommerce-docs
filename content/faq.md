@@ -7,6 +7,9 @@ keywords:
   - woocommerce plugin faq
   - do i need a license
 sidebar_position: 91
+faq: true
+last_update:
+  date: 2026-12-12
 ---
 
 import PlanTable from '@site/src/components/PlanTable';

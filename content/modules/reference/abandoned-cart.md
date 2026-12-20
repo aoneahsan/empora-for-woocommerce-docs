@@ -15,6 +15,9 @@ The Abandoned Cart Recovery module records carts that shoppers leave without che
 
 It is for stores that want to chase unfinished checkouts without adding an external service. Capture, scheduling, sending and cleanup all run inside the store's own WordPress installation, and the mail goes out through `wp_mail`.
 
+It sends cart reminders and nothing else. To email customers after other events, such as a first order, a refund or a
+product coming back into stock, build a workflow in [Email & Automations](/modules/reference/email-automation).
+
 ## Availability {#availability}
 
 | Item            | Value                                                       |

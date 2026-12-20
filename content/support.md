@@ -67,4 +67,5 @@ response time, say so when you write and it can be discussed.
 
 - [Troubleshooting](/troubleshooting) — fixes for the common failures.
 - [FAQ](/faq) — the questions that come up most.
+- [Every page in these docs](/sitemap) — search it by name when you know the topic and not the page.
 - [Plans & pricing](/pricing) — what each plan includes.

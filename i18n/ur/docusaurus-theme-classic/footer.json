@@ -95,6 +95,10 @@
     "message": "ڈویلپر کے بارے میں",
     "description": "The label of footer link with label=About the developer linking to /about-developer"
   },
+  "link.item.label.The Empora project page": {
+    "message": "Empora کا پروجیکٹ صفحہ",
+    "description": "The label of footer link with label=The Empora project page linking to https://aoneahsan.com/projects/com.aoneahsan.empora"
+  },
   "link.item.label.Email the team": {
     "message": "ٹیم کو ای میل کریں",
     "description": "The label of footer link with label=Email the team linking to mailto:hi@aoneahsan.com"

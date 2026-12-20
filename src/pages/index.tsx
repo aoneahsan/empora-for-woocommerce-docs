@@ -1,102 +1,51 @@
 import type { ReactNode } from 'react';
 import clsx from 'clsx';
+import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
 import Translate, { translate } from '@docusaurus/Translate';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 
-import moduleData from '@site/src/data/modules.json';
 import { platformCopy } from '@site/src/components/Platforms/copy';
+import { POPULAR_GUIDES, QUESTIONS, START_HERE } from '@site/src/data/home';
+import { HOME_UPDATED } from '@site/src/data/home-date';
+import { longDate } from '@site/src/data/locales';
+import moduleData from '@site/src/data/modules.json';
 import { OTHER_PLATFORMS } from '@site/src/data/platforms';
 import styles from './index.module.css';
 
-type Feature = {
-  id: string;
-  title: string;
-  body: string;
-};
-
+const MODULE_COUNT = moduleData.moduleCount;
 const FREE_COUNT = moduleData.modules.filter((module) => module.tier === 'free').length;
+const PRODUCT_URL = 'https://empora.aoneahsan.com';
 
-const FEATURES: Feature[] = [
-  {
-    id: 'free-core',
-    title: translate({ id: 'home.features.freeCore.title', message: 'Free core, no licence needed' }),
-    body: translate(
-      {
-        id: 'home.features.freeCore.body',
-        message:
-          '{count} core modules work indefinitely without a licence. They run on your WordPress install and do not expire.',
-        description: '{count} is the number of free core modules',
-      },
-      { count: FREE_COUNT },
-    ),
-  },
-  {
-    id: 'premium',
-    title: translate({ id: 'home.features.premium.title', message: 'Premium modules on demand' }),
-    body: translate({
-      id: 'home.features.premium.body',
-      message:
-        'A paid licence unlocks advanced shipping, payment gateways, advanced taxes, bulk edit, every field in import and export, and extended reports — enable only what your store needs.',
-    }),
-  },
-  {
-    id: 'storefront',
-    title: translate({ id: 'home.features.storefront.title', message: 'Storefront modules' }),
-    body: translate({
-      id: 'home.features.storefront.body',
-      message:
-        'Gift cards, rewards points, subscriptions, bookings, multi-currency, waitlists, recently-viewed, recommendations, smart coupons, and more.',
-    }),
-  },
-  {
-    id: 'back-office',
-    title: translate({ id: 'home.features.backOffice.title', message: 'Back-office automation' }),
-    body: translate({
-      id: 'home.features.backOffice.body',
-      message:
-        'Email automation, shipment tracking, invoicing, abandoned-cart recovery, scheduled reports, and bulk product/order tooling reduce manual work.',
-    }),
-  },
-  {
-    id: 'hpos',
-    title: translate({ id: 'home.features.hpos.title', message: 'HPOS-compatible' }),
-    body: translate({
-      id: 'home.features.hpos.body',
-      message:
-        "Empora declares compatibility with WooCommerce High-Performance Order Storage and reads orders through WooCommerce's own order API, never the old post tables.",
-    }),
-  },
-  {
-    id: 'admin',
-    title: translate({ id: 'home.features.admin.title', message: 'One unified admin' }),
-    body: translate({
-      id: 'home.features.admin.body',
-      message:
-        'One admin panel holds every module: a Modules grid to switch them on, Settings for each, and a Dashboard with your licence and module status.',
-    }),
-  },
-];
+/** The questions on the page, word for word, as FAQPage data. */
+const FAQ_DATA = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: QUESTIONS.map(({ question, answer }) => ({
+    '@type': 'Question',
+    name: question,
+    acceptedAnswer: { '@type': 'Answer', text: answer },
+  })),
+};
 
 function HomepageHeader(): ReactNode {
   const {
-    siteConfig,
     i18n: { currentLocale, defaultLocale },
   } = useDocusaurusContext();
   const english = currentLocale === defaultLocale;
-  const tagline = translate({
-    id: 'home.tagline',
-    message:
-      'The complete WooCommerce toolkit — product filters, reviews, wishlist, shipping, payments, gift cards, subscriptions, and more.',
-  });
-  // The English tagline is the config's; a change to one without the other fails the English build.
-  if (english && tagline !== siteConfig.tagline) throw new Error('home: the tagline differs from docusaurus.config.ts.');
   return (
     <header className={clsx('hero', styles.heroBanner)}>
       <div className="container">
-        <h1 className={styles.heroTitle}>{siteConfig.title}</h1>
-        <p className={styles.heroTagline}>{tagline}</p>
+        <h1 className={styles.heroTitle}>
+          {translate({ id: 'home.heading', message: 'Empora for WooCommerce Docs' })}
+        </h1>
+        <p className={styles.heroTagline}>
+          {translate({
+            id: 'home.lead',
+            message: 'How to install the plugin, choose your modules and get each one working on your shop.',
+          })}
+        </p>
         <div className={styles.buttons}>
           <Link className="button button--primary button--lg" to="/getting-started/quick-start">
             {translate({ id: 'home.cta.quickStart', message: 'Quick Start — 5 min' })}
@@ -111,7 +60,7 @@ function HomepageHeader(): ReactNode {
                 message: 'All {count} modules',
                 description: '{count} is the number of modules in the catalogue',
               },
-              { count: moduleData.moduleCount },
+              { count: MODULE_COUNT },
             )}
           </Link>
         </div>
@@ -135,72 +84,159 @@ function HomepageHeader(): ReactNode {
   );
 }
 
-function HomepageFeatures(): ReactNode {
+/** What the plugin is, who these pages are for and what to know before installing. */
+function Introduction(): ReactNode {
   return (
-    <section className={styles.featuresWrap}>
-      <div className="container">
-        <div className="row">
-          {FEATURES.map((f) => (
-            <div key={f.id} className="col col--4" style={{ marginBottom: '1.5rem' }}>
-              <div className={styles.featureCard}>
-                <h3 className={styles.featureTitle}>{f.title}</h3>
-                <p className={styles.featureBody}>{f.body}</p>
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
+    <section aria-labelledby="what-this-is">
+      <h2 id="what-this-is">{translate({ id: 'home.intro.title', message: 'What you’re setting up' })}</h2>
+      <p>
+        <Translate
+          id="home.intro.plugin"
+          description="{product} is the product's name, linked; {count}, {free} and {paid} are numbers of modules"
+          values={{
+            product: <Link href={PRODUCT_URL}>Empora for WooCommerce</Link>,
+            count: MODULE_COUNT,
+            free: FREE_COUNT,
+            paid: MODULE_COUNT - FREE_COUNT,
+          }}
+        >
+          {
+            '{product} is one WordPress plugin holding {count} modules for a shop, from product filters and wishlists to shipping rules, subscriptions and invoices. You switch on the ones you want, and the rest load nothing. There are {free} free modules, which work without a licence for as long as you like. The other {paid} come with a paid plan.'
+          }
+        </Translate>
+      </p>
+      <p>
+        <Translate
+          id="home.intro.reader"
+          description="{reference} links to the module reference"
+          values={{
+            reference: (
+              <Link to="/modules/reference">
+                {translate({ id: 'home.intro.reader.link', message: 'a page of its own' })}
+              </Link>
+            ),
+          }}
+        >
+          {
+            'These pages are for whoever does the setting up: the shop’s owner, a developer or an agency. Every module has {reference}, with its settings and their defaults, the routes it adds to WordPress and the tables it creates. Where a module stores a setting it doesn’t use yet, its page says so, and that is worth reading before you promise a client the feature.'
+          }
+        </Translate>
+      </p>
+      <p>
+        <Translate
+          id="home.intro.before"
+          description="{plans} links to the product's price page, {apps} to the list of places to get Empora, {compare} to the comparison pages"
+          values={{
+            plans: (
+              <Link href={`${PRODUCT_URL}/pricing`}>
+                {translate({ id: 'home.intro.before.plans', message: 'plans and prices' })}
+              </Link>
+            ),
+            apps: <Link to="/apps">{translate({ id: 'home.intro.before.apps', message: 'every place to get it' })}</Link>,
+            compare: (
+              <Link to="/compare">{translate({ id: 'home.intro.before.compare', message: 'the comparison pages' })}</Link>
+            ),
+          }}
+        >
+          {
+            'Two things to know first. WooCommerce has to be active before Empora is. And your orders and customers stay in your own WordPress database, unless you switch on a module whose job is to send them to another service. The product site has the {plans}, one page here lists {apps}, and if you’re leaving another plugin, start with {compare}.'
+          }
+        </Translate>
+      </p>
     </section>
   );
 }
 
-function AuthorStrip(): ReactNode {
+function Reading(): ReactNode {
   return (
-    <section className={styles.authorStrip}>
-      <div className="container">
-        <p>
-          <Translate
-            id="home.madeBy"
-            description="{team} links to the team page; {site} is the product's address, never translated"
-            values={{
-              team: (
-                <Link to="/about-the-team">
-                  {translate({ id: 'home.madeBy.team', message: 'the Empora team' })}
-                </Link>
-              ),
-              site: <Link href="https://empora.aoneahsan.com">empora.aoneahsan.com</Link>,
-            }}
-          >
-            {'Made by {team} — {site}'}
-          </Translate>
-        </p>
-      </div>
-    </section>
+    <>
+      <section aria-labelledby="start-here">
+        <h2 id="start-here">{translate({ id: 'home.start.title', message: 'Start here' })}</h2>
+        <ol className={styles.steps}>
+          {START_HERE.map((step) => (
+            <li key={step.to}>
+              <Link to={step.to}>{step.label}</Link>
+              <span>{step.text}</span>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section aria-labelledby="popular-guides">
+        <h2 id="popular-guides">{translate({ id: 'home.guides.title', message: 'Popular guides' })}</h2>
+        <ul className={styles.guides}>
+          {POPULAR_GUIDES.map((guide) => (
+            <li key={guide.to}>
+              <Link to={guide.to}>{guide.label}</Link>
+              <span>{guide.text}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section aria-labelledby="questions">
+        <h2 id="questions">{translate({ id: 'home.faq.title', message: 'Before you install' })}</h2>
+        <div className={styles.questions}>
+          {QUESTIONS.map(({ question, answer, more }) => (
+            <div key={question}>
+              <h3>{question}</h3>
+              <p>{answer}</p>
+              <p>
+                <Link to={more.to}>{more.label}</Link>
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+    </>
+  );
+}
+
+/** Who keeps the page, and the day its words last changed. */
+function Updated(): ReactNode {
+  const {
+    i18n: { currentLocale },
+  } = useDocusaurusContext();
+  return (
+    <p className={styles.updated}>
+      <Translate
+        id="home.updated"
+        description="{date} is a date; {team} links to the team page"
+        values={{
+          date: <time dateTime={HOME_UPDATED}>{longDate(HOME_UPDATED, currentLocale)}</time>,
+          team: (
+            <Link to="/about-the-team">{translate({ id: 'home.madeBy.team', message: 'the Empora team' })}</Link>
+          ),
+        }}
+      >
+        {'Last updated on {date} by {team}.'}
+      </Translate>
+    </p>
   );
 }
 
 export default function Home(): ReactNode {
-  const { siteConfig } = useDocusaurusContext();
   return (
     <Layout
-      title={translate(
-        { id: 'home.title', message: '{site} — the complete WooCommerce toolkit', description: '{site} is the site name' },
-        { site: siteConfig.title },
-      )}
+      title={translate({ id: 'home.title', message: 'Install and set up Empora for WooCommerce' })}
       description={translate(
         {
           id: 'home.description',
           message:
-            'Documentation for Empora for WooCommerce: install the free plugin, activate a premium license, and configure {count} modules covering filters, reviews, wishlist, shipping, payments, gift cards, subscriptions, and more.',
+            'Set up Empora for WooCommerce: install the plugin, switch on a module, add a licence key, and look up the settings of all {count} modules.',
           description: '{count} is the number of modules in the catalogue',
         },
-        { count: moduleData.moduleCount },
+        { count: MODULE_COUNT },
       )}
     >
+      <Head>
+        <script type="application/ld+json">{JSON.stringify(FAQ_DATA)}</script>
+      </Head>
       <HomepageHeader />
-      <main>
-        <HomepageFeatures />
-        <AuthorStrip />
+      <main className={clsx('container', styles.page)}>
+        <Introduction />
+        <Reading />
+        <Updated />
       </main>
     </Layout>
   );

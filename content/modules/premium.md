@@ -27,7 +27,7 @@ The headline premium modules:
 
 ## Advanced Shipping {#advanced-shipping}
 
-Weight-, destination-, and tier-based rates plus complex shipping logic that goes well beyond WooCommerce's built-in flat/free rates. Pairs with **Table-Rate Shipping** and **Shipping Rules** for fine-grained control, and **Shipment Tracking** for post-purchase visibility.
+Weight-, destination-, and tier-based rates plus complex shipping logic that goes well beyond WooCommerce's built-in flat/free rates. Pairs with **Table-Rate Shipping** and **Shipping Rules** for fine-grained control, and [**Shipment Tracking**](/modules/reference/shipment-tracking) for post-purchase visibility.
 
 ## Payments Hub {#payments-hub}
 
@@ -43,7 +43,8 @@ Automated tax calculation and reporting helpers, reducing manual tax table upkee
 held across a shop and a warehouse, transfers between locations with their own lifecycle, an audit log of
 every change with its reason, and a daily low-stock alert email. It is part of the Professional plan's module
 set. Back-in-Stock Notifications and Waitlist cover the customer-facing alerting side separately. Full detail:
-[Advanced Inventory Management](/modules/reference/inventory).
+[Advanced Inventory Management](/modules/reference/inventory). To find a product from a scan, see
+[generating and scanning barcodes](/modules/reference/barcode).
 
 ## Bulk Edit {#bulk-edit}
 
@@ -55,7 +56,7 @@ Import/Export itself is free, with the core fields. A paid plan moves every prod
 
 ## Reports {#reports}
 
-Extended analytics beyond WooCommerce's defaults: orders-by-day, top products, refund summaries, dashboard widgets, and **scheduled email reports** so you get trends without logging in.
+Extended analytics beyond WooCommerce's defaults: orders-by-day, top products, refund summaries, dashboard widgets, and **scheduled email reports** so you get trends without logging in. The [reports page](/modules/reference/reporting) lists all eleven report types and says what an export really produces.
 
 ## Selling models {#selling-models}
 
@@ -67,7 +68,7 @@ Extended analytics beyond WooCommerce's defaults: orders-by-day, top products, r
 | **Auctions** | Bid-based selling. |
 | **Pre-Orders** | Sell before stock arrives. |
 | **Quotes** | Request-for-quote flows for B2B. |
-| **Digital Downloads** | Enhanced digital product delivery. |
+| [**Digital Downloads**](/modules/reference/digital-downloads) | A download link of its own for each file in a paid order, with a limit, an expiry and a log of every attempt. |
 
 ## Conversion & loyalty {#conversion--loyalty}
 
@@ -80,16 +81,17 @@ Extended analytics beyond WooCommerce's defaults: orders-by-day, top products, r
 | **Smart Coupons** | Advanced coupon logic. |
 | **Waitlist / Stock Alerts** | Back-in-stock notifications. |
 | **Abandoned Cart** | Recover incomplete checkouts. |
-| **Referral Program / Affiliates** | Word-of-mouth growth. |
+| [**Referral Program**](/modules/reference/referral-program) | A reward for a customer whose friend orders. |
+| [**Affiliates**](/modules/reference/affiliates-advanced) | Commission for partners who send you orders, which you pay out yourself. |
 | **Popups** | On-site campaigns with A/B testing. |
 
 ## Channels & marketing {#channels--marketing}
 
-Email Automation, SMS Marketing & Notifications, WhatsApp Cloud Messaging, **Klaviyo**, **Instagram Shop**, **Google Listings & Ads**, **Google Shopping Feed**, Social Login. These connect your store to the channels where customers already are.
+[Email & Automations](/modules/reference/email-automation), [SMS Marketing & Notifications](/modules/reference/sms-advanced), [WhatsApp Cloud Messaging](/modules/reference/whatsapp-advanced), **Klaviyo**, **Instagram Shop**, **Google Listings & Ads**, **Google Shopping Feed**, Social Login. These connect your store to the channels where customers already are.
 
 ## Multi-store & B2B {#multi-store--b2b}
 
-Multi-Currency, Wholesale pricing, Membership, Vendor Management (multi-vendor marketplaces), Custom Fields, Store Locator.
+Multi-Currency, [Wholesale pricing](/modules/reference/wholesale), Membership, Vendor Management (multi-vendor marketplaces), Custom Fields, Store Locator.
 
 :::tip
 The exact modules your licence unlocks are listed under **Empora → Plan**. If a module you expect is hidden, confirm it is part of your plan there first.

@@ -14,6 +14,9 @@ sidebar_position: 5
 
 This page mirrors the plugin's own Privacy Policy disclosure (the canonical version ships inside the plugin `readme.txt` and at [empora.aoneahsan.com/privacy](https://empora.aoneahsan.com/privacy)). The principle: **your store data stays on your site** unless you actively enable an integration that sends it somewhere.
 
+The policies were read against the code on 6 November 2026 and corrected. The release note lists
+[what the plugin sends and what it never did](/changelog/update-screen-and-corrected-policies-2026-11-06).
+
 ## What never leaves your site {#what-never-leaves-your-site}
 
 Customer personal data, order details, your product catalogue, and store settings live on your own WordPress installation and are **never** transmitted to the author's servers. The only customer/order data that leaves your site is what you actively push through a third-party integration you turn on (for example, syncing an order to Klaviyo).

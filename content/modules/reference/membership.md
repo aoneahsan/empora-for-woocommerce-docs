@@ -16,6 +16,9 @@ period; the module then filters post content, excerpts and WooCommerce product p
 that membership. It is for stores that sell tiered access — a members' area, member-only products, or
 content released on a schedule.
 
+To limit how many times a bought file can be downloaded, rather than who can read a page, use
+[Digital Downloads](/modules/reference/digital-downloads).
+
 ## Tier and entitlement {#tier-and-entitlement}
 
 | Field           | Value        |

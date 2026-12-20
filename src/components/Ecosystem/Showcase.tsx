@@ -29,7 +29,8 @@ function usePrefersReducedMotion(): boolean {
 }
 
 export default function EcosystemShowcase(): ReactNode {
-  const items = useEcosystem().cards;
+  // The band is the main products; `/ecosystem` lists every one.
+  const items = useEcosystem().cards.filter((product) => product.main);
   const total = items.length;
   const browser = useIsBrowser();
   const reduced = usePrefersReducedMotion();
@@ -131,7 +132,7 @@ export default function EcosystemShowcase(): ReactNode {
             {translate({
               id: 'ecosystem.subtitle',
               message:
-                'Other products from the team behind Empora, each described for the person who runs a shop.',
+                'Other products from the team behind Empora, with a line on each for the person who looks after a shop’s site.',
             })}
           </p>
           <div className={styles.controls}>

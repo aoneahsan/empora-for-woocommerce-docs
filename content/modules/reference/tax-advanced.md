@@ -17,6 +17,9 @@ It also keeps its own table of location-based tax rules, and exposes a calculati
 
 It is for stores selling business-to-business, or across EU borders, where some customers must not be charged tax and the store needs an auditable record of why.
 
+The monthly report covers tax only. Sales, customer and stock figures are in
+[Advanced Reports & Analytics](/modules/reference/reporting).
+
 ## Availability {#availability}
 
 | Item            | Value                                                     |

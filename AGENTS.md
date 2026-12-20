@@ -87,9 +87,15 @@ Docusaurus builds as an ES module package.
 
 ```bash
 yarn install
-yarn build       # must exit 0; emits ./build with sitemap.xml
+yarn build       # must exit 0; emits ./build with sitemap.xml, then runs the SEO contract over it
+yarn seo:contract # the same checks alone, on the ./build that is there
 yarn typecheck   # tsc --noEmit
 ```
+
+- `plugins/seo-contract.ts` holds the search rules. A new rule goes there, and is watched failing on a planted defect.
+- What was fixed for search, and what is still open: `docs/search-consoles/fix-log.md`.
+- Changing the front page's words (`src/data/home.ts`, `src/pages/index.tsx`) means changing `src/data/home-date.ts`.
+- `faq: true` in a page's front matter turns its `###` questions into FAQPage data.
 
 ## Content enrichment
 

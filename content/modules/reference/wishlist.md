@@ -17,6 +17,9 @@ It is for stores where people browse long before they buy, and where a saved-ite
 
 This is a free-tier module: it is granted by the default entitlements, so it works without a licence.
 
+For shoppers choosing between a few similar products, the free
+[Product Compare](/modules/reference/compare) module puts them side by side.
+
 ## Availability {#availability}
 
 | Item            | Value                                                 |

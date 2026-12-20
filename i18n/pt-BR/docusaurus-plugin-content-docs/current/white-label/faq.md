@@ -4,6 +4,7 @@ title: "Perguntas sobre white-label"
 description: "Respostas às perguntas que agências, empresas de hospedagem e plataformas fazem antes de licenciar o Empora com a própria marca."
 slug: /white-label/faq
 sidebar_position: 6
+faq: true
 last_update:
   date: 2026-11-14
 keywords:

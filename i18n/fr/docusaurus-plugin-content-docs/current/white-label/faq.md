@@ -4,6 +4,7 @@ title: "Questions sur la marque blanche"
 description: "Les réponses aux questions que posent les agences, les hébergeurs et les plateformes avant de prendre une licence Empora à leur marque."
 slug: /white-label/faq
 sidebar_position: 6
+faq: true
 last_update:
   date: 2026-11-14
 keywords:

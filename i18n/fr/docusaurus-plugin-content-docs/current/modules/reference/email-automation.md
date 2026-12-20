@@ -19,7 +19,6 @@ Offrir aux propriétaires de boutique des modèles d’e-mail personnalisables e
 
 ## Formules concernées {#available-plans}
 
-- Professional
 - Business
 - Enterprise
 

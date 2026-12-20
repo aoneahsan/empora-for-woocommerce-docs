@@ -1,5 +1,6 @@
 ---
 title: Page tours in your account, and a How Empora works walkthrough
+title_meta: "Page tours and the How Empora works walkthrough"
 description: Overview, Licence, Stores, Billing and Settings now have a page tour behind a map button in the header, and How Empora works shows six screens of the account one step at a time.
 slug: page-tours-and-how-empora-works-2026-10-27
 authors:
@@ -7,6 +8,8 @@ authors:
     url: https://empora.aoneahsan.com
 categories: [release]
 date: 2026-10-27
+last_update:
+  date: 2026-12-12
 ---
 
 Your Empora account now shows you around itself.

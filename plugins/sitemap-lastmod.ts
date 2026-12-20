@@ -2,6 +2,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import type { Options as SitemapOptions } from '@docusaurus/plugin-sitemap';
 import { gitDate } from './site-pages';
+import { HOME_UPDATED } from '../src/data/home-date';
 import { APPS_LASTMOD } from '../src/data/platforms';
 import { ECOSYSTEM_LASTMOD } from '../src/data/ecosystem';
 
@@ -25,7 +26,7 @@ function bare(url: string): string {
  * Docs and posts already carry their git date (`lastmod: 'date'`). The rest
  * are filled from what each page lists:
  * - the changelog list pages, its archive and /feed take the newest post;
- * - the home page takes the last commit of its own source;
+ * - the home page takes the day it prints (src/data/home-date.ts);
  * - /sitemap takes the newest date of every page.
  * Any URL still undated fails the build rather than shipping without a date.
  *
@@ -58,8 +59,13 @@ export const createSitemapItems: CreateSitemapItems = async ({ defaultCreateSite
   const newestBlogPost = newest(items.filter((i) => bare(i.url).startsWith(`${site}/blog/`)).map((i) => i.lastmod));
 
   for (const item of items) {
-    if (item.lastmod) continue;
     const url = bare(item.url);
+    if (url === site) {
+      // The front page prints its date, so its own git date never stands in for it.
+      item.lastmod = HOME_UPDATED;
+      continue;
+    }
+    if (item.lastmod) continue;
     if (url === `${site}/feed`) {
       // /feed lists the releases and, once there are any, the posts.
       item.lastmod = newest([newestPost, newestBlogPost]);
@@ -75,8 +81,6 @@ export const createSitemapItems: CreateSitemapItems = async ({ defaultCreateSite
     } else if (url === `${site}/apps`) {
       // `/apps` lists the released surfaces; it changes when their proof date does.
       item.lastmod = newest([APPS_LASTMOD, codeDate]);
-    } else if (url === site) {
-      item.lastmod = newest([gitDate(siteDir, ['src/pages/index.tsx', 'src/pages/index.module.css']), codeDate]);
     }
   }
 

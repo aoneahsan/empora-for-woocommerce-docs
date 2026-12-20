@@ -5,7 +5,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import { translate } from '@docusaurus/Translate';
-import { hostOf, productPath, type EcosystemProduct } from '@site/src/data/ecosystem';
+import { hostOf, OWNER_SITE_ID, productPath, type EcosystemProduct } from '@site/src/data/ecosystem';
 import { longDate } from '@site/src/data/locales';
 import { OWNER, ZAIONS } from '@site/src/data/about-developer';
 import { NewTab, PlatformTags, ProductLogo, VisitProduct } from './Card';
@@ -15,16 +15,18 @@ import styles from './styles.module.css';
 /** The page's JSON-LD; `home` is this language's home address (`https://…/es/`), so every URL stays in the language. */
 function structuredData(product: EcosystemProduct, home: string) {
   const url = `${home}${productPath(product.id).slice(1)}/`;
+  // The owner's site is a website about him, not an application.
+  const ownerSite = product.id === OWNER_SITE_ID;
   const listTitle = translate({ id: 'ecosystem.pageTitle', message: 'Products from Zaions' });
   return [
     {
       '@context': 'https://schema.org',
-      '@type': 'SoftwareApplication',
+      '@type': ownerSite ? 'WebSite' : 'SoftwareApplication',
       name: product.name,
       url: product.url,
       description: product.description,
-      ...(product.docs ? { softwareHelp: { '@type': 'CreativeWork', url: product.docs } } : {}),
-      creator: { '@type': 'Person', name: OWNER.name, url: OWNER.url },
+      ...(product.docs && !ownerSite ? { softwareHelp: { '@type': 'CreativeWork', url: product.docs } } : {}),
+      [ownerSite ? 'about' : 'creator']: { '@type': 'Person', name: OWNER.name, url: OWNER.url },
       publisher: { '@type': 'Organization', name: ZAIONS.name, url: ZAIONS.url },
       mainEntityOfPage: url,
     },
@@ -119,7 +121,7 @@ export default function ProductPage({ product }: { product: EcosystemProduct }):
             <p className={styles.checked}>
               {translate(
                 { id: 'ecosystem.detail.checked', message: 'Checked against {host} on {date}.' },
-                { host: hostOf(product.url), date: longDate(checked, currentLocale) }
+                { host: hostOf(product.url), date: longDate(product.checked ?? checked, currentLocale) }
               )}
             </p>
           </aside>

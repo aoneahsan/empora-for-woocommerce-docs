@@ -17,6 +17,9 @@ It is for stores that already have a Twilio account. The module holds no credent
 
 Inbound messages are handled as well: a customer texting a registered keyword to the sending number can opt in, opt out, or be answered with a coupon code or a fixed reply.
 
+If your customers would rather get order updates on WhatsApp, that is a separate module with its own account and message
+templates: [WhatsApp Cloud Messaging](/modules/reference/whatsapp-advanced).
+
 ## Availability {#availability}
 
 | Item            | Value                                                     |

@@ -31,11 +31,13 @@ Lets customers save products for later.
 2. On **Settings → Wishlist**, choose whether guests can use a wishlist (stored per session) or whether an account is required (stored to the user).
 3. A "Add to wishlist" control appears on product and listing pages; customers view their list from their account area.
 
-Wishlists are a strong signal for win-back email campaigns — pair with the **Email Automation** premium module to nudge customers about saved items.
+Wishlists are a strong signal for win-back email campaigns — pair with the premium [**Email & Automations**](/modules/reference/email-automation) module to nudge customers about saved items.
 
 ## Compare List {#compare-list}
 
 Side-by-side product comparison.
+
+Every setting, the shortcode and the known gaps are in the [Product Compare reference](/modules/reference/compare).
 
 1. Enable **Compare List**.
 2. On **Settings → Compare**, pick which fields appear in the comparison table (price, attributes, stock, rating, …).

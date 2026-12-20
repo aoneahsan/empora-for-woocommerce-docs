@@ -180,47 +180,7 @@
     "message": "视图"
   },
   "ecosystem.count": {
-    "message": "共 {count} 个产品，按字母顺序排列。"
-  },
-  "home.features.freeCore.title": {
-    "message": "免费核心版，无需许可证"
-  },
-  "home.features.freeCore.body": {
-    "message": "{count} 个核心模块无需许可证，可以一直使用。它们运行在您自己的 WordPress 网站上，不会过期。",
-    "description": "{count} is the number of free core modules"
-  },
-  "home.features.premium.title": {
-    "message": "高级模块，按需开启"
-  },
-  "home.features.premium.body": {
-    "message": "付费许可证可以解锁高级配送、支付网关、高级税费、批量编辑、导入导出的全部字段和扩展报表。只开启您的商店需要的模块即可。"
-  },
-  "home.features.storefront.title": {
-    "message": "店面模块"
-  },
-  "home.features.storefront.body": {
-    "message": "礼品卡、奖励积分、订阅、预订、多币种、候补名单、最近浏览、商品推荐、智能优惠券等。"
-  },
-  "home.features.backOffice.title": {
-    "message": "后台自动化"
-  },
-  "home.features.backOffice.body": {
-    "message": "邮件自动化、物流跟踪、发票、弃购挽回、定时报表，以及商品和订单的批量工具，帮您减少手工操作。"
-  },
-  "home.features.hpos.title": {
-    "message": "兼容 HPOS"
-  },
-  "home.features.hpos.body": {
-    "message": "Empora 声明兼容 WooCommerce 高性能订单存储（HPOS），并通过 WooCommerce 自己的订单 API 读取订单，从不直接读取旧的文章表。"
-  },
-  "home.features.admin.title": {
-    "message": "统一的管理后台"
-  },
-  "home.features.admin.body": {
-    "message": "所有模块都集中在一个管理后台里：在“模块”网格中启用，在“设置”中分别配置，在“仪表盘”上查看您的许可证和模块状态。"
-  },
-  "home.tagline": {
-    "message": "完整的 WooCommerce 工具包：商品筛选、评价、心愿单、配送、支付、礼品卡、订阅等。"
+    "message": "共 {count} 个产品。"
   },
   "home.cta.quickStart": {
     "message": "快速入门（5 分钟）"
@@ -239,20 +199,8 @@
     "message": "全部应用 →",
     "description": "The arrow points the way the text reads: right-to-left languages turn it round (←)"
   },
-  "home.madeBy": {
-    "message": "由 {team}打造 · {site}",
-    "description": "{team} links to the team page; {site} is the product's address, never translated"
-  },
   "home.madeBy.team": {
     "message": "Empora 团队"
-  },
-  "home.title": {
-    "message": "{site}：完整的 WooCommerce 工具包",
-    "description": "{site} is the site name"
-  },
-  "home.description": {
-    "message": "Empora for WooCommerce 文档：安装免费插件、激活高级版许可证，并配置 {count} 个模块，涵盖筛选、评价、心愿单、配送、支付、礼品卡、订阅等。",
-    "description": "{count} is the number of modules in the catalogue"
   },
   "sitemap.blog.title": {
     "message": "Empora 文章"

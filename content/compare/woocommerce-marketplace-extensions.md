@@ -1,6 +1,6 @@
 ---
 id: woocommerce-marketplace-extensions
-title: "Moving from WooCommerce.com extensions (bought one by one) to Empora"
+title: "Moving from WooCommerce.com extensions to Empora"
 description: "How WooCommerce.com extensions (bought one by one) and Empora differ, with prices read from their pages on 2026-12-08, and the steps for moving a WooCommerce store across."
 sidebar_position: 3
 keywords:

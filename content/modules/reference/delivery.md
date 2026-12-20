@@ -17,6 +17,9 @@ Slots are weekly templates rather than dated rows: a slot says "Tuesdays, 09:00 
 
 It is for stores that deliver themselves and need to control when.
 
+Delivery records when an order should arrive, not where the parcel is. To put a carrier and a tracking number in the
+order emails and the customer’s account, add [Shipment Tracking](/modules/reference/shipment-tracking).
+
 ## Availability {#availability}
 
 | Item            | Value                                                   |

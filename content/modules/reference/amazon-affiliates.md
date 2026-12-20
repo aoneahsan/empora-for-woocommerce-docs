@@ -27,6 +27,9 @@ refused with a `not_connected` response, and no request is ever sent to Amazon.
 It is a premium module. Enable it from **Empora → Modules** once your licence includes `amazon-affiliates`;
 enabling it creates its clicks table and schedules its two jobs.
 
+These links send shoppers to Amazon. To pay people who send shoppers to your own store, see
+[running your own affiliate programme](/modules/reference/affiliates-advanced).
+
 ## Availability {#availability}
 
 | Item            | Value                                                        |

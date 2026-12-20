@@ -19,7 +19,6 @@ format: md
 
 ## 可用套餐 {#available-plans}
 
-- Professional
 - Business
 - Enterprise
 

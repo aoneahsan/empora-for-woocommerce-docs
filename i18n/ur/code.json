@@ -180,47 +180,7 @@
     "message": "نظارہ"
   },
   "ecosystem.count": {
-    "message": "{count} پروڈکٹس، حروفِ تہجی کی ترتیب میں۔"
-  },
-  "home.features.freeCore.title": {
-    "message": "مفت بنیادی حصہ، لائسنس کی ضرورت نہیں"
-  },
-  "home.features.freeCore.body": {
-    "message": "{count} بنیادی ماڈیولز لائسنس کے بغیر ہمیشہ کام کرتے ہیں۔ یہ آپ کی اپنی WordPress انسٹالیشن پر چلتے ہیں اور ان کی میعاد ختم نہیں ہوتی۔",
-    "description": "{count} is the number of free core modules"
-  },
-  "home.features.premium.title": {
-    "message": "ضرورت کے مطابق پریمیم ماڈیولز"
-  },
-  "home.features.premium.body": {
-    "message": "پیڈ لائسنس جدید شپنگ، ادائیگی کے گیٹ ویز، جدید ٹیکس، اجتماعی ترمیم، امپورٹ اور ایکسپورٹ کی ہر فیلڈ اور تفصیلی رپورٹس کھولتا ہے۔ صرف وہی آن کریں جو آپ کے اسٹور کو چاہیے۔"
-  },
-  "home.features.storefront.title": {
-    "message": "فروخت بڑھانے والا اسٹور فرنٹ"
-  },
-  "home.features.storefront.body": {
-    "message": "گفٹ کارڈز، انعامی پوائنٹس، سبسکرپشنز، بکنگز، کئی کرنسیاں، ویٹ لسٹس، حال ہی میں دیکھی گئی پروڈکٹس، سفارشات، اسمارٹ کوپنز اور بہت کچھ، آمدنی بڑھانے کے لیے بنائے گئے۔"
-  },
-  "home.features.backOffice.title": {
-    "message": "بیک آفس آٹومیشن"
-  },
-  "home.features.backOffice.body": {
-    "message": "ای میل آٹومیشن، شپمنٹ ٹریکنگ، انوائسنگ، چھوڑی گئی کارٹ کی ریکوری، شیڈول شدہ رپورٹس، اور پروڈکٹس اور آرڈرز کے اجتماعی ٹولز ہاتھ کا کام کم کرتے ہیں۔"
-  },
-  "home.features.hpos.title": {
-    "message": "HPOS کے ساتھ ہم آہنگ"
-  },
-  "home.features.hpos.body": {
-    "message": "Empora، WooCommerce کے High-Performance Order Storage (HPOS) کے ساتھ مکمل ہم آہنگی کا اعلان کرتی ہے، اس لیے WooCommerce کے موجودہ ڈیٹا ماڈل پر تیز چلتی ہے۔"
-  },
-  "home.features.admin.title": {
-    "message": "سب کچھ ایک ایڈمن میں"
-  },
-  "home.features.admin.body": {
-    "message": "React سے بنا ایڈمن پینل ہر ماڈیول کو ایک صاف «ماڈیولز» گرڈ اور ایک ہی «ترتیبات» صفحے میں جمع کرتا ہے، اور «ڈیش بورڈ» ایک نظر میں لائسنس اور ماڈیولز کی حالت دکھاتا ہے۔"
-  },
-  "home.tagline": {
-    "message": "مکمل WooCommerce ٹول کٹ: پروڈکٹ فلٹرز، ریویوز، وِش لسٹ، شپنگ، ادائیگیاں، گفٹ کارڈز، سبسکرپشنز اور بہت کچھ۔"
+    "message": "{count} پروڈکٹس۔"
   },
   "home.cta.quickStart": {
     "message": "فوری آغاز (5 منٹ)"
@@ -239,20 +199,8 @@
     "message": "تمام جگہیں ←",
     "description": "The arrow points the way the text reads: right-to-left languages turn it round (←)"
   },
-  "home.madeBy": {
-    "message": "{team} کی تیار کردہ — {site}",
-    "description": "{team} links to the team page; {site} is the product's address, never translated"
-  },
   "home.madeBy.team": {
     "message": "Empora ٹیم"
-  },
-  "home.title": {
-    "message": "{site} — مکمل WooCommerce ٹول کٹ",
-    "description": "{site} is the site name"
-  },
-  "home.description": {
-    "message": "Empora for WooCommerce کی دستاویزات: مفت پلگ اِن انسٹال کریں، پریمیم لائسنس فعال کریں، اور {count} ماڈیولز کنفیگر کریں جن میں فلٹرز، ریویوز، وِش لسٹ، شپنگ، ادائیگیاں، گفٹ کارڈز، سبسکرپشنز اور بہت کچھ شامل ہے۔",
-    "description": "{count} is the number of modules in the catalogue"
   },
   "sitemap.blog.title": {
     "message": "Empora کی تحریریں"

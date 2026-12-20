@@ -19,7 +19,6 @@ Oferecer aos donos de loja templates de e-mail personalizáveis e fluxos de auto
 
 ## Planos disponíveis {#available-plans}
 
-- Professional
 - Business
 - Enterprise
 

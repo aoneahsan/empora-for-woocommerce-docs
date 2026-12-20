@@ -4,6 +4,7 @@ title: "وائٹ لیبل کے سوالات"
 description: "ان سوالات کے جواب جو ایجنسیاں، ہوسٹنگ کمپنیاں اور پلیٹ فارمز Empora کا لائسنس اپنے برانڈ کے لیے لینے سے پہلے پوچھتے ہیں۔"
 slug: /white-label/faq
 sidebar_position: 6
+faq: true
 last_update:
   date: 2026-11-14
 keywords:

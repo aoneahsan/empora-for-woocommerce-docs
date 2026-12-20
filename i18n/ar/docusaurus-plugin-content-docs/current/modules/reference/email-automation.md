@@ -19,7 +19,6 @@ format: md
 
 ## الخطط المتاحة {#available-plans}
 
-- Professional
 - Business
 - Enterprise
 

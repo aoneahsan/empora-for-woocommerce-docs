@@ -180,47 +180,7 @@
     "message": "表示"
   },
   "ecosystem.count": {
-    "message": "{count}件のプロダクト（アルファベット順）。"
-  },
-  "home.features.freeCore.title": {
-    "message": "ライセンス不要の無料コア"
-  },
-  "home.features.freeCore.body": {
-    "message": "{count}個のコアモジュールは、ライセンスがなくてもずっと使えます。ご自身の WordPress 上で動作し、期限切れになることはありません。",
-    "description": "{count} is the number of free core modules"
-  },
-  "home.features.premium.title": {
-    "message": "プレミアムモジュールは必要な分だけ"
-  },
-  "home.features.premium.body": {
-    "message": "有料ライセンスで、高度な配送ルール、決済ゲートウェイ、高度な税計算、一括編集、インポート/エクスポートのすべての項目、拡張レポートが使えるようになります。有効にするのは、ストアに必要なものだけで構いません。"
-  },
-  "home.features.storefront.title": {
-    "message": "購入につながるストアフロント"
-  },
-  "home.features.storefront.body": {
-    "message": "ギフトカード、リワードポイント、サブスクリプション、予約、多通貨、入荷待ちリスト、最近見た商品、おすすめ商品、スマートクーポンなど、売上を伸ばすための機能をそろえています。"
-  },
-  "home.features.backOffice.title": {
-    "message": "バックオフィスの自動化"
-  },
-  "home.features.backOffice.body": {
-    "message": "メールの自動化、配送の追跡、請求書の発行、かご落ち回復、定期レポート、商品と注文の一括処理で、手作業を減らせます。"
-  },
-  "home.features.hpos.title": {
-    "message": "HPOS 対応"
-  },
-  "home.features.hpos.body": {
-    "message": "Empora は WooCommerce の高パフォーマンス注文ストレージ（HPOS）との完全な互換性を宣言しているため、現在の WooCommerce のデータモデルでも高速に動作します。"
-  },
-  "home.features.admin.title": {
-    "message": "1つにまとまった管理画面"
-  },
-  "home.features.admin.body": {
-    "message": "React で作られた管理画面では、すべてのモジュールが見やすい「モジュール」一覧と1つの「設定」画面にまとまっています。「ダッシュボード」では、ライセンスとモジュールの状態をひと目で確認できます。"
-  },
-  "home.tagline": {
-    "message": "商品フィルター、レビュー、ほしい物リスト、配送、決済、ギフトカード、サブスクリプションなどをそろえた、完全な WooCommerce ツールキット。"
+    "message": "{count}件のプロダクト。"
   },
   "home.cta.quickStart": {
     "message": "クイックスタート（5分）"
@@ -239,20 +199,8 @@
     "message": "すべての場所 →",
     "description": "The arrow points the way the text reads: right-to-left languages turn it round (←)"
   },
-  "home.madeBy": {
-    "message": "{team}が開発 — {site}",
-    "description": "{team} links to the team page; {site} is the product's address, never translated"
-  },
   "home.madeBy.team": {
     "message": "Empora チーム"
-  },
-  "home.title": {
-    "message": "{site} — 完全な WooCommerce ツールキット",
-    "description": "{site} is the site name"
-  },
-  "home.description": {
-    "message": "Empora for WooCommerce のドキュメントです。無料プラグインのインストール、プレミアムライセンスの有効化、そしてフィルター、レビュー、ほしい物リスト、配送、決済、ギフトカード、サブスクリプションなど{count}個のモジュールの設定方法を説明します。",
-    "description": "{count} is the number of modules in the catalogue"
   },
   "sitemap.blog.title": {
     "message": "Empora の記事"

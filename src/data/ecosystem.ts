@@ -1,11 +1,11 @@
 /**
- * "More from Zaions" on the docs site: the same 22 products, words and logos as the product site's
- * `/ecosystem`. Names and links come from the Zaions roster; every line is Empora's own write-up of the product,
- * and every claim is one the product's own site still made on the day the products file names as `checked`.
+ * "More from Zaions" on the docs site. Names, links and order come from the Zaions roster. Each card line is written
+ * for the person who sets up or looks after a shop's site, so it is not the product site's line. Every claim is one the
+ * product's own site made on the day it was `checked`. The band shows the main products; `/ecosystem` lists them all.
  *
  * The words are not imported here. The `ecosystem-pages` plugin reads the build's language (English from
  * `ecosystem-products.json`, every other language from `i18n/<locale>/ecosystem-products.json`) and hands each page
- * only what it draws, so a page never carries all 22 write-ups or another language's copy.
+ * only what it draws, so a page never carries every write-up or another language's copy.
  */
 
 /** One question a write-up answers. */
@@ -18,8 +18,14 @@ export type EcosystemFact = { id: string; text: string };
 export type EcosystemProduct = {
   id: string;
   name: string;
+  /** What its Visit button says where the name alone would mislead: a person's site is visited by its address. */
+  visitName?: string;
+  /** A main product: the band shows these only. */
+  main?: boolean;
   url: string;
   docs?: string;
+  /** The day its facts were checked, when later than the rest of the file. */
+  checked?: string;
   platforms: string[];
   card: string;
   title: string;
@@ -32,7 +38,7 @@ export type EcosystemProduct = {
 };
 
 /** One product as the band and `/ecosystem` list it: only the fields a card draws. */
-export type ProductCard = Pick<EcosystemProduct, 'id' | 'name' | 'url' | 'docs' | 'platforms' | 'card'>;
+export type ProductCard = Pick<EcosystemProduct, 'id' | 'name' | 'visitName' | 'main' | 'url' | 'docs' | 'platforms' | 'card'>;
 
 /** What the `ecosystem-pages` plugin gives every page of one language build (`usePluginData('ecosystem-pages')`). */
 export type EcosystemData = {
@@ -57,6 +63,8 @@ function hasCardFields(value: Record<string, unknown>): boolean {
     typeof value.name === 'string' &&
     typeof value.url === 'string' &&
     (value.docs === undefined || typeof value.docs === 'string') &&
+    (value.visitName === undefined || typeof value.visitName === 'string') &&
+    (value.main === undefined || typeof value.main === 'boolean') &&
     isStringList(value.platforms) &&
     typeof value.card === 'string'
   );
@@ -74,6 +82,7 @@ export function isEcosystemProduct(value: unknown): value is EcosystemProduct {
     hasCardFields(value) &&
     typeof value.title === 'string' &&
     (value.tabTitle === undefined || typeof value.tabTitle === 'string') &&
+    (value.checked === undefined || typeof value.checked === 'string') &&
     typeof value.description === 'string' &&
     typeof value.intro === 'string' &&
     Array.isArray(value.sections) &&
@@ -94,9 +103,12 @@ export function isEcosystemData(value: unknown): value is EcosystemData {
 export const SELF_ID = 'empora';
 
 /** The day these pages' words were set (their sitemap lastmod). */
-export const ECOSYSTEM_LASTMOD = '2026-12-10';
+export const ECOSYSTEM_LASTMOD = '2026-12-20';
 
-/** Every product the docs site shows, in alphabetical order, never Empora itself (the render-time layer). */
+/** The roster id of the owner's own site: a person's website, not an application. */
+export const OWNER_SITE_ID = 'aoneahsan-portfolio';
+
+/** Every product the docs site shows, in the roster's order, never Empora itself (the render-time layer). */
 export function shownProducts<T extends { id: string }>(products: readonly T[], currentId: string = SELF_ID): T[] {
   return products.filter((product) => product.id !== currentId);
 }

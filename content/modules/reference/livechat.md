@@ -20,6 +20,9 @@ or to the site's admin address when that is empty.
 It is a premium module. Enable it from **Empora → Modules** once your licence includes `livechat`; enabling
 it creates its three tables and writes the default settings.
 
+Chats here start and stay on your site. To message customers on WhatsApp, with your own Business account, use
+[WhatsApp Cloud Messaging](/modules/reference/whatsapp-advanced).
+
 ## Availability {#availability}
 
 | Item            | Value                                                |

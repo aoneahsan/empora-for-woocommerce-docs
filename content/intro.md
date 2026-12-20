@@ -61,3 +61,5 @@ The free core is unaffected by any of that: eight modules, no licence, no accoun
 - [Activate your licence](/getting-started/activating-your-license)
 - [Browse all 82 modules](/modules/reference)
 - [Plans & pricing](/pricing)
+- [Search the list of every page on this site](/sitemap)
+- [Fix a module that won’t show or a licence that won’t activate](/troubleshooting)
