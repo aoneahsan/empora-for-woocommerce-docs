@@ -16075,7 +16075,7 @@ docs repository . Each page has an "Edit this page"
 link at the bottom.
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -16474,7 +16474,7 @@ Last checked 2026-12-08. Prices and features come from each vendor's own pages, 
 - Merchant (free, WordPress.org) : The free option on this table: aThemes' Merchant with 16 modules at no cost, published on WordPress.org.
 
 Edit this page
-Last updated on Dec 8, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -16638,7 +16638,7 @@ Empora has no importer for CartFlows settings. You enter them again, module by m
 - A store that prefers a one-time payment: Pro and Suite each state a one-time price beside the yearly one.
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -16693,7 +16693,7 @@ Empora has no importer for FunnelKit settings. You enter them again, module by m
 - A store that wants email and SMS broadcasts and 60 or more app integrations inside the same product (Professional and up).
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -16738,7 +16738,7 @@ Empora has no importer for Merchant (free, WordPress.org) settings. You enter th
 - A store that does not want a licence key at all.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -16897,7 +16897,7 @@ Empora has no importer for Sparks for WooCommerce (Themeisle) settings. You ente
 - A store already on a Themeisle theme such as Neve, where the same vendor ships both.
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -17053,7 +17053,7 @@ Empora has no importer for WooCommerce.com extensions (bought one by one) settin
 - A store that needs only one or two of these jobs: one extension costs less than any paid Empora plan that includes it.
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -17213,7 +17213,7 @@ Empora has no importer for YITH plugins (bought one by one) settings. You enter 
 - A store that already runs several YITH plugins and wants them to keep matching each other.
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -19263,7 +19263,7 @@ Activation request fails | Site cannot reach the licence server | Confirm outbou
 More: Troubleshooting .
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -19412,7 +19412,7 @@ that data. Export anything you want to keep before using that switch.
 - Module reference — all 82 modules and the plan each needs.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -19473,7 +19473,7 @@ If you have a licence, activate it , then return to Empora → Modules to enable
 - Ask the team for help — where to write and what to put in the message.
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -19663,7 +19663,7 @@ A mature loyalty stack:
 - Configuring modules
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -19786,7 +19786,7 @@ A common high-converting setup:
 - Premium modules (Waitlist, Stock Alerts, Abandoned Cart)
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -19855,7 +19855,7 @@ The free core is unaffected by any of that: eight modules, no licence, no accoun
 - Fix a module that won’t show or a licence that won’t activate
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -19922,7 +19922,7 @@ Disabling a module preserves its data; you can re-enable later and pick up where
 - Troubleshooting
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -19987,7 +19987,7 @@ All eight are available the moment you install and activate Empora. Toggle each 
 - Configuring modules
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -20158,7 +20158,7 @@ authoritative list of what your licence unlocks is always the entitlement list o
 - Configuring modules
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -20254,7 +20254,7 @@ The exact modules your licence unlocks are listed under Empora → Plan . If a m
 - Gift Cards & Rewards guide
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -20492,7 +20492,7 @@ wishlist | Free | Available |
 - Activating your licence — unlocking premium modules.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -20786,7 +20786,7 @@ module's own switch should govern what the server answers, not only what the sto
 routes are deliberately exempt.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -20961,7 +20961,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - The cleanup job depends on Action Scheduler, which WooCommerce ships; on a site where it is absent the job never runs and expired rules are never marked, with no warning raised by the health check.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -21208,7 +21208,7 @@ The entitlement is a single on/off grant. Without amazon-affiliates the module s
 above loads.
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -21383,7 +21383,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - Second-chance offers and relisting are manual actions, except where allow_auto_relist is set on the auction.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -21499,7 +21499,7 @@ badges is an on/off grant. The licence carries no cap on the number of badges, r
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -21600,7 +21600,7 @@ barcode is an on/off grant with no per-code quota. The only bound is the job's b
 The module reports a warning when its table is missing or WooCommerce is inactive, and otherwise reports that it is functioning normally.
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -21800,7 +21800,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - Bookings store a customer's name, email and phone directly on the booking row, including for guest bookings, which is customer personal data outside WooCommerce's own order tables and should be accounted for in a retention policy.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -21894,7 +21894,7 @@ bulk_edit is an on/off grant with no licence-side quota. The run size is bounded
 The module reports a warning when its tables are missing, and otherwise reports that it is functioning normally.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -22071,7 +22071,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - Deleting a bundle does not affect orders already placed, which keep their own copy of the bundle structure.
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -22206,7 +22206,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - There is no duplicate action on a bundle, so a similar bundle is built from scratch.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -22341,7 +22341,7 @@ catalog_mode is an on/off grant with no licence-side quota on rules or enquiries
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally.
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -22601,7 +22601,7 @@ compare is granted on the free tier, so there is no licence gate in practice and
 The module reports a warning when its table is missing or WooCommerce is inactive, and otherwise reports that it is functioning normally.
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -22722,7 +22722,7 @@ composites-advanced is an on/off grant, checked when the module is enabled, agai
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally.
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -22846,7 +22846,7 @@ The entitlement is a single on/off grant. Without countdown-timer the module sta
 above loads.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -22966,7 +22966,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - There is no bulk fill: values are entered product by product on the edit screen, or written one product at a time over REST.
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -23580,7 +23580,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - The preview endpoint prices a rule in isolation; it does not show how the rule would interact with the others already active.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -23724,7 +23724,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - The update route accepts PATCH and POST as well as PUT , matching comparable modules. A client written against those now works here unchanged.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -24053,7 +24053,7 @@ The entitlement is a single on/off grant. Without email-customizer the module st
 emails look as they did before.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -24306,7 +24306,7 @@ gallery is an on/off grant with no licence-side cap on media items or products. 
 The module reports a warning when its tables are missing or WooCommerce is inactive, and otherwise reports that it is functioning normally.
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -24493,7 +24493,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - Settings are not declared as defaults on the module, so there is no single place in the code that states what the module's settings are and what they default to.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -24637,7 +24637,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - Designs are publicly readable, including their HTML template. That is what allows a storefront preview, but it means a design is not a private asset.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -25058,7 +25058,7 @@ import_export is on for every plan, and no plan caps how many runs it makes; the
 The module reports a warning when its tables are missing, and otherwise reports that it is functioning normally.
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -25288,7 +25288,7 @@ The module's REST routes answer with the payload alone, where the rest of the pl
 Disabling the module unschedules its jobs but leaves its three tables and their rows in place, so stock history survives a module being switched off and on again.
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -25400,7 +25400,7 @@ invoicing is an on/off grant with no licence-side cap on the number of documents
 The module reports a warning when its tables are missing, when WooCommerce is inactive, or when the invoice storage directory is not writable, and otherwise reports that it is functioning normally.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -25717,7 +25717,7 @@ implemented in the module's code.
 - Module Architecture
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -25905,7 +25905,7 @@ or access rules in the module's code.
 - Module Architecture
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -26080,7 +26080,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - Rate history is pruned on a schedule with no retention setting exposed alongside the other currency options.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -26209,7 +26209,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 The Money-Back Guarantee trust badge no longer ships as a default; the default is Secure Checkout alone.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -26361,7 +26361,7 @@ The module's diagnostics route reports its configuration state, including whethe
 - The overdue path marks a plan defaulted ; nothing collects the outstanding balance or reverses the order.
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -26496,7 +26496,7 @@ popups may exist.
 - Module Architecture
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -26641,7 +26641,7 @@ products or records is implemented in the module's code.
 - Module Architecture
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -26761,7 +26761,7 @@ The entitlement is a single on/off grant. Without product-designer the module st
 above loads.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -26906,7 +26906,7 @@ product_filters is granted on every plan including the free one, with no cap on 
 - The explain diagnostic is REST-only; there is no screen that presents it.
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -27078,7 +27078,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - Two modules can attach inputs to the same product — this one and Product Add-Ons — and they keep separate tables, separate admin screens and separate order line data. Nothing reconciles them or warns that both are active.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -27207,7 +27207,7 @@ module's code.
 - Module Architecture
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -27328,7 +27328,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - The rules apply to quantities only. There is no value-based equivalent — a minimum order total is not expressible here.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -27504,7 +27504,7 @@ request, not a licence limit, and the module caps neither the number of quotes n
 - Module Architecture
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -27625,7 +27625,7 @@ licence limit, and no cap on stored view rows is implemented beyond the 90-day c
 - Module Architecture
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -27925,7 +27925,7 @@ are programme settings, not licence limits, and no cap on codes, referrals or re
 - Module Architecture
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -28121,7 +28121,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - There is no create route, so a rental taken over the phone has to be entered as a WooCommerce order rather than recorded directly.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -28757,7 +28757,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - Points are a discount at the cart; there is no way to spend them on a specific product or to convert them into store credit.
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -28906,7 +28906,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - weight is on the index row but there is no route or screen for setting it, so promoting a product means writing to the table directly.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -29337,7 +29337,7 @@ shipment_tracking_diagnostics_run | Diagnostics check run |
 - Module Architecture
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -29482,7 +29482,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - There is no condition filter, so a store cannot add its own condition type without modifying the module.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -29597,7 +29597,7 @@ implemented beyond the 90-day cleanup.
 - Module Architecture
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -29745,7 +29745,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - The module extends WooCommerce coupons, so a smart coupon row whose underlying WooCommerce coupon is deleted is left without its coupon. Nothing cleans those rows up.
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -29902,7 +29902,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - The nine settings gained a REST route, and then an admin screen. They previously had none and could not be read or written at all. There is now a Settings tab on the Smart Search page, URL-preserved like the other two. It re-seeds itself from the stored response after saving, so a clamped value — or the default restored in place of a cleared input_selector — is what you see afterwards rather than what you typed.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -30040,7 +30040,7 @@ The module reports a warning when its tables are missing, when WooCommerce is in
 - Twilio is the only gateway. SMSGatewayService posts to Twilio's API directly and has no provider abstraction.
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -30317,7 +30317,7 @@ The module reports a warning when its table is missing, or when none of the four
 - The four provider secrets are encrypted at rest. GET /social-login/settings blanks each one and adds a <field>_set boolean beside it, so a screen can show whether a secret exists without ever receiving it. Linked-account reads strip the stored access and refresh tokens the same way.
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -30452,7 +30452,7 @@ The diagnostics route reports the module's own state — connection, tokens, map
 - 🔴 The webhook skips signature validation when no signature key is configured. The route is public, so with the key unset it accepts any request that reaches it and treats it as a Square notification — which drives inventory changes. Setting the signature key is not an optional hardening step; it is part of enabling the webhook at all.
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -30573,7 +30573,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - StockCheckJob also carries its own schedule() helper that would register an hourly wp_schedule_event . The module does not call it — scheduling goes through the job queue at 30 minutes — so the helper is unused.
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -30722,7 +30722,7 @@ CreditExpiryJob ( aiowc_store_credit_expiry ) expires credit on a schedule, and 
 The entitlement is a single on/off grant: without store_credit the module stays locked, and while it is absent none of the above loads. No per-customer or per-balance quota is applied by the licence.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -30874,7 +30874,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - Opening hours have no support for holidays or temporary closures — only the weekly pattern.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -31050,7 +31050,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - MRR and churn are computed over the whole subscription book rather than for a chosen period, so they answer "where does the book stand" rather than "how did last month compare".
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -31203,7 +31203,7 @@ merchant's rate card without reporting anything:
 - A bad row no longer rejects the whole file: valid rows import and each invalid row is reported with its line number.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -31878,7 +31878,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - The delayed path schedules the hourly job's hook as a one-off, so it notifies every product that is back in stock, not only the one that triggered it.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -32023,7 +32023,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - A rejected adjustment answers adjust_invalid for both a zero amount and a zero user id, so the caller cannot tell which was wrong.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -32147,7 +32147,7 @@ whatsapp-advanced is an on/off grant with no message quota. The real ceiling is 
 - Template creation is not supported — templates are pulled from Meta, never pushed.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -32289,7 +32289,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - rule_type is a free string on the table and the create route accepts any value, but the resolver only ever looks up category_discount . A rule of any other type is stored and never consulted.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -32429,7 +32429,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - There is no admin screen for browsing or editing individual wishlists; the overview reports totals and the most-saved products only.
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -32534,7 +32534,7 @@ service. What a licence covers is in White-label & licensing .
 - Support & contact — how to reach the author.
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -32617,7 +32617,7 @@ The registry pattern is what lets Empora be "all-in-one" without being a monolit
 - Licence API
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -32671,7 +32671,7 @@ The licence server is the Laravel backend in the Empora monorepo. If you self-ho
 - REST API
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -32772,7 +32772,7 @@ None exists until you add it, and removing it stops it at once.
 - FAQ
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -32819,7 +32819,7 @@ The admin panel is a modern React application and targets current evergreen brow
 - Architecture
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -32909,7 +32909,7 @@ These internal routes use WordPress nonce/cookie authentication and manage_wooco
 - Architecture
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -33046,7 +33046,7 @@ The Dashboard config checker flags required setup. Open the flagged item — it 
 - Premium support + contact: empora.aoneahsan.com/support .
 
 Edit this page
-Last updated on Dec 12, 2026
+Last updated on Dec 21, 2026
 
 ---
 
