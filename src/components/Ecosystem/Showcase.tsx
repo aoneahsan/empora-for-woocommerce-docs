@@ -177,17 +177,18 @@ export default function EcosystemShowcase(): ReactNode {
         </div>
         <ul ref={trackRef} className={styles.track}>
           {items.map((product, position) => (
-            <li
-              key={product.id}
-              className={styles.slide}
-              role="group"
-              aria-roledescription="slide"
-              aria-label={translate(
-                { id: 'ecosystem.slideLabel', message: '{current} of {total}: {name}' },
-                { current: position + 1, total, name: product.name }
-              )}
-            >
-              <EcosystemCard product={product} level={3} eager={position === 0} />
+            <li key={product.id} className={styles.slide}>
+              {/* The slide role sits inside the list item, so the list keeps its items. */}
+              <div
+                role="group"
+                aria-roledescription="slide"
+                aria-label={translate(
+                  { id: 'ecosystem.slideLabel', message: '{current} of {total}: {name}' },
+                  { current: position + 1, total, name: product.name }
+                )}
+              >
+                <EcosystemCard product={product} level={3} eager={position === 0} />
+              </div>
             </li>
           ))}
         </ul>
