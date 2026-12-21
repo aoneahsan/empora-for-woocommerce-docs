@@ -19,6 +19,8 @@ The same table can also hold **store credit** — a card of type `store_credit`,
 
 It is for stores selling gift cards and issuing credit against a customer's account.
 
+It is the larger of the two gift card modules; [Gift Cards & Vouchers](/modules/reference/gift-cards-advanced) is the smaller one, built around branded card designs.
+
 ## Store credit and the ledger {#store-credit-and-the-ledger}
 
 Once the Store Credit ledger is ready (Store Credit switched on at the current version), this module's store credit goes through `StoreCreditLedger` under idempotency keys prefixed `gift_cards:`:

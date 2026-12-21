@@ -1,7 +1,7 @@
 ---
 id: gift-cards-advanced
 title: "Gift Cards & Vouchers"
-description: "A simpler gift card product with branded designs, scheduled delivery, partial redemption and configurable amount limits."
+description: "The smaller of Empora's two gift card modules: a card product issued on a branded design, sent now or on a date, partly redeemable, with amount limits you set."
 keywords:
   - woocommerce gift vouchers
   - gift card designs

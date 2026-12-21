@@ -10,9 +10,11 @@ import {CURRENT_SURFACE, PLATFORMS, type Platform} from '@site/src/data/platform
 import styles from './apps.module.css';
 
 const TITLE = translate({id: 'apps.title', message: 'Get Empora'});
+const PAGE_TITLE = translate({id: 'apps.pageTitle', message: 'Get Empora: the dashboard and docs'});
 const DESCRIPTION = translate({
   id: 'apps.description',
-  message: 'Every place Empora is released: the dashboard and these docs.',
+  message:
+    'Every place Empora for WooCommerce is released: the dashboard where you manage licences, plans and connected stores, and these docs for setting up the plugin.',
 });
 const LEAD = translate({
   id: 'apps.lead',
@@ -53,7 +55,7 @@ export default function Apps(): ReactNode {
   } = useDocusaurusContext();
   const surfaces = PLATFORMS.map((platform) => ({platform, copy: platformCopy(platform, currentLocale === defaultLocale)}));
   return (
-    <Layout title={TITLE} description={DESCRIPTION}>
+    <Layout title={PAGE_TITLE} description={DESCRIPTION}>
       <Head>
         <script type="application/ld+json">{JSON.stringify(appsLd(surfaces))}</script>
       </Head>

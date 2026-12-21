@@ -1,7 +1,8 @@
 ---
 id: premium
-title: Premium Modules
-description: Empora for WooCommerce premium modules — advanced shipping, payments, taxes, inventory, bulk edit, every-field import/export, reports, subscriptions, gift cards, rewards, and integrations unlocked by a paid licence.
+title: "Premium modules on paid plans"
+sidebar_label: "Premium Modules"
+description: "What a paid licence adds: shipping, payments, tax, inventory, bulk edit, every-field import and export, reports, subscriptions, gift cards, rewards and more."
 keywords:
   - woocommerce premium modules
   - woocommerce advanced shipping

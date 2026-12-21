@@ -1,7 +1,7 @@
 ---
 id: livechat
 title: "Live Chat & Customer Support"
-description: "Handle support conversations inside WordPress: a storefront chat widget, an agent roster, session assignment and transfer, and message polling with no external service."
+description: "Answer shoppers inside WordPress: a chat widget on the storefront, a roster of agents, conversations assigned and transferred, and no outside chat service."
 keywords:
   - woocommerce live chat
   - customer support

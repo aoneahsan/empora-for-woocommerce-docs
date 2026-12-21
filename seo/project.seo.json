@@ -1,0 +1,229 @@
+{
+  "id": "empora",
+  "name": "Empora for WooCommerce",
+  "alternateNames": [
+    "Empora"
+  ],
+  "kind": "product",
+  "tagline": "The complete WooCommerce toolkit",
+  "definition": "Empora for WooCommerce is a WordPress plugin that puts 82 store modules in one place, 8 of them free, so a WooCommerce shop switches on the modules it needs instead of installing twenty plugins.",
+  "description": "Empora for WooCommerce: one WordPress plugin with 82 store modules. Eight are free for good; paid plans from $19 a month add the rest, from subscriptions to rewards.",
+  "primaryKeyword": "woocommerce plugin",
+  "secondaryKeywords": [
+    "all in one woocommerce plugin",
+    "woocommerce dynamic pricing",
+    "woocommerce product filters",
+    "woocommerce subscriptions plugin",
+    "woocommerce wishlist"
+  ],
+  "audience": "Owners and developers of WooCommerce shops who would rather run one plugin than a dozen separate ones.",
+  "category": "BusinessApplication",
+  "platforms": [
+    "WordPress 6.6+ with WooCommerce 8.0+ and PHP 8.1+",
+    "Web browser (account dashboard)"
+  ],
+  "pages": {
+    "pricing": "/pricing",
+    "features": "/features",
+    "download": "/apps",
+    "about": "/about",
+    "aboutDeveloper": "/about-developer",
+    "ecosystem": "/ecosystem",
+    "changelog": "/changelog",
+    "compare": "/compare",
+    "faq": "/support"
+  },
+  "pricing": [
+    {
+      "name": "Free",
+      "price": 0,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "8 modules on 1 site, no time limit"
+    },
+    {
+      "name": "Starter",
+      "price": 19,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "29 modules on 1 site"
+    },
+    {
+      "name": "Professional",
+      "price": 49,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "50 modules on 1 site"
+    },
+    {
+      "name": "Business",
+      "price": 99,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "71 modules on 3 sites"
+    },
+    {
+      "name": "Enterprise",
+      "price": 299,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "all 82 modules on unlimited sites"
+    }
+  ],
+  "releaseDate": "2026-08-29",
+  "version": "1.0.0",
+  "themeColor": "#4F46E5",
+  "author": {
+    "name": "Ahsan Mahmood",
+    "url": "https://aoneahsan.com",
+    "sameAs": [
+      "https://github.com/aoneahsan",
+      "https://www.linkedin.com/in/aoneahsan",
+      "https://zaions.com"
+    ]
+  },
+  "publisher": {
+    "name": "Zaions",
+    "url": "https://zaions.com",
+    "logo": "https://zaions.com/assets/logos/zaions-mark.png"
+  },
+  "images": {
+    "logo": "/icon-512.png",
+    "og": "/og/default.png",
+    "screenshots": [
+      "/walkthrough/1-dashboard-1440.webp",
+      "/walkthrough/3-licence-1440.webp"
+    ]
+  },
+  "alternatives": [
+    {
+      "name": "Booster for WooCommerce",
+      "comparePath": "/compare/booster-for-woocommerce",
+      "factsCheckedOn": "2026-12-08"
+    },
+    {
+      "name": "WooCommerce.com extensions (bought one by one)",
+      "comparePath": "/compare/woocommerce-marketplace-extensions",
+      "factsCheckedOn": "2026-12-08"
+    },
+    {
+      "name": "FunnelKit",
+      "comparePath": "/compare/funnelkit",
+      "factsCheckedOn": "2026-12-08"
+    },
+    {
+      "name": "CartFlows",
+      "comparePath": "/compare/cartflows",
+      "factsCheckedOn": "2026-12-08"
+    },
+    {
+      "name": "Merchant Pro (aThemes)",
+      "comparePath": "/compare/merchant-pro",
+      "factsCheckedOn": "2026-12-08"
+    },
+    {
+      "name": "ShopEngine (Wpmet)",
+      "comparePath": "/compare/shopengine",
+      "factsCheckedOn": "2026-12-08"
+    },
+    {
+      "name": "WooLentor (ShopLentor)",
+      "comparePath": "/compare/woolentor",
+      "factsCheckedOn": "2026-12-08"
+    },
+    {
+      "name": "WebToffee bundles",
+      "comparePath": "/compare/webtoffee-bundles",
+      "factsCheckedOn": "2026-12-08"
+    },
+    {
+      "name": "StoreApps Smart Coupons",
+      "comparePath": "/compare/storeapps-smart-coupons",
+      "factsCheckedOn": "2026-12-08"
+    },
+    {
+      "name": "Sparks for WooCommerce (Themeisle)",
+      "comparePath": "/compare/sparks-for-woocommerce",
+      "factsCheckedOn": "2026-12-08"
+    },
+    {
+      "name": "Barn2 All Access Pass",
+      "comparePath": "/compare/barn2-all-access",
+      "factsCheckedOn": "2026-12-08"
+    },
+    {
+      "name": "WPSwings bundle",
+      "comparePath": "/compare/wpswings-bundle",
+      "factsCheckedOn": "2026-12-08"
+    },
+    {
+      "name": "YITH plugins (bought one by one)",
+      "comparePath": "/compare/yith-plugins",
+      "factsCheckedOn": "2026-12-08"
+    },
+    {
+      "name": "Merchant (free, WordPress.org)",
+      "comparePath": "/compare/merchant-free",
+      "factsCheckedOn": "2026-12-08"
+    }
+  ],
+  "facts": [
+    {
+      "label": "Free modules",
+      "value": "8 of 82, no time limit",
+      "source": "/pricing.md",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "label": "Requirements",
+      "value": "WordPress 6.6+, WooCommerce 8.0+, PHP 8.1+",
+      "source": "https://empora-docs.aoneahsan.com/getting-started/installation/",
+      "checkedOn": "2026-12-21"
+    }
+  ],
+  "related": [],
+  "retired": [],
+  "privatePaths": [
+    "/admin",
+    "/api",
+    "/dashboard",
+    "/forgot-password",
+    "/login",
+    "/oauth",
+    "/refund",
+    "/register",
+    "/reset-password",
+    "/verify-email",
+    "/white-label/thank-you"
+  ],
+  "locales": [
+    "en",
+    "zh-Hans",
+    "hi",
+    "es",
+    "ar",
+    "fr",
+    "pt-BR",
+    "ru",
+    "ja",
+    "ur"
+  ],
+  "socials": [],
+  "sites": {
+    "product": {
+      "origin": "https://empora.aoneahsan.com",
+      "indexNowKey": "e16074069d64acd8aa27ad9e62c448d2",
+      "touchIcon": "/apple-touch-icon.png"
+    },
+    "docs": {
+      "origin": "https://empora-docs.aoneahsan.com",
+      "indexNowKey": "e16074069d64acd8aa27ad9e62c448d2",
+      "touchIcon": "/img/apple-touch-icon.png",
+      "ecosystem": "/ecosystem/",
+      "locales": [
+        "en"
+      ]
+    }
+  },
+  "lastReviewed": "2026-12-21"
+}

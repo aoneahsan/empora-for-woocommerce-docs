@@ -1,7 +1,8 @@
 ---
 id: product-options
-title: "Product Options"
-description: "Reusable option sets attached to products, categories or tags, with conditional logic, file uploads and fixed, percentage or formula pricing."
+title: "Product Options: reusable option sets"
+sidebar_label: "Product Options"
+description: "One option set, such as Engraving or Framing, attached to many products, categories or tags, with conditional fields, uploads and fixed or formula prices."
 keywords:
   - woocommerce product options
   - option sets

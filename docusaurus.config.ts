@@ -146,6 +146,9 @@ const REDIRECTS: { from: string | string[]; to: string }[] = [
       '/changelog/tags/documentation',
       '/changelog/tags/modules',
       '/changelog/authors',
+      // The archive and the second list page repeated posts the changelog already lists in full (2026-12-21).
+      '/changelog/archive',
+      '/changelog/page/2',
     ],
     to: '/changelog',
   },
@@ -381,9 +384,12 @@ const config: Config = {
           routeBasePath: 'changelog',
           blogTitle: 'Empora changelog',
           blogDescription:
-            'Release notes for Empora for WooCommerce — every version, what changed, and what it affects.',
+            'Release notes for Empora for WooCommerce, newest first: each dated change, what it altered in the plugin or your account, and which modules it touches.',
           blogSidebarTitle: 'Releases',
           blogSidebarCount: 'ALL',
+          // Every release note on one page: an archive and numbered list pages only repeat it.
+          postsPerPage: 'ALL',
+          archiveBasePath: null,
           showReadingTime: false,
           // Gives each post its git date, which becomes its sitemap lastmod.
           showLastUpdateTime: true,

@@ -1,7 +1,7 @@
 ---
 id: configuring-modules
 title: Configuring Modules
-description: How the Empora for WooCommerce Modules grid and unified Settings page work — enabling, disabling, and configuring each module behind tabs backed by a single settings store.
+description: "How the Empora Modules grid and the one Settings page work: switch a module on or off, find its settings in its own tab, and clear what the dashboard flags."
 keywords:
   - configure woocommerce modules
   - empora settings

@@ -289,6 +289,9 @@
   "ecosystem.detail.back": {
     "message": "Todos los productos de Zaions"
   },
+  "ecosystem.detail.next": {
+    "message": "Siguiente: {name}"
+  },
   "ecosystem.paused": {
     "message": "Carrusel en pausa."
   },

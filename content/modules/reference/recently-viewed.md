@@ -1,7 +1,7 @@
 ---
 id: recently-viewed
 title: "Recently Viewed Products"
-description: "Record which products a visitor looked at and show them again, stored against the signed-in user or a cookie-held session for guests."
+description: "Record which WooCommerce products a visitor looked at and show them again, kept against the signed-in account, or a session in a cookie for guests who browse."
 keywords:
   - woocommerce recently viewed
   - browsing history

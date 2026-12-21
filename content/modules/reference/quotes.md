@@ -1,7 +1,8 @@
 ---
 id: quotes
-title: "Request a Quote"
-description: "Replace add-to-cart with a quote basket for negotiated prices: a request, a message thread with the shop, and an offer the customer can accept."
+title: "Request a Quote: quote basket and offers"
+sidebar_label: "Request a Quote"
+description: "Customers fill a quote basket for products with a negotiated price, message the shop, receive offered prices, and an accepted quote becomes a WooCommerce order."
 keywords:
   - woocommerce request a quote
   - quote basket
@@ -15,6 +16,8 @@ Replace "add to cart" with "request a quote" for products whose price is negotia
 products in a quote basket, submits a request, exchanges messages with the shop, and receives offered
 prices. An accepted quote is converted into a real WooCommerce order. It is for trade, wholesale and
 made-to-order stores.
+
+When a shop only needs to hide prices and take enquiries, without priced offers, [Catalog Mode](/modules/reference/catalog-mode) is the lighter module.
 
 If trade customers always pay the same lower price, there is nothing to negotiate:
 [Wholesale](/modules/reference/wholesale) shows it to them as soon as they sign in.

@@ -74,11 +74,11 @@ export default function FeedPage({
   ];
   return (
     <Layout
-      title={translate({ id: 'feed.title', message: 'Feed' })}
+      title={translate({ id: 'feed.pageTitle', message: 'Empora release notes feed' })}
       description={translate({
         id: 'feed.description',
         message:
-          'Every Empora for WooCommerce release note, newest first, with the RSS, Atom and JSON feeds to subscribe to.',
+          'Every Empora for WooCommerce release note, newest first, with what changed in each one, and the RSS, Atom and JSON feeds you can subscribe to in a reader.',
       })}
     >
       <main className="container margin-vert--lg">

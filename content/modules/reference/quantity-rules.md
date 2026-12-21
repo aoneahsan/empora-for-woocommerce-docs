@@ -1,7 +1,7 @@
 ---
 id: quantity-rules
 title: "Min/Max Quantity Rules"
-description: "Minimum, maximum and step quantity rules per product, variation, category, customer role or whole cart, enforced on the quantity control and on every cart write."
+description: "Minimum, maximum and step quantities per product, variation, category, customer role or whole cart, enforced on the quantity box and on every cart change."
 keywords:
   - woocommerce minimum quantity
   - maximum order quantity

@@ -1,7 +1,7 @@
 ---
 id: stock-alerts
 title: "Back-in-Stock Notifications"
-description: "Put a notify-me form on out-of-stock products, keep the waiting list, email it when stock returns, and see which products people wait for."
+description: "The fuller back-in-stock module: a notify-me form with double opt-in, an email when stock returns, a log of every alert, and a report of what people wait for."
 keywords:
   - woocommerce back in stock
   - notify me
@@ -14,6 +14,8 @@ format: md
 The Stock Alerts module puts a "notify me" form on out-of-stock products, keeps the list of people waiting, and emails them when the product comes back. It works for simple products and for individual variations of a variable product.
 
 It is for stores that lose sales to out-of-stock pages and want to know which products people are actually waiting for — the module also aggregates that demand, so the waiting list doubles as a restocking signal.
+
+[Product Waitlist](/modules/reference/waitlist) does the same job more simply: one consent box, no opt-in confirmation and no demand report.
 
 Subscriptions can require a confirmation click before they count (double opt-in, on by default), and every notification email carries an unsubscribe link that works without a login.
 

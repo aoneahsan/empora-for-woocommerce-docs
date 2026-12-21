@@ -1,7 +1,7 @@
 ---
 id: free-core
 title: Free Core Modules
-description: The eight free Empora for WooCommerce core modules — Product Filters, Reviews, Wishlist, Compare, Social, SEO, basic Dynamic Pricing and Product Import/Export — that work without any licence.
+description: "The eight free modules: Product Filters, Reviews, Wishlist, Compare, Social, SEO, Dynamic Pricing and Import/Export, usable with no licence and no time limit."
 keywords:
   - free woocommerce plugin
   - woocommerce product filters

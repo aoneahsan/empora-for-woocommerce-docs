@@ -1,7 +1,8 @@
 ---
 id: compare
-title: "Product Compare"
-description: "Let shoppers collect products into a list and compare price, rating, stock, attributes and dimensions side by side. Free core, no licence needed."
+title: "Product Compare: side-by-side lists"
+sidebar_label: "Product Compare"
+description: "Shoppers collect WooCommerce products into a list and see price, rating, stock, attributes and dimensions side by side. Part of the free core, no licence."
 keywords:
   - woocommerce compare products
   - comparison table

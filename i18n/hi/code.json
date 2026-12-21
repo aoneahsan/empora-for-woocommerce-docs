@@ -289,6 +289,9 @@
   "ecosystem.detail.back": {
     "message": "Zaions के सभी प्रोडक्ट"
   },
+  "ecosystem.detail.next": {
+    "message": "अगला: {name}"
+  },
   "ecosystem.paused": {
     "message": "कैरोसेल रुका हुआ है।"
   },

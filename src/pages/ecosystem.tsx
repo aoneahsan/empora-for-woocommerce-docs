@@ -25,6 +25,11 @@ const PAGE_INTRO = translate({
   message:
     'Empora is one of the products Ahsan Mahmood builds at Zaions. Here are the others, with a line on each for whoever sets up or looks after a shop’s site, and a page on what each one does.',
 });
+const PAGE_DESCRIPTION = translate({
+  id: 'ecosystem.pageDescription',
+  message:
+    'Empora is one of the products Ahsan Mahmood builds at Zaions. Here are the others, each with a line for whoever runs a shop’s site and a page on what it does.',
+});
 
 function viewLabel(view: View): string {
   if (view === 'list') return translate({ id: 'ecosystem.views.list', message: 'List' });
@@ -152,7 +157,7 @@ export default function EcosystemPage(): ReactNode {
   };
 
   return (
-    <Layout title={PAGE_TITLE} description={PAGE_INTRO}>
+    <Layout title={PAGE_TITLE} description={PAGE_DESCRIPTION}>
       <Head>
         <script type="application/ld+json">{JSON.stringify(itemListLd(products))}</script>
       </Head>

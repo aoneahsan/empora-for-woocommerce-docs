@@ -1,7 +1,7 @@
 ---
 id: badges
 title: "Product Badges & Labels"
-description: "Draw sale, new and out-of-stock labels over product images, by hand or from rules a background job re-evaluates against the catalogue."
+description: "Draw Sale, New and Out of stock labels over WooCommerce product images, placed by hand or by rules that a background job checks against the catalogue again."
 keywords:
   - woocommerce product badges
   - sale labels

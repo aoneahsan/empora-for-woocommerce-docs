@@ -1,7 +1,7 @@
 ---
 id: popups
 title: "Popups & Exit-Intent Builder"
-description: "Show targeted overlays with their own content, triggers and targeting rules, and measure impressions and conversions for each one."
+description: "Show storefront overlays with their own content, triggers such as exit intent, and targeting rules, then count the impressions and conversions each popup earns."
 keywords:
   - woocommerce popups
   - exit intent

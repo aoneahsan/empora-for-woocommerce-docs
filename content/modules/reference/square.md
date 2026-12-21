@@ -1,7 +1,8 @@
 ---
 id: square
-title: "Square Sync"
-description: "OAuth-connected bidirectional inventory sync with a Square location, a signed webhook for near-live updates and automatic token refresh."
+title: "Square Sync: stock kept in step with Square"
+sidebar_label: "Square Sync"
+description: "Connect a Square location over OAuth and keep WooCommerce stock and Square inventory in step both ways, with a signed webhook and automatic token refresh."
 keywords:
   - square woocommerce
   - square inventory sync

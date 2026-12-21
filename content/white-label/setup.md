@@ -1,7 +1,7 @@
 ---
 id: setup
 title: "Setting up a white-label deployment"
-description: "How a white-label Empora is set up after you pay: your domain, your brand, the build and the licence file the deployment serves."
+description: "How a white-label Empora is set up once you pay by Wise transfer: you send your domain and brand, we make the build and the licence file your deployment serves."
 slug: /white-label/setup
 sidebar_position: 3
 last_update:

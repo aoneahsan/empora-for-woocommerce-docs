@@ -1,7 +1,7 @@
 ---
 id: size-guide
 title: "Size Guide & Measurement"
-description: "Show a size chart on the product page and suggest a size from the measurements a shopper enters, to cut returns caused by sizing."
+description: "Show a size chart on a WooCommerce product page and suggest a size from the measurements a shopper types in, so fewer orders come back for the wrong size."
 keywords:
   - woocommerce size guide
   - size chart

@@ -17,6 +17,8 @@ Several rules can match one cart. What happens then is a resolution strategy: ta
 
 It is for stores whose postage cannot be expressed as a flat rate or a weight table.
 
+Two other modules work on shipping differently: [Table Rate Shipping](/modules/reference/table-rate-shipping) looks a cost up in bands, and [Conditional Shipping Rules](/modules/reference/shipping-rules) edits the rates other methods produced.
+
 ## Availability {#availability}
 
 | Item            | Value                                                          |

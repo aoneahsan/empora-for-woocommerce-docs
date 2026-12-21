@@ -1,6 +1,6 @@
 ---
-title: Page tours on Downloads, AI drafts and Referrals
-description: Downloads, AI drafts and Referrals now have their own page tour, so every page of your Empora account has one.
+title: "Tours on Downloads, AI drafts, Referrals"
+description: "Downloads, AI drafts and Referrals now have a page tour of their own, so every page of your Empora account can walk you through what is on it, step by step."
 slug: tours-on-downloads-ai-drafts-and-referrals-2026-10-29
 authors:
   - name: The Empora team

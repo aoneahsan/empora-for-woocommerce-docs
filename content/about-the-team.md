@@ -1,7 +1,7 @@
 ---
 id: about-the-team
 title: About the Empora team
-description: Who makes Empora for WooCommerce, where the product and these docs live, and how to reach the team.
+description: "Who makes Empora for WooCommerce, where the plugin, the dashboard and these docs live, how to reach the team by email, and how to suggest a fix to these pages."
 keywords:
   - empora team
   - empora for woocommerce

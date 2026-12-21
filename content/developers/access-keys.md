@@ -1,7 +1,8 @@
 ---
 id: access-keys
-title: Access keys
-description: Make an Empora access key that reads only the parts of your account you tick, show it again, replace or remove it, and move from older keys that reach everything.
+title: "Empora access keys and their scopes"
+sidebar_label: "Access keys"
+description: "Make an Empora access key that reads only the parts of your account you tick, show it again, replace or remove it, and move off old keys that reach everything."
 sidebar_position: 2
 keywords:
   - empora access key

@@ -19,6 +19,8 @@ Rows are typed in or imported from CSV, which is how a carrier's published rate 
 
 It is for stores whose postage is a published table rather than a rule.
 
+When the cost depends on conditions rather than a band, [Advanced Shipping Rules](/modules/reference/advanced-shipping) is the shipping method that decides it by rules.
+
 ## Availability {#availability}
 
 | Item            | Value                                                             |

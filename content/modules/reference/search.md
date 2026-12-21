@@ -1,7 +1,7 @@
 ---
 id: search
 title: "AJAX Live Search"
-description: "Instant product search from a dedicated full-text index, with synonyms, fuzzy matching, per-row weighting and click-through analytics."
+description: "Replace the WooCommerce search box with live results from the module's own index, with synonyms, typo-tolerant matching, weighting and click-through analytics."
 keywords:
   - woocommerce ajax search
   - live product search
@@ -18,6 +18,8 @@ Three things make the matching better than a plain search. The index stores titl
 Searches are logged with their result counts, and a click on a result is recorded against the search that produced it — which is what makes "what did people search for and did they find it" answerable.
 
 It is for stores whose catalogue is too large to browse.
+
+It replaces the search box. [Smart Product Search](/modules/reference/smart-search) is the other search module: it keeps the theme's own box and adds autocomplete with trending queries.
 
 ## Availability {#availability}
 

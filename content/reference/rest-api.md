@@ -1,7 +1,8 @@
 ---
 id: rest-api
-title: REST API
-description: Reference for the Empora dashboard's own account routes and the WordPress plugin's internal aiowc/v1 REST namespace, with a pointer to the public API for your own scripts.
+title: "Internal REST routes: dashboard and plugin"
+sidebar_label: "REST API"
+description: "The Empora dashboard's own account routes and the plugin's internal aiowc/v1 REST namespace, for reference, and where the public API for your scripts lives."
 keywords:
   - empora rest api
   - woocommerce plugin rest

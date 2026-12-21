@@ -1,7 +1,7 @@
 ---
 id: gift-cards-and-rewards
 title: Gift Cards & Rewards
-description: Set up Empora's premium Gift Cards, Rewards Points and Wallet modules for WooCommerce to drive loyalty and repeat purchases.
+description: "Set up the premium Gift Cards, Rewards Points and Wallet modules side by side, and see how a customer earns, stores and spends value across all three of them."
 keywords:
   - woocommerce gift cards
   - woocommerce rewards points

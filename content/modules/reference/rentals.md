@@ -1,7 +1,8 @@
 ---
 id: rentals
-title: "Product Rentals"
-description: "Hire products by day, week or month with per-product pricing periods, deposits, late and damage fees, a reserved-date calendar and turnaround buffers."
+title: "Product Rentals: hire, return and fees"
+sidebar_label: "Product Rentals"
+description: "Hire a product out by day, week or month: a deposit at checkout, reserved dates with turnaround buffers, then late and damage fees worked out on its return."
 keywords:
   - woocommerce rentals
   - equipment hire

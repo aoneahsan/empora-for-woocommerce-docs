@@ -21,6 +21,8 @@ Bookings carry a **timezone** and store prices broken into base, resource and pe
 
 It is for appointments, reservations and hire.
 
+Hire with deposits, returns and late fees belongs to [Product Rentals](/modules/reference/rentals); this module sells the slot.
+
 ## Availability {#availability}
 
 | Item            | Value                                                        |

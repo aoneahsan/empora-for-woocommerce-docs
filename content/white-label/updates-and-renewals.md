@@ -1,7 +1,7 @@
 ---
 id: updates-and-renewals
 title: "White-label updates and renewals"
-description: "What counts as an update to a white-label Empora, how long updates last after you buy, and how a renewal extends them."
+description: "What counts as an update to a white-label Empora, how many months of updates come with a licence or buyout, and how a renewal plan adds more after that."
 slug: /white-label/updates-and-renewals
 sidebar_position: 4
 last_update:

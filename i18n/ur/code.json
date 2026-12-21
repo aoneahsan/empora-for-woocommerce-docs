@@ -289,6 +289,9 @@
   "ecosystem.detail.back": {
     "message": "Zaions کی تمام پروڈکٹس"
   },
+  "ecosystem.detail.next": {
+    "message": "اگلا: {name}"
+  },
   "ecosystem.paused": {
     "message": "سلائیڈ شو رکا ہوا ہے۔"
   },

@@ -1,7 +1,8 @@
 ---
 id: multi-currency
-title: "Multi-Currency"
-description: "Sell in several currencies with scheduled exchange rates, per-currency rounding and markup, fixed per-product prices, geolocation detection and gateway restrictions."
+title: "Multi-Currency: prices in more currencies"
+sidebar_label: "Multi-Currency"
+description: "Sell in several currencies with scheduled exchange rates, rounding and markup per currency, fixed prices per product, visitor geolocation and gateway limits."
 keywords:
   - woocommerce multi currency
   - currency switcher

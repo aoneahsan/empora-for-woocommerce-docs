@@ -10,6 +10,8 @@ import { tagList, type Entry, type Group } from '@site/src/components/Sitemap/gr
 import { REFERENCE_GROUPS } from '@site/src/components/Sitemap/groups-reference';
 import { START_GROUPS } from '@site/src/components/Sitemap/groups-start';
 import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from '@site/src/data/blog';
+import { useEcosystem } from '@site/src/components/Ecosystem/useEcosystem';
+import { productPath, type ProductCard } from '@site/src/data/ecosystem';
 import styles from './sitemap.module.css';
 
 /** The root files every language shares (llms.txt and robots.txt describe the whole site, in English). */
@@ -56,6 +58,32 @@ function blogGroup(blogPosts: FeedPost[], english: boolean): Group[] {
   ];
 }
 
+/**
+ * Every product page under /ecosystem, one entry each, in the roster's order: the band shows only the main products,
+ * so this list is where the rest are reached from outside /ecosystem.
+ *
+ * @param cards - the products this build shows, from the ecosystem-pages plugin
+ * @returns the Products group
+ */
+function productsGroup(cards: readonly ProductCard[]): Group[] {
+  const tag = translate({ id: 'sitemap.products.tag', message: 'zaions' });
+  return [
+    {
+      name: translate({ id: 'sitemap.products.name', message: 'Products from Zaions' }),
+      blurb: translate({
+        id: 'sitemap.products.blurb',
+        message: 'One page per product, each written from the side of whoever runs a shop’s site.',
+      }),
+      entries: cards.map((card) => ({
+        to: productPath(card.id),
+        title: card.name,
+        description: card.card,
+        tags: [tag, ...card.platforms.map((platform) => platform.toLocaleLowerCase())],
+      })),
+    },
+  ];
+}
+
 function matches(entry: Entry, q: string, locale: string): boolean {
   const haystack = `${entry.title} ${entry.description} ${entry.tags.join(' ')}`.toLocaleLowerCase(locale);
   return q
@@ -92,9 +120,10 @@ export default function SitemapPage(): React.JSX.Element {
   const sitePages = usePluginData('site-pages');
   if (!hasBlogPosts(sitePages)) throw new Error('sitemap: invalid site-pages blog data');
   const { blogPosts } = sitePages;
+  const { cards } = useEcosystem();
   const allGroups = useMemo(
-    () => [...START_GROUPS, ...REFERENCE_GROUPS, ...blogGroup(blogPosts, english)],
-    [blogPosts, english],
+    () => [...START_GROUPS, ...REFERENCE_GROUPS, ...productsGroup(cards), ...blogGroup(blogPosts, english)],
+    [blogPosts, english, cards],
   );
   const ALL = allGroups.flatMap((g) => g.entries);
   // This language's own sitemap and feed; llms.txt and robots.txt describe the whole site once, at the root.
@@ -114,11 +143,11 @@ export default function SitemapPage(): React.JSX.Element {
 
   return (
     <Layout
-      title={translate({ id: 'sitemap.title', message: 'Sitemap' })}
+      title={translate({ id: 'sitemap.pageTitle', message: 'Sitemap of the Empora docs' })}
       description={translate({
         id: 'sitemap.description',
         message:
-          'Every page on the Empora for WooCommerce documentation site, grouped and searchable, plus the machine-readable sitemap and RSS feed.',
+          'Every page on the Empora for WooCommerce documentation site, grouped by section and searchable, with links to the machine-readable sitemap and the RSS feed.',
       })}
     >
       <main className="container margin-vert--lg">

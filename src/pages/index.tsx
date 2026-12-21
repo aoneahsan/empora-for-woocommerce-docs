@@ -41,9 +41,18 @@ function HomepageHeader(): ReactNode {
           {translate({ id: 'home.heading', message: 'Empora for WooCommerce Docs' })}
         </h1>
         <p className={styles.heroTagline}>
+          {translate(
+            {
+              id: 'home.definition',
+              message:
+                'Empora for WooCommerce is a WordPress plugin that puts {count} store modules in one place, {free} of them free, so a WooCommerce shop switches on the modules it needs instead of installing twenty plugins.',
+              description: 'The product in one sentence, the same words as its JSON-LD and llms.txt; {count} and {free} are numbers of modules',
+            },
+            { count: MODULE_COUNT, free: FREE_COUNT },
+          )}{' '}
           {translate({
             id: 'home.lead',
-            message: 'How to install the plugin, choose your modules and get each one working on your shop.',
+            message: 'These pages show how to install it, choose your modules and get each one working on your shop.',
           })}
         </p>
         <div className={styles.buttons}>
@@ -223,7 +232,7 @@ export default function Home(): ReactNode {
         {
           id: 'home.description',
           message:
-            'Set up Empora for WooCommerce: install the plugin, switch on a module, add a licence key, and look up the settings of all {count} modules.',
+            'Set up Empora for WooCommerce: install the plugin, switch on a module, add a licence key, and look up the settings of all {count} modules, free and paid, one by one.',
           description: '{count} is the number of modules in the catalogue',
         },
         { count: MODULE_COUNT },

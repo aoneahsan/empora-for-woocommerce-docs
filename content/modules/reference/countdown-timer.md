@@ -1,7 +1,7 @@
 ---
 id: countdown-timer
 title: "Sales Countdown Timers"
-description: "Scheduled countdown timers and low-stock counters on WooCommerce product, shop and cart pages. Every timer has a real end, and a percentage offer is a real price that exists only while the timer runs."
+description: "Countdown timers and low-stock counters on product, shop and cart pages. Every timer has a real end, and its offer price exists only while the timer is running."
 keywords:
   - woocommerce countdown timer
   - sale countdown

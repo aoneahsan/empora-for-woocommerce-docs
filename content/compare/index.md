@@ -1,7 +1,7 @@
 ---
 id: index
 title: Moving to Empora from another plugin
-description: "How to move a WooCommerce store to Empora from 14 other plugins and plugin bundles, with their prices read from their own pages and dated."
+description: "Moving a WooCommerce store to Empora from 14 other plugins and plugin bundles: each one's prices, read from its own pages and dated, and the jobs Empora covers."
 slug: /compare
 sidebar_position: 1
 ---

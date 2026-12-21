@@ -1,7 +1,7 @@
 ---
 id: product-designer
 title: "Product Designer"
-description: "Let customers personalise a product with text and images inside print areas you define. The design travels from cart to order with a preview and a production file, stored in your site's WordPress uploads folder."
+description: "Customers place their text and images inside print areas you define. The design goes from cart to order with a preview and a production file in your uploads."
 keywords:
   - woocommerce product designer
   - product personalisation

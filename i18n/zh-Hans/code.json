@@ -289,6 +289,9 @@
   "ecosystem.detail.back": {
     "message": "Zaions 的全部产品"
   },
+  "ecosystem.detail.next": {
+    "message": "下一个：{name}"
+  },
   "ecosystem.paused": {
     "message": "轮播已暂停。"
   },

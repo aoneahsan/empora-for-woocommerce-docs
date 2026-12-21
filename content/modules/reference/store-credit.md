@@ -1,7 +1,7 @@
 ---
 id: store-credit
 title: "Store Credit & Wallet"
-description: "A balance the store issues — goodwill, compensation or a returns credit — with a ledger recording the balance each movement produced, spent at checkout before the customer's own wallet money."
+description: "A balance the store gives, such as goodwill or a returns credit, kept in its own ledger and spent at checkout before any money the customer topped up."
 keywords:
   - woocommerce store credit
   - customer balance
@@ -15,6 +15,8 @@ Store Credit holds a per-customer balance the **store** issued: goodwill, compen
 value of a return. Beside it sits an append-only transaction ledger. Credit is added or deducted through one
 service that writes the transaction and the resulting balance together, so every movement carries the balance
 it produced.
+
+Money a customer tops up themselves belongs to [Wallet](/modules/reference/wallet), a separate ledger; checkout spends this credit first.
 
 It is a premium module. Enable it from **Empora → Modules** once your licence includes `store_credit`;
 enabling it creates its two tables, writes the default settings and schedules the expiry job.

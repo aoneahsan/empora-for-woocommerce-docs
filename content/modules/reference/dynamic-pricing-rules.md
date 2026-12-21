@@ -1,7 +1,7 @@
 ---
 id: dynamic-pricing-rules
 title: "Dynamic Pricing Rules"
-description: "Premium bulk and tiered pricing with per-product, category and role targeting, discount badges and a cached price calculation."
+description: "The premium quantity pricing engine: tiered rules by product, category or customer role, with a discount badge, the old price struck through and a price cache."
 keywords:
   - woocommerce bulk pricing
   - tiered pricing

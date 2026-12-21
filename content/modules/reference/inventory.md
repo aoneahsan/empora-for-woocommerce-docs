@@ -1,7 +1,7 @@
 ---
 id: inventory
 title: "Advanced Inventory Management"
-description: "Count stock per location rather than per product, move it between locations with tracked transfers, and keep an audit log of every change."
+description: "Count WooCommerce stock per location instead of per product, move it between locations with tracked transfers, and keep an audit log of every stock change."
 keywords:
   - woocommerce multi location stock
   - inventory transfers

@@ -24,6 +24,11 @@ const LEAD = translate({
   message:
     'Ahsan built Empora so a WooCommerce shop could run on one plugin instead of dozens, each with its own licence and its own updates.',
 });
+const DESCRIPTION = translate({
+  id: 'aboutDeveloper.description',
+  message:
+    'Ahsan Mahmood built Empora so a WooCommerce shop could run on one plugin instead of dozens, each with its own licence and updates. Here is how it came about.',
+});
 
 const TIMELINE_WORDS: Record<(typeof DEV_TIMELINE)[number]['key'], string> = {
   firstCommit: translate({
@@ -152,7 +157,7 @@ export default function AboutDeveloper(): ReactNode {
     i18n: { currentLocale },
   } = useDocusaurusContext();
   return (
-    <Layout title={TITLE} description={LEAD}>
+    <Layout title={TITLE} description={DESCRIPTION}>
       <Head>
         {structuredData(home).map((node) => (
           <script key={node['@type']} type="application/ld+json">

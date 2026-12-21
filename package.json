@@ -20,7 +20,7 @@
   "scripts": {
     "docusaurus": "docusaurus",
     "start": "docusaurus start --port 5962 --host 0.0.0.0",
-    "build": "yarn build:site && yarn seo:contract",
+    "build": "yarn build:site && node seo/finish.mjs build docs && yarn seo:contract",
     "build:site": "NODE_OPTIONS=\"--no-experimental-webstorage --disable-warning=MODULE_TYPELESS_PACKAGE_JSON\" node -e \"import('./src/data/locales.ts').then(({ LOCALES }) => { const asked = new Set((process.env.DOCS_LOCALES ?? '').split(',').map((c) => c.trim()).filter(Boolean)); for (const l of LOCALES.filter((x) => x.ready || asked.has(x.code))) require('node:child_process').execFileSync(process.execPath, [require('node:path').join('node_modules', '@docusaurus', 'core', 'bin', 'docusaurus.mjs'), 'build', '--locale', l.code, ...process.argv.slice(1)], { stdio: 'inherit' }); })\" --",
     "seo:contract": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON plugins/seo-contract.ts",
     "swizzle": "docusaurus swizzle",

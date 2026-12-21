@@ -1,6 +1,7 @@
 ---
 id: subscriptions
-title: "Subscriptions"
+title: "Subscriptions: recurring WooCommerce billing"
+sidebar_label: "Subscriptions"
 description: "Recurring billing with trials, signup fees, scheduled renewals, a recorded retry schedule, a guarded status machine and customer self-management."
 keywords:
   - woocommerce subscriptions

@@ -1,6 +1,7 @@
 ---
 id: yith-plugins
-title: "Moving from YITH plugins (bought one by one) to Empora"
+title: "Moving from YITH plugins to Empora"
+sidebar_label: "Moving from YITH plugins (bought one by one) to Empora"
 description: "How YITH plugins (bought one by one) and Empora differ, with prices read from their pages on 2026-12-08, and the steps for moving a WooCommerce store across."
 sidebar_position: 14
 keywords:

@@ -15,6 +15,8 @@ The Catalog Mode module turns a WooCommerce store into a browsable catalogue: it
 
 It is for wholesale, made-to-order and trade stores where a price is quoted rather than published, and for stores that want a catalogue open while checkout is closed.
 
+An enquiry here is a message. When the shop should send priced offers that the customer accepts into an order, that is [Request a Quote](/modules/reference/quotes).
+
 ## Availability {#availability}
 
 | Item            | Value                                                     |

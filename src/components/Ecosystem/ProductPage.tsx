@@ -50,7 +50,10 @@ function structuredData(product: EcosystemProduct, home: string) {
 /** `/ecosystem/<id>` on the docs site: Empora's write-up of one other Zaions product. */
 export default function ProductPage({ product }: { product: EcosystemProduct }): ReactNode {
   const home = useBaseUrl('/', { absolute: true });
-  const { checked } = useEcosystem();
+  const { checked, cards } = useEcosystem();
+  // The next product in the roster's order, wrapping round: every product page is reached from another one.
+  const at = cards.findIndex((card) => card.id === product.id);
+  const next = cards.length > 1 ? cards[(at + 1) % cards.length] : undefined;
   const {
     i18n: { currentLocale },
   } = useDocusaurusContext();
@@ -126,11 +129,17 @@ export default function ProductPage({ product }: { product: EcosystemProduct }):
             </p>
           </aside>
         </div>
-        <p>
+        <p className={styles.pager}>
           <Link to="/ecosystem" className={styles.backlink}>
             <span aria-hidden="true">‹</span>
             {translate({ id: 'ecosystem.detail.back', message: 'All products from Zaions' })}
           </Link>
+          {next ? (
+            <Link to={productPath(next.id)} className={styles.backlink}>
+              {translate({ id: 'ecosystem.detail.next', message: 'Next: {name}' }, { name: next.name })}
+              <span aria-hidden="true">›</span>
+            </Link>
+          ) : null}
         </p>
       </main>
     </Layout>

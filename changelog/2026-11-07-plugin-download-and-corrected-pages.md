@@ -1,5 +1,5 @@
 ---
-title: Free download from your dashboard, and corrected pages
+title: "Free plugin download in your dashboard"
 description: Free accounts can download the plugin from the dashboard, the tools moved to ZTools, and the home and pricing pages now match what the plugin does.
 slug: plugin-download-and-corrected-pages-2026-11-07
 authors:

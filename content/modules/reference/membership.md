@@ -1,7 +1,7 @@
 ---
 id: membership
 title: "Membership & Access Control"
-description: "Tie a WordPress user to a membership tier for a period, then restrict post content, excerpts and product purchasability against that tier."
+description: "Give a WordPress user a membership tier for a set period, then limit posts, excerpts and which WooCommerce products can be bought to the members of that tier."
 keywords:
   - woocommerce membership
   - content restriction

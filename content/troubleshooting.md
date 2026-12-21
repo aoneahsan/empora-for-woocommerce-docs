@@ -1,7 +1,8 @@
 ---
 id: troubleshooting
-title: Troubleshooting
-description: Fixes for common Empora for WooCommerce issues — activation, licence, modules not appearing, storefront rendering, and caching.
+title: "Troubleshooting Empora for WooCommerce"
+sidebar_label: "Troubleshooting"
+description: "Fixes for the usual Empora problems: no Empora menu, a greyed-out premium module, a licence that will not activate, features that do not render, and caching."
 keywords:
   - empora troubleshooting
   - woocommerce plugin not working

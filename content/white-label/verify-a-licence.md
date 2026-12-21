@@ -1,7 +1,7 @@
 ---
 id: verify-a-licence
 title: "Verifying an Empora licence"
-description: "Check an Empora white-label licence by its key or by the domain it runs on, and what each answer means."
+description: "Check an Empora white-label licence on the verify page, by the key on its certificate or by the domain it runs on, and read what each possible answer means."
 slug: /white-label/verify-a-licence
 sidebar_position: 5
 last_update:

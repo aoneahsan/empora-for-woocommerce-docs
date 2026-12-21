@@ -1,6 +1,7 @@
 ---
 id: auctions
-title: "Auctions"
+title: "Auctions: proxy, sealed and reserve bids"
+sidebar_label: "Auctions"
 description: "Standard, proxy and sealed auctions with reserve and buy-now prices, tiered bid increments, anti-sniping extensions, winner payment windows and relisting."
 keywords:
   - woocommerce auctions

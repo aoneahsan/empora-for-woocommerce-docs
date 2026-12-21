@@ -17,6 +17,8 @@ Because it filters `woocommerce_package_rates`, it works with whatever methods t
 
 It is for stores whose methods are correct but whose availability depends on the cart.
 
+To create a new method priced by rules instead, see [Advanced Shipping Rules](/modules/reference/advanced-shipping).
+
 ## Availability {#availability}
 
 | Item            | Value                                                        |

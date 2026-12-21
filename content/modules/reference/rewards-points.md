@@ -1,7 +1,7 @@
 ---
 id: rewards-points
 title: "Rewards & Points"
-description: "A loyalty points ledger with earning rules for purchases, signups, reviews and referrals, tier multipliers, expiry and checkout redemption."
+description: "A loyalty points ledger: points for purchases, signups, reviews and referrals, multipliers for higher tiers, points that expire, and points spent at checkout."
 keywords:
   - woocommerce loyalty points
   - rewards program

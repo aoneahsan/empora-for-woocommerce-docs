@@ -1,7 +1,8 @@
 ---
 id: store-locator
-title: "Store Locator"
-description: "Physical shop locations with geocoded addresses, opening hours, pickup details and per-store stock, searchable by distance from a customer."
+title: "Store Locator: shops, hours and pickup"
+sidebar_label: "Store Locator"
+description: "List your physical shops with geocoded addresses, opening hours, pickup details and stock per shop, and let customers find the one nearest to where they are."
 keywords:
   - woocommerce store locator
   - find a store

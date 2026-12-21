@@ -1,6 +1,7 @@
 ---
 id: wholesale
-title: "Wholesale"
+title: "Wholesale: trade roles and their own prices"
+sidebar_label: "Wholesale"
 description: "Give approved trade customers their own prices: wholesale roles with discounts and tax exemption, and per-role product prices with quantity tiers."
 keywords:
   - woocommerce wholesale

@@ -1,7 +1,7 @@
 ---
 id: referral-program
 title: "Referral Program"
-description: "Give each customer a referral code, attribute signups and orders back to the referrer, and record their reward, with a leaderboard."
+description: "Give every customer a referral code, credit the signups and orders it brings back to them, record the reward each one earns, and rank them on a leaderboard."
 keywords:
   - woocommerce referral program
   - referral codes

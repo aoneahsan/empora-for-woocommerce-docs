@@ -55,6 +55,8 @@ const MOVED: readonly (readonly [from: string, to: string])[] = [
   ['/changelog/tags/documentation/', '/changelog/'],
   ['/changelog/tags/modules/', '/changelog/'],
   ['/changelog/authors/', '/changelog/'],
+  ['/changelog/archive/', '/changelog/'],
+  ['/changelog/page/2/', '/changelog/'],
 ];
 
 type Json = Record<string, unknown>;

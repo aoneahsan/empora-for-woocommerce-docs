@@ -1,7 +1,8 @@
 ---
 id: social-login
-title: "Social Login"
-description: "Let shoppers sign in or register with Google, Facebook, Apple or X through a full OAuth 2.0 flow linked to their WordPress account."
+title: "Social Login: Google, Facebook, Apple, X"
+sidebar_label: "Social Login"
+description: "Shoppers sign in or register with Google, Facebook, Apple or X through a full OAuth 2.0 flow, and the provider account is linked to their WordPress user."
 keywords:
   - woocommerce social login
   - oauth sign in

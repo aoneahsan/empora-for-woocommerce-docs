@@ -1,7 +1,7 @@
 ---
 id: composites-advanced
 title: "Composite Products (Advanced)"
-description: "Build a product from chosen parts: components with quantity limits, allowed products and dependencies, priced through to the order line."
+description: "Build one WooCommerce product from chosen parts: components with quantity limits, allowed products and dependencies, each choice priced onto the order line."
 keywords:
   - woocommerce composite products
   - configurable products

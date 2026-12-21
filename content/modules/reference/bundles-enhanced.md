@@ -1,7 +1,7 @@
 ---
 id: bundles-enhanced
 title: "Product Bundles (Enhanced)"
-description: "A configurable bundle builder attached to a product, with rule-constrained configurations, dynamic or fixed pricing and a shortcode."
+description: "A bundle the customer configures on an existing product, checked against your rule table before it is accepted, at a dynamic or fixed price, or by shortcode."
 keywords:
   - woocommerce bundle builder
   - configurable bundles

@@ -1,7 +1,7 @@
 ---
 id: invoicing
 title: "PDF Invoices & Packing Slips"
-description: "Number and store an invoice or packing slip per order from a template, and link the customer to it from order emails and My Account."
+description: "Number and store an invoice or packing slip for every WooCommerce order from a template, and link customers to it from order emails and from My Account."
 keywords:
   - woocommerce pdf invoice
   - packing slip

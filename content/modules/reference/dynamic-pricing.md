@@ -1,7 +1,8 @@
 ---
 id: dynamic-pricing
-title: "Dynamic Pricing"
-description: "The free core pricing engine — product price rules, cart discounts and automatic free gifts, with conditions, usage limits and exclusivity."
+title: "Dynamic Pricing: the free pricing rules"
+sidebar_label: "Dynamic Pricing"
+description: "The free core's pricing engine, three tools in one: rules that change a product's price, discounts on the whole cart, and free gifts added when terms are met."
 keywords:
   - woocommerce dynamic pricing
   - cart discount rules
@@ -16,6 +17,8 @@ Dynamic Pricing is one of the eight modules in the free core. It applies rules t
 The three are genuinely different mechanisms. A product-price rule filters WooCommerce's price getters, so the new price appears everywhere a price is shown — the shop loop, the product page, variation prices, the cart line. A cart discount is a negative fee on the cart totals. A gift rule puts a product in the cart and keeps it there on the module's terms, not the customer's.
 
 It is the free core's pricing engine, and it is available on every plan.
+
+For quantity tiers by customer role, with a discount badge and a price cache, the premium [Dynamic Pricing Rules](/modules/reference/dynamic-pricing-rules) module goes further on the product price alone.
 
 ## Availability {#availability}
 

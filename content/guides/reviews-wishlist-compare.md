@@ -1,7 +1,7 @@
 ---
 id: reviews-wishlist-compare
 title: Reviews, Wishlist & Compare
-description: Set up Empora's free-core Reviews, Wishlist, and Compare List modules for WooCommerce to build trust and help shoppers decide.
+description: "Set up the free Reviews, Wishlist and Compare List modules together, so shoppers see verified reviews, save products for later and compare them side by side."
 keywords:
   - woocommerce wishlist
   - woocommerce compare products

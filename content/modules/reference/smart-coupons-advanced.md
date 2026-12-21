@@ -1,7 +1,7 @@
 ---
 id: smart-coupons-advanced
 title: "Smart Coupons Advanced"
-description: "Auto-applying coupons, URL coupons and BOGO built on WooCommerce's own coupons, plus a per-customer store credit balance."
+description: "Extends WooCommerce's own coupons: coupons that apply themselves, coupons in a link, buy-one-get-one offers, and a store credit balance kept for each customer."
 keywords:
   - woocommerce auto apply coupon
   - url coupon

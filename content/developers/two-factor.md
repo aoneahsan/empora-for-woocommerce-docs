@@ -1,7 +1,7 @@
 ---
 id: two-factor
 title: Two-factor sign-in
-description: Turn on two-factor sign-in for your Empora account, keep your ten recovery codes, skip the code on a trusted browser for 7 days, and get back in after losing your phone.
+description: "Turn on two-factor sign-in for your Empora account, keep ten recovery codes, trust a browser for 7 days, and get back in if the phone with your codes is lost."
 sidebar_position: 6
 keywords:
   - empora two-factor

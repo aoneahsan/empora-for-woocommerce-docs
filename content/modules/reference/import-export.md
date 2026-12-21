@@ -1,7 +1,7 @@
 ---
 id: import-export
 title: "Product Import/Export"
-description: "Move products in and out as CSV or XML through batched jobs: the core fields on the free plan, every field with variations on a paid plan, with per-row validation, a log and reusable column mappings."
+description: "Move WooCommerce products in and out as CSV or XML in batched jobs: core fields on the free plan, every field and variation on paid plans, checked row by row."
 keywords:
   - woocommerce product import
   - csv export

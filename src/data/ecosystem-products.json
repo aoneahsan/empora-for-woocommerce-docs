@@ -14,7 +14,7 @@
       ],
       "card": "Pause a property-trading game when the deploy finishes and pick the same board up later. The deeds stay where they were.",
       "title": "Rent Party: a game for after the last parcel",
-      "description": "Rent Party is a property-trading game you can pause, played on one passed phone, against CPU characters or in an online room.",
+      "description": "Rent Party is a property-trading game you can pause, played on one passed phone, against CPU characters or in an online room, with the game running the bank.",
       "intro": "Rent Party is a game of buying and trading property, and it can be paused. After a long day of packing, the team can pass one phone round the table, and the game runs the bank so nobody has to.",
       "sections": [
         {
@@ -101,7 +101,7 @@
       ],
       "card": "A shop app built with Capacitor can take a fix over the air, without waiting for a store review.",
       "title": "Native Update: the review prompt in a shop’s own app",
-      "tabTitle": "Native Update: the review prompt in a shop’s app",
+      "tabTitle": "Native Update: review prompts in shop apps",
       "description": "Native Update brings over-the-air bundle updates and in-app store-update and review prompts to Capacitor apps. Here is the review side, for shop apps.",
       "intro": "Native Update is a package and service for Capacitor apps: over-the-air bundle updates, plus in-app store-update and review prompts. In a shop’s own app, the review prompt is the part a buyer actually sees.",
       "sections": [
@@ -147,7 +147,7 @@
       ],
       "card": "The developer behind Empora takes on client work too. He scopes each job on a call before he quotes it.",
       "title": "Ahsan Mahmood: custom work beyond a plugin",
-      "description": "The site of Ahsan Mahmood, the developer behind Empora: the products he has shipped, and the engineering services a shop can hire him for.",
+      "description": "The site of Ahsan Mahmood, the developer behind Empora, in Lahore: the products he has shipped, and the engineering work a shop can hire him for past a plugin.",
       "intro": "Ahsan Mahmood is a full-stack developer in Lahore who works with clients worldwide, and Empora is one of his products. His site shows the others and says what he can be hired to build.",
       "sections": [
         {
@@ -190,6 +190,7 @@
       ],
       "card": "Setting up a site for a diagnostic lab? Its orders, samples and released results belong in LabFlow rather than in WooCommerce.",
       "title": "LabFlow: the lab behind a shop that sells tests",
+      "tabTitle": "LabFlow: the lab behind tests a shop sells",
       "description": "LabFlow runs a diagnostic lab end to end, from patients and samples to validated, released results. Here is where it sits beside an online shop.",
       "intro": "LabFlow runs a diagnostic lab end to end, with patients, orders, samples and results in one system. Some labs also sell test packages through an online shop, and LabFlow is the side where the testing happens.",
       "sections": [
@@ -234,6 +235,7 @@
       ],
       "card": "Follow a setup video one frame at a time, and keep notes pinned to the moment they belong to.",
       "title": "Video Controls Plus: a supplier’s demo you can hear",
+      "tabTitle": "Video Controls Plus: a demo you can hear",
       "description": "Video Controls Plus adds speed control, an A–B loop, extra volume for quiet videos and picture filters to web video in Chrome, Edge and Firefox.",
       "intro": "Video Controls Plus is a browser extension that adds speed control, an A–B loop, extra volume and picture filters to web video. A supplier’s demo filmed on a phone, too quiet and too fast, is where all three come in.",
       "sections": [
@@ -274,7 +276,8 @@
       ],
       "card": "A module wants its export as tidy JSON, or a key as Base64? Paste it here; the tool tells you first if it uses a server.",
       "title": "ZTools: why Empora’s tools page sends you there",
-      "description": "ZTools is a toolbox of developer and creator utilities: formatters, converters, encoders and generators. Empora’s tools page links to it.",
+      "tabTitle": "ZTools: where Empora’s tools moved",
+      "description": "ZTools is a toolbox of developer and creator utilities: formatters, converters, encoders and generators. Empora’s own tools moved there, and its page links on.",
       "intro": "ZTools is a toolbox of developer and creator utilities, from formatters and converters to encoders and generators. Empora once kept a few tools of its own; they now live on ZTools, and Empora’s tools page links straight to them.",
       "sections": [
         {
@@ -313,8 +316,8 @@
       ],
       "card": "Old package and build caches fill a Windows development machine. This names every path first, and a dry run removes nothing.",
       "title": "windowsweep: the packing-bench PC full of old labels",
-      "tabTitle": "windowsweep: a packing-bench PC full of old labels",
-      "description": "windowsweep cleans Windows with a real dry run first, names every path, picks personal files row by row and makes no network calls.",
+      "tabTitle": "windowsweep: a packing-bench PC cleaned",
+      "description": "windowsweep cleans Windows with a dry run first, names every path before it touches one, picks personal files row by row, and makes no network calls of its own.",
       "intro": "windowsweep is a Windows cleanup tool that names every path before it touches one. On the PC by the packing bench, where months of shipping labels pile up in Downloads, that list is what you want to read first.",
       "sections": [
         {
@@ -361,7 +364,7 @@
       ],
       "card": "Give a client a QR code instead of your phone number, and take their questions there.",
       "title": "AchatAI: a QR code on the packing slip",
-      "description": "AchatAI is messaging on the web and Android for chosen people. A shop can be found there by QR code, invite link or username.",
+      "description": "AchatAI is messaging on the web and Android for the people you choose. A buyer can reach a shop there by QR code, invite link or username, with no phone number.",
       "intro": "AchatAI is a messaging app on the web and Android for the people you choose to talk to. For a shop, the easiest door into it is a QR code on the packing slip: a buyer scans it and the conversation starts there.",
       "sections": [
         {
@@ -405,6 +408,7 @@
       ],
       "card": "For the maintainer looking for the next contract: a resume exported as a real PDF or DOCX, with past jobs a named company can confirm.",
       "title": "ClearHire: when a shop is asked to confirm a role",
+      "tabTitle": "ClearHire: confirming a past employee",
       "description": "ClearHire builds ATS-friendly resumes from structured profiles and verifies employment. Here is what that asks of a shop that once employed someone.",
       "intro": "ClearHire is a resume builder with structured profiles and a verified-employment workflow. A shop usually meets it from the employer’s side: someone who once packed your orders names you, and the confirmation is yours to give.",
       "sections": [
@@ -447,6 +451,7 @@
       ],
       "card": "See what a shop’s Android app does with no connection: refuse it Wi-Fi and mobile data while the rest of the phone stays online.",
       "title": "NetCage: a market-day profile for the shop phone",
+      "tabTitle": "NetCage: a market-day phone profile",
       "description": "NetCage cuts chosen Android apps off Wi-Fi or mobile data, on a schedule if you like. Here is a market-day profile for the phone a shop runs on.",
       "intro": "NetCage cuts one Android app off Wi-Fi, mobile data or both, and leaves every other app connected. On a market day, the photo backup waits and the till app keeps working on the same data plan.",
       "sections": [
@@ -490,8 +495,8 @@
       ],
       "card": "Testing the shop’s backups is dull and easy to skip. Check in each morning you do it, and the missed days show as frayed rope.",
       "title": "HabitForge: a daily listing habit kept with other sellers",
-      "tabTitle": "HabitForge: a listing habit kept with other sellers",
-      "description": "HabitForge shows a habit as a rope that grows thicker as you check in and frays where you stopped, with friends and challenges for company.",
+      "tabTitle": "HabitForge: a daily listing habit",
+      "description": "HabitForge shows a habit as a rope that grows thicker with every check-in and frays where you stopped, with friends, challenges and a leaderboard you can leave.",
       "intro": "HabitForge pictures your consistency as a rope. Every check-in adds to its thickness, and the days you stopped show as frayed patches. A shop’s quiet daily work, such as photographing and listing three new products, suits it well.",
       "sections": [
         {
@@ -534,7 +539,8 @@
       ],
       "card": "Put a short link on the handover sheet. You can change where it leads later, and the printed one still works.",
       "title": "Trizlink: a bio page that points to each collection",
-      "description": "Trizlink makes short links with custom slugs, link-in-bio pages and click analytics. A shop can point one bio page at each collection.",
+      "tabTitle": "Trizlink: one bio page, each collection",
+      "description": "Trizlink makes short links with custom slugs, link-in-bio pages and click analytics. A shop can point one bio page at each collection and see what gets tapped.",
       "intro": "Trizlink makes short links, link-in-bio pages and click analytics. A shop can keep one bio page with a link to each collection, and see which links people tap.",
       "sections": [
         {
@@ -572,7 +578,8 @@
       ],
       "card": "What did the client agree to on the phone? Play the recorded call back, add a note and export it.",
       "title": "CallVault: checking a phone order against the call",
-      "description": "CallVault records calls on Android and keeps them on the phone. A shop can play an order call back, search it and note it before packing.",
+      "tabTitle": "CallVault: an order call, played back",
+      "description": "CallVault records calls on Android and keeps them on the phone. A shop can play an order call back, search it, and note the order number on it before packing.",
       "intro": "CallVault records calls on Android and keeps a library you can play back, search and annotate. When an order comes in by phone, that library is where you check what was said before the parcel leaves.",
       "sections": [
         {
@@ -616,6 +623,7 @@
       ],
       "card": "Expecting while you run client sites? Keep kicks, blood pressure and each visit in one diary, week after week.",
       "title": "PregnancyPal: a calm record kept between orders",
+      "tabTitle": "PregnancyPal: a calm record",
       "description": "PregnancyPal logs blood pressure, symptoms, kicks and visits through every week of a pregnancy. Paid plans add a one-page report for the doctor.",
       "intro": "PregnancyPal is a calm companion through every week of a pregnancy, keeping vitals, symptoms and appointments in one record. For someone running a shop at the same time, it keeps that record steady between orders.",
       "sections": [
@@ -657,7 +665,8 @@
       ],
       "card": "Set work aside for a Tajweed lesson. Learn from the recordings, or book a teacher for a live session at an hour that suits your timezone.",
       "title": "Tilawah: lessons that wait until the shop is quiet",
-      "description": "Tilawah teaches Tajweed and Tafseer in recorded lessons, keeps your place, and offers one-on-one recitation sessions in your own timezone.",
+      "tabTitle": "Tilawah: lessons for a quiet evening",
+      "description": "Tilawah teaches Tajweed and Tafseer in recorded lessons at your own pace, keeps your place, and offers one-on-one recitation sessions booked in your timezone.",
       "intro": "Tilawah teaches Tajweed and Tafseer through recorded lessons you take at your own pace. When the day belongs to the shop, a lesson that waits for the evening is the one that gets taken.",
       "sections": [
         {
@@ -700,7 +709,8 @@
       ],
       "card": "Before clearing a work Mac, read what each of its 28 sections would remove. The dry run deletes nothing.",
       "title": "macleanup: room on the Mac before a product shoot",
-      "description": "macleanup clears space on a Mac in 28 numbered sections you can read first. Its dry run shows what would go and deletes nothing.",
+      "tabTitle": "macleanup: room on the Mac for photos",
+      "description": "macleanup clears space on a Mac in 28 numbered sections you can read before running one. Its dry run shows what would go and deletes nothing at all.",
       "intro": "macleanup cleans up a Mac in 28 numbered sections, and you can look at each one before you run it. Before a day of product photos lands on the disk, a dry run shows what could go.",
       "sections": [
         {
@@ -795,7 +805,7 @@
       ],
       "card": "Visiting several shops in one day to train their staff? This will put the stops in order for Google Maps. It’s still in internal testing, so you can’t install it yet.",
       "title": "Waylock: planning a local delivery run",
-      "description": "Waylock is an Android route planner that puts delivery stops in order and opens them in Google Maps. It is still in internal testing.",
+      "description": "Waylock is an Android route planner that orders delivery stops and opens them in Google Maps. It is in internal testing, so a local shop can read about it now.",
       "intro": "Waylock is an Android route planner that puts your stops in order and opens them in Google Maps. It is in internal testing, so a shop that delivers locally can read about it now and use it later.",
       "sections": [
         {
@@ -836,7 +846,7 @@
       ],
       "card": "If the shop’s customer app signs people in with Google, the same code can serve its web, Android and iOS builds, and Firebase stays out of it.",
       "title": "Capacitor Auth Manager: Google sign-in for shop apps",
-      "tabTitle": "Capacitor Auth Manager: Google sign-in in shop apps",
+      "tabTitle": "Capacitor Auth Manager: Google sign-in",
       "description": "Capacitor Auth Manager puts Google sign-in for web, Android and iOS behind one call, with no Firebase needed. Empora’s dashboard signs people in with it.",
       "intro": "Capacitor Auth Manager puts Google sign-in for web, Android and iOS behind a single call in a Capacitor app. Empora’s own dashboard uses it for the Google button in the browser and in the Android app.",
       "sections": [
@@ -878,7 +888,7 @@
       ],
       "card": "Long migration night? Look food up by the nutrient you want or by the hour, and see how much one serving gives.",
       "title": "Eat This: food for a long packing night",
-      "description": "Eat This suggests food for the hour, for a mood or for one nutrient, gives the amount per serving and says when to ask a doctor instead.",
+      "description": "Eat This suggests plain food for the hour, a mood or one nutrient, gives the amount in one serving, and says when a question belongs with a doctor instead.",
       "intro": "Ask Eat This for a nutrient, a mood or an hour of the day, and it suggests plain food to match. On the night a sale goes live and packing runs past midnight, the hour is the useful one: what is worth eating now.",
       "sections": [
         {
@@ -921,6 +931,7 @@
       ],
       "card": "Decisions about a site often sit in the client’s Slack. This copies those messages into a Firebase project the team owns.",
       "title": "SlackVault: keeping what the team agreed in Slack",
+      "tabTitle": "SlackVault: what the team agreed",
       "description": "SlackVault copies a team’s Slack messages, threads and reactions into a Firebase project the team owns, with read-only access and at no cost.",
       "intro": "SlackVault copies the messages, threads and reactions your Slack plan still returns into a Firebase project your team owns. For a shop, that may be where a supplier’s price or a late delivery was agreed.",
       "sections": [
@@ -967,8 +978,8 @@
       ],
       "card": "Text a list of clients in Pakistan about planned maintenance from your own Android phone, with gaps between the messages.",
       "title": "SMS App: ready-to-collect texts from the shop’s own phone",
-      "tabTitle": "SMS App: ready-to-collect texts from the shop phone",
-      "description": "SMS App sends one text to many Pakistani mobile numbers from your own Android phone. Here is how ready-to-collect texts work for a shop.",
+      "tabTitle": "SMS App: ready-to-collect texts",
+      "description": "SMS App sends one text to many Pakistani mobile numbers from your own Android phone and SIM, and nothing goes until you release the job. Here is the shop’s use.",
       "intro": "SMS App sends one text to many Pakistani mobile numbers from your own Android phone. A shop can use it to tell buyers an order is ready to collect, sent from the shop’s own SIM.",
       "sections": [
         {
@@ -1006,8 +1017,8 @@
       ],
       "card": "Building a companion app for a shop? Save its cart and settings with the same calls in a browser and on a phone, and put secrets in the Keychain.",
       "title": "Strata Storage: one storage call for a shop app shipped twice",
-      "tabTitle": "Strata Storage: one storage call for both builds",
-      "description": "Strata Storage wraps localStorage, IndexedDB, cookies and native storage in one zero-dependency API. Empora’s dashboard uses it.",
+      "tabTitle": "Strata Storage: one call, web and app",
+      "description": "Strata Storage wraps localStorage, IndexedDB, cookies and native storage in one zero-dependency API. Empora’s dashboard uses it in the browser and Android app.",
       "intro": "Strata Storage wraps localStorage, IndexedDB, cookies and the phone’s own storage in one API, with no dependencies. Empora’s own dashboard uses it in the browser and in the Android app.",
       "sections": [
         {

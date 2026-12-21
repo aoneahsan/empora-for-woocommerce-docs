@@ -1,7 +1,7 @@
 ---
 id: qa
 title: "Product Questions & Answers"
-description: "Let shoppers ask questions on a product page and let the shop or other customers answer, held in dedicated tables rather than as comments."
+description: "Shoppers ask a question on a WooCommerce product page and the shop or other customers answer it, kept in tables of their own rather than stored as comments."
 keywords:
   - woocommerce product questions
   - product q and a

@@ -1,7 +1,8 @@
 ---
 id: license-api
-title: Licence API
-description: The plugin-facing licence activation, validation, and deactivation endpoints Empora's WordPress plugin uses to unlock premium modules.
+title: "Licence API: how the plugin activates"
+sidebar_label: "Licence API"
+description: "The licence endpoints the Empora plugin calls to activate, check and release a site, how a key binds to a site URL, and which modules each answer unlocks."
 keywords:
   - empora license api
   - license activation endpoint

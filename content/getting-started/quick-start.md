@@ -1,7 +1,8 @@
 ---
 id: quick-start
-title: Quick Start
-description: Get Empora for WooCommerce running in about five minutes — install, enable your first modules, and configure them from the unified admin.
+title: "Quick start: Empora in five minutes"
+sidebar_label: "Quick Start"
+description: "Get Empora for WooCommerce running in about five minutes: install the plugin, switch on your first modules, and set them up from the one Empora admin screen."
 keywords:
   - empora quick start
   - woocommerce toolkit setup

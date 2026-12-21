@@ -1,7 +1,7 @@
 ---
 id: funnelkit
 title: "Moving from FunnelKit to Empora"
-description: "How FunnelKit and Empora differ, with prices read from their pages on 2026-12-08, and the steps for moving a WooCommerce store across."
+description: "FunnelKit sells funnels and checkout tools; with prices read from their pages on 2026-12-08, here is where each job goes in Empora and how to move across."
 sidebar_position: 4
 keywords:
   - funnelkit alternative

@@ -1,7 +1,7 @@
 ---
 id: cartflows
 title: "Moving from CartFlows to Empora"
-description: "How CartFlows and Empora differ, with prices read from their pages on 2026-12-08, and the steps for moving a WooCommerce store across."
+description: "CartFlows is a funnel builder; with prices read from their pages on 2026-12-08, here is which Empora module takes each job and how to move a store across."
 sidebar_position: 5
 keywords:
   - cartflows alternative

@@ -1,7 +1,7 @@
 ---
 id: pre-orders-advanced
 title: "Pre-Orders (Advanced)"
-description: "Sell before stock arrives: take a deposit at checkout, track the pre-order through its own states, and collect the balance on release."
+description: "Sell a WooCommerce product before stock arrives: take a deposit at checkout, follow each pre-order through its own states, and charge the balance on release."
 keywords:
   - woocommerce pre-orders
   - deposit payment

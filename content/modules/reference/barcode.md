@@ -1,7 +1,7 @@
 ---
 id: barcode
 title: "Barcode & SKU Management"
-description: "Store a barcode against every product and variation, generate missing codes in the background, and look a product up from a scanned code."
+description: "Store a barcode against every WooCommerce product and variation, generate the missing codes in the background, and find a product from a code you scan."
 keywords:
   - woocommerce barcode
   - sku management

@@ -1,7 +1,7 @@
 ---
 id: custom-fields
 title: "Custom Product Fields"
-description: "Structured product attributes the store owns — an ISBN, a material, a supplier code — defined once, filled in per product and variation, and searchable through the products REST query."
+description: "Product data the store fills in, not the customer: an ISBN, a material, a supplier code, defined once, set per product or variation, and searchable over REST."
 keywords:
   - woocommerce custom fields
   - product attributes

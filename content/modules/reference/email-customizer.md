@@ -1,7 +1,7 @@
 ---
 id: email-customizer
 title: "Email Template Customizer"
-description: "Brand the emails WooCommerce already sends: logo, colours, typeface, text size, content blocks and custom CSS, with a sample-order preview and a test email to yourself."
+description: "Brand the emails WooCommerce already sends with your logo, colours, typeface and content blocks, check them on a sample order, and send yourself a test."
 keywords:
   - woocommerce email customizer
   - woocommerce email template

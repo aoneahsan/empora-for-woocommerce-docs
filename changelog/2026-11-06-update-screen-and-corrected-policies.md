@@ -1,7 +1,7 @@
 ---
 title: An update screen, and policies that match what Empora does
 title_meta: "An update screen and corrected policies"
-description: Empora can now ask you to update when a fix matters. The Privacy and Cookie Policies were corrected against the code, and usage counting is now told once at the foot of your first visit.
+description: "Empora can now ask you to update when a fix matters. The Privacy and Cookie Policies were checked against the code and fixed, and usage counting is told once."
 slug: update-screen-and-corrected-policies-2026-11-06
 authors:
   - name: The Empora team

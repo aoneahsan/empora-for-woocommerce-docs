@@ -1,7 +1,7 @@
 ---
 title: Bundle contents, paying from a balance on the Checkout block, and overpaid orders
-title_meta: "Bundle contents, balances at checkout, overpaid orders"
-description: The Bundles editor now builds a bundle's contents and where it is shown, customers can pay from store credit and wallet on the Checkout block, and an order edited to charge less can return the difference.
+title_meta: "Bundle contents, checkout balances, refunds"
+description: "The Bundles editor builds a bundle's contents and placement, the Checkout block takes store credit and wallet money, and an order edited down can refund."
 slug: bundle-contents-and-checkout-balance-2026-10-26
 authors:
   - name: The Empora team

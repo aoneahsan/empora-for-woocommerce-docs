@@ -1,6 +1,7 @@
 ---
 id: assistants
-title: Assistants
+title: "Claude and ChatGPT for your Empora account"
+sidebar_label: "Assistants"
 description: Connect Claude, ChatGPT, Claude Code or Cursor to your Empora account, choose what each may do, and see why disconnecting a store always waits for your yes.
 sidebar_position: 4
 keywords:

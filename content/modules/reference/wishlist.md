@@ -1,7 +1,8 @@
 ---
 id: wishlist
-title: "Wishlist"
-description: "Save products for later across several lists, share a list by link, and get an email when a saved product drops in price. Guests included."
+title: "Wishlist: saved lists and price-drop emails"
+sidebar_label: "Wishlist"
+description: "Shoppers, guests included, save WooCommerce products to more than one list, share a list by link, and get an email when the price of something saved goes down."
 keywords:
   - woocommerce wishlist
   - saved products

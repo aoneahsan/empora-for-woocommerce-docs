@@ -1,6 +1,7 @@
 ---
 id: installation
-title: Installation
+title: "Installing the Empora WordPress plugin"
+sidebar_label: "Installation"
 description: Install Empora for WooCommerce by uploading the plugin ZIP to WordPress. Covers requirements, activation, what the plugin creates, updating and uninstalling.
 keywords:
   - install empora

@@ -19,6 +19,8 @@ It also caches result sets by query, with a hit count — so a popular search is
 
 It is for stores wanting a better search box without replacing their search form.
 
+[AJAX Live Search](/modules/reference/search) is the one that replaces the box, answering from its own weighted full-text index with synonyms.
+
 ## Availability {#availability}
 
 | Item            | Value                                                          |

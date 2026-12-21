@@ -1,6 +1,7 @@
 ---
 id: payments-hub
-title: "Payments Hub"
+title: "Payments Hub: buy now, pay in instalments"
+sidebar_label: "Payments Hub"
 description: "A buy-now-pay-later gateway that splits an order into scheduled instalments, with eligibility rules, promotional messaging and a per-plan event log."
 keywords:
   - woocommerce bnpl

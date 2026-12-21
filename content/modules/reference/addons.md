@@ -1,7 +1,8 @@
 ---
 id: addons
-title: "Product Add-Ons"
-description: "Attach configurable inputs to a product — engraving text, a gift message, an uploaded file — price them onto the item and carry the answers through to the order."
+title: "Product Add-Ons: priced inputs per product"
+sidebar_label: "Product Add-Ons"
+description: "Ask for engraving text, a gift message or an uploaded file on one product, price each answer onto the item, and carry it through the cart to the finished order."
 keywords:
   - woocommerce product addons
   - product custom fields
@@ -16,6 +17,8 @@ Product Add-Ons attaches extra inputs to a product — engraving text, a gift me
 An add-on is either global (offered on every product) or targeted at named products and categories, with an exclusion list. Answers are captured into the cart item, re-applied on every totals calculation, shown to the customer in the cart, and written onto the order line item when checkout completes.
 
 It is for stores selling configurable or personalised goods.
+
+Each add-on is set up on its own. To reuse one group of inputs across many products, see [Product Options](/modules/reference/product-options); for data the shop fills in rather than the customer, [Custom Product Fields](/modules/reference/custom-fields).
 
 ## Availability {#availability}
 

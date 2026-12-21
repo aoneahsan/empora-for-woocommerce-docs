@@ -1,7 +1,7 @@
 ---
 id: amazon-affiliates
 title: "Amazon Affiliates"
-description: "Import Amazon products as WooCommerce affiliate listings with your tracking ID, click counts and the Associates disclosure. Requires your own Amazon Product Advertising API keys; without them the module shows Not connected."
+description: "Import Amazon products as WooCommerce affiliate listings with your tracking ID, click counts and the disclosure. Needs your own Product Advertising API keys."
 keywords:
   - woocommerce amazon affiliate
   - amazon associates woocommerce

@@ -1,7 +1,7 @@
 ---
 id: shipment-tracking
 title: "Shipment Tracking"
-description: "Add tracking numbers to orders and show the tracking link to customers in order emails, on the thank-you page and in My Account."
+description: "Add a carrier tracking number to a WooCommerce order and show the customer its tracking link in order emails, on the thank-you page and in their My Account."
 keywords:
   - woocommerce shipment tracking
   - tracking number

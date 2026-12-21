@@ -329,6 +329,9 @@
   "ecosystem.detail.back": {
     "message": "Zaions のすべてのプロダクト"
   },
+  "ecosystem.detail.next": {
+    "message": "次へ：{name}"
+  },
   "ecosystem.paused": {
     "message": "カルーセルを一時停止しました。"
   },

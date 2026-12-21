@@ -1,7 +1,7 @@
 ---
 id: sms-advanced
 title: "SMS Marketing & Notifications"
-description: "Send SMS through your own Twilio account: an opt-in subscriber list, campaigns you send or schedule, and automatic order-status messages."
+description: "Text customers through your own Twilio account: an opt-in subscriber list, campaigns sent now or on a schedule, and automatic messages when an order changes."
 keywords:
   - woocommerce sms
   - twilio integration
@@ -19,6 +19,8 @@ Inbound messages are handled as well: a customer texting a registered keyword to
 
 If your customers would rather get order updates on WhatsApp, that is a separate module with its own account and message
 templates: [WhatsApp Cloud Messaging](/modules/reference/whatsapp-advanced).
+
+A shop in Pakistan that would rather text from its own Android phone and SIM, with no Twilio account, can use [SMS App](/ecosystem/smsapp), a separate Zaions app; it is not part of this module.
 
 ## Availability {#availability}
 

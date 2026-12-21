@@ -1,7 +1,7 @@
 ---
 id: overview
 title: Modules Overview
-description: The full Empora for WooCommerce module catalogue — free core modules plus premium modules across storefront, marketing, shipping, payments, and back-office automation.
+description: "The whole Empora module catalogue at a glance: the free core and the premium modules, grouped by storefront, marketing, shipping, payments and back office."
 keywords:
   - empora modules
   - woocommerce modules list

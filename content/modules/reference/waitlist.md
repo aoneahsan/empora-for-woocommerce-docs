@@ -1,7 +1,7 @@
 ---
 id: waitlist
 title: "Product Waitlist"
-description: "Let shoppers register interest in an out-of-stock product or variation, and email them when it returns, automatically or on demand."
+description: "The simpler back-in-stock queue: one consent box, a join form per product or variation, and the it's-back email sent on its own or when you choose."
 keywords:
   - woocommerce waitlist
   - out of stock

@@ -1,7 +1,8 @@
 ---
 id: product-filters
-title: "Product Filters"
-description: "Free-core catalogue filtering by price, category, attribute, tag, rating and stock, with cached result counts, URL-held state and filtered pages kept out of the search index."
+title: "Product Filters: the free filter panel"
+sidebar_label: "Product Filters"
+description: "The free core filter panel: price, category, attribute, tag, rating and stock, a count beside each choice, state kept in the URL, filtered pages not indexed."
 keywords:
   - woocommerce product filters
   - ajax filters
@@ -18,6 +19,8 @@ Two things separate it from a simple filter widget. The **result counts** beside
 It also takes a deliberate position on search engines: filtered pages are **not indexed by default**, which is the right default for avoiding thousands of near-duplicate URLs competing with the canonical category page.
 
 It is the free core's filtering engine, available on every plan.
+
+The premium [Advanced Product Filters](/modules/reference/filters-advanced) module is a different tool: named filter sets you place anywhere, with analytics on what customers filter by.
 
 ## Availability {#availability}
 

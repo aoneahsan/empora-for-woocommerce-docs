@@ -1,7 +1,7 @@
 ---
 id: wallet
 title: "Wallet / Store Credit"
-description: "Give customers a balance they top up, spend at checkout and watch expire, with a ledger recording the balance each movement produced."
+description: "Money the customer pays in: a balance topped up through an order, spent at checkout and set to expire, with a ledger that keeps the balance after each movement."
 keywords:
   - woocommerce wallet
   - store credit balance

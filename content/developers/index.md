@@ -2,7 +2,7 @@
 id: index
 title: Empora for developers
 sidebar_label: Overview
-description: Reach your own Empora licences, site activations, plan and store connections from a script, Claude or ChatGPT, or a server of yours, with two-factor sign-in guarding the account.
+description: "Reach your Empora licences, site activations, plan and store connections from a script, Claude or ChatGPT, or your own server, with two-factor sign-in on top."
 slug: /developers
 sidebar_position: 1
 keywords:

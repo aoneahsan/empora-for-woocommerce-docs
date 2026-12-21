@@ -1,7 +1,7 @@
 ---
 id: multi-step-checkout
 title: "Multi-Step Checkout"
-description: "Split checkout into saved steps with per-step validation, restored progress, trust badges and a single-product order bump."
+description: "Split the classic WooCommerce checkout into steps that save as the customer goes, validate each step, restore progress, and offer one product as an order bump."
 keywords:
   - woocommerce multi step checkout
   - checkout steps

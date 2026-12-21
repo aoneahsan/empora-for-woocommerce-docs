@@ -1,4 +1,4 @@
-# Empora for WooCommerce — Documentation
+# Empora for WooCommerce Docs
 
 > Empora for WooCommerce (formerly All-In-One WooCommerce) is a WordPress plugin for WooCommerce stores.
 > It ships 82 independently switchable modules. Eight are free and need no license: product filters,

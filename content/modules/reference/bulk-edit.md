@@ -1,7 +1,7 @@
 ---
 id: bulk-edit
 title: "Bulk Edit Products"
-description: "Change prices, stock, dimensions, visibility and taxonomies across many products at once, with a history table that lets a run be reverted."
+description: "Change prices, stock, dimensions, visibility and categories across many WooCommerce products in one run, with a history table that can revert the whole run."
 keywords:
   - woocommerce bulk edit
   - bulk price change

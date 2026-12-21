@@ -1,7 +1,8 @@
 ---
 id: bundles
-title: "Product Bundles"
-description: "Sell several products as one purchase — fixed kits or mix-and-match sets — with percentage, fixed or per-item discounts and grouped cart handling."
+title: "Product Bundles: kits and mix-and-match"
+sidebar_label: "Product Bundles"
+description: "A bundle that is its own product: a fixed kit or a mix-and-match pick from a pool, with a percentage, fixed or per-item discount and its lines kept together."
 keywords:
   - woocommerce product bundles
   - mix and match
@@ -18,6 +19,8 @@ The discount is expressed on the bundle: a percentage off, a fixed amount off, o
 The cart treats a bundle as a group: the child lines are tied to their parent, removing the parent removes the children, and the bundle's own quantity control governs the whole group.
 
 It is for stores selling kits, hampers and build-your-own sets.
+
+[Product Bundles (Enhanced)](/modules/reference/bundles-enhanced) is the other bundle module: there the customer configures a bundle on an existing product, checked against rules.
 
 A bundle is a product of its own. To offer one more item beside a product, under the cart or at checkout, use
 [Sales Funnels & Upsells](/modules/reference/upsells) instead.

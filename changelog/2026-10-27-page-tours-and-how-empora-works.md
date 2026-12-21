@@ -1,7 +1,7 @@
 ---
 title: Page tours in your account, and a How Empora works walkthrough
-title_meta: "Page tours and the How Empora works walkthrough"
-description: Overview, Licence, Stores, Billing and Settings now have a page tour behind a map button in the header, and How Empora works shows six screens of the account one step at a time.
+title_meta: "Page tours and the How Empora works guide"
+description: "Overview, Licence, Stores, Billing and Settings each get a page tour behind a map button, and How Empora works shows six screens of the account step by step."
 slug: page-tours-and-how-empora-works-2026-10-27
 authors:
   - name: The Empora team
