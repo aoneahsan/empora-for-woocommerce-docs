@@ -13,7 +13,7 @@
         <id>https://empora-docs.aoneahsan.com/changelog/other-apps-and-two-factor-2026-11-21/</id>
         <link href="https://empora-docs.aoneahsan.com/changelog/other-apps-and-two-factor-2026-11-21/"/>
         <updated>2026-11-21T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Your Empora account can now be reached by access keys, Claude and ChatGPT, and webhooks, each for only what you tick, and can ask for a code from your phone at sign-in.]]></summary>
+        <summary type="html"><![CDATA[Reach your Empora account from access keys, Claude, ChatGPT and webhooks, each for only what you tick, and protect sign-in with a code from your phone.]]></summary>
         <content type="html"><![CDATA[<p>Settings in your Empora account has a new tab, <strong>Other apps</strong>, and <strong>Security</strong> now holds two-factor sign-in.</p>
 <p><strong>Other apps</strong> lets a script of yours, an assistant or a server of yours work with your licences, site activations,
 plan and store connections. Each one gets only what you tick, and only from your own account. None of them reaches
@@ -35,7 +35,7 @@ phone is lost. It is off unless you turn it on.</p>
         <category label="release" term="release"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Free download from your dashboard, and corrected pages]]></title>
+        <title type="html"><![CDATA[Free plugin download in your dashboard]]></title>
         <id>https://empora-docs.aoneahsan.com/changelog/plugin-download-and-corrected-pages-2026-11-07/</id>
         <link href="https://empora-docs.aoneahsan.com/changelog/plugin-download-and-corrected-pages-2026-11-07/"/>
         <updated>2026-11-07T00:00:00.000Z</updated>
@@ -57,7 +57,7 @@ phone is lost. It is off unless you turn it on.</p>
         <id>https://empora-docs.aoneahsan.com/changelog/update-screen-and-corrected-policies-2026-11-06/</id>
         <link href="https://empora-docs.aoneahsan.com/changelog/update-screen-and-corrected-policies-2026-11-06/"/>
         <updated>2026-11-06T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Empora can now ask you to update when a fix matters. The Privacy and Cookie Policies were corrected against the code, and usage counting is now told once at the foot of your first visit.]]></summary>
+        <summary type="html"><![CDATA[Empora can now ask you to update when a fix matters. The Privacy and Cookie Policies were checked against the code and fixed, and usage counting is told once.]]></summary>
         <content type="html"><![CDATA[<p>When a fix matters, Empora can now ask you to update before you carry on, and tells you why.</p>
 <p>An urgent update shows a full screen with the reason and one <strong>Update now</strong> button. A normal update tells you once, then becomes required the next time you open Empora. Your licences and stores are saved either way.</p>
 <p>We also read the Privacy Policy and Cookie Policy against the code and corrected them. The plugin sends no error reports and no administrator email. It sends your licence key, site URL, site name and version numbers.</p>
@@ -69,11 +69,11 @@ phone is lost. It is off unless you turn it on.</p>
         <category label="release" term="release"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Page tours on Downloads, AI drafts and Referrals]]></title>
+        <title type="html"><![CDATA[Tours on Downloads, AI drafts, Referrals]]></title>
         <id>https://empora-docs.aoneahsan.com/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/</id>
         <link href="https://empora-docs.aoneahsan.com/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/"/>
         <updated>2026-10-29T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Downloads, AI drafts and Referrals now have their own page tour, so every page of your Empora account has one.]]></summary>
+        <summary type="html"><![CDATA[Downloads, AI drafts and Referrals now have a page tour of their own, so every page of your Empora account can walk you through what is on it, step by step.]]></summary>
         <content type="html"><![CDATA[<p>Every page of your Empora account now has a page tour.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="three-new-tours">Three new tours<a href="https://empora-docs.aoneahsan.com/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/#three-new-tours" class="hash-link" aria-label="Direct link to Three new tours" title="Direct link to Three new tours" translate="no">​</a></h2>
 <ul>
@@ -96,7 +96,7 @@ Generate draft button.</li>
         <category label="release" term="release"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Your Empora account, redesigned and built for your phone]]></title>
+        <title type="html"><![CDATA[Your Empora account, built for a phone]]></title>
         <id>https://empora-docs.aoneahsan.com/changelog/your-account-on-a-phone-2026-10-29/</id>
         <link href="https://empora-docs.aoneahsan.com/changelog/your-account-on-a-phone-2026-10-29/"/>
         <updated>2026-10-29T00:00:00.000Z</updated>
@@ -117,11 +117,11 @@ open as sheets from the bottom of the screen, and the page tours run on the phon
         <category label="release" term="release"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[AI drafts in your Empora account]]></title>
+        <title type="html"><![CDATA[AI drafts arrive in your Empora account]]></title>
         <id>https://empora-docs.aoneahsan.com/changelog/ai-drafts-2026-10-28/</id>
         <link href="https://empora-docs.aoneahsan.com/changelog/ai-drafts-2026-10-28/"/>
         <updated>2026-10-28T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[A new AI drafts page writes a product description from your notes or answers how a module's settings work, with Speak for voice input.]]></summary>
+        <summary type="html"><![CDATA[A new AI drafts page in your Empora account writes a product description from your notes, or explains a module's settings, with Speak for voice input.]]></summary>
         <content type="html"><![CDATA[<p>Your Empora account has a new page, <strong>AI drafts</strong>, after Stores.</p>
 <p>Draft a product description, or ask how a module's settings work. You read every word before it goes anywhere.</p>
 <ul>
@@ -164,7 +164,7 @@ account, one step at a time, before you sign in.</p>
         <id>https://empora-docs.aoneahsan.com/changelog/page-tours-and-how-empora-works-2026-10-27/</id>
         <link href="https://empora-docs.aoneahsan.com/changelog/page-tours-and-how-empora-works-2026-10-27/"/>
         <updated>2026-10-27T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Overview, Licence, Stores, Billing and Settings now have a page tour behind a map button in the header, and How Empora works shows six screens of the account one step at a time.]]></summary>
+        <summary type="html"><![CDATA[Overview, Licence, Stores, Billing and Settings each get a page tour behind a map button, and How Empora works shows six screens of the account step by step.]]></summary>
         <content type="html"><![CDATA[<p>Your Empora account now shows you around itself.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="a-tour-on-every-page">A tour on every page<a href="https://empora-docs.aoneahsan.com/changelog/page-tours-and-how-empora-works-2026-10-27/#a-tour-on-every-page" class="hash-link" aria-label="Direct link to A tour on every page" title="Direct link to A tour on every page" translate="no">​</a></h2>
 <p>Overview, Licence, Stores, Billing and Settings each have a map button in the header. It walks you through the
@@ -185,7 +185,7 @@ at a time, before you sign in. It ends on <strong>Open your dashboard</strong>.<
         <id>https://empora-docs.aoneahsan.com/changelog/bundle-contents-and-checkout-balance-2026-10-26/</id>
         <link href="https://empora-docs.aoneahsan.com/changelog/bundle-contents-and-checkout-balance-2026-10-26/"/>
         <updated>2026-10-26T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[The Bundles editor now builds a bundle's contents and where it is shown, customers can pay from store credit and wallet on the Checkout block, and an order edited to charge less can return the difference.]]></summary>
+        <summary type="html"><![CDATA[The Bundles editor builds a bundle's contents and placement, the Checkout block takes store credit and wallet money, and an order edited down can refund.]]></summary>
         <content type="html"><![CDATA[<p>Three things changed in the plugin since the last update here, and the reference pages now describe them.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="bundle-contents-in-the-bundles-editor">Bundle contents in the Bundles editor<a href="https://empora-docs.aoneahsan.com/changelog/bundle-contents-and-checkout-balance-2026-10-26/#bundle-contents-in-the-bundles-editor" class="hash-link" aria-label="Direct link to Bundle contents in the Bundles editor" title="Direct link to Bundle contents in the Bundles editor" translate="no">​</a></h2>
 <p>The bundle dialog builds the whole bundle: up to 50 items, each with its product, its variation when the
@@ -212,7 +212,7 @@ and returns it to the customer's balance in one step. See
         <id>https://empora-docs.aoneahsan.com/changelog/documentation-corrections-2026-09-12/</id>
         <link href="https://empora-docs.aoneahsan.com/changelog/documentation-corrections-2026-09-12/"/>
         <updated>2026-09-12T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Three modules were documented as unavailable in 1.0 after they had already been enabled. That is corrected across the site, along with the free, Starter and Professional record limits.]]></summary>
+        <summary type="html"><![CDATA[Three modules were documented as unavailable in 1.0 after they were already enabled. Fixed across the site, with Free, Starter and Professional record limits.]]></summary>
         <content type="html"><![CDATA[<p>This site said three modules could not be enabled in version 1.0. That stopped being true when they were
 registered, and the pages were not updated with them. Corrected today, along with the plan limits.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="all-78-modules-register">All 78 modules register<a href="https://empora-docs.aoneahsan.com/changelog/documentation-corrections-2026-09-12/#all-78-modules-register" class="hash-link" aria-label="Direct link to All 78 modules register" title="Direct link to All 78 modules register" translate="no">​</a></h2>
@@ -267,7 +267,7 @@ needs the Wallet module enabled.</li>
         <id>https://empora-docs.aoneahsan.com/changelog/1-0-0-in-preparation/</id>
         <link href="https://empora-docs.aoneahsan.com/changelog/1-0-0-in-preparation/"/>
         <updated>2026-08-29T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Empora for WooCommerce 1.0.0 has not been released yet. What the first release contains, and what this changelog will carry once it ships.]]></summary>
+        <summary type="html"><![CDATA[Empora for WooCommerce 1.0.0 is not released yet. What the first release will contain, and what this changelog will record for each version once it ships.]]></summary>
         <content type="html"><![CDATA[<p><strong>Empora for WooCommerce 1.0.0 has not been released yet.</strong> No version has been published to
 WordPress.org, to CodeCanyon, or to the Play Store. This page is the changelog those releases will
 appear in, and this first entry records what 1.0.0 contains so the documentation and the software
