@@ -47,3 +47,10 @@ curl -s https://empora-docs.aoneahsan.com/white-label/faq/ | grep -c FAQPage
 curl -s https://empora-docs.aoneahsan.com/modules/reference/quotes/ | grep -o '/modules/reference/wholesale/' | head -1
 curl -s https://empora-docs.aoneahsan.com/sitemap.xml | grep -o '<loc>https://empora-docs.aoneahsan.com/</loc><lastmod>[^<]*'
 ```
+
+### 2026-12-21 · seo-submit · docs
+
+- IndexNow: 177 addresses, 200
+- Google sitemap: sc-domain:aoneahsan.com, 204
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
