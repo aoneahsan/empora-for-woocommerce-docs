@@ -8,6 +8,9 @@ import Layout from '@theme/Layout';
 
 import { platformCopy } from '@site/src/components/Platforms/copy';
 import { POPULAR_GUIDES, QUESTIONS, START_HERE } from '@site/src/data/home';
+import { GUIDE_BEFORE } from '@site/src/data/home-guide';
+import { GUIDE_AFTER, SECTION_LINKS } from '@site/src/data/home-reference';
+import { HomeGuideSection } from '@site/src/components/HomeGuide';
 import { HOME_UPDATED } from '@site/src/data/home-date';
 import { longDate } from '@site/src/data/locales';
 import moduleData from '@site/src/data/modules.json';
@@ -156,21 +159,25 @@ function Introduction(): ReactNode {
   );
 }
 
+function StartHere(): ReactNode {
+  return (
+    <section aria-labelledby="start-here">
+      <h2 id="start-here">{translate({ id: 'home.start.title', message: 'Start here' })}</h2>
+      <ol className={styles.steps}>
+        {START_HERE.map((step) => (
+          <li key={step.to}>
+            <Link to={step.to}>{step.label}</Link>
+            <span>{step.text}</span>
+          </li>
+        ))}
+      </ol>
+    </section>
+  );
+}
+
 function Reading(): ReactNode {
   return (
     <>
-      <section aria-labelledby="start-here">
-        <h2 id="start-here">{translate({ id: 'home.start.title', message: 'Start here' })}</h2>
-        <ol className={styles.steps}>
-          {START_HERE.map((step) => (
-            <li key={step.to}>
-              <Link to={step.to}>{step.label}</Link>
-              <span>{step.text}</span>
-            </li>
-          ))}
-        </ol>
-      </section>
-
       <section aria-labelledby="popular-guides">
         <h2 id="popular-guides">{translate({ id: 'home.guides.title', message: 'Popular guides' })}</h2>
         <ul className={styles.guides}>
@@ -186,9 +193,9 @@ function Reading(): ReactNode {
       <section aria-labelledby="questions">
         <h2 id="questions">{translate({ id: 'home.faq.title', message: 'Before you install' })}</h2>
         <div className={styles.questions}>
-          {QUESTIONS.map(({ question, answer, more }) => (
+          {QUESTIONS.map(({ question, answer, more }, index) => (
             <div key={question}>
-              <h3>{question}</h3>
+              <h3 id={`question-${index + 1}`}>{question}</h3>
               <p>{answer}</p>
               <p>
                 <Link to={more.to}>{more.label}</Link>
@@ -244,7 +251,14 @@ export default function Home(): ReactNode {
       <HomepageHeader />
       <main className={clsx('container', styles.page)}>
         <Introduction />
+        <StartHere />
+        {GUIDE_BEFORE.map((section) => (
+          <HomeGuideSection key={section.id} section={section} />
+        ))}
         <Reading />
+        {GUIDE_AFTER.map((section) => (
+          <HomeGuideSection key={section.id} section={section} links={SECTION_LINKS[section.id]} />
+        ))}
         <Updated />
       </main>
     </Layout>
