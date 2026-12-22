@@ -12916,7 +12916,7 @@ Moving a WooCommerce store to Empora from 14 other plugins and plugin bundles: e
 
 Each page below says what the other product costs, where each job goes in Empora, the steps for moving across, and when the other product is the better choice.
 
-**Last checked 2026-12-08.** Prices and features come from each vendor's own pages, and every one links to where we read it. The full comparison is on the [Empora site](https://empora.aoneahsan.com/compare).
+**Last checked 2026-12-22.** Prices and features come from each vendor's own pages, and every one links to where we read it. The full comparison is on the [Empora site](https://empora.aoneahsan.com/compare).
 
 - [Booster for WooCommerce](https://empora-docs.aoneahsan.com/compare/booster-for-woocommerce/): A long-running all-in-one plugin with a free core on WordPress.org and an Elite tier that the vendor counts at 140 or more modules.
 - [WooCommerce.com extensions (bought one by one)](https://empora-docs.aoneahsan.com/compare/woocommerce-marketplace-extensions/): The official route: each job is a separate paid extension from the WooCommerce marketplace, each with its own yearly licence.
@@ -12937,11 +12937,11 @@ Each page below says what the other product costs, where each job goes in Empora
 
 Address: https://empora-docs.aoneahsan.com/compare/booster-for-woocommerce/
 
-How Booster for WooCommerce and Empora differ, with prices read from their pages on 2026-12-08, and the steps for moving a WooCommerce store across.
+How Booster for WooCommerce and Empora differ, with prices read from their pages on 2026-12-22, and the steps for moving a WooCommerce store across.
 
 A long-running all-in-one plugin with a free core on WordPress.org and an Elite tier that the vendor counts at 140 or more modules.
 
-**Last checked 2026-12-08.** [Check their site yourself](https://booster.io/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/booster-for-woocommerce).
+**Last checked 2026-12-22.** [Check their site yourself](https://booster.io/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/booster-for-woocommerce).
 
 ### What it costs there
 
@@ -12984,11 +12984,11 @@ Empora has no importer for Booster for WooCommerce settings. You enter them agai
 
 Address: https://empora-docs.aoneahsan.com/compare/woocommerce-marketplace-extensions/
 
-Extensions bought one by one from WooCommerce.com, with prices read from their pages on 2026-12-08, the Empora module for each job, and how to move across.
+Extensions bought one by one from WooCommerce.com, with prices read from their pages on 2026-12-22, the Empora module for each job, and how to move across.
 
 The official route: each job is a separate paid extension from the WooCommerce marketplace, each with its own yearly licence.
 
-**Last checked 2026-12-08.** [Check their site yourself](https://woocommerce.com/products/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/woocommerce-marketplace-extensions).
+**Last checked 2026-12-22.** [Check their site yourself](https://woocommerce.com/products/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/woocommerce-marketplace-extensions).
 
 ### What it costs there
 
@@ -13030,11 +13030,11 @@ Empora has no importer for WooCommerce.com extensions (bought one by one) settin
 
 Address: https://empora-docs.aoneahsan.com/compare/funnelkit/
 
-FunnelKit sells funnels and checkout tools; with prices read from their pages on 2026-12-08, here is where each job goes in Empora and how to move across.
+FunnelKit sells funnels and checkout tools; with prices read from their pages on 2026-12-22, here is where each job goes in Empora and how to move across.
 
 A checkout, funnel and marketing-automation suite for WooCommerce, sold as yearly plans by site count.
 
-**Last checked 2026-12-08.** [Check their site yourself](https://funnelkit.com/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/funnelkit).
+**Last checked 2026-12-22.** [Check their site yourself](https://funnelkit.com/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/funnelkit).
 
 ### What it costs there
 
@@ -13074,11 +13074,11 @@ Empora has no importer for FunnelKit settings. You enter them again, module by m
 
 Address: https://empora-docs.aoneahsan.com/compare/cartflows/
 
-CartFlows is a funnel builder; with prices read from their pages on 2026-12-08, here is which Empora module takes each job and how to move a store across.
+CartFlows is a funnel builder; with prices read from their pages on 2026-12-22, here is which Empora module takes each job and how to move a store across.
 
 A funnel builder for WooCommerce whose top plan bundles a cart-abandonment, cart and coupons plugin alongside it.
 
-**Last checked 2026-12-08.** [Check their site yourself](https://cartflows.com/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/cartflows).
+**Last checked 2026-12-22.** [Check their site yourself](https://cartflows.com/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/cartflows).
 
 ### What it costs there
 
@@ -13119,11 +13119,11 @@ Empora has no importer for CartFlows settings. You enter them again, module by m
 
 Address: https://empora-docs.aoneahsan.com/compare/merchant-pro/
 
-How Merchant Pro (aThemes) and Empora differ, with prices read from their pages on 2026-12-08, and the steps for moving a WooCommerce store across.
+How Merchant Pro (aThemes) and Empora differ, with prices read from their pages on 2026-12-22, and the steps for moving a WooCommerce store across.
 
 A conversion-focused module plugin from aThemes, described on its site as 45 or more WooCommerce tools in one plugin.
 
-**Last checked 2026-12-08.** [Check their site yourself](https://athemes.com/merchant/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/merchant-pro).
+**Last checked 2026-12-22.** [Check their site yourself](https://athemes.com/merchant/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/merchant-pro).
 
 ### What it costs there
 
@@ -13163,18 +13163,18 @@ Empora has no importer for Merchant Pro (aThemes) settings. You enter them again
 
 Address: https://empora-docs.aoneahsan.com/compare/shopengine/
 
-How ShopEngine (Wpmet) and Empora differ, with prices read from their pages on 2026-12-08, and the steps for moving a WooCommerce store across.
+How ShopEngine (Wpmet) and Empora differ, with prices read from their pages on 2026-12-22, and the steps for moving a WooCommerce store across.
 
 A WooCommerce builder and module plugin for Elementor from Wpmet, with a free tier and yearly or lifetime licences.
 
-**Last checked 2026-12-08.** [Check their site yourself](https://wpmet.com/plugin/shopengine/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/shopengine).
+**Last checked 2026-12-22.** [Check their site yourself](https://wpmet.com/plugin/shopengine/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/shopengine).
 
 ### What it costs there
 
-- **Single (1 site): $50 a year.** 1 site, 1 year of updates. The page also prints $59. [Where we read this](https://wpmet.com/plugin/shopengine/pricing/).
-- **5 Sites: $111 a year.** 5 sites, 1 year of updates. The page also prints $149. [Where we read this](https://wpmet.com/plugin/shopengine/pricing/).
+- **Single (1 site): $53 a year.** 1 site, 1 year of updates. The page also prints $59. [Where we read this](https://wpmet.com/plugin/shopengine/pricing/).
+- **5 Sites: $119 a year.** 5 sites, 1 year of updates. The page also prints $149. [Where we read this](https://wpmet.com/plugin/shopengine/pricing/).
 - **Unlimited: $194 a year.** Unlimited sites, 1 year of updates. The page also prints $299. [Where we read this](https://wpmet.com/plugin/shopengine/pricing/).
-- **Single - Lifetime: $127 one time.** 1 site, buy once. The page also prints $149. [Where we read this](https://wpmet.com/plugin/shopengine/pricing/).
+- **Single - Lifetime: $134 one time.** 1 site, buy once. The page also prints $149. [Where we read this](https://wpmet.com/plugin/shopengine/pricing/).
 
 Empora's own plans are on the [pricing page](https://empora-docs.aoneahsan.com/pricing/).
 
@@ -13207,11 +13207,11 @@ Empora has no importer for ShopEngine (Wpmet) settings. You enter them again, mo
 
 Address: https://empora-docs.aoneahsan.com/compare/woolentor/
 
-How WooLentor (ShopLentor) and Empora differ, with prices read from their pages on 2026-12-08, and the steps for moving a WooCommerce store across.
+How WooLentor (ShopLentor) and Empora differ, with prices read from their pages on 2026-12-22, and the steps for moving a WooCommerce store across.
 
 A WooCommerce module and page-builder plugin with a free tier and a Pro tier sold by site count.
 
-**Last checked 2026-12-08.** [Check their site yourself](https://woolentor.com/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/woolentor).
+**Last checked 2026-12-22.** [Check their site yourself](https://woolentor.com/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/woolentor).
 
 ### What it costs there
 
@@ -13253,11 +13253,11 @@ Empora has no importer for WooLentor (ShopLentor) settings. You enter them again
 
 Address: https://empora-docs.aoneahsan.com/compare/webtoffee-bundles/
 
-How WebToffee bundles and Empora differ, with prices read from their pages on 2026-12-08, and the steps for moving a WooCommerce store across.
+How WebToffee bundles and Empora differ, with prices read from their pages on 2026-12-22, and the steps for moving a WooCommerce store across.
 
 A plugin vendor whose bundle packs group its invoicing, coupon, gift-card and import-export plugins at a discount; each plugin keeps a single-site licence.
 
-**Last checked 2026-12-08.** [Check their site yourself](https://www.webtoffee.com/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/webtoffee-bundles).
+**Last checked 2026-12-22.** [Check their site yourself](https://www.webtoffee.com/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/webtoffee-bundles).
 
 ### What it costs there
 
@@ -13294,11 +13294,11 @@ Empora has no importer for WebToffee bundles settings. You enter them again, mod
 
 Address: https://empora-docs.aoneahsan.com/compare/storeapps-smart-coupons/
 
-How StoreApps Smart Coupons and Empora differ, with prices read from their pages on 2026-12-08, and the steps for moving a WooCommerce store across.
+How StoreApps Smart Coupons and Empora differ, with prices read from their pages on 2026-12-22, and the steps for moving a WooCommerce store across.
 
 StoreApps sells 29 WooCommerce plugins, most of them one by one; Smart Coupons is the one a store buys for gift cards, store credit and buy-one-get-one offers.
 
-**Last checked 2026-12-08.** [Check their site yourself](https://www.storeapps.org/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/storeapps-smart-coupons).
+**Last checked 2026-12-22.** [Check their site yourself](https://www.storeapps.org/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/storeapps-smart-coupons).
 
 ### What it costs there
 
@@ -13333,11 +13333,11 @@ Empora has no importer for StoreApps Smart Coupons settings. You enter them agai
 
 Address: https://empora-docs.aoneahsan.com/compare/sparks-for-woocommerce/
 
-How Sparks for WooCommerce (Themeisle) and Empora differ, with prices read from their pages on 2026-12-08, and the steps for moving a WooCommerce store across.
+How Sparks for WooCommerce (Themeisle) and Empora differ, with prices read from their pages on 2026-12-22, and the steps for moving a WooCommerce store across.
 
 A storefront-feature plugin from Themeisle: wishlist, comparison tables, quick view, swatches, product tabs and announcement bars, sold yearly.
 
-**Last checked 2026-12-08.** [Check their site yourself](https://themeisle.com/plugins/sparks-for-woocommerce/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/sparks-for-woocommerce).
+**Last checked 2026-12-22.** [Check their site yourself](https://themeisle.com/plugins/sparks-for-woocommerce/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/sparks-for-woocommerce).
 
 ### What it costs there
 
@@ -13373,11 +13373,11 @@ Empora has no importer for Sparks for WooCommerce (Themeisle) settings. You ente
 
 Address: https://empora-docs.aoneahsan.com/compare/barn2-all-access/
 
-How Barn2 All Access Pass and Empora differ, with prices read from their pages on 2026-12-08, and the steps for moving a WooCommerce store across.
+How Barn2 All Access Pass and Empora differ, with prices read from their pages on 2026-12-22, and the steps for moving a WooCommerce store across.
 
 One yearly pass to every Barn2 plugin (19 listed), including product tables, filters, quick view, discounts and restaurant ordering.
 
-**Last checked 2026-12-08.** [Check their site yourself](https://barn2.com/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/barn2-all-access).
+**Last checked 2026-12-22.** [Check their site yourself](https://barn2.com/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/barn2-all-access).
 
 ### What it costs there
 
@@ -13414,11 +13414,11 @@ Empora has no importer for Barn2 All Access Pass settings. You enter them again,
 
 Address: https://empora-docs.aoneahsan.com/compare/wpswings-bundle/
 
-How WPSwings bundle and Empora differ, with prices read from their pages on 2026-12-08, and the steps for moving a WooCommerce store across.
+How WPSwings bundle and Empora differ, with prices read from their pages on 2026-12-22, and the steps for moving a WooCommerce store across.
 
 A plugin vendor that sells subscriptions, gift cards, points, wallets, RMA and upsell funnels as separate Pro plugins and groups them into offer bundles.
 
-**Last checked 2026-12-08.** [Check their site yourself](https://wpswings.com/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/wpswings-bundle).
+**Last checked 2026-12-22.** [Check their site yourself](https://wpswings.com/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/wpswings-bundle).
 
 ### What it costs there
 
@@ -13458,16 +13458,16 @@ Empora has no importer for WPSwings bundle settings. You enter them again, modul
 
 Address: https://empora-docs.aoneahsan.com/compare/yith-plugins/
 
-How YITH plugins (bought one by one) and Empora differ, with prices read from their pages on 2026-12-08, and the steps for moving a WooCommerce store across.
+How YITH plugins (bought one by one) and Empora differ, with prices read from their pages on 2026-12-22, and the steps for moving a WooCommerce store across.
 
 A large catalogue of single-job WooCommerce plugins, each licensed for a year; the YITH Club bundle is closed to new customers by the vendor's own announcement.
 
-**Last checked 2026-12-08.** [Check their site yourself](https://yithemes.com/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/yith-plugins).
+**Last checked 2026-12-22.** [Check their site yourself](https://yithemes.com/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/yith-plugins).
 
 ### What it costs there
 
-- **YITH WooCommerce Subscription: 199.99 a year.** 1 year of updates and support. The page prints $; its structured data says EUR. [Where we read this](https://yithemes.com/themes/plugins/yith-woocommerce-subscription/).
-- **YITH WooCommerce Wishlist (premium): $99.99 a year.** 1 year of updates and support. A free version exists. [Where we read this](https://yithemes.com/themes/plugins/yith-woocommerce-wishlist/).
+- **YITH WooCommerce Subscription: $229.99 a year.** 1 year of updates and support. [Where we read this](https://yithemes.com/themes/plugins/yith-woocommerce-subscription/).
+- **YITH WooCommerce Wishlist (premium): $114.99 a year.** 1 year of updates and support. A free version exists. [Where we read this](https://yithemes.com/themes/plugins/yith-woocommerce-wishlist/).
 
 Empora's own plans are on the [pricing page](https://empora-docs.aoneahsan.com/pricing/).
 
@@ -13498,11 +13498,11 @@ Empora has no importer for YITH plugins (bought one by one) settings. You enter 
 
 Address: https://empora-docs.aoneahsan.com/compare/merchant-free/
 
-How Merchant (free, WordPress.org) and Empora differ, with prices read from their pages on 2026-12-08, and the steps for moving a WooCommerce store across.
+How Merchant (free, WordPress.org) and Empora differ, with prices read from their pages on 2026-12-22, and the steps for moving a WooCommerce store across.
 
 The free option on this table: aThemes' Merchant with 16 modules at no cost, published on WordPress.org.
 
-**Last checked 2026-12-08.** [Check their site yourself](https://wordpress.org/plugins/merchant/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/merchant-free).
+**Last checked 2026-12-22.** [Check their site yourself](https://wordpress.org/plugins/merchant/). The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/merchant-free).
 
 ### What it costs there
 
@@ -16443,7 +16443,7 @@ Source: https://empora-docs.aoneahsan.com/compare/
 
 Each page below says what the other product costs, where each job goes in Empora, the steps for moving across, and when the other product is the better choice.
 
-Last checked 2026-12-08. Prices and features come from each vendor's own pages, and every one links to where we read it. The full comparison is on the Empora site .
+Last checked 2026-12-22. Prices and features come from each vendor's own pages, and every one links to where we read it. The full comparison is on the Empora site .
 
 - Booster for WooCommerce : A long-running all-in-one plugin with a free core on WordPress.org and an Elite tier that the vendor counts at 140 or more modules.
 
@@ -16474,7 +16474,7 @@ Last checked 2026-12-08. Prices and features come from each vendor's own pages, 
 - Merchant (free, WordPress.org) : The free option on this table: aThemes' Merchant with 16 modules at no cost, published on WordPress.org.
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -16484,7 +16484,7 @@ Source: https://empora-docs.aoneahsan.com/compare/barn2-all-access/
 
 One yearly pass to every Barn2 plugin (19 listed), including product tables, filters, quick view, discounts and restaurant ordering.
 
-Last checked 2026-12-08. Check their site yourself . The side-by-side table is on the Empora site .
+Last checked 2026-12-22. Check their site yourself . The side-by-side table is on the Empora site .
 
 ## What it costs there
 
@@ -16525,7 +16525,7 @@ Empora has no importer for Barn2 All Access Pass settings. You enter them again,
 - A store that wants a discount manager and product filters from a vendor whose pass states a fixed 19-plugin list in USD.
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -16535,7 +16535,7 @@ Source: https://empora-docs.aoneahsan.com/compare/booster-for-woocommerce/
 
 A long-running all-in-one plugin with a free core on WordPress.org and an Elite tier that the vendor counts at 140 or more modules.
 
-Last checked 2026-12-08. Check their site yourself . The side-by-side table is on the Empora site .
+Last checked 2026-12-22. Check their site yourself . The side-by-side table is on the Empora site .
 
 ## What it costs there
 
@@ -16583,7 +16583,7 @@ Empora has no importer for Booster for WooCommerce settings. You enter them agai
 - A store that counts modules: the vendor states 140 or more in Elite against Empora's 82.
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -16593,7 +16593,7 @@ Source: https://empora-docs.aoneahsan.com/compare/cartflows/
 
 A funnel builder for WooCommerce whose top plan bundles a cart-abandonment, cart and coupons plugin alongside it.
 
-Last checked 2026-12-08. Check their site yourself . The side-by-side table is on the Empora site .
+Last checked 2026-12-22. Check their site yourself . The side-by-side table is on the Empora site .
 
 ## What it costs there
 
@@ -16638,7 +16638,7 @@ Empora has no importer for CartFlows settings. You enter them again, module by m
 - A store that prefers a one-time payment: Pro and Suite each state a one-time price beside the yearly one.
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -16648,7 +16648,7 @@ Source: https://empora-docs.aoneahsan.com/compare/funnelkit/
 
 A checkout, funnel and marketing-automation suite for WooCommerce, sold as yearly plans by site count.
 
-Last checked 2026-12-08. Check their site yourself . The side-by-side table is on the Empora site .
+Last checked 2026-12-22. Check their site yourself . The side-by-side table is on the Empora site .
 
 ## What it costs there
 
@@ -16693,7 +16693,7 @@ Empora has no importer for FunnelKit settings. You enter them again, module by m
 - A store that wants email and SMS broadcasts and 60 or more app integrations inside the same product (Professional and up).
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -16703,7 +16703,7 @@ Source: https://empora-docs.aoneahsan.com/compare/merchant-free/
 
 The free option on this table: aThemes' Merchant with 16 modules at no cost, published on WordPress.org.
 
-Last checked 2026-12-08. Check their site yourself . The side-by-side table is on the Empora site .
+Last checked 2026-12-22. Check their site yourself . The side-by-side table is on the Empora site .
 
 ## What it costs there
 
@@ -16738,7 +16738,7 @@ Empora has no importer for Merchant (free, WordPress.org) settings. You enter th
 - A store that does not want a licence key at all.
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -16748,7 +16748,7 @@ Source: https://empora-docs.aoneahsan.com/compare/merchant-pro/
 
 A conversion-focused module plugin from aThemes, described on its site as 45 or more WooCommerce tools in one plugin.
 
-Last checked 2026-12-08. Check their site yourself . The side-by-side table is on the Empora site .
+Last checked 2026-12-22. Check their site yourself . The side-by-side table is on the Empora site .
 
 ## What it costs there
 
@@ -16792,7 +16792,7 @@ Empora has no importer for Merchant Pro (aThemes) settings. You enter them again
 - A store with many sites: the Agency plan states 100 websites.
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -16802,17 +16802,17 @@ Source: https://empora-docs.aoneahsan.com/compare/shopengine/
 
 A WooCommerce builder and module plugin for Elementor from Wpmet, with a free tier and yearly or lifetime licences.
 
-Last checked 2026-12-08. Check their site yourself . The side-by-side table is on the Empora site .
+Last checked 2026-12-22. Check their site yourself . The side-by-side table is on the Empora site .
 
 ## What it costs there
 
-- Single (1 site): $50 a year. 1 site, 1 year of updates. The page also prints $59. Where we read this .
+- Single (1 site): $53 a year. 1 site, 1 year of updates. The page also prints $59. Where we read this .
 
-- 5 Sites: $111 a year. 5 sites, 1 year of updates. The page also prints $149. Where we read this .
+- 5 Sites: $119 a year. 5 sites, 1 year of updates. The page also prints $149. Where we read this .
 
 - Unlimited: $194 a year. Unlimited sites, 1 year of updates. The page also prints $299. Where we read this .
 
-- Single - Lifetime: $127 one time. 1 site, buy once. The page also prints $149. Where we read this .
+- Single - Lifetime: $134 one time. 1 site, buy once. The page also prints $149. Where we read this .
 
 Empora's own plans are on the pricing page .
 
@@ -16847,7 +16847,7 @@ Empora has no importer for ShopEngine (Wpmet) settings. You enter them again, mo
 - A store that wants a lifetime licence: every tier has a buy-once price on the page.
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -16857,7 +16857,7 @@ Source: https://empora-docs.aoneahsan.com/compare/sparks-for-woocommerce/
 
 A storefront-feature plugin from Themeisle: wishlist, comparison tables, quick view, swatches, product tabs and announcement bars, sold yearly.
 
-Last checked 2026-12-08. Check their site yourself . The side-by-side table is on the Empora site .
+Last checked 2026-12-22. Check their site yourself . The side-by-side table is on the Empora site .
 
 ## What it costs there
 
@@ -16897,7 +16897,7 @@ Empora has no importer for Sparks for WooCommerce (Themeisle) settings. You ente
 - A store already on a Themeisle theme such as Neve, where the same vendor ships both.
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -16907,7 +16907,7 @@ Source: https://empora-docs.aoneahsan.com/compare/storeapps-smart-coupons/
 
 StoreApps sells 29 WooCommerce plugins, most of them one by one; Smart Coupons is the one a store buys for gift cards, store credit and buy-one-get-one offers.
 
-Last checked 2026-12-08. Check their site yourself . The side-by-side table is on the Empora site .
+Last checked 2026-12-22. Check their site yourself . The side-by-side table is on the Empora site .
 
 ## What it costs there
 
@@ -16944,7 +16944,7 @@ Empora has no importer for StoreApps Smart Coupons settings. You enter them agai
 - A store that needs exactly one of these jobs for $99 a year on one site.
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -16954,7 +16954,7 @@ Source: https://empora-docs.aoneahsan.com/compare/webtoffee-bundles/
 
 A plugin vendor whose bundle packs group its invoicing, coupon, gift-card and import-export plugins at a discount; each plugin keeps a single-site licence.
 
-Last checked 2026-12-08. Check their site yourself . The side-by-side table is on the Empora site .
+Last checked 2026-12-22. Check their site yourself . The side-by-side table is on the Empora site .
 
 ## What it costs there
 
@@ -16995,7 +16995,7 @@ Empora has no importer for WebToffee bundles settings. You enter them again, mod
 - A store that needs only coupon and gift-card plugins without the broader Empora module set.
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -17005,7 +17005,7 @@ Source: https://empora-docs.aoneahsan.com/compare/woocommerce-marketplace-extens
 
 The official route: each job is a separate paid extension from the WooCommerce marketplace, each with its own yearly licence.
 
-Last checked 2026-12-08. Check their site yourself . The side-by-side table is on the Empora site .
+Last checked 2026-12-22. Check their site yourself . The side-by-side table is on the Empora site .
 
 ## What it costs there
 
@@ -17053,7 +17053,7 @@ Empora has no importer for WooCommerce.com extensions (bought one by one) settin
 - A store that needs only one or two of these jobs: one extension costs less than any paid Empora plan that includes it.
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -17063,7 +17063,7 @@ Source: https://empora-docs.aoneahsan.com/compare/woolentor/
 
 A WooCommerce module and page-builder plugin with a free tier and a Pro tier sold by site count.
 
-Last checked 2026-12-08. Check their site yourself . The side-by-side table is on the Empora site .
+Last checked 2026-12-22. Check their site yourself . The side-by-side table is on the Empora site .
 
 ## What it costs there
 
@@ -17110,7 +17110,7 @@ Empora has no importer for WooLentor (ShopLentor) settings. You enter them again
 - A store with many sites on a small budget: 5 websites for the lowest yearly tier, 100 for the next.
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -17120,7 +17120,7 @@ Source: https://empora-docs.aoneahsan.com/compare/wpswings-bundle/
 
 A plugin vendor that sells subscriptions, gift cards, points, wallets, RMA and upsell funnels as separate Pro plugins and groups them into offer bundles.
 
-Last checked 2026-12-08. Check their site yourself . The side-by-side table is on the Empora site .
+Last checked 2026-12-22. Check their site yourself . The side-by-side table is on the Empora site .
 
 ## What it costs there
 
@@ -17164,7 +17164,7 @@ Empora has no importer for WPSwings bundle settings. You enter them again, modul
 - A store that prefers to pick two plugins at a time: the offers page prices named pairs.
 
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -17174,13 +17174,13 @@ Source: https://empora-docs.aoneahsan.com/compare/yith-plugins/
 
 A large catalogue of single-job WooCommerce plugins, each licensed for a year; the YITH Club bundle is closed to new customers by the vendor's own announcement.
 
-Last checked 2026-12-08. Check their site yourself . The side-by-side table is on the Empora site .
+Last checked 2026-12-22. Check their site yourself . The side-by-side table is on the Empora site .
 
 ## What it costs there
 
-- YITH WooCommerce Subscription: 199.99 a year. 1 year of updates and support. The page prints $; its structured data says EUR. Where we read this .
+- YITH WooCommerce Subscription: $229.99 a year. 1 year of updates and support. Where we read this .
 
-- YITH WooCommerce Wishlist (premium): $99.99 a year. 1 year of updates and support. A free version exists. Where we read this .
+- YITH WooCommerce Wishlist (premium): $114.99 a year. 1 year of updates and support. A free version exists. Where we read this .
 
 Empora's own plans are on the pricing page .
 
@@ -17213,7 +17213,7 @@ Empora has no importer for YITH plugins (bought one by one) settings. You enter 
 - A store that already runs several YITH plugins and wants them to keep matching each other.
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
