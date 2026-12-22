@@ -13,8 +13,7 @@ format: md
 
 Live Chat handles customer support conversations inside WordPress rather than through a third-party chat
 service. Visitors open a chat from a storefront widget; staff answer it from the plugin's admin screen.
-Messages are delivered by polling, not by a websocket, so no external realtime service is involved, and a
-conversation stays on the site. The one exception is the offline form: its messages are emailed to `offline_email`,
+A conversation stays in your site's own database. The one exception is the offline form: its messages are emailed to `offline_email`,
 or to the site's admin address when that is empty.
 
 It is a premium module. Enable it from **Empora → Modules** once your licence includes `livechat`; enabling
@@ -22,6 +21,16 @@ it creates its three tables and writes the default settings.
 
 Chats here start and stay on your site. To message customers on WhatsApp, with your own Business account, use
 [WhatsApp Cloud Messaging](/modules/reference/whatsapp-advanced).
+
+## How a new message arrives {#how-a-new-message-arrives}
+
+- **With a push service connected** (Pusher Channels, Ably or a Soketi server of your own, under **Live Chat →
+  Settings → Live updates**), a message appears on the other side within a second or so. The service is told only that a
+  chat changed. It never gets the message, a name or an address.
+- **With none connected**, each side sees new messages when it sends one, opens the chat or comes back to the page. A
+  reply is also emailed to a visitor who left an address.
+
+[Auctions](/modules/reference/auctions) use the same connection.
 
 ## Availability {#availability}
 
@@ -42,7 +51,6 @@ Taken from the module class and its services:
 - An agent roster held in its own table, with per-agent display name, maximum concurrent chats and an
   online/offline status.
 - Session assignment: an agent claims a pending session, and can transfer it to another agent.
-- Message polling from both sides, with a configurable poll interval.
 - An offline form that captures a message when no agent is available.
 - File attachments on a session, with a configurable size limit.
 - A post-chat rating and feedback field captured when the visitor ends the session.
@@ -69,7 +77,6 @@ option does not already exist.
 | `require_email`            | `false`                                             | Whether a visitor must supply an email address to start a chat |
 | `enable_file_upload`       | `true`                                              | Whether attachments are accepted on a session                  |
 | `max_file_size`            | `5`                                                 | Attachment size limit in megabytes                             |
-| `poll_interval`            | `3000`                                              | Milliseconds between message polls                             |
 | `session_retention_days`   | `90`                                                | Age at which closed sessions become eligible for cleanup       |
 | `inactive_timeout_minutes` | `30`                                                | Idle time after which a session is closed by the timeout job   |
 

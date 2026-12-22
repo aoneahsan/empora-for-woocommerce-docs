@@ -3,20 +3,22 @@
   text-align: center;
   position: relative;
   overflow: hidden;
-  background: linear-gradient(180deg, var(--nu-surface-brand) 0%, transparent 100%);
+  background: var(--em-deep);
+  color: var(--em-on-deep-muted);
 }
 
 .heroTitle {
   font-size: clamp(2rem, 5vw, 3.25rem);
   line-height: 1.1;
   margin-bottom: 1rem;
+  color: var(--em-on-deep);
 }
 
 .heroTagline {
   font-size: clamp(1rem, 2vw, 1.25rem);
   max-width: min(38rem, 32em);
   margin: 0 auto 2rem;
-  color: var(--ifm-color-emphasis-700);
+  color: var(--em-on-deep-muted);
 }
 
 .buttons {
@@ -135,3 +137,26 @@
 .also { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .4rem 1rem; margin: 1.25rem 0 0; position: relative; }
 .also a { color: inherit; text-decoration: underline; min-height: 2.75rem; display: inline-flex; align-items: center; }
 .also span { opacity: .85; }
+
+/* On the jade ground the first button is gold and the others are cream outlines. */
+.buttons :global(.button) {
+  border-color: var(--em-on-deep-muted);
+  background: transparent;
+  color: var(--em-on-deep);
+}
+
+.buttons :global(.button:hover) {
+  border-color: var(--em-gold-on-deep);
+  color: var(--em-gold-on-deep);
+}
+
+.buttons :global(.button--primary),
+.buttons :global(.button--primary:hover) {
+  border-color: var(--em-gold-on-deep);
+  background: var(--em-gold-on-deep);
+  color: #12302a;
+}
+
+.buttons :global(.button--primary:hover) {
+  filter: brightness(1.06);
+}

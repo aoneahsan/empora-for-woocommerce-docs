@@ -210,7 +210,7 @@ const config: Config = {
     },
     {
       tagName: 'meta',
-      attributes: { name: 'theme-color', content: '#4F46E5' },
+      attributes: { name: 'theme-color', content: '#00574a' },
     },
     {
       // Feed autodiscovery — how readers and aggregators find the changelog.
@@ -464,7 +464,7 @@ const config: Config = {
       logo: {
         alt: 'Empora for WooCommerce logo',
         src: 'img/logo.svg',
-        srcDark: 'img/logo.svg',
+        srcDark: 'img/logo-dark.svg',
         width: 32,
         height: 32,
       },

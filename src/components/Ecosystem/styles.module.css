@@ -1,8 +1,8 @@
 /*
  * "More from Zaions", /ecosystem and each product's page on the docs site, drawn as the product site draws
  * them. The band turns the docs theme over: dark on the light theme and light on the dark one, with Empora's
- * own indigo (custom.css --em-accent-on-dark / --em-accent-on-light). Infima's gray scale does not change
- * with the theme, which is what lets the band hold the opposite one.
+ * own jade (custom.css --em-accent-on-dark / --em-accent-on-light). The dark band is the product site's
+ * night ground.
  */
 
 /* ------------------------------------------------------------------ cards, on a page and in the band */
@@ -76,12 +76,12 @@
 
 /* ------------------------------------------------------------------ the band before the footer */
 .band {
-  --band-bg: var(--ifm-color-gray-900);
-  --band-surface: var(--ifm-color-gray-800);
-  --band-line: var(--ifm-color-gray-700);
-  --band-ink: var(--ifm-color-gray-200);
+  --band-bg: oklch(0.255 0.034 178);
+  --band-surface: oklch(0.31 0.036 178);
+  --band-line: oklch(0.42 0.036 178);
+  --band-ink: oklch(0.905 0.014 88);
   --band-ink-strong: var(--ifm-color-white);
-  --band-ink-muted: var(--ifm-color-gray-400);
+  --band-ink-muted: oklch(0.765 0.016 88);
   --band-accent: var(--em-accent-on-dark);
   --band-on-accent: var(--ifm-color-gray-900);
   border-top: 1px solid var(--band-line);

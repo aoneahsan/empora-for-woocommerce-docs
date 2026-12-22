@@ -29,18 +29,10 @@ Customer personal data, order details, your product catalogue, and store setting
 - **Why:** to verify the licence and determine which premium modules this site may enable.
 - **Opt-out:** don't enter a licence key. With no key, the plugin makes no calls here and the free core works fully.
 
-## 2. File / media uploads (premium features only) {#2-file--media-uploads-premium-features-only}
+## 2. Files stay on your site {#2-file--media-uploads-premium-features-only}
 
-- **Endpoint:** `https://fileshub.zaions.com`
-- **What:** FilesHub — a **sister product operated by Zaions**, the same organisation that
-  publishes Empora, not a third-party vendor. It holds media a premium module generates or that
-  an admin uploads.
-- **When:** only when an admin uses a feature that uploads media — PDF invoices, gift-card images, or
-  import/export attachments. Nothing is uploaded in the free core, and nothing is uploaded in the
-  background.
-- **Data sent:** the file you choose to upload, plus an authentication token identifying the site. No
-  customer records and no order data are sent by this path.
-- **Opt-out:** do not enable the premium modules that upload files. They are off by default.
+Invoices the plugin makes, and the files shoppers attach to a product, are kept in your site's own uploads folder. The
+plugin sends no file to us or to a storage service.
 
 ### The website's white-label and verify pages {#the-websites-white-label-and-verify-pages}
 
@@ -61,6 +53,7 @@ These are off until you enable the module and configure credentials. What is sen
 | Google Listings & Ads | Google                                    | Product feed sync.                                        |
 | Multi-Currency rates  | exchangerate-api.com / openexchangerates.org | Currency code list only — no store data.                  |
 | Social Login          | OAuth providers                           | Standard OAuth handshake when a customer chooses it.      |
+| Live updates          | Pusher Channels, Ably or your Soketi server | A signal that a chat or an auction changed: no message, bid or name. A visitor's browser connects to it, so it sees their IP address. |
 | SMS                   | Twilio (etc.)                             | Message body + recipient phone, only when SMS is enabled. |
 
 ## 4. Telemetry & analytics {#4-telemetry--analytics}

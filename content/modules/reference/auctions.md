@@ -20,6 +20,13 @@ When an auction ends, a winner is resolved, given a payment window and reminded;
 
 It is for stores selling by competitive bidding.
 
+## How a new bid reaches an open page {#how-a-new-bid-reaches-an-open-page}
+
+With a push service connected (**Auctions → Settings → Live updates**, shared with
+[Live Chat](/modules/reference/livechat)), a bid shows on every open auction page within a second or so. The service is
+told only that the auction changed. It never gets the bid or the bidder. Without one, the page reads the auction when a
+shopper opens it, comes back to it or places a bid.
+
 ## Availability {#availability}
 
 | Item            | Value                                                      |
