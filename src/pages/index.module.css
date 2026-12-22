@@ -36,6 +36,12 @@
   padding-block: 2.5rem 4rem;
 }
 
+/* Laid out when it comes near the screen: this is a long page, and a phone felt it. */
+.page section {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 40rem;
+}
+
 .page section > p {
   max-width: 68ch;
 }

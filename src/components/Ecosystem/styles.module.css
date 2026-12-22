@@ -85,6 +85,10 @@
   --band-accent: var(--em-accent-on-dark);
   --band-on-accent: var(--ifm-color-gray-900);
   border-top: 1px solid var(--band-line);
+  content-visibility: auto;
+  contain-intrinsic-size: auto 34rem;
+  /* its own layer ends on a part of a pixel; the footer closes over it */
+  margin-bottom: -1px;
   background: var(--band-bg);
   color: var(--band-ink);
 }

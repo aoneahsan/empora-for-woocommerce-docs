@@ -19,9 +19,9 @@
   --ifm-heading-color: #12302a;
 
   --ifm-code-font-size: 92%;
-  --ifm-font-family-base: 'Vollkorn', Georgia, 'Times New Roman', serif;
-  --ifm-heading-font-family: 'Alegreya Sans', 'Trebuchet MS', system-ui, sans-serif;
-  --em-font-label: 'Alegreya Sans', 'Trebuchet MS', system-ui, sans-serif;
+  --ifm-font-family-base: 'Vollkorn', 'Vollkorn Near', Georgia, 'Times New Roman', serif;
+  --ifm-heading-font-family: 'Alegreya Sans', 'Alegreya Near', 'Trebuchet MS', system-ui, sans-serif;
+  --em-font-label: 'Alegreya Sans', 'Alegreya Near', 'Trebuchet MS', system-ui, sans-serif;
   --ifm-heading-font-weight: 900;
   --ifm-font-size-base: 106.25%;
 
