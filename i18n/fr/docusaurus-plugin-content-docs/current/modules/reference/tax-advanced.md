@@ -40,7 +40,7 @@ Stockés dans la ligne d’option groupée `aiowc_tx_settings`.
 | --- | --- | --- |
 | `enable_engine` | `true` | Enregistre les gestionnaires du panier, du paiement et de Mon compte. Désactivé, aucun d’eux n’est construit. |
 | `eu_reverse_charge` | `false` | Autorise l’autoliquidation pour les clients d’un autre pays de l’UE qui ont un certificat de TVA approuvé. |
-| `store_country` | `''` | Le code pays ISO de la boutique elle-même, qui sert à déterminer ce qui est « transfrontalier ». Laissé vide, il reprend dans l’administration le pays de base de WooCommerce. |
+| `store_country` | `''` | Le code pays ISO de la boutique elle-même, qui sert à déterminer ce qui est « transfrontalier ». Laissé vide, c’est le pays de base de WooCommerce qui est utilisé. |
 | `auto_exempt_roles` | `[]` | Les rôles WordPress exonérés sans avoir à soumettre de certificat. |
 | `enable_reports` | `true` | Indique si la tâche de rapport mensuel produit quelque chose. |
 
@@ -68,7 +68,7 @@ Un client soumet un certificat (numéro de certificat, pays, numéro de TVA, rai
 L’autoliquidation ne s’applique que si toutes les conditions suivantes sont réunies, et elle est vérifiée à chaque calcul :
 
 - `eu_reverse_charge` est activé ;
-- `store_country` est renseigné et désigne un État membre de l’UE ;
+- le pays de la boutique (`store_country` ou, s’il est vide, le pays de base de WooCommerce) est un État membre de l’UE ;
 - le pays du client est un État membre de l’UE et n’est pas celui de la boutique ;
 - le client détient pour ce pays un certificat **approuvé**, avec un numéro de TVA au format UE valide.
 

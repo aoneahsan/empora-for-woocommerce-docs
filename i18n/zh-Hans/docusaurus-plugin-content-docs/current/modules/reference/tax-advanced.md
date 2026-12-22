@@ -40,7 +40,7 @@ format: md
 | --- | --- | --- |
 | `enable_engine` | `true` | 注册购物车、结账和“我的账户”的处理程序。关闭后，这些处理程序都不会被构造。 |
 | `eu_reverse_charge` | `false` | 允许对持有已批准增值税证明的欧盟跨境顾客适用反向征收。 |
-| `store_country` | `''` | 商店自己的 ISO 国家/地区代码，用于判断是否“跨境”。留空时，管理界面的文字会改为显示 WooCommerce 的商店所在国家/地区。 |
+| `store_country` | `''` | 商店自己的 ISO 国家/地区代码，用于判断是否“跨境”。留空时，使用 WooCommerce 的商店所在国家/地区。 |
 | `auto_exempt_roles` | `[]` | 无需提交证明即可免税的 WordPress 角色。 |
 | `enable_reports` | `true` | 月度报表任务是否生成内容。 |
 
@@ -68,7 +68,7 @@ format: md
 只有以下条件全部满足时，才适用反向征收，并且每次计算时都会检查：
 
 - `eu_reverse_charge` 已开启；
-- `store_country` 已设置，并且是欧盟成员国；
+- 商店所在国家/地区（`store_country`，留空时为 WooCommerce 的商店所在国家/地区）是欧盟成员国；
 - 顾客所在国家是欧盟成员国，并且不是商店所在国家；
 - 顾客持有该国家的**已批准**证明，且其中的增值税号符合有效的欧盟格式。
 

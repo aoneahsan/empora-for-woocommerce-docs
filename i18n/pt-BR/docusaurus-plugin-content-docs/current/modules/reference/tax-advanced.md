@@ -40,7 +40,7 @@ Gravadas na linha de opção única `aiowc_tx_settings`.
 | --- | --- | --- |
 | `enable_engine` | `true` | Registra os handlers do carrinho, da finalização da compra e de Minha conta. Desligado, nenhum deles é criado. |
 | `eu_reverse_charge` | `false` | Permite o reverse charge para clientes de outro país da UE com um certificado de IVA aprovado. |
-| `store_country` | `''` | O código ISO do país da própria loja, usado para decidir o que é “outro país”. Em branco, o texto da tela de administração passa a usar o país base do WooCommerce. |
+| `store_country` | `''` | O código ISO do país da própria loja, usado para decidir o que é “outro país”. Em branco, vale o país base do WooCommerce. |
 | `auto_exempt_roles` | `[]` | As funções do WordPress que ficam isentas sem enviar um certificado. |
 | `enable_reports` | `true` | Se a tarefa do relatório mensal produz alguma coisa. |
 
@@ -68,7 +68,7 @@ O cliente envia um certificado (número do certificado, país, número de IVA, r
 O reverse charge só vale quando todas as condições abaixo são atendidas, e isso é conferido a cada cálculo:
 
 - `eu_reverse_charge` está ligado;
-- `store_country` está definido e é um Estado-membro da UE;
+- o país da loja (`store_country` ou, em branco, o país base do WooCommerce) é um Estado-membro da UE;
 - o país do cliente é um Estado-membro da UE e não é o país da loja;
 - o cliente tem um certificado **aprovado** para esse país, com um número de IVA em formato válido da UE.
 
