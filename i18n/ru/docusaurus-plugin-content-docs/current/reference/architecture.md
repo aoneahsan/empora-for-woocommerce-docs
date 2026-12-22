@@ -1,7 +1,8 @@
 ---
 id: architecture
-title: Архитектура
-description: "Как устроен Empora for WooCommerce: плагин для WordPress с реестром модулей и админкой на React, веб-приложение с сайтом и панелью и бэкенд лицензий и оплаты на Laravel."
+title: "Как устроен Empora: плагин, приложение, бэкенд"
+sidebar_label: "Архитектура"
+description: "Из чего состоит Empora: плагин для WordPress с реестром модулей и админкой на React, веб-приложение панели и бэкенд на Laravel для лицензий и счетов."
 keywords:
   - empora architecture
   - woocommerce plugin architecture
@@ -59,6 +60,8 @@ flowchart LR
 - Страница инструментов со ссылками на бесплатные утилиты ZTools.
 
 Обёртка на **Capacitor** упаковывает ту же веб-сборку в приложение для Android (проект Android лежит в репозитории; приложение — тонкая обёртка вокруг веб-версии).
+
+Внутри работают два наших собственных пакета: [Strata Storage](/ecosystem/strata-storage) хранит то, что приложение сохраняет в браузере и на телефоне, а [Capacitor Auth Manager](/ecosystem/capacitor-auth-manager) сводит кнопку входа через Google к одному вызову и в вебе, и в приложении для Android.
 
 ## 3. API бэкенда {#3-the-backend-api}
 

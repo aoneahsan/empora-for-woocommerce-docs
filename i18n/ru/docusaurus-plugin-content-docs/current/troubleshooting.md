@@ -1,7 +1,8 @@
 ---
 id: troubleshooting
-title: Решение проблем
-description: "Как исправить частые проблемы Empora for WooCommerce: активация, лицензия, пропавшие модули, отображение на витрине и кэширование."
+title: "Решение проблем с Empora for WooCommerce"
+sidebar_label: "Решение проблем"
+description: "Обычные проблемы Empora: нет меню, премиум-модуль серый, лицензия не активируется, функция не отображается, мешает кэш, — и как исправить каждую."
 keywords:
   - empora troubleshooting
   - woocommerce plugin not working

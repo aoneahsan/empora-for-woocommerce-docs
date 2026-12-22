@@ -1,8 +1,8 @@
 ---
 id: index
-title: Empora для разработчиков
-sidebar_label: Обзор
-description: "Доступ к вашим лицензиям Empora, активациям сайтов, тарифу и подключениям магазинов из скрипта, Claude, ChatGPT или с вашего сервера, а аккаунт защищает двухфакторный вход."
+title: "Empora для разработчиков"
+sidebar_label: "Обзор"
+description: "Доступ к вашим лицензиям Empora, активациям сайтов, тарифу и подключениям магазинов из скрипта, Claude, ChatGPT или с вашего сервера — и двухфакторный вход."
 slug: /developers
 sidebar_position: 1
 keywords:

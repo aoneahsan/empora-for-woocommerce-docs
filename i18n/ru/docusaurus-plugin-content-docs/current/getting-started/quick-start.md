@@ -1,7 +1,8 @@
 ---
 id: quick-start
-title: Быстрый старт
-description: "Как запустить Empora for WooCommerce примерно за пять минут: установить плагин, включить первые модули и настроить их в единой админке."
+title: "Быстрый старт: Empora за пять минут"
+sidebar_label: "Быстрый старт"
+description: "Как запустить Empora for WooCommerce примерно за пять минут: установить плагин, включить первые модули и настроить их на одном экране админки Empora."
 keywords:
   - empora quick start
   - woocommerce toolkit setup
@@ -54,3 +55,4 @@ WooCommerce {compatibility.woocommerceMinimum} или новее установ�
 - [Все модули](/modules/overview) — полный каталог.
 - [Настройка модулей](/modules/configuring-modules) — как работают включение, выключение и настройки каждого модуля.
 - [Руководство по фильтрам товаров](/guides/product-filters) — подробный разбор.
+- [Попросить команду о помощи](/support) — куда писать и что указать в сообщении.

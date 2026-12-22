@@ -1,6 +1,7 @@
 ---
 id: installation
-title: Установка
+title: "Установка плагина Empora для WordPress"
+sidebar_label: "Установка"
 description: "Как установить Empora for WooCommerce, загрузив ZIP-архив плагина в WordPress: требования, активация, что создаёт плагин, обновление и удаление."
 keywords:
   - install empora

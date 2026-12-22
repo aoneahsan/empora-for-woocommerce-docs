@@ -1,7 +1,8 @@
 ---
 id: assistants
-title: Ассистенты
-description: "Как подключить Claude, ChatGPT, Claude Code или Cursor к аккаунту Empora, выбрать, что может каждый из них, и почему отключение магазина всегда ждёт вашего «да»."
+title: "Claude и ChatGPT для вашего аккаунта Empora"
+sidebar_label: "Ассистенты"
+description: "Как подключить Claude, ChatGPT, Claude Code или Cursor к аккаунту Empora, выбрать, что может каждый, и почему отключение магазина всегда ждёт вашего «да»."
 sidebar_position: 4
 keywords:
   - empora mcp
@@ -33,7 +34,7 @@ https://empora-api.aoneahsan.com/mcp
 
 ### Claude {#claude}
 
-1. В Claude откройте **Настройки**, затем **Коннекторы** и выберите добавление собственного коннектора.
+1. В Claude откройте **Настройки**, затем **Коннекторы** и выберите **Add custom connector** (добавление собственного коннектора).
 2. Назовите его *Empora* и вставьте адрес выше.
 3. Claude откроет Empora в новом окне. Войдите, прочитайте, что он просит, и одобрите.
 

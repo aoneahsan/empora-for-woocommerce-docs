@@ -1,6 +1,7 @@
 ---
 id: merchant-free
-title: "Переход с Merchant (бесплатно, WordPress.org) на Empora"
+title: "Переход с бесплатного Merchant на Empora"
+sidebar_label: "Переход с Merchant (бесплатно, WordPress.org) на Empora"
 description: "Чем различаются Merchant (бесплатно, WordPress.org) и Empora: цены с их страниц на 2026-12-22 и порядок переноса магазина WooCommerce."
 sidebar_position: 15
 keywords:
@@ -26,7 +27,7 @@ keywords:
 
 В Empora нет импорта настроек из Merchant (бесплатно, WordPress.org). Настройки придётся ввести заново, модуль за модулем, поэтому переезжать безопаснее всего на тестовой копии магазина.
 
-1. Выпишите, чем вы пользуетесь в Merchant (бесплатно, WordPress.org): таблица выше — отправная точка, а полный список — в ваших собственных настройках.
+1. Выпишите, чем вы пользуетесь в Merchant (бесплатно, WordPress.org): [справочник модулей](/modules/reference) — отправная точка, а полный список — в ваших собственных настройках.
 2. [Установите Empora](/getting-started/installation) на тестовую копию.
 3. Если для задачи нужен платный модуль, [активируйте лицензию](/getting-started/activating-your-license).
 4. [Включите и настройте](/modules/configuring-modules) модули для этих задач, по ходу перенося в них свои параметры.

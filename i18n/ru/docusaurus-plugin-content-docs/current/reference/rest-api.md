@@ -1,7 +1,8 @@
 ---
 id: rest-api
-title: REST API
-description: "Справочник по собственным маршрутам аккаунта в панели Empora и по внутреннему пространству имён REST aiowc/v1 плагина для WordPress, со ссылкой на публичный API для ваших скриптов."
+title: "Внутренние маршруты REST: панель и плагин"
+sidebar_label: "REST API"
+description: "Собственные маршруты аккаунта в панели Empora и внутреннее пространство имён REST aiowc/v1 плагина — для справки, и где искать публичный API для скриптов."
 keywords:
   - empora rest api
   - woocommerce plugin rest

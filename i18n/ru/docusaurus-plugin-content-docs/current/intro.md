@@ -1,8 +1,9 @@
 ---
 id: intro
-title: Введение
+title: "Что такое Empora for WooCommerce"
+sidebar_label: "Введение"
 slug: /intro
-description: "Empora for WooCommerce — полный набор инструментов для WooCommerce: бесплатное ядро и необязательные премиум-модули. Что он умеет, кому подходит и как связаны его части."
+description: "Empora for WooCommerce — один плагин WordPress с 82 модулями: 8 бесплатны навсегда, остальные на платном тарифе. Что он умеет, кому подходит, как устроен."
 keywords:
   - empora
   - woocommerce toolkit
@@ -61,3 +62,5 @@ Empora — это не просто плагин, а небольшая экос
 - [Активировать лицензию](/getting-started/activating-your-license)
 - [Посмотреть все 82 модуля](/modules/reference)
 - [Тарифы и цены](/pricing)
+- [Найти нужную страницу в списке всех страниц сайта](/sitemap)
+- [Исправить модуль, который не появляется, или лицензию, которая не активируется](/troubleshooting)

@@ -1,7 +1,7 @@
 ---
 id: updates-and-renewals
 title: "Обновления и продление white-label"
-description: "Что считается обновлением Empora по модели white-label, сколько действуют обновления после покупки и как их продлить."
+description: "Что считается обновлением Empora по модели white-label, сколько месяцев обновлений даёт лицензия или выкуп и как план продления добавляет ещё."
 slug: /white-label/updates-and-renewals
 sidebar_position: 4
 last_update:

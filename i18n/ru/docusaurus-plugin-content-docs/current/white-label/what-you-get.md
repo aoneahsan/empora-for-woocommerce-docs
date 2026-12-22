@@ -1,7 +1,7 @@
 ---
 id: what-you-get
 title: "Что входит в лицензию white-label"
-description: "Две части Empora, которые можно лицензировать под своим брендом, — плагин для WordPress и веб-приложение панели — и что покрывает каждая из них."
+description: "Две части Empora под вашим брендом — плагин WordPress и веб-приложение панели: что входит в каждую и какие расходы остаются на вас."
 slug: /white-label/what-you-get
 sidebar_position: 2
 last_update:

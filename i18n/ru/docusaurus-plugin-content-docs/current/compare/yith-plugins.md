@@ -1,6 +1,7 @@
 ---
 id: yith-plugins
-title: "Переход с плагинов YITH (покупка по одному) на Empora"
+title: "Переход с плагинов YITH на Empora"
+sidebar_label: "Переход с плагинов YITH (покупка по одному) на Empora"
 description: "Чем различаются плагины YITH (покупка по одному) и Empora: цены с их страниц на 2026-12-22 и порядок переноса магазина WooCommerce."
 sidebar_position: 14
 keywords:

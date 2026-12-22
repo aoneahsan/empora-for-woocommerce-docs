@@ -1,7 +1,8 @@
 ---
 id: license-api
-title: API лицензий
-description: "Эндпоинты активации, проверки и деактивации лицензии, через которые плагин Empora для WordPress открывает премиум-модули."
+title: "API лицензий: как активируется плагин"
+sidebar_label: "API лицензий"
+description: "Эндпоинты лицензий, через которые плагин Empora активирует, проверяет и освобождает сайт, как ключ привязан к URL сайта и какие модули открывает каждый ответ."
 keywords:
   - empora license api
   - license activation endpoint

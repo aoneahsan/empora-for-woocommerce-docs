@@ -1,7 +1,7 @@
 ---
 id: setup
 title: "Настройка развёртывания white-label"
-description: "Как настраивается Empora по модели white-label после оплаты: ваш домен, ваш бренд, сборка и файл лицензии, который отдаёт развёртывание."
+description: "Как настраивается Empora по модели white-label после оплаты переводом Wise: вы присылаете домен и бренд, мы делаем сборку и файл лицензии для развёртывания."
 slug: /white-label/setup
 sidebar_position: 3
 last_update:

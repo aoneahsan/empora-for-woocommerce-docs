@@ -1,7 +1,7 @@
 ---
 id: about-the-team
-title: О команде Empora
-description: "Кто делает Empora for WooCommerce, где находятся продукт и эта документация и как связаться с командой."
+title: "О команде Empora"
+description: "Кто делает Empora for WooCommerce, где находятся плагин, панель и эта документация, как написать команде и как предложить правку к этим страницам."
 keywords:
   - empora team
   - empora for woocommerce

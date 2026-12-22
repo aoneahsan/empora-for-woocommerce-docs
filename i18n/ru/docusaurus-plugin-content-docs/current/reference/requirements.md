@@ -1,7 +1,7 @@
 ---
 id: requirements
-title: Требования и совместимость
-description: "Системные требования Empora for WooCommerce — версии WordPress, WooCommerce и PHP, — а также совместимость с HPOS и советы по хостингу."
+title: "Требования и совместимость"
+description: "Какие версии нужны Empora: WordPress 6.6, WooCommerce 8.0 и PHP 8.1 или новее, а также совместимость с HPOS, мультисайт, браузеры и советы по хостингу."
 keywords:
   - empora requirements
   - woocommerce hpos compatible
