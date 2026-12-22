@@ -43,7 +43,7 @@ Stored in the bundled option row `aiowc_tx_settings`.
 | ------------------- | ------- | ---------------------------------------------------------------------------------------------------------------------------------- |
 | `enable_engine`     | `true`  | Registers the cart, checkout and My Account handlers. Off means none of them are constructed.                                      |
 | `eu_reverse_charge` | `false` | Allow reverse charge for cross-border EU customers with an approved VAT certificate.                                               |
-| `store_country`     | `''`    | The store's own ISO country code, used to decide "cross-border". Blank falls back to WooCommerce's base country in the admin copy. |
+| `store_country`     | `''`    | The store's own ISO country code, used to decide "cross-border". Blank means WooCommerce's base country. |
 | `auto_exempt_roles` | `[]`    | WordPress roles that are exempt without submitting a certificate.                                                                  |
 | `enable_reports`    | `true`  | Whether the monthly report job produces anything.                                                                                  |
 
@@ -71,7 +71,7 @@ A customer submits a certificate — certificate number, country, VAT number, bu
 Reverse charge applies only when all of the following hold, and it is checked on each calculation:
 
 - `eu_reverse_charge` is on;
-- `store_country` is set and is an EU member state;
+- the store country (`store_country`, or WooCommerce's base country when it is blank) is an EU member state;
 - the customer's country is an EU member state and is not the store's country;
 - the customer holds an **approved** certificate for that country with a VAT number in valid EU format.
 

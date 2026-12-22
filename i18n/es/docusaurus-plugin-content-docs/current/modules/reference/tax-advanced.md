@@ -40,7 +40,7 @@ Se guardan en la fila de opciones agrupada `aiowc_tx_settings`.
 | --- | --- | --- |
 | `enable_engine` | `true` | Registra los controladores del carrito, del pago y de Mi cuenta. Desactivado, no se construye ninguno. |
 | `eu_reverse_charge` | `false` | Permitir la inversión del sujeto pasivo para clientes de otro país de la UE con un certificado de IVA aprobado. |
-| `store_country` | `''` | El código de país ISO de la propia tienda, que se usa para decidir qué es “transfronterizo”. Si está vacío, el texto de la administración muestra en su lugar el país base de WooCommerce. |
+| `store_country` | `''` | El código de país ISO de la propia tienda, que se usa para decidir qué es “transfronterizo”. Si está vacío, se usa el país base de WooCommerce. |
 | `auto_exempt_roles` | `[]` | Roles de WordPress que quedan exentos sin presentar un certificado. |
 | `enable_reports` | `true` | Si la tarea del informe mensual produce algo. |
 
@@ -68,7 +68,7 @@ Un cliente presenta un certificado (número de certificado, país, número de IV
 La inversión del sujeto pasivo solo se aplica cuando se cumple todo lo siguiente, y se comprueba en cada cálculo:
 
 - `eu_reverse_charge` está activado;
-- `store_country` tiene un valor y es un Estado miembro de la UE;
+- el país de la tienda (`store_country` o, si está vacío, el país base de WooCommerce) es un Estado miembro de la UE;
 - el país del cliente es un Estado miembro de la UE y no es el país de la tienda;
 - el cliente tiene un certificado **aprobado** para ese país con un número de IVA en un formato válido de la UE.
 
