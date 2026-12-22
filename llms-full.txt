@@ -20762,7 +20762,7 @@ disabled its own off-switch could not be undone.
 - The cleanup job's 30-day retention is a constant in the job, not a setting.
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -21366,7 +21366,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - Second-chance offers and relisting are manual actions, except where allow_auto_relist is set on the auction.
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -25707,7 +25707,7 @@ implemented in the module's code.
 - Module Architecture
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -29586,7 +29586,7 @@ implemented beyond the 90-day cleanup.
 - Module Architecture
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -32750,7 +32750,7 @@ None exists until you add it, and removing it stops it at once.
 - FAQ
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
