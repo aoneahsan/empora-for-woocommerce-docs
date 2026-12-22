@@ -1,6 +1,7 @@
 ---
 id: merchant-free
-title: "Merchant (फ़्री, WordPress.org) से Empora पर आना"
+title: "फ़्री Merchant से Empora पर आना"
+sidebar_label: "Merchant (फ़्री, WordPress.org) से Empora पर आना"
 description: "Merchant (फ़्री, WordPress.org) और Empora में क्या फ़र्क है, 2026-12-22 को उनके पेजों से पढ़ी गई कीमतों के साथ, और WooCommerce स्टोर को Empora पर लाने के चरण।"
 sidebar_position: 15
 keywords:
@@ -26,7 +27,7 @@ Merchant (फ़्री, WordPress.org) के जिन पेजों क�
 
 Empora में Merchant (फ़्री, WordPress.org) की सेटिंग्स इंपोर्ट करने का कोई टूल नहीं है। उन्हें मॉड्यूल-दर-मॉड्यूल फिर से भरना होता है, इसलिए यह काम आपके स्टोर की स्टेजिंग कॉपी पर करना सबसे सुरक्षित है।
 
-1. Merchant (फ़्री, WordPress.org) में जो कुछ आपके इस्तेमाल में है, उसकी सूची बनाएं: ऊपर की तालिका शुरुआत के लिए है, और पूरी सूची आपकी अपनी सेटिंग्स स्क्रीन पर मिलती है।
+1. Merchant (फ़्री, WordPress.org) में जो कुछ आपके इस्तेमाल में है, उसकी सूची बनाएं: शुरुआत के लिए [मॉड्यूल संदर्भ](/modules/reference) है, और पूरी सूची आपकी अपनी सेटिंग्स स्क्रीन पर मिलती है।
 2. स्टेजिंग कॉपी पर [Empora इंस्टॉल करें](/getting-started/installation)।
 3. अगर किसी काम के लिए पेड मॉड्यूल चाहिए, तो [अपना लाइसेंस चालू करें](/getting-started/activating-your-license)।
 4. उन कामों के मॉड्यूल [चालू और कॉन्फ़िगर करें](/modules/configuring-modules), और साथ-साथ अपनी सेटिंग्स भरते जाएं।

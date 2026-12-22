@@ -1,6 +1,6 @@
 ---
 title: 1.0.0 — तैयारी में
-description: Empora for WooCommerce 1.0.0 अभी जारी नहीं हुआ है। पहली रिलीज़ में क्या है, और जारी होने के बाद इस बदलाव सूची में क्या-क्या आएगा।
+description: "Empora for WooCommerce 1.0.0 अभी रिलीज़ नहीं हुआ है। पहली रिलीज़ में क्या होगा, और उसके बाद यह बदलाव सूची हर संस्करण के लिए क्या दर्ज करेगी।"
 slug: 1-0-0-in-preparation
 authors:
   - name: The Empora team

@@ -1,7 +1,8 @@
 ---
 id: woocommerce-marketplace-extensions
-title: "WooCommerce.com एक्सटेंशन (एक-एक करके खरीदे गए) से Empora पर आना"
-description: "WooCommerce.com एक्सटेंशन (एक-एक करके खरीदे गए) और Empora में क्या फ़र्क है, 2026-12-22 को उनके पेजों से पढ़ी गई कीमतों के साथ, और WooCommerce स्टोर को Empora पर लाने के चरण।"
+title: "WooCommerce.com एक्सटेंशन से आना"
+sidebar_label: "WooCommerce.com एक्सटेंशन से Empora पर आना"
+description: "WooCommerce.com से एक-एक करके खरीदे गए एक्सटेंशन, 2026-12-22 को उनके पेजों से पढ़ी गई कीमतों के साथ, हर काम के लिए Empora का मॉड्यूल, और Empora पर आने का तरीका।"
 sidebar_position: 3
 keywords:
   - woocommerce.com extensions alternative

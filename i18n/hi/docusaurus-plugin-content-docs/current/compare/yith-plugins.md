@@ -1,6 +1,7 @@
 ---
 id: yith-plugins
-title: "YITH प्लगइन (एक-एक करके खरीदे गए) से Empora पर आना"
+title: "YITH प्लगइन से Empora पर आना"
+sidebar_label: "YITH प्लगइन (एक-एक करके खरीदे गए) से Empora पर आना"
 description: "YITH प्लगइन (एक-एक करके खरीदे गए) और Empora में क्या फ़र्क है, 2026-12-22 को उनके पेजों से पढ़ी गई कीमतों के साथ, और WooCommerce स्टोर को Empora पर लाने के चरण।"
 sidebar_position: 14
 keywords:

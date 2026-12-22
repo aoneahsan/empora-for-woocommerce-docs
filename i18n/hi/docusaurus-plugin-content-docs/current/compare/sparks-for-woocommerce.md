@@ -1,6 +1,7 @@
 ---
 id: sparks-for-woocommerce
-title: "Sparks for WooCommerce (Themeisle) से Empora पर आना"
+title: "Sparks (Themeisle) से Empora पर आना"
+sidebar_label: "Sparks for WooCommerce (Themeisle) से Empora पर आना"
 description: "Sparks for WooCommerce (Themeisle) और Empora में क्या फ़र्क है, 2026-12-22 को उनके पेजों से पढ़ी गई कीमतों के साथ, और WooCommerce स्टोर को Empora पर लाने के चरण।"
 sidebar_position: 11
 keywords:

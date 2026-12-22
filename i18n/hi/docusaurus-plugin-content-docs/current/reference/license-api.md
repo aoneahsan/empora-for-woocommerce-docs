@@ -1,7 +1,8 @@
 ---
 id: license-api
-title: लाइसेंस API
-description: प्लगइन के लिए बने लाइसेंस एंडपॉइंट — चालू करना, जांचना और बंद करना — जिनसे Empora का WordPress प्लगइन प्रीमियम मॉड्यूल खोलता है।
+title: "लाइसेंस API: प्लगइन कैसे चालू होता है"
+sidebar_label: "लाइसेंस API"
+description: "लाइसेंस के वे एंडपॉइंट जिन्हें Empora प्लगइन साइट चालू करने, जांचने और उसकी जगह खाली करने के लिए कॉल करता है, कुंजी साइट URL से कैसे जुड़ती है, और हर जवाब कौन-से मॉड्यूल खोलता है।"
 keywords:
   - empora license api
   - license activation endpoint

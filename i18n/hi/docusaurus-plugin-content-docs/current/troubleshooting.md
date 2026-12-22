@@ -1,7 +1,8 @@
 ---
 id: troubleshooting
-title: समस्याएं सुलझाना
-description: Empora for WooCommerce की आम समस्याओं के समाधान — सक्रिय करना, लाइसेंस, न दिखने वाले मॉड्यूल, स्टोरफ़्रंट पर फ़ीचर का न दिखना, और कैशिंग।
+title: "Empora for WooCommerce की समस्याएं सुलझाना"
+sidebar_label: "समस्याएं सुलझाना"
+description: "Empora की आम समस्याओं के समाधान: Empora मेनू न दिखना, धुंधला प्रीमियम मॉड्यूल, चालू न होने वाला लाइसेंस, न दिखने वाले फ़ीचर, और कैशिंग।"
 keywords:
   - empora troubleshooting
   - woocommerce plugin not working

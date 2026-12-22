@@ -1,7 +1,8 @@
 ---
 id: api
-title: Empora API
-description: "Empora API का हर रूट, curl के उदाहरणों और असली जवाबों के साथ: आपके लाइसेंस, साइटें, प्लान और स्टोर कनेक्शन पढ़ना, किसी साइट को बंद करना और किसी कनेक्शन का नाम बदलना।"
+title: "Empora API: रूट और उदाहरण"
+sidebar_label: "Empora API"
+description: "Empora API का हर रूट, curl के उदाहरण और असली जवाबों के साथ: अपने लाइसेंस, साइटें, प्लान और स्टोर कनेक्शन पढ़ें, किसी साइट को बंद करें, कनेक्शन का नाम बदलें।"
 sidebar_position: 3
 keywords:
   - empora api

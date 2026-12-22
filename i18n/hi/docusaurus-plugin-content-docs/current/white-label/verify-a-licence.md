@@ -1,7 +1,7 @@
 ---
 id: verify-a-licence
 title: "Empora लाइसेंस की जांच"
-description: "Empora के व्हाइट-लेबल लाइसेंस को उसकी कुंजी से या जिस डोमेन पर वह चलता है उससे जांचें, और हर जवाब का मतलब।"
+description: "जांच पेज पर Empora का व्हाइट-लेबल लाइसेंस जांचें, उसके प्रमाणपत्र की कुंजी से या उस डोमेन से जिस पर वह चलता है, और पढ़ें कि हर संभव जवाब का क्या मतलब है।"
 slug: /white-label/verify-a-licence
 sidebar_position: 5
 last_update:

@@ -1,7 +1,8 @@
 ---
 id: quick-start
-title: झटपट शुरुआत
-description: लगभग पांच मिनट में Empora for WooCommerce चालू करें — इंस्टॉल करें, अपने पहले मॉड्यूल चालू करें, और उन्हें एक ही एडमिन से कॉन्फ़िगर करें।
+title: "झटपट शुरुआत: पांच मिनट में Empora"
+sidebar_label: "झटपट शुरुआत"
+description: "लगभग पांच मिनट में Empora for WooCommerce चलाएं: प्लगइन इंस्टॉल करें, अपने पहले मॉड्यूल चालू करें, और उन्हें Empora की एक ही एडमिन स्क्रीन से सेट करें।"
 keywords:
   - empora quick start
   - woocommerce toolkit setup
@@ -54,3 +55,4 @@ WordPress एडमिन की साइडबार में **Empora** प�
 - [सभी मॉड्यूल](/modules/overview) — पूरा कैटलॉग।
 - [मॉड्यूल कॉन्फ़िगर करना](/modules/configuring-modules) — मॉड्यूल चालू/बंद करना और हर मॉड्यूल की सेटिंग्स कैसे काम करती हैं।
 - [प्रोडक्ट फ़िल्टर गाइड](/guides/product-filters) — विस्तार से, कदम-दर-कदम।
+- [टीम से मदद मांगें](/support) — कहां लिखें और संदेश में क्या डालें।

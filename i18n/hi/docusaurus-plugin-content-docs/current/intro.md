@@ -1,8 +1,9 @@
 ---
 id: intro
-title: परिचय
+title: "Empora for WooCommerce क्या है"
+sidebar_label: "परिचय"
 slug: /intro
-description: Empora for WooCommerce, WooCommerce के लिए एक पूरा टूलकिट है — एक फ़्री कोर और साथ में वैकल्पिक प्रीमियम मॉड्यूल। जानें कि यह क्या करता है, किसके लिए है और इसके हिस्से आपस में कैसे जुड़ते हैं।
+description: "Empora for WooCommerce एक WordPress प्लगइन है जिसमें दुकान के 82 मॉड्यूल हैं: 8 हमेशा के लिए मुफ़्त, बाकी पेड प्लान पर। यह क्या करता है, किसके लिए है और इसके हिस्से कैसे जुड़ते हैं।"
 keywords:
   - empora
   - woocommerce toolkit
@@ -58,3 +59,5 @@ Empora सिर्फ़ एक प्लगइन नहीं है, यह 
 - [अपना लाइसेंस चालू करें](/getting-started/activating-your-license)
 - [सभी 82 मॉड्यूल देखें](/modules/reference)
 - [प्लान और कीमतें](/pricing)
+- [इस साइट के हर पेज की सूची में खोजें](/sitemap)
+- [न दिखने वाला मॉड्यूल या चालू न होने वाला लाइसेंस ठीक करें](/troubleshooting)

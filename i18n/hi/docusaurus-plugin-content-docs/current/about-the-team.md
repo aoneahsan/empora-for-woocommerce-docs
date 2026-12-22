@@ -1,7 +1,7 @@
 ---
 id: about-the-team
 title: Empora टीम के बारे में
-description: Empora for WooCommerce कौन बनाता है, प्रोडक्ट और ये दस्तावेज़ कहां हैं, और टीम तक कैसे पहुंचें।
+description: "Empora for WooCommerce कौन बनाता है, प्लगइन, डैशबोर्ड और ये दस्तावेज़ कहां हैं, टीम तक ईमेल से कैसे पहुंचें, और इन पेजों में सुधार कैसे सुझाएं।"
 keywords:
   - empora team
   - empora for woocommerce

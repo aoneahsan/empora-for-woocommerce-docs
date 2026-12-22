@@ -1,7 +1,8 @@
 ---
 id: rest-api
-title: REST API
-description: Empora डैशबोर्ड के अपने खाता रूट और WordPress प्लगइन के अंदरूनी aiowc/v1 REST नेमस्पेस का संदर्भ, साथ में आपकी अपनी स्क्रिप्ट के लिए सार्वजनिक API का पता।
+title: "अंदरूनी REST रूट: डैशबोर्ड और प्लगइन"
+sidebar_label: "REST API"
+description: "संदर्भ के लिए Empora डैशबोर्ड के अपने खाता रूट और प्लगइन का अंदरूनी aiowc/v1 REST नेमस्पेस, और आपकी स्क्रिप्ट के लिए सार्वजनिक API कहां है।"
 keywords:
   - empora rest api
   - woocommerce plugin rest

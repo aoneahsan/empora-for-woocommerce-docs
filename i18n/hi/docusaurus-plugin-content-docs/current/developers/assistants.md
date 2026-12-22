@@ -1,6 +1,7 @@
 ---
 id: assistants
-title: असिस्टेंट
+title: "आपके Empora खाते के लिए Claude और ChatGPT"
+sidebar_label: "असिस्टेंट"
 description: Claude, ChatGPT, Claude Code या Cursor को अपने Empora खाते से जोड़ें, चुनें कि हर एक क्या कर सकता है, और जानें कि स्टोर डिस्कनेक्ट करना हमेशा आपकी हां का इंतज़ार क्यों करता है।
 sidebar_position: 4
 keywords:

@@ -1,7 +1,7 @@
 ---
 id: gift-cards-and-rewards
 title: गिफ़्ट कार्ड और रिवॉर्ड
-description: ग्राहकों की लॉयल्टी और दोबारा खरीद बढ़ाने के लिए WooCommerce में Empora के प्रीमियम गिफ़्ट कार्ड, रिवॉर्ड पॉइंट और वॉलेट मॉड्यूल सेट करें।
+description: "प्रीमियम मॉड्यूल गिफ़्ट कार्ड, रिवॉर्ड पॉइंट और वॉलेट साथ-साथ सेट करें, और देखें कि ग्राहक तीनों में रकम कैसे कमाता, रखता और खर्च करता है।"
 keywords:
   - woocommerce gift cards
   - woocommerce rewards points
