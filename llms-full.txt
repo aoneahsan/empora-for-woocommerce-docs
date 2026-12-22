@@ -746,7 +746,7 @@ Ask for engraving text, a gift message or an uploaded file on one product, price
 
 Product Add-Ons attaches extra inputs to a product — engraving text, a gift message, a dropdown of finishes, an uploaded file — and carries the customer's answers through the cart onto the finished order. Each add-on can adjust the price, so the input is both a question and a line of revenue.
 
-An add-on is either global (offered on every product) or targeted at named products and categories, with an exclusion list. Answers are captured into the cart item, re-applied on every totals calculation, shown to the customer in the cart, and written onto the order line item when checkout completes.
+An add-on is either global (offered on every product) or targeted at named products and categories, with an exclusion list. Answers are captured into the cart item, priced onto the item once, shown to the customer in the cart, and written onto the order line item when checkout completes.
 
 It is for stores selling configurable or personalised goods.
 
@@ -809,11 +809,11 @@ An individual option may carry its own adjustment, which is matched against the 
 
 ### Uploads
 
-A file add-on posts to `/addons/upload`. The service refuses a file larger than `max_file_size`, and accepts `image/jpeg`, `image/png`, `image/gif`, `image/webp`, `application/pdf` and `text/plain` — plus any other `image/*` type. The MIME type is re-derived from the filename rather than trusted from the upload.
+A file add-on's file is sent with the add-to-cart form and stored in this site's own uploads folder. A file larger than `max_file_size`, or that isn't a JPEG, PNG, GIF, WebP or PDF by its contents, is refused with a notice and nothing is added to the cart.
 
-`allow_file_upload` is enforced where the form is drawn: with the setting off, a `file` add-on's input is **skipped entirely** rather than disabled, because a disabled input that is also required cannot be satisfied and would block checkout. The route checks the same setting; see the change recorded below.
+`allow_file_upload` is enforced on the upload route as well as where the form is drawn: with the setting off, a `file` add-on's input is **skipped entirely** rather than disabled, because a disabled input that is also required cannot be satisfied and would block checkout.
 
-Where the store has file storage wired, the upload is handed to it through the `aiowc_fileshub_store_file` filter and the `aiowc_fileshub_store` action; otherwise the file is stored by WordPress's own `wp_handle_upload()`. Uploads that never reach an order are deleted by the cleanup job.
+A file that reaches an order stays, and its address is on the order line. One that never does is deleted after 30 days.
 
 ### Admin screen
 
@@ -843,11 +843,12 @@ The two public reads are rate-limited rather than open, because the storefront c
 | Hook                                          | What the module does                                              |
 | --------------------------------------------- | ------------------------------------------------------------------- |
 | `woocommerce_before_add_to_cart_button`       | Draws the add-on form on the product page.                         |
-| `woocommerce_add_cart_item_data`              | Captures the submitted answers into the cart item.                 |
+| `woocommerce_add_to_cart_validation`          | Refuses the product until required add-ons are answered.          |
+| `woocommerce_add_cart_item_data`              | Captures the submitted answers and files into the cart item.      |
 | `woocommerce_get_cart_item_from_session`      | Restores those answers when the cart is rebuilt from the session.  |
-| `woocommerce_before_calculate_totals`         | Applies the price adjustments, at priority 20.                     |
+| `woocommerce_before_calculate_totals`         | Adds the add-ons to the line's price once, through `CartPrice`.   |
 | `woocommerce_get_item_data`                   | Shows the answers under the item in the cart and at checkout.      |
-| `woocommerce_checkout_create_order_line_item` | Writes the answers and the amount charged onto the order line.     |
+| `woocommerce_checkout_create_order_line_item` | Writes each answer onto the order line under the add-on's label.  |
 | `woocommerce_product_data_tabs` / `_panels`   | Adds the add-on panel to the product edit screen.                  |
 
 **Shortcode** `[aiowc_addons_for product_id="123"]` prints a read-only list of the add-ons that apply to a product. It returns nothing when the id is missing or no add-on applies.
@@ -858,28 +859,25 @@ The two public reads are rate-limited rather than open, because the storefront c
 | ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `{prefix}aiowc_addons`        | The add-on itself: name, label, field type, required and global flags, product and category targeting with exclusions, pricing, conditional rules, sort order, active flag. |
 | `{prefix}aiowc_addon_options` | The choices belonging to a select, radio or multi-select add-on: value, label, its own price adjustment, sort order.                                                    |
-| `{prefix}aiowc_addon_values`  | One row per answer captured: the order and order item it belongs to, the add-on and its label at the time, the value and the price applied.                             |
+| `{prefix}aiowc_addon_uploads` | Files not on an order yet: the address and when it was stored.                                                                                                              |
 
-An answer stores `addon_label` alongside the add-on id, so renaming an add-on later does not rewrite what past orders say was bought.
+The order line keeps the add-on's label and the answer as text, so renaming an add-on later does not rewrite what past orders say was bought.
 
 ### Background jobs
 
 | Hook                           | Interval | Work                                                                                                        |
 | ------------------------------ | -------- | ------------------------------------------------------------------------------------------------------------- |
-| `aiowc_addons_cleanup_uploads` | daily    | Deletes captured values older than 7 days that never reached an order, and asks storage to delete the file.  |
+| `aiowc_addons_cleanup_uploads` | daily    | Deletes files older than 30 days that never reached an order. |
 
 ### Action hooks for integrators
 
 | Hook                        | Fired when                                                       |
 | --------------------------- | ------------------------------------------------------------------ |
-| `aiowc_fileshub_store`      | An upload is handed to file storage.                              |
-| `aiowc_fileshub_store_file` | Filter — lets storage claim the upload and return its stored URL. |
-| `aiowc_fileshub_delete`     | The cleanup job discards an abandoned upload.                     |
 | `aiowc_track_event`         | The module is enabled or disabled, and after each cleanup run.    |
 
 ### Entitlement limits
 
-`addons` is an on/off grant with no cap on the number of add-ons, options or captured values. The numeric limits are store settings — the upload size — plus the rate limit on the two public reads.
+`addons` is an on/off grant with no cap on the number of add-ons or options. The numeric limits are store settings — the upload size — plus the rate limit on the two public reads.
 
 ### Health check
 
@@ -892,20 +890,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
   routes (`for-product`, `calculate-price`) now refuse with `addons_disabled` while the switch is off. The
   **admin** routes stay reachable on purpose — they are how the module is turned back on, and a switch that
   disabled its own off-switch could not be undone.
-- The cleanup job's 7-day retention is a constant in the job, not a setting.
-
-### Changed on 2026-09-13
-
-This page previously recorded that **`allow_file_upload` hid the field without closing the route**, so a
-request posted directly to `/addons/upload` was accepted with the setting off. The setting is now checked
-in the route's permission callback, which refuses with `addon_upload_disabled` before any file is read or
-stored — so it fails closed, and hiding the input is no longer the only thing standing between the
-setting and an upload.
-
-An earlier version of this page, published the same day, then recorded that the two public read routes kept
-answering while `enable_addons` was off. They now refuse with `addons_disabled`, for the same reason: a
-module's own switch should govern what the server answers, not only what the storefront draws. The admin
-routes are deliberately exempt.
+- The cleanup job's 30-day retention is a constant in the job, not a setting.
 
 ## Advanced Shipping Rules
 
@@ -1350,6 +1335,13 @@ Around that sit the mechanics a real auction needs: a reserve price that must be
 When an auction ends, a winner is resolved, given a payment window and reminded; if they do not pay, the runner-up can be offered a second chance and the auction can be relisted.
 
 It is for stores selling by competitive bidding.
+
+### How a new bid reaches an open page
+
+With a push service connected (**Auctions → Settings → Live updates**, shared with
+[Live Chat](https://empora-docs.aoneahsan.com/modules/reference/livechat/)), a bid shows on every open auction page within a second or so. The service is
+told only that the auction changed. It never gets the bid or the bidder. Without one, the page reads the auction when a
+shopper opens it, comes back to it or places a bid.
 
 ### Availability
 
@@ -5637,8 +5629,7 @@ Answer shoppers inside WordPress: a chat widget on the storefront, a roster of a
 
 Live Chat handles customer support conversations inside WordPress rather than through a third-party chat
 service. Visitors open a chat from a storefront widget; staff answer it from the plugin's admin screen.
-Messages are delivered by polling, not by a websocket, so no external realtime service is involved, and a
-conversation stays on the site. The one exception is the offline form: its messages are emailed to `offline_email`,
+A conversation stays in your site's own database. The one exception is the offline form: its messages are emailed to `offline_email`,
 or to the site's admin address when that is empty.
 
 It is a premium module. Enable it from **Empora → Modules** once your licence includes `livechat`; enabling
@@ -5646,6 +5637,16 @@ it creates its three tables and writes the default settings.
 
 Chats here start and stay on your site. To message customers on WhatsApp, with your own Business account, use
 [WhatsApp Cloud Messaging](https://empora-docs.aoneahsan.com/modules/reference/whatsapp-advanced/).
+
+### How a new message arrives
+
+- **With a push service connected** (Pusher Channels, Ably or a Soketi server of your own, under **Live Chat →
+  Settings → Live updates**), a message appears on the other side within a second or so. The service is told only that a
+  chat changed. It never gets the message, a name or an address.
+- **With none connected**, each side sees new messages when it sends one, opens the chat or comes back to the page. A
+  reply is also emailed to a visitor who left an address.
+
+[Auctions](https://empora-docs.aoneahsan.com/modules/reference/auctions/) use the same connection.
 
 ### Availability
 
@@ -5666,7 +5667,6 @@ Taken from the module class and its services:
 - An agent roster held in its own table, with per-agent display name, maximum concurrent chats and an
   online/offline status.
 - Session assignment: an agent claims a pending session, and can transfer it to another agent.
-- Message polling from both sides, with a configurable poll interval.
 - An offline form that captures a message when no agent is available.
 - File attachments on a session, with a configurable size limit.
 - A post-chat rating and feedback field captured when the visitor ends the session.
@@ -5693,7 +5693,6 @@ option does not already exist.
 | `require_email`            | `false`                                             | Whether a visitor must supply an email address to start a chat |
 | `enable_file_upload`       | `true`                                              | Whether attachments are accepted on a session                  |
 | `max_file_size`            | `5`                                                 | Attachment size limit in megabytes                             |
-| `poll_interval`            | `3000`                                              | Milliseconds between message polls                             |
 | `session_retention_days`   | `90`                                                | Age at which closed sessions become eligible for cleanup       |
 | `inactive_timeout_minutes` | `30`                                                | Idle time after which a session is closed by the timeout job   |
 
@@ -9586,9 +9585,8 @@ Hooks register only when `aiowc_module_enabled_size-guide` is true and the licen
 The **Size Guide** tab has two tabs, **Guides** and **Settings**. **Guides** lists the store's size guides.
 **Add size guide** creates one: a name, the category it **Applies to** (0 applies the guide to every product)
 and whether it is **Active**; an inactive guide stays saved but is not shown to shoppers. **Edit** changes those
-details, **Chart** shows the guide's measurement rows in either unit system, and **Delete** removes it. The rows
-themselves are set through the `rows` field of the create and update routes below; the admin screen has no row
-editor. **Settings** holds the options below, including the **Default units**.
+details, **View chart** shows the guide's measurement rows in either unit system, and **Edit rows** there adds, renames, reorders and removes sizes and measurements, and **Delete** removes it. You can paste a block of cells
+from a spreadsheet into the rows. **Settings** holds the options below, including the **Default units**.
 
 ### Settings
 
@@ -11307,7 +11305,7 @@ Stored in the bundled option row `aiowc_tx_settings`.
 | ------------------- | ------- | ---------------------------------------------------------------------------------------------------------------------------------- |
 | `enable_engine`     | `true`  | Registers the cart, checkout and My Account handlers. Off means none of them are constructed.                                      |
 | `eu_reverse_charge` | `false` | Allow reverse charge for cross-border EU customers with an approved VAT certificate.                                               |
-| `store_country`     | `''`    | The store's own ISO country code, used to decide "cross-border". Blank falls back to WooCommerce's base country in the admin copy. |
+| `store_country`     | `''`    | The store's own ISO country code, used to decide "cross-border". Blank means WooCommerce's base country. |
 | `auto_exempt_roles` | `[]`    | WordPress roles that are exempt without submitting a certificate.                                                                  |
 | `enable_reports`    | `true`  | Whether the monthly report job produces anything.                                                                                  |
 
@@ -11335,7 +11333,7 @@ A customer submits a certificate — certificate number, country, VAT number, bu
 Reverse charge applies only when all of the following hold, and it is checked on each calculation:
 
 - `eu_reverse_charge` is on;
-- `store_country` is set and is an EU member state;
+- the store country (`store_country`, or WooCommerce's base country when it is blank) is an EU member state;
 - the customer's country is an EU member state and is not the store's country;
 - the customer holds an **approved** certificate for that country with a VAT number in valid EU format.
 
@@ -15120,18 +15118,10 @@ Customer personal data, order details, your product catalogue, and store setting
 - **Why:** to verify the licence and determine which premium modules this site may enable.
 - **Opt-out:** don't enter a licence key. With no key, the plugin makes no calls here and the free core works fully.
 
-### 2. File / media uploads (premium features only)
+### 2. Files stay on your site
 
-- **Endpoint:** `https://fileshub.zaions.com`
-- **What:** FilesHub — a **sister product operated by Zaions**, the same organisation that
-  publishes Empora, not a third-party vendor. It holds media a premium module generates or that
-  an admin uploads.
-- **When:** only when an admin uses a feature that uploads media — PDF invoices, gift-card images, or
-  import/export attachments. Nothing is uploaded in the free core, and nothing is uploaded in the
-  background.
-- **Data sent:** the file you choose to upload, plus an authentication token identifying the site. No
-  customer records and no order data are sent by this path.
-- **Opt-out:** do not enable the premium modules that upload files. They are off by default.
+Invoices the plugin makes, and the files shoppers attach to a product, are kept in your site's own uploads folder. The
+plugin sends no file to us or to a storage service.
 
 #### The website's white-label and verify pages
 
@@ -15152,6 +15142,7 @@ These are off until you enable the module and configure credentials. What is sen
 | Google Listings & Ads | Google                                    | Product feed sync.                                        |
 | Multi-Currency rates  | exchangerate-api.com / openexchangerates.org | Currency code list only — no store data.                  |
 | Social Login          | OAuth providers                           | Standard OAuth handshake when a customer chooses it.      |
+| Live updates          | Pusher Channels, Ably or your Soketi server | A signal that a chat or an auction changed: no message, bid or name. A visitor's browser connects to it, so it sees their IP address. |
 | SMS                   | Twilio (etc.)                             | Message body + recipient phone, only when SMS is enabled. |
 
 ### 4. Telemetry & analytics
@@ -20630,7 +20621,7 @@ Source: https://empora-docs.aoneahsan.com/modules/reference/addons/
 
 Product Add-Ons attaches extra inputs to a product — engraving text, a gift message, a dropdown of finishes, an uploaded file — and carries the customer's answers through the cart onto the finished order. Each add-on can adjust the price, so the input is both a question and a line of revenue.
 
-An add-on is either global (offered on every product) or targeted at named products and categories, with an exclusion list. Answers are captured into the cart item, re-applied on every totals calculation, shown to the customer in the cart, and written onto the order line item when checkout completes.
+An add-on is either global (offered on every product) or targeted at named products and categories, with an exclusion list. Answers are captured into the cart item, priced onto the item once, shown to the customer in the cart, and written onto the order line item when checkout completes.
 
 It is for stores selling configurable or personalised goods.
 
@@ -20689,11 +20680,11 @@ An individual option may carry its own adjustment, which is matched against the 
 
 ## Uploads
 
-A file add-on posts to /addons/upload . The service refuses a file larger than max_file_size , and accepts image/jpeg , image/png , image/gif , image/webp , application/pdf and text/plain — plus any other image/* type. The MIME type is re-derived from the filename rather than trusted from the upload.
+A file add-on's file is sent with the add-to-cart form and stored in this site's own uploads folder. A file larger than max_file_size , or that isn't a JPEG, PNG, GIF, WebP or PDF by its contents, is refused with a notice and nothing is added to the cart.
 
-allow_file_upload is enforced where the form is drawn: with the setting off, a file add-on's input is skipped entirely rather than disabled, because a disabled input that is also required cannot be satisfied and would block checkout. The route checks the same setting; see the change recorded below.
+allow_file_upload is enforced on the upload route as well as where the form is drawn: with the setting off, a file add-on's input is skipped entirely rather than disabled, because a disabled input that is also required cannot be satisfied and would block checkout.
 
-Where the store has file storage wired, the upload is handed to it through the aiowc_fileshub_store_file filter and the aiowc_fileshub_store action; otherwise the file is stored by WordPress's own wp_handle_upload() . Uploads that never reach an order are deleted by the cleanup job.
+A file that reaches an order stays, and its address is on the order line. One that never does is deleted after 30 days.
 
 ## Admin screen
 
@@ -20722,11 +20713,12 @@ The two public reads are rate-limited rather than open, because the storefront c
 
 Hook | What the module does |
 woocommerce_before_add_to_cart_button | Draws the add-on form on the product page. |
-woocommerce_add_cart_item_data | Captures the submitted answers into the cart item. |
+woocommerce_add_to_cart_validation | Refuses the product until required add-ons are answered. |
+woocommerce_add_cart_item_data | Captures the submitted answers and files into the cart item. |
 woocommerce_get_cart_item_from_session | Restores those answers when the cart is rebuilt from the session. |
-woocommerce_before_calculate_totals | Applies the price adjustments, at priority 20. |
+woocommerce_before_calculate_totals | Adds the add-ons to the line's price once, through CartPrice . |
 woocommerce_get_item_data | Shows the answers under the item in the cart and at checkout. |
-woocommerce_checkout_create_order_line_item | Writes the answers and the amount charged onto the order line. |
+woocommerce_checkout_create_order_line_item | Writes each answer onto the order line under the add-on's label. |
 woocommerce_product_data_tabs / _panels | Adds the add-on panel to the product edit screen. |
 
 Shortcode [aiowc_addons_for product_id="123"] prints a read-only list of the add-ons that apply to a product. It returns nothing when the id is missing or no add-on applies.
@@ -20736,26 +20728,23 @@ Shortcode [aiowc_addons_for product_id="123"] prints a read-only list of the add
 Table | Holds |
 {prefix}aiowc_addons | The add-on itself: name, label, field type, required and global flags, product and category targeting with exclusions, pricing, conditional rules, sort order, active flag. |
 {prefix}aiowc_addon_options | The choices belonging to a select, radio or multi-select add-on: value, label, its own price adjustment, sort order. |
-{prefix}aiowc_addon_values | One row per answer captured: the order and order item it belongs to, the add-on and its label at the time, the value and the price applied. |
+{prefix}aiowc_addon_uploads | Files not on an order yet: the address and when it was stored. |
 
-An answer stores addon_label alongside the add-on id, so renaming an add-on later does not rewrite what past orders say was bought.
+The order line keeps the add-on's label and the answer as text, so renaming an add-on later does not rewrite what past orders say was bought.
 
 ## Background jobs
 
 Hook | Interval | Work |
-aiowc_addons_cleanup_uploads | daily | Deletes captured values older than 7 days that never reached an order, and asks storage to delete the file. |
+aiowc_addons_cleanup_uploads | daily | Deletes files older than 30 days that never reached an order. |
 
 ## Action hooks for integrators
 
 Hook | Fired when |
-aiowc_fileshub_store | An upload is handed to file storage. |
-aiowc_fileshub_store_file | Filter — lets storage claim the upload and return its stored URL. |
-aiowc_fileshub_delete | The cleanup job discards an abandoned upload. |
 aiowc_track_event | The module is enabled or disabled, and after each cleanup run. |
 
 ## Entitlement limits
 
-addons is an on/off grant with no cap on the number of add-ons, options or captured values. The numeric limits are store settings — the upload size — plus the rate limit on the two public reads.
+addons is an on/off grant with no cap on the number of add-ons or options. The numeric limits are store settings — the upload size — plus the rate limit on the two public reads.
 
 ## Health check
 
@@ -20770,20 +20759,7 @@ routes ( for-product , calculate-price ) now refuse with addons_disabled while t
 admin routes stay reachable on purpose — they are how the module is turned back on, and a switch that
 disabled its own off-switch could not be undone.
 
-- The cleanup job's 7-day retention is a constant in the job, not a setting.
-
-## Changed on 2026-09-13
-
-This page previously recorded that allow_file_upload hid the field without closing the route , so a
-request posted directly to /addons/upload was accepted with the setting off. The setting is now checked
-in the route's permission callback, which refuses with addon_upload_disabled before any file is read or
-stored — so it fails closed, and hiding the input is no longer the only thing standing between the
-setting and an upload.
-
-An earlier version of this page, published the same day, then recorded that the two public read routes kept
-answering while enable_addons was off. They now refuse with addons_disabled , for the same reason: a
-module's own switch should govern what the server answers, not only what the storefront draws. The admin
-routes are deliberately exempt.
+- The cleanup job's 30-day retention is a constant in the job, not a setting.
 
 Edit this page
 Last updated on Dec 21, 2026
@@ -21225,6 +21201,13 @@ Around that sit the mechanics a real auction needs: a reserve price that must be
 When an auction ends, a winner is resolved, given a payment window and reminded; if they do not pay, the runner-up can be offered a second chance and the auction can be relisted.
 
 It is for stores selling by competitive bidding.
+
+## How a new bid reaches an open page
+
+With a push service connected ( Auctions → Settings → Live updates , shared with
+Live Chat ), a bid shows on every open auction page within a second or so. The service is
+told only that the auction changed. It never gets the bid or the bidder. Without one, the page reads the auction when a
+shopper opens it, comes back to it or places a bid.
 
 ## Availability
 
@@ -25551,8 +25534,7 @@ Source: https://empora-docs.aoneahsan.com/modules/reference/livechat/
 
 Live Chat handles customer support conversations inside WordPress rather than through a third-party chat
 service. Visitors open a chat from a storefront widget; staff answer it from the plugin's admin screen.
-Messages are delivered by polling, not by a websocket, so no external realtime service is involved, and a
-conversation stays on the site. The one exception is the offline form: its messages are emailed to offline_email ,
+A conversation stays in your site's own database. The one exception is the offline form: its messages are emailed to offline_email ,
 or to the site's admin address when that is empty.
 
 It is a premium module. Enable it from Empora → Modules once your licence includes livechat ; enabling
@@ -25560,6 +25542,17 @@ it creates its three tables and writes the default settings.
 
 Chats here start and stay on your site. To message customers on WhatsApp, with your own Business account, use
 WhatsApp Cloud Messaging .
+
+## How a new message arrives
+
+- With a push service connected (Pusher Channels, Ably or a Soketi server of your own, under Live Chat →
+Settings → Live updates ), a message appears on the other side within a second or so. The service is told only that a
+chat changed. It never gets the message, a name or an address.
+
+- With none connected , each side sees new messages when it sends one, opens the chat or comes back to the page. A
+reply is also emailed to a visitor who left an address.
+
+Auctions use the same connection.
 
 ## Availability
 
@@ -25581,8 +25574,6 @@ Taken from the module class and its services:
 online/offline status.
 
 - Session assignment: an agent claims a pending session, and can transfer it to another agent.
-
-- Message polling from both sides, with a configurable poll interval.
 
 - An offline form that captures a message when no agent is available.
 
@@ -25613,7 +25604,6 @@ auto_popup_delay | 0 | Seconds before the widget opens by itself; 0 disables it 
 require_email | false | Whether a visitor must supply an email address to start a chat |
 enable_file_upload | true | Whether attachments are accepted on a session |
 max_file_size | 5 | Attachment size limit in megabytes |
-poll_interval | 3000 | Milliseconds between message polls |
 session_retention_days | 90 | Age at which closed sessions become eligible for cleanup |
 inactive_timeout_minutes | 30 | Idle time after which a session is closed by the timeout job |
 
@@ -29530,9 +29520,8 @@ reports on.
 The Size Guide tab has two tabs, Guides and Settings . Guides lists the store's size guides.
 Add size guide creates one: a name, the category it Applies to (0 applies the guide to every product)
 and whether it is Active ; an inactive guide stays saved but is not shown to shoppers. Edit changes those
-details, Chart shows the guide's measurement rows in either unit system, and Delete removes it. The rows
-themselves are set through the rows field of the create and update routes below; the admin screen has no row
-editor. Settings holds the options below, including the Default units .
+details, View chart shows the guide's measurement rows in either unit system, and Edit rows there adds, renames, reorders and removes sizes and measurements, and Delete removes it. You can paste a block of cells
+from a spreadsheet into the rows. Settings holds the options below, including the Default units .
 
 ## Settings
 
@@ -31243,7 +31232,7 @@ Stored in the bundled option row aiowc_tx_settings .
 Stored key | Default | Meaning |
 enable_engine | true | Registers the cart, checkout and My Account handlers. Off means none of them are constructed. |
 eu_reverse_charge | false | Allow reverse charge for cross-border EU customers with an approved VAT certificate. |
-store_country | '' | The store's own ISO country code, used to decide "cross-border". Blank falls back to WooCommerce's base country in the admin copy. |
+store_country | '' | The store's own ISO country code, used to decide "cross-border". Blank means WooCommerce's base country. |
 auto_exempt_roles | [] | WordPress roles that are exempt without submitting a certificate. |
 enable_reports | true | Whether the monthly report job produces anything. |
 
@@ -31273,7 +31262,7 @@ Reverse charge applies only when all of the following hold, and it is checked on
 
 - eu_reverse_charge is on;
 
-- store_country is set and is an EU member state;
+- the store country ( store_country , or WooCommerce's base country when it is blank) is an EU member state;
 
 - the customer's country is an EU member state and is not the store's country;
 
@@ -31355,7 +31344,7 @@ tax-advanced is an on/off grant with no numeric cap. The one bound in the module
 - Monthly reports are stored one option row per month ( aiowc_tx_report_YYYY_MM ) with no index of what exists; GET /tax/report is asked for a specific year and month.
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -32700,22 +32689,10 @@ Customer personal data, order details, your product catalogue, and store setting
 
 - Opt-out: don't enter a licence key. With no key, the plugin makes no calls here and the free core works fully.
 
-## 2. File / media uploads (premium features only)
+## 2. Files stay on your site
 
-- Endpoint: https://fileshub.zaions.com
-
-- What: FilesHub — a sister product operated by Zaions , the same organisation that
-publishes Empora, not a third-party vendor. It holds media a premium module generates or that
-an admin uploads.
-
-- When: only when an admin uses a feature that uploads media — PDF invoices, gift-card images, or
-import/export attachments. Nothing is uploaded in the free core, and nothing is uploaded in the
-background.
-
-- Data sent: the file you choose to upload, plus an authentication token identifying the site. No
-customer records and no order data are sent by this path.
-
-- Opt-out: do not enable the premium modules that upload files. They are off by default.
+Invoices the plugin makes, and the files shoppers attach to a product, are kept in your site's own uploads folder. The
+plugin sends no file to us or to a storage service.
 
 ### The website's white-label and verify pages
 
@@ -32735,6 +32712,7 @@ Klaviyo | a.klaviyo.com | Customer + order events. |
 Google Listings & Ads | Google | Product feed sync. |
 Multi-Currency rates | exchangerate-api.com / openexchangerates.org | Currency code list only — no store data. |
 Social Login | OAuth providers | Standard OAuth handshake when a customer chooses it. |
+Live updates | Pusher Channels, Ably or your Soketi server | A signal that a chat or an auction changed: no message, bid or name. A visitor's browser connects to it, so it sees their IP address. |
 SMS | Twilio (etc.) | Message body + recipient phone, only when SMS is enabled. |
 
 ## 4. Telemetry & analytics
