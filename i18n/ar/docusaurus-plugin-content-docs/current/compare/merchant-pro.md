@@ -1,7 +1,7 @@
 ---
 id: merchant-pro
 title: "الانتقال من ⁦Merchant Pro (aThemes)⁩ إلى Empora"
-description: "أوجه الاختلاف بين ⁦Merchant Pro (aThemes)⁩ وEmpora، بأسعار قرأناها في صفحاتهم بتاريخ 2026-12-08، وخطوات نقل متجر WooCommerce إليها."
+description: "أوجه الاختلاف بين ⁦Merchant Pro (aThemes)⁩ وEmpora، بأسعار قرأناها في صفحاتهم بتاريخ 2026-12-22، وخطوات نقل متجر WooCommerce إليها."
 sidebar_position: 6
 keywords:
   - merchant pro alternative
@@ -10,7 +10,7 @@ keywords:
 
 إضافة وحدات من aThemes تركّز على رفع التحويل، يصفها موقعها بأنها 45 أداة WooCommerce أو أكثر في إضافة واحدة.
 
-**آخر تحقق في 2026-12-08.** <a href="https://athemes.com/merchant/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/merchant-pro).
+**آخر تحقق في 2026-12-22.** <a href="https://athemes.com/merchant/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/merchant-pro).
 
 ## التكلفة لديهم {#what-it-costs-there}
 

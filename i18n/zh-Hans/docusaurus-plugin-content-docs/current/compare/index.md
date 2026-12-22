@@ -8,7 +8,7 @@ sidebar_position: 1
 
 下面每个页面都会说明：对方产品的价格、各项功能在 Empora 中对应的模块、迁移步骤，以及什么情况下对方产品是更好的选择。
 
-**最后核对：2026-12-08**。价格和功能均取自各厂商自己的页面，每一项都链接到我们读取它的位置。完整对比见 [Empora 网站](https://empora.aoneahsan.com/compare)。
+**最后核对：2026-12-22**。价格和功能均取自各厂商自己的页面，每一项都链接到我们读取它的位置。完整对比见 [Empora 网站](https://empora.aoneahsan.com/compare)。
 
 - [Booster for WooCommerce](/compare/booster-for-woocommerce)：一款历史悠久的一体化插件，在 WordPress.org 上有免费核心版，另有 Elite 版，开发商称其包含 140 个以上的模块。
 - [WooCommerce.com 扩展（逐个购买）](/compare/woocommerce-marketplace-extensions)：官方途径，每项功能都是 WooCommerce 市场中一个单独付费的扩展，各有年度许可证。

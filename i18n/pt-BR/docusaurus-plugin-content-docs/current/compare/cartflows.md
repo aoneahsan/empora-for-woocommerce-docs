@@ -1,7 +1,7 @@
 ---
 id: cartflows
 title: "Migrar do CartFlows para o Empora"
-description: "As diferenças entre o CartFlows e o Empora, com preços lidos nas páginas deles em 2026-12-08, e os passos para migrar uma loja WooCommerce."
+description: "As diferenças entre o CartFlows e o Empora, com preços lidos nas páginas deles em 2026-12-22, e os passos para migrar uma loja WooCommerce."
 sidebar_position: 5
 keywords:
   - cartflows alternative
@@ -10,7 +10,7 @@ keywords:
 
 Um criador de funis para WooCommerce cujo plano mais alto traz junto um plugin de carrinho abandonado, carrinho e cupons.
 
-**Última conferência em 2026-12-08.** <a href="https://cartflows.com/" rel="noopener noreferrer nofollow" target="_blank">Confira o site deles você mesmo</a>. A tabela lado a lado está no [site do Empora](https://empora.aoneahsan.com/compare/cartflows).
+**Última conferência em 2026-12-22.** <a href="https://cartflows.com/" rel="noopener noreferrer nofollow" target="_blank">Confira o site deles você mesmo</a>. A tabela lado a lado está no [site do Empora](https://empora.aoneahsan.com/compare/cartflows).
 
 ## Quanto custa lá {#what-it-costs-there}
 

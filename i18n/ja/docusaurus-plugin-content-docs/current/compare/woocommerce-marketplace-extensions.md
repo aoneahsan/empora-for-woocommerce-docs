@@ -1,7 +1,7 @@
 ---
 id: woocommerce-marketplace-extensions
 title: "WooCommerce.com の拡張機能（個別購入）から Empora への移行"
-description: "WooCommerce.com の拡張機能（個別購入）と Empora の違いを、2026-12-08 に相手のページで読み取った価格とともに説明し、WooCommerce ストアを移行する手順を紹介します。"
+description: "WooCommerce.com の拡張機能（個別購入）と Empora の違いを、2026-12-22 に相手のページで読み取った価格とともに説明し、WooCommerce ストアを移行する手順を紹介します。"
 sidebar_position: 3
 keywords:
   - woocommerce.com extensions alternative
@@ -10,7 +10,7 @@ keywords:
 
 公式の方法です。機能ごとに WooCommerce マーケットプレイスの有料拡張機能を1つずつ購入し、それぞれに年間ライセンスがあります。
 
-**最終確認：2026-12-08。** <a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://empora.aoneahsan.com/compare/woocommerce-marketplace-extensions) にあります。
+**最終確認：2026-12-22。** <a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://empora.aoneahsan.com/compare/woocommerce-marketplace-extensions) にあります。
 
 ## 相手側の価格 {#what-it-costs-there}
 

@@ -1,7 +1,7 @@
 ---
 id: wpswings-bundle
 title: "Cómo pasar del paquete de WPSwings a Empora"
-description: "En qué se diferencian el paquete de WPSwings y Empora, con precios tomados de sus páginas el 2026-12-08, y los pasos para pasar una tienda WooCommerce a Empora."
+description: "En qué se diferencian el paquete de WPSwings y Empora, con precios tomados de sus páginas el 2026-12-22, y los pasos para pasar una tienda WooCommerce a Empora."
 sidebar_position: 13
 keywords:
   - wpswings bundle alternative
@@ -10,7 +10,7 @@ keywords:
 
 Un proveedor de plugins que vende suscripciones, tarjetas de regalo, puntos, monederos, devoluciones y embudos de ventas adicionales como plugins Pro separados, y los agrupa en paquetes de oferta.
 
-**Última comprobación: 2026-12-08.** <a href="https://wpswings.com/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en el sitio de WPSwings</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://empora.aoneahsan.com/compare/wpswings-bundle).
+**Última comprobación: 2026-12-22.** <a href="https://wpswings.com/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en el sitio de WPSwings</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://empora.aoneahsan.com/compare/wpswings-bundle).
 
 ## Cuánto cuesta el paquete de WPSwings {#what-it-costs-there}
 

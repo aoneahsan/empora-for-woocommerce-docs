@@ -1,7 +1,7 @@
 ---
 id: yith-plugins
 title: "Переход с плагинов YITH (покупка по одному) на Empora"
-description: "Чем различаются плагины YITH (покупка по одному) и Empora: цены с их страниц на 2026-12-08 и порядок переноса магазина WooCommerce."
+description: "Чем различаются плагины YITH (покупка по одному) и Empora: цены с их страниц на 2026-12-22 и порядок переноса магазина WooCommerce."
 sidebar_position: 14
 keywords:
   - yith plugins alternative
@@ -10,12 +10,12 @@ keywords:
 
 Большой каталог плагинов WooCommerce, каждый под одну задачу и с лицензией на год; набор YITH Club, по собственному объявлению разработчика, закрыт для новых клиентов.
 
-**Проверено 2026-12-08.** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/yith-plugins).
+**Проверено 2026-12-22.** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/yith-plugins).
 
 ## Сколько это стоит у них {#what-it-costs-there}
 
-- **YITH WooCommerce Subscription: 199.99 в год.** 1 год обновлений и поддержки. На странице напечатан $, а в структурированных данных — EUR. <a href="https://yithemes.com/themes/plugins/yith-woocommerce-subscription/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
-- **YITH WooCommerce Wishlist (premium): 99,99 $ в год.** 1 год обновлений и поддержки. Есть бесплатная версия. <a href="https://yithemes.com/themes/plugins/yith-woocommerce-wishlist/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **YITH WooCommerce Subscription: 229,99 $ в год.** 1 год обновлений и поддержки. <a href="https://yithemes.com/themes/plugins/yith-woocommerce-subscription/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
+- **YITH WooCommerce Wishlist (premium): 114,99 $ в год.** 1 год обновлений и поддержки. Есть бесплатная версия. <a href="https://yithemes.com/themes/plugins/yith-woocommerce-wishlist/" rel="noopener noreferrer nofollow" target="_blank">Где мы это прочитали</a>.
 
 Тарифы самого Empora — на [странице цен](/pricing).
 

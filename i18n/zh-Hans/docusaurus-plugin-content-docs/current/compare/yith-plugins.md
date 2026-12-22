@@ -1,7 +1,7 @@
 ---
 id: yith-plugins
 title: "从 YITH 插件（逐个购买）迁移到 Empora"
-description: "YITH 插件（逐个购买）与 Empora 的区别、2026-12-08 从其页面读取的价格，以及把 WooCommerce 商店迁移过来的步骤。"
+description: "YITH 插件（逐个购买）与 Empora 的区别、2026-12-22 从其页面读取的价格，以及把 WooCommerce 商店迁移过来的步骤。"
 sidebar_position: 14
 keywords:
   - yith plugins alternative
@@ -10,12 +10,12 @@ keywords:
 
 一个庞大的单一功能 WooCommerce 插件目录，每款插件按年授权；按开发商自己的公告，YITH Club 套装已不再接受新客户。
 
-**最后核对：2026-12-08**。<a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://empora.aoneahsan.com/compare/yith-plugins)。
+**最后核对：2026-12-22**。<a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://empora.aoneahsan.com/compare/yith-plugins)。
 
 ## YITH 插件（逐个购买）的价格 {#what-it-costs-there}
 
-- **YITH WooCommerce Subscription：每年 199.99**。1 年更新和支持。页面上标的是 $，其结构化数据写的是 EUR。<a href="https://yithemes.com/themes/plugins/yith-woocommerce-subscription/" rel="noopener noreferrer nofollow" target="_blank">信息来源</a>。
-- **YITH WooCommerce Wishlist (premium)：每年 $99.99**。1 年更新和支持。另有免费版。<a href="https://yithemes.com/themes/plugins/yith-woocommerce-wishlist/" rel="noopener noreferrer nofollow" target="_blank">信息来源</a>。
+- **YITH WooCommerce Subscription：每年 $229.99**。1 年更新和支持。<a href="https://yithemes.com/themes/plugins/yith-woocommerce-subscription/" rel="noopener noreferrer nofollow" target="_blank">信息来源</a>。
+- **YITH WooCommerce Wishlist (premium)：每年 $114.99**。1 年更新和支持。另有免费版。<a href="https://yithemes.com/themes/plugins/yith-woocommerce-wishlist/" rel="noopener noreferrer nofollow" target="_blank">信息来源</a>。
 
 Empora 自己的套餐见[价格页面](/pricing)。
 

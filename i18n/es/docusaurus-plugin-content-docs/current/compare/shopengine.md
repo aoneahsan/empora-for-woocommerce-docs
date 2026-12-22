@@ -1,7 +1,7 @@
 ---
 id: shopengine
 title: "Cómo pasar de ShopEngine (Wpmet) a Empora"
-description: "En qué se diferencian ShopEngine (Wpmet) y Empora, con precios tomados de sus páginas el 2026-12-08, y los pasos para pasar una tienda WooCommerce a Empora."
+description: "En qué se diferencian ShopEngine (Wpmet) y Empora, con precios tomados de sus páginas el 2026-12-22, y los pasos para pasar una tienda WooCommerce a Empora."
 sidebar_position: 7
 keywords:
   - shopengine alternative
@@ -10,14 +10,14 @@ keywords:
 
 Un constructor y plugin de módulos para WooCommerce en Elementor, de Wpmet, con un nivel gratuito y licencias anuales o de por vida.
 
-**Última comprobación: 2026-12-08.** <a href="https://wpmet.com/plugin/shopengine/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en el sitio de Wpmet</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://empora.aoneahsan.com/compare/shopengine).
+**Última comprobación: 2026-12-22.** <a href="https://wpmet.com/plugin/shopengine/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en el sitio de Wpmet</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://empora.aoneahsan.com/compare/shopengine).
 
 ## Cuánto cuesta ShopEngine (Wpmet) {#what-it-costs-there}
 
-- **Single (1 site): $50 al año.** 1 sitio, 1 año de actualizaciones. La página también muestra $59. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Dónde lo leímos</a>.
-- **5 Sites: $111 al año.** 5 sitios, 1 año de actualizaciones. La página también muestra $149. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Dónde lo leímos</a>.
+- **Single (1 site): $53 al año.** 1 sitio, 1 año de actualizaciones. La página también muestra $59. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Dónde lo leímos</a>.
+- **5 Sites: $119 al año.** 5 sitios, 1 año de actualizaciones. La página también muestra $149. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Dónde lo leímos</a>.
 - **Unlimited: $194 al año.** Sitios ilimitados, 1 año de actualizaciones. La página también muestra $299. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Dónde lo leímos</a>.
-- **Single - Lifetime: $127 en un solo pago.** 1 sitio, compra única. La página también muestra $149. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Dónde lo leímos</a>.
+- **Single - Lifetime: $134 en un solo pago.** 1 sitio, compra única. La página también muestra $149. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">Dónde lo leímos</a>.
 
 Los planes de Empora están en la [página de precios](/pricing).
 

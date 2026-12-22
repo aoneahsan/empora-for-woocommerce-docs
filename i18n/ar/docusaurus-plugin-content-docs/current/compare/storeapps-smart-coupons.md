@@ -1,7 +1,7 @@
 ---
 id: storeapps-smart-coupons
 title: "الانتقال من StoreApps Smart Coupons إلى Empora"
-description: "أوجه الاختلاف بين StoreApps Smart Coupons وEmpora، بأسعار قرأناها في صفحاتهم بتاريخ 2026-12-08، وخطوات نقل متجر WooCommerce إليها."
+description: "أوجه الاختلاف بين StoreApps Smart Coupons وEmpora، بأسعار قرأناها في صفحاتهم بتاريخ 2026-12-22، وخطوات نقل متجر WooCommerce إليها."
 sidebar_position: 10
 keywords:
   - storeapps smart coupons alternative
@@ -10,7 +10,7 @@ keywords:
 
 تبيع StoreApps 29 إضافة لـ WooCommerce، معظمها منفردة؛ وSmart Coupons هي الإضافة التي يشتريها المتجر لبطاقات الهدايا ورصيد المتجر وعروض «اشترِ واحدًا واحصل على آخر».
 
-**آخر تحقق في 2026-12-08.** <a href="https://www.storeapps.org/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/storeapps-smart-coupons).
+**آخر تحقق في 2026-12-22.** <a href="https://www.storeapps.org/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/storeapps-smart-coupons).
 
 ## التكلفة لديهم {#what-it-costs-there}
 

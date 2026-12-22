@@ -1,7 +1,7 @@
 ---
 id: barn2-all-access
 title: "Passer de Barn2 All Access Pass à Empora"
-description: "En quoi Barn2 All Access Pass et Empora diffèrent, avec les prix relevés sur leurs pages le 2026-12-08, et les étapes pour faire passer une boutique WooCommerce à Empora."
+description: "En quoi Barn2 All Access Pass et Empora diffèrent, avec les prix relevés sur leurs pages le 2026-12-22, et les étapes pour faire passer une boutique WooCommerce à Empora."
 sidebar_position: 12
 keywords:
   - barn2 all access pass alternative
@@ -10,7 +10,7 @@ keywords:
 
 Un pass annuel pour toutes les extensions de Barn2 (19 listées), dont les tableaux de produits, les filtres, l’aperçu rapide, les remises et la commande pour restaurants.
 
-**Dernière vérification le 2026-12-08.** <a href="https://barn2.com/" rel="noopener noreferrer nofollow" target="_blank">Vérifiez vous-même sur leur site</a>. Le tableau côte à côte se trouve sur le [site d’Empora](https://empora.aoneahsan.com/compare/barn2-all-access).
+**Dernière vérification le 2026-12-22.** <a href="https://barn2.com/" rel="noopener noreferrer nofollow" target="_blank">Vérifiez vous-même sur leur site</a>. Le tableau côte à côte se trouve sur le [site d’Empora](https://empora.aoneahsan.com/compare/barn2-all-access).
 
 ## Ce que cela coûte chez eux {#what-it-costs-there}
 

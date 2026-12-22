@@ -1,7 +1,7 @@
 ---
 id: barn2-all-access
 title: "Barn2 All Access Pass から Empora への移行"
-description: "Barn2 All Access Pass と Empora の違いを、2026-12-08 に相手のページで読み取った価格とともに説明し、WooCommerce ストアを移行する手順を紹介します。"
+description: "Barn2 All Access Pass と Empora の違いを、2026-12-22 に相手のページで読み取った価格とともに説明し、WooCommerce ストアを移行する手順を紹介します。"
 sidebar_position: 12
 keywords:
   - barn2 all access pass alternative
@@ -10,7 +10,7 @@ keywords:
 
 Barn2 のすべてのプラグイン（記載は19個）を使える年間パスで、商品テーブル、フィルター、クイックビュー、割引、レストランの注文受付が含まれます。
 
-**最終確認：2026-12-08。** <a href="https://barn2.com/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://empora.aoneahsan.com/compare/barn2-all-access) にあります。
+**最終確認：2026-12-22。** <a href="https://barn2.com/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://empora.aoneahsan.com/compare/barn2-all-access) にあります。
 
 ## 相手側の価格 {#what-it-costs-there}
 

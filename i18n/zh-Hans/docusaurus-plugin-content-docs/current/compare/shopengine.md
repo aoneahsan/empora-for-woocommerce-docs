@@ -1,7 +1,7 @@
 ---
 id: shopengine
 title: "从 ShopEngine (Wpmet) 迁移到 Empora"
-description: "ShopEngine (Wpmet) 与 Empora 的区别、2026-12-08 从其页面读取的价格，以及把 WooCommerce 商店迁移过来的步骤。"
+description: "ShopEngine (Wpmet) 与 Empora 的区别、2026-12-22 从其页面读取的价格，以及把 WooCommerce 商店迁移过来的步骤。"
 sidebar_position: 7
 keywords:
   - shopengine alternative
@@ -10,14 +10,14 @@ keywords:
 
 Wpmet 出品、面向 Elementor 的 WooCommerce 构建器和模块化插件，提供免费版以及年度或终身许可证。
 
-**最后核对：2026-12-08**。<a href="https://wpmet.com/plugin/shopengine/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://empora.aoneahsan.com/compare/shopengine)。
+**最后核对：2026-12-22**。<a href="https://wpmet.com/plugin/shopengine/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://empora.aoneahsan.com/compare/shopengine)。
 
 ## ShopEngine (Wpmet) 的价格 {#what-it-costs-there}
 
-- **Single (1 site)：每年 $50**。1 个网站，1 年更新。页面上还标有 $59。<a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">信息来源</a>。
-- **5 Sites：每年 $111**。5 个网站，1 年更新。页面上还标有 $149。<a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">信息来源</a>。
+- **Single (1 site)：每年 $53**。1 个网站，1 年更新。页面上还标有 $59。<a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">信息来源</a>。
+- **5 Sites：每年 $119**。5 个网站，1 年更新。页面上还标有 $149。<a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">信息来源</a>。
 - **Unlimited：每年 $194**。网站数量不限，1 年更新。页面上还标有 $299。<a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">信息来源</a>。
-- **Single - Lifetime：一次性 $127**。1 个网站，一次买断。页面上还标有 $149。<a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">信息来源</a>。
+- **Single - Lifetime：一次性 $134**。1 个网站，一次买断。页面上还标有 $149。<a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">信息来源</a>。
 
 Empora 自己的套餐见[价格页面](/pricing)。
 

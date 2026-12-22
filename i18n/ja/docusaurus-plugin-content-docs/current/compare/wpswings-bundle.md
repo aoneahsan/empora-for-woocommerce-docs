@@ -1,7 +1,7 @@
 ---
 id: wpswings-bundle
 title: "WPSwings のバンドルから Empora への移行"
-description: "WPSwings のバンドルと Empora の違いを、2026-12-08 に相手のページで読み取った価格とともに説明し、WooCommerce ストアを移行する手順を紹介します。"
+description: "WPSwings のバンドルと Empora の違いを、2026-12-22 に相手のページで読み取った価格とともに説明し、WooCommerce ストアを移行する手順を紹介します。"
 sidebar_position: 13
 keywords:
   - wpswings bundle alternative
@@ -10,7 +10,7 @@ keywords:
 
 サブスクリプション、ギフトカード、ポイント、ウォレット、返品管理（RMA）、アップセルファネルを別々の Pro プラグインとして販売し、それらを特典バンドルにまとめているプラグインベンダーです。
 
-**最終確認：2026-12-08。** <a href="https://wpswings.com/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://empora.aoneahsan.com/compare/wpswings-bundle) にあります。
+**最終確認：2026-12-22。** <a href="https://wpswings.com/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://empora.aoneahsan.com/compare/wpswings-bundle) にあります。
 
 ## 相手側の価格 {#what-it-costs-there}
 

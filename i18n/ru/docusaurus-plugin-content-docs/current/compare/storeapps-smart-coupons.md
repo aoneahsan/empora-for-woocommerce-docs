@@ -1,7 +1,7 @@
 ---
 id: storeapps-smart-coupons
 title: "Переход со StoreApps Smart Coupons на Empora"
-description: "Чем различаются StoreApps Smart Coupons и Empora: цены с их страниц на 2026-12-08 и порядок переноса магазина WooCommerce."
+description: "Чем различаются StoreApps Smart Coupons и Empora: цены с их страниц на 2026-12-22 и порядок переноса магазина WooCommerce."
 sidebar_position: 10
 keywords:
   - storeapps smart coupons alternative
@@ -10,7 +10,7 @@ keywords:
 
 StoreApps продаёт 29 плагинов для WooCommerce, в основном по одному; Smart Coupons магазины покупают ради подарочных карт, бонусного баланса и предложений «купи один — получи второй».
 
-**Проверено 2026-12-08.** <a href="https://www.storeapps.org/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/storeapps-smart-coupons).
+**Проверено 2026-12-22.** <a href="https://www.storeapps.org/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/storeapps-smart-coupons).
 
 ## Сколько это стоит у них {#what-it-costs-there}
 

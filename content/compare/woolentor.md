@@ -1,7 +1,7 @@
 ---
 id: woolentor
 title: "Moving from WooLentor (ShopLentor) to Empora"
-description: "How WooLentor (ShopLentor) and Empora differ, with prices read from their pages on 2026-12-08, and the steps for moving a WooCommerce store across."
+description: "How WooLentor (ShopLentor) and Empora differ, with prices read from their pages on 2026-12-22, and the steps for moving a WooCommerce store across."
 sidebar_position: 8
 keywords:
   - woolentor alternative
@@ -10,7 +10,7 @@ keywords:
 
 A WooCommerce module and page-builder plugin with a free tier and a Pro tier sold by site count.
 
-**Last checked 2026-12-08.** <a href="https://woolentor.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/woolentor).
+**Last checked 2026-12-22.** <a href="https://woolentor.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/woolentor).
 
 ## What it costs there {#what-it-costs-there}
 

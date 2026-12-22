@@ -1,7 +1,7 @@
 ---
 id: webtoffee-bundles
 title: "从 WebToffee 套装迁移到 Empora"
-description: "WebToffee 套装与 Empora 的区别、2026-12-08 从其页面读取的价格，以及把 WooCommerce 商店迁移过来的步骤。"
+description: "WebToffee 套装与 Empora 的区别、2026-12-22 从其页面读取的价格，以及把 WooCommerce 商店迁移过来的步骤。"
 sidebar_position: 9
 keywords:
   - webtoffee bundles alternative
@@ -10,7 +10,7 @@ keywords:
 
 一家插件开发商，其优惠套装把发票、优惠券、礼品卡和导入导出插件打包销售；每款插件仍是单网站许可证。
 
-**最后核对：2026-12-08**。<a href="https://www.webtoffee.com/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://empora.aoneahsan.com/compare/webtoffee-bundles)。
+**最后核对：2026-12-22**。<a href="https://www.webtoffee.com/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://empora.aoneahsan.com/compare/webtoffee-bundles)。
 
 ## WebToffee 套装的价格 {#what-it-costs-there}
 

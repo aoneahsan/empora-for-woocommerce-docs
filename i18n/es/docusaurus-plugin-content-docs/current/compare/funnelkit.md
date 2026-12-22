@@ -1,7 +1,7 @@
 ---
 id: funnelkit
 title: "Cómo pasar de FunnelKit a Empora"
-description: "En qué se diferencian FunnelKit y Empora, con precios tomados de sus páginas el 2026-12-08, y los pasos para pasar una tienda WooCommerce a Empora."
+description: "En qué se diferencian FunnelKit y Empora, con precios tomados de sus páginas el 2026-12-22, y los pasos para pasar una tienda WooCommerce a Empora."
 sidebar_position: 4
 keywords:
   - funnelkit alternative
@@ -10,7 +10,7 @@ keywords:
 
 Una suite de pago, embudos y automatización de marketing para WooCommerce, vendida en planes anuales según la cantidad de sitios.
 
-**Última comprobación: 2026-12-08.** <a href="https://funnelkit.com/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en el sitio de FunnelKit</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://empora.aoneahsan.com/compare/funnelkit).
+**Última comprobación: 2026-12-22.** <a href="https://funnelkit.com/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en el sitio de FunnelKit</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://empora.aoneahsan.com/compare/funnelkit).
 
 ## Cuánto cuesta FunnelKit {#what-it-costs-there}
 

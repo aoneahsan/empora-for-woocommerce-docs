@@ -1,7 +1,7 @@
 ---
 id: cartflows
 title: "Moving from CartFlows to Empora"
-description: "CartFlows is a funnel builder; with prices read from their pages on 2026-12-08, here is which Empora module takes each job and how to move a store across."
+description: "CartFlows is a funnel builder; with prices read from their pages on 2026-12-22, here is which Empora module takes each job and how to move a store across."
 sidebar_position: 5
 keywords:
   - cartflows alternative
@@ -10,7 +10,7 @@ keywords:
 
 A funnel builder for WooCommerce whose top plan bundles a cart-abandonment, cart and coupons plugin alongside it.
 
-**Last checked 2026-12-08.** <a href="https://cartflows.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/cartflows).
+**Last checked 2026-12-22.** <a href="https://cartflows.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/cartflows).
 
 ## What it costs there {#what-it-costs-there}
 

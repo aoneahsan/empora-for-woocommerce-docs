@@ -1,7 +1,7 @@
 ---
 id: webtoffee-bundles
 title: "Migrar dos pacotes da WebToffee para o Empora"
-description: "As diferenças entre os pacotes da WebToffee e o Empora, com preços lidos nas páginas deles em 2026-12-08, e os passos para migrar uma loja WooCommerce."
+description: "As diferenças entre os pacotes da WebToffee e o Empora, com preços lidos nas páginas deles em 2026-12-22, e os passos para migrar uma loja WooCommerce."
 sidebar_position: 9
 keywords:
   - webtoffee bundles alternative
@@ -10,7 +10,7 @@ keywords:
 
 Um fornecedor de plugins cujos pacotes juntam com desconto os plugins de faturamento, cupons, vales-presente e importação e exportação; cada plugin mantém uma licença para um site.
 
-**Última conferência em 2026-12-08.** <a href="https://www.webtoffee.com/" rel="noopener noreferrer nofollow" target="_blank">Confira o site deles você mesmo</a>. A tabela lado a lado está no [site do Empora](https://empora.aoneahsan.com/compare/webtoffee-bundles).
+**Última conferência em 2026-12-22.** <a href="https://www.webtoffee.com/" rel="noopener noreferrer nofollow" target="_blank">Confira o site deles você mesmo</a>. A tabela lado a lado está no [site do Empora](https://empora.aoneahsan.com/compare/webtoffee-bundles).
 
 ## Quanto custa lá {#what-it-costs-there}
 

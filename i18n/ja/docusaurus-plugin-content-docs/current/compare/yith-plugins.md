@@ -1,7 +1,7 @@
 ---
 id: yith-plugins
 title: "YITH のプラグイン（個別購入）から Empora への移行"
-description: "YITH のプラグイン（個別購入）と Empora の違いを、2026-12-08 に相手のページで読み取った価格とともに説明し、WooCommerce ストアを移行する手順を紹介します。"
+description: "YITH のプラグイン（個別購入）と Empora の違いを、2026-12-22 に相手のページで読み取った価格とともに説明し、WooCommerce ストアを移行する手順を紹介します。"
 sidebar_position: 14
 keywords:
   - yith plugins alternative
@@ -10,12 +10,12 @@ keywords:
 
 1つの機能に特化した WooCommerce プラグインの大きなカタログで、それぞれ1年間のライセンスです。YITH Club のバンドルは、ベンダー自身の告知により新規顧客の受け付けを終了しています。
 
-**最終確認：2026-12-08。** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://empora.aoneahsan.com/compare/yith-plugins) にあります。
+**最終確認：2026-12-22。** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://empora.aoneahsan.com/compare/yith-plugins) にあります。
 
 ## 相手側の価格 {#what-it-costs-there}
 
-- **YITH WooCommerce Subscription：199.99/年。** 1年間のアップデートとサポート。ページには $ と表記、構造化データでは EUR。<a href="https://yithemes.com/themes/plugins/yith-woocommerce-subscription/" rel="noopener noreferrer nofollow" target="_blank">情報の出典</a>。
-- **YITH WooCommerce Wishlist (premium)：$99.99/年。** 1年間のアップデートとサポート。無料版もあり。<a href="https://yithemes.com/themes/plugins/yith-woocommerce-wishlist/" rel="noopener noreferrer nofollow" target="_blank">情報の出典</a>。
+- **YITH WooCommerce Subscription：$229.99/年。** 1年間のアップデートとサポート。<a href="https://yithemes.com/themes/plugins/yith-woocommerce-subscription/" rel="noopener noreferrer nofollow" target="_blank">情報の出典</a>。
+- **YITH WooCommerce Wishlist (premium)：$114.99/年。** 1年間のアップデートとサポート。無料版もあり。<a href="https://yithemes.com/themes/plugins/yith-woocommerce-wishlist/" rel="noopener noreferrer nofollow" target="_blank">情報の出典</a>。
 
 Empora 自身のプランは [料金ページ](/pricing) にあります。
 

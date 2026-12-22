@@ -1,7 +1,7 @@
 ---
 id: merchant-free
 title: "Merchant (फ़्री, WordPress.org) से Empora पर आना"
-description: "Merchant (फ़्री, WordPress.org) और Empora में क्या फ़र्क है, 2026-12-08 को उनके पेजों से पढ़ी गई कीमतों के साथ, और WooCommerce स्टोर को Empora पर लाने के चरण।"
+description: "Merchant (फ़्री, WordPress.org) और Empora में क्या फ़र्क है, 2026-12-22 को उनके पेजों से पढ़ी गई कीमतों के साथ, और WooCommerce स्टोर को Empora पर लाने के चरण।"
 sidebar_position: 15
 keywords:
   - merchant alternative
@@ -10,7 +10,7 @@ keywords:
 
 इस तालिका का फ़्री विकल्प: aThemes का Merchant, 16 मॉड्यूल बिना किसी कीमत के, WordPress.org पर प्रकाशित।
 
-**आखिरी जांच 2026-12-08।** <a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://empora.aoneahsan.com/compare/merchant-free) पर है।
+**आखिरी जांच 2026-12-22।** <a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://empora.aoneahsan.com/compare/merchant-free) पर है।
 
 ## वहां कितना खर्च आता है {#what-it-costs-there}
 

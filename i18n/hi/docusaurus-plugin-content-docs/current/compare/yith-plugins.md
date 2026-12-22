@@ -1,7 +1,7 @@
 ---
 id: yith-plugins
 title: "YITH प्लगइन (एक-एक करके खरीदे गए) से Empora पर आना"
-description: "YITH प्लगइन (एक-एक करके खरीदे गए) और Empora में क्या फ़र्क है, 2026-12-08 को उनके पेजों से पढ़ी गई कीमतों के साथ, और WooCommerce स्टोर को Empora पर लाने के चरण।"
+description: "YITH प्लगइन (एक-एक करके खरीदे गए) और Empora में क्या फ़र्क है, 2026-12-22 को उनके पेजों से पढ़ी गई कीमतों के साथ, और WooCommerce स्टोर को Empora पर लाने के चरण।"
 sidebar_position: 14
 keywords:
   - yith plugins alternative
@@ -10,12 +10,12 @@ keywords:
 
 एक-एक काम वाले WooCommerce प्लगइन का बड़ा कैटलॉग, हर एक का एक साल का लाइसेंस; विक्रेता की अपनी घोषणा के अनुसार YITH Club बंडल नए ग्राहकों के लिए बंद है।
 
-**आखिरी जांच 2026-12-08।** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://empora.aoneahsan.com/compare/yith-plugins) पर है।
+**आखिरी जांच 2026-12-22।** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://empora.aoneahsan.com/compare/yith-plugins) पर है।
 
 ## वहां कितना खर्च आता है {#what-it-costs-there}
 
-- **YITH WooCommerce Subscription: 199.99 प्रति वर्ष।** 1 साल के अपडेट और सपोर्ट। पेज पर $ छपा है; उसका स्ट्रक्चर्ड डेटा EUR बताता है। <a href="https://yithemes.com/themes/plugins/yith-woocommerce-subscription/" rel="noopener noreferrer nofollow" target="_blank">यह हमने कहां पढ़ा</a>।
-- **YITH WooCommerce Wishlist (premium): $99.99 प्रति वर्ष।** 1 साल के अपडेट और सपोर्ट। फ़्री संस्करण भी है। <a href="https://yithemes.com/themes/plugins/yith-woocommerce-wishlist/" rel="noopener noreferrer nofollow" target="_blank">यह हमने कहां पढ़ा</a>।
+- **YITH WooCommerce Subscription: $229.99 प्रति वर्ष।** 1 साल के अपडेट और सपोर्ट। <a href="https://yithemes.com/themes/plugins/yith-woocommerce-subscription/" rel="noopener noreferrer nofollow" target="_blank">यह हमने कहां पढ़ा</a>।
+- **YITH WooCommerce Wishlist (premium): $114.99 प्रति वर्ष।** 1 साल के अपडेट और सपोर्ट। फ़्री संस्करण भी है। <a href="https://yithemes.com/themes/plugins/yith-woocommerce-wishlist/" rel="noopener noreferrer nofollow" target="_blank">यह हमने कहां पढ़ा</a>।
 
 Empora के अपने प्लान [प्राइसिंग पेज](/pricing) पर हैं।
 

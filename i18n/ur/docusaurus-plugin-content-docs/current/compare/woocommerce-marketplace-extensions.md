@@ -1,7 +1,7 @@
 ---
 id: woocommerce-marketplace-extensions
 title: "WooCommerce.com ایکسٹینشنز (ایک ایک کر کے خریدی گئیں) سے Empora پر منتقل ہونا"
-description: "WooCommerce.com ایکسٹینشنز (ایک ایک کر کے خریدی گئیں) اور Empora میں کیا فرق ہے، ⁦2026-12-08⁩ کو ان کے صفحات سے پڑھی گئی قیمتوں کے ساتھ، اور WooCommerce اسٹور کو منتقل کرنے کے مراحل۔"
+description: "WooCommerce.com ایکسٹینشنز (ایک ایک کر کے خریدی گئیں) اور Empora میں کیا فرق ہے، ⁦2026-12-22⁩ کو ان کے صفحات سے پڑھی گئی قیمتوں کے ساتھ، اور WooCommerce اسٹور کو منتقل کرنے کے مراحل۔"
 sidebar_position: 3
 keywords:
   - woocommerce.com extensions alternative
@@ -10,7 +10,7 @@ keywords:
 
 باضابطہ راستہ: ہر کام WooCommerce مارکیٹ پلیس کی ایک الگ پیڈ ایکسٹینشن ہے، اور ہر ایک کا اپنا سالانہ لائسنس۔
 
-**آخری جانچ ⁦2026-12-08⁩۔** <a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">ان کی سائٹ خود دیکھیں</a>۔ ساتھ ساتھ موازنے کا ٹیبل [Empora کی سائٹ](https://empora.aoneahsan.com/compare/woocommerce-marketplace-extensions) پر ہے۔
+**آخری جانچ ⁦2026-12-22⁩۔** <a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">ان کی سائٹ خود دیکھیں</a>۔ ساتھ ساتھ موازنے کا ٹیبل [Empora کی سائٹ](https://empora.aoneahsan.com/compare/woocommerce-marketplace-extensions) پر ہے۔
 
 ## وہاں قیمت کتنی ہے {#what-it-costs-there}
 

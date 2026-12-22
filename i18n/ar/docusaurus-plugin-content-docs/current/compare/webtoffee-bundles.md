@@ -1,7 +1,7 @@
 ---
 id: webtoffee-bundles
 title: "الانتقال من حزم WebToffee إلى Empora"
-description: "أوجه الاختلاف بين حزم WebToffee وEmpora، بأسعار قرأناها في صفحاتهم بتاريخ 2026-12-08، وخطوات نقل متجر WooCommerce إليها."
+description: "أوجه الاختلاف بين حزم WebToffee وEmpora، بأسعار قرأناها في صفحاتهم بتاريخ 2026-12-22، وخطوات نقل متجر WooCommerce إليها."
 sidebar_position: 9
 keywords:
   - webtoffee bundles alternative
@@ -10,7 +10,7 @@ keywords:
 
 مزوّد إضافات تجمع حزمه إضافاته للفواتير والقسائم وبطاقات الهدايا والاستيراد والتصدير بخصم؛ وتحتفظ كل إضافة بترخيص لموقع واحد.
 
-**آخر تحقق في 2026-12-08.** <a href="https://www.webtoffee.com/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/webtoffee-bundles).
+**آخر تحقق في 2026-12-22.** <a href="https://www.webtoffee.com/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/webtoffee-bundles).
 
 ## التكلفة لديهم {#what-it-costs-there}
 

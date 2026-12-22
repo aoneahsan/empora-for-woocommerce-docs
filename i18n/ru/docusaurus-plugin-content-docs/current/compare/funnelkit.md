@@ -1,7 +1,7 @@
 ---
 id: funnelkit
 title: "Переход с FunnelKit на Empora"
-description: "Чем различаются FunnelKit и Empora: цены с их страниц на 2026-12-08 и порядок переноса магазина WooCommerce."
+description: "Чем различаются FunnelKit и Empora: цены с их страниц на 2026-12-22 и порядок переноса магазина WooCommerce."
 sidebar_position: 4
 keywords:
   - funnelkit alternative
@@ -10,7 +10,7 @@ keywords:
 
 Набор для оформления заказа, воронок и автоматизации маркетинга в WooCommerce, который продаётся годовыми тарифами по числу сайтов.
 
-**Проверено 2026-12-08.** <a href="https://funnelkit.com/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/funnelkit).
+**Проверено 2026-12-22.** <a href="https://funnelkit.com/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/funnelkit).
 
 ## Сколько это стоит у них {#what-it-costs-there}
 

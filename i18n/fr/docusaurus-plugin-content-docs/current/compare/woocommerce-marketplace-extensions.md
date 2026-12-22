@@ -1,7 +1,7 @@
 ---
 id: woocommerce-marketplace-extensions
 title: "Passer des extensions WooCommerce.com (achetées une par une) à Empora"
-description: "En quoi les extensions WooCommerce.com (achetées une par une) et Empora diffèrent, avec les prix relevés sur leurs pages le 2026-12-08, et les étapes pour faire passer une boutique WooCommerce à Empora."
+description: "En quoi les extensions WooCommerce.com (achetées une par une) et Empora diffèrent, avec les prix relevés sur leurs pages le 2026-12-22, et les étapes pour faire passer une boutique WooCommerce à Empora."
 sidebar_position: 3
 keywords:
   - woocommerce.com extensions alternative
@@ -10,7 +10,7 @@ keywords:
 
 La voie officielle : chaque tâche est une extension payante distincte de la place de marché WooCommerce, chacune avec sa propre licence annuelle.
 
-**Dernière vérification le 2026-12-08.** <a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">Vérifiez vous-même sur leur site</a>. Le tableau côte à côte se trouve sur le [site d’Empora](https://empora.aoneahsan.com/compare/woocommerce-marketplace-extensions).
+**Dernière vérification le 2026-12-22.** <a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">Vérifiez vous-même sur leur site</a>. Le tableau côte à côte se trouve sur le [site d’Empora](https://empora.aoneahsan.com/compare/woocommerce-marketplace-extensions).
 
 ## Ce que cela coûte chez eux {#what-it-costs-there}
 

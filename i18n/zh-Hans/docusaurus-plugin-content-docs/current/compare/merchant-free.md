@@ -1,7 +1,7 @@
 ---
 id: merchant-free
 title: "从 Merchant（免费，WordPress.org）迁移到 Empora"
-description: "Merchant（免费，WordPress.org）与 Empora 的区别、2026-12-08 从其页面读取的价格，以及把 WooCommerce 商店迁移过来的步骤。"
+description: "Merchant（免费，WordPress.org）与 Empora 的区别、2026-12-22 从其页面读取的价格，以及把 WooCommerce 商店迁移过来的步骤。"
 sidebar_position: 15
 keywords:
   - merchant alternative
@@ -10,7 +10,7 @@ keywords:
 
 本表中的免费选项，即 aThemes 的 Merchant，免费提供 16 个模块，已在 WordPress.org 上架。
 
-**最后核对：2026-12-08**。<a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://empora.aoneahsan.com/compare/merchant-free)。
+**最后核对：2026-12-22**。<a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://empora.aoneahsan.com/compare/merchant-free)。
 
 ## Merchant（免费，WordPress.org）的价格 {#what-it-costs-there}
 

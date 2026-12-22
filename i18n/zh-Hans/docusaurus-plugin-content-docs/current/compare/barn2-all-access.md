@@ -1,7 +1,7 @@
 ---
 id: barn2-all-access
 title: "从 Barn2 All Access Pass 迁移到 Empora"
-description: "Barn2 All Access Pass 与 Empora 的区别、2026-12-08 从其页面读取的价格，以及把 WooCommerce 商店迁移过来的步骤。"
+description: "Barn2 All Access Pass 与 Empora 的区别、2026-12-22 从其页面读取的价格，以及把 WooCommerce 商店迁移过来的步骤。"
 sidebar_position: 12
 keywords:
   - barn2 all access pass alternative
@@ -10,7 +10,7 @@ keywords:
 
 一张年度通行证，可使用 Barn2 的所有插件（列出 19 款），包括商品表格、筛选、快速查看、折扣和餐厅点餐。
 
-**最后核对：2026-12-08**。<a href="https://barn2.com/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://empora.aoneahsan.com/compare/barn2-all-access)。
+**最后核对：2026-12-22**。<a href="https://barn2.com/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://empora.aoneahsan.com/compare/barn2-all-access)。
 
 ## Barn2 All Access Pass 的价格 {#what-it-costs-there}
 

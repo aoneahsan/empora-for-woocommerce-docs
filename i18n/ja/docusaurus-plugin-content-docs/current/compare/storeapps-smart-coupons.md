@@ -1,7 +1,7 @@
 ---
 id: storeapps-smart-coupons
 title: "StoreApps Smart Coupons から Empora への移行"
-description: "StoreApps Smart Coupons と Empora の違いを、2026-12-08 に相手のページで読み取った価格とともに説明し、WooCommerce ストアを移行する手順を紹介します。"
+description: "StoreApps Smart Coupons と Empora の違いを、2026-12-22 に相手のページで読み取った価格とともに説明し、WooCommerce ストアを移行する手順を紹介します。"
 sidebar_position: 10
 keywords:
   - storeapps smart coupons alternative
@@ -10,7 +10,7 @@ keywords:
 
 StoreApps は29の WooCommerce プラグインを、その多くを個別に販売しています。Smart Coupons は、ギフトカード、ストアクレジット、1つ買うと1つもらえる特典のためにストアが購入するプラグインです。
 
-**最終確認：2026-12-08。** <a href="https://www.storeapps.org/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://empora.aoneahsan.com/compare/storeapps-smart-coupons) にあります。
+**最終確認：2026-12-22。** <a href="https://www.storeapps.org/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://empora.aoneahsan.com/compare/storeapps-smart-coupons) にあります。
 
 ## 相手側の価格 {#what-it-costs-there}
 

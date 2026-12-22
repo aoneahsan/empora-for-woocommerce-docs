@@ -1,7 +1,7 @@
 ---
 id: webtoffee-bundles
 title: "WebToffee のバンドルから Empora への移行"
-description: "WebToffee のバンドルと Empora の違いを、2026-12-08 に相手のページで読み取った価格とともに説明し、WooCommerce ストアを移行する手順を紹介します。"
+description: "WebToffee のバンドルと Empora の違いを、2026-12-22 に相手のページで読み取った価格とともに説明し、WooCommerce ストアを移行する手順を紹介します。"
 sidebar_position: 9
 keywords:
   - webtoffee bundles alternative
@@ -10,7 +10,7 @@ keywords:
 
 請求書、クーポン、ギフトカード、インポート・エクスポートのプラグインを割引価格でまとめたバンドルを販売するプラグインベンダーです。各プラグインのライセンスは1サイト用のままです。
 
-**最終確認：2026-12-08。** <a href="https://www.webtoffee.com/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://empora.aoneahsan.com/compare/webtoffee-bundles) にあります。
+**最終確認：2026-12-22。** <a href="https://www.webtoffee.com/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://empora.aoneahsan.com/compare/webtoffee-bundles) にあります。
 
 ## 相手側の価格 {#what-it-costs-there}
 

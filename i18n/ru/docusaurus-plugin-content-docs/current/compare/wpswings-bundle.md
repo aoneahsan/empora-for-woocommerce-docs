@@ -1,7 +1,7 @@
 ---
 id: wpswings-bundle
 title: "Переход с набора WPSwings на Empora"
-description: "Чем различаются набор WPSwings и Empora: цены с их страниц на 2026-12-08 и порядок переноса магазина WooCommerce."
+description: "Чем различаются набор WPSwings и Empora: цены с их страниц на 2026-12-22 и порядок переноса магазина WooCommerce."
 sidebar_position: 13
 keywords:
   - wpswings bundle alternative
@@ -10,7 +10,7 @@ keywords:
 
 Разработчик плагинов, который продаёт подписки, подарочные карты, баллы, кошельки, RMA и воронки допродаж как отдельные плагины Pro и объединяет их в наборы-предложения.
 
-**Проверено 2026-12-08.** <a href="https://wpswings.com/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/wpswings-bundle).
+**Проверено 2026-12-22.** <a href="https://wpswings.com/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/wpswings-bundle).
 
 ## Сколько это стоит у них {#what-it-costs-there}
 

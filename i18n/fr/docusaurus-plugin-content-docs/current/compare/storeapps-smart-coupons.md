@@ -1,7 +1,7 @@
 ---
 id: storeapps-smart-coupons
 title: "Passer de StoreApps Smart Coupons à Empora"
-description: "En quoi StoreApps Smart Coupons et Empora diffèrent, avec les prix relevés sur leurs pages le 2026-12-08, et les étapes pour faire passer une boutique WooCommerce à Empora."
+description: "En quoi StoreApps Smart Coupons et Empora diffèrent, avec les prix relevés sur leurs pages le 2026-12-22, et les étapes pour faire passer une boutique WooCommerce à Empora."
 sidebar_position: 10
 keywords:
   - storeapps smart coupons alternative
@@ -10,7 +10,7 @@ keywords:
 
 StoreApps vend 29 extensions WooCommerce, la plupart à l’unité ; Smart Coupons est celle qu’une boutique achète pour les cartes cadeaux, l’avoir boutique et les offres « un acheté, un offert ».
 
-**Dernière vérification le 2026-12-08.** <a href="https://www.storeapps.org/" rel="noopener noreferrer nofollow" target="_blank">Vérifiez vous-même sur leur site</a>. Le tableau côte à côte se trouve sur le [site d’Empora](https://empora.aoneahsan.com/compare/storeapps-smart-coupons).
+**Dernière vérification le 2026-12-22.** <a href="https://www.storeapps.org/" rel="noopener noreferrer nofollow" target="_blank">Vérifiez vous-même sur leur site</a>. Le tableau côte à côte se trouve sur le [site d’Empora](https://empora.aoneahsan.com/compare/storeapps-smart-coupons).
 
 ## Ce que cela coûte chez eux {#what-it-costs-there}
 

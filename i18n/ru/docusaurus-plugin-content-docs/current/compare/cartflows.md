@@ -1,7 +1,7 @@
 ---
 id: cartflows
 title: "Переход с CartFlows на Empora"
-description: "Чем различаются CartFlows и Empora: цены с их страниц на 2026-12-08 и порядок переноса магазина WooCommerce."
+description: "Чем различаются CartFlows и Empora: цены с их страниц на 2026-12-22 и порядок переноса магазина WooCommerce."
 sidebar_position: 5
 keywords:
   - cartflows alternative
@@ -10,7 +10,7 @@ keywords:
 
 Конструктор воронок для WooCommerce, в старшем тарифе которого вместе с ним идёт плагин для брошенных корзин, корзины и купонов.
 
-**Проверено 2026-12-08.** <a href="https://cartflows.com/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/cartflows).
+**Проверено 2026-12-22.** <a href="https://cartflows.com/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/cartflows).
 
 ## Сколько это стоит у них {#what-it-costs-there}
 

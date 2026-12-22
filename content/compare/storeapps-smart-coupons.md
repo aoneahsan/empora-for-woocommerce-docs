@@ -1,7 +1,7 @@
 ---
 id: storeapps-smart-coupons
 title: "Moving from StoreApps Smart Coupons to Empora"
-description: "How StoreApps Smart Coupons and Empora differ, with prices read from their pages on 2026-12-08, and the steps for moving a WooCommerce store across."
+description: "How StoreApps Smart Coupons and Empora differ, with prices read from their pages on 2026-12-22, and the steps for moving a WooCommerce store across."
 sidebar_position: 10
 keywords:
   - storeapps smart coupons alternative
@@ -10,7 +10,7 @@ keywords:
 
 StoreApps sells 29 WooCommerce plugins, most of them one by one; Smart Coupons is the one a store buys for gift cards, store credit and buy-one-get-one offers.
 
-**Last checked 2026-12-08.** <a href="https://www.storeapps.org/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/storeapps-smart-coupons).
+**Last checked 2026-12-22.** <a href="https://www.storeapps.org/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/storeapps-smart-coupons).
 
 ## What it costs there {#what-it-costs-there}
 

@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Each page below says what the other product costs, where each job goes in Empora, the steps for moving across, and when the other product is the better choice.
 
-**Last checked 2026-12-08.** Prices and features come from each vendor's own pages, and every one links to where we read it. The full comparison is on the [Empora site](https://empora.aoneahsan.com/compare).
+**Last checked 2026-12-22.** Prices and features come from each vendor's own pages, and every one links to where we read it. The full comparison is on the [Empora site](https://empora.aoneahsan.com/compare).
 
 - [Booster for WooCommerce](/compare/booster-for-woocommerce): A long-running all-in-one plugin with a free core on WordPress.org and an Elite tier that the vendor counts at 140 or more modules.
 - [WooCommerce.com extensions (bought one by one)](/compare/woocommerce-marketplace-extensions): The official route: each job is a separate paid extension from the WooCommerce marketplace, each with its own yearly licence.

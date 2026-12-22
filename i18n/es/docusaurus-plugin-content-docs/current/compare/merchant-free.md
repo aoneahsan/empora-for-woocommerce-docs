@@ -1,7 +1,7 @@
 ---
 id: merchant-free
 title: "Cómo pasar de Merchant (gratuito, WordPress.org) a Empora"
-description: "En qué se diferencian Merchant (gratuito, WordPress.org) y Empora, con precios tomados de sus páginas el 2026-12-08, y los pasos para pasar una tienda WooCommerce a Empora."
+description: "En qué se diferencian Merchant (gratuito, WordPress.org) y Empora, con precios tomados de sus páginas el 2026-12-22, y los pasos para pasar una tienda WooCommerce a Empora."
 sidebar_position: 15
 keywords:
   - merchant alternative
@@ -10,7 +10,7 @@ keywords:
 
 La opción gratuita de esta tabla: Merchant de aThemes, con 16 módulos sin costo y publicado en WordPress.org.
 
-**Última comprobación: 2026-12-08.** <a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en WordPress.org</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://empora.aoneahsan.com/compare/merchant-free).
+**Última comprobación: 2026-12-22.** <a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en WordPress.org</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://empora.aoneahsan.com/compare/merchant-free).
 
 ## Cuánto cuesta Merchant (gratuito, WordPress.org) {#what-it-costs-there}
 

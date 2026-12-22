@@ -1,7 +1,7 @@
 ---
 id: merchant-free
 title: "الانتقال من Merchant (مجانية، WordPress.org) إلى Empora"
-description: "أوجه الاختلاف بين Merchant (مجانية، WordPress.org) وEmpora، بأسعار قرأناها في صفحاتهم بتاريخ 2026-12-08، وخطوات نقل متجر WooCommerce إليها."
+description: "أوجه الاختلاف بين Merchant (مجانية، WordPress.org) وEmpora، بأسعار قرأناها في صفحاتهم بتاريخ 2026-12-22، وخطوات نقل متجر WooCommerce إليها."
 sidebar_position: 15
 keywords:
   - merchant alternative
@@ -10,7 +10,7 @@ keywords:
 
 الخيار المجاني في هذا الجدول: Merchant من aThemes، فيها 16 وحدة دون تكلفة، ومنشورة على WordPress.org.
 
-**آخر تحقق في 2026-12-08.** <a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/merchant-free).
+**آخر تحقق في 2026-12-22.** <a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/merchant-free).
 
 ## التكلفة لديهم {#what-it-costs-there}
 

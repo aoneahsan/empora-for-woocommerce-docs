@@ -1,7 +1,7 @@
 ---
 id: funnelkit
 title: "Moving from FunnelKit to Empora"
-description: "FunnelKit sells funnels and checkout tools; with prices read from their pages on 2026-12-08, here is where each job goes in Empora and how to move across."
+description: "FunnelKit sells funnels and checkout tools; with prices read from their pages on 2026-12-22, here is where each job goes in Empora and how to move across."
 sidebar_position: 4
 keywords:
   - funnelkit alternative
@@ -10,7 +10,7 @@ keywords:
 
 A checkout, funnel and marketing-automation suite for WooCommerce, sold as yearly plans by site count.
 
-**Last checked 2026-12-08.** <a href="https://funnelkit.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/funnelkit).
+**Last checked 2026-12-22.** <a href="https://funnelkit.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/funnelkit).
 
 ## What it costs there {#what-it-costs-there}
 

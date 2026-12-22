@@ -1,7 +1,7 @@
 ---
 id: wpswings-bundle
 title: "Passer du lot WPSwings à Empora"
-description: "En quoi le lot WPSwings et Empora diffèrent, avec les prix relevés sur leurs pages le 2026-12-08, et les étapes pour faire passer une boutique WooCommerce à Empora."
+description: "En quoi le lot WPSwings et Empora diffèrent, avec les prix relevés sur leurs pages le 2026-12-22, et les étapes pour faire passer une boutique WooCommerce à Empora."
 sidebar_position: 13
 keywords:
   - wpswings bundle alternative
@@ -10,7 +10,7 @@ keywords:
 
 Un éditeur d’extensions qui vend les abonnements, les cartes cadeaux, les points, les porte-monnaie, la gestion des retours (RMA) et les tunnels de ventes additionnelles en extensions Pro distinctes, et les regroupe en lots promotionnels.
 
-**Dernière vérification le 2026-12-08.** <a href="https://wpswings.com/" rel="noopener noreferrer nofollow" target="_blank">Vérifiez vous-même sur leur site</a>. Le tableau côte à côte se trouve sur le [site d’Empora](https://empora.aoneahsan.com/compare/wpswings-bundle).
+**Dernière vérification le 2026-12-22.** <a href="https://wpswings.com/" rel="noopener noreferrer nofollow" target="_blank">Vérifiez vous-même sur leur site</a>. Le tableau côte à côte se trouve sur le [site d’Empora](https://empora.aoneahsan.com/compare/wpswings-bundle).
 
 ## Ce que cela coûte chez eux {#what-it-costs-there}
 

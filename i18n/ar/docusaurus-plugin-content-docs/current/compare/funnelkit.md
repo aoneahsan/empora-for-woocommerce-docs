@@ -1,7 +1,7 @@
 ---
 id: funnelkit
 title: "الانتقال من FunnelKit إلى Empora"
-description: "أوجه الاختلاف بين FunnelKit وEmpora، بأسعار قرأناها في صفحاتهم بتاريخ 2026-12-08، وخطوات نقل متجر WooCommerce إليها."
+description: "أوجه الاختلاف بين FunnelKit وEmpora، بأسعار قرأناها في صفحاتهم بتاريخ 2026-12-22، وخطوات نقل متجر WooCommerce إليها."
 sidebar_position: 4
 keywords:
   - funnelkit alternative
@@ -10,7 +10,7 @@ keywords:
 
 حزمة لإتمام الطلب ومسارات المبيعات وأتمتة التسويق في WooCommerce، تُباع بخطط سنوية حسب عدد المواقع.
 
-**آخر تحقق في 2026-12-08.** <a href="https://funnelkit.com/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/funnelkit).
+**آخر تحقق في 2026-12-22.** <a href="https://funnelkit.com/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/funnelkit).
 
 ## التكلفة لديهم {#what-it-costs-there}
 

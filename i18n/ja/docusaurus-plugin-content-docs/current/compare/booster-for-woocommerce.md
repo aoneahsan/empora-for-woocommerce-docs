@@ -1,7 +1,7 @@
 ---
 id: booster-for-woocommerce
 title: "Booster for WooCommerce から Empora への移行"
-description: "Booster for WooCommerce と Empora の違いを、2026-12-08 に相手のページで読み取った価格とともに説明し、WooCommerce ストアを移行する手順を紹介します。"
+description: "Booster for WooCommerce と Empora の違いを、2026-12-22 に相手のページで読み取った価格とともに説明し、WooCommerce ストアを移行する手順を紹介します。"
 sidebar_position: 2
 keywords:
   - booster for woocommerce alternative
@@ -10,7 +10,7 @@ keywords:
 
 WordPress.org に無料のコア版があり、ベンダーが140以上のモジュールを数える Elite 版もある、長く続くオールインワンプラグインです。
 
-**最終確認：2026-12-08。** <a href="https://booster.io/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://empora.aoneahsan.com/compare/booster-for-woocommerce) にあります。
+**最終確認：2026-12-22。** <a href="https://booster.io/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://empora.aoneahsan.com/compare/booster-for-woocommerce) にあります。
 
 ## 相手側の価格 {#what-it-costs-there}
 

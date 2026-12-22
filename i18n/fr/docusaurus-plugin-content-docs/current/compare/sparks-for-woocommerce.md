@@ -1,7 +1,7 @@
 ---
 id: sparks-for-woocommerce
 title: "Passer de Sparks for WooCommerce (Themeisle) à Empora"
-description: "En quoi Sparks for WooCommerce (Themeisle) et Empora diffèrent, avec les prix relevés sur leurs pages le 2026-12-08, et les étapes pour faire passer une boutique WooCommerce à Empora."
+description: "En quoi Sparks for WooCommerce (Themeisle) et Empora diffèrent, avec les prix relevés sur leurs pages le 2026-12-22, et les étapes pour faire passer une boutique WooCommerce à Empora."
 sidebar_position: 11
 keywords:
   - sparks for woocommerce alternative
@@ -10,7 +10,7 @@ keywords:
 
 Une extension de fonctionnalités de vitrine de Themeisle : liste de souhaits, tableaux comparatifs, aperçu rapide, nuanciers, onglets de produit et barres d’annonce, vendue à l’année.
 
-**Dernière vérification le 2026-12-08.** <a href="https://themeisle.com/plugins/sparks-for-woocommerce/" rel="noopener noreferrer nofollow" target="_blank">Vérifiez vous-même sur leur site</a>. Le tableau côte à côte se trouve sur le [site d’Empora](https://empora.aoneahsan.com/compare/sparks-for-woocommerce).
+**Dernière vérification le 2026-12-22.** <a href="https://themeisle.com/plugins/sparks-for-woocommerce/" rel="noopener noreferrer nofollow" target="_blank">Vérifiez vous-même sur leur site</a>. Le tableau côte à côte se trouve sur le [site d’Empora](https://empora.aoneahsan.com/compare/sparks-for-woocommerce).
 
 ## Ce que cela coûte chez eux {#what-it-costs-there}
 

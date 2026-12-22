@@ -1,7 +1,7 @@
 ---
 id: wpswings-bundle
 title: "Migrar do pacote da WPSwings para o Empora"
-description: "As diferenças entre o pacote da WPSwings e o Empora, com preços lidos nas páginas deles em 2026-12-08, e os passos para migrar uma loja WooCommerce."
+description: "As diferenças entre o pacote da WPSwings e o Empora, com preços lidos nas páginas deles em 2026-12-22, e os passos para migrar uma loja WooCommerce."
 sidebar_position: 13
 keywords:
   - wpswings bundle alternative
@@ -10,7 +10,7 @@ keywords:
 
 Um fornecedor de plugins que vende assinaturas, vales-presente, pontos, carteiras, devoluções e funis de upsell como plugins Pro separados, e os agrupa em pacotes de oferta.
 
-**Última conferência em 2026-12-08.** <a href="https://wpswings.com/" rel="noopener noreferrer nofollow" target="_blank">Confira o site deles você mesmo</a>. A tabela lado a lado está no [site do Empora](https://empora.aoneahsan.com/compare/wpswings-bundle).
+**Última conferência em 2026-12-22.** <a href="https://wpswings.com/" rel="noopener noreferrer nofollow" target="_blank">Confira o site deles você mesmo</a>. A tabela lado a lado está no [site do Empora](https://empora.aoneahsan.com/compare/wpswings-bundle).
 
 ## Quanto custa lá {#what-it-costs-there}
 

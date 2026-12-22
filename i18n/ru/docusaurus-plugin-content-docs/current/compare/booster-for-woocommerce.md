@@ -1,7 +1,7 @@
 ---
 id: booster-for-woocommerce
 title: "Переход с Booster for WooCommerce на Empora"
-description: "Чем различаются Booster for WooCommerce и Empora: цены с их страниц на 2026-12-08 и порядок переноса магазина WooCommerce."
+description: "Чем различаются Booster for WooCommerce и Empora: цены с их страниц на 2026-12-22 и порядок переноса магазина WooCommerce."
 sidebar_position: 2
 keywords:
   - booster for woocommerce alternative
@@ -10,7 +10,7 @@ keywords:
 
 Давний плагин «всё в одном» с бесплатным ядром на WordPress.org и тарифом Elite, в котором, по словам разработчика, 140 модулей и больше.
 
-**Проверено 2026-12-08.** <a href="https://booster.io/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/booster-for-woocommerce).
+**Проверено 2026-12-22.** <a href="https://booster.io/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/booster-for-woocommerce).
 
 ## Сколько это стоит у них {#what-it-costs-there}
 

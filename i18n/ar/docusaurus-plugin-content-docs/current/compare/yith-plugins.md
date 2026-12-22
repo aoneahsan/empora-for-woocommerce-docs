@@ -1,7 +1,7 @@
 ---
 id: yith-plugins
 title: "الانتقال من إضافات YITH (تُشترى واحدة تلو الأخرى) إلى Empora"
-description: "أوجه الاختلاف بين إضافات YITH (تُشترى واحدة تلو الأخرى) وEmpora، بأسعار قرأناها في صفحاتهم بتاريخ 2026-12-08، وخطوات نقل متجر WooCommerce إليها."
+description: "أوجه الاختلاف بين إضافات YITH (تُشترى واحدة تلو الأخرى) وEmpora، بأسعار قرأناها في صفحاتهم بتاريخ 2026-12-22، وخطوات نقل متجر WooCommerce إليها."
 sidebar_position: 14
 keywords:
   - yith plugins alternative
@@ -10,12 +10,12 @@ keywords:
 
 كتالوج كبير من إضافات WooCommerce أحادية المهمة، لكلٍّ منها ترخيص سنوي؛ وحزمة YITH Club مغلقة أمام العملاء الجدد بإعلان المزوّد نفسه.
 
-**آخر تحقق في 2026-12-08.** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/yith-plugins).
+**آخر تحقق في 2026-12-22.** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/yith-plugins).
 
 ## التكلفة لديهم {#what-it-costs-there}
 
-- **YITH WooCommerce Subscription: 199.99 سنويًا.** تحديثات ودعم لمدة سنة. تطبع الصفحة $؛ وتذكر بياناتها المنظّمة EUR. <a href="https://yithemes.com/themes/plugins/yith-woocommerce-subscription/" rel="noopener noreferrer nofollow" target="_blank">أين قرأنا هذا</a>.
-- **⁦YITH WooCommerce Wishlist (premium)⁩: ⁦$99.99⁩ سنويًا.** تحديثات ودعم لمدة سنة. توجد نسخة مجانية. <a href="https://yithemes.com/themes/plugins/yith-woocommerce-wishlist/" rel="noopener noreferrer nofollow" target="_blank">أين قرأنا هذا</a>.
+- **YITH WooCommerce Subscription: ⁦$229.99⁩ سنويًا.** تحديثات ودعم لمدة سنة. <a href="https://yithemes.com/themes/plugins/yith-woocommerce-subscription/" rel="noopener noreferrer nofollow" target="_blank">أين قرأنا هذا</a>.
+- **⁦YITH WooCommerce Wishlist (premium)⁩: ⁦$114.99⁩ سنويًا.** تحديثات ودعم لمدة سنة. توجد نسخة مجانية. <a href="https://yithemes.com/themes/plugins/yith-woocommerce-wishlist/" rel="noopener noreferrer nofollow" target="_blank">أين قرأنا هذا</a>.
 
 أما خطط Empora نفسها ففي [صفحة الأسعار](/pricing).
 

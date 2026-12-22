@@ -1,7 +1,7 @@
 ---
 id: cartflows
 title: "CartFlows سے Empora پر منتقل ہونا"
-description: "CartFlows اور Empora میں کیا فرق ہے، ⁦2026-12-08⁩ کو ان کے صفحات سے پڑھی گئی قیمتوں کے ساتھ، اور WooCommerce اسٹور کو منتقل کرنے کے مراحل۔"
+description: "CartFlows اور Empora میں کیا فرق ہے، ⁦2026-12-22⁩ کو ان کے صفحات سے پڑھی گئی قیمتوں کے ساتھ، اور WooCommerce اسٹور کو منتقل کرنے کے مراحل۔"
 sidebar_position: 5
 keywords:
   - cartflows alternative
@@ -10,7 +10,7 @@ keywords:
 
 WooCommerce کے لیے فنل بلڈر، جس کا سب سے اوپر والا پلان اس کے ساتھ کارٹ چھوڑنے کی ریکوری، کارٹ اور کوپنز کے پلگ انز بھی دیتا ہے۔
 
-**آخری جانچ ⁦2026-12-08⁩۔** <a href="https://cartflows.com/" rel="noopener noreferrer nofollow" target="_blank">ان کی سائٹ خود دیکھیں</a>۔ ساتھ ساتھ موازنے کا ٹیبل [Empora کی سائٹ](https://empora.aoneahsan.com/compare/cartflows) پر ہے۔
+**آخری جانچ ⁦2026-12-22⁩۔** <a href="https://cartflows.com/" rel="noopener noreferrer nofollow" target="_blank">ان کی سائٹ خود دیکھیں</a>۔ ساتھ ساتھ موازنے کا ٹیبل [Empora کی سائٹ](https://empora.aoneahsan.com/compare/cartflows) پر ہے۔
 
 ## وہاں قیمت کتنی ہے {#what-it-costs-there}
 

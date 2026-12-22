@@ -1,7 +1,7 @@
 ---
 id: sparks-for-woocommerce
 title: "Sparks for WooCommerce (Themeisle) から Empora への移行"
-description: "Sparks for WooCommerce (Themeisle) と Empora の違いを、2026-12-08 に相手のページで読み取った価格とともに説明し、WooCommerce ストアを移行する手順を紹介します。"
+description: "Sparks for WooCommerce (Themeisle) と Empora の違いを、2026-12-22 に相手のページで読み取った価格とともに説明し、WooCommerce ストアを移行する手順を紹介します。"
 sidebar_position: 11
 keywords:
   - sparks for woocommerce alternative
@@ -10,7 +10,7 @@ keywords:
 
 Themeisle による店頭機能のプラグインです。ほしい物リスト、比較表、クイックビュー、スウォッチ、商品タブ、お知らせバーを、年間プランで販売しています。
 
-**最終確認：2026-12-08。** <a href="https://themeisle.com/plugins/sparks-for-woocommerce/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://empora.aoneahsan.com/compare/sparks-for-woocommerce) にあります。
+**最終確認：2026-12-22。** <a href="https://themeisle.com/plugins/sparks-for-woocommerce/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://empora.aoneahsan.com/compare/sparks-for-woocommerce) にあります。
 
 ## 相手側の価格 {#what-it-costs-there}
 

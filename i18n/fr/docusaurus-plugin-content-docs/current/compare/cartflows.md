@@ -1,7 +1,7 @@
 ---
 id: cartflows
 title: "Passer de CartFlows à Empora"
-description: "En quoi CartFlows et Empora diffèrent, avec les prix relevés sur leurs pages le 2026-12-08, et les étapes pour faire passer une boutique WooCommerce à Empora."
+description: "En quoi CartFlows et Empora diffèrent, avec les prix relevés sur leurs pages le 2026-12-22, et les étapes pour faire passer une boutique WooCommerce à Empora."
 sidebar_position: 5
 keywords:
   - cartflows alternative
@@ -10,7 +10,7 @@ keywords:
 
 Un créateur de tunnels de vente pour WooCommerce dont la formule supérieure ajoute une extension de paniers abandonnés, de panier et de coupons.
 
-**Dernière vérification le 2026-12-08.** <a href="https://cartflows.com/" rel="noopener noreferrer nofollow" target="_blank">Vérifiez vous-même sur leur site</a>. Le tableau côte à côte se trouve sur le [site d’Empora](https://empora.aoneahsan.com/compare/cartflows).
+**Dernière vérification le 2026-12-22.** <a href="https://cartflows.com/" rel="noopener noreferrer nofollow" target="_blank">Vérifiez vous-même sur leur site</a>. Le tableau côte à côte se trouve sur le [site d’Empora](https://empora.aoneahsan.com/compare/cartflows).
 
 ## Ce que cela coûte chez eux {#what-it-costs-there}
 

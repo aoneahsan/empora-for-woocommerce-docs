@@ -1,7 +1,7 @@
 ---
 id: woocommerce-marketplace-extensions
 title: "从 WooCommerce.com 扩展（逐个购买）迁移到 Empora"
-description: "WooCommerce.com 扩展（逐个购买）与 Empora 的区别、2026-12-08 从其页面读取的价格，以及把 WooCommerce 商店迁移过来的步骤。"
+description: "WooCommerce.com 扩展（逐个购买）与 Empora 的区别、2026-12-22 从其页面读取的价格，以及把 WooCommerce 商店迁移过来的步骤。"
 sidebar_position: 3
 keywords:
   - woocommerce.com extensions alternative
@@ -10,7 +10,7 @@ keywords:
 
 官方途径，每项功能都是 WooCommerce 市场中一个单独付费的扩展，各有年度许可证。
 
-**最后核对：2026-12-08**。<a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://empora.aoneahsan.com/compare/woocommerce-marketplace-extensions)。
+**最后核对：2026-12-22**。<a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://empora.aoneahsan.com/compare/woocommerce-marketplace-extensions)。
 
 ## WooCommerce.com 扩展（逐个购买）的价格 {#what-it-costs-there}
 

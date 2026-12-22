@@ -1,7 +1,7 @@
 ---
 id: barn2-all-access
 title: "الانتقال من Barn2 All Access Pass إلى Empora"
-description: "أوجه الاختلاف بين Barn2 All Access Pass وEmpora، بأسعار قرأناها في صفحاتهم بتاريخ 2026-12-08، وخطوات نقل متجر WooCommerce إليها."
+description: "أوجه الاختلاف بين Barn2 All Access Pass وEmpora، بأسعار قرأناها في صفحاتهم بتاريخ 2026-12-22، وخطوات نقل متجر WooCommerce إليها."
 sidebar_position: 12
 keywords:
   - barn2 all access pass alternative
@@ -10,7 +10,7 @@ keywords:
 
 تصريح سنوي واحد لكل إضافات Barn2، وهي 19 إضافة مذكورة، ومنها جداول المنتجات والفلاتر والعرض السريع والخصومات وطلبات المطاعم.
 
-**آخر تحقق في 2026-12-08.** <a href="https://barn2.com/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/barn2-all-access).
+**آخر تحقق في 2026-12-22.** <a href="https://barn2.com/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/barn2-all-access).
 
 ## التكلفة لديهم {#what-it-costs-there}
 

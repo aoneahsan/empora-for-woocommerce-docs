@@ -1,7 +1,7 @@
 ---
 id: merchant-pro
 title: "Merchant Pro (aThemes) سے Empora پر منتقل ہونا"
-description: "Merchant Pro (aThemes) اور Empora میں کیا فرق ہے، ⁦2026-12-08⁩ کو ان کے صفحات سے پڑھی گئی قیمتوں کے ساتھ، اور WooCommerce اسٹور کو منتقل کرنے کے مراحل۔"
+description: "Merchant Pro (aThemes) اور Empora میں کیا فرق ہے، ⁦2026-12-22⁩ کو ان کے صفحات سے پڑھی گئی قیمتوں کے ساتھ، اور WooCommerce اسٹور کو منتقل کرنے کے مراحل۔"
 sidebar_position: 6
 keywords:
   - merchant pro alternative
@@ -10,7 +10,7 @@ keywords:
 
 aThemes کا کنورژن پر مرکوز ماڈیول پلگ اِن، جسے اس کی سائٹ ایک پلگ اِن میں 45 یا زیادہ WooCommerce ٹولز بتاتی ہے۔
 
-**آخری جانچ ⁦2026-12-08⁩۔** <a href="https://athemes.com/merchant/" rel="noopener noreferrer nofollow" target="_blank">ان کی سائٹ خود دیکھیں</a>۔ ساتھ ساتھ موازنے کا ٹیبل [Empora کی سائٹ](https://empora.aoneahsan.com/compare/merchant-pro) پر ہے۔
+**آخری جانچ ⁦2026-12-22⁩۔** <a href="https://athemes.com/merchant/" rel="noopener noreferrer nofollow" target="_blank">ان کی سائٹ خود دیکھیں</a>۔ ساتھ ساتھ موازنے کا ٹیبل [Empora کی سائٹ](https://empora.aoneahsan.com/compare/merchant-pro) پر ہے۔
 
 ## وہاں قیمت کتنی ہے {#what-it-costs-there}
 

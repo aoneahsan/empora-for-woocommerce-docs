@@ -1,7 +1,7 @@
 ---
 id: shopengine
 title: "ShopEngine (Wpmet) से Empora पर आना"
-description: "ShopEngine (Wpmet) और Empora में क्या फ़र्क है, 2026-12-08 को उनके पेजों से पढ़ी गई कीमतों के साथ, और WooCommerce स्टोर को Empora पर लाने के चरण।"
+description: "ShopEngine (Wpmet) और Empora में क्या फ़र्क है, 2026-12-22 को उनके पेजों से पढ़ी गई कीमतों के साथ, और WooCommerce स्टोर को Empora पर लाने के चरण।"
 sidebar_position: 7
 keywords:
   - shopengine alternative
@@ -10,14 +10,14 @@ keywords:
 
 Wpmet का Elementor के लिए WooCommerce बिल्डर और मॉड्यूल प्लगइन, फ़्री टियर और सालाना या लाइफ़टाइम लाइसेंस के साथ।
 
-**आखिरी जांच 2026-12-08।** <a href="https://wpmet.com/plugin/shopengine/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://empora.aoneahsan.com/compare/shopengine) पर है।
+**आखिरी जांच 2026-12-22।** <a href="https://wpmet.com/plugin/shopengine/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://empora.aoneahsan.com/compare/shopengine) पर है।
 
 ## वहां कितना खर्च आता है {#what-it-costs-there}
 
-- **Single (1 site): $50 प्रति वर्ष।** 1 साइट, 1 साल के अपडेट। पेज पर $59 भी छपा है। <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">यह हमने कहां पढ़ा</a>।
-- **5 Sites: $111 प्रति वर्ष।** 5 साइटें, 1 साल के अपडेट। पेज पर $149 भी छपा है। <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">यह हमने कहां पढ़ा</a>।
+- **Single (1 site): $53 प्रति वर्ष।** 1 साइट, 1 साल के अपडेट। पेज पर $59 भी छपा है। <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">यह हमने कहां पढ़ा</a>।
+- **5 Sites: $119 प्रति वर्ष।** 5 साइटें, 1 साल के अपडेट। पेज पर $149 भी छपा है। <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">यह हमने कहां पढ़ा</a>।
 - **Unlimited: $194 प्रति वर्ष।** असीमित साइटें, 1 साल के अपडेट। पेज पर $299 भी छपा है। <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">यह हमने कहां पढ़ा</a>।
-- **Single - Lifetime: एक बार के $127।** 1 साइट, एक बार की खरीद। पेज पर $149 भी छपा है। <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">यह हमने कहां पढ़ा</a>।
+- **Single - Lifetime: एक बार के $134।** 1 साइट, एक बार की खरीद। पेज पर $149 भी छपा है। <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">यह हमने कहां पढ़ा</a>।
 
 Empora के अपने प्लान [प्राइसिंग पेज](/pricing) पर हैं।
 

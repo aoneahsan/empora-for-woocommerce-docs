@@ -1,7 +1,7 @@
 ---
 id: booster-for-woocommerce
 title: "Migrar do Booster for WooCommerce para o Empora"
-description: "As diferenças entre o Booster for WooCommerce e o Empora, com preços lidos nas páginas deles em 2026-12-08, e os passos para migrar uma loja WooCommerce."
+description: "As diferenças entre o Booster for WooCommerce e o Empora, com preços lidos nas páginas deles em 2026-12-22, e os passos para migrar uma loja WooCommerce."
 sidebar_position: 2
 keywords:
   - booster for woocommerce alternative
@@ -10,7 +10,7 @@ keywords:
 
 Um plugin tudo-em-um de longa data, com um núcleo gratuito no WordPress.org e um nível Elite que o fornecedor diz ter 140 módulos ou mais.
 
-**Última conferência em 2026-12-08.** <a href="https://booster.io/" rel="noopener noreferrer nofollow" target="_blank">Confira o site deles você mesmo</a>. A tabela lado a lado está no [site do Empora](https://empora.aoneahsan.com/compare/booster-for-woocommerce).
+**Última conferência em 2026-12-22.** <a href="https://booster.io/" rel="noopener noreferrer nofollow" target="_blank">Confira o site deles você mesmo</a>. A tabela lado a lado está no [site do Empora](https://empora.aoneahsan.com/compare/booster-for-woocommerce).
 
 ## Quanto custa lá {#what-it-costs-there}
 

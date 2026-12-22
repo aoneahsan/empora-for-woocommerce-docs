@@ -1,7 +1,7 @@
 ---
 id: shopengine
 title: "ShopEngine (Wpmet) から Empora への移行"
-description: "ShopEngine (Wpmet) と Empora の違いを、2026-12-08 に相手のページで読み取った価格とともに説明し、WooCommerce ストアを移行する手順を紹介します。"
+description: "ShopEngine (Wpmet) と Empora の違いを、2026-12-22 に相手のページで読み取った価格とともに説明し、WooCommerce ストアを移行する手順を紹介します。"
 sidebar_position: 7
 keywords:
   - shopengine alternative
@@ -10,14 +10,14 @@ keywords:
 
 Wpmet による Elementor 向けの WooCommerce ビルダー兼モジュール型プラグインで、無料版と、年間または買い切りのライセンスがあります。
 
-**最終確認：2026-12-08。** <a href="https://wpmet.com/plugin/shopengine/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://empora.aoneahsan.com/compare/shopengine) にあります。
+**最終確認：2026-12-22。** <a href="https://wpmet.com/plugin/shopengine/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://empora.aoneahsan.com/compare/shopengine) にあります。
 
 ## 相手側の価格 {#what-it-costs-there}
 
-- **Single (1 site)：$50/年。** 1サイト、1年間のアップデート。ページには $59 の表記もあり。<a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">情報の出典</a>。
-- **5 Sites：$111/年。** 5サイト、1年間のアップデート。ページには $149 の表記もあり。<a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">情報の出典</a>。
+- **Single (1 site)：$53/年。** 1サイト、1年間のアップデート。ページには $59 の表記もあり。<a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">情報の出典</a>。
+- **5 Sites：$119/年。** 5サイト、1年間のアップデート。ページには $149 の表記もあり。<a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">情報の出典</a>。
 - **Unlimited：$194/年。** サイト数無制限、1年間のアップデート。ページには $299 の表記もあり。<a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">情報の出典</a>。
-- **Single - Lifetime：$127（買い切り）。** 1サイト、買い切り。ページには $149 の表記もあり。<a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">情報の出典</a>。
+- **Single - Lifetime：$134（買い切り）。** 1サイト、買い切り。ページには $149 の表記もあり。<a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">情報の出典</a>。
 
 Empora 自身のプランは [料金ページ](/pricing) にあります。
 

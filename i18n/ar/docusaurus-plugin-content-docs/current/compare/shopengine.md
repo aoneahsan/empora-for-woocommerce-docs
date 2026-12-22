@@ -1,7 +1,7 @@
 ---
 id: shopengine
 title: "الانتقال من ⁦ShopEngine (Wpmet)⁩ إلى Empora"
-description: "أوجه الاختلاف بين ⁦ShopEngine (Wpmet)⁩ وEmpora، بأسعار قرأناها في صفحاتهم بتاريخ 2026-12-08، وخطوات نقل متجر WooCommerce إليها."
+description: "أوجه الاختلاف بين ⁦ShopEngine (Wpmet)⁩ وEmpora، بأسعار قرأناها في صفحاتهم بتاريخ 2026-12-22، وخطوات نقل متجر WooCommerce إليها."
 sidebar_position: 7
 keywords:
   - shopengine alternative
@@ -10,14 +10,14 @@ keywords:
 
 إضافة بناء ووحدات لـ WooCommerce على Elementor من Wpmet، بفئة مجانية وتراخيص سنوية أو مدى الحياة.
 
-**آخر تحقق في 2026-12-08.** <a href="https://wpmet.com/plugin/shopengine/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/shopengine).
+**آخر تحقق في 2026-12-22.** <a href="https://wpmet.com/plugin/shopengine/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/shopengine).
 
 ## التكلفة لديهم {#what-it-costs-there}
 
-- **⁦Single (1 site)⁩: ⁦$50⁩ سنويًا.** موقع واحد، وتحديثات لمدة سنة. وتطبع الصفحة أيضًا ⁦$59⁩. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">أين قرأنا هذا</a>.
-- **⁦5 Sites⁩: ⁦$111⁩ سنويًا.** 5 مواقع، وتحديثات لمدة سنة. وتطبع الصفحة أيضًا ⁦$149⁩. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">أين قرأنا هذا</a>.
+- **⁦Single (1 site)⁩: ⁦$53⁩ سنويًا.** موقع واحد، وتحديثات لمدة سنة. وتطبع الصفحة أيضًا ⁦$59⁩. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">أين قرأنا هذا</a>.
+- **⁦5 Sites⁩: ⁦$119⁩ سنويًا.** 5 مواقع، وتحديثات لمدة سنة. وتطبع الصفحة أيضًا ⁦$149⁩. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">أين قرأنا هذا</a>.
 - **Unlimited: ⁦$194⁩ سنويًا.** مواقع غير محدودة، وتحديثات لمدة سنة. وتطبع الصفحة أيضًا ⁦$299⁩. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">أين قرأنا هذا</a>.
-- **Single - Lifetime: ⁦$127⁩ لمرة واحدة.** موقع واحد، بشراء لمرة واحدة. وتطبع الصفحة أيضًا ⁦$149⁩. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">أين قرأنا هذا</a>.
+- **Single - Lifetime: ⁦$134⁩ لمرة واحدة.** موقع واحد، بشراء لمرة واحدة. وتطبع الصفحة أيضًا ⁦$149⁩. <a href="https://wpmet.com/plugin/shopengine/pricing/" rel="noopener noreferrer nofollow" target="_blank">أين قرأنا هذا</a>.
 
 أما خطط Empora نفسها ففي [صفحة الأسعار](/pricing).
 

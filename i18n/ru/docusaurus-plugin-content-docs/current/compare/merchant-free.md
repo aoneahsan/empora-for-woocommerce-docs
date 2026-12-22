@@ -1,7 +1,7 @@
 ---
 id: merchant-free
 title: "Переход с Merchant (бесплатно, WordPress.org) на Empora"
-description: "Чем различаются Merchant (бесплатно, WordPress.org) и Empora: цены с их страниц на 2026-12-08 и порядок переноса магазина WooCommerce."
+description: "Чем различаются Merchant (бесплатно, WordPress.org) и Empora: цены с их страниц на 2026-12-22 и порядок переноса магазина WooCommerce."
 sidebar_position: 15
 keywords:
   - merchant alternative
@@ -10,7 +10,7 @@ keywords:
 
 Бесплатный вариант в этой таблице: Merchant от aThemes с 16 модулями без оплаты, опубликованный на WordPress.org.
 
-**Проверено 2026-12-08.** <a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/merchant-free).
+**Проверено 2026-12-22.** <a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/merchant-free).
 
 ## Сколько это стоит у них {#what-it-costs-there}
 

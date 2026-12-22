@@ -1,7 +1,7 @@
 ---
 id: woolentor
 title: "Переход с WooLentor (ShopLentor) на Empora"
-description: "Чем различаются WooLentor (ShopLentor) и Empora: цены с их страниц на 2026-12-08 и порядок переноса магазина WooCommerce."
+description: "Чем различаются WooLentor (ShopLentor) и Empora: цены с их страниц на 2026-12-22 и порядок переноса магазина WooCommerce."
 sidebar_position: 8
 keywords:
   - woolentor alternative
@@ -10,7 +10,7 @@ keywords:
 
 Модульный плагин и конструктор страниц для WooCommerce с бесплатным уровнем и уровнем Pro, который продаётся по числу сайтов.
 
-**Проверено 2026-12-08.** <a href="https://woolentor.com/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/woolentor).
+**Проверено 2026-12-22.** <a href="https://woolentor.com/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/woolentor).
 
 ## Сколько это стоит у них {#what-it-costs-there}
 

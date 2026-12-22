@@ -1,7 +1,7 @@
 ---
 id: wpswings-bundle
 title: "الانتقال من حزمة WPSwings إلى Empora"
-description: "أوجه الاختلاف بين حزمة WPSwings وEmpora، بأسعار قرأناها في صفحاتهم بتاريخ 2026-12-08، وخطوات نقل متجر WooCommerce إليها."
+description: "أوجه الاختلاف بين حزمة WPSwings وEmpora، بأسعار قرأناها في صفحاتهم بتاريخ 2026-12-22، وخطوات نقل متجر WooCommerce إليها."
 sidebar_position: 13
 keywords:
   - wpswings bundle alternative
@@ -10,7 +10,7 @@ keywords:
 
 مزوّد إضافات يبيع الاشتراكات وبطاقات الهدايا والنقاط والمحافظ والمرتجعات (RMA) ومسارات الترقية كإضافات Pro منفصلة، ويجمعها في حزم عروض.
 
-**آخر تحقق في 2026-12-08.** <a href="https://wpswings.com/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/wpswings-bundle).
+**آخر تحقق في 2026-12-22.** <a href="https://wpswings.com/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/wpswings-bundle).
 
 ## التكلفة لديهم {#what-it-costs-there}
 

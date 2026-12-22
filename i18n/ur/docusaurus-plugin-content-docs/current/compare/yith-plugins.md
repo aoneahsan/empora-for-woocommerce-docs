@@ -1,7 +1,7 @@
 ---
 id: yith-plugins
 title: "YITH پلگ انز (ایک ایک کر کے خریدے گئے) سے Empora پر منتقل ہونا"
-description: "YITH پلگ انز (ایک ایک کر کے خریدے گئے) اور Empora میں کیا فرق ہے، ⁦2026-12-08⁩ کو ان کے صفحات سے پڑھی گئی قیمتوں کے ساتھ، اور WooCommerce اسٹور کو منتقل کرنے کے مراحل۔"
+description: "YITH پلگ انز (ایک ایک کر کے خریدے گئے) اور Empora میں کیا فرق ہے، ⁦2026-12-22⁩ کو ان کے صفحات سے پڑھی گئی قیمتوں کے ساتھ، اور WooCommerce اسٹور کو منتقل کرنے کے مراحل۔"
 sidebar_position: 14
 keywords:
   - yith plugins alternative
@@ -10,12 +10,12 @@ keywords:
 
 ایک کام والے WooCommerce پلگ انز کا بڑا کیٹلاگ، ہر ایک کا ایک سال کا لائسنس؛ وینڈر کے اپنے اعلان کے مطابق YITH Club بنڈل نئے گاہکوں کے لیے بند ہے۔
 
-**آخری جانچ ⁦2026-12-08⁩۔** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">ان کی سائٹ خود دیکھیں</a>۔ ساتھ ساتھ موازنے کا ٹیبل [Empora کی سائٹ](https://empora.aoneahsan.com/compare/yith-plugins) پر ہے۔
+**آخری جانچ ⁦2026-12-22⁩۔** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">ان کی سائٹ خود دیکھیں</a>۔ ساتھ ساتھ موازنے کا ٹیبل [Empora کی سائٹ](https://empora.aoneahsan.com/compare/yith-plugins) پر ہے۔
 
 ## وہاں قیمت کتنی ہے {#what-it-costs-there}
 
-- **⁦YITH WooCommerce Subscription: 199.99⁩ سالانہ۔** 1 سال کی اپڈیٹس اور سپورٹ۔ صفحے پر $ چھپا ہے؛ اس کا اسٹرکچرڈ ڈیٹا EUR بتاتا ہے۔ <a href="https://yithemes.com/themes/plugins/yith-woocommerce-subscription/" rel="noopener noreferrer nofollow" target="_blank">ہم نے یہ کہاں پڑھا</a>۔
-- **⁦YITH WooCommerce Wishlist (premium): $99.99⁩ سالانہ۔** 1 سال کی اپڈیٹس اور سپورٹ۔ ایک مفت ورژن موجود ہے۔ <a href="https://yithemes.com/themes/plugins/yith-woocommerce-wishlist/" rel="noopener noreferrer nofollow" target="_blank">ہم نے یہ کہاں پڑھا</a>۔
+- **⁦YITH WooCommerce Subscription: $229.99⁩ سالانہ۔** 1 سال کی اپڈیٹس اور سپورٹ۔ <a href="https://yithemes.com/themes/plugins/yith-woocommerce-subscription/" rel="noopener noreferrer nofollow" target="_blank">ہم نے یہ کہاں پڑھا</a>۔
+- **⁦YITH WooCommerce Wishlist (premium): $114.99⁩ سالانہ۔** 1 سال کی اپڈیٹس اور سپورٹ۔ ایک مفت ورژن موجود ہے۔ <a href="https://yithemes.com/themes/plugins/yith-woocommerce-wishlist/" rel="noopener noreferrer nofollow" target="_blank">ہم نے یہ کہاں پڑھا</a>۔
 
 Empora کے اپنے پلان [قیمتوں کے صفحے](/pricing) پر ہیں۔
 

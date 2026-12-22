@@ -1,7 +1,7 @@
 ---
 id: sparks-for-woocommerce
 title: "Переход со Sparks for WooCommerce (Themeisle) на Empora"
-description: "Чем различаются Sparks for WooCommerce (Themeisle) и Empora: цены с их страниц на 2026-12-08 и порядок переноса магазина WooCommerce."
+description: "Чем различаются Sparks for WooCommerce (Themeisle) и Empora: цены с их страниц на 2026-12-22 и порядок переноса магазина WooCommerce."
 sidebar_position: 11
 keywords:
   - sparks for woocommerce alternative
@@ -10,7 +10,7 @@ keywords:
 
 Плагин функций витрины от Themeisle: список желаний, таблицы сравнения, быстрый просмотр, образцы вариантов, вкладки товара и строки объявлений, с оплатой за год.
 
-**Проверено 2026-12-08.** <a href="https://themeisle.com/plugins/sparks-for-woocommerce/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/sparks-for-woocommerce).
+**Проверено 2026-12-22.** <a href="https://themeisle.com/plugins/sparks-for-woocommerce/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/sparks-for-woocommerce).
 
 ## Сколько это стоит у них {#what-it-costs-there}
 

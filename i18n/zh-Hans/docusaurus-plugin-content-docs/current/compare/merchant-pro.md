@@ -1,7 +1,7 @@
 ---
 id: merchant-pro
 title: "从 Merchant Pro (aThemes) 迁移到 Empora"
-description: "Merchant Pro (aThemes) 与 Empora 的区别、2026-12-08 从其页面读取的价格，以及把 WooCommerce 商店迁移过来的步骤。"
+description: "Merchant Pro (aThemes) 与 Empora 的区别、2026-12-22 从其页面读取的价格，以及把 WooCommerce 商店迁移过来的步骤。"
 sidebar_position: 6
 keywords:
   - merchant pro alternative
@@ -10,7 +10,7 @@ keywords:
 
 aThemes 出品、以提升转化为目标的模块化插件，其网站称一款插件包含 45 个以上的 WooCommerce 工具。
 
-**最后核对：2026-12-08**。<a href="https://athemes.com/merchant/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://empora.aoneahsan.com/compare/merchant-pro)。
+**最后核对：2026-12-22**。<a href="https://athemes.com/merchant/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://empora.aoneahsan.com/compare/merchant-pro)。
 
 ## Merchant Pro (aThemes) 的价格 {#what-it-costs-there}
 

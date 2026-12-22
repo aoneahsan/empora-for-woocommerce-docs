@@ -1,7 +1,7 @@
 ---
 id: woolentor
 title: "Cómo pasar de WooLentor (ShopLentor) a Empora"
-description: "En qué se diferencian WooLentor (ShopLentor) y Empora, con precios tomados de sus páginas el 2026-12-08, y los pasos para pasar una tienda WooCommerce a Empora."
+description: "En qué se diferencian WooLentor (ShopLentor) y Empora, con precios tomados de sus páginas el 2026-12-22, y los pasos para pasar una tienda WooCommerce a Empora."
 sidebar_position: 8
 keywords:
   - woolentor alternative
@@ -10,7 +10,7 @@ keywords:
 
 Un plugin de módulos y constructor de páginas para WooCommerce con un nivel gratuito y un nivel Pro vendido según la cantidad de sitios.
 
-**Última comprobación: 2026-12-08.** <a href="https://woolentor.com/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en el sitio de WooLentor</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://empora.aoneahsan.com/compare/woolentor).
+**Última comprobación: 2026-12-22.** <a href="https://woolentor.com/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en el sitio de WooLentor</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://empora.aoneahsan.com/compare/woolentor).
 
 ## Cuánto cuesta WooLentor (ShopLentor) {#what-it-costs-there}
 

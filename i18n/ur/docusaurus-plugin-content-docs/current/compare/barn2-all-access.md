@@ -1,7 +1,7 @@
 ---
 id: barn2-all-access
 title: "Barn2 All Access Pass سے Empora پر منتقل ہونا"
-description: "Barn2 All Access Pass اور Empora میں کیا فرق ہے، ⁦2026-12-08⁩ کو ان کے صفحات سے پڑھی گئی قیمتوں کے ساتھ، اور WooCommerce اسٹور کو منتقل کرنے کے مراحل۔"
+description: "Barn2 All Access Pass اور Empora میں کیا فرق ہے، ⁦2026-12-22⁩ کو ان کے صفحات سے پڑھی گئی قیمتوں کے ساتھ، اور WooCommerce اسٹور کو منتقل کرنے کے مراحل۔"
 sidebar_position: 12
 keywords:
   - barn2 all access pass alternative
@@ -10,7 +10,7 @@ keywords:
 
 Barn2 کے ہر پلگ اِن (19 درج) کا ایک سالانہ پاس، جس میں پروڈکٹ ٹیبلز، فلٹرز، کوئک ویو، رعایتیں اور ریسٹورنٹ آرڈرنگ شامل ہیں۔
 
-**آخری جانچ ⁦2026-12-08⁩۔** <a href="https://barn2.com/" rel="noopener noreferrer nofollow" target="_blank">ان کی سائٹ خود دیکھیں</a>۔ ساتھ ساتھ موازنے کا ٹیبل [Empora کی سائٹ](https://empora.aoneahsan.com/compare/barn2-all-access) پر ہے۔
+**آخری جانچ ⁦2026-12-22⁩۔** <a href="https://barn2.com/" rel="noopener noreferrer nofollow" target="_blank">ان کی سائٹ خود دیکھیں</a>۔ ساتھ ساتھ موازنے کا ٹیبل [Empora کی سائٹ](https://empora.aoneahsan.com/compare/barn2-all-access) پر ہے۔
 
 ## وہاں قیمت کتنی ہے {#what-it-costs-there}
 

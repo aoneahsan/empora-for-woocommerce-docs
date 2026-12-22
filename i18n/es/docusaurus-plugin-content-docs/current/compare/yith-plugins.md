@@ -1,7 +1,7 @@
 ---
 id: yith-plugins
 title: "Cómo pasar de los plugins de YITH (comprados uno por uno) a Empora"
-description: "En qué se diferencian los plugins de YITH (comprados uno por uno) y Empora, con precios tomados de sus páginas el 2026-12-08, y los pasos para pasar una tienda WooCommerce a Empora."
+description: "En qué se diferencian los plugins de YITH (comprados uno por uno) y Empora, con precios tomados de sus páginas el 2026-12-22, y los pasos para pasar una tienda WooCommerce a Empora."
 sidebar_position: 14
 keywords:
   - yith plugins alternative
@@ -10,12 +10,12 @@ keywords:
 
 Un amplio catálogo de plugins de WooCommerce de una sola tarea, cada uno con licencia por un año; el paquete YITH Club está cerrado a nuevos clientes según el propio anuncio del proveedor.
 
-**Última comprobación: 2026-12-08.** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en el sitio de YITH</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://empora.aoneahsan.com/compare/yith-plugins).
+**Última comprobación: 2026-12-22.** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en el sitio de YITH</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://empora.aoneahsan.com/compare/yith-plugins).
 
 ## Cuánto cuestan los plugins de YITH (comprados uno por uno) {#what-it-costs-there}
 
-- **YITH WooCommerce Subscription: 199.99 al año.** 1 año de actualizaciones y soporte. La página muestra $; sus datos estructurados dicen EUR. <a href="https://yithemes.com/themes/plugins/yith-woocommerce-subscription/" rel="noopener noreferrer nofollow" target="_blank">Dónde lo leímos</a>.
-- **YITH WooCommerce Wishlist (premium): $99.99 al año.** 1 año de actualizaciones y soporte. Existe una versión gratuita. <a href="https://yithemes.com/themes/plugins/yith-woocommerce-wishlist/" rel="noopener noreferrer nofollow" target="_blank">Dónde lo leímos</a>.
+- **YITH WooCommerce Subscription: $229.99 al año.** 1 año de actualizaciones y soporte. <a href="https://yithemes.com/themes/plugins/yith-woocommerce-subscription/" rel="noopener noreferrer nofollow" target="_blank">Dónde lo leímos</a>.
+- **YITH WooCommerce Wishlist (premium): $114.99 al año.** 1 año de actualizaciones y soporte. Existe una versión gratuita. <a href="https://yithemes.com/themes/plugins/yith-woocommerce-wishlist/" rel="noopener noreferrer nofollow" target="_blank">Dónde lo leímos</a>.
 
 Los planes de Empora están en la [página de precios](/pricing).
 

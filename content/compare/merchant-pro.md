@@ -1,7 +1,7 @@
 ---
 id: merchant-pro
 title: "Moving from Merchant Pro (aThemes) to Empora"
-description: "How Merchant Pro (aThemes) and Empora differ, with prices read from their pages on 2026-12-08, and the steps for moving a WooCommerce store across."
+description: "How Merchant Pro (aThemes) and Empora differ, with prices read from their pages on 2026-12-22, and the steps for moving a WooCommerce store across."
 sidebar_position: 6
 keywords:
   - merchant pro alternative
@@ -10,7 +10,7 @@ keywords:
 
 A conversion-focused module plugin from aThemes, described on its site as 45 or more WooCommerce tools in one plugin.
 
-**Last checked 2026-12-08.** <a href="https://athemes.com/merchant/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/merchant-pro).
+**Last checked 2026-12-22.** <a href="https://athemes.com/merchant/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/merchant-pro).
 
 ## What it costs there {#what-it-costs-there}
 
