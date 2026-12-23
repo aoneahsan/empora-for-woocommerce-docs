@@ -55,7 +55,7 @@ The last three are passed into the price service when the module starts, so chan
 | `rule_type`              | The kind of rule. Defaults to `bulk`.                                   |
 | `discount_type`          | `percentage` or `fixed`. Defaults to percentage.                        |
 | `discount_value`         | The amount, stored to four decimal places.                              |
-| `tiers`                  | The quantity bands and what each one charges.                           |
+| `tiers`                  | The steps of a "Quantity tiers" rule: from, to and discount.                           |
 | `priority`               | Which rule is preferred when several match.                             |
 | `stack_rules`            | A per-rule override of the module-wide stacking setting.                |
 | `apply_to_sale_products` | A per-rule override of the module-wide sale-item setting.               |
@@ -63,6 +63,20 @@ The last three are passed into the price service when the module starts, so chan
 | `status`                 | Defaults to `active` — unlike the free module, a new rule here is live immediately. |
 
 Targeting is relational rather than JSON: a rule's products, categories and roles each live in their own table, so a rule can name many of each and the match is a join rather than a decoded blob.
+
+## When a rule starts {#when-a-rule-starts}
+
+| Trigger                   | What you enter                                       | It starts when                                                             |
+| ------------------------- | ---------------------------------------------------- | -------------------------------------------------------------------------- |
+| Buying a quantity         | From quantity                                        | one cart line reaches that quantity                                        |
+| Quantity tiers            | Steps: from quantity, and the discount for each      | one cart line reaches a step; the highest step reached applies             |
+| The cart total            | Cart total from                                      | the products in the cart come to that amount, before discounts, extras, shipping and tax |
+| A combination of products | At least two product IDs                             | every listed product is in the cart; the discount comes off those products |
+| A product category        | At least one category ID                             | the product is in one of them                                              |
+| The customer role         | At least one role                                    | the shopper has one of them                                                |
+| A date range              | A start date, an end date or both                    | the start day begins, until the end day is over                            |
+
+A rule without its number is refused when it is saved, because it would discount every item in the shop.
 
 ## How a price is chosen {#how-a-price-is-chosen}
 
