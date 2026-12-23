@@ -5,6 +5,7 @@ import type { Config, PluginConfig } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import type { Options as BlogPluginOptions } from '@docusaurus/plugin-content-blog';
 import ecosystemPagesPlugin from './plugins/ecosystem-pages';
+import prismWithCodeBlocksPlugin from './plugins/prism-with-code-blocks';
 import { createFeedItems } from './plugins/feed-categories';
 import feedSelfLinkPlugin from './plugins/feed-self-link';
 import llmsFullPlugin from './plugins/llms-full';
@@ -356,6 +357,8 @@ const config: Config = {
     localeDataPlugin,
     // Each language's sitemap names every page's other nine languages and x-default.
     sitemapAlternatesPlugin,
+    // Code colouring loads with the code blocks, not on every page.
+    prismWithCodeBlocksPlugin,
   ],
 
   presets: [
