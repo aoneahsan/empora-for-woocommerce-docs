@@ -29,8 +29,10 @@
   flex-wrap: wrap;
 }
 
+/* The column may shrink to the screen: an `auto` one grew to its widest child on a phone. */
 .page {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 3rem;
   max-width: 60rem;
   padding-block: 2.5rem 4rem;
@@ -39,7 +41,7 @@
 /* Laid out when it comes near the screen: this is a long page, and a phone felt it. */
 .page section {
   content-visibility: auto;
-  contain-intrinsic-size: auto 40rem;
+  contain-intrinsic-block-size: auto 40rem;
 }
 
 .page section > p {

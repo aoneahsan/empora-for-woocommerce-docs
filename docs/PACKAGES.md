@@ -1,6 +1,6 @@
 # Packages — empora-for-woocommerce-docs
 
-**Last Updated:** 2026-12-02. Direct packages match the latest stable registry versions. Node is pinned to
+**Last Updated:** 2026-12-23. Direct packages match the latest stable registry versions. Node is pinned to
 26.14.0 and Yarn to 4.19.0. Internal record: published pages live in `content/`, so `docs/` never ships.
 
 | Package | Range | Kind |
@@ -20,16 +20,16 @@
 | `@docusaurus/module-type-aliases` | ^3.10.2 | devDependencies |
 | `@docusaurus/plugin-sitemap` | ^3.10.2 | devDependencies |
 | `@docusaurus/types` | ^3.10.2 | devDependencies |
-| `@types/react` | ^19.3.3 | devDependencies |
+| `@types/react` | ^19.3.4 | devDependencies |
 | `@types/react-dom` | ^19.3.0 | devDependencies |
-| `oxlint` | 1.96.0 | devDependencies |
-| `oxlint-tsgolint` | 7.0.2009 | devDependencies |
-| `typescript` | ~7.0.2 | devDependencies |
+| `oxlint` | 1.99.0 | devDependencies |
+| `oxlint-tsgolint` | 7.1.2000 | devDependencies |
+| `typescript` | ~7.1.2 | devDependencies |
 
-TypeScript is on `~7.0.2`: this site uses no typescript-eslint or Capacitor CLI, the two tools the fleet TypeScript 7 pin
+TypeScript is on `~7.1.2`: this site uses no typescript-eslint or Capacitor CLI, the two tools the fleet TypeScript 7 pin
 protects. `yarn typecheck:clean` and type-aware `yarn lint` pass with strict TypeScript settings. The lint gate
 denies warnings, unsafe `any`, deprecated APIs, console calls, and suspicious patterns. Compatible transitive
-dependencies were refreshed on 2026-12-02 with `yarn up -R '*'`.
+dependencies were refreshed on 2026-12-23 with `yarn up -R '*'`.
 
 `yarn install --immutable` succeeds with `YN0086` warnings from Docusaurus and Algolia transitive peer declarations
 (including missing peer propagation inside those packages). The site's direct peer requirements are satisfied;
