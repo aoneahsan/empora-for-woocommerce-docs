@@ -1,1 +1,0 @@
-"use strict";(Array.isArray(globalThis.webpackChunkempora_for_woocommerce_docs)?globalThis.webpackChunkempora_for_woocommerce_docs:globalThis.webpackChunkempora_for_woocommerce_docs=[]).push([[6236],{66236(o,e,r){r.d(e,{createCynefinServices:()=>c.t});var c=r(49760);r(80184)}}]);

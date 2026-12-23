@@ -1,1 +1,0 @@
-"use strict";(Array.isArray(globalThis.webpackChunkempora_for_woocommerce_docs)?globalThis.webpackChunkempora_for_woocommerce_docs:globalThis.webpackChunkempora_for_woocommerce_docs=[]).push([[2580],{2580(o,e,r){r.d(e,{createWardleyServices:()=>c.J});var c=r(40120);r(80184)}}]);
