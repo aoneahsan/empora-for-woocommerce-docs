@@ -27,7 +27,7 @@ Empora کے اپنے پلان [قیمتوں کے صفحے](/pricing) پر ہیں
 | گفٹ کارڈز | [گفٹ کارڈز](/modules/reference/gift-cards) |
 | سبسکرپشنز | [سبسکرپشنز](/modules/reference/subscriptions) |
 | بکنگز | [بکنگز](/modules/reference/bookings) |
-| آرڈر بمپس اور اپ سیلز | [آرڈر بمپس اور اپ سیلز](/modules/reference/upsells) |
+| اضافی پیشکشیں اور اپ سیلز | [اضافی پیشکشیں اور اپ سیلز](/modules/reference/upsells) |
 | انعامی پوائنٹس | [انعامی پوائنٹس](/modules/reference/rewards-points) |
 
 ## منتقل ہونے کا طریقہ {#moving-across}

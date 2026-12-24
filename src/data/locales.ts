@@ -40,7 +40,7 @@ export const LOCALES: readonly DocsLocale[] = [
   { code: 'ja', name: '日本語', dir: 'ltr', format: 'ja-JP', og: 'ja_JP', search: ['en', 'ja'], ready: true },
   // lunr has no Urdu pipeline. Urdu is written in the Perso-Arabic script and the Persian pipeline's word characters
   // take in every Urdu letter (ٹ ڈ ڑ ں ھ ہ ی ے); the Arabic one's stop at U+065B, so it would cut Urdu words apart.
-  { code: 'ur', name: 'اردو', dir: 'rtl', format: 'ur-PK', og: 'ur_PK', search: ['en', 'fa'], ready: false },
+  { code: 'ur', name: 'اردو', dir: 'rtl', format: 'ur-PK', og: 'ur_PK', search: ['en', 'fa'], ready: true },
 ];
 
 /** What every page of one language build reads through `usePluginData('locale-data')` (plugins/locale-data.ts). */

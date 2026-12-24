@@ -220,7 +220,7 @@
       "indexNowKey": "e16074069d64acd8aa27ad9e62c448d2",
       "touchIcon": "/img/apple-touch-icon.png",
       "ecosystem": "/ecosystem/",
-      "locales": ["en", "zh-Hans", "hi", "es", "ar", "fr", "pt-BR", "ru", "ja"]
+      "locales": ["en", "zh-Hans", "hi", "es", "ar", "fr", "pt-BR", "ru", "ja", "ur"]
     }
   },
   "lastReviewed": "2026-12-21"

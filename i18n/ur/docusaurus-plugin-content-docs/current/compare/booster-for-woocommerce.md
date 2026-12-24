@@ -28,7 +28,7 @@ Empora کے اپنے پلان [قیمتوں کے صفحے](/pricing) پر ہیں
 | وِش لسٹ | [وِش لسٹ](/modules/reference/wishlist) |
 | چھوڑی گئی کارٹ کی یاد دہانی ای میلز | [چھوڑی گئی کارٹ کی یاد دہانی ای میلز](/modules/reference/abandoned-cart) |
 | سبسکرپشنز | [سبسکرپشنز](/modules/reference/subscriptions) |
-| آرڈر بمپس اور اپ سیلز | [آرڈر بمپس اور اپ سیلز](/modules/reference/upsells) |
+| اضافی پیشکشیں اور اپ سیلز | [اضافی پیشکشیں اور اپ سیلز](/modules/reference/upsells) |
 | کئی کرنسیاں | [کئی کرنسیاں](/modules/reference/multi-currency) |
 | PDF انوائسز | [PDF انوائسز](/modules/reference/invoicing) |
 | چیک آؤٹ بلاک پر حسبِ ضرورت فیلڈز | [چیک آؤٹ بلاک پر حسبِ ضرورت فیلڈز](/modules/reference/checkout) |
