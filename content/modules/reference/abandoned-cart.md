@@ -76,16 +76,15 @@ All routes sit on the `aiowc/v1` namespace. "Manage" below means the caller need
 | GET                | `/abandoned-carts/stats`                  | Recovery statistics.                              | –             |
 | GET                | `/abandoned-carts/settings`               | Read the settings above.                          | –             |
 | PUT / PATCH / POST | `/abandoned-carts/settings`               | Update the settings above.                        | –             |
-| GET                | `/abandoned-carts/track/open/{email_id}`  | Record an email open.                             | `email_id`    |
-| GET                | `/abandoned-carts/track/click/{email_id}` | Record a link click.                              | `email_id`    |
+| GET / POST | `/abandoned-carts/unsubscribe` | Stop the reminder emails, from the link in each one. | `e`, `t` |
 
 Permissions differ by route:
 
 | Route group                                 | Permission                                                                             |
 | ------------------------------------------- | -------------------------------------------------------------------------------------- |
-| Everything except capture and tracking      | Manage (`manage_woocommerce`).                                                         |
+| Everything except capture and unsubscribe | Manage (`manage_woocommerce`).                                                         |
 | `/abandoned-carts/capture`                  | Open to guests, but requires a REST nonce and is rate limited to 10 requests a minute. |
-| The two `/abandoned-carts/track/...` routes | Open reads, rate limited to 120 requests a minute per caller.                          |
+| `/abandoned-carts/unsubscribe` | Open reads, rate limited to 120 requests a minute per caller.                          |
 
 ## WooCommerce integration {#woocommerce-integration}
 

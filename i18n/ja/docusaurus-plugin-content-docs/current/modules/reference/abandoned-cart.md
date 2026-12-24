@@ -75,16 +75,15 @@ format: md
 | GET | `/abandoned-carts/stats` | 回復の統計。 | – |
 | GET | `/abandoned-carts/settings` | 上記の設定を取得します。 | – |
 | PUT / PATCH / POST | `/abandoned-carts/settings` | 上記の設定を更新します。 | – |
-| GET | `/abandoned-carts/track/open/{email_id}` | メールの開封を記録します。 | `email_id` |
-| GET | `/abandoned-carts/track/click/{email_id}` | リンクのクリックを記録します。 | `email_id` |
+| GET / POST | `/abandoned-carts/unsubscribe` | 各メールに記載されたリンクから、リマインダーの配信を停止します。 | `e`, `t` |
 
 権限はルートによって異なります。
 
 | ルートのグループ | 権限 |
 | --- | --- |
-| 記録とトラッキング以外のすべて | 管理（`manage_woocommerce`）。 |
+| 記録と配信停止以外のすべて | 管理（`manage_woocommerce`）。 |
 | `/abandoned-carts/capture` | ゲストも利用できますが、REST nonce が必要で、1分あたり10リクエストに制限されます。 |
-| 2つの `/abandoned-carts/track/...` ルート | 誰でも読み取れます。呼び出し元ごとに1分あたり120リクエストに制限されます。 |
+| `/abandoned-carts/unsubscribe` | 誰でも読み取れます。呼び出し元ごとに1分あたり120リクエストに制限されます。 |
 
 ## WooCommerce との連携 {#woocommerce-integration}
 

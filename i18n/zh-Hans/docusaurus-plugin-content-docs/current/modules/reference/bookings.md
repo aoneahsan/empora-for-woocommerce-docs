@@ -35,7 +35,7 @@ format: md
 | REST 命名空间 | `aiowc/v1` |
 | 商品类型 | 可预订商品 |
 
-启用模块会创建下文的表，并安排四个任务。
+启用模块会创建下文的表，并安排各项[后台任务](#background-jobs)。
 
 `registerHooks()` 本身不检查许可证；权益关卡由模块注册表统一执行。它会注册商品类型、前台功能、任务、WooCommerce 邮件类、日历提供方以及邮件自动化触发器。
 
@@ -93,11 +93,11 @@ format: md
 
 ## 日历同步 {#calendar-sync}
 
-模块定义了一个日历提供方接口，有两种实现：**Google Calendar** 提供方，以及什么也不做的**空提供方**。
+**设置**标签页中有一张 **Google 日历**卡片。填入您自己的 Google Cloud 项目中 OAuth 客户端的 ID 和密钥，连接 Google 账户，再选择一个日历。密钥和令牌加密保存在选项 `aiowc_booking_calendar` 中。
 
-🔴 **除非配置了 Google Calendar，否则运行的都是空提供方。** 这是有意的设计：没有外部日历，模块也能正常工作，同步任务只是无事可做。预订的 `external_event_id` 保持为空，`calendar_synced_at` 也永远不会被设置。
+已付款的预订一经确认就会出现在该日历中，改期时随之移动，取消或过期时随之移除。每小时运行的任务会重试失败的更新。
 
-提供方的选择和 Google 凭据从旧选项 `aiowc_booking_settings` 中读取，而不是从设置包中读取，而且没有任何界面提供这些选项：Google 提供方有授权 URL 和回调处理程序，但插件目前没有任何地方调用它们，因此商店无法在管理后台连接日历。
+开启**此日历的忙碌时段不接受预订**后，顾客无法预订与该日历中其他活动冲突的时间。忙碌时段每小时重新读取一次。断开连接后，这些时段会重新开放，日历中已有的活动保持不变。
 
 ## 管理界面 {#admin-screen}
 
@@ -124,6 +124,9 @@ format: md
 | GET | `/bookings/export` | 导出预订。 |
 | GET / POST / PUT / PATCH | `/bookings/settings` | 读取设置包；只写入请求中发送的键。 |
 | GET | `/bookings/statistics` | 计数和合计。 |
+| GET / PATCH | `/bookings/calendar` | 读取或更改日历连接。 |
+| GET | `/bookings/calendar/calendars` | 已连接账户可以使用的日历。 |
+| POST | `/bookings/calendar/connect` / `/sync` / `/disconnect` | 连接账户、立即同步或断开连接。 |
 | GET / POST | `/bookings/resources` | 列出和创建资源。 |
 | GET / PATCH / DELETE | `/bookings/resources/{id}` | 管理一个资源。 |
 | POST | `/bookings/resources/reorder` | 更改资源的显示顺序。 |
@@ -180,8 +183,8 @@ format: md
 | 钩子 | 间隔 | 执行的工作 |
 | --- | --- | --- |
 | `aiowc_booking_expiry` | 每 15 分钟 | 让从未付款的待处理预订过期。 |
-| `aiowc_booking_reminder` | 每小时 | 为即将到来的预订发送提醒。 |
-| `aiowc_booking_calendar_sync` | 每小时 | 在已配置的情况下，把预订推送到外部日历。 |
+| `aiowc_booking_reminder` | 每 15 分钟 | 为即将到来的预订发送提醒。 |
+| `aiowc_booking_calendar_sync` | 每小时 | 连接日历期间，重试失败的日历更新，并重新读取忙碌时段。 |
 | `aiowc_booking_cleanup` | 每天 | 清理旧的日志行。 |
 
 每 15 分钟运行的过期任务负责释放被放弃的结账所占用的时段，所以它的运行频率远高于其他任务。
@@ -204,6 +207,5 @@ format: md
 
 ## 已知不足 {#known-gaps}
 
-- **在配置 Google Calendar 之前，日历同步不起任何作用**：默认使用空提供方，同步任务照样每小时运行一次，但无事可做。
 - 默认的取消期限不是一项设置，而是按规则、按商品，或通过 `aiowc_booking_cancellation_allowed` 来设定。
 - 预订直接在预订行中保存顾客的姓名、邮箱和电话，访客预订也不例外。这些顾客个人数据位于 WooCommerce 自己的订单表之外，应当纳入数据保留政策。

@@ -75,16 +75,15 @@ format: md
 | GET | `/abandoned-carts/stats` | Статистика возврата. | – |
 | GET | `/abandoned-carts/settings` | Прочитать настройки, описанные выше. | – |
 | PUT / PATCH / POST | `/abandoned-carts/settings` | Обновить настройки, описанные выше. | – |
-| GET | `/abandoned-carts/track/open/{email_id}` | Записать открытие письма. | `email_id` |
-| GET | `/abandoned-carts/track/click/{email_id}` | Записать переход по ссылке. | `email_id` |
+| GET / POST | `/abandoned-carts/unsubscribe` | Прекратить напоминания по ссылке из любого такого письма. | `e`, `t` |
 
 Права зависят от маршрута:
 
 | Группа маршрутов | Право доступа |
 | --- | --- |
-| Всё, кроме сохранения корзины и отслеживания | Управление (`manage_woocommerce`). |
+| Всё, кроме сохранения корзины и отписки | Управление (`manage_woocommerce`). |
 | `/abandoned-carts/capture` | Открыт для гостей, но требует REST nonce и ограничен 10 запросами в минуту. |
-| Два маршрута `/abandoned-carts/track/...` | Открытое чтение, не больше 120 запросов в минуту с одного источника. |
+| `/abandoned-carts/unsubscribe` | Открытое чтение, не больше 120 запросов в минуту с одного источника. |
 
 ## Интеграция с WooCommerce {#woocommerce-integration}
 

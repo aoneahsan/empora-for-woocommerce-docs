@@ -35,7 +35,7 @@ Aluguel com caução, devolução e multa por atraso fica com o [Aluguel de prod
 | Namespace REST | `aiowc/v1` |
 | Tipo de produto | Produto reservável |
 
-Ativar o módulo cria as tabelas abaixo e agenda quatro tarefas.
+Ativar o módulo cria as tabelas abaixo e agenda as [tarefas em segundo plano](#background-jobs) dele.
 
 `registerHooks()` não faz nenhuma verificação de licença própria; o registro de módulos aplica o bloqueio por liberação de forma central. Ele registra o tipo de produto, o front-end, as tarefas, as classes de e-mail do WooCommerce, o provedor de agenda e os gatilhos de automação de e-mail.
 
@@ -93,11 +93,11 @@ As mudanças de situação passam por uma máquina de estados, em vez de serem d
 
 ## Sincronização com a agenda {#calendar-sync}
 
-O módulo define uma interface de provedor de agenda com duas implementações: um provedor **Google Calendar** e um **provedor nulo**, que não faz nada.
+A aba **Configurações** tem um cartão do **Google Agenda**. Digite o ID e a chave secreta de um cliente OAuth do seu próprio projeto no Google Cloud, conecte uma conta do Google e escolha uma agenda. A chave secreta e os tokens ficam criptografados na opção `aiowc_booking_calendar`.
 
-🔴 **O provedor nulo é o que roda, a menos que o Google Calendar esteja configurado.** É uma escolha de projeto deliberada: o módulo funciona sem uma agenda externa, e a tarefa de sincronização simplesmente não tem o que fazer. O `external_event_id` de uma reserva fica vazio e `calendar_synced_at` nunca é definido.
+Uma reserva paga aparece nessa agenda assim que é confirmada, muda de horário quando é remarcada e some quando é cancelada ou expira. A tarefa de hora em hora repete o que falhou.
 
-A escolha do provedor e as credenciais do Google são lidas da antiga opção `aiowc_booking_settings`, e não do pacote de configurações, e nenhuma tela as oferece: o provedor do Google tem uma URL de autenticação e um handler de callback, mas nada no plugin chama nenhum dos dois ainda, então a loja não consegue conectar uma agenda pela administração.
+Com **Bloquear os horários ocupados desta agenda** ativado, os clientes não conseguem reservar por cima dos outros eventos dessa agenda. Os horários ocupados são lidos de novo a cada hora. Ao desconectar, esses horários ficam livres e os eventos que já estão na agenda permanecem.
 
 ## Tela de administração {#admin-screen}
 
@@ -124,6 +124,9 @@ Todas as rotas ficam em `aiowc/v1` e respondem com o envelope `{ success, data, 
 | GET | `/bookings/export` | Exporta as reservas. |
 | GET / POST / PUT / PATCH | `/bookings/settings` | Lê o pacote de configurações; grava só as chaves enviadas. |
 | GET | `/bookings/statistics` | Contagens e totais. |
+| GET / PATCH | `/bookings/calendar` | Lê ou altera a conexão com a agenda. |
+| GET | `/bookings/calendar/calendars` | As agendas que a conta conectada pode usar. |
+| POST | `/bookings/calendar/connect` / `/sync` / `/disconnect` | Conecta uma conta, sincroniza agora ou desconecta. |
 | GET / POST | `/bookings/resources` | Lista e cria recursos. |
 | GET / PATCH / DELETE | `/bookings/resources/{id}` | Gerencia um recurso. |
 | POST | `/bookings/resources/reorder` | Muda a ordem de exibição deles. |
@@ -180,8 +183,8 @@ As duas últimas são legadas. **Quem cuida dos aluguéis é [Aluguel de produto
 | Hook | Intervalo | O que faz |
 | --- | --- | --- |
 | `aiowc_booking_expiry` | a cada 15 minutos | Expira as reservas pendentes que nunca foram pagas. |
-| `aiowc_booking_reminder` | de hora em hora | Envia lembretes das próximas reservas. |
-| `aiowc_booking_calendar_sync` | de hora em hora | Envia as reservas para a agenda externa, quando configurada. |
+| `aiowc_booking_reminder` | a cada 15 minutos | Envia lembretes das próximas reservas. |
+| `aiowc_booking_calendar_sync` | de hora em hora | Repete as atualizações da agenda que falharam e lê de novo os horários ocupados, enquanto houver uma agenda conectada. |
 | `aiowc_booking_cleanup` | diário | Remove as linhas antigas do registro. |
 
 A tarefa de expiração de 15 em 15 minutos é o que libera um horário preso por uma compra abandonada na finalização, e é por isso que ela roda com muito mais frequência que as outras.
@@ -204,6 +207,5 @@ O módulo informa um aviso quando as tabelas dele estão faltando ou o WooCommer
 
 ## Limitações conhecidas {#known-gaps}
 
-- **A sincronização com a agenda não faz nada até o Google Calendar ser configurado**: o provedor nulo é o padrão, e a tarefa de sincronização roda de hora em hora mesmo assim, sem nada para fazer.
 - Um prazo padrão de cancelamento não é uma configuração; ele é definido por regra, por produto ou por `aiowc_booking_cancellation_allowed`.
 - As reservas guardam o nome, o e-mail e o telefone do cliente diretamente na linha da reserva, inclusive nas reservas de visitantes; são dados pessoais de clientes fora das tabelas de pedidos do próprio WooCommerce e devem entrar em uma política de retenção.

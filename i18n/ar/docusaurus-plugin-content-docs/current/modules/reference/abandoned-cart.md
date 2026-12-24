@@ -75,16 +75,15 @@ format: md
 | GET | ⁦`/abandoned-carts/stats`⁩ | إحصاءات الاسترداد. | – |
 | GET | ⁦`/abandoned-carts/settings`⁩ | قراءة الإعدادات أعلاه. | – |
 | PUT / PATCH / POST | ⁦`/abandoned-carts/settings`⁩ | تحديث الإعدادات أعلاه. | – |
-| GET | ⁦`/abandoned-carts/track/open/{email_id}`⁩ | تسجيل فتح رسالة. | `email_id` |
-| GET | ⁦`/abandoned-carts/track/click/{email_id}`⁩ | تسجيل نقرة على رابط. | `email_id` |
+| GET / POST | ⁦`/abandoned-carts/unsubscribe`⁩ | إيقاف رسائل التذكير من الرابط الموجود في كل رسالة. | `e`, `t` |
 
 تختلف الصلاحيات حسب المسار:
 
 | مجموعة المسارات | الصلاحية |
 | --- | --- |
-| كل المسارات عدا الالتقاط والتتبع | الإدارة (`manage_woocommerce`). |
+| كل المسارات عدا الالتقاط وإلغاء الاشتراك | الإدارة (`manage_woocommerce`). |
 | ⁦`/abandoned-carts/capture`⁩ | مفتوح للزوار، لكنه يتطلب nonce لـ REST، ومحدود بـ 10 طلبات في الدقيقة. |
-| المساران ⁦`/abandoned-carts/track/...`⁩ | قراءة مفتوحة، محدودة بـ 120 طلبًا في الدقيقة لكل مستدعٍ. |
+| ⁦`/abandoned-carts/unsubscribe`⁩ | قراءة مفتوحة، محدودة بـ 120 طلبًا في الدقيقة لكل مستدعٍ. |
 
 ## التكامل مع WooCommerce {#woocommerce-integration}
 

@@ -75,16 +75,15 @@ format: md
 | GET | `/abandoned-carts/stats` | بحالی کے اعداد و شمار۔ | – |
 | GET | `/abandoned-carts/settings` | اوپر والی ترتیبات پڑھیں۔ | – |
 | PUT / PATCH / POST | `/abandoned-carts/settings` | اوپر والی ترتیبات بدلیں۔ | – |
-| GET | `/abandoned-carts/track/open/{email_id}` | ای میل کھلنے کا ریکارڈ رکھیں۔ | `email_id` |
-| GET | `/abandoned-carts/track/click/{email_id}` | لنک پر کلک کا ریکارڈ رکھیں۔ | `email_id` |
+| GET / POST | `/abandoned-carts/unsubscribe` | ہر یاد دہانی والی ای میل میں موجود لنک سے یاد دہانیاں بند کرنا۔ | `e`, `t` |
 
 ہر روٹ کی اجازت الگ ہے:
 
 | روٹس کا گروپ | اجازت |
 | --- | --- |
-| محفوظ کرنے اور ٹریکنگ کے سوا سب | انتظام (`manage_woocommerce`)۔ |
+| محفوظ کرنے اور ان سبسکرائب کے سوا سب | انتظام (`manage_woocommerce`)۔ |
 | `/abandoned-carts/capture` | مہمانوں کے لیے کھلا، مگر REST nonce ضروری ہے اور ایک منٹ میں 10 درخواستوں کی ریٹ لمٹ ہے۔ |
-| ⁦`/abandoned-carts/track/...`⁩ کے دو روٹس | عوامی پڑھائی، ہر بلانے والے کے لیے ایک منٹ میں 120 درخواستوں کی ریٹ لمٹ کے ساتھ۔ |
+| `/abandoned-carts/unsubscribe` | عوامی پڑھائی، ہر بلانے والے کے لیے ایک منٹ میں 120 درخواستوں کی ریٹ لمٹ کے ساتھ۔ |
 
 ## WooCommerce کے ساتھ انٹیگریشن {#woocommerce-integration}
 
