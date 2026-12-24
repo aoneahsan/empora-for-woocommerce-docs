@@ -1,7 +1,7 @@
 ---
 id: pre-orders-advanced
 title: "Précommandes (avancé)"
-description: "Vendez avant l’arrivée du stock : encaissez un acompte au paiement, suivez la précommande à travers ses propres états et prélevez le solde à la sortie du produit."
+description: "Vendez un produit WooCommerce avant l’arrivée du stock : prenez un acompte au paiement, suivez chaque précommande dans ses propres états et encaissez le reste à la sortie."
 keywords:
   - woocommerce pre-orders
   - deposit payment

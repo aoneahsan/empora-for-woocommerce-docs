@@ -1,7 +1,8 @@
 ---
 id: square
-title: "المزامنة مع Square"
-description: "مزامنة ثنائية الاتجاه للمخزون مع موقع في Square عبر اتصال OAuth، مع Webhook موقّع لتحديثات شبه فورية، وتجديد تلقائي للرموز."
+title: "المزامنة مع Square: مخزون متطابق"
+sidebar_label: "المزامنة مع Square"
+description: "توصيل موقع Square عبر OAuth وإبقاء مخزون WooCommerce ومخزون Square متطابقين في الاتجاهين، مع Webhook موقّع وتجديد تلقائي للرمز المميز."
 keywords:
   - square woocommerce
   - square inventory sync

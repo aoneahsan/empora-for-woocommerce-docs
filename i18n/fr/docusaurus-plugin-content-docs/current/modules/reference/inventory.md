@@ -1,7 +1,7 @@
 ---
 id: inventory
 title: "Gestion avancée des stocks"
-description: "Comptez le stock par emplacement plutôt que par produit, déplacez-le d’un emplacement à l’autre par des transferts suivis, et gardez un journal d’audit de chaque modification."
+description: "Comptez le stock WooCommerce par emplacement et non par produit, déplacez-le entre emplacements par des transferts consignés et gardez un journal d’audit de chaque modification."
 keywords:
   - woocommerce multi location stock
   - inventory transfers
@@ -14,6 +14,8 @@ format: md
 Le module Gestion avancée des stocks compte le stock par emplacement, et pas seulement par produit. Une boutique qui garde sa marchandise à plusieurs endroits (un magasin et un entrepôt, plusieurs succursales) obtient un niveau de stock par emplacement, des transferts qui déplacent le stock de l’un à l’autre avec leur propre cycle de vie, un journal d’audit qui consigne chaque modification avec sa raison, et un e-mail quotidien d’alerte de stock faible.
 
 C’est un module premium. Activez-le depuis **Empora → Modules** dès que votre licence inclut `inventory` ; son activation crée ses trois tables et initialise ses réglages.
+
+Pour trouver un produit en scannant sa boîte, ajoutez [Codes-barres et références (SKU)](/modules/reference/barcode). Il garde un code par produit ou variation et retrouve le produit à partir d’un scan.
 
 ## Disponibilité {#availability}
 

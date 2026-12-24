@@ -1,6 +1,7 @@
 ---
 id: subscriptions
-title: "Abonnements"
+title: "Abonnements : paiements récurrents WooCommerce"
+sidebar_label: "Abonnements"
 description: "Facturation récurrente avec périodes d’essai, frais d’inscription, renouvellements planifiés, calendrier de nouvelles tentatives consigné, machine à états protégée et gestion autonome par le client."
 keywords:
   - woocommerce subscriptions

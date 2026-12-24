@@ -1,7 +1,7 @@
 ---
 id: custom-fields
 title: "Champs de produit personnalisés"
-description: "Des attributs de produit structurés qui appartiennent à la boutique (un ISBN, une matière, un code fournisseur), définis une fois, renseignés par produit et par variation, et interrogeables par la requête REST des produits."
+description: "Des données de produit remplies par la boutique et non par le client : un ISBN, une matière, un code fournisseur. Définies une fois, réglées par produit et consultables par REST."
 keywords:
   - woocommerce custom fields
   - product attributes

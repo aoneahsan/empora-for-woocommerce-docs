@@ -1,7 +1,7 @@
 ---
 id: smart-coupons-advanced
 title: "智能优惠券（高级版）"
-description: "基于 WooCommerce 自带优惠券的自动应用优惠券、链接优惠券和买一送一（BOGO），另外为每位顾客提供抵用金余额。"
+description: "扩展 WooCommerce 优惠券：自动使用的优惠券、放在链接里的优惠券、买一送一优惠，以及每位顾客的抵用金余额。"
 keywords:
   - woocommerce auto apply coupon
   - url coupon

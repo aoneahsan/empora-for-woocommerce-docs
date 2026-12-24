@@ -1,7 +1,8 @@
 ---
 id: rest-api
-title: REST API
-description: Empora 控制面板自身的账户路由，以及 WordPress 插件内部 aiowc/v1 REST 命名空间的参考说明，并指引您在自己的脚本中使用公开 API。
+title: "内部 REST 路由：控制面板与插件"
+sidebar_label: "REST API"
+description: "Empora 控制面板的账户路由和插件内部的 aiowc/v1 REST 命名空间，仅供参考，并说明供脚本使用的公开 API 在哪里。"
 keywords:
   - empora rest api
   - woocommerce plugin rest

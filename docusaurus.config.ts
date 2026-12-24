@@ -5,6 +5,7 @@ import type { Config, PluginConfig } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import type { Options as BlogPluginOptions } from '@docusaurus/plugin-content-blog';
 import ecosystemPagesPlugin from './plugins/ecosystem-pages';
+import hindiSearchSplitterPlugin from './plugins/hindi-search-splitter';
 import prismWithCodeBlocksPlugin from './plugins/prism-with-code-blocks';
 import { createFeedItems } from './plugins/feed-categories';
 import feedSelfLinkPlugin from './plugins/feed-self-link';
@@ -359,6 +360,8 @@ const config: Config = {
     sitemapAlternatesPlugin,
     // Code colouring loads with the code blocks, not on every page.
     prismWithCodeBlocksPlugin,
+    // Hindi search splits words with a file webpack cannot read for imports.
+    hindiSearchSplitterPlugin,
   ],
 
   presets: [

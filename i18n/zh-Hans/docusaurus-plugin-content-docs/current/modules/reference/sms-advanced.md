@@ -1,7 +1,7 @@
 ---
 id: sms-advanced
 title: "短信营销与通知"
-description: "通过您自己的 Twilio 账户发送短信：经顾客同意的订阅者名单、可立即发送或定时发送的营销活动，以及自动发送的订单状态短信。"
+description: "用您自己的 Twilio 账户给顾客发短信：经过同意的订阅者名单、立即或定时发送的群发，以及订单变化时的自动消息。"
 keywords:
   - woocommerce sms
   - twilio integration
@@ -16,6 +16,10 @@ format: md
 它适合已经拥有 Twilio 账户的商店。模块本身不带任何凭据，在填入 Account SID、auth token 和发送号码之前，不会发送任何短信。
 
 模块也会处理收到的短信：顾客向发送号码发送已登记的关键词，可以订阅、退订，或者收到一个优惠码或一条固定回复。
+
+如果顾客更愿意在 WhatsApp 上接收订单动态，那是一个单独的模块，有自己的账号和消息模板：[WhatsApp Cloud 消息](/modules/reference/whatsapp-advanced)。
+
+巴基斯坦的商店如果更想用自己的 Android 手机和 SIM 卡发短信，而不使用 Twilio 账户，可以使用 [SMS App](/ecosystem/smsapp)，这是 Zaions 的另一款应用，不属于本模块。
 
 ## 可用性 {#availability}
 

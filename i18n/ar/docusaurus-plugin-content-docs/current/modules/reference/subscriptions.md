@@ -1,6 +1,7 @@
 ---
 id: subscriptions
-title: "الاشتراكات"
+title: "الاشتراكات: فوترة متكررة في WooCommerce"
+sidebar_label: "الاشتراكات"
 description: "فوترة متكررة مع فترات تجريبية، ورسوم تسجيل، وتجديدات مجدولة، وجدول لإعادة المحاولة تُسجَّل نتائجه، وآلة حالات محروسة، وإدارة ذاتية للعميل."
 keywords:
   - woocommerce subscriptions

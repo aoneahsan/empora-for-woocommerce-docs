@@ -1,7 +1,8 @@
 ---
 id: troubleshooting
-title: "Dépannage"
-description: "Solutions aux problèmes courants d’Empora for WooCommerce : activation, licence, modules qui n’apparaissent pas, affichage côté boutique et cache."
+title: "Résoudre les problèmes d’Empora for WooCommerce"
+sidebar_label: "Dépannage"
+description: "Des solutions aux problèmes courants d’Empora : menu absent, module premium grisé, licence qui ne s’active pas, rien ne s’affiche sur la boutique, et cache."
 keywords:
   - empora troubleshooting
   - woocommerce plugin not working
@@ -22,7 +23,7 @@ import compatibility from '@site/src/data/compatibility.json';
 ## Un module premium est grisé ou absent {#a-premium-module-is-greyed-out--missing}
 
 - Il ne fait pas partie de votre formule. Ouvrez **Empora → Formule** et lisez la liste des droits : seuls les modules listés sont débloqués.
-- Si vous venez de passer à une formule supérieure, attendez la prochaine validation de la licence ou rechargez la page Licence pour actualiser les droits.
+- Si vous venez de passer à une formule supérieure, attendez la prochaine validation de la licence ou rechargez **Empora → Formule** pour actualiser les droits.
 
 ## La licence ne s’active pas {#license-wont-activate}
 

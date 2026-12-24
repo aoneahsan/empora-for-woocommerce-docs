@@ -1,7 +1,7 @@
 ---
 id: barcode
 title: "条形码与 SKU 管理"
-description: "为每个商品和变体保存条形码，在后台补齐缺失的条形码，并通过扫描到的条形码查找商品。"
+description: "为每个 WooCommerce 商品和变体保存一个条形码，在后台补齐缺少的条码，并通过扫描的条码找到商品。"
 keywords:
   - woocommerce barcode
   - sku management

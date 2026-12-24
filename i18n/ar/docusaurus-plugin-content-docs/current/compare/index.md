@@ -1,7 +1,7 @@
 ---
 id: index
 title: الانتقال إلى Empora من إضافة أخرى
-description: "طريقة نقل متجر WooCommerce إلى Empora من 14 إضافة وحزمة إضافات أخرى، مع أسعارها كما قرأناها في صفحاتها وتاريخ قراءتها."
+description: "كيفية نقل متجر WooCommerce إلى Empora من 14 إضافة وحزمة أخرى: أسعار كل منها مأخوذة من صفحاتها ومؤرخة، والمهام التي يغطيها Empora."
 slug: /compare
 sidebar_position: 1
 ---

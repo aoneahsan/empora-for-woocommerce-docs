@@ -19,6 +19,8 @@ A mesma tabela também pode guardar **crédito na loja**: um vale do tipo `store
 
 Ele serve para lojas que vendem vales-presente e emitem crédito na conta do cliente.
 
+Este é o maior dos dois módulos de vale-presente; [Vales-presente e cupons](/modules/reference/gift-cards-advanced) é o menor, feito em torno de designs com a sua marca.
+
 ## Crédito na loja e o extrato {#store-credit-and-the-ledger}
 
 Assim que o extrato do módulo Crédito na loja está pronto (o módulo ligado na versão atual), o crédito na loja deste módulo passa por `StoreCreditLedger`, com chaves de idempotência que começam com `gift_cards:`:

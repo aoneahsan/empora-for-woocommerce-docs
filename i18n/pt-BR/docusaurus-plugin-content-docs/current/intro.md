@@ -1,8 +1,9 @@
 ---
 id: intro
-title: Introdução
+title: "O que é o Empora for WooCommerce"
+sidebar_label: "Introdução"
 slug: /intro
-description: O Empora for WooCommerce é um kit completo para WooCommerce — um núcleo gratuito e módulos premium opcionais. Veja o que ele faz, para quem é e como as partes se encaixam.
+description: "O Empora for WooCommerce é um só plugin de WordPress com 82 módulos para a loja: 8 grátis para sempre e o restante em um plano pago. O que ele faz, para quem é e como tudo se encaixa."
 keywords:
   - empora
   - woocommerce toolkit
@@ -61,3 +62,5 @@ Nada disso afeta o núcleo gratuito: oito módulos, sem licença, sem conta, sem
 - [Ative sua licença](/getting-started/activating-your-license)
 - [Veja os 82 módulos](/modules/reference)
 - [Planos e preços](/pricing)
+- [Pesquise na lista de todas as páginas deste site](/sitemap)
+- [Resolva um módulo que não aparece ou uma licença que não ativa](/troubleshooting)

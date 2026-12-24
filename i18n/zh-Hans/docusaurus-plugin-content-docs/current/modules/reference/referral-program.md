@@ -1,7 +1,7 @@
 ---
 id: referral-program
 title: "推荐计划"
-description: "为每位顾客生成推荐码，把注册和订单归到推荐人名下，记录推荐人应得的奖励，并提供排行榜。"
+description: "为每位顾客提供推荐码，把他们带来的注册和订单归到其名下，记录每次获得的奖励，并在排行榜上排名。"
 keywords:
   - woocommerce referral program
   - referral codes
@@ -12,6 +12,8 @@ format: md
 ## 目标 {#goal}
 
 为每位顾客生成一个推荐码，把注册和订单归到介绍他们来的人名下，并为推荐人记录一笔奖励。它适合希望老顾客带来新顾客的商店，带有排行榜和可选的等级。
+
+如果要付费给宣传商店的合作伙伴，而不是奖励带来朋友的顾客，请使用[联盟推广](/modules/reference/affiliates-advanced)。它记录每位合作伙伴的佣金余额和提现申请。
 
 ## 层级与权益 {#tier-and-entitlement}
 

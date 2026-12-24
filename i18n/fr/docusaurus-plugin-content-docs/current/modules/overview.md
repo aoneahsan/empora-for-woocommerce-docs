@@ -1,7 +1,7 @@
 ---
 id: overview
 title: "Vue d’ensemble des modules"
-description: "Le catalogue complet des modules d’Empora for WooCommerce : les modules du noyau gratuit et les modules premium pour la boutique, le marketing, la livraison, les paiements et l’automatisation de la gestion."
+description: "Tout le catalogue de modules Empora en un coup d’œil : le noyau gratuit et les modules premium, regroupés par boutique, marketing, livraison, paiements et administration."
 keywords:
   - empora modules
   - woocommerce modules list
@@ -38,7 +38,7 @@ Le détail se trouve dans [Noyau gratuit](/modules/free-core).
 
 ## Le catalogue par domaine {#the-catalogue-by-area}
 
-Tous les modules du manifeste de l’extension, regroupés comme dans la [référence des modules](/modules/reference). Les huit modules du noyau gratuit portent la mention **Free** ; tous les autres demandent une formule payante qui les inclut. (La disponibilité exacte par formule figure sur votre [page Licence](/getting-started/activating-your-license).)
+Tous les modules du manifeste de l’extension, regroupés comme dans la [référence des modules](/modules/reference). Les huit modules du noyau gratuit portent la mention **Free** ; tous les autres demandent une formule payante qui les inclut. (La disponibilité exacte par formule figure dans **Empora → Formule** ; voir [Activer votre licence](/getting-started/activating-your-license).)
 
 ### Vitrine et découverte {#storefront--discovery}
 

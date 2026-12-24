@@ -15,6 +15,8 @@ El módulo Modo catálogo convierte una tienda WooCommerce en un catálogo que s
 
 Está pensado para tiendas mayoristas, de productos por encargo y para profesionales, donde el precio se cotiza en lugar de publicarse, y para tiendas que quieren mantener abierto el catálogo mientras el pago está cerrado.
 
+Aquí una consulta es un mensaje. Si la tienda debe enviar ofertas con precio que el cliente acepta y convierte en pedido, eso es [Solicitar una cotización](/modules/reference/quotes).
+
 ## Disponibilidad {#availability}
 
 | Elemento | Valor |

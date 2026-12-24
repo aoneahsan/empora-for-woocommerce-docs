@@ -1,7 +1,8 @@
 ---
 id: webhooks
-title: Webhook
-description: 账户中的许可证、网站、套餐或商店连接发生变化时，让 Empora 向您的服务器发送一条带签名的消息；附每个事件、投递示例，以及在 Node 和 PHP 中核验签名的方法。
+title: "Empora Webhook：事件与签名"
+sidebar_label: "Webhook"
+description: "许可证、网站、套餐或商店连接发生变化时，Empora 会向您的服务器发送一条签名消息。这里有全部事件、投递示例，以及 Node 和 PHP 的验证代码。"
 sidebar_position: 5
 keywords:
   - empora webhooks

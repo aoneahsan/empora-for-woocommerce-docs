@@ -1,7 +1,7 @@
 ---
 id: multi-step-checkout
 title: "Pagamento em várias etapas"
-description: "Divida a finalização da compra em etapas salvas, com validação por etapa, retomada do progresso, selos de confiança e um order bump de um único produto."
+description: "Divida o checkout clássico do WooCommerce em etapas salvas ao longo do caminho, valide cada etapa, recupere o andamento e ofereça um produto como oferta adicional."
 keywords:
   - woocommerce multi step checkout
   - checkout steps

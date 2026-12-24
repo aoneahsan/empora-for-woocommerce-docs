@@ -22,8 +22,7 @@ bancaria de Wise; confirmamos la transferencia y le enviamos su clave de licenci
 
 ## Dos formas de comprar {#two-ways-to-buy}
 
-- **Una licencia.** No exclusiva: podemos licenciar Empora también a otros. Usted elige las partes que quiere con su
-  marca, y dos partes juntas cuestan menos que por separado.
+- **Una licencia.** No exclusiva: podemos licenciar Empora también a otros. Usted elige las partes que quiere con su marca, y dos partes juntas cuestan menos que por separado.
 - **La compra total.** Exclusiva. Usted recibe el código fuente privado del panel y de su backend, y dejamos de vender
   Empora a cualquier otra persona. Después nos paga una regalía del 7% sobre los ingresos brutos que genere Empora,
   mientras genere ingresos. Detalles: [la compra total](https://empora.aoneahsan.com/white-label/buyout).

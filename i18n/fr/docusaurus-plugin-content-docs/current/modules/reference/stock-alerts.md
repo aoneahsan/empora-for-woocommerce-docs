@@ -1,7 +1,7 @@
 ---
 id: stock-alerts
 title: "Alertes de retour en stock"
-description: "Ajoutez un formulaire « Me prévenir » aux produits en rupture de stock, tenez la liste des personnes en attente, prévenez-les par e-mail au retour du stock et voyez quels produits sont attendus."
+description: "Le module de retour en stock le plus complet : une inscription en deux temps, un e-mail quand le stock revient, un journal de chaque alerte et un rapport sur ce qui est attendu."
 keywords:
   - woocommerce back in stock
   - notify me
@@ -14,6 +14,8 @@ format: md
 Le module Alertes de retour en stock ajoute un formulaire « Me prévenir » aux produits en rupture de stock, tient la liste des personnes en attente et leur écrit quand le produit revient. Il fonctionne pour les produits simples comme pour chaque variation d’un produit variable.
 
 Il s’adresse aux boutiques qui perdent des ventes sur des pages en rupture de stock et qui veulent savoir quels produits sont réellement attendus. Le module agrège aussi cette demande, si bien que la liste d’attente vous dit également quoi réapprovisionner.
+
+[Liste d’attente de produits](/modules/reference/waitlist) fait le même travail plus simplement : une case de consentement, sans confirmation en deux temps et sans rapport de demande.
 
 Une inscription peut exiger un clic de confirmation avant d’être prise en compte (double opt-in, activé par défaut), et chaque e-mail de notification contient un lien de désinscription qui fonctionne sans connexion.
 

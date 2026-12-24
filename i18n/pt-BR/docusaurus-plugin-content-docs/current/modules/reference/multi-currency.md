@@ -1,7 +1,8 @@
 ---
 id: multi-currency
-title: "Várias moedas"
-description: "Venda em várias moedas com taxas de câmbio atualizadas por agendamento, arredondamento e acréscimo por moeda, preços fixos por produto, detecção por geolocalização e restrição de gateways."
+title: "Várias moedas: preços em outras moedas"
+sidebar_label: "Várias moedas"
+description: "Venda em várias moedas com cotações atualizadas em horários programados, arredondamento e margem por moeda, preços fixos por produto, geolocalização e limites por meio de pagamento."
 keywords:
   - woocommerce multi currency
   - currency switcher

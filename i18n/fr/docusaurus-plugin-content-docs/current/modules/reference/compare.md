@@ -1,7 +1,8 @@
 ---
 id: compare
-title: "Comparateur de produits"
-description: "Permettez aux acheteurs de réunir des produits dans une liste et de comparer côte à côte le prix, la note, le stock, les attributs et les dimensions. Module du noyau gratuit, sans licence."
+title: "Comparateur de produits : listes côte à côte"
+sidebar_label: "Comparateur de produits"
+description: "Les clients réunissent des produits WooCommerce dans une liste et voient côte à côte prix, note, stock, attributs et dimensions. Inclus dans le noyau gratuit, sans licence."
 keywords:
   - woocommerce compare products
   - comparison table

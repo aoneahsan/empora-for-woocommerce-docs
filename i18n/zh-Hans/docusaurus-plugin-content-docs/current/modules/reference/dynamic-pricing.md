@@ -1,7 +1,8 @@
 ---
 id: dynamic-pricing
-title: "动态定价"
-description: "免费核心版的定价引擎：商品价格规则、购物车折扣和自动赠品，支持条件、使用次数限制和排他设置。"
+title: "动态定价：免费的价格规则"
+sidebar_label: "动态定价"
+description: "免费核心的定价引擎，三种工具合一：改变商品价格的规则、整个购物车的折扣，以及满足条件后添加的赠品。"
 keywords:
   - woocommerce dynamic pricing
   - cart discount rules
@@ -16,6 +17,8 @@ format: md
 这三种是真正不同的机制。商品价格规则会过滤 WooCommerce 的价格读取函数，因此新价格会出现在所有显示价格的地方：商品列表、商品页面、变体价格、购物车行。购物车折扣是购物车合计中的一笔负费用。赠品规则把商品放进购物车，并按模块的条件、而不是顾客的意愿让它留在那里。
 
 它是免费核心版的定价引擎，所有套餐都可以使用。
+
+如需按顾客角色设置数量阶梯，并带有折扣徽章和价格缓存，高级模块[动态定价规则](/modules/reference/dynamic-pricing-rules)做得更深入，但只作用于商品价格。
 
 ## 可用性 {#availability}
 

@@ -1,7 +1,8 @@
 ---
 id: quotes
-title: "Pedido de orçamento"
-description: "Troque o adicionar ao carrinho por uma cesta de orçamento para preços negociados: uma solicitação, uma conversa com a loja e uma proposta que o cliente pode aceitar."
+title: "Pedido de orçamento: cesta e propostas"
+sidebar_label: "Pedido de orçamento"
+description: "Os clientes enchem uma cesta de orçamento com produtos de preço negociado, escrevem para a loja, recebem os preços, e o orçamento aceito vira um pedido do WooCommerce."
 keywords:
   - woocommerce request a quote
   - quote basket
@@ -15,6 +16,10 @@ Trocar o “adicionar ao carrinho” por “pedir orçamento” nos produtos cuj
 produtos em uma cesta de orçamento, envia uma solicitação, troca mensagens com a loja e recebe preços
 propostos. Um orçamento aceito é convertido em um pedido de verdade do WooCommerce. Ele serve para lojas que
 vendem para empresas, no atacado ou sob encomenda.
+
+Se a loja só precisa esconder os preços e receber consultas, sem propostas com preço, o [Modo catálogo](/modules/reference/catalog-mode) é o módulo mais leve.
+
+Se os compradores de atacado pagam sempre o mesmo preço menor, não há o que negociar: o [Atacado](/modules/reference/wholesale) mostra esse preço assim que eles entram na conta.
 
 ## Nível e liberação {#tier-and-entitlement}
 

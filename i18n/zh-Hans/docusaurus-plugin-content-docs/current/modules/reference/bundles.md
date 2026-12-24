@@ -1,7 +1,8 @@
 ---
 id: bundles
-title: "商品组合"
-description: "把多个商品作为一次购买出售，可以是固定套装，也可以是自选组合，支持百分比、固定金额或按件折扣，并在购物车中成组处理。"
+title: "商品组合：固定搭配或自选搭配"
+sidebar_label: "商品组合"
+description: "套装本身就是一个商品：固定的一组，或由顾客自选，支持按百分比、固定金额或单件折扣，各行始终放在一起。"
 keywords:
   - woocommerce product bundles
   - mix and match
@@ -18,6 +19,10 @@ format: md
 购物车把组合当作一个整体：子行与父行绑定，删除父行就会一并删除子行，组合自己的数量控件控制整组的数量。
 
 它适合销售套装、礼篮和自选组合的商店。
+
+[商品组合（增强版）](/modules/reference/bundles-enhanced)是另一个套装模块：顾客在现有商品上搭配套装，并由规则检查。
+
+套装本身就是一个商品。如果想在商品旁、购物车下方或结账时多推荐一件商品，请使用[销售漏斗与追加销售](/modules/reference/upsells)。
 
 ## 可用性 {#availability}
 

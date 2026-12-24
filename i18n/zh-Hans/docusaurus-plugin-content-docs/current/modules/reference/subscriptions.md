@@ -1,6 +1,7 @@
 ---
 id: subscriptions
-title: "订阅"
+title: "订阅：WooCommerce 定期扣款"
+sidebar_label: "订阅"
 description: "定期扣款：支持试用期、开通费、定期续订、有记录的重试计划、受保护的状态机，以及顾客自助管理。"
 keywords:
   - woocommerce subscriptions

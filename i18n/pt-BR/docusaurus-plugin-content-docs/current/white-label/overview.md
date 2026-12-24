@@ -22,8 +22,7 @@ nós confirmamos a transferência e mandamos a sua chave de licença por e-mail.
 
 ## Duas formas de comprar {#two-ways-to-buy}
 
-- **Uma licença.** Não exclusiva: podemos licenciar o Empora para outras pessoas também. Você escolhe as partes que quer
-  com a sua marca, e duas partes juntas custam menos do que as duas separadas.
+- **Uma licença.** Não exclusiva: podemos licenciar o Empora para outras pessoas também. Você escolhe as partes que quer com a sua marca, e duas partes juntas custam menos do que as duas separadas.
 - **A compra total.** Exclusiva. Você recebe o código-fonte privado do painel e do backend dele, e nós paramos de vender o
   Empora para qualquer outra pessoa. A partir daí, você nos paga royalties de 7% sobre a receita bruta que o Empora gerar,
   enquanto ele gerar receita. Detalhes: [a compra total](https://empora.aoneahsan.com/white-label/buyout).

@@ -1,7 +1,8 @@
 ---
 id: rentals
-title: "商品租赁"
-description: "按天、周或月出租商品：按商品设置租期价格，支持押金、逾期费用和损坏赔偿费、已预留日期日历，以及两次租用之间的周转缓冲。"
+title: "商品租赁：取货、归还与费用"
+sidebar_label: "商品租赁"
+description: "按天、按周或按月出租商品：结账时收取押金，预留日期并带有整备时间，归还时计算逾期费和损坏费。"
 keywords:
   - woocommerce rentals
   - equipment hire

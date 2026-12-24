@@ -1,7 +1,8 @@
 ---
 id: product-filters
-title: "Filtros de produto"
-description: "Filtragem do catálogo no núcleo gratuito, por preço, categoria, atributo, tag, avaliação e estoque, com contagens de resultados em cache, estado guardado na URL e páginas filtradas fora do índice dos buscadores."
+title: "Filtros de produto: o painel gratuito"
+sidebar_label: "Filtros de produto"
+description: "O painel de filtros do núcleo gratuito: preço, categoria, atributo, tag, avaliação e estoque, com contagem por opção, estado na URL e páginas filtradas fora do índice."
 keywords:
   - woocommerce product filters
   - ajax filters
@@ -18,6 +19,8 @@ Duas coisas o diferenciam de um simples widget de filtro. As **contagens de resu
 Ele também toma uma posição clara em relação aos buscadores: as páginas filtradas **não são indexadas por padrão**, que é o padrão certo para evitar milhares de URLs quase duplicadas competindo com a página canônica da categoria.
 
 É o mecanismo de filtragem do núcleo gratuito, disponível em todos os planos.
+
+O módulo premium [Filtros de produto avançados](/modules/reference/filters-advanced) é outra ferramenta: conjuntos de filtros com nome, para colocar onde quiser, com análises do que os clientes filtram.
 
 ## Disponibilidade {#availability}
 

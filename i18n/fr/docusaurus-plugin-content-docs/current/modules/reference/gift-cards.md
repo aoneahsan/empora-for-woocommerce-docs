@@ -19,6 +19,8 @@ La même table peut aussi contenir de l’**avoir boutique** : une carte de ty
 
 Il s’adresse aux boutiques qui vendent des cartes cadeaux et créditent un avoir sur le compte d’un client.
 
+C’est le plus grand des deux modules de cartes cadeaux ; [Cartes cadeaux et bons d’achat](/modules/reference/gift-cards-advanced) est le plus petit, construit autour des modèles à votre marque.
+
 ## L’avoir boutique et le registre {#store-credit-and-the-ledger}
 
 Une fois le registre du module Avoir boutique prêt (module activé dans sa version actuelle), l’avoir boutique de ce module passe par `StoreCreditLedger`, sous des clés d’idempotence préfixées par `gift_cards:` :

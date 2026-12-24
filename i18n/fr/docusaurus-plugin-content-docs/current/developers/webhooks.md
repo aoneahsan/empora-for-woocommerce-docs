@@ -1,7 +1,8 @@
 ---
 id: webhooks
-title: "Webhooks"
-description: "Faites envoyer par Empora un message signé à l’un de vos serveurs quand une licence, un site, une formule ou une connexion de boutique change, avec chaque événement, des exemples de livraisons et la vérification des signatures en Node et en PHP."
+title: "Webhooks Empora : événements et signatures"
+sidebar_label: "Webhooks"
+description: "Empora envoie un message signé à votre serveur quand une licence, un site, une formule ou une connexion change. Tous les événements, des exemples et les vérifications en Node et PHP."
 sidebar_position: 5
 keywords:
   - empora webhooks

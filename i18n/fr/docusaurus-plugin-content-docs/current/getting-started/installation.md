@@ -1,6 +1,7 @@
 ---
 id: installation
-title: "Installation"
+title: "Installer l’extension Empora sur WordPress"
+sidebar_label: "Installation"
 description: "Installez Empora for WooCommerce en téléversant le ZIP de l’extension dans WordPress. Configuration requise, activation, ce que crée l’extension, mises à jour et désinstallation."
 keywords:
   - install empora

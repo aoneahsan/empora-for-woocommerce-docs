@@ -1,7 +1,7 @@
 ---
 id: index
 title: "Passer à Empora depuis une autre extension"
-description: "Comment faire passer une boutique WooCommerce à Empora depuis 14 autres extensions et lots d’extensions, avec leurs prix relevés sur leurs propres pages et datés."
+description: "Comment passer une boutique WooCommerce à Empora depuis 14 autres extensions et packs : les prix de chacun, relevés et datés sur leurs propres pages, et les tâches qu’Empora couvre."
 slug: /compare
 sidebar_position: 1
 ---

@@ -1,7 +1,7 @@
 ---
 id: free-core
 title: Módulos do núcleo gratuito
-description: Os oito módulos do núcleo gratuito do Empora for WooCommerce, que funcionam sem licença. Filtros de produto, Avaliações, Lista de desejos, Comparador, Redes sociais, SEO, Preços dinâmicos básico e Importação e exportação de produtos.
+description: "Os oito módulos gratuitos: filtros de produto, avaliações, lista de desejos, comparador, redes sociais, SEO, preços dinâmicos e importação e exportação, sem licença nem prazo."
 keywords:
   - free woocommerce plugin
   - woocommerce product filters

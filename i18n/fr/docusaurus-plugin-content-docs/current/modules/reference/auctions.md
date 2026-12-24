@@ -1,6 +1,7 @@
 ---
 id: auctions
-title: "Enchères"
+title: "Enchères : automatiques, sous pli fermé, réserve"
+sidebar_label: "Enchères"
 description: "Enchères classiques, automatiques et sous pli scellé, avec prix de réserve et prix d’achat immédiat, paliers d’enchère progressifs, prolongations anti-sniping, délai de paiement pour le gagnant et remise en vente."
 keywords:
   - woocommerce auctions
@@ -18,6 +19,10 @@ Autour de cela se trouvent les mécanismes dont une vraie enchère a besoin : 
 À la fin d’une enchère, le gagnant est désigné, reçoit un délai pour payer et des rappels ; s’il ne paie pas, le deuxième enchérisseur peut se voir proposer une seconde chance, et l’enchère peut être remise en vente.
 
 Il s’adresse aux boutiques qui vendent aux enchères.
+
+## Comment une nouvelle enchère arrive sur une page ouverte {#how-a-new-bid-reaches-an-open-page}
+
+Avec un service de notification connecté (**Enchères → Réglages → Mises à jour en direct**, partagé avec [Chat en direct](/modules/reference/livechat)), une enchère apparaît en une seconde environ sur chaque page ouverte de la vente. Le service apprend seulement que la vente a changé. Il ne reçoit jamais l’enchère ni le nom de son auteur. Sans service, la page relit la vente quand un acheteur l’ouvre, y revient ou enchérit.
 
 ## Disponibilité {#availability}
 

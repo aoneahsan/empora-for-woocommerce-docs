@@ -1,7 +1,8 @@
 ---
 id: gallery
-title: "商品图库"
-description: "用新的商品图库替换原有图库：可以放视频和 360 度展示，自带排序和替代文字，布局也可以按商品设置。"
+title: "商品图库：视频与 360° 视图"
+sidebar_label: "商品图库"
+description: "把 WooCommerce 的商品图库换成支持视频和 360 度视图的图库，有自己的排序和替代文字，并可为每个商品选择布局。"
 keywords:
   - woocommerce product gallery
   - product video

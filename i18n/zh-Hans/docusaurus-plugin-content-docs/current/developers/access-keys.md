@@ -1,7 +1,8 @@
 ---
 id: access-keys
-title: 访问密钥
-description: 创建只能读取您勾选部分的 Empora 访问密钥，再次显示、替换或移除密钥，以及从可访问全部内容的旧密钥迁移。
+title: "Empora 访问密钥及其权限"
+sidebar_label: "访问密钥"
+description: "创建一个只能读取您勾选部分的 Empora 访问密钥，之后可以再次查看、修改或删除，并告别那些什么都能访问的旧密钥。"
 sidebar_position: 2
 keywords:
   - empora access key

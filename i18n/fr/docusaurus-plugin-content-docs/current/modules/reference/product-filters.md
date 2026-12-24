@@ -1,7 +1,8 @@
 ---
 id: product-filters
-title: "Filtres de produits"
-description: "Le filtrage du catalogue inclus dans le noyau gratuit : par prix, catégorie, attribut, étiquette, note et stock, avec des compteurs de résultats mis en cache, un état conservé dans l’URL et des pages filtrées tenues hors de l’index des moteurs de recherche."
+title: "Filtres de produits : le panneau gratuit"
+sidebar_label: "Filtres de produits"
+description: "Le panneau de filtres du noyau gratuit : prix, catégorie, attribut, étiquette, note et stock, avec un décompte par choix, l’état dans l’URL et les pages filtrées hors de l’index."
 keywords:
   - woocommerce product filters
   - ajax filters
@@ -18,6 +19,8 @@ Deux choses le distinguent d’un simple widget de filtre. Les **compteurs de r�
 Il prend aussi une position délibérée vis-à-vis des moteurs de recherche : les pages filtrées ne sont **pas indexées par défaut**, ce qui est le bon réglage par défaut pour éviter que des milliers d’URL quasi identiques ne concurrencent la page de catégorie canonique.
 
 C’est le moteur de filtrage du noyau gratuit, disponible avec toutes les formules.
+
+Le module premium [Filtres de produits avancés](/modules/reference/filters-advanced) est un autre outil : des jeux de filtres nommés à placer où vous voulez, avec les statistiques de ce que les clients filtrent.
 
 ## Disponibilité {#availability}
 

@@ -1,7 +1,7 @@
 ---
 id: support
 title: "Assistance et contact"
-description: "Comment obtenir de l’aide pour Empora for WooCommerce : quoi envoyer, où l’envoyer et quoi essayer avant. Explique aussi comment souscrire une formule payante."
+description: "Comment obtenir de l’aide pour Empora for WooCommerce : quoi envoyer, où l’envoyer et quoi essayer avant. Explique aussi comment souscrire une formule payante."
 keywords:
   - empora support
   - woocommerce plugin support
@@ -58,4 +58,5 @@ L’[équipe Empora](/about-the-team) répond à chaque message. Les réponses a
 
 - [Dépannage](/troubleshooting) : les solutions aux échecs courants.
 - [FAQ](/faq) : les questions qui reviennent le plus.
+- [Toutes les pages de cette documentation](/sitemap) : cherchez-les par nom quand vous connaissez le sujet mais pas la page.
 - [Formules et tarifs](/pricing) : ce que comprend chaque formule.

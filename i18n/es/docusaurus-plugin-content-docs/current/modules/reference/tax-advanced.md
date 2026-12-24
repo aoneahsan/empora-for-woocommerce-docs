@@ -17,6 +17,8 @@ También guarda su propia tabla de reglas de impuestos por ubicación y expone u
 
 Está pensado para tiendas que venden de empresa a empresa, o entre países de la UE, donde a algunos clientes no se les deben cobrar impuestos y la tienda necesita un registro auditable del motivo.
 
+El informe mensual cubre solo los impuestos. Las cifras de ventas, clientes y existencias están en [Informes y analítica avanzados](/modules/reference/reporting).
+
 ## Disponibilidad {#availability}
 
 | Elemento | Valor |

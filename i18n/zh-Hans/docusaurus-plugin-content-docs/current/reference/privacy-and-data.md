@@ -1,7 +1,7 @@
 ---
 id: privacy-and-data
 title: 隐私与数据处理
-description: Empora for WooCommerce 究竟发送哪些数据、发往哪些端点、在什么条件下发送，以及哪些数据永远不会离开您的网站。
+description: "Empora 插件会发送什么、发往哪些地址、何时发送：许可证检查、实时更新、您启用的集成，以及留在您网站上的商店数据。"
 keywords:
   - empora privacy
   - woocommerce gdpr
@@ -13,6 +13,8 @@ sidebar_position: 5
 # 隐私与数据处理
 
 本页与插件自身的隐私政策披露内容一致（权威版本随插件的 `readme.txt` 一起提供，也发布在 [empora.aoneahsan.com/privacy](https://empora.aoneahsan.com/privacy)）。原则是：**您的商店数据留在您的网站上**，除非您主动启用了会把数据发送到别处的集成。
+
+这些政策已于2026年11月6日与代码逐一核对并更正。版本说明列出了[插件会发送什么，以及从未发送过什么](/changelog/update-screen-and-corrected-policies-2026-11-06)。
 
 ## 哪些数据永远不会离开您的网站 {#what-never-leaves-your-site}
 
@@ -26,13 +28,9 @@ sidebar_position: 5
 - **原因**：验证许可证，并确定此网站可以启用哪些高级模块。
 - **退出方式**：不输入许可证密钥即可。没有密钥时，插件不会向这里发出任何请求，免费核心版也能完整使用。
 
-## 2. 文件/媒体上传（仅限高级功能） {#2-file--media-uploads-premium-features-only}
+## 2. 文件留在您的网站上 {#2-file--media-uploads-premium-features-only}
 
-- **端点**：`https://fileshub.zaions.com`
-- **是什么**：FilesHub 是**由 Zaions 运营的姊妹产品**，与发布 Empora 的是同一个组织，不是第三方供应商。它保存高级模块生成或管理员上传的媒体文件。
-- **时间**：仅在管理员使用会上传媒体的功能时，例如 PDF 发票、礼品卡图片或导入/导出附件。免费核心版不会上传任何内容，也不会在后台上传任何内容。
-- **发送的数据**：您选择上传的文件，以及一个用于识别网站的身份验证令牌。这条路径不会发送任何顾客记录或订单数据。
-- **退出方式**：不要启用会上传文件的高级模块。这些模块默认处于关闭状态。
+插件生成的发票和顾客附在商品上的文件，都保存在您自己网站的上传文件夹中。插件不会把任何文件发送给我们，也不会发送给存储服务。
 
 ### 网站的白标页面和验证页面 {#the-websites-white-label-and-verify-pages}
 
@@ -49,6 +47,7 @@ sidebar_position: 5
 | Google 商品信息与广告 | Google | 商品数据源同步。 |
 | 多币种汇率 | exchangerate-api.com / openexchangerates.org | 仅货币代码列表，不含任何商店数据。 |
 | 社交账号登录 | OAuth 服务商 | 顾客选择该方式时进行的标准 OAuth 握手。 |
+| 实时更新 | Pusher Channels、Ably 或您的 Soketi 服务器 | 表示某个聊天或拍卖有变化的信号：不含消息、出价或姓名。访客的浏览器会连接该服务，因此它能看到访客的 IP 地址。 |
 | SMS | Twilio 等 | 短信正文和收件人的电话号码，仅在启用 SMS 时发送。 |
 
 ## 4. 遥测与分析 {#4-telemetry--analytics}

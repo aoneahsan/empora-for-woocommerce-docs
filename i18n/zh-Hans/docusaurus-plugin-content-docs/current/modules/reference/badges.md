@@ -1,7 +1,7 @@
 ---
 id: badges
 title: "商品徽章与标签"
-description: "在商品图片上显示促销、新品和缺货等标签，可以手动添加，也可以由规则添加，后台任务会对照商品目录重新评估这些规则。"
+description: "在 WooCommerce 商品图片上显示“促销”“新品”和“售罄”标签，可手动添加，也可按规则添加，由后台任务对照商品目录重新检查。"
 keywords:
   - woocommerce product badges
   - sale labels

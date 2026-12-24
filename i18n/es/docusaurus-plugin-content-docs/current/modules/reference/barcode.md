@@ -1,7 +1,7 @@
 ---
 id: barcode
 title: "Códigos de barras y SKU"
-description: "Guarde un código de barras para cada producto y variación, genere en segundo plano los que falten y encuentre un producto a partir de un código escaneado."
+description: "Guarde un código de barras en cada producto y variación de WooCommerce, genere en segundo plano los que falten y encuentre un producto a partir de un código escaneado."
 keywords:
   - woocommerce barcode
   - sku management

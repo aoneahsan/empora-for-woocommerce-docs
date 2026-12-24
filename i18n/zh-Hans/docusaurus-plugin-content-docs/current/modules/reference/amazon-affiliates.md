@@ -1,7 +1,7 @@
 ---
 id: amazon-affiliates
 title: "Amazon 联盟"
-description: "把 Amazon 商品导入为 WooCommerce 联盟商品，附带您的跟踪 ID、点击计数和 Associates 披露声明。需要您自己的 Amazon Product Advertising API 密钥；没有密钥时，模块显示“未连接”。"
+description: "把 Amazon 商品作为联盟商品导入 WooCommerce，带上您的跟踪 ID、点击统计和披露声明。需要您自己的 Product Advertising API 密钥。"
 keywords:
   - woocommerce amazon affiliate
   - amazon associates woocommerce
@@ -20,6 +20,8 @@ Amazon 联盟模块把 Amazon 商品作为外部（联盟）商品导入 WooComm
 :::
 
 这是一个高级模块。当您的许可证包含 `amazon-affiliates` 后，在 **Empora → 模块**中启用它；启用时会创建点击表，并安排两个任务。
+
+这些链接会把顾客带到 Amazon。如果想付费给为您自己商店带来顾客的人，请看[运营自己的联盟计划](/modules/reference/affiliates-advanced)。
 
 ## 可用性 {#availability}
 

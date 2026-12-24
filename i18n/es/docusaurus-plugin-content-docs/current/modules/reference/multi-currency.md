@@ -1,7 +1,8 @@
 ---
 id: multi-currency
-title: "Multimoneda"
-description: "Venda en varias monedas con tipos de cambio programados, redondeo y recargo por moneda, precios fijos por producto, detección por geolocalización y restricciones de pasarelas de pago."
+title: "Multimoneda: precios en más monedas"
+sidebar_label: "Multimoneda"
+description: "Venda en varias monedas con tipos de cambio programados, redondeo y margen por moneda, precios fijos por producto, geolocalización del visitante y límites por pasarela."
 keywords:
   - woocommerce multi currency
   - currency switcher

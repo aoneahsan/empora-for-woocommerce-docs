@@ -1,7 +1,8 @@
 ---
 id: social-login
-title: "تسجيل الدخول عبر الشبكات الاجتماعية"
-description: "تمكين المتسوقين من تسجيل الدخول أو إنشاء حساب عبر Google أو Facebook أو Apple أو X، بتدفق OAuth 2.0 كامل يرتبط بحساباتهم في WordPress."
+title: "دخول عبر Google وFacebook وApple وX"
+sidebar_label: "تسجيل الدخول عبر الشبكات الاجتماعية"
+description: "يسجّل المتسوقون الدخول أو ينشئون حسابًا عبر Google أو Facebook أو Apple أو X بمسار OAuth 2.0 كامل، ويُربط حساب المزوّد بمستخدم WordPress الخاص بهم."
 keywords:
   - woocommerce social login
   - oauth sign in

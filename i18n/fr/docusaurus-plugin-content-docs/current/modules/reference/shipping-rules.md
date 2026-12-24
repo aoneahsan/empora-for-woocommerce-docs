@@ -17,6 +17,8 @@ Comme il filtre `woocommerce_package_rates`, il fonctionne avec les modes que la
 
 Il s’adresse aux boutiques dont les modes de livraison sont justes, mais dont la disponibilité dépend du panier.
 
+Pour créer plutôt une nouvelle méthode dont le prix suit des règles, voir [Règles de livraison avancées](/modules/reference/advanced-shipping).
+
 ## Disponibilité {#availability}
 
 | Élément | Valeur |

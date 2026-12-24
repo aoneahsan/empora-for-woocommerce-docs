@@ -1,7 +1,7 @@
 ---
 id: verify-a-licence
 title: "核验 Empora 许可证"
-description: "通过密钥或运行所在的域名核验 Empora 白标许可证，以及每种结果的含义。"
+description: "在验证页面上用证书上的密钥或其运行的域名核验白标版 Empora 许可证，并了解每种结果的含义。"
 slug: /white-label/verify-a-licence
 sidebar_position: 5
 last_update:

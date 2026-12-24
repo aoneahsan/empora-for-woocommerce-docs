@@ -1,7 +1,7 @@
 ---
 id: rewards-points
 title: "Recompensas y puntos"
-description: "Un libro de movimientos de puntos de fidelización con reglas de acumulación para compras, registros, reseñas y recomendaciones, multiplicadores por nivel, vencimiento y canje en el pago."
+description: "Un libro de puntos de fidelidad: puntos por compras, registros, reseñas y referidos, multiplicadores para los niveles más altos, puntos que vencen y puntos que se gastan en el pago."
 keywords:
   - woocommerce loyalty points
   - rewards program

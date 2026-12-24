@@ -17,6 +17,8 @@ Varias reglas pueden coincidir con un mismo carrito. Lo que pasa entonces lo dec
 
 Está pensado para tiendas cuyos costos de envío no caben en una tarifa plana ni en una tabla por peso.
 
+Otros dos módulos trabajan con el envío de otra manera: [Envío por tabla de tarifas](/modules/reference/table-rate-shipping) busca el costo por tramos, y [Reglas de envío condicionales](/modules/reference/shipping-rules) modifica las tarifas que producen otros métodos.
+
 ## Disponibilidad {#availability}
 
 | Elemento | Valor |

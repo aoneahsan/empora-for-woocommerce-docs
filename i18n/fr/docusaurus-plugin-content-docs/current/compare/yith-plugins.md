@@ -1,6 +1,7 @@
 ---
 id: yith-plugins
-title: "Passer des extensions YITH (achetées une par une) à Empora"
+title: "Passer des extensions YITH à Empora"
+sidebar_label: "Passer des extensions YITH (achetées une par une) à Empora"
 description: "En quoi les extensions YITH (achetées une par une) et Empora diffèrent, avec les prix relevés sur leurs pages le 2026-12-22, et les étapes pour faire passer une boutique WooCommerce à Empora."
 sidebar_position: 14
 keywords:

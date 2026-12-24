@@ -2,7 +2,7 @@
 id: index
 title: O Empora para desenvolvedores
 sidebar_label: Visão geral
-description: Acesse as suas licenças do Empora, as ativações de sites, o plano e as conexões de loja por um script, pelo Claude ou pelo ChatGPT, ou por um servidor seu, com a verificação em duas etapas protegendo a conta.
+description: "Acesse suas licenças do Empora, ativações de sites, plano e conexões de loja por um script, pelo Claude ou ChatGPT ou pelo seu servidor, com a verificação em duas etapas como proteção."
 slug: /developers
 sidebar_position: 1
 keywords:

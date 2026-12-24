@@ -1,7 +1,7 @@
 ---
 id: configuring-modules
 title: "Configurer les modules"
-description: "Comment fonctionnent la grille Modules et la page Réglages unifiée d’Empora for WooCommerce : activer, désactiver et configurer chaque module dans des onglets, avec un seul stockage de réglages."
+description: "Le fonctionnement de la grille des modules Empora et de leur unique page de réglages : activez un module, trouvez ses réglages dans son propre onglet et corrigez ce qui est signalé."
 keywords:
   - configure woocommerce modules
   - empora settings

@@ -1,7 +1,8 @@
 ---
 id: api
-title: "L’API Empora"
-description: "Chaque route de l’API Empora, avec des exemples curl et de vraies réponses, pour lire vos licences, vos sites, votre formule et vos connexions de boutique, désactiver un site et renommer une connexion."
+title: "L’API Empora : routes et exemples"
+sidebar_label: "L’API Empora"
+description: "Toutes les routes de l’API Empora avec des exemples curl et de vraies réponses : lisez licences, sites, formule et connexions, désactivez un site ou renommez une connexion."
 sidebar_position: 3
 keywords:
   - empora api

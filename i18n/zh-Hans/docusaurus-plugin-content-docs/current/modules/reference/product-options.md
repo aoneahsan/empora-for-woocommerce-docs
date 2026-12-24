@@ -1,7 +1,8 @@
 ---
 id: product-options
-title: "商品选项"
-description: "可复用的选项组，可附加到商品、分类或标签上，支持条件逻辑、文件上传，以及固定金额、百分比或公式定价。"
+title: "商品选项：可重复使用的选项组"
+sidebar_label: "商品选项"
+description: "一组选项，例如刻字或装裱，可分配给许多商品、分类或标签，支持条件字段、文件，以及固定或按公式计算的价格。"
 keywords:
   - woocommerce product options
   - option sets

@@ -1,7 +1,7 @@
 ---
 id: bundles-enhanced
 title: "Lots de produits (amélioré)"
-description: "Un configurateur de lots rattaché à un produit, avec des configurations encadrées par des règles, une tarification dynamique ou fixe et un code court."
+description: "Un lot que le client compose à partir d’un produit existant, vérifié par sa table de règles avant d’être accepté, à prix dynamique ou fixe, ou placé par un shortcode."
 keywords:
   - woocommerce bundle builder
   - configurable bundles

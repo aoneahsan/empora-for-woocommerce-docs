@@ -1,7 +1,7 @@
 ---
 id: shipment-tracking
 title: "تتبع الشحنات"
-description: "إضافة أرقام التتبع إلى الطلبات، وعرض رابط التتبع للعملاء في رسائل الطلب، وفي صفحة الشكر، وفي «حسابي»."
+description: "إضافة رقم تتبع شركة الشحن إلى طلب WooCommerce، وعرض رابط التتبع للعميل في رسائل الطلب وصفحة الشكر وصفحة حسابي."
 keywords:
   - woocommerce shipment tracking
   - tracking number

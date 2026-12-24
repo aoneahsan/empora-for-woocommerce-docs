@@ -1,6 +1,7 @@
 ---
 id: payments-hub
-title: "Centro de pagos"
+title: "Centro de pagos: compre ahora, pague en cuotas"
+sidebar_label: "Centro de pagos"
 description: "Una pasarela de compra ahora y paga después que divide un pedido en cuotas programadas, con reglas de elegibilidad, mensajes promocionales y un registro de eventos por plan."
 keywords:
   - woocommerce bnpl

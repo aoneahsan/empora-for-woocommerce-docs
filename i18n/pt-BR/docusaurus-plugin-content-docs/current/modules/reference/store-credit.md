@@ -1,7 +1,7 @@
 ---
 id: store-credit
 title: "Crédito na loja"
-description: "Um saldo emitido pela loja (cortesia, compensação ou crédito de uma devolução), com um extrato que registra o saldo deixado por cada movimentação. Na finalização da compra, ele é gasto antes do dinheiro que o cliente pôs na carteira."
+description: "Um saldo que a loja dá, por cortesia ou por uma devolução, com um extrato próprio, gasto no checkout antes do dinheiro que o cliente tenha depositado."
 keywords:
   - woocommerce store credit
   - customer balance
@@ -15,6 +15,8 @@ O módulo Crédito na loja guarda, para cada cliente, um saldo que a **loja** em
 compensação, uma promoção ou o valor de uma devolução. Ao lado dele fica um extrato de transações em que só se
 acrescentam linhas. O crédito entra e sai por um único serviço, que grava a transação e o saldo resultante juntos,
 então cada movimentação traz o saldo que deixou.
+
+O dinheiro que o próprio cliente deposita fica na [Carteira](/modules/reference/wallet), com extrato separado; no checkout, este saldo é gasto primeiro.
 
 É um módulo premium. Ative-o em **Empora → Módulos** quando a sua licença incluir `store_credit`; ao ser ativado,
 ele cria as duas tabelas, grava as configurações padrão e agenda a tarefa de vencimento.

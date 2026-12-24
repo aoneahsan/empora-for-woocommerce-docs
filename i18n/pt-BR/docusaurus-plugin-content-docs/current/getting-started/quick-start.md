@@ -1,7 +1,8 @@
 ---
 id: quick-start
-title: Início rápido
-description: Coloque o Empora for WooCommerce para funcionar em cerca de cinco minutos — instale, ative os seus primeiros módulos e configure-os na administração unificada.
+title: "Início rápido: o Empora em cinco minutos"
+sidebar_label: "Início rápido"
+description: "Coloque o Empora for WooCommerce para funcionar em cerca de cinco minutos: instale o plugin, ative os primeiros módulos e configure tudo na única tela de administração do Empora."
 keywords:
   - empora quick start
   - woocommerce toolkit setup
@@ -54,3 +55,4 @@ Se você tem uma licença, [ative-a](/getting-started/activating-your-license) e
 - [Todos os módulos](/modules/overview) — o catálogo completo.
 - [Configurar os módulos](/modules/configuring-modules) — como funcionam o ligar e desligar e as configurações de cada módulo.
 - [Guia de filtros de produto](/guides/product-filters) — um passo a passo mais detalhado.
+- [Peça ajuda à equipe](/support): para onde escrever e o que colocar na mensagem.

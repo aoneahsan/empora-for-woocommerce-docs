@@ -1,7 +1,7 @@
 ---
 id: gift-cards-and-rewards
 title: Vales-presente e recompensas
-description: Configure os módulos premium de vales-presente, pontos de recompensa e carteira do Empora para WooCommerce e estimule a fidelidade e a recompra.
+description: "Configure juntos os módulos premium de vale-presente, pontos e carteira, e veja como um cliente ganha, guarda e gasta valor com os três."
 keywords:
   - woocommerce gift cards
   - woocommerce rewards points

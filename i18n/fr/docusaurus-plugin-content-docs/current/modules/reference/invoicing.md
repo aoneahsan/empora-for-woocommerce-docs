@@ -1,7 +1,7 @@
 ---
 id: invoicing
 title: "Factures PDF et bordereaux d’expédition"
-description: "Numérotez et conservez une facture ou un bordereau d’expédition par commande à partir d’un modèle, et donnez-y accès au client depuis les e-mails de commande et Mon compte."
+description: "Numérotez et conservez une facture ou un bon de préparation pour chaque commande WooCommerce à partir d’un modèle, avec un lien dans les e-mails de commande et dans Mon compte."
 keywords:
   - woocommerce pdf invoice
   - packing slip

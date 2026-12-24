@@ -17,6 +17,8 @@ format: md
 
 它适合自行配送、需要掌控送达时间的商店。
 
+配送日期记录的是订单应在何时送达，而不是包裹在哪里。要在订单邮件和顾客账户中显示承运商和运单号，请添加[物流跟踪](/modules/reference/shipment-tracking)。
+
 ## 可用性 {#availability}
 
 | 项目 | 值 |

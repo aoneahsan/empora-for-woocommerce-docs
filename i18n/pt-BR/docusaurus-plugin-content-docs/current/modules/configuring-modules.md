@@ -1,7 +1,7 @@
 ---
 id: configuring-modules
 title: Configurar os módulos
-description: Como funcionam a grade de Módulos e a página unificada de Configurações do Empora for WooCommerce. Ative, desative e configure cada módulo em abas que gravam tudo em um único lugar.
+description: "Como funcionam a grade de módulos do Empora e sua única página de configurações: ligue ou desligue um módulo, ache as opções na aba dele e resolva o que o painel aponta."
 keywords:
   - configure woocommerce modules
   - empora settings

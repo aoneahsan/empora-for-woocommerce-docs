@@ -1,6 +1,7 @@
 ---
 id: assistants
-title: 助手
+title: "让 Claude 和 ChatGPT 访问您的 Empora 账户"
+sidebar_label: "助手"
 description: 把 Claude、ChatGPT、Claude Code 或 Cursor 连接到您的 Empora 账户，选择每个助手可以做什么，并了解为什么断开商店连接总要等您同意。
 sidebar_position: 4
 keywords:

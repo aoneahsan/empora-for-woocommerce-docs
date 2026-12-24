@@ -1,7 +1,8 @@
 ---
 id: rentals
-title: "Location de produits"
-description: "Louez des produits à la journée, à la semaine ou au mois, avec des périodes tarifaires par produit, des cautions, des frais de retard et pour dommages, un calendrier des dates réservées et des jours de battement entre deux locations."
+title: "Location de produits : retrait, retour et frais"
+sidebar_label: "Location de produits"
+description: "Louez un produit à la journée, à la semaine ou au mois : un dépôt au paiement, des dates réservées avec un délai de remise en état, et les frais de retard et de dégât au retour."
 keywords:
   - woocommerce rentals
   - equipment hire

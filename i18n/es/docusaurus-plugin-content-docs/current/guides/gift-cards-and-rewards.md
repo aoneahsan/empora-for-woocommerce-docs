@@ -1,7 +1,7 @@
 ---
 id: gift-cards-and-rewards
 title: Tarjetas de regalo y recompensas
-description: Configure los módulos premium de Empora para tarjetas de regalo, recompensas y puntos, y monedero en WooCommerce, y fomente la fidelidad y las compras repetidas.
+description: "Configure juntos los módulos premium de tarjetas de regalo, puntos y monedero, y vea cómo un cliente gana, guarda y gasta valor con los tres."
 keywords:
   - woocommerce gift cards
   - woocommerce rewards points

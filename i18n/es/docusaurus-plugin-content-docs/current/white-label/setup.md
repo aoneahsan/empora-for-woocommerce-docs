@@ -1,7 +1,7 @@
 ---
 id: setup
 title: "Configurar una implementación de marca blanca"
-description: "Cómo se configura un Empora de marca blanca después de pagar. Su dominio, su marca, la compilación y el archivo de licencia que sirve la implementación."
+description: "Cómo se prepara un Empora de marca blanca cuando usted paga por transferencia de Wise: usted envía su dominio y su marca, y nosotros hacemos la versión y el archivo de licencia que sirve su instalación."
 slug: /white-label/setup
 sidebar_position: 3
 last_update:

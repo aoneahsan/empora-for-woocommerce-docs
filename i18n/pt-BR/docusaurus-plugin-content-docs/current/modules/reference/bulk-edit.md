@@ -1,7 +1,7 @@
 ---
 id: bulk-edit
 title: "Edição de produtos em massa"
-description: "Mude preços, estoque, dimensões, visibilidade e taxonomias de muitos produtos de uma vez, com uma tabela de histórico que permite desfazer uma execução."
+description: "Mude preços, estoque, medidas, visibilidade e categorias de muitos produtos do WooCommerce de uma só vez, com um histórico capaz de desfazer a alteração inteira."
 keywords:
   - woocommerce bulk edit
   - bulk price change

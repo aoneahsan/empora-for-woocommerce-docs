@@ -1,7 +1,7 @@
 ---
 id: custom-fields
 title: "Campos personalizados de produto"
-description: "Atributos de produto estruturados que pertencem à loja (um ISBN, um material, um código de fornecedor), definidos uma vez, preenchidos por produto e por variação e pesquisáveis pela consulta REST de produtos."
+description: "Dados de produto que a loja preenche, e não o cliente: um ISBN, um material, um código de fornecedor. Definidos uma vez, usados por produto ou variação e pesquisáveis por REST."
 keywords:
   - woocommerce custom fields
   - product attributes

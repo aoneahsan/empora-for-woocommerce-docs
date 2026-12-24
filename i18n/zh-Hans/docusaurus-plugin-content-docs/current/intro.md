@@ -1,8 +1,9 @@
 ---
 id: intro
-title: 简介
+title: "Empora for WooCommerce 是什么"
+sidebar_label: "简介"
 slug: /intro
-description: Empora for WooCommerce 是一套完整的 WooCommerce 工具包：免费核心版加上可选的高级模块。了解它能做什么、适合谁，以及各部分如何配合。
+description: "Empora for WooCommerce 是一款 WordPress 插件，内含 82 个商店模块：8 个永久免费，其余包含在付费套餐中。它能做什么、适合谁，以及各部分如何配合。"
 keywords:
   - empora
   - woocommerce toolkit
@@ -58,3 +59,5 @@ Empora 不只是一个插件，而是一个小型生态：
 - [激活许可证](/getting-started/activating-your-license)
 - [浏览全部 82 个模块](/modules/reference)
 - [套餐与价格](/pricing)
+- [搜索本站所有页面的列表](/sitemap)
+- [解决模块缺失或许可证无法激活的问题](/troubleshooting)

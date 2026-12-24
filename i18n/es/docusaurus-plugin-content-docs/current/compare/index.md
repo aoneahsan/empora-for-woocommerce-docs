@@ -1,7 +1,7 @@
 ---
 id: index
 title: Cómo pasar a Empora desde otro plugin
-description: "Cómo pasar una tienda WooCommerce a Empora desde otros 14 plugins y paquetes de plugins, con sus precios tomados de sus propias páginas y fechados."
+description: "Cómo pasar una tienda WooCommerce a Empora desde otros 14 plugins y paquetes de plugins: los precios de cada uno, leídos en sus propias páginas y con fecha, y las tareas que Empora cubre."
 slug: /compare
 sidebar_position: 1
 ---

@@ -17,6 +17,8 @@ Como filtra `woocommerce_package_rates`, funciona con los métodos que la tienda
 
 Está pensado para tiendas cuyos métodos son correctos, pero cuya disponibilidad depende del carrito.
 
+Para crear en su lugar un método nuevo con precios por reglas, vea [Reglas de envío avanzadas](/modules/reference/advanced-shipping).
+
 ## Disponibilidad {#availability}
 
 | Elemento | Valor |

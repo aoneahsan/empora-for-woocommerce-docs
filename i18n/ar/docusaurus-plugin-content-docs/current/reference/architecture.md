@@ -1,7 +1,8 @@
 ---
 id: architecture
-title: البنية
-description: كيف بُنيت Empora for WooCommerce، من إضافة WordPress بسجل وحداتها ولوحة إدارتها المبنية بـ React، إلى تطبيق الويب للموقع التعريفي ولوحة التحكم، والواجهة الخلفية للتراخيص والفوترة المبنية بـ Laravel.
+title: "كيف بُني Empora: الإضافة والتطبيق والخادم"
+sidebar_label: "البنية"
+description: "كيف تترابط أجزاء Empora: إضافة WordPress بسجل وحداتها وإدارتها المبنية بـ React، وتطبيق الويب للوحة التحكم، وخادم Laravel للتراخيص والفوترة."
 keywords:
   - empora architecture
   - woocommerce plugin architecture
@@ -59,6 +60,8 @@ flowchart LR
 - صفحة أدوات تربط بالأدوات المجانية على ZTools.
 
 ويغلّف **Capacitor** نسخة الويب نفسها في تطبيق Android (مشروع Android محفوظ في المستودع؛ والتطبيق غلاف رقيق حول تجربة الويب).
+
+وتعمل في داخله حزمتان من صنعنا: [Strata Storage](/ecosystem/strata-storage) تحفظ ما يحتفظ به التطبيق في المتصفح وعلى الهاتف، و[Capacitor Auth Manager](/ecosystem/capacitor-auth-manager) تجعل زر تسجيل الدخول عبر Google استدعاءً واحدًا على الويب وفي تطبيق Android.
 
 ## 3. واجهة API الخلفية {#3-the-backend-api}
 

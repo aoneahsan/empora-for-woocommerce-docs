@@ -1,7 +1,8 @@
 ---
 id: quick-start
-title: 快速入门
-description: 大约五分钟让 Empora for WooCommerce 运行起来：安装插件，启用最初的几个模块，并在统一的管理后台中配置它们。
+title: "快速入门：五分钟用上 Empora"
+sidebar_label: "快速入门"
+description: "大约五分钟即可让 Empora for WooCommerce 运行起来：安装插件，启用第一批模块，并在 Empora 唯一的管理界面中完成设置。"
 keywords:
   - empora quick start
   - woocommerce toolkit setup
@@ -54,3 +55,4 @@ import compatibility from '@site/src/data/compatibility.json';
 - [全部模块](/modules/overview)：完整目录。
 - [配置模块](/modules/configuring-modules)：启用、停用以及各模块设置的工作方式。
 - [商品筛选指南](/guides/product-filters)：更深入的分步说明。
+- [向团队求助](/support)：写到哪里，以及邮件里该写些什么。

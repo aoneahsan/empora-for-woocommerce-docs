@@ -1,6 +1,7 @@
 ---
 id: woocommerce-marketplace-extensions
-title: "Cómo pasar de las extensiones de WooCommerce.com (compradas una por una) a Empora"
+title: "Pasar de las extensiones de WooCommerce.com"
+sidebar_label: "Cómo pasar de las extensiones de WooCommerce.com (compradas una por una) a Empora"
 description: "En qué se diferencian las extensiones de WooCommerce.com (compradas una por una) y Empora, con precios tomados de sus páginas el 2026-12-22, y los pasos para pasar una tienda WooCommerce a Empora."
 sidebar_position: 3
 keywords:

@@ -1,7 +1,7 @@
 ---
 id: configuring-modules
 title: Configurar los módulos
-description: Cómo funcionan la cuadrícula Módulos y la página única de Ajustes de Empora for WooCommerce. Activar, desactivar y configurar cada módulo en pestañas que comparten un solo almacén de ajustes.
+description: "Cómo funcionan la cuadrícula de módulos de Empora y su única página de ajustes: active o desactive un módulo, encuentre sus ajustes en su propia pestaña y resuelva lo que señala el panel."
 keywords:
   - configure woocommerce modules
   - empora settings

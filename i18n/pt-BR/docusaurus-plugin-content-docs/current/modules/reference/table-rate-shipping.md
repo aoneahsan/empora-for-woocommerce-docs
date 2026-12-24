@@ -19,6 +19,8 @@ As linhas são digitadas ou importadas de um CSV, que é como a tabela de fretes
 
 Ele serve para lojas cujo frete segue uma tabela publicada, e não uma regra.
 
+Quando o custo depende de condições, e não de uma faixa, [Regras de frete avançadas](/modules/reference/advanced-shipping) é o método de frete que decide isso com regras.
+
 ## Disponibilidade {#availability}
 
 | Item | Valor |

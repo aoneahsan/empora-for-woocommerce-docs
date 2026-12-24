@@ -1,7 +1,7 @@
 ---
 id: bundles-enhanced
 title: "Kits de produtos (avançado)"
-description: "Um montador de kits configuráveis ligado a um produto, com configurações limitadas por regras, preço dinâmico ou fixo e um shortcode."
+description: "Um kit que o cliente monta sobre um produto existente, conferido pela tabela de regras antes de ser aceito, com preço dinâmico ou fixo, ou colocado por um shortcode."
 keywords:
   - woocommerce bundle builder
   - configurable bundles

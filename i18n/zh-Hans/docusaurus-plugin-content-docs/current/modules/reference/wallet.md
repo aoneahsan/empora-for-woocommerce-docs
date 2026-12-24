@@ -1,7 +1,7 @@
 ---
 id: wallet
 title: "钱包"
-description: "为顾客提供一笔可以充值、在结账时使用、也会过期的余额，账本记录每笔变动之后的余额。"
+description: "顾客自己存入的钱：通过订单充值、结账时使用、可以设置有效期的余额，账本会记下每次变动后的余额。"
 keywords:
   - woocommerce wallet
   - store credit balance

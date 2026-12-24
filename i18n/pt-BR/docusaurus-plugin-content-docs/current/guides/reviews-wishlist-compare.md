@@ -1,7 +1,7 @@
 ---
 id: reviews-wishlist-compare
 title: Avaliações, lista de desejos e comparador
-description: Configure os módulos gratuitos de avaliações, lista de desejos e comparação de produtos do Empora para WooCommerce, que transmitem confiança e ajudam o comprador a decidir.
+description: "Configure juntos os módulos gratuitos de avaliações, lista de desejos e comparador, para que os clientes vejam avaliações verificadas, salvem produtos e os comparem lado a lado."
 keywords:
   - woocommerce wishlist
   - woocommerce compare products
@@ -31,11 +31,13 @@ Permite que os clientes salvem produtos para depois.
 2. Em **Configurações → Lista de desejos**, escolha se visitantes sem conta podem usar uma lista de desejos (guardada por sessão) ou se é preciso ter conta (guardada no usuário).
 3. Um controle “Adicionar à lista de desejos” aparece nas páginas de produto e de listagem; os clientes veem a lista na área da conta.
 
-As listas de desejos são um bom sinal para campanhas de e-mail de reconquista: combine com o módulo premium **E-mail e automações** para lembrar os clientes dos itens salvos.
+As listas de desejos são um bom sinal para campanhas de e-mail de reconquista: combine com o módulo premium [**E-mail e automações**](/modules/reference/email-automation) para lembrar os clientes dos itens salvos.
 
 ## Comparador de produtos {#compare-list}
 
 Comparação de produtos lado a lado.
+
+Todas as configurações, o shortcode e as limitações conhecidas estão na [referência do comparador de produtos](/modules/reference/compare).
 
 1. Ative **Comparador de produtos**.
 2. Em **Configurações → Comparador**, escolha quais campos aparecem na tabela de comparação (preço, atributos, estoque, nota, …).

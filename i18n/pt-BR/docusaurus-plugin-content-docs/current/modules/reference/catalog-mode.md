@@ -15,6 +15,8 @@ O módulo Modo catálogo transforma uma loja WooCommerce em um catálogo para na
 
 Ele serve para lojas de atacado, sob encomenda e que vendem para profissionais, em que o preço é passado em orçamento em vez de publicado, e para lojas que querem o catálogo aberto enquanto a finalização da compra está fechada.
 
+Aqui, uma consulta é uma mensagem. Se a loja precisa enviar propostas com preço que o cliente aceita e transforma em pedido, isso é o [Pedido de orçamento](/modules/reference/quotes).
+
 ## Disponibilidade {#availability}
 
 | Item | Valor |

@@ -1,7 +1,7 @@
 ---
 id: requirements
 title: المتطلبات والتوافق
-description: متطلبات النظام لـ Empora for WooCommerce، من إصدارات WordPress وWooCommerce وPHP، إلى التوافق مع HPOS وملاحظات الاستضافة.
+description: "الإصدارات التي يحتاج إليها Empora: WordPress 6.6 وWooCommerce 8.0 وPHP 8.1 أو أحدث، ودعم HPOS والمواقع المتعددة والمتصفحات، وملاحظات الاستضافة."
 keywords:
   - empora requirements
   - woocommerce hpos compatible

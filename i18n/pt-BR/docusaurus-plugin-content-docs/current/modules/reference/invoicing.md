@@ -1,7 +1,7 @@
 ---
 id: invoicing
 title: "Faturas em PDF e romaneios"
-description: "Numere e guarde uma fatura ou um romaneio por pedido a partir de um template, e dê ao cliente um link para o documento nos e-mails do pedido e em Minha conta."
+description: "Numere e guarde uma fatura ou um romaneio para cada pedido do WooCommerce a partir de um modelo, com um link para o cliente nos e-mails do pedido e em Minha conta."
 keywords:
   - woocommerce pdf invoice
   - packing slip

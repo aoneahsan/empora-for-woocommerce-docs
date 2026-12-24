@@ -1,7 +1,7 @@
 ---
 id: waitlist
 title: "Liste d’attente de produits"
-description: "Permettez aux acheteurs de s’inscrire sur liste d’attente pour un produit ou une variation en rupture de stock, et prévenez-les par e-mail à son retour, automatiquement ou à la demande."
+description: "La liste d’attente la plus simple : une case de consentement, un formulaire par produit ou variation, et l’e-mail de retour en stock, envoyé tout seul ou quand vous le décidez."
 keywords:
   - woocommerce waitlist
   - out of stock

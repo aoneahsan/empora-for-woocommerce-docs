@@ -1,7 +1,8 @@
 ---
 id: rentals
-title: "Alquiler de productos"
-description: "Alquile productos por día, semana o mes, con períodos de precio por producto, depósitos, recargos por demora y por daños, un calendario de fechas reservadas y días de margen entre alquileres."
+title: "Alquiler de productos: entrega, devolución y cargos"
+sidebar_label: "Alquiler de productos"
+description: "Alquile un producto por día, semana o mes: un depósito en el pago, fechas reservadas con tiempo de preparación, y cargos por retraso y daños calculados en la devolución."
 keywords:
   - woocommerce rentals
   - equipment hire

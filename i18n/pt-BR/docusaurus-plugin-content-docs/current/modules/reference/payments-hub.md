@@ -1,6 +1,7 @@
 ---
 id: payments-hub
-title: "Central de pagamentos"
+title: "Central de pagamentos: compre agora, pague depois"
+sidebar_label: "Central de pagamentos"
 description: "Um gateway de “compre agora, pague depois” que divide um pedido em parcelas agendadas, com regras de elegibilidade, mensagens promocionais e um registro de eventos por plano de parcelamento."
 keywords:
   - woocommerce bnpl

@@ -1,6 +1,7 @@
 ---
 id: payments-hub
-title: "Centre de paiements"
+title: "Centre de paiements : payer en plusieurs fois"
+sidebar_label: "Centre de paiements"
 description: "Une passerelle de paiement fractionné qui découpe une commande en échéances planifiées, avec des règles d’éligibilité, des messages promotionnels et un journal des événements par échéancier."
 keywords:
   - woocommerce bnpl

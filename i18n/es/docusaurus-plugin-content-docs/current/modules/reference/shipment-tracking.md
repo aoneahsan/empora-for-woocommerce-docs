@@ -1,7 +1,7 @@
 ---
 id: shipment-tracking
 title: "Seguimiento de envíos"
-description: "Agregue números de seguimiento a los pedidos y muestre el enlace de seguimiento a los clientes en los correos del pedido, en la página de agradecimiento y en Mi cuenta."
+description: "Agregue el número de seguimiento del transportista a un pedido de WooCommerce y muestre al cliente el enlace en los correos del pedido, en la página de agradecimiento y en Mi cuenta."
 keywords:
   - woocommerce shipment tracking
   - tracking number

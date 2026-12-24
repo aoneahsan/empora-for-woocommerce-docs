@@ -1,7 +1,7 @@
 ---
 id: popups
 title: "Créateur de pop-ups et d’intention de sortie"
-description: "Affichez des pop-ups ciblées, avec leur propre contenu, leurs déclencheurs et leurs règles de ciblage, et mesurez les affichages et les conversions de chacune."
+description: "Affichez sur la boutique des fenêtres avec votre contenu, des déclencheurs comme l’intention de sortie et des règles de ciblage, et comptez les vues et conversions de chacune."
 keywords:
   - woocommerce popups
   - exit intent

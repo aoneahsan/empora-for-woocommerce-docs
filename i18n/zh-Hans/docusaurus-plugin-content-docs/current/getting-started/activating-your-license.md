@@ -1,7 +1,7 @@
 ---
 id: activating-your-license
 title: 激活许可证
-description: 输入并激活 Empora 高级版许可证，以解锁高级模块、管理已连接的网站，并了解各套餐的权益。
+description: "在您的 WordPress 网站上输入并激活 Empora 许可证密钥，解锁套餐中的高级模块，之后再管理该密钥在哪些网站上处于激活状态。"
 keywords:
   - empora license
   - activate woocommerce license

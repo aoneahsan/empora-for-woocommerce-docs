@@ -1,7 +1,7 @@
 ---
 id: search
 title: "Búsqueda AJAX en vivo"
-description: "Búsqueda instantánea de productos desde un índice de texto completo propio, con sinónimos, coincidencia aproximada, ponderación por fila y analítica de clics."
+description: "Cambie el buscador de WooCommerce por resultados en vivo del índice propio del módulo, con sinónimos, tolerancia a errores de escritura, ponderación y analítica de clics."
 keywords:
   - woocommerce ajax search
   - live product search
@@ -18,6 +18,8 @@ Tres cosas hacen que las coincidencias sean mejores que en una búsqueda simple.
 Las búsquedas se registran con su cantidad de resultados, y un clic en un resultado queda asociado a la búsqueda que lo produjo; eso es lo que permite responder “¿qué buscó la gente y lo encontró?”.
 
 Está pensado para tiendas con un catálogo demasiado grande para recorrerlo a mano.
+
+Reemplaza el buscador. [Búsqueda inteligente de productos](/modules/reference/smart-search) es el otro módulo de búsqueda: conserva el buscador del tema y le agrega autocompletado con las búsquedas del momento.
 
 ## Disponibilidad {#availability}
 

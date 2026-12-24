@@ -1,6 +1,7 @@
 ---
 id: yith-plugins
-title: "Cómo pasar de los plugins de YITH (comprados uno por uno) a Empora"
+title: "Pasar de los plugins de YITH a Empora"
+sidebar_label: "Cómo pasar de los plugins de YITH (comprados uno por uno) a Empora"
 description: "En qué se diferencian los plugins de YITH (comprados uno por uno) y Empora, con precios tomados de sus páginas el 2026-12-22, y los pasos para pasar una tienda WooCommerce a Empora."
 sidebar_position: 14
 keywords:

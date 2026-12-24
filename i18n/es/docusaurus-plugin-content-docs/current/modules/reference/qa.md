@@ -1,7 +1,7 @@
 ---
 id: qa
 title: "Preguntas y respuestas de producto"
-description: "Deje que los compradores hagan preguntas en la página de un producto y que la tienda u otros clientes las respondan, guardadas en tablas propias y no como comentarios."
+description: "Los clientes hacen una pregunta en la página de un producto de WooCommerce y la tienda u otros clientes la responden; se guarda en tablas propias y no como comentarios."
 keywords:
   - woocommerce product questions
   - product q and a

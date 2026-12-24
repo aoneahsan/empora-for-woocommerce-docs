@@ -1,6 +1,7 @@
 ---
 id: subscriptions
-title: "Assinaturas"
+title: "Assinaturas: cobrança recorrente no WooCommerce"
+sidebar_label: "Assinaturas"
 description: "Cobrança recorrente com período de teste, taxa de adesão, renovações agendadas, novas tentativas registradas, mudanças de situação controladas e autoatendimento para o cliente."
 keywords:
   - woocommerce subscriptions

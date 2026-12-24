@@ -1,7 +1,7 @@
 ---
 id: activating-your-license
 title: تفعيل ترخيصك
-description: إدخال ترخيص Empora المميز وتفعيله لفتح الوحدات المميزة، وإدارة المواقع المرتبطة، وفهم استحقاقات الخطة.
+description: "إدخال مفتاح ترخيص Empora وتفعيله على موقع WordPress لفتح الوحدات المميزة في خطتك، ثم إدارة المواقع التي يعمل عليها هذا المفتاح."
 keywords:
   - empora license
   - activate woocommerce license

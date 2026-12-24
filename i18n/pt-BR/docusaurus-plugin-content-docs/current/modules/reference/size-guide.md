@@ -1,7 +1,7 @@
 ---
 id: size-guide
 title: "Guia de tamanhos e medidas"
-description: "Mostre uma tabela de medidas na página do produto e sugira um tamanho a partir das medidas que o comprador informa, para reduzir as devoluções por tamanho errado."
+description: "Mostre uma tabela de medidas na página de um produto do WooCommerce e sugira um tamanho pelas medidas que o cliente digita, para que menos pedidos voltem por tamanho errado."
 keywords:
   - woocommerce size guide
   - size chart
@@ -36,7 +36,7 @@ Os hooks só são registrados quando `aiowc_module_enabled_size-guide` é verdad
 
 ## Tela de administração {#admin-screen}
 
-A aba **Guia de tamanhos** tem duas subabas, **Guias** e **Configurações**. **Guias** lista os guias de tamanhos da loja. **Adicionar guia de tamanhos** cria um guia: você informa o nome, escolhe a categoria no campo **Aplica-se a** (com 0, o guia vale para todos os produtos) e define se ele fica **Ativo**; um guia inativo continua salvo, mas não aparece para os compradores. **Editar** altera esses dados, **Tabela de medidas** mostra as linhas de medidas do guia no sistema métrico ou no imperial, e **Excluir** apaga o guia. As linhas em si são definidas pelo campo `rows` das rotas de criação e de atualização listadas abaixo; a tela de administração não tem editor de linhas. **Configurações** reúne as opções abaixo, inclusive as **Unidades padrão**.
+A aba **Guia de tamanhos** tem duas subabas, **Guias** e **Configurações**. **Guias** lista os guias de tamanhos da loja. **Adicionar guia de tamanhos** cria um guia: você informa o nome, escolhe a categoria no campo **Aplica-se a** (com 0, o guia vale para todos os produtos) e define se ele fica **Ativo**; um guia inativo continua salvo, mas não aparece para os compradores. **Editar** altera esses dados, **Ver tabela** mostra as linhas de medidas do guia no sistema métrico ou no imperial, e ali **Editar linhas** adiciona, renomeia, reordena e remove tamanhos e medidas. **Excluir** apaga o guia. Dá para colar nas linhas um bloco de células de uma planilha. **Configurações** reúne as opções abaixo, inclusive as **Unidades padrão**.
 
 ## Configurações {#settings}
 

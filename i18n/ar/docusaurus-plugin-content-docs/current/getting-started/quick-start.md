@@ -1,7 +1,8 @@
 ---
 id: quick-start
-title: البدء السريع
-description: تشغيل Empora for WooCommerce في نحو خمس دقائق، من التثبيت إلى تفعيل أولى الوحدات وإعدادها من لوحة الإدارة الموحّدة.
+title: "بداية سريعة: Empora في خمس دقائق"
+sidebar_label: "البدء السريع"
+description: "تشغيل Empora for WooCommerce في نحو خمس دقائق: تثبيت الإضافة، وتفعيل أولى الوحدات، وضبطها من شاشة إدارة Empora الوحيدة."
 keywords:
   - empora quick start
   - woocommerce toolkit setup
@@ -54,3 +55,4 @@ import compatibility from '@site/src/data/compatibility.json';
 - [كل الوحدات](/modules/overview) — الكتالوج الكامل.
 - [إعداد الوحدات](/modules/configuring-modules) — كيف يعمل التفعيل والتعطيل وإعدادات كل وحدة.
 - [دليل فلاتر المنتجات](/guides/product-filters) — شرح أعمق خطوة بخطوة.
+- [طلب المساعدة من الفريق](/support): إلى أين تُكتب الرسالة، وما الذي تتضمنه.

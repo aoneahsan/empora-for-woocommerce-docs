@@ -1,7 +1,8 @@
 ---
 id: social-login
-title: "Connexion par réseau social"
-description: "Permettez aux acheteurs de se connecter ou de créer un compte avec Google, Facebook, Apple ou X, par un flux OAuth 2.0 complet relié à leur compte WordPress."
+title: "Connexion par réseau : Google, Facebook, Apple, X"
+sidebar_label: "Connexion par réseau social"
+description: "Les clients se connectent ou s’inscrivent avec Google, Facebook, Apple ou X par un parcours OAuth 2.0 complet, et le compte du fournisseur est lié à leur utilisateur WordPress."
 keywords:
   - woocommerce social login
   - oauth sign in

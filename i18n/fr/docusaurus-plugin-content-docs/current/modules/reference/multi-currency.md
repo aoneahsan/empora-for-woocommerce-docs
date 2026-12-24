@@ -1,7 +1,8 @@
 ---
 id: multi-currency
-title: "Multidevise"
-description: "Vendez en plusieurs devises avec des taux de change mis à jour selon un calendrier, un arrondi et une majoration par devise, des prix fixes par produit, la détection par géolocalisation et des restrictions de passerelles."
+title: "Multidevise : vos prix en d’autres monnaies"
+sidebar_label: "Multidevise"
+description: "Vendez en plusieurs devises avec des taux mis à jour à heures fixes, un arrondi et une marge par devise, des prix fixes par produit, la géolocalisation et des limites par passerelle."
 keywords:
   - woocommerce multi currency
   - currency switcher

@@ -1,7 +1,8 @@
 ---
 id: bundles
-title: "Lots de produits"
-description: "Vendez plusieurs produits en un seul achat (kits fixes ou lots au choix), avec des remises en pourcentage, fixes ou par article, et un traitement groupé dans le panier."
+title: "Lots de produits : fixes ou au choix"
+sidebar_label: "Lots de produits"
+description: "Un lot qui est lui-même un produit : un ensemble fixe ou une sélection au choix du client, avec une remise en pourcentage, fixe ou par article, et des lignes qui restent ensemble."
 keywords:
   - woocommerce product bundles
   - mix and match
@@ -18,6 +19,10 @@ La remise s’exprime sur le lot : un pourcentage, un montant fixe ou une réd
 Le panier traite un lot comme un groupe : les lignes enfants sont liées à leur parent, retirer le parent retire les enfants, et la commande de quantité du lot régit tout le groupe.
 
 Il s’adresse aux boutiques qui vendent des kits, des paniers garnis et des lots à composer soi-même.
+
+[Lots de produits (amélioré)](/modules/reference/bundles-enhanced) est l’autre module de lots : le client y compose un lot à partir d’un produit existant, vérifié par des règles.
+
+Un lot est un produit à part entière. Pour proposer un article de plus à côté d’un produit, sous le panier ou au paiement, utilisez plutôt [Tunnels de vente et ventes additionnelles](/modules/reference/upsells).
 
 ## Disponibilité {#availability}
 

@@ -19,6 +19,8 @@ format: md
 
 它适合销售礼品卡、并向顾客账户发放抵用金的商店。
 
+这是两个礼品卡模块中较大的一个；[礼品卡与代金券](/modules/reference/gift-cards-advanced)较小，围绕品牌设计而做。
+
 ## 抵用金与账本 {#store-credit-and-the-ledger}
 
 抵用金模块的账本就绪后（即已在当前版本中开启了抵用金模块），本模块的抵用金会通过 `StoreCreditLedger` 处理，使用以 `gift_cards:` 为前缀的幂等键：

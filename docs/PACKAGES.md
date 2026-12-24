@@ -61,3 +61,13 @@ are fixed.
   removes that global; the docs never use it at build time.
 - **Re-check when:** Docusaurus is upgraded, or Node's web storage leaves experimental status.
 - **Remove:** drop the prefix from `build`, run `yarn build`, and confirm no `ExperimentalWarning` line.
+
+## Workaround — Hindi search (`lunr-languages` 1.24.0), 2026-12-24
+
+- **Why:** 1.24.0 began running each language's own word splitter. Hindi's (`lunr.hi.tokenizer`) calls a Thai splitter and
+  returns plain strings, so building the Hindi index stopped with `token.update is not a function`. Its bundled
+  `wordcut.js` also stopped webpack with "Cannot statically analyse 'require(…, …)'".
+- **What:** `.yarn/patches/` removes that splitter, so Hindi uses the normal one that splits on spaces, and
+  `plugins/hindi-search-splitter.ts` lets webpack take `wordcut.js` unread. 1.24.0 was the newest release that day.
+- **Recheck:** each `lunr-languages` or `@easyops-cn/docusaurus-search-local` release. Remove both when
+  `DOCS_LOCALES=hi yarn build` passes without them and searching `वॉलेट` on `/hi/search/` finds the wallet page.

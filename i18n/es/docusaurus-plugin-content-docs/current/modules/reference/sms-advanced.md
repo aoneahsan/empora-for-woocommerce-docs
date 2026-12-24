@@ -1,7 +1,7 @@
 ---
 id: sms-advanced
 title: "Marketing y notificaciones por SMS"
-description: "Envíe SMS desde su propia cuenta de Twilio: una lista de suscriptores con consentimiento, campañas que se envían al momento o se programan, y mensajes automáticos de estado del pedido."
+description: "Escriba a los clientes por SMS con su propia cuenta de Twilio: una lista de suscriptores con consentimiento, campañas inmediatas o programadas y mensajes automáticos cuando cambia un pedido."
 keywords:
   - woocommerce sms
   - twilio integration
@@ -16,6 +16,10 @@ El módulo de SMS envía mensajes de texto desde la tienda a través de Twilio. 
 Está pensado para tiendas que ya tienen una cuenta de Twilio. El módulo no tiene credenciales propias y no envía nada hasta que se ingresan un Account SID, un token de autenticación y un número de envío.
 
 También procesa los mensajes entrantes: un cliente que envía por SMS una palabra clave registrada al número de envío puede suscribirse, darse de baja o recibir como respuesta un código de cupón o un texto fijo.
+
+Si sus clientes prefieren recibir las novedades del pedido por WhatsApp, eso es un módulo aparte, con su propia cuenta y sus plantillas de mensajes: [Mensajería de WhatsApp Cloud](/modules/reference/whatsapp-advanced).
+
+Una tienda en Pakistán que prefiera enviar los SMS desde su propio teléfono Android y su SIM, sin cuenta de Twilio, puede usar [SMS App](/ecosystem/smsapp), otra aplicación de Zaions; no forma parte de este módulo.
 
 ## Disponibilidad {#availability}
 

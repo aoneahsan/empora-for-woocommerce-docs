@@ -1,7 +1,7 @@
 ---
 id: gift-cards-advanced
 title: "Tarjetas de regalo y vales"
-description: "Un producto de tarjeta de regalo más simple, con diseños de marca, entrega programada, canje parcial y límites de monto configurables."
+description: "El más pequeño de los dos módulos de tarjetas de regalo de Empora: una tarjeta con diseño de marca, enviada ahora o en una fecha, canjeable por partes y con los límites de importe que usted fije."
 keywords:
   - woocommerce gift vouchers
   - gift card designs

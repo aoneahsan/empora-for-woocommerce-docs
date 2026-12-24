@@ -1,7 +1,7 @@
 ---
 id: email-customizer
 title: "邮件模板定制"
-description: "为 WooCommerce 已经在发送的邮件加上品牌样式：徽标、颜色、字体、字号、内容区块和自定义 CSS，还可以用示例订单预览，并给自己发一封测试邮件。"
+description: "为 WooCommerce 已在发送的邮件换上您的品牌：标志、配色、字体和内容区块，用示例订单预览，并给自己发一封测试邮件。"
 keywords:
   - woocommerce email customizer
   - woocommerce email template

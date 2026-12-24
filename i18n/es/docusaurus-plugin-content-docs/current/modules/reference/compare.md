@@ -1,7 +1,8 @@
 ---
 id: compare
-title: "Comparador de productos"
-description: "Permita que los compradores reúnan productos en una lista y comparen lado a lado precio, calificación, stock, atributos y medidas. Núcleo gratuito, sin licencia."
+title: "Comparador de productos: listas lado a lado"
+sidebar_label: "Comparador de productos"
+description: "Los clientes reúnen productos de WooCommerce en una lista y ven lado a lado el precio, la valoración, las existencias, los atributos y las medidas. Es parte del núcleo gratuito, sin licencia."
 keywords:
   - woocommerce compare products
   - comparison table

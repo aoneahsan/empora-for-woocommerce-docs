@@ -1,6 +1,7 @@
 ---
 id: wholesale
-title: "批发"
+title: "批发：批发角色与专属价格"
+sidebar_label: "批发"
 description: "为通过审核的批发客户提供专属价格：带折扣和免税的批发角色，以及按角色设置、支持数量阶梯的商品价格。"
 keywords:
   - woocommerce wholesale

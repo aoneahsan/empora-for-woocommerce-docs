@@ -1,7 +1,7 @@
 ---
 id: wallet
 title: "Carteira"
-description: "Dê aos clientes um saldo que eles recarregam, gastam na finalização da compra e veem vencer, com um extrato que registra o saldo deixado por cada movimentação."
+description: "Dinheiro que o cliente deposita: um saldo recarregado por um pedido, gasto no checkout e que pode vencer, com um extrato que guarda o saldo depois de cada movimento."
 keywords:
   - woocommerce wallet
   - store credit balance

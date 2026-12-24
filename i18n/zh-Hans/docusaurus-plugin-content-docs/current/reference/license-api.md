@@ -1,7 +1,8 @@
 ---
 id: license-api
-title: 许可证 API
-description: Empora 的 WordPress 插件用来解锁高级模块的许可证激活、验证和停用端点。
+title: "许可证 API：插件如何激活"
+sidebar_label: "许可证 API"
+description: "Empora 插件用来激活、检查和释放网站的许可证路由，密钥如何绑定到网站 URL，以及每种响应会解锁哪些模块。"
 keywords:
   - empora license api
   - license activation endpoint
@@ -52,7 +53,7 @@ sequenceDiagram
 
 ## 网站计数 {#site-counting}
 
-激活会把许可证绑定到您的**网站 URL**。每个已激活的网站都计入套餐的 `maxSites`。要把许可证转移到新网站，请先停用一个旧网站（在插件的“许可证”页面或您账户的控制面板中），空出一个名额。
+激活会把许可证绑定到您的**网站 URL**。每个已激活的网站都计入套餐的 `maxSites`。要把许可证转移到新网站，请先停用一个旧网站（在插件的**套餐**界面或您账户的控制面板中），空出一个名额。
 
 ## 失败时的行为 {#failure-behaviour}
 

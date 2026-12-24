@@ -1,7 +1,7 @@
 ---
 id: popups
 title: "Criador de pop-ups e intenção de saída"
-description: "Mostre pop-ups segmentados, cada um com conteúdo, gatilhos e regras de segmentação próprios, e meça as impressões e as conversões de cada um."
+description: "Mostre janelas na loja com o seu conteúdo, gatilhos como a intenção de saída e regras de segmentação, e conte as visualizações e conversões de cada uma."
 keywords:
   - woocommerce popups
   - exit intent

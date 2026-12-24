@@ -1,7 +1,7 @@
 ---
 id: two-factor
 title: 双重验证登录
-description: 为您的 Empora 账户开启双重验证登录，保管好十个恢复码，在信任的浏览器上 7 天内免输验证码，并在手机丢失后重新登录。
+description: "为您的 Empora 账户开启两步登录，保存十个恢复码，信任一个浏览器 7 天，并在丢失装有验证码的手机后重新登录。"
 sidebar_position: 6
 keywords:
   - empora two-factor

@@ -1,7 +1,8 @@
 ---
 id: store-locator
-title: "门店查找"
-description: "管理实体店位置：经过地理编码的地址、营业时间、自提信息和各门店库存，顾客可以按距离搜索。"
+title: "门店查找：营业时间与到店自取"
+sidebar_label: "门店查找"
+description: "展示您的实体门店，包括定位好的地址、营业时间、自取信息和各店库存，让顾客找到最近的一家。"
 keywords:
   - woocommerce store locator
   - find a store

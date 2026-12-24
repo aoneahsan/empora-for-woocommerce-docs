@@ -17,6 +17,8 @@ Ele também mantém uma tabela própria de regras de imposto por localização e
 
 Ele serve para lojas que vendem para outras empresas, ou entre países da UE, em que não se pode cobrar imposto de alguns clientes e a loja precisa de um registro auditável do motivo.
 
+O relatório mensal cobre só impostos. Os números de vendas, clientes e estoque estão em [Relatórios e análises avançados](/modules/reference/reporting).
+
 ## Disponibilidade {#availability}
 
 | Item | Valor |

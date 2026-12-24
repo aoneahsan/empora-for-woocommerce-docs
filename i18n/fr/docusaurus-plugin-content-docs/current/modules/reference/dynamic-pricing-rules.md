@@ -1,7 +1,7 @@
 ---
 id: dynamic-pricing-rules
 title: "Règles de prix dynamiques"
-description: "Des prix dégressifs et par paliers en version premium, ciblés par produit, catégorie et rôle, avec badges de remise et calcul du prix mis en cache."
+description: "Le moteur premium de prix par quantité : des règles par paliers selon le produit, la catégorie ou le rôle du client, avec badge de remise, ancien prix barré et cache des prix."
 keywords:
   - woocommerce bulk pricing
   - tiered pricing
@@ -55,7 +55,7 @@ Les trois derniers sont transmis au service de prix au démarrage du module : 
 | `rule_type` | Le genre de règle. `bulk` par défaut. |
 | `discount_type` | `percentage` ou `fixed`. Pourcentage par défaut. |
 | `discount_value` | Le montant, stocké avec quatre décimales. |
-| `tiers` | Les tranches de quantité et le prix de chacune. |
+| `tiers` | Les paliers d’une règle « Paliers de quantité » : de, à et remise. |
 | `priority` | Détermine la règle préférée quand plusieurs correspondent. |
 | `stack_rules` | Remplace, pour cette règle, le réglage de cumul du module. |
 | `apply_to_sale_products` | Remplace, pour cette règle, le réglage du module sur les articles en promotion. |
@@ -63,6 +63,20 @@ Les trois derniers sont transmis au service de prix au démarrage du module : 
 | `status` | `active` par défaut : contrairement au module gratuit, une nouvelle règle est ici en vigueur immédiatement. |
 
 Le ciblage est relationnel et non en JSON : les produits, les catégories et les rôles d’une règle ont chacun leur propre table. Une règle peut donc en nommer autant qu’il faut, et la correspondance passe par une jointure plutôt que par un bloc décodé.
+
+## Quand une règle s’applique {#when-a-rule-starts}
+
+| Condition | Ce que vous saisissez | Elle s’applique quand |
+| ------------------------- | ---------------------------------------------------- | -------------------------------------------------------------------------- |
+| Une quantité achetée | À partir de la quantité | une ligne du panier atteint cette quantité |
+| Paliers de quantité | Paliers : à partir de quelle quantité, et la remise de chacun | une ligne du panier atteint un palier ; le plus élevé atteint s’applique |
+| Le total du panier | À partir de quel total | les produits du panier atteignent ce montant, avant remises, suppléments, livraison et taxes |
+| Une combinaison de produits | Au moins deux ID de produit | tous les produits indiqués sont dans le panier ; la remise porte sur ces produits |
+| Une catégorie de produits | Au moins un ID de catégorie | le produit appartient à l’une d’elles |
+| Le rôle du client | Au moins un rôle | l’acheteur a l’un d’eux |
+| Une période | Une date de début, une date de fin, ou les deux | le jour de début arrive, et jusqu’à la fin du dernier jour |
+
+Une règle sans son nombre est refusée à l’enregistrement, car elle appliquerait une remise à tous les articles de la boutique.
 
 ## Choix du prix {#how-a-price-is-chosen}
 

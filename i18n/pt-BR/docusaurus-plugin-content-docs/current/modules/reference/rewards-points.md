@@ -1,7 +1,7 @@
 ---
 id: rewards-points
 title: "Recompensas e pontos"
-description: "Um extrato de pontos de fidelidade, com regras de acúmulo para compras, cadastros, avaliações e indicações, multiplicadores por nível, vencimento e resgate na finalização da compra."
+description: "Um extrato de pontos de fidelidade: pontos por compras, cadastros, avaliações e indicações, multiplicadores para níveis mais altos, pontos que vencem e pontos gastos no checkout."
 keywords:
   - woocommerce loyalty points
   - rewards program

@@ -1,7 +1,7 @@
 ---
 id: two-factor
 title: Login com verificação em duas etapas
-description: Ative o login com verificação em duas etapas na sua conta do Empora, guarde os seus dez códigos de recuperação, dispense o código em um navegador de confiança por 7 dias e volte a entrar depois de perder o celular.
+description: "Ative a verificação em duas etapas na sua conta do Empora, guarde dez códigos de recuperação, confie em um navegador por 7 dias e entre de novo se perder o celular dos códigos."
 sidebar_position: 6
 keywords:
   - empora two-factor

@@ -1,7 +1,7 @@
 ---
 id: gift-cards-and-rewards
 title: بطاقات الهدايا والمكافآت
-description: إعداد وحدات بطاقات الهدايا والمكافآت والنقاط والمحفظة المميزة في Empora لـ WooCommerce، لتعزيز ولاء العملاء وتكرار الشراء.
+description: "ضبط الوحدات المميزة لبطاقات الهدايا والنقاط والمحفظة معًا، ومعرفة كيف يكسب العميل القيمة ويحتفظ بها وينفقها عبر الثلاث."
 keywords:
   - woocommerce gift cards
   - woocommerce rewards points

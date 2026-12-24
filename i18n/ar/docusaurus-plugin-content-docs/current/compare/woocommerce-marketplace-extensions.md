@@ -1,6 +1,7 @@
 ---
 id: woocommerce-marketplace-extensions
-title: "الانتقال من إضافات WooCommerce.com (تُشترى واحدة تلو الأخرى) إلى Empora"
+title: "الانتقال من ملحقات WooCommerce.com"
+sidebar_label: "الانتقال من إضافات WooCommerce.com (تُشترى واحدة تلو الأخرى) إلى Empora"
 description: "أوجه الاختلاف بين إضافات WooCommerce.com (تُشترى واحدة تلو الأخرى) وEmpora، بأسعار قرأناها في صفحاتهم بتاريخ 2026-12-22، وخطوات نقل متجر WooCommerce إليها."
 sidebar_position: 3
 keywords:

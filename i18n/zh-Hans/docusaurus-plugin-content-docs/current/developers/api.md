@@ -1,7 +1,8 @@
 ---
 id: api
-title: Empora API
-description: Empora API 的每个路由，附 curl 示例和真实响应：读取您的许可证、网站、套餐和商店连接，停用网站，以及重命名连接。
+title: "Empora API：路由与示例"
+sidebar_label: "Empora API"
+description: "Empora API 的每条路由都附有 curl 示例和真实响应：读取许可证、网站、套餐和商店连接，停用网站，或重命名连接。"
 sidebar_position: 3
 keywords:
   - empora api

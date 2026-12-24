@@ -15,6 +15,8 @@ Le module Récupération des paniers abandonnés enregistre les paniers que les 
 
 Il s’adresse aux boutiques qui veulent relancer les paiements inachevés sans ajouter de service externe. La capture, la planification, l’envoi et le nettoyage s’exécutent tous dans l’installation WordPress de la boutique, et les e-mails partent par `wp_mail`.
 
+Ce module envoie des rappels de panier et rien d’autre. Pour écrire aux clients après d’autres événements, comme une première commande, un remboursement ou un produit de retour en stock, créez un scénario dans [E-mails et automatisations](/modules/reference/email-automation).
+
 ## Disponibilité {#availability}
 
 | Élément | Valeur |

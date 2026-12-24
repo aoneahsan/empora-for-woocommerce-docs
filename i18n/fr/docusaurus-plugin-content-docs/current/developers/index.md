@@ -2,7 +2,7 @@
 id: index
 title: "Empora pour les développeurs"
 sidebar_label: "Vue d’ensemble"
-description: "Accédez à vos licences Empora, à vos activations de sites, à votre formule et à vos connexions de boutique depuis un script, Claude ou ChatGPT, ou l’un de vos serveurs, avec la connexion à double authentification pour protéger le compte."
+description: "Accédez à vos licences Empora, activations de sites, formule et connexions de boutique depuis un script, Claude, ChatGPT ou votre serveur, protégées par la connexion en deux étapes."
 slug: /developers
 sidebar_position: 1
 keywords:

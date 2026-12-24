@@ -1,7 +1,7 @@
 ---
 id: two-factor
 title: Inicio de sesión en dos pasos
-description: Active el inicio de sesión en dos pasos en su cuenta de Empora, guarde sus diez códigos de recuperación, omita el código en un navegador de confianza durante 7 días y recupere el acceso si pierde su teléfono.
+description: "Active el inicio de sesión en dos pasos en su cuenta de Empora, guarde diez códigos de recuperación, confíe en un navegador durante 7 días y vuelva a entrar si pierde el teléfono con los códigos."
 sidebar_position: 6
 keywords:
   - empora two-factor

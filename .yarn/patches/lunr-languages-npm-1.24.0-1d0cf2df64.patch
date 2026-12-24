@@ -1,0 +1,23 @@
+diff --git a/lunr.hi.js b/lunr.hi.js
+index 25050782f3f4014bd4795988da1c76bc55b43986..8a7648291872d3301e484b9d5e4f8bf95c89c39e 100644
+--- a/lunr.hi.js
++++ b/lunr.hi.js
+@@ -104,18 +104,6 @@
+       }
+     })();
+ 
+-    var segmenter = lunr.wordcut;
+-    segmenter.init();
+-    lunr.hi.tokenizer = function(obj) {
+-      if (!arguments.length || obj == null || obj == undefined) return []
+-      if (Array.isArray(obj)) return obj.map(function(t) {
+-        return isLunr2 ? new lunr.Token(t.toLowerCase()) : t.toLowerCase()
+-      });
+-
+-      var str = obj.toString().toLowerCase().replace(/^\s+/, '');
+-      return segmenter.cut(str).split('|');
+-    }
+-
+     lunr.Pipeline.registerFunction(lunr.hi.stemmer, 'stemmer-hi');
+     lunr.Pipeline.registerFunction(lunr.hi.stopWordFilter, 'stopWordFilter-hi');
+ 

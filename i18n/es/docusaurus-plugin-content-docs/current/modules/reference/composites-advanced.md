@@ -1,7 +1,7 @@
 ---
 id: composites-advanced
 title: "Productos compuestos (avanzado)"
-description: "Arme un producto con las piezas que elige el comprador: componentes con límites de cantidad, productos permitidos y dependencias, y un precio que llega hasta la línea del pedido."
+description: "Arme un producto de WooCommerce con partes elegidas: componentes con límites de cantidad, productos permitidos y dependencias, y cada elección con su precio en la línea del pedido."
 keywords:
   - woocommerce composite products
   - configurable products

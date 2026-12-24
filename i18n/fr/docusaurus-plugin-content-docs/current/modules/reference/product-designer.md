@@ -1,7 +1,7 @@
 ---
 id: product-designer
 title: "Personnalisateur de produits"
-description: "Laissez vos clients personnaliser un produit avec du texte et des images, dans les zones d’impression que vous définissez. La création suit le produit du panier jusqu’à la commande, avec un aperçu et un fichier de production, et elle est stockée dans le dossier des téléversements WordPress de votre site."
+description: "Les clients placent leur texte et leurs images dans les zones d’impression que vous définissez. Le motif suit le panier jusqu’à la commande, avec un aperçu et un fichier de production."
 keywords:
   - woocommerce product designer
   - product personalisation

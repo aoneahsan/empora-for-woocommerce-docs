@@ -1,7 +1,7 @@
 ---
 id: bundles-enhanced
 title: "商品组合（增强版）"
-description: "附加在商品上的可配置组合构建器，支持受规则约束的配置、动态或固定定价，以及短代码。"
+description: "顾客在现有商品上自行搭配的套装，接受前先用规则表检查，可采用动态价或固定价，也可通过短代码放置。"
 keywords:
   - woocommerce bundle builder
   - configurable bundles

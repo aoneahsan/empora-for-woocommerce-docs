@@ -1,7 +1,7 @@
 ---
 id: smart-coupons-advanced
 title: "Cupones inteligentes avanzados"
-description: "Cupones que se aplican solos, cupones por URL y ofertas “compre uno, lleve otro” sobre los propios cupones de WooCommerce, más un saldo de tienda por cliente."
+description: "Amplía los cupones de WooCommerce: cupones que se aplican solos, cupones en un enlace, ofertas de compre uno y llévese otro, y un saldo de tienda para cada cliente."
 keywords:
   - woocommerce auto apply coupon
   - url coupon

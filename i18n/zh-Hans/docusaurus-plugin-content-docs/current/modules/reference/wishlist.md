@@ -1,7 +1,8 @@
 ---
 id: wishlist
-title: "心愿单"
-description: "把商品收藏到多个列表中留待以后购买，通过链接分享列表，并在收藏的商品降价时收到邮件。访客也可以使用。"
+title: "心愿单：收藏列表与降价提醒"
+sidebar_label: "心愿单"
+description: "顾客（包括未登录的访客）可以把 WooCommerce 商品收藏到多个列表，用链接分享列表，并在收藏的商品降价时收到邮件。"
 keywords:
   - woocommerce wishlist
   - saved products
@@ -16,6 +17,8 @@ format: md
 它适合顾客往往先逛很久才下单的商店；在这类商店里，收藏列表中的商品价格一有变动，就值得发一封邮件。
 
 这是一个免费层级的模块：默认权益就包含它，因此无需许可证即可使用。
+
+如果顾客在几件相似的商品之间犹豫，免费的[商品比较](/modules/reference/compare)模块可以把它们并排放在一起。
 
 ## 可用性 {#availability}
 

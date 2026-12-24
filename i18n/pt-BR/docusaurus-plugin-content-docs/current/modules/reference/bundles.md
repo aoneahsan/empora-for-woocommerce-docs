@@ -1,7 +1,8 @@
 ---
 id: bundles
-title: "Kits de produtos"
-description: "Venda vários produtos como uma só compra, em kits fixos ou conjuntos de montar, com descontos percentuais, fixos ou por item e o kit tratado como um grupo no carrinho."
+title: "Kits de produtos: fixos ou à escolha"
+sidebar_label: "Kits de produtos"
+description: "Um kit que é um produto por si só: um conjunto fixo ou uma seleção à escolha do cliente, com desconto percentual, fixo ou por item, e as linhas sempre juntas."
 keywords:
   - woocommerce product bundles
   - mix and match
@@ -18,6 +19,10 @@ O desconto é definido no kit: uma porcentagem, um valor fixo ou uma redução p
 O carrinho trata um kit como um grupo: as linhas filhas ficam presas à linha principal, remover a principal remove as filhas, e o controle de quantidade do próprio kit vale para o grupo inteiro.
 
 Ele serve para lojas que vendem kits, cestas e conjuntos de montar.
+
+[Kits de produtos (avançado)](/modules/reference/bundles-enhanced) é o outro módulo de kits: nele, o cliente monta um kit sobre um produto existente, conferido por regras.
+
+Um kit é um produto por si só. Para oferecer mais um item ao lado de um produto, abaixo do carrinho ou no pagamento, use [Funis de venda e upsell](/modules/reference/upsells).
 
 ## Disponibilidade {#availability}
 

@@ -1,7 +1,7 @@
 ---
 id: referral-program
 title: "Programme de parrainage"
-description: "Donnez à chaque client un code de parrainage, rattachez les inscriptions et les commandes au parrain et enregistrez sa récompense, avec un classement."
+description: "Donnez à chaque client un code de parrainage, attribuez-lui les inscriptions et commandes qu’il amène, notez la récompense gagnée à chaque fois et classez les clients."
 keywords:
   - woocommerce referral program
   - referral codes
@@ -12,6 +12,8 @@ format: md
 ## Objectif {#goal}
 
 Donner à chaque client un code de parrainage, rattacher les inscriptions et les commandes à la personne qui les a envoyées, et enregistrer une récompense pour le parrain. Il s’adresse aux boutiques qui veulent que leurs clients en recrutent d’autres, avec un classement et des niveaux facultatifs.
+
+Pour payer des partenaires qui font connaître la boutique, plutôt que récompenser des clients qui amènent des amis, utilisez [Affiliation](/modules/reference/affiliates-advanced). Il tient un solde de commissions et les demandes de versement de chaque partenaire.
 
 ## Niveau et droit {#tier-and-entitlement}
 

@@ -1,7 +1,7 @@
 ---
 id: wallet
 title: "Porte-monnaie"
-description: "Offrez à vos clients un solde qu’ils rechargent, dépensent au paiement et voient expirer, avec un registre qui consigne le solde produit par chaque mouvement."
+description: "L’argent versé par le client : un solde rechargé par une commande, dépensé au paiement et qui peut expirer, avec un registre qui garde le solde après chaque mouvement."
 keywords:
   - woocommerce wallet
   - store credit balance

@@ -1,7 +1,7 @@
 ---
 id: overview
 title: "Marque blanche et licences"
-description: "Proposez Empora sous votre propre marque, ou rachetez son code source privé : ce que comprend une licence marque blanche, ce qui reste sous GPL et où se trouvent les prix."
+description: "Proposez Empora sous votre propre marque, ou rachetez son code source privé : ce que comprend une licence marque blanche, ce qui reste sous GPL et où se trouvent les prix."
 slug: /white-label
 sidebar_position: 1
 last_update:

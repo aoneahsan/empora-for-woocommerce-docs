@@ -1,7 +1,7 @@
 ---
 id: updates-and-renewals
 title: "Actualizaciones y renovaciones de marca blanca"
-description: "Qué cuenta como actualización de un Empora de marca blanca, cuánto duran las actualizaciones después de comprar y cómo una renovación las extiende."
+description: "Qué cuenta como actualización de un Empora de marca blanca, cuántos meses de actualizaciones trae una licencia o una compra total, y cómo un plan de renovación agrega más después."
 slug: /white-label/updates-and-renewals
 sidebar_position: 4
 last_update:

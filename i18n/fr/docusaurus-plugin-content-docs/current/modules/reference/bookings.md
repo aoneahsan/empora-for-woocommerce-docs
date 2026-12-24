@@ -21,6 +21,8 @@ Les réservations portent un **fuseau horaire** et stockent leur prix décompos�
 
 Il sert aux rendez-vous, aux réservations et à la location.
 
+La location avec dépôt, retour et frais de retard relève de [Location de produits](/modules/reference/rentals) ; ce module vend le créneau horaire.
+
 ## Disponibilité {#availability}
 
 | Élément | Valeur |

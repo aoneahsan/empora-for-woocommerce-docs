@@ -17,6 +17,8 @@ format: md
 
 它适合运费无法用统一费率或按重量的费率表来表示的商店。
 
+另有两个模块以不同方式处理配送：[表格费率配送](/modules/reference/table-rate-shipping)在阶梯中查找运费，[条件配送规则](/modules/reference/shipping-rules)则调整其他配送方式算出的运费。
+
 ## 可用性 {#availability}
 
 | 项目 | 值 |

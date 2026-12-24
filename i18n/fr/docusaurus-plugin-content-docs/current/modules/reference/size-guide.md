@@ -1,7 +1,7 @@
 ---
 id: size-guide
 title: "Guide des tailles et mensurations"
-description: "Affichez un tableau des tailles sur la page produit et suggérez une taille à partir des mensurations saisies par l’acheteur, pour réduire les retours dus aux tailles."
+description: "Affichez un tableau des tailles sur une page produit WooCommerce et suggérez une taille d’après les mesures saisies, pour que moins de commandes reviennent à cause de la taille."
 keywords:
   - woocommerce size guide
   - size chart
@@ -36,7 +36,7 @@ Les hooks ne s’enregistrent que si `aiowc_module_enabled_size-guide` est vrai 
 
 ## Écran d’administration {#admin-screen}
 
-L’onglet **Guide des tailles** comporte deux sous-onglets, **Guides** et **Réglages**. **Guides** liste les guides des tailles de la boutique. **Ajouter un guide des tailles** en crée un, avec un nom, la catégorie qu’il couvre (colonne **S’applique à** ; 0 applique le guide à tous les produits) et l’interrupteur **Actif** ; un guide inactif reste enregistré, mais les acheteurs ne le voient pas. **Modifier** permet de changer ces informations, **Tableau** affiche les lignes de mesures du guide dans l’un ou l’autre système d’unités et **Supprimer** retire le guide. Les lignes elles-mêmes se renseignent dans le champ `rows` des routes de création et de mise à jour ci-dessous ; l’écran d’administration ne propose pas d’éditeur de lignes. **Réglages** regroupe les options ci-dessous, dont les **Unités par défaut**.
+L’onglet **Guide des tailles** comporte deux sous-onglets, **Guides** et **Réglages**. **Guides** liste les guides des tailles de la boutique. **Ajouter un guide des tailles** en crée un, avec un nom, la catégorie qu’il couvre (colonne **S’applique à** ; 0 applique le guide à tous les produits) et l’interrupteur **Actif** ; un guide inactif reste enregistré, mais les acheteurs ne le voient pas. **Modifier** permet de changer ces informations, **Voir le tableau** affiche les lignes de mesures du guide dans l’un ou l’autre système d’unités, et **Modifier les lignes** y ajoute, renomme, réordonne et retire des tailles et des mesures. **Supprimer** retire le guide. Un bloc de cellules d’un tableur peut être collé dans les lignes. **Réglages** contient les options ci-dessous, dont les **Unités par défaut**.
 
 ## Réglages {#settings}
 

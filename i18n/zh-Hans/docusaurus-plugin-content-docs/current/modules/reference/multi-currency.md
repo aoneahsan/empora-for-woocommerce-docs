@@ -1,7 +1,8 @@
 ---
 id: multi-currency
-title: "多币种"
-description: "以多种币种销售：定时更新汇率，按币种设置取整和加价，为单个商品设定固定价格，按地理位置检测币种，并按币种限制支付网关。"
+title: "多币种：用更多货币标价"
+sidebar_label: "多币种"
+description: "用多种货币销售：定时更新的汇率、按货币设置的取整与加价、商品固定价、访客地理定位，以及按支付网关设置的限制。"
 keywords:
   - woocommerce multi currency
   - currency switcher

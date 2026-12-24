@@ -1,7 +1,7 @@
 ---
 id: barcode
 title: "Codes-barres et références (SKU)"
-description: "Stockez un code-barres pour chaque produit et chaque variation, générez en arrière-plan les codes manquants et retrouvez un produit à partir d’un code scanné."
+description: "Enregistrez un code-barres sur chaque produit et variation WooCommerce, créez en arrière-plan ceux qui manquent et retrouvez un produit à partir d’un code scanné."
 keywords:
   - woocommerce barcode
   - sku management

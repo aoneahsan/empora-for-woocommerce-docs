@@ -1,7 +1,7 @@
 ---
 id: invoicing
 title: "PDF 发票与装箱单"
-description: "根据模板为每个订单生成带编号的发票或装箱单并保存，并在订单邮件和“我的账户”中为顾客提供链接。"
+description: "按模板为每个 WooCommerce 订单编号并保存发票或装箱单，并在订单邮件和“我的账户”中为顾客提供链接。"
 keywords:
   - woocommerce pdf invoice
   - packing slip

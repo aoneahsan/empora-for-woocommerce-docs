@@ -1,7 +1,7 @@
 ---
 id: multi-step-checkout
 title: "Paiement en plusieurs étapes"
-description: "Découpez le paiement en étapes enregistrées, avec une validation par étape, la reprise de la progression, des badges de confiance et une offre complémentaire d’un seul produit."
+description: "Découpez la page de paiement classique de WooCommerce en étapes enregistrées au fur et à mesure, vérifiez chaque étape, reprenez la progression et proposez un produit de plus."
 keywords:
   - woocommerce multi step checkout
   - checkout steps

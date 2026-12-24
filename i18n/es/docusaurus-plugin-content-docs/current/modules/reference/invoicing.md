@@ -1,7 +1,7 @@
 ---
 id: invoicing
 title: "Facturas en PDF y listas de empaque"
-description: "Numere y guarde una factura o lista de empaque por pedido a partir de una plantilla, y enlácela para el cliente desde los correos del pedido y Mi cuenta."
+description: "Numere y guarde una factura o una lista de empaque para cada pedido de WooCommerce a partir de una plantilla, y enlácela para el cliente en los correos del pedido y en Mi cuenta."
 keywords:
   - woocommerce pdf invoice
   - packing slip

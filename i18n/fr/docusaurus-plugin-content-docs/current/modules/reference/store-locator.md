@@ -1,7 +1,8 @@
 ---
 id: store-locator
-title: "Localisateur de magasins"
-description: "Les magasins physiques de la boutique, avec adresses géocodées, horaires d’ouverture, informations de retrait et stock par magasin, que le client peut rechercher selon la distance."
+title: "Localisateur de magasins : horaires et retrait"
+sidebar_label: "Localisateur de magasins"
+description: "Montrez vos magasins avec leur adresse géolocalisée, leurs horaires, les modalités de retrait et le stock de chacun, et laissez les clients trouver le plus proche."
 keywords:
   - woocommerce store locator
   - find a store

@@ -1,7 +1,7 @@
 ---
 id: upsells
 title: "Tunnels de vente et ventes additionnelles"
-description: "Proposez des produits supplémentaires à quatre moments : une offre complémentaire (order bump) au paiement, une offre après l’achat, les produits souvent achetés ensemble et une vente croisée dans le panier, avec des tests A/B."
+description: "Proposez des produits supplémentaires à quatre moments : une offre complémentaire (order bump) au paiement, une offre après l’achat, les produits souvent achetés ensemble et une vente croisée dans le panier, avec des tests A/B."
 keywords:
   - woocommerce upsells
   - order bump
@@ -62,7 +62,7 @@ Un test associe deux identifiants d’offre, en variante A et variante B, avec u
 
 ## Écran d’administration {#admin-screen}
 
-L’onglet **Ventes additionnelles** affiche trois tuiles de synthèse et un tableau des offres, et appelle `GET /upsells/offers`. **Créer une offre** ouvre un éditeur : les offres sont créées ici et stockées par le module.
+L’onglet **Ventes additionnelles** affiche trois tuiles de synthèse et un tableau des offres, et appelle `GET /upsells/offers`. **Créer une offre** ouvre le formulaire d’une nouvelle offre, que le module Ventes additionnelles conserve.
 
 ## Points de terminaison de l’API REST {#rest-api-endpoints}
 

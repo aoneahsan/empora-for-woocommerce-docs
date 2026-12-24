@@ -1,7 +1,7 @@
 ---
 id: composites-advanced
 title: "组合商品（高级版）"
-description: "用选定的部件组成一件商品：组件可设数量上下限、允许的商品和依赖关系，算出的价格一直带到订单行。"
+description: "用可选部件组成一个 WooCommerce 商品：各组件有数量限制、可选商品和依赖关系，每项选择的价格都写入订单行。"
 keywords:
   - woocommerce composite products
   - configurable products

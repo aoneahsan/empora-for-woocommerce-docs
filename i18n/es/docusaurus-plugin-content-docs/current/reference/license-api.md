@@ -1,7 +1,8 @@
 ---
 id: license-api
-title: API de licencias
-description: Los endpoints de activación, validación y desactivación de licencias que usa el plugin de WordPress de Empora para desbloquear los módulos premium.
+title: "API de licencias: cómo se activa el plugin"
+sidebar_label: "API de licencias"
+description: "Las rutas de licencia que llama el plugin Empora para activar, comprobar y liberar un sitio, cómo se vincula una clave a la URL de un sitio y qué módulos desbloquea cada respuesta."
 keywords:
   - empora license api
   - license activation endpoint
@@ -52,7 +53,7 @@ La respuesta trae una **lista de módulos autorizados**: el conjunto de identifi
 
 ## Conteo de sitios {#site-counting}
 
-La activación vincula la licencia con la **URL de su sitio**. Cada sitio activo cuenta para el `maxSites` del plan. Para pasar una licencia a un sitio nuevo, desactive uno anterior (desde la página Licencia del plugin o desde el panel de su cuenta) para liberar un lugar.
+La activación vincula la licencia con la **URL de su sitio**. Cada sitio activo cuenta para el `maxSites` del plan. Para pasar una licencia a un sitio nuevo, desactive uno anterior (desde la pantalla **Plan** del plugin o desde el panel de su cuenta) para liberar un lugar.
 
 ## Qué pasa cuando algo falla {#failure-behaviour}
 

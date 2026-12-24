@@ -1,7 +1,7 @@
 ---
 id: import-export
 title: "Import et export de produits"
-description: "Importez et exportez des produits en CSV ou en XML par tâches traitées en lots : les champs de base avec la formule Free, tous les champs et les variations avec une formule payante, avec validation ligne par ligne, journal et correspondances de colonnes réutilisables."
+description: "Importez et exportez des produits WooCommerce en CSV ou XML par lots : les champs de base dans la formule gratuite, tous les champs et les variations dans les formules payantes."
 keywords:
   - woocommerce product import
   - csv export

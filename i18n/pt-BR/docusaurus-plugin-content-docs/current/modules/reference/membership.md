@@ -1,7 +1,7 @@
 ---
 id: membership
 title: "Assinaturas de membros e controle de acesso"
-description: "Ligue um usuário do WordPress a um nível de assinatura por um período e restrinja o conteúdo dos posts, os resumos e a compra de produtos conforme esse nível."
+description: "Dê a um usuário do WordPress um nível de associação por um período fixo e reserve aos membros daquele nível os posts, os trechos e os produtos do WooCommerce que podem ser comprados."
 keywords:
   - woocommerce membership
   - content restriction
@@ -15,6 +15,8 @@ Restringir conteúdos e produtos aos membros de um nível. Uma assinatura liga u
 nível por um período; o módulo então filtra o conteúdo dos posts, os resumos e a possibilidade de comprar
 produtos do WooCommerce conforme essa assinatura. Ele serve para lojas que vendem acesso em níveis: uma área
 de membros, produtos só para membros ou conteúdo liberado aos poucos, em um calendário.
+
+Para limitar quantas vezes um arquivo comprado pode ser baixado, e não quem pode ler uma página, use [Downloads digitais](/modules/reference/digital-downloads).
 
 ## Nível e liberação {#tier-and-entitlement}
 

@@ -1,7 +1,7 @@
 ---
 id: updates-and-renewals
 title: "Atualizações e renovações white-label"
-description: "O que conta como atualização de um Empora white-label, por quanto tempo as atualizações valem depois da compra e como uma renovação as prolonga."
+description: "O que conta como atualização de um Empora white-label, quantos meses de atualizações vêm em uma licença ou compra total, e como um plano de renovação acrescenta mais depois."
 slug: /white-label/updates-and-renewals
 sidebar_position: 4
 last_update:

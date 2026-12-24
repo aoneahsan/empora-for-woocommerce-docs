@@ -1,7 +1,8 @@
 ---
 id: rentals
-title: "Aluguel de produtos"
-description: "Alugue produtos por dia, semana ou mês, com períodos de preço por produto, cauções, multas por atraso e taxas por danos, um calendário de datas reservadas e folgas entre um aluguel e outro."
+title: "Aluguel de produtos: retirada, devolução e taxas"
+sidebar_label: "Aluguel de produtos"
+description: "Alugue um produto por dia, semana ou mês: caução no checkout, datas reservadas com intervalo de preparo, e taxas de atraso e de dano calculadas na devolução."
 keywords:
   - woocommerce rentals
   - equipment hire

@@ -1,7 +1,8 @@
 ---
 id: store-locator
-title: "Localizador de tiendas"
-description: "Ubicaciones de tiendas físicas con direcciones geocodificadas, horario de atención, datos para recoger pedidos y stock por tienda, que el cliente puede buscar por distancia."
+title: "Localizador de tiendas: horarios y recogida"
+sidebar_label: "Localizador de tiendas"
+description: "Muestre sus tiendas físicas con direcciones geolocalizadas, horarios, datos de recogida y existencias por tienda, y deje que los clientes encuentren la más cercana."
 keywords:
   - woocommerce store locator
   - find a store

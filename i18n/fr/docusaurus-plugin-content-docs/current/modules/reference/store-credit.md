@@ -1,7 +1,7 @@
 ---
 id: store-credit
 title: "Avoir boutique"
-description: "Un solde émis par la boutique (geste commercial, dédommagement ou avoir sur un retour), avec un registre qui consigne le solde produit par chaque mouvement, dépensé au paiement avant l’argent que le client a versé sur son porte-monnaie."
+description: "Un solde offert par la boutique, geste commercial ou avoir de retour, tenu dans son propre registre et dépensé au paiement avant l’argent que le client a lui-même versé."
 keywords:
   - woocommerce store credit
   - customer balance
@@ -12,6 +12,8 @@ format: md
 ## Présentation {#overview}
 
 Le module Avoir boutique conserve, pour chaque client, un solde émis par la **boutique** : geste commercial, dédommagement, promotion ou valeur d’un retour. À côté se trouve un registre des transactions, où l’on ne fait qu’ajouter des lignes. L’avoir est crédité ou débité par un seul service, qui écrit en même temps la transaction et le solde qui en résulte : chaque mouvement porte ainsi le solde qu’il a produit.
+
+L’argent que le client verse lui-même relève de [Porte-monnaie](/modules/reference/wallet), tenu séparément ; au paiement, c’est cet avoir-ci qui est dépensé en premier.
 
 C’est un module premium. Activez-le dans **Empora → Modules** dès que votre licence inclut `store_credit` ; l’activation crée ses deux tables, écrit les réglages par défaut et planifie la tâche d’expiration.
 

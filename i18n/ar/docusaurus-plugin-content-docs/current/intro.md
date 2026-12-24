@@ -1,8 +1,9 @@
 ---
 id: intro
-title: مقدمة
+title: "ما هو Empora for WooCommerce؟"
+sidebar_label: "مقدمة"
 slug: /intro
-description: Empora for WooCommerce مجموعة أدوات شاملة لـ WooCommerce، فيها نواة مجانية ووحدات مميزة اختيارية. تشرح هذه الصفحة ما تفعله، ولمن صُممت، وكيف تترابط أجزاؤها.
+description: "Empora for WooCommerce إضافة WordPress واحدة فيها 82 وحدة للمتجر: 8 مجانية دائمًا والباقي ضمن خطة مدفوعة. ما الذي تفعله، ولمن هي، وكيف تترابط أجزاؤها."
 keywords:
   - empora
   - woocommerce toolkit
@@ -61,3 +62,5 @@ Empora منظومة صغيرة، لا مجرد إضافة:
 - [تفعيل ترخيصك](/getting-started/activating-your-license)
 - [تصفّح الوحدات الـ82 كلها](/modules/reference)
 - [الخطط والأسعار](/pricing)
+- [البحث في قائمة كل صفحات هذا الموقع](/sitemap)
+- [إصلاح وحدة لا تظهر أو ترخيص لا يتفعّل](/troubleshooting)

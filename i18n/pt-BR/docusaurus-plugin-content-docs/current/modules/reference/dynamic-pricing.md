@@ -1,7 +1,8 @@
 ---
 id: dynamic-pricing
-title: "Preços dinâmicos"
-description: "O mecanismo de preços do núcleo gratuito: regras de preço de produto, descontos no carrinho e brindes automáticos, com condições, limites de uso e exclusividade."
+title: "Preços dinâmicos: as regras gratuitas"
+sidebar_label: "Preços dinâmicos"
+description: "O motor de preços do núcleo gratuito, três ferramentas em uma: regras que mudam o preço de um produto, descontos no carrinho todo e brindes incluídos quando a condição é cumprida."
 keywords:
   - woocommerce dynamic pricing
   - cart discount rules
@@ -16,6 +17,8 @@ O módulo Preços dinâmicos é um dos oito módulos do núcleo gratuito. Ele ap
 São mecanismos de fato diferentes. Uma regra de preço de produto filtra os getters de preço do WooCommerce, então o preço novo aparece em todo lugar onde um preço é mostrado: na listagem da loja, na página do produto, nos preços das variações, na linha do carrinho. Um desconto no carrinho é uma taxa negativa nos totais do carrinho. Uma regra de brinde coloca um produto no carrinho e o mantém lá nas condições do módulo, e não nas do cliente.
 
 É o mecanismo de preços do núcleo gratuito e está disponível em todos os planos.
+
+Para faixas de quantidade por função do cliente, com selo de desconto e cache de preços, o módulo premium [Regras de preços dinâmicos](/modules/reference/dynamic-pricing-rules) vai além, só no preço do produto.
 
 ## Disponibilidade {#availability}
 

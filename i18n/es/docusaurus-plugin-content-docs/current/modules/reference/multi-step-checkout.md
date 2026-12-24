@@ -1,7 +1,7 @@
 ---
 id: multi-step-checkout
 title: "Pago en varios pasos"
-description: "Divida el pago en pasos que se guardan, con validación por paso, progreso que se recupera, insignias de confianza y una oferta adicional de un solo producto."
+description: "Divida el pago clásico de WooCommerce en pasos que se guardan sobre la marcha, valide cada paso, recupere el progreso y ofrezca un producto como oferta adicional."
 keywords:
   - woocommerce multi step checkout
   - checkout steps

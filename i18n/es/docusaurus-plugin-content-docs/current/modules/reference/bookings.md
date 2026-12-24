@@ -21,6 +21,8 @@ Las reservas llevan una **zona horaria** y guardan el precio desglosado en base,
 
 Está pensado para citas, reservas y alquileres.
 
+El alquiler con depósitos, devoluciones y cargos por retraso corresponde a [Alquiler de productos](/modules/reference/rentals); este módulo vende la franja horaria.
+
 ## Disponibilidad {#availability}
 
 | Elemento | Valor |

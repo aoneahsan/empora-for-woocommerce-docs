@@ -1,7 +1,7 @@
 ---
 id: search
 title: "Busca AJAX em tempo real"
-description: "Busca instantânea de produtos a partir de um índice de texto completo próprio, com sinônimos, correspondência aproximada, peso por linha e análise de cliques."
+description: "Troque a busca do WooCommerce por resultados em tempo real do índice do próprio módulo, com sinônimos, tolerância a erros de digitação, pesos e análise de cliques."
 keywords:
   - woocommerce ajax search
   - live product search
@@ -18,6 +18,8 @@ Três coisas tornam a correspondência melhor que uma busca simples. O índice g
 As buscas são registradas com o número de resultados, e um clique em um resultado é registrado junto à busca que o gerou. É isso que permite responder “o que as pessoas buscaram e se encontraram”.
 
 Ele serve para lojas com um catálogo grande demais para se encontrar algo só navegando.
+
+Ele substitui o campo de busca. A [Busca inteligente de produtos](/modules/reference/smart-search) é o outro módulo de busca: mantém o campo do seu tema e acrescenta sugestões e buscas em alta.
 
 ## Disponibilidade {#availability}
 

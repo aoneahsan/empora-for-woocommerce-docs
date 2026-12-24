@@ -1,7 +1,7 @@
 ---
 id: inventory
 title: "Gestión de inventario avanzada"
-description: "Cuente el stock por ubicación en lugar de por producto, muévalo entre ubicaciones con transferencias con seguimiento y guarde un registro de auditoría de cada cambio."
+description: "Cuente las existencias de WooCommerce por ubicación y no por producto, muévalas entre ubicaciones con transferencias registradas y conserve un registro de auditoría de cada cambio."
 keywords:
   - woocommerce multi location stock
   - inventory transfers
@@ -18,6 +18,8 @@ cambio con su motivo y un correo diario de aviso de stock bajo.
 
 Es un módulo premium. Actívelo en **Empora → Módulos** cuando su licencia incluya `inventory`; al activarlo se
 crean sus tres tablas y se cargan sus ajustes iniciales.
+
+Para encontrar un producto escaneando su caja, agregue [Códigos de barras y SKU](/modules/reference/barcode). Guarda un código por producto o variación y busca el producto a partir de un escaneo.
 
 ## Disponibilidad {#availability}
 

@@ -2,7 +2,7 @@
 id: index
 title: Empora للمطورين
 sidebar_label: نظرة عامة
-description: "الوصول إلى تراخيصك في Empora وتفعيلات مواقعك وخطتك واتصالات متاجرك من نص برمجي، أو من Claude أو ChatGPT، أو من خادم خاص بك، مع تسجيل الدخول بخطوتين لحماية الحساب."
+description: "الوصول إلى تراخيص Empora وتفعيلات المواقع والخطة واتصالات المتاجر من برنامج نصي أو من Claude أو ChatGPT أو من خادمك، بحماية تسجيل الدخول بخطوتين."
 slug: /developers
 sidebar_position: 1
 keywords:

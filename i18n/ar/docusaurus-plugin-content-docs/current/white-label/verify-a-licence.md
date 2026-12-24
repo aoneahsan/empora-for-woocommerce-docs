@@ -1,7 +1,7 @@
 ---
 id: verify-a-licence
 title: "التحقق من ترخيص Empora"
-description: "التحقق من ترخيص Empora بالعلامة البيضاء بمفتاحه أو بالنطاق الذي يعمل عليه، ومعنى كل إجابة."
+description: "التحقق من ترخيص Empora بعلامة تجارية خاصة في صفحة التحقق، بالمفتاح المدوّن في الشهادة أو بالنطاق الذي يعمل عليه، ومعنى كل نتيجة."
 slug: /white-label/verify-a-licence
 sidebar_position: 5
 last_update:

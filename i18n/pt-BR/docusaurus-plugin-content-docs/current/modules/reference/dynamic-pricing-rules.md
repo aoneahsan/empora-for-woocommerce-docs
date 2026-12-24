@@ -1,7 +1,7 @@
 ---
 id: dynamic-pricing-rules
 title: "Regras de preços dinâmicos"
-description: "Preços premium por volume e por faixa de quantidade, com segmentação por produto, categoria e função, selos de desconto e cálculo de preço em cache."
+description: "O motor premium de preços por quantidade: regras por faixa conforme produto, categoria ou função do cliente, com selo de desconto, preço antigo riscado e cache de preços."
 keywords:
   - woocommerce bulk pricing
   - tiered pricing
@@ -55,7 +55,7 @@ As três últimas são passadas ao serviço de preços quando o módulo inicia, 
 | `rule_type` | O tipo de regra. O padrão é `bulk`. |
 | `discount_type` | `percentage` ou `fixed`. O padrão é porcentagem. |
 | `discount_value` | O valor, gravado com quatro casas decimais. |
-| `tiers` | As faixas de quantidade e quanto cada uma cobra. |
+| `tiers` | As faixas de uma regra “Faixas de quantidade”: de, até e desconto. |
 | `priority` | Qual regra tem preferência quando várias se aplicam. |
 | `stack_rules` | Uma substituição, por regra, da configuração geral de acúmulo. |
 | `apply_to_sale_products` | Uma substituição, por regra, da configuração geral para itens em promoção. |
@@ -63,6 +63,20 @@ As três últimas são passadas ao serviço de preços quando o módulo inicia, 
 | `status` | O padrão é `active`: ao contrário do módulo gratuito, uma regra nova aqui já vale na hora. |
 
 A segmentação é relacional, e não em JSON: os produtos, as categorias e as funções de uma regra ficam cada um na própria tabela, então uma regra pode citar vários de cada, e a correspondência é um join, e não um blob decodificado.
+
+## Quando uma regra se aplica {#when-a-rule-starts}
+
+| Gatilho | O que você informa | Vale quando |
+| ------------------------- | ---------------------------------------------------- | -------------------------------------------------------------------------- |
+| A quantidade comprada | A partir da quantidade | uma linha do carrinho chega a essa quantidade |
+| Faixas de quantidade | Faixas: a partir de qual quantidade, e o desconto de cada uma | uma linha do carrinho chega a uma faixa; vale a mais alta alcançada |
+| O total do carrinho | A partir de qual total | os produtos do carrinho somam esse valor, antes de descontos, extras, frete e impostos |
+| Uma combinação de produtos | Pelo menos dois IDs de produto | todos os produtos listados estão no carrinho; o desconto sai desses produtos |
+| Uma categoria de produtos | Pelo menos um ID de categoria | o produto está em uma delas |
+| A função do cliente | Pelo menos uma função | o comprador tem uma delas |
+| Um período de datas | Uma data de início, uma de fim ou as duas | o dia de início chega, e até o dia de fim terminar |
+
+Uma regra sem o seu número é recusada ao salvar, porque daria desconto em todos os itens da loja.
 
 ## Como o preço é escolhido {#how-a-price-is-chosen}
 

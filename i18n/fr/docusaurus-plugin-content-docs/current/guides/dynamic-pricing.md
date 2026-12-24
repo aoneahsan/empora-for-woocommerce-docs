@@ -31,7 +31,7 @@ Pour le configurer :
 Les modules premium **Règles de prix dynamiques** et **Règles de quantités** complètent ce niveau avec :
 
 - des règles **par paliers**, sur plusieurs seuils et plusieurs groupes de produits ;
-- des prix **selon le rôle** (par exemple pour les clients grossistes, avec le module **Vente en gros**) ;
+- des prix **selon le rôle** (par exemple pour les clients grossistes, avec le module [**Vente en gros**](/modules/reference/wholesale)) ;
 - des périodes de prix **programmées** (des soldes qui commencent et s’arrêtent automatiquement) ;
 - des **règles de quantité** : quantités minimale, maximale et par multiple pour chaque produit.
 

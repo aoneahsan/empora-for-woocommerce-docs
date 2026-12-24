@@ -1,7 +1,7 @@
 ---
 id: custom-fields
 title: "自定义商品字段"
-description: "由商店自己掌握的结构化商品属性，例如 ISBN、材质、供应商代码：定义一次，按商品和变体填写，还能通过商品 REST 查询来搜索。"
+description: "由商店而不是顾客填写的商品数据：ISBN、材质、供应商编码。只需定义一次，按商品或变体填写，并可通过 REST 搜索。"
 keywords:
   - woocommerce custom fields
   - product attributes

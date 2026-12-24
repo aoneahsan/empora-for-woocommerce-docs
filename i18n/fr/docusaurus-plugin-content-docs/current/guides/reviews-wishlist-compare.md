@@ -1,7 +1,7 @@
 ---
 id: reviews-wishlist-compare
 title: "Avis, liste de souhaits et comparateur"
-description: "Configurez les modules Avis, Liste de souhaits et Comparateur du noyau gratuit d’Empora pour WooCommerce, pour inspirer confiance et aider les acheteurs à se décider."
+description: "Configurez ensemble les modules gratuits d’avis, de liste de souhaits et de comparateur : vos clients voient des avis vérifiés, gardent des produits et les comparent côte à côte."
 keywords:
   - woocommerce wishlist
   - woocommerce compare products
@@ -31,11 +31,13 @@ Permet aux clients de mettre des produits de côté pour plus tard.
 2. Dans **Réglages → Liste de souhaits**, choisissez si les visiteurs non connectés peuvent utiliser une liste de souhaits (enregistrée pour la session) ou si un compte est requis (enregistrée pour l’utilisateur).
 3. Un bouton « Ajouter à la liste de souhaits » apparaît sur les pages produit et les listes de produits ; les clients consultent leur liste depuis leur espace client.
 
-Les listes de souhaits sont un signal fort pour les campagnes d’e-mails de relance : associez-les au module premium **E-mails et automatisations** pour rappeler aux clients les articles qu’ils ont mis de côté.
+Les listes de souhaits sont un signal fort pour les campagnes d’e-mails de relance : associez-les au module premium [**E-mails et automatisations**](/modules/reference/email-automation) pour rappeler aux clients les articles qu’ils ont mis de côté.
 
 ## Comparateur {#compare-list}
 
 La comparaison de produits côte à côte.
+
+Tous les réglages, le shortcode et les limites connues figurent dans la [référence du comparateur de produits](/modules/reference/compare).
 
 1. Activez **Comparateur de produits**.
 2. Dans **Réglages → Comparateur**, choisissez les champs affichés dans le tableau de comparaison (prix, attributs, stock, note…).

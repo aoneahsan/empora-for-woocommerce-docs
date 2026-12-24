@@ -1,6 +1,7 @@
 ---
 id: yith-plugins
-title: "الانتقال من إضافات YITH (تُشترى واحدة تلو الأخرى) إلى Empora"
+title: "الانتقال من إضافات YITH إلى Empora"
+sidebar_label: "الانتقال من إضافات YITH (تُشترى واحدة تلو الأخرى) إلى Empora"
 description: "أوجه الاختلاف بين إضافات YITH (تُشترى واحدة تلو الأخرى) وEmpora، بأسعار قرأناها في صفحاتهم بتاريخ 2026-12-22، وخطوات نقل متجر WooCommerce إليها."
 sidebar_position: 14
 keywords:

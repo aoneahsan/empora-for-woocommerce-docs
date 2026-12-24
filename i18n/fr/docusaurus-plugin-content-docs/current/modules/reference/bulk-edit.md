@@ -1,7 +1,7 @@
 ---
 id: bulk-edit
 title: "Modification groupée des produits"
-description: "Modifiez d’un coup les prix, le stock, les dimensions, la visibilité et les taxonomies de nombreux produits, avec une table d’historique qui permet d’annuler une exécution."
+description: "Changez en une seule fois les prix, le stock, les dimensions, la visibilité et les catégories de nombreux produits WooCommerce, avec un historique qui permet de tout annuler."
 keywords:
   - woocommerce bulk edit
   - bulk price change

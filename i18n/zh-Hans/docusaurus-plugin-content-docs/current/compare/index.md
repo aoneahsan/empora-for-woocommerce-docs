@@ -1,7 +1,7 @@
 ---
 id: index
 title: 从其他插件迁移到 Empora
-description: "如何把 WooCommerce 商店从 14 款插件或插件套装迁移到 Empora，各家价格均取自其自家页面并注明日期。"
+description: "如何把 WooCommerce 商店从另外 14 款插件和插件套装迁移到 Empora：每款的价格都读自它自己的页面并注明日期，另附 Empora 能完成的工作。"
 slug: /compare
 sidebar_position: 1
 ---

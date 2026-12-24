@@ -1,7 +1,7 @@
 ---
 id: badges
 title: "Insignias y etiquetas de producto"
-description: "Muestre etiquetas de oferta, novedad y agotado sobre las imágenes de los productos, a mano o con reglas que una tarea en segundo plano vuelve a evaluar contra el catálogo."
+description: "Muestre etiquetas de Oferta, Nuevo y Agotado sobre las imágenes de los productos de WooCommerce, puestas a mano o por reglas que una tarea en segundo plano vuelve a comprobar con el catálogo."
 keywords:
   - woocommerce product badges
   - sale labels

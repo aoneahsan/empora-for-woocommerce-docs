@@ -1,7 +1,7 @@
 ---
 id: whatsapp-advanced
 title: "Mensajería de WhatsApp Cloud"
-description: "Conecte la tienda con la API de WhatsApp Business Cloud: una lista de contactos, mensajes en cola, sincronización de plantillas, un webhook firmado y un botón de chat."
+description: "Conecte WooCommerce a la API de WhatsApp Business Cloud: una lista de contactos, mensajes salientes en cola, sincronización de plantillas, un webhook firmado y un botón de chat."
 keywords:
   - woocommerce whatsapp
   - whatsapp business api

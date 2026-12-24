@@ -67,4 +67,5 @@ ao escrever, e o assunto pode ser conversado.
 
 - [Solução de problemas](/troubleshooting) — correções para as falhas mais comuns.
 - [Perguntas frequentes](/faq) — as dúvidas que mais aparecem.
+- [Todas as páginas desta documentação](/sitemap): pesquise pelo nome quando você souber o assunto, mas não a página.
 - [Planos e preços](/pricing) — o que cada plano inclui.

@@ -1,7 +1,7 @@
 ---
 id: smart-coupons-advanced
 title: "القسائم الذكية المتقدمة"
-description: "قسائم تُطبَّق تلقائيًا، وقسائم عبر الروابط، وعروض BOGO مبنية على قسائم WooCommerce نفسه، مع رصيد في المتجر لكل عميل."
+description: "توسيع قسائم WooCommerce: قسائم تُطبَّق من تلقاء نفسها، وقسائم في رابط، وعروض اشترِ واحدًا واحصل على آخر، ورصيد متجر لكل عميل."
 keywords:
   - woocommerce auto apply coupon
   - url coupon

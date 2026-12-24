@@ -1,7 +1,8 @@
 ---
 id: troubleshooting
-title: حل المشكلات
-description: حلول للمشكلات الشائعة في Empora for WooCommerce، في التفعيل والترخيص والوحدات التي لا تظهر وعرض واجهة المتجر والتخزين المؤقت.
+title: "حل مشكلات Empora for WooCommerce"
+sidebar_label: "حل المشكلات"
+description: "حلول للمشكلات المعتادة في Empora: قائمة Empora غير ظاهرة، ووحدة مميزة باهتة، وترخيص لا يتفعّل، وميزات لا تظهر في المتجر، والتخزين المؤقت."
 keywords:
   - empora troubleshooting
   - woocommerce plugin not working
@@ -22,7 +23,7 @@ import compatibility from '@site/src/data/compatibility.json';
 ## وحدة مميزة باهتة أو غير موجودة {#a-premium-module-is-greyed-out--missing}
 
 - الوحدة ليست ضمن خطتك. يُرجى فتح **Empora، ثم الخطة** وقراءة قائمة الاستحقاقات، فالوحدات المدرجة فيها وحدها هي المفتوحة.
-- إن كانت الترقية حديثة، يُرجى انتظار التحقق التالي من الترخيص، أو إعادة تحميل صفحة الترخيص لتحديث الاستحقاقات.
+- إن كانت الترقية حديثة، يُرجى انتظار التحقق التالي من الترخيص، أو إعادة تحميل **Empora ← الخطة** لتحديث الاستحقاقات.
 
 ## الترخيص لا يتفعّل {#license-wont-activate}
 

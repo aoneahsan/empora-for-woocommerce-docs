@@ -1,7 +1,7 @@
 ---
 id: setup
 title: "Mettre en place un déploiement en marque blanche"
-description: "Comment un Empora en marque blanche est mis en place après votre paiement : votre domaine, votre marque, le build et le fichier de licence que sert le déploiement."
+description: "Comment un Empora en marque blanche est préparé quand vous payez par virement Wise : vous envoyez votre domaine et votre marque, nous créons la version et son fichier de licence."
 slug: /white-label/setup
 sidebar_position: 3
 last_update:

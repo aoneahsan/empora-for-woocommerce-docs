@@ -58,4 +58,5 @@ Empora 尚未在 WordPress.org 上架，所以 WordPress.org 上没有它的支�
 
 - [问题排查](/troubleshooting)：常见故障的解决方法。
 - [常见问题](/faq)：最常被问到的问题。
+- [本文档的所有页面](/sitemap)：知道主题却不知道在哪一页时，可按名称搜索。
 - [套餐与价格](/pricing)：每个套餐包含的内容。

@@ -1,7 +1,7 @@
 ---
 id: livechat
 title: "Chat ao vivo e atendimento"
-description: "Atenda as conversas de suporte dentro do WordPress: um widget de chat na loja, uma lista de atendentes, atribuição e transferência de sessões e consulta periódica de mensagens, sem nenhum serviço externo."
+description: "Responda aos clientes dentro do WordPress: um widget de chat na loja, uma lista de atendentes, conversas atribuídas e transferidas, e nenhum serviço de chat externo."
 keywords:
   - woocommerce live chat
   - customer support
@@ -11,15 +11,19 @@ format: md
 ---
 ## Visão geral {#overview}
 
-O módulo Chat ao vivo e atendimento cuida das conversas de suporte com os clientes dentro do WordPress, e não
-por um serviço de chat de terceiros. Os visitantes abrem um chat em um widget na loja; a equipe responde pela
-tela de administração do plugin. As mensagens chegam por consulta periódica (polling), e não por websocket,
-então nenhum serviço externo de tempo real entra no caminho, e a conversa fica no site. A única exceção é o
-formulário off-line: as mensagens dele são enviadas por e-mail para `offline_email` ou, quando essa
-configuração está vazia, para o e-mail de administração do site.
+O módulo Chat ao vivo e atendimento cuida das conversas de suporte com os clientes dentro do WordPress, e não por um serviço de chat de terceiros. Os visitantes abrem um chat em um widget na loja; a equipe responde pela tela de administração do plugin. A conversa fica no banco de dados do seu próprio site. A única exceção é o formulário off-line: as mensagens dele são enviadas por e-mail para `offline_email` ou, quando essa configuração está vazia, para o e-mail de administração do site.
 
 É um módulo premium. Ative-o em **Empora → Módulos** quando a sua licença incluir `livechat`; ao ser ativado,
 ele cria as três tabelas e grava as configurações padrão.
+
+Aqui os chats começam e ficam no seu site. Para escrever aos clientes pelo WhatsApp, com a sua própria conta comercial, use [Mensagens pelo WhatsApp Cloud](/modules/reference/whatsapp-advanced).
+
+## Como chega uma mensagem nova {#how-a-new-message-arrives}
+
+- **Com um serviço de notificação conectado** (Pusher Channels, Ably ou o seu próprio servidor Soketi, em **Chat ao vivo → Configurações → Atualizações ao vivo**), a mensagem aparece do outro lado em cerca de um segundo. O serviço só fica sabendo que um chat mudou. Ele nunca recebe a mensagem, um nome nem um endereço.
+- **Sem nenhum conectado**, cada lado vê as mensagens novas quando envia uma, abre o chat ou volta à página. A resposta também vai por e-mail para o visitante que deixou o endereço dele.
+
+Os [Leilões](/modules/reference/auctions) usam a mesma conexão.
 
 ## Disponibilidade {#availability}
 
@@ -40,7 +44,6 @@ Com base na classe do módulo e nos serviços dela:
 - Uma lista de atendentes guardada em tabela própria, com nome de exibição, número máximo de chats
   simultâneos e status on-line/off-line para cada atendente.
 - Atribuição de sessões: um atendente assume uma sessão pendente e pode transferi-la para outro atendente.
-- Consulta periódica de mensagens dos dois lados, com intervalo configurável.
 - Um formulário off-line que recebe uma mensagem quando não há atendente disponível.
 - Anexos de arquivo em uma sessão, com limite de tamanho configurável.
 - Uma avaliação e um campo de comentário pós-chat, registrados quando o visitante encerra a sessão.
@@ -67,7 +70,6 @@ quando a opção ainda não existe.
 | `require_email` | `false` | Se o visitante precisa informar um e-mail para iniciar um chat |
 | `enable_file_upload` | `true` | Se a sessão aceita anexos |
 | `max_file_size` | `5` | O limite de tamanho dos anexos, em megabytes |
-| `poll_interval` | `3000` | Milissegundos entre uma consulta de mensagens e a seguinte |
 | `session_retention_days` | `90` | A idade a partir da qual as sessões encerradas podem ser limpas |
 | `inactive_timeout_minutes` | `30` | O tempo sem atividade depois do qual a tarefa de tempo limite encerra a sessão |
 

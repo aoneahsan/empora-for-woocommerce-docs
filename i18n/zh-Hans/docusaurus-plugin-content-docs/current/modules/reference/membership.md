@@ -1,7 +1,7 @@
 ---
 id: membership
 title: "会员与访问控制"
-description: "在一段时间内把 WordPress 用户与某个会员等级关联起来，再根据这个等级限制文章内容、摘要以及商品能否购买。"
+description: "为 WordPress 用户授予固定期限的会员等级，让只有该等级的会员才能阅读指定文章、摘要，或购买指定的 WooCommerce 商品。"
 keywords:
   - woocommerce membership
   - content restriction
@@ -12,6 +12,8 @@ format: md
 ## 目标 {#goal}
 
 只向某个等级的会员开放内容和商品。一条会员资格会在一段时间内把 WordPress 用户与某个等级关联起来；模块随后根据这条会员资格过滤文章内容、摘要，并决定 WooCommerce 商品能否购买。它适合按等级出售访问权限的商店，例如会员专区、会员专属商品，或按计划逐步发布的内容。
+
+如果要限制的是已购文件的下载次数，而不是谁能阅读某个页面，请使用[数字下载](/modules/reference/digital-downloads)。
 
 ## 层级与权益 {#tier-and-entitlement}
 

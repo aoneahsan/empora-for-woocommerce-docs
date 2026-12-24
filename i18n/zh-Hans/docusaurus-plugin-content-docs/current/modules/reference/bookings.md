@@ -21,6 +21,8 @@ format: md
 
 它适用于预约、订位和租用。
 
+带押金、归还和逾期费的租赁由[商品租赁](/modules/reference/rentals)负责；本模块出售的是时段。
+
 ## 可用性 {#availability}
 
 | 项目 | 值 |

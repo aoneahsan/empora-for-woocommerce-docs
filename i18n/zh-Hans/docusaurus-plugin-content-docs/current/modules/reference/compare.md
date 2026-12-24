@@ -1,7 +1,8 @@
 ---
 id: compare
-title: "商品比较"
-description: "让顾客把商品加入列表，并排比较价格、评分、库存、属性和尺寸。属于免费核心版，无需许可证。"
+title: "商品比较：并排查看的列表"
+sidebar_label: "商品比较"
+description: "顾客把 WooCommerce 商品收进一个列表，并排查看价格、评分、库存、属性和尺寸。属于免费核心，无需许可证。"
 keywords:
   - woocommerce compare products
   - comparison table

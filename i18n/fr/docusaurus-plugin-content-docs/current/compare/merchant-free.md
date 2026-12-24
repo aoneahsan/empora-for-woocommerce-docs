@@ -1,6 +1,7 @@
 ---
 id: merchant-free
-title: "Passer de Merchant (gratuit, WordPress.org) à Empora"
+title: "Passer de Merchant gratuit à Empora"
+sidebar_label: "Passer de Merchant (gratuit, WordPress.org) à Empora"
 description: "En quoi Merchant (gratuit, WordPress.org) et Empora diffèrent, avec les prix relevés sur leurs pages le 2026-12-22, et les étapes pour faire passer une boutique WooCommerce à Empora."
 sidebar_position: 15
 keywords:

@@ -31,7 +31,7 @@ Para configurarlo:
 Los módulos premium **Reglas de precios dinámicos** y **Reglas de cantidad mínima y máxima** lo amplían con:
 
 - Reglas **escalonadas** con varios umbrales y grupos de productos.
-- Precios **por rol** (por ejemplo, para clientes mayoristas con el módulo **Ventas al por mayor**).
+- Precios **por rol** (por ejemplo, para clientes mayoristas con el módulo [**Ventas al por mayor**](/modules/reference/wholesale)).
 - Períodos de precios **programados** (ofertas que empiezan y terminan solas).
 - **Reglas de cantidad**: cantidades mínimas, máximas y en múltiplos por producto.
 

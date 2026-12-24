@@ -1,6 +1,7 @@
 ---
 id: auctions
-title: "Leilões"
+title: "Leilões: lances automáticos, fechados e reserva"
+sidebar_label: "Leilões"
 description: "Leilões padrão, de lance automático e fechados, com preço de reserva e de compra imediata, incrementos de lance em faixas, prorrogação contra lances de última hora, prazo de pagamento para o vencedor e nova publicação."
 keywords:
   - woocommerce auctions
@@ -18,6 +19,10 @@ Em volta disso fica a mecânica de que um leilão de verdade precisa: um preço 
 Quando um leilão termina, o vencedor é definido, recebe um prazo para pagar e é lembrado; se não pagar, o segundo colocado pode receber uma segunda chance e o leilão pode ser publicado de novo.
 
 Ele serve para lojas que vendem por disputa de lances.
+
+## Como um lance novo chega a uma página aberta {#how-a-new-bid-reaches-an-open-page}
+
+Com um serviço de notificação conectado (**Leilões → Configurações → Atualizações ao vivo**, compartilhado com o [Chat ao vivo](/modules/reference/livechat)), um lance aparece em cerca de um segundo em todas as páginas abertas do leilão. O serviço só fica sabendo que o leilão mudou. Ele nunca recebe o lance nem quem o deu. Sem um serviço, a página lê o leilão quando um comprador a abre, volta a ela ou dá um lance.
 
 ## Disponibilidade {#availability}
 

@@ -1,7 +1,7 @@
 ---
 id: setup
 title: "Como é configurada uma implantação white-label"
-description: "Como um Empora white-label é configurado depois que você paga: o seu domínio, a sua marca, o build e o arquivo de licença que a implantação serve."
+description: "Como um Empora white-label é preparado quando você paga por transferência Wise: você envia o domínio e a marca, e nós fazemos a versão e o arquivo de licença que sua instalação serve."
 slug: /white-label/setup
 sidebar_position: 3
 last_update:

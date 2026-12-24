@@ -1,7 +1,8 @@
 ---
 id: webhooks
-title: Webhooks
-description: "جعل Empora ترسل رسالة موقّعة إلى خادم خاص بك عند تغيّر ترخيص أو موقع أو خطة أو اتصال متجر، مع كل الأحداث، ونماذج للإرسال، والتحقق من التوقيع في Node وPHP."
+title: "Webhooks في Empora: الأحداث والتوقيعات"
+sidebar_label: "Webhooks"
+description: "يرسل Empora رسالة موقّعة إلى خادمك عند تغيّر ترخيص أو موقع أو خطة أو اتصال متجر. كل الأحداث، ونماذج من الرسائل، وطرق التحقق في Node وPHP."
 sidebar_position: 5
 keywords:
   - empora webhooks

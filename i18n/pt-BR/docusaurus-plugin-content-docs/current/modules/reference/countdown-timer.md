@@ -1,7 +1,7 @@
 ---
 id: countdown-timer
 title: "Contadores regressivos de promoção"
-description: "Contadores regressivos agendados e avisos de estoque baixo nas páginas de produto, loja e carrinho do WooCommerce. Todo contador tem um fim de verdade, e uma oferta percentual é um preço real que só existe enquanto o contador corre."
+description: "Contadores regressivos e de estoque baixo nas páginas de produto, loja e carrinho. Cada contador tem um fim de verdade, e o preço promocional só existe enquanto ele roda."
 keywords:
   - woocommerce countdown timer
   - sale countdown

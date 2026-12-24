@@ -1,6 +1,7 @@
 ---
 id: wholesale
-title: "Atacado"
+title: "Atacado: funções de cliente e preços próprios"
+sidebar_label: "Atacado"
 description: "Dê aos clientes de atacado aprovados os próprios preços: funções de atacado com desconto e isenção de impostos, e preços de produto por função com faixas de quantidade."
 keywords:
   - woocommerce wholesale

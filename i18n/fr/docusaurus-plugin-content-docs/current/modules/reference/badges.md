@@ -1,7 +1,7 @@
 ---
 id: badges
 title: "Badges et étiquettes de produit"
-description: "Affichez des étiquettes promo, nouveauté et rupture de stock sur les images des produits, à la main ou par des règles qu’une tâche en arrière-plan réévalue sur tout le catalogue."
+description: "Affichez des étiquettes Promo, Nouveau et Épuisé sur les images des produits WooCommerce, posées à la main ou par des règles qu’une tâche de fond revérifie sur le catalogue."
 keywords:
   - woocommerce product badges
   - sale labels

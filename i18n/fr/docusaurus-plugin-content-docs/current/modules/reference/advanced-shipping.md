@@ -1,7 +1,7 @@
 ---
 id: advanced-shipping
 title: "Règles de livraison avancées"
-description: "Des tarifs de livraison conditionnels sous la forme d’un mode de livraison WooCommerce : des règles avec conditions, six types de tarifs et cinq stratégies quand plusieurs règles correspondent à un même panier."
+description: "Des tarifs de livraison conditionnels sous la forme d’un mode de livraison WooCommerce : des règles avec conditions, six types de tarifs et cinq stratégies quand plusieurs règles correspondent à un même panier."
 keywords:
   - woocommerce advanced shipping
   - conditional shipping rates
@@ -16,6 +16,8 @@ Le module Règles de livraison avancées ajoute à WooCommerce un mode de livrai
 Plusieurs règles peuvent correspondre à un même panier. Ce qui se passe alors relève d’une stratégie de résolution : prendre la règle la plus prioritaire, la moins chère, la plus chère, ou les cumuler toutes. Une règle marquée exclusive passe outre tout cela : la règle exclusive la plus prioritaire s’applique seule.
 
 Il s’adresse aux boutiques dont les frais de port ne tiennent ni dans un tarif forfaitaire ni dans un tableau de poids.
+
+Deux autres modules agissent autrement sur la livraison : [Livraison par grille tarifaire](/modules/reference/table-rate-shipping) lit le coût dans des paliers, et [Règles de livraison conditionnelles](/modules/reference/shipping-rules) modifie les tarifs produits par d’autres méthodes.
 
 ## Disponibilité {#availability}
 

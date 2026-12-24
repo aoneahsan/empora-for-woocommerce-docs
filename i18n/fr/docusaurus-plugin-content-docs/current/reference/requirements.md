@@ -1,7 +1,7 @@
 ---
 id: requirements
 title: "Configuration requise et compatibilité"
-description: "La configuration requise d’Empora for WooCommerce (versions de WordPress, de WooCommerce et de PHP), la compatibilité HPOS et des remarques sur l’hébergement."
+description: "Les versions requises par Empora : WordPress 6.6, WooCommerce 8.0 et PHP 8.1 ou plus récents, ainsi que la compatibilité HPOS, multisite et navigateurs, et l’hébergement."
 keywords:
   - empora requirements
   - woocommerce hpos compatible

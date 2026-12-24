@@ -1,7 +1,7 @@
 ---
 id: smart-coupons-advanced
 title: "Cupons inteligentes avançados"
-description: "Cupons aplicados automaticamente, cupons por URL e BOGO, construídos sobre os próprios cupons do WooCommerce, além de um saldo de crédito na loja por cliente."
+description: "Amplia os cupons do WooCommerce: cupons que se aplicam sozinhos, cupons em um link, ofertas de compre um e leve outro, e um saldo de crédito na loja para cada cliente."
 keywords:
   - woocommerce auto apply coupon
   - url coupon

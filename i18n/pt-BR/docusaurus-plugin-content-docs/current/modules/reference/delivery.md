@@ -17,6 +17,8 @@ As faixas são modelos semanais, e não linhas com data: uma faixa diz “às te
 
 Ele serve para lojas que fazem as próprias entregas e precisam controlar quando elas acontecem.
 
+A data de entrega registra quando o pedido deve chegar, não onde está o pacote. Para colocar a transportadora e o código de rastreio nos e-mails do pedido e na conta do cliente, adicione o [Rastreamento de envios](/modules/reference/shipment-tracking).
+
 ## Disponibilidade {#availability}
 
 | Item | Valor |

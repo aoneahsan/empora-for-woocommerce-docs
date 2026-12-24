@@ -1,7 +1,7 @@
 ---
 id: search
 title: "Recherche instantanée AJAX"
-description: "Une recherche de produits instantanée, servie par un index plein texte dédié, avec synonymes, correspondance approximative, pondération par ligne et statistiques de clics."
+description: "Remplacez le champ de recherche WooCommerce par des résultats en direct tirés de l’index du module, avec synonymes, tolérance aux fautes, pondération et statistiques de clics."
 keywords:
   - woocommerce ajax search
   - live product search
@@ -18,6 +18,8 @@ Trois éléments améliorent la correspondance par rapport à une recherche ordi
 Les recherches sont journalisées avec leur nombre de résultats, et un clic sur un résultat est rattaché à la recherche qui l’a produit : c’est ce qui permet de savoir ce que les gens ont cherché, et s’ils l’ont trouvé.
 
 Il s’adresse aux boutiques dont le catalogue est trop grand pour être parcouru.
+
+Il remplace le champ de recherche. [Recherche de produits intelligente](/modules/reference/smart-search) est l’autre module de recherche : il garde le champ de votre thème et y ajoute la saisie semi-automatique et les recherches du moment.
 
 ## Disponibilité {#availability}
 

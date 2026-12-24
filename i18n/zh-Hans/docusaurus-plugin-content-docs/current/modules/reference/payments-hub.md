@@ -1,6 +1,7 @@
 ---
 id: payments-hub
-title: "支付中心"
+title: "支付中心：先买后付"
+sidebar_label: "支付中心"
 description: "一个先买后付支付网关：把订单拆分为按计划支付的多期款项，并提供资格规则、推广信息和每个分期计划的事件日志。"
 keywords:
   - woocommerce bnpl

@@ -1,7 +1,7 @@
 ---
 id: privacy-and-data
 title: Privacidad y manejo de datos
-description: Exactamente qué datos envía Empora for WooCommerce, a qué endpoints y en qué condiciones, y qué nunca sale de su sitio.
+description: "Qué envía el plugin Empora, a qué direcciones y cuándo: comprobaciones de licencia, actualizaciones en vivo, las integraciones que usted activa y los datos que se quedan en su sitio."
 keywords:
   - empora privacy
   - woocommerce gdpr
@@ -13,6 +13,8 @@ sidebar_position: 5
 # Privacidad y manejo de datos
 
 Esta página reproduce la declaración de la Política de privacidad del propio plugin (la versión oficial viene dentro del `readme.txt` del plugin y está en [empora.aoneahsan.com/privacy](https://empora.aoneahsan.com/privacy)). El principio: **los datos de su tienda se quedan en su sitio**, salvo que active expresamente una integración que los envíe a otro lugar.
+
+Las políticas se cotejaron con el código el 6 de noviembre de 2026 y se corrigieron. La nota de la versión enumera [lo que envía el plugin y lo que nunca envió](/changelog/update-screen-and-corrected-policies-2026-11-06).
 
 ## Lo que nunca sale de su sitio {#what-never-leaves-your-site}
 
@@ -26,18 +28,9 @@ Los datos personales de los clientes, los detalles de los pedidos, su catálogo 
 - **Por qué:** para verificar la licencia y determinar qué módulos premium puede activar este sitio.
 - **Cómo evitarlo:** no escriba una clave de licencia. Sin clave, el plugin no hace ninguna llamada aquí y el núcleo gratuito funciona por completo.
 
-## 2. Carga de archivos y medios (solo funciones premium) {#2-file--media-uploads-premium-features-only}
+## 2. Los archivos se quedan en su sitio {#2-file--media-uploads-premium-features-only}
 
-- **Endpoint:** `https://fileshub.zaions.com`
-- **Qué es:** FilesHub, un **producto hermano operado por Zaions**, la misma organización que
-  publica Empora, no un proveedor externo. Guarda los medios que genera un módulo premium o que
-  sube un administrador.
-- **Cuándo:** solo cuando un administrador usa una función que sube medios: facturas en PDF, imágenes de tarjetas de
-  regalo o adjuntos de importación y exportación. El núcleo gratuito no sube nada, y nada se sube en
-  segundo plano.
-- **Datos enviados:** el archivo que usted elige subir, más un token de autenticación que identifica el sitio. Por esta
-  vía no se envían registros de clientes ni datos de pedidos.
-- **Cómo evitarlo:** no active los módulos premium que suben archivos. Vienen desactivados de forma predeterminada.
+Las facturas que genera el plugin y los archivos que los clientes adjuntan a un producto se guardan en la carpeta de archivos subidos de su propio sitio. El plugin no nos envía ningún archivo a nosotros ni a un servicio de almacenamiento.
 
 ### Las páginas de marca blanca y de verificación del sitio web {#the-websites-white-label-and-verify-pages}
 
@@ -58,6 +51,7 @@ Estas integraciones están desactivadas hasta que usted activa el módulo y conf
 | Google Listings & Ads | Google | Sincronización del feed de productos. |
 | Tasas de cambio de Multimoneda | exchangerate-api.com / openexchangerates.org | Solo la lista de códigos de moneda, sin datos de la tienda. |
 | Inicio de sesión social | Proveedores de OAuth | El intercambio estándar de OAuth cuando un cliente lo elige. |
+| Actualizaciones en vivo | Pusher Channels, Ably o su servidor Soketi | Una señal de que cambió un chat o una subasta: ningún mensaje, puja ni nombre. El navegador del visitante se conecta al servicio, que por eso ve su dirección IP. |
 | SMS | Twilio (etc.) | El texto del mensaje y el teléfono del destinatario, solo cuando SMS está activado. |
 
 ## 4. Telemetría y analítica {#4-telemetry--analytics}

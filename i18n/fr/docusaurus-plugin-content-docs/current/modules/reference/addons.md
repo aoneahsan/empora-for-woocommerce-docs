@@ -1,7 +1,8 @@
 ---
 id: addons
-title: "Options supplémentaires de produit"
-description: "Ajoutez à un produit des champs configurables (texte à graver, message cadeau, fichier téléversé), facturez-les avec l’article et transmettez les réponses jusqu’à la commande."
+title: "Suppléments de produit : des champs payants"
+sidebar_label: "Options supplémentaires de produit"
+description: "Demandez sur un produit le texte d’une gravure, un mot cadeau ou un fichier, ajoutez le prix de chaque réponse à l’article et gardez-la du panier jusqu’à la commande terminée."
 keywords:
   - woocommerce product addons
   - product custom fields
@@ -13,9 +14,11 @@ format: md
 
 Le module Options supplémentaires de produit ajoute des champs à un produit (texte à graver, message cadeau, liste déroulante de finitions, fichier téléversé) et transmet les réponses du client du panier jusqu’à la commande finalisée. Chaque option supplémentaire peut modifier le prix : le champ est à la fois une question et une source de revenus.
 
-Une option supplémentaire est soit globale (proposée sur tous les produits), soit ciblée sur des produits et des catégories précis, avec une liste d’exclusions. Les réponses sont enregistrées dans l’article du panier, réappliquées à chaque calcul des totaux, montrées au client dans le panier, puis écrites sur la ligne de commande une fois le paiement terminé.
+Un supplément est soit global (proposé sur tous les produits), soit ciblé sur des produits et des catégories précis, avec une liste d’exclusions. Les réponses sont enregistrées dans l’article du panier, ajoutées une seule fois à son prix, montrées au client dans le panier, puis écrites sur la ligne de commande une fois le paiement terminé.
 
 Il s’adresse aux boutiques qui vendent des produits configurables ou personnalisés.
+
+Chaque supplément se configure séparément. Pour réutiliser un même groupe de champs sur de nombreux produits, voir [Options de produit](/modules/reference/product-options) ; pour des données remplies par la boutique et non par le client, [Champs personnalisés de produit](/modules/reference/custom-fields).
 
 ## Disponibilité {#availability}
 
@@ -74,11 +77,11 @@ Un choix peut porter son propre ajustement, comparé à la valeur envoyée et ut
 
 ## Téléversements {#uploads}
 
-Une option supplémentaire de type fichier envoie le fichier à `/addons/upload`. Le service refuse un fichier plus gros que `max_file_size` et accepte `image/jpeg`, `image/png`, `image/gif`, `image/webp`, `application/pdf` et `text/plain`, ainsi que tout autre type `image/*`. Le type MIME est déduit à nouveau du nom du fichier, au lieu de faire confiance à celui du téléversement.
+Le fichier d’un supplément est envoyé avec le formulaire d’ajout au panier et conservé dans le dossier des téléversements de ce même site. Un fichier plus gros que `max_file_size`, ou dont le contenu n’est pas du JPEG, PNG, GIF, WebP ou PDF, est refusé avec un message, et rien n’est ajouté au panier.
 
-`allow_file_upload` s’applique là où le formulaire est affiché : quand le réglage est désactivé, le champ d’une option supplémentaire `file` est **entièrement omis** au lieu d’être désactivé, car un champ désactivé et obligatoire ne peut jamais être rempli et bloquerait le paiement. La route vérifie le même réglage ; voir le changement consigné plus bas.
+`allow_file_upload` s’applique à la route de téléversement comme à l’affichage du formulaire : quand le réglage est désactivé, le champ d’un supplément `file` est **entièrement omis** au lieu d’être désactivé, car un champ désactivé et obligatoire ne peut jamais être rempli et bloquerait le paiement.
 
-Si la boutique a branché un stockage de fichiers, le téléversement lui est confié par le filtre `aiowc_fileshub_store_file` et l’action `aiowc_fileshub_store` ; sinon, le fichier est stocké par la fonction `wp_handle_upload()` de WordPress. Les téléversements qui n’aboutissent jamais à une commande sont supprimés par la tâche de nettoyage.
+Un fichier qui arrive jusqu’à une commande est conservé, et son adresse figure sur la ligne de commande. Un fichier qui n’y arrive jamais est supprimé au bout de 30 jours.
 
 ## Écran d’administration {#admin-screen}
 
@@ -108,11 +111,12 @@ Les deux lectures publiques sont soumises à une limite de débit au lieu d’ê
 | Hook | Ce que fait le module |
 | --- | --- |
 | `woocommerce_before_add_to_cart_button` | Affiche le formulaire des options supplémentaires sur la page produit. |
-| `woocommerce_add_cart_item_data` | Enregistre les réponses envoyées dans l’article du panier. |
+| `woocommerce_add_to_cart_validation` | Refuse le produit tant que les suppléments obligatoires n’ont pas de réponse. |
+| `woocommerce_add_cart_item_data` | Enregistre les réponses et les fichiers envoyés dans l’article du panier. |
 | `woocommerce_get_cart_item_from_session` | Restaure ces réponses quand le panier est reconstruit à partir de la session. |
-| `woocommerce_before_calculate_totals` | Applique les ajustements de prix, avec la priorité 20. |
+| `woocommerce_before_calculate_totals` | Ajoute une seule fois les suppléments au prix de la ligne, par `CartPrice`. |
 | `woocommerce_get_item_data` | Affiche les réponses sous l’article, dans le panier et au paiement. |
-| `woocommerce_checkout_create_order_line_item` | Écrit les réponses et le montant facturé sur la ligne de commande. |
+| `woocommerce_checkout_create_order_line_item` | Écrit chaque réponse sur la ligne de commande, sous le libellé du supplément. |
 | `woocommerce_product_data_tabs` / `_panels` | Ajoute le panneau des options supplémentaires à l’écran de modification du produit. |
 
 Le **code court** `[aiowc_addons_for product_id="123"]` affiche une liste en lecture seule des options supplémentaires qui s’appliquent à un produit. Il ne renvoie rien quand l’identifiant manque ou qu’aucune option supplémentaire ne s’applique.
@@ -123,28 +127,25 @@ Le **code court** `[aiowc_addons_for product_id="123"]` affiche une liste en lec
 | --- | --- |
 | `{prefix}aiowc_addons` | L’option supplémentaire elle-même : nom, libellé, type de champ, indicateurs « obligatoire » et « globale », ciblage par produits et catégories avec exclusions, tarification, règles conditionnelles, ordre de tri, indicateur d’activité. |
 | `{prefix}aiowc_addon_options` | Les choix d’une option supplémentaire de type liste, boutons radio ou sélection multiple : valeur, libellé, ajustement de prix propre, ordre de tri. |
-| `{prefix}aiowc_addon_values` | Une ligne par réponse enregistrée : la commande et l’article de commande auxquels elle appartient, l’option supplémentaire et son libellé à ce moment-là, la valeur et le prix appliqué. |
+| `{prefix}aiowc_addon_uploads` | Les fichiers qui ne sont pas encore dans une commande : leur adresse et la date d’enregistrement. |
 
-Une réponse stocke `addon_label` à côté de l’identifiant de l’option supplémentaire : renommer l’option plus tard ne réécrit pas ce que les commandes passées indiquent comme acheté.
+La ligne de commande garde sous forme de texte le libellé du supplément et la réponse : renommer un supplément plus tard ne réécrit pas ce que les commandes passées indiquent comme acheté.
 
 ## Tâches en arrière-plan {#background-jobs}
 
 | Hook | Intervalle | Travail |
 | --- | --- | --- |
-| `aiowc_addons_cleanup_uploads` | quotidien | Supprime les valeurs enregistrées depuis plus de 7 jours qui n’ont jamais abouti à une commande, et demande au stockage de supprimer le fichier. |
+| `aiowc_addons_cleanup_uploads` | quotidienne | Supprime les fichiers de plus de 30 jours qui ne sont jamais arrivés dans une commande. |
 
 ## Hooks d’action pour les intégrateurs {#action-hooks-for-integrators}
 
 | Hook | Déclenché quand |
 | --- | --- |
-| `aiowc_fileshub_store` | Un téléversement est confié au stockage de fichiers. |
-| `aiowc_fileshub_store_file` | Filtre : permet au stockage de prendre en charge le téléversement et de renvoyer l’URL du fichier stocké. |
-| `aiowc_fileshub_delete` | La tâche de nettoyage écarte un téléversement abandonné. |
 | `aiowc_track_event` | Le module est activé ou désactivé, et après chaque passage de nettoyage. |
 
 ## Limites des droits {#entitlement-limits}
 
-`addons` est une autorisation accordée ou non, sans plafond sur le nombre d’options supplémentaires, de choix ou de valeurs enregistrées. Les limites chiffrées sont des réglages de la boutique (la taille des fichiers téléversés), plus la limite de débit des deux lectures publiques.
+`addons` est une autorisation accordée ou non, sans plafond sur le nombre de suppléments ou de choix. Les limites chiffrées sont des réglages de la boutique (la taille des fichiers téléversés), plus la limite de débit des deux lectures publiques.
 
 ## Contrôle de santé {#health-check}
 
@@ -154,10 +155,4 @@ Le module signale un avertissement quand ses tables manquent ou que WooCommerce 
 
 - Il n’existe pas d’action groupée sur la liste des options supplémentaires ; elles se créent, se modifient et se suppriment une par une.
 - Les routes REST des options supplémentaires sont enregistrées que `enable_addons` soit activé ou non, mais les deux routes de lecture **publiques** (`for-product`, `calculate-price`) refusent désormais avec `addons_disabled` tant que l’interrupteur est désactivé. Les routes d’**administration** restent accessibles à dessein : c’est par elles que le module se réactive, et un interrupteur qui se couperait lui-même l’accès ne pourrait plus jamais être réactivé.
-- La rétention de 7 jours de la tâche de nettoyage est une constante dans la tâche, pas un réglage.
-
-## Changements du 13 septembre 2026 {#changed-on-2026-09-13}
-
-Cette page indiquait auparavant que **`allow_file_upload` masquait le champ sans fermer la route** : une requête envoyée directement à `/addons/upload` était donc acceptée avec le réglage désactivé. Le réglage est désormais vérifié dans la fonction de rappel de permission de la route, qui refuse avec `addon_upload_disabled` avant de lire ou de stocker le moindre fichier. La route échoue donc en restant fermée, et masquer le champ n’est plus la seule barrière entre le réglage et un téléversement.
-
-Une version antérieure de cette page, publiée le même jour, indiquait ensuite que les deux routes de lecture publiques continuaient de répondre quand `enable_addons` était désactivé. Elles refusent désormais avec `addons_disabled`, pour la même raison : l’interrupteur d’un module doit régir ce que répond le serveur, pas seulement ce qu’affiche la boutique. Les routes d’administration en sont exemptées à dessein.
+- La rétention de 30 jours de la tâche de nettoyage est une constante dans la tâche, pas un réglage.

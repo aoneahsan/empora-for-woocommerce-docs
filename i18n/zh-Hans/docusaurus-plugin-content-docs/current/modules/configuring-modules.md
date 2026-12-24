@@ -1,7 +1,7 @@
 ---
 id: configuring-modules
 title: 配置模块
-description: Empora for WooCommerce 的“模块”网格和统一的“设置”页面如何工作：启用、停用模块，并在各自的标签页中配置每个模块，所有设置保存在同一个设置存储中。
+description: "Empora 的模块网格和唯一的设置页面如何运作：启用或停用模块，在模块自己的标签页中找到设置，并处理面板标出的问题。"
 keywords:
   - configure woocommerce modules
   - empora settings

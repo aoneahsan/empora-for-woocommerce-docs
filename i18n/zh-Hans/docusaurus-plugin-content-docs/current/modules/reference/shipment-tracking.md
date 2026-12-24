@@ -1,7 +1,7 @@
 ---
 id: shipment-tracking
 title: "物流跟踪"
-description: "为订单添加物流单号，并在订单邮件、感谢页面和“我的账户”中向顾客显示物流跟踪链接。"
+description: "为 WooCommerce 订单添加承运商的运单号，并在订单邮件、感谢页面和“我的账户”中向顾客显示跟踪链接。"
 keywords:
   - woocommerce shipment tracking
   - tracking number

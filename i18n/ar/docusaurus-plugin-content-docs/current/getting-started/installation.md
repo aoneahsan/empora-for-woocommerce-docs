@@ -1,6 +1,7 @@
 ---
 id: installation
-title: التثبيت
+title: "تثبيت إضافة Empora على WordPress"
+sidebar_label: "التثبيت"
 description: تثبيت Empora for WooCommerce برفع ملف ZIP الخاص بالإضافة إلى WordPress. وتتناول الصفحة المتطلبات، والتفعيل، وما تنشئه الإضافة، والتحديث، وإلغاء التثبيت.
 keywords:
   - install empora

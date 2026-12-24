@@ -1,7 +1,7 @@
 ---
 id: stock-alerts
 title: "Avisos de volta ao estoque"
-description: "Coloque um formulário “avise-me” nos produtos esgotados, mantenha a lista de quem espera, mande um e-mail quando o estoque voltar e veja por quais produtos as pessoas esperam."
+description: "O módulo mais completo de volta ao estoque: inscrição com dupla confirmação, e-mail quando o estoque volta, registro de cada aviso e um relatório do que os clientes esperam."
 keywords:
   - woocommerce back in stock
   - notify me
@@ -14,6 +14,8 @@ format: md
 O módulo Avisos de volta ao estoque coloca um formulário “avise-me” nos produtos esgotados, mantém a lista de quem está esperando e manda um e-mail para essas pessoas quando o produto volta. Ele funciona com produtos simples e com variações individuais de um produto variável.
 
 Ele serve para lojas que perdem vendas em páginas de produto esgotado e querem saber por quais produtos as pessoas estão de fato esperando. O módulo também soma essa demanda, e assim a lista de espera funciona também como sinal de reposição.
+
+A [Lista de espera de produtos](/modules/reference/waitlist) faz o mesmo de um jeito mais simples: uma caixa de consentimento, sem dupla confirmação e sem relatório de demanda.
 
 Uma inscrição pode exigir um clique de confirmação antes de valer (double opt-in, ligado por padrão), e todo e-mail de aviso traz um link de descadastro que funciona sem login.
 

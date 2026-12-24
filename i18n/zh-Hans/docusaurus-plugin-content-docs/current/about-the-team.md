@@ -1,7 +1,7 @@
 ---
 id: about-the-team
 title: 关于 Empora 团队
-description: 谁在打造 Empora for WooCommerce，产品和这些文档在哪里，以及如何联系团队。
+description: "Empora for WooCommerce 由谁制作，插件、控制面板和本文档在哪里，如何给团队发邮件，以及如何为这些页面提出修改。"
 keywords:
   - empora team
   - empora for woocommerce

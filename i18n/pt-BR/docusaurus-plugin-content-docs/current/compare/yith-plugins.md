@@ -1,6 +1,7 @@
 ---
 id: yith-plugins
-title: "Migrar dos plugins da YITH (comprados um a um) para o Empora"
+title: "Como migrar dos plugins da YITH para o Empora"
+sidebar_label: "Migrar dos plugins da YITH (comprados um a um) para o Empora"
 description: "As diferenças entre os plugins da YITH (comprados um a um) e o Empora, com preços lidos nas páginas deles em 2026-12-22, e os passos para migrar uma loja WooCommerce."
 sidebar_position: 14
 keywords:

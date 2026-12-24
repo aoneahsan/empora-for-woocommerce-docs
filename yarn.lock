@@ -8882,10 +8882,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lunr-languages@npm:^1.4.0":
+"lunr-languages@npm:1.24.0":
   version: 1.24.0
   resolution: "lunr-languages@npm:1.24.0"
   checksum: 10c0/11ab9d82a797ed5fab958602652c190dda2bc018956a80abf53a36b422b938dfcf4226b78cb6a7ad62a7888442ae407c2421b614e3b9000c7a73f198f71ec0d0
+  languageName: node
+  linkType: hard
+
+"lunr-languages@patch:lunr-languages@npm%3A1.24.0#~/.yarn/patches/lunr-languages-npm-1.24.0-1d0cf2df64.patch":
+  version: 1.24.0
+  resolution: "lunr-languages@patch:lunr-languages@npm%3A1.24.0#~/.yarn/patches/lunr-languages-npm-1.24.0-1d0cf2df64.patch::version=1.24.0&hash=2c5f3c"
+  checksum: 10c0/dbee8bf2c32d421c791e01afe15f19da0089ebc26d400673c79562571fec4bba0bd3225720f491ce2c80c7343a5cf730e40cf8b6d73b3896c70bfd2524bf02a8
   languageName: node
   linkType: hard
 

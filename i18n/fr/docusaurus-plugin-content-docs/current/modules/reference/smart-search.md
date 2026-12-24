@@ -19,6 +19,8 @@ Il met aussi en cache les résultats par requête, avec un compteur d’utilisat
 
 Il s’adresse aux boutiques qui veulent un meilleur champ de recherche sans remplacer leur formulaire de recherche.
 
+[Recherche instantanée AJAX](/modules/reference/search) est celle qui remplace le champ de recherche et répond depuis son propre index plein texte, avec pondération et synonymes.
+
 ## Disponibilité {#availability}
 
 | Élément | Valeur |
@@ -68,7 +70,7 @@ Comme `source` distingue les suggestions écrites à la main de celles qui sont 
 
 Chaque recherche écrit une ligne qui porte la requête, sa forme **normalisée**, le nombre de résultats, le produit cliqué le cas échéant, la session et l’utilisateur s’il est connecté.
 
-La normalisation compte : c’est elle qui permet à « Chaussures Rouges », « chaussures rouges » et « chaussures  rouges » de compter comme une seule requête quand la tâche des tendances les classe, et non comme trois requêtes distinctes.
+La normalisation compte : grâce à elle, « Chaussures Rouges » et « chaussures rouges », ou les mêmes mots avec une espace en trop, comptent comme une seule requête quand la tâche des tendances les classe.
 
 La tâche des tendances tourne chaque jour et transforme ce journal en suggestions pondérées. Les enregistrements sont élagués au-delà de `analytics_retention` jours.
 

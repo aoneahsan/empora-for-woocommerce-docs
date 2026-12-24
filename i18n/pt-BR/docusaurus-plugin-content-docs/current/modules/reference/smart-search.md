@@ -19,6 +19,8 @@ Ele também guarda em cache os resultados de cada busca, com uma contagem de ace
 
 Ele serve para lojas que querem uma caixa de busca melhor sem trocar o formulário de busca.
 
+A [Busca AJAX em tempo real](/modules/reference/search) é a que substitui o campo de busca e responde pelo próprio índice de texto completo, com pesos e sinônimos.
+
 ## Disponibilidade {#availability}
 
 | Item | Valor |
@@ -68,7 +70,7 @@ Como `source` separa as sugestões escritas à mão das derivadas, as entradas d
 
 Cada busca grava uma linha com o termo buscado, uma forma **normalizada** dele, o número de resultados, o produto clicado, se houver, a sessão e o usuário, quando há login.
 
-A normalização importa: é ela que faz “Tênis Vermelho”, “tênis vermelho” e “tênis  vermelho” contarem como a mesma busca quando a tarefa de buscas em alta as classifica, e não como três buscas diferentes.
+A normalização importa: graças a ela, “Tênis Vermelho” e “tênis vermelho”, ou as mesmas palavras com um espaço a mais, contam como uma só busca quando a tarefa de buscas em alta as classifica.
 
 A tarefa de buscas em alta roda uma vez por dia e transforma esse registro em sugestões com peso. Os registros são apagados depois de `analytics_retention` dias.
 

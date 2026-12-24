@@ -1,7 +1,7 @@
 ---
 id: gift-cards-advanced
 title: "Vales-presente e cupons"
-description: "Um produto vale-presente mais simples, com designs da marca, entrega agendada, uso parcial do saldo e limites de valor configuráveis."
+description: "O menor dos dois módulos de vale-presente do Empora: um vale com a sua marca, enviado agora ou em uma data, usado aos poucos e dentro dos limites de valor que você definir."
 keywords:
   - woocommerce gift vouchers
   - gift card designs

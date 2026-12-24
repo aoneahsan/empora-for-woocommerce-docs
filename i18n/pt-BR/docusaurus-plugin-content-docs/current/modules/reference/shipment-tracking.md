@@ -1,7 +1,7 @@
 ---
 id: shipment-tracking
 title: "Rastreamento de envios"
-description: "Acrescente códigos de rastreamento aos pedidos e mostre o link de rastreamento aos clientes nos e-mails do pedido, na página de agradecimento e em Minha conta."
+description: "Adicione o código de rastreio da transportadora a um pedido do WooCommerce e mostre o link ao cliente nos e-mails do pedido, na página de agradecimento e em Minha conta."
 keywords:
   - woocommerce shipment tracking
   - tracking number

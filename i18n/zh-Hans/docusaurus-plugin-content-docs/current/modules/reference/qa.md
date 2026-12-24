@@ -1,7 +1,7 @@
 ---
 id: qa
 title: "商品问答"
-description: "让顾客在商品页面上提问，由商店或其他顾客回答；问答保存在专门的表中，而不是作为评论保存。"
+description: "顾客在 WooCommerce 商品页面上提问，由商店或其他顾客回答，保存在专用数据表中，而不是当作评论。"
 keywords:
   - woocommerce product questions
   - product q and a

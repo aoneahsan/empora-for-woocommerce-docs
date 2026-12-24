@@ -1,7 +1,7 @@
 ---
 id: referral-program
 title: "Programa de indicação"
-description: "Dê a cada cliente um código de indicação, atribua cadastros e pedidos a quem indicou e registre a recompensa dessa pessoa, com um ranking."
+description: "Dê a cada cliente um código de indicação, credite a ele os cadastros e pedidos que trouxer, registre a recompensa ganha em cada um e monte um ranking dos clientes."
 keywords:
   - woocommerce referral program
   - referral codes
@@ -12,6 +12,8 @@ format: md
 ## Objetivo {#goal}
 
 Dar a cada cliente um código de indicação, atribuir cadastros e pedidos a quem os trouxe e registrar uma recompensa para quem indicou. Ele serve para lojas que querem clientes trazendo clientes, com um ranking e níveis opcionais.
+
+Para pagar parceiros que divulgam a loja, e não recompensar clientes que trazem amigos, use [Afiliados](/modules/reference/affiliates-advanced). Ele mantém o saldo de comissões e as solicitações de pagamento de cada parceiro.
 
 ## Nível e liberação {#tier-and-entitlement}
 

@@ -1,7 +1,7 @@
 ---
 id: what-you-get
 title: "白标许可证包含什么"
-description: "您可以以自己的品牌获得许可的两个 Empora 部分：WordPress 插件和控制面板网页应用，以及每个部分涵盖的内容。"
+description: "可以用您的品牌授权的 Empora 两个部分：WordPress 插件和控制面板网页应用，各自包含什么，以及仍由您承担的费用。"
 slug: /white-label/what-you-get
 sidebar_position: 2
 last_update:

@@ -1,7 +1,7 @@
 ---
 id: verify-a-licence
 title: "Vérifier une licence Empora"
-description: "Vérifiez une licence marque blanche Empora par sa clé ou par le domaine sur lequel elle tourne, et ce que signifie chaque réponse."
+description: "Vérifiez une licence Empora en marque blanche sur la page de vérification, avec la clé du certificat ou le domaine où elle tourne, et lisez ce que signifie chaque réponse."
 slug: /white-label/verify-a-licence
 sidebar_position: 5
 last_update:

@@ -48,6 +48,7 @@ function fixedFields(product: EcosystemProduct): string {
 /**
  * The products in this build's language. A language file must list the English file's products, in its order, with
  * the same names, addresses and platform count, and the same section and fact count for each, or the build stops.
+ * A short tab title is each language's own choice: `seo-contract` stops the build on any page title that runs long.
  */
 function productsFor(context: LoadContext): ProductFile {
   const english = readProducts(join(context.siteDir, 'src', 'data', 'ecosystem-products.json'));
@@ -66,9 +67,6 @@ function productsFor(context: LoadContext): ProductFile {
     if (product.sections.length !== source.sections.length) problems.push(`${product.id} has a different section count`);
     if (product.facts.map((fact) => fact.id).join() !== source.facts.map((fact) => fact.id).join()) {
       problems.push(`${product.id} has different facts`);
-    }
-    if ((source.tabTitle === undefined) !== (product.tabTitle === undefined)) {
-      problems.push(`${product.id} has a tab title where English has none, or none where English has one`);
     }
   });
   if (problems.length > 0) throw new Error(`ecosystem-pages: ${file}: ${problems.join('; ')}. Regenerate it.`);

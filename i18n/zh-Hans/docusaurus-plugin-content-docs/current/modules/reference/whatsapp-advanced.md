@@ -1,7 +1,7 @@
 ---
 id: whatsapp-advanced
 title: "WhatsApp Cloud 消息"
-description: "把商店连接到 WhatsApp Business Cloud API：联系人名单、消息队列、模板同步、带签名验证的 Webhook 和聊天按钮。"
+description: "把 WooCommerce 连接到 WhatsApp Business Cloud API：联系人名单、排队发送的消息、模板同步、签名 Webhook 和聊天按钮。"
 keywords:
   - woocommerce whatsapp
   - whatsapp business api

@@ -1,7 +1,7 @@
 ---
 id: product-designer
 title: "商品设计器"
-description: "让顾客在您定义的印刷区域内，用文字和图片个性化定制商品。设计会带着预览图和生产文件，从购物车一路进入订单，并存放在您网站的 WordPress 上传文件夹中。"
+description: "顾客在您划定的印刷区域内放置文字和图片。设计从购物车一路带到订单，预览图和生产文件都保存在您的网站上。"
 keywords:
   - woocommerce product designer
   - product personalisation

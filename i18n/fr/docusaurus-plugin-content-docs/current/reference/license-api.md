@@ -1,7 +1,8 @@
 ---
 id: license-api
-title: "API de licence"
-description: "Les points de terminaison d’activation, de validation et de désactivation de licence qu’utilise l’extension WordPress d’Empora pour débloquer les modules premium."
+title: "API de licence : comment l’extension s’active"
+sidebar_label: "API de licence"
+description: "Les routes de licence qu’appelle l’extension Empora pour activer, vérifier et libérer un site, comment une clé est liée à l’URL d’un site et quels modules débloque chaque réponse."
 keywords:
   - empora license api
   - license activation endpoint
@@ -52,7 +53,7 @@ La réponse contient une **liste des droits** : l’ensemble des identifiants 
 
 ## Décompte des sites {#site-counting}
 
-L’activation lie la licence à l’**URL de votre site**. Chaque site actif compte dans le `maxSites` de la formule. Pour déplacer une licence vers un nouveau site, désactivez un ancien site (depuis la page Licence de l’extension ou le tableau de bord de votre compte) pour libérer une place.
+L’activation lie la licence à l’**URL de votre site**. Chaque site actif compte dans le `maxSites` de la formule. Pour déplacer une licence vers un nouveau site, désactivez un ancien site (depuis l’écran **Formule** de l’extension ou le tableau de bord de votre compte) pour libérer une place.
 
 ## Comportement en cas d’échec {#failure-behaviour}
 

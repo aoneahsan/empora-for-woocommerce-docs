@@ -1,7 +1,7 @@
 ---
 id: bulk-edit
 title: "批量编辑商品"
-description: "一次性修改大量商品的价格、库存、尺寸、可见性和分类法，并可通过历史记录表撤销某次运行。"
+description: "一次性修改许多 WooCommerce 商品的价格、库存、尺寸、可见性和分类，并保留可以整批撤销的历史记录。"
 keywords:
   - woocommerce bulk edit
   - bulk price change

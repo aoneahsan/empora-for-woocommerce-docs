@@ -1,7 +1,8 @@
 ---
 id: rest-api
-title: API REST
-description: Referencia de las rutas de cuenta propias del panel de Empora y del espacio de nombres REST interno aiowc/v1 del plugin de WordPress, con un enlace a la API pública para sus propios scripts.
+title: "Rutas REST internas: panel y plugin"
+sidebar_label: "API REST"
+description: "Las rutas de cuenta del panel de Empora y el espacio de nombres REST interno aiowc/v1 del plugin, como referencia, y dónde está la API pública para sus scripts."
 keywords:
   - empora rest api
   - woocommerce plugin rest

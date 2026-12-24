@@ -1,7 +1,7 @@
 ---
 id: inventory
 title: "Gestão de estoque avançada"
-description: "Controle o estoque por local, e não por produto, mova esse estoque entre locais com transferências rastreadas e mantenha um registro de auditoria de cada mudança."
+description: "Conte o estoque do WooCommerce por local, e não por produto, mova-o entre locais com transferências registradas e guarde um registro de auditoria de cada alteração."
 keywords:
   - woocommerce multi location stock
   - inventory transfers
@@ -18,6 +18,8 @@ auditoria que anota cada mudança com o motivo e um e-mail diário de alerta de 
 
 É um módulo premium. Ative-o em **Empora → Módulos** quando a sua licença incluir `inventory`; ao ser ativado,
 ele cria as três tabelas e grava as configurações iniciais.
+
+Para achar um produto lendo a caixa dele, adicione [Código de barras e SKU](/modules/reference/barcode). Ele guarda um código por produto ou variação e encontra o produto a partir de uma leitura.
 
 ## Disponibilidade {#availability}
 

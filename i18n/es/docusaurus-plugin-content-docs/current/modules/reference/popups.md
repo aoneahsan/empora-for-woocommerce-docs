@@ -1,7 +1,7 @@
 ---
 id: popups
 title: "Creador de ventanas emergentes y de intención de salida"
-description: "Muestre ventanas emergentes segmentadas, cada una con su propio contenido, disparadores y reglas de segmentación, y mida las impresiones y las conversiones de cada una."
+description: "Muestre ventanas en la tienda con su propio contenido, activadores como la intención de salida y reglas de segmentación, y cuente las impresiones y conversiones de cada una."
 keywords:
   - woocommerce popups
   - exit intent

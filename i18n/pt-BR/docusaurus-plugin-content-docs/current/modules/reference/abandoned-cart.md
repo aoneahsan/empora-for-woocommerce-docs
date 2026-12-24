@@ -15,6 +15,8 @@ O módulo Recuperação de carrinhos abandonados registra os carrinhos que os cl
 
 Ele serve para lojas que querem ir atrás das compras não finalizadas sem acrescentar um serviço externo. A captura, o agendamento, o envio e a limpeza rodam todos dentro da própria instalação do WordPress da loja, e o e-mail sai pelo `wp_mail`.
 
+Este módulo envia lembretes de carrinho e nada mais. Para escrever aos clientes depois de outros eventos, como um primeiro pedido, um reembolso ou um produto de volta ao estoque, monte um fluxo em [E-mail e automações](/modules/reference/email-automation).
+
 ## Disponibilidade {#availability}
 
 | Item | Valor |

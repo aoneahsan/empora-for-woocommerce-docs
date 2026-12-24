@@ -1,7 +1,7 @@
 ---
 id: store-credit
 title: "Saldo de tienda"
-description: "Un saldo que emite la tienda (por cortesía, como compensación o por una devolución) y que en el pago se gasta antes que el dinero del monedero del cliente, con un libro de movimientos que registra el saldo que dejó cada movimiento."
+description: "Un saldo que da la tienda, por cortesía o por una devolución, con su propio libro de movimientos, y que en el pago se gasta antes que el dinero que haya recargado el cliente."
 keywords:
   - woocommerce store credit
   - customer balance
@@ -12,6 +12,8 @@ format: md
 ## Descripción general {#overview}
 
 Saldo de tienda guarda, por cliente, un saldo que emitió la **tienda**: por cortesía, como compensación, por una promoción o por el valor de una devolución. Junto a él hay un libro de movimientos al que solo se le agregan entradas. El saldo se suma o se descuenta mediante un único servicio que escribe a la vez la transacción y el saldo resultante, así que cada movimiento lleva el saldo que produjo.
+
+El dinero que recarga el propio cliente corresponde a [Monedero](/modules/reference/wallet), que lleva sus movimientos aparte; en el pago se gasta primero este saldo.
 
 Es un módulo premium. Actívelo desde **Empora → Módulos** cuando su licencia incluya `store_credit`; al activarlo se crean sus dos tablas, se escriben los ajustes predeterminados y se programa la tarea de vencimiento.
 

@@ -1,7 +1,7 @@
 ---
 id: recently-viewed
 title: "最近浏览的商品"
-description: "记录访客看过哪些商品，并重新展示这些商品；浏览记录按已登录用户保存，访客则按 cookie 中的会话保存。"
+description: "记录访客看过哪些 WooCommerce 商品并再次展示：已登录的顾客保存在账户中，未登录的访客保存在基于 Cookie 的会话中。"
 keywords:
   - woocommerce recently viewed
   - browsing history

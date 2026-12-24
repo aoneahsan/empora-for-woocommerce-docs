@@ -69,4 +69,5 @@ conversamos.
 
 - [Solución de problemas](/troubleshooting): soluciones para los problemas más comunes.
 - [Preguntas frecuentes](/faq): las preguntas que más se repiten.
+- [Todas las páginas de esta documentación](/sitemap): búsquelas por nombre cuando conozca el tema y no la página.
 - [Planes y precios](/pricing): lo que incluye cada plan.

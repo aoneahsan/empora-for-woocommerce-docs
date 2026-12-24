@@ -1,7 +1,7 @@
 ---
 id: whatsapp-advanced
 title: "رسائل WhatsApp Cloud"
-description: "ربط المتجر بواجهة WhatsApp Business Cloud API: قائمة جهات اتصال، ورسائل في طابور الإرسال، ومزامنة القوالب، وwebhook موقَّع، وزر للدردشة."
+description: "توصيل WooCommerce بواجهة WhatsApp Business Cloud API: قائمة جهات اتصال، ورسائل صادرة في طابور، ومزامنة القوالب، وWebhook موقّع، وزر دردشة."
 keywords:
   - woocommerce whatsapp
   - whatsapp business api

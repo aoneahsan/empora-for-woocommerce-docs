@@ -1,7 +1,8 @@
 ---
 id: product-filters
-title: "商品筛选"
-description: "免费核心版的商品目录筛选，可按价格、分类、属性、标签、评分和库存筛选；结果计数有缓存，筛选状态保存在 URL 中，筛选后的页面不会进入搜索索引。"
+title: "商品筛选：免费的筛选面板"
+sidebar_label: "商品筛选"
+description: "免费核心的筛选面板：价格、分类、属性、标签、评分和库存，每个选项带数量，状态保存在 URL 中，筛选页不被索引。"
 keywords:
   - woocommerce product filters
   - ajax filters
@@ -18,6 +19,8 @@ format: md
 它对搜索引擎也有明确的处理方式：筛选后的页面**默认不被索引**。这是正确的默认设置，可以避免成千上万个几乎重复的 URL 与规范的分类页面争夺排名。
 
 它是免费核心版的筛选引擎，所有套餐都可以使用。
+
+高级模块[高级商品筛选](/modules/reference/filters-advanced)是另一种工具：可放在任意位置的命名筛选组，并能分析顾客在筛选什么。
 
 ## 可用性 {#availability}
 

@@ -19,6 +19,8 @@ La misma tabla también puede guardar **saldo de tienda**: una tarjeta de tipo `
 
 Está pensado para tiendas que venden tarjetas de regalo y emiten saldo a la cuenta de un cliente.
 
+Es el más grande de los dos módulos de tarjetas de regalo; [Tarjetas de regalo y vales](/modules/reference/gift-cards-advanced) es el más pequeño, pensado en torno a los diseños de marca.
+
 ## Saldo de tienda y el libro de movimientos {#store-credit-and-the-ledger}
 
 Una vez que el libro de movimientos de Saldo de tienda está listo (con Saldo de tienda activado en la versión actual), el saldo de tienda de este módulo pasa por `StoreCreditLedger` con claves de idempotencia que empiezan por `gift_cards:`:

@@ -1,7 +1,7 @@
 ---
 id: privacy-and-data
 title: Privacidade e tratamento de dados
-description: Exatamente quais dados o Empora for WooCommerce envia, para quais endpoints e em que condições — e o que nunca sai do seu site.
+description: "O que o plugin Empora envia, para quais endereços e quando: conferências de licença, atualizações ao vivo, as integrações que você liga e os dados que ficam no seu site."
 keywords:
   - empora privacy
   - woocommerce gdpr
@@ -13,6 +13,8 @@ sidebar_position: 5
 # Privacidade e tratamento de dados
 
 Esta página reproduz a declaração de privacidade do próprio plugin (a versão oficial vem dentro do `readme.txt` do plugin e está em [empora.aoneahsan.com/privacy](https://empora.aoneahsan.com/privacy)). O princípio: **os dados da sua loja ficam no seu site**, a menos que você ative de propósito uma integração que os envie para outro lugar.
+
+As políticas foram conferidas com o código em 6 de novembro de 2026 e corrigidas. A nota da versão lista [o que o plugin envia e o que ele nunca enviou](/changelog/update-screen-and-corrected-policies-2026-11-06).
 
 ## O que nunca sai do seu site {#what-never-leaves-your-site}
 
@@ -26,18 +28,9 @@ Os dados pessoais dos clientes, os detalhes dos pedidos, o seu catálogo de prod
 - **Por quê:** para verificar a licença e determinar quais módulos premium este site pode ativar.
 - **Como recusar:** não informe uma chave de licença. Sem chave, o plugin não faz nenhuma chamada para cá, e o núcleo gratuito funciona por completo.
 
-## 2. Envio de arquivos e mídia (só recursos premium) {#2-file--media-uploads-premium-features-only}
+## 2. Os arquivos ficam no seu site {#2-file--media-uploads-premium-features-only}
 
-- **Endpoint:** `https://fileshub.zaions.com`
-- **O que é:** o FilesHub, um **produto irmão operado pela Zaions**, a mesma organização que
-  publica o Empora, e não um fornecedor terceiro. Ele guarda as mídias que um módulo premium gera ou que
-  um administrador envia.
-- **Quando:** só quando um administrador usa um recurso que envia mídia: faturas em PDF, imagens de vales-presente ou
-  anexos de importação e exportação. Nada é enviado no núcleo gratuito, e nada é enviado em
-  segundo plano.
-- **Dados enviados:** o arquivo que você escolhe enviar, mais um token de autenticação que identifica o site. Nenhum
-  registro de cliente e nenhum dado de pedido é enviado por esse caminho.
-- **Como recusar:** não ative os módulos premium que enviam arquivos. Eles vêm desligados por padrão.
+As faturas que o plugin gera e os arquivos que os compradores anexam a um produto ficam na pasta de uploads do seu próprio site. O plugin não envia nenhum arquivo para nós nem para um serviço de armazenamento.
 
 ### As páginas de white-label e de verificação do site {#the-websites-white-label-and-verify-pages}
 
@@ -58,6 +51,7 @@ Elas ficam desligadas até você ativar o módulo e configurar as credenciais. O
 | Google Listings & Ads | Google | Sincronização do feed de produtos. |
 | Cotações do módulo Várias moedas | exchangerate-api.com / openexchangerates.org | Só a lista de códigos de moeda, nenhum dado da loja. |
 | Login social | Provedores OAuth | O handshake OAuth padrão, quando um cliente escolhe essa forma de login. |
+| Atualizações ao vivo | Pusher Channels, Ably ou o seu servidor Soketi | Um sinal de que um chat ou leilão mudou: nenhuma mensagem, lance ou nome. O navegador do visitante se conecta ao serviço, que por isso vê o endereço IP dele. |
 | SMS | Twilio (etc.) | Texto da mensagem + telefone do destinatário, só quando o SMS está ativado. |
 
 ## 4. Telemetria e análise {#4-telemetry--analytics}

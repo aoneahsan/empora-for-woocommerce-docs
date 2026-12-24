@@ -1,7 +1,7 @@
 ---
 id: countdown-timer
 title: "Contadores regresivos de ofertas"
-description: "Contadores regresivos programados y avisos de pocas existencias en las páginas de producto, tienda y carrito de WooCommerce. Cada contador tiene un final real, y una oferta porcentual es un precio real que solo existe mientras el contador está en marcha."
+description: "Contadores regresivos y de pocas existencias en las páginas de producto, tienda y carrito. Cada contador tiene un final real, y su precio de oferta solo existe mientras está en marcha."
 keywords:
   - woocommerce countdown timer
   - sale countdown

@@ -1,7 +1,7 @@
 ---
 id: quantity-rules
 title: "最小/最大数量规则"
-description: "按商品、变体、分类、顾客角色或整个购物车设置最小数量、最大数量和数量步长规则，在数量控件上以及每一次写入购物车时强制执行。"
+description: "按商品、变体、分类、顾客角色或整个购物车设置最小、最大和倍数数量，在数量输入框和每次购物车变动时生效。"
 keywords:
   - woocommerce minimum quantity
   - maximum order quantity

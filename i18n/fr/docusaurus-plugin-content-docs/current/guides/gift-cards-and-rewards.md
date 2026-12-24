@@ -1,7 +1,7 @@
 ---
 id: gift-cards-and-rewards
 title: "Cartes cadeaux et récompenses"
-description: "Configurez les modules premium Cartes cadeaux, Récompenses et points et Porte-monnaie d’Empora pour WooCommerce, pour encourager la fidélité et les achats répétés."
+description: "Configurez ensemble les modules premium de cartes cadeaux, de points et de porte-monnaie, et voyez comment un client gagne, conserve et dépense de la valeur avec les trois."
 keywords:
   - woocommerce gift cards
   - woocommerce rewards points

@@ -1,7 +1,7 @@
 ---
 id: membership
 title: "Adhésions et contrôle d’accès"
-description: "Associez un utilisateur WordPress à un niveau d’adhésion pour une période donnée, puis restreignez selon ce niveau le contenu des articles, les extraits et la possibilité d’acheter des produits."
+description: "Donnez à un utilisateur WordPress un niveau d’adhésion pour une durée fixe, et réservez à ses membres des articles, des extraits et l’achat de certains produits WooCommerce."
 keywords:
   - woocommerce membership
   - content restriction
@@ -12,6 +12,8 @@ format: md
 ## Objectif {#goal}
 
 Réserver des contenus et des produits aux membres d’un niveau. Une adhésion relie un utilisateur WordPress à un niveau pour une période donnée ; le module filtre ensuite le contenu des articles, les extraits et la possibilité d’acheter les produits WooCommerce en fonction de cette adhésion. Il s’adresse aux boutiques qui vendent un accès par niveaux : un espace membres, des produits réservés aux membres ou des contenus publiés selon un calendrier.
+
+Pour limiter le nombre de téléchargements d’un fichier acheté, et non l’accès à une page, utilisez [Téléchargements numériques](/modules/reference/digital-downloads).
 
 ## Niveau et droit {#tier-and-entitlement}
 

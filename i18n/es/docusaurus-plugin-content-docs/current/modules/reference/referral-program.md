@@ -1,7 +1,7 @@
 ---
 id: referral-program
 title: "Programa de referidos"
-description: "Dé a cada cliente un código de referido, atribuya las altas y los pedidos a quien hizo la recomendación y registre su recompensa, con una tabla de clasificación."
+description: "Dé a cada cliente un código de referido, atribúyale los registros y pedidos que trae, anote la recompensa que gana con cada uno y ordene a los clientes en una clasificación."
 keywords:
   - woocommerce referral program
   - referral codes
@@ -14,6 +14,8 @@ format: md
 Dar a cada cliente un código de referido, atribuir las altas y los pedidos a quien hizo la recomendación y
 registrar una recompensa para el referidor. Está pensado para tiendas que quieren que sus clientes atraigan a otros clientes, con
 una tabla de clasificación y niveles opcionales.
+
+Para pagar a socios que promocionan la tienda, y no recompensar a clientes que traen amigos, use [Afiliados](/modules/reference/affiliates-advanced). Lleva un saldo de comisiones y las solicitudes de pago de cada socio.
 
 ## Nivel y autorización {#tier-and-entitlement}
 

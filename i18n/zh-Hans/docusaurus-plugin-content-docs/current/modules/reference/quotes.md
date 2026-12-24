@@ -1,7 +1,8 @@
 ---
 id: quotes
-title: "询价报价"
-description: "用询价清单代替“加入购物车”，用于需要议价的商品：提交询价请求，与商店来回沟通，再由顾客接受商店给出的报价。"
+title: "询价报价：询价篮与报价"
+sidebar_label: "询价报价"
+description: "顾客把需要议价的商品放进询价篮，留言给商店，收到报价，接受后报价即成为 WooCommerce 订单。"
 keywords:
   - woocommerce request a quote
   - quote basket
@@ -12,6 +13,10 @@ format: md
 ## 目标 {#goal}
 
 对于价格需要协商的商品，把“加入购物车”换成“申请报价”。访客把商品放进询价清单，提交询价请求，与商店互发消息，然后收到商店给出的报价。被接受的报价单会转换为真正的 WooCommerce 订单。它适合行业、批发和按订单定制的商店。
+
+如果商店只需要隐藏价格并接收咨询，不需要带价格的报价，[目录模式](/modules/reference/catalog-mode)是更轻便的模块。
+
+如果批发客户始终支付同样的优惠价，就没有什么可议的：[批发](/modules/reference/wholesale)会在他们登录后立即显示该价格。
 
 ## 层级与权益 {#tier-and-entitlement}
 

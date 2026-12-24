@@ -1,7 +1,7 @@
 ---
 id: rewards-points
 title: "Récompenses et points"
-description: "Un registre de points de fidélité, avec des règles de gain pour les achats, les inscriptions, les avis et les parrainages, des multiplicateurs par niveau, une expiration des points et leur utilisation au paiement."
+description: "Un registre de points de fidélité : points gagnés sur les achats, inscriptions, avis et parrainages, multiplicateurs par niveau, points qui expirent et points dépensés au paiement."
 keywords:
   - woocommerce loyalty points
   - rewards program

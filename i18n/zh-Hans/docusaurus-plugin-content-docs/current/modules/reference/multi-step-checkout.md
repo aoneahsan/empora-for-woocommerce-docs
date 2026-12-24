@@ -1,7 +1,7 @@
 ---
 id: multi-step-checkout
 title: "分步结账"
-description: "把结账拆分为可保存进度的多个步骤：逐步验证，恢复进度，并提供信任徽章和单个商品的结账加购。"
+description: "把 WooCommerce 经典结账页拆成边填边保存的步骤，逐步验证，恢复未完成的进度，并可附带推荐一件商品。"
 keywords:
   - woocommerce multi step checkout
   - checkout steps

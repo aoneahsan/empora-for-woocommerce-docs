@@ -1,7 +1,7 @@
 ---
 id: composites-advanced
 title: "المنتجات المركّبة (متقدم)"
-description: "بناء منتج من أجزاء مختارة: مكوّنات لها حدود للكمية ومنتجات مسموح بها واعتماديات، وتسعير يصل حتى سطر الطلب."
+description: "تكوين منتج WooCommerce من أجزاء مختارة: مكونات لها حدود للكمية ومنتجات مسموحة وارتباطات، مع تسعير كل اختيار في بند الطلب."
 keywords:
   - woocommerce composite products
   - configurable products

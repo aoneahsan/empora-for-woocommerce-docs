@@ -1,7 +1,8 @@
 ---
 id: rest-api
-title: واجهة REST API
-description: مرجع لمسارات الحساب الخاصة بلوحة تحكم Empora، ولمساحة أسماء REST الداخلية aiowc/v1 في إضافة WordPress، مع إشارة إلى واجهة API العامة لنصوصك البرمجية.
+title: "مسارات REST الداخلية: اللوحة والإضافة"
+sidebar_label: "واجهة REST API"
+description: "مسارات الحساب في لوحة تحكم Empora، ونطاق الأسماء الداخلي aiowc/v1 في الإضافة، للرجوع إليها، ومكان الواجهة البرمجية العامة لبرامجك النصية."
 keywords:
   - empora rest api
   - woocommerce plugin rest

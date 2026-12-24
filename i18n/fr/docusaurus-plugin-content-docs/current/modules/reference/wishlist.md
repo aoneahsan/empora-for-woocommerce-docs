@@ -1,7 +1,8 @@
 ---
 id: wishlist
-title: "Liste de souhaits"
-description: "Mettez des produits de côté dans plusieurs listes, partagez une liste par lien et recevez un e-mail quand un produit enregistré baisse de prix. Les visiteurs non connectés en profitent aussi."
+title: "Liste de souhaits : listes et alertes de prix"
+sidebar_label: "Liste de souhaits"
+description: "Les clients, même sans compte, gardent des produits WooCommerce dans plusieurs listes, en partagent une par un lien et reçoivent un e-mail quand le prix d’un article baisse."
 keywords:
   - woocommerce wishlist
   - saved products
@@ -16,6 +17,8 @@ Le module Liste de souhaits permet aux acheteurs de mettre des produits de côt�
 Il s’adresse aux boutiques où l’on flâne longtemps avant d’acheter, et où une liste d’articles enregistrés mérite un e-mail quand le prix bouge.
 
 C’est un module du niveau gratuit : il est accordé par les droits par défaut et fonctionne donc sans licence.
+
+Pour les acheteurs qui hésitent entre quelques produits proches, le module gratuit [Comparateur de produits](/modules/reference/compare) les place côte à côte.
 
 ## Disponibilité {#availability}
 

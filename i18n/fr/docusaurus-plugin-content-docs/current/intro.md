@@ -1,8 +1,9 @@
 ---
 id: intro
-title: "Introduction"
+title: "Qu’est-ce qu’Empora for WooCommerce ?"
+sidebar_label: "Introduction"
 slug: /intro
-description: "Empora for WooCommerce est une boîte à outils complète pour WooCommerce : un noyau gratuit, plus des modules premium facultatifs. Ce qu’elle fait, à qui elle s’adresse et comment les éléments s’articulent."
+description: "Empora for WooCommerce est une seule extension WordPress avec 82 modules : 8 gratuits pour toujours, les autres dans une formule payante. Ce qu’elle fait, pour qui, et ses parties."
 keywords:
   - empora
   - woocommerce toolkit
@@ -58,3 +59,5 @@ Rien de tout cela ne concerne le noyau gratuit : huit modules, sans licence, s
 - [Activer votre licence](/getting-started/activating-your-license)
 - [Parcourir les 82 modules](/modules/reference)
 - [Formules et tarifs](/pricing)
+- [Parcourez la liste de toutes les pages de ce site](/sitemap)
+- [Résolvez un module manquant ou une licence qui ne s’active pas](/troubleshooting)

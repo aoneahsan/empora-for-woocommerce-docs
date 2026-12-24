@@ -1,6 +1,7 @@
 ---
 id: merchant-free
-title: "Migrar do Merchant (grátis, WordPress.org) para o Empora"
+title: "Como migrar do Merchant gratuito para o Empora"
+sidebar_label: "Migrar do Merchant (grátis, WordPress.org) para o Empora"
 description: "As diferenças entre o Merchant (grátis, WordPress.org) e o Empora, com preços lidos nas páginas deles em 2026-12-22, e os passos para migrar uma loja WooCommerce."
 sidebar_position: 15
 keywords:

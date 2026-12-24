@@ -1,7 +1,7 @@
 ---
 id: countdown-timer
 title: "促销倒计时"
-description: "在 WooCommerce 商品页、商店页和购物车页面上显示按计划运行的倒计时和低库存提示。每个倒计时都有真实的结束时间；百分比优惠是真实的价格，只在倒计时运行期间存在。"
+description: "在商品页、商店页和购物车页显示促销倒计时和低库存提示。每个倒计时都有真实的结束时间，促销价只在计时期间有效。"
 keywords:
   - woocommerce countdown timer
   - sale countdown

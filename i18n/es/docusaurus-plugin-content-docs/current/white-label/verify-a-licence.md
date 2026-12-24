@@ -1,7 +1,7 @@
 ---
 id: verify-a-licence
 title: "Verificar una licencia de Empora"
-description: "Verifique una licencia de marca blanca de Empora por su clave o por el dominio en el que funciona, y qué significa cada respuesta."
+description: "Compruebe una licencia de marca blanca de Empora en la página de verificación, con la clave de su certificado o con el dominio donde funciona, y lea qué significa cada respuesta."
 slug: /white-label/verify-a-licence
 sidebar_position: 5
 last_update:

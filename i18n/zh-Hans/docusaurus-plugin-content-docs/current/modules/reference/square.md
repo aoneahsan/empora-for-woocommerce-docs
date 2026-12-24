@@ -1,7 +1,8 @@
 ---
 id: square
-title: "Square 同步"
-description: "通过 OAuth 连接，与一个 Square 地点双向同步库存，借助签名 webhook 实现近乎实时的更新，并自动刷新令牌。"
+title: "Square 同步：两边库存保持一致"
+sidebar_label: "Square 同步"
+description: "通过 OAuth 连接一个 Square 门店，让 WooCommerce 和 Square 的库存双向保持一致，配有签名 Webhook 和自动续期的令牌。"
 keywords:
   - square woocommerce
   - square inventory sync

@@ -1,6 +1,7 @@
 ---
 id: assistants
-title: المساعدون
+title: "Claude وChatGPT مع حساب Empora"
+sidebar_label: "المساعدون"
 description: "ربط Claude أو ChatGPT أو Claude Code أو Cursor بحسابك في Empora، واختيار ما يُسمح لكلٍّ منها بفعله، ولماذا ينتظر فصل أي متجر موافقتك دائمًا."
 sidebar_position: 4
 keywords:

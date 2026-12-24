@@ -1,7 +1,7 @@
 ---
 id: about-the-team
 title: عن فريق Empora
-description: مَن يصنع Empora for WooCommerce، وأين يوجد المنتج وهذه الوثائق، وكيف يمكن التواصل مع الفريق.
+description: "من يصنع Empora for WooCommerce، وأين توجد الإضافة ولوحة التحكم وهذه الوثائق، وكيفية مراسلة الفريق بالبريد الإلكتروني واقتراح تصحيح لهذه الصفحات."
 keywords:
   - empora team
   - empora for woocommerce

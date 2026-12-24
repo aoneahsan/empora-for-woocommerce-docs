@@ -1,7 +1,7 @@
 ---
 id: email-customizer
 title: "Personalizador de plantillas de correo"
-description: "Dé su marca a los correos que WooCommerce ya envía: logotipo, colores, tipo de letra, tamaño del texto, bloques de contenido y CSS personalizado, con una vista previa sobre un pedido de ejemplo y un correo de prueba a su propia dirección."
+description: "Dé su marca a los correos que WooCommerce ya envía, con su logotipo, sus colores, su tipografía y bloques de contenido; revíselos con un pedido de muestra y envíese una prueba."
 keywords:
   - woocommerce email customizer
   - woocommerce email template

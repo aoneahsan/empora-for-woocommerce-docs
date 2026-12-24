@@ -17,6 +17,8 @@ format: md
 
 它适合配送方式本身没问题、但是否可用要看购物车内容的商店。
 
+如果想新建一种按规则定价的配送方式，请看[高级配送规则](/modules/reference/advanced-shipping)。
+
 ## 可用性 {#availability}
 
 | 项目 | 值 |

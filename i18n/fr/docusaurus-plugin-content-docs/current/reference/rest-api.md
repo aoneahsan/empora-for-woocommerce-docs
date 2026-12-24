@@ -1,7 +1,8 @@
 ---
 id: rest-api
-title: "API REST"
-description: "Référence des routes de compte propres au tableau de bord d’Empora et de l’espace de noms REST interne aiowc/v1 de l’extension WordPress, avec un renvoi vers l’API publique pour vos propres scripts."
+title: "Routes REST internes : tableau de bord, extension"
+sidebar_label: "API REST"
+description: "Les routes de compte du tableau de bord Empora et l’espace de noms REST interne aiowc/v1 de l’extension, à titre de référence, et où trouver l’API publique pour vos scripts."
 keywords:
   - empora rest api
   - woocommerce plugin rest

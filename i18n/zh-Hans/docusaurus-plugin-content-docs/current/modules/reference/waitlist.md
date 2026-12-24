@@ -1,7 +1,7 @@
 ---
 id: waitlist
 title: "商品候补名单"
-description: "让顾客登记想买的缺货商品或变体，并在商品重新到货时自动或按需给他们发邮件。"
+description: "更简单的候补名单：一个同意复选框，按商品或变体显示的登记表单，以及到货邮件，可自动发送，也可由您决定何时发送。"
 keywords:
   - woocommerce waitlist
   - out of stock

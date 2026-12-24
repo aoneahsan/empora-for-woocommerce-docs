@@ -1,7 +1,8 @@
 ---
 id: access-keys
-title: Chaves de acesso
-description: Crie uma chave de acesso do Empora que lê só as partes da sua conta que você marcar, mostre-a de novo, substitua-a ou remova-a, e migre das chaves antigas que acessam tudo.
+title: "Chaves de acesso do Empora e suas permissões"
+sidebar_label: "Chaves de acesso"
+description: "Crie uma chave de acesso do Empora que lê só as partes da conta que você marcar, veja-a de novo, altere ou exclua, e deixe para trás as chaves antigas que alcançam tudo."
 sidebar_position: 2
 keywords:
   - empora access key

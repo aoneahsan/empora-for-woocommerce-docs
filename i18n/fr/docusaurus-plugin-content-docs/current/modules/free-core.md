@@ -1,7 +1,7 @@
 ---
 id: free-core
 title: "Modules du noyau gratuit"
-description: "Les huit modules du noyau gratuit d’Empora for WooCommerce, qui fonctionnent sans licence : Filtres de produits, Avis, Liste de souhaits, Comparateur, Réseaux sociaux, SEO, Prix dynamiques de base et Import et export de produits."
+description: "Les huit modules gratuits : filtres de produits, avis, liste de souhaits, comparateur, réseaux sociaux, SEO, prix dynamiques, import et export, sans licence ni limite de durée."
 keywords:
   - free woocommerce plugin
   - woocommerce product filters

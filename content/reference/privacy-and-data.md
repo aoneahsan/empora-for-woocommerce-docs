@@ -1,7 +1,7 @@
 ---
 id: privacy-and-data
 title: Privacy & Data Handling
-description: "What the Empora plugin sends, to which addresses and when: licence checks, uploads, the integrations you switch on, and the store data that stays on your site."
+description: "What the Empora plugin sends, to which addresses and when: licence checks, live updates, the integrations you switch on, and the store data that stays on your site."
 keywords:
   - empora privacy
   - woocommerce gdpr

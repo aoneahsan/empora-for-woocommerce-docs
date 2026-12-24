@@ -1,7 +1,7 @@
 ---
 id: recently-viewed
 title: "Produits consultés récemment"
-description: "Enregistrez les produits qu’un visiteur a consultés et montrez-les-lui de nouveau, en les rattachant à l’utilisateur connecté ou, pour les invités, à une session conservée dans un cookie."
+description: "Notez quels produits WooCommerce un visiteur a regardés et remontrez-les-lui, conservés sur son compte s’il est connecté, ou dans une session par cookie s’il navigue sans compte."
 keywords:
   - woocommerce recently viewed
   - browsing history

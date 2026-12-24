@@ -31,7 +31,7 @@ Para configurar:
 Os módulos premium **Regras de preços dinâmicos** e **Regras de quantidade mínima e máxima** ampliam isso com:
 
 - Regras **em faixas**, com vários limites e grupos de produtos.
-- Preços **por perfil** (por exemplo, clientes de atacado pelo módulo **Atacado**).
+- Preços **por função** (por exemplo, clientes de atacado pelo módulo [**Atacado**](/modules/reference/wholesale)).
 - Janelas de preço **agendadas** (promoções que começam e terminam sozinhas).
 - **Regras de quantidade** — quantidade mínima, máxima e de incremento por produto.
 

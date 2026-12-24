@@ -1,6 +1,7 @@
 ---
 id: sparks-for-woocommerce
-title: "Cómo pasar de Sparks for WooCommerce (Themeisle) a Empora"
+title: "Pasar de Sparks (Themeisle) a Empora"
+sidebar_label: "Cómo pasar de Sparks for WooCommerce (Themeisle) a Empora"
 description: "En qué se diferencian Sparks for WooCommerce (Themeisle) y Empora, con precios tomados de sus páginas el 2026-12-22, y los pasos para pasar una tienda WooCommerce a Empora."
 sidebar_position: 11
 keywords:

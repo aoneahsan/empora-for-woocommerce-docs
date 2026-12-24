@@ -1,6 +1,7 @@
 ---
 id: subscriptions
-title: "Suscripciones"
+title: "Suscripciones: cobros recurrentes en WooCommerce"
+sidebar_label: "Suscripciones"
 description: "Cobros recurrentes con períodos de prueba, cuotas de inscripción, renovaciones programadas, un calendario de reintentos que queda registrado, transiciones de estado controladas y autogestión por parte del cliente."
 keywords:
   - woocommerce subscriptions

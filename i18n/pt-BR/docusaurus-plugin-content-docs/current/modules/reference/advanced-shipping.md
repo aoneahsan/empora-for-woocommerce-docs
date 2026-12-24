@@ -17,6 +17,8 @@ Várias regras podem valer para o mesmo carrinho. O que acontece então depende 
 
 Ele serve para lojas cujo frete não cabe em uma tarifa fixa nem em uma tabela por peso.
 
+Outros dois módulos tratam o frete de outro jeito: [Frete por tabela](/modules/reference/table-rate-shipping) busca o custo em faixas, e [Regras de frete condicionais](/modules/reference/shipping-rules) altera as tarifas que outros métodos produzem.
+
 ## Disponibilidade {#availability}
 
 | Item | Valor |

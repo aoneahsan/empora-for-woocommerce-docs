@@ -62,7 +62,7 @@ Um teste junta dois ids de oferta como variante A e variante B, com uma divisão
 
 ## Tela de administração {#admin-screen}
 
-A aba **Upsells** mostra três quadros de resumo e uma tabela de ofertas, e chama `GET /upsells/offers`. **Criar oferta** abre um editor: as ofertas são criadas ali e guardadas pelo módulo Funis de venda e upsell.
+A aba **Upsells** mostra três quadros de resumo e uma tabela de ofertas, e chama `GET /upsells/offers`. **Criar oferta** abre o formulário de uma oferta nova, guardada pelo módulo Funis de venda e upsell.
 
 ## Endpoints da API REST {#rest-api-endpoints}
 

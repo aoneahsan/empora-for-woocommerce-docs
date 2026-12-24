@@ -1,7 +1,7 @@
 ---
 id: pre-orders-advanced
 title: "Pré-vendas (avançado)"
-description: "Venda antes de o estoque chegar: receba um sinal na finalização da compra, acompanhe a pré-venda pelos estados próprios dela e cobre o saldo no lançamento."
+description: "Venda um produto do WooCommerce antes de o estoque chegar: receba um sinal no checkout, acompanhe cada pré-venda em seus próprios status e cobre o restante no lançamento."
 keywords:
   - woocommerce pre-orders
   - deposit payment

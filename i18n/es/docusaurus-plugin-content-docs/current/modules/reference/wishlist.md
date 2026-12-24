@@ -1,7 +1,8 @@
 ---
 id: wishlist
-title: "Lista de deseos"
-description: "Guardar productos para después en varias listas, compartir una lista con un enlace y recibir un correo cuando un producto guardado baja de precio. También para invitados."
+title: "Lista de deseos: listas guardadas y avisos de precio"
+sidebar_label: "Lista de deseos"
+description: "Los clientes, también los invitados, guardan productos de WooCommerce en más de una lista, comparten una por enlace y reciben un correo cuando baja el precio de algo guardado."
 keywords:
   - woocommerce wishlist
   - saved products
@@ -16,6 +17,8 @@ El módulo Lista de deseos permite que los compradores guarden productos para de
 Está pensado para tiendas donde la gente mira mucho antes de comprar, y donde vale la pena avisar por correo sobre una lista de artículos guardados cuando cambia el precio.
 
 Es un módulo del nivel gratuito: lo conceden las autorizaciones predeterminadas, así que funciona sin licencia.
+
+Para los clientes que dudan entre unos pocos productos parecidos, el módulo gratuito [Comparador de productos](/modules/reference/compare) los pone lado a lado.
 
 ## Disponibilidad {#availability}
 

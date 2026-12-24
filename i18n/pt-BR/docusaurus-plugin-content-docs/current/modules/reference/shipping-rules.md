@@ -17,6 +17,8 @@ Como ele filtra `woocommerce_package_rates`, funciona com os métodos que a loja
 
 Ele serve para lojas cujos métodos estão certos, mas cuja disponibilidade depende do carrinho.
 
+Para criar um método novo com preço definido por regras, veja [Regras de frete avançadas](/modules/reference/advanced-shipping).
+
 ## Disponibilidade {#availability}
 
 | Item | Valor |

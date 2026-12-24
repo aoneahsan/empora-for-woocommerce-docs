@@ -1,7 +1,7 @@
 ---
 id: membership
 title: "Membresías y control de acceso"
-description: "Vincule un usuario de WordPress a un nivel de membresía durante un período y restrinja según ese nivel el contenido de las entradas, los extractos y la posibilidad de comprar productos."
+description: "Dé a un usuario de WordPress un nivel de membresía por un período fijo y reserve a los miembros de ese nivel las entradas, los extractos y los productos de WooCommerce que se pueden comprar."
 keywords:
   - woocommerce membership
   - content restriction
@@ -15,6 +15,8 @@ Restringir contenido y productos a los miembros de un nivel. Una membresía vinc
 nivel durante un período; después, el módulo filtra el contenido de las entradas, los extractos y la posibilidad de
 comprar productos de WooCommerce según esa membresía. Está pensado para tiendas que venden acceso por niveles: un
 área de miembros, productos exclusivos para miembros o contenido que se libera según un calendario.
+
+Para limitar cuántas veces se puede descargar un archivo comprado, y no quién puede leer una página, use [Descargas digitales](/modules/reference/digital-downloads).
 
 ## Nivel y autorización {#tier-and-entitlement}
 

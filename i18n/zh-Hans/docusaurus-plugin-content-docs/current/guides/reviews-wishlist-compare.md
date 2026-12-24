@@ -1,7 +1,7 @@
 ---
 id: reviews-wishlist-compare
 title: 评价、心愿单与商品比较
-description: 为 WooCommerce 设置 Empora 免费核心版中的评价增强、心愿单和商品比较模块，建立信任，帮助顾客做出决定。
+description: "把免费的评价、心愿单和比较模块一起设置好，让顾客看到已验证的评价，收藏商品留待以后，并把商品并排比较。"
 keywords:
   - woocommerce wishlist
   - woocommerce compare products
@@ -31,11 +31,13 @@ sidebar_position: 2
 2. 在**设置 → 心愿单**中，选择访客是否可以使用心愿单（按会话保存），还是必须登录账户（保存到用户名下）。
 3. 商品页面和列表页面上会出现“加入心愿单”按钮；顾客可以在自己的账户区域查看心愿单。
 
-心愿单是召回邮件营销的有力依据：搭配高级模块**邮件自动化**，提醒顾客留意他们收藏的商品。
+心愿单是召回邮件营销的有力依据：搭配高级模块[**邮件与自动化**](/modules/reference/email-automation)，提醒顾客留意他们收藏的商品。
 
 ## 商品比较 {#compare-list}
 
 并排比较商品。
+
+全部设置、短代码和已知限制，都在[商品比较参考页](/modules/reference/compare)中。
 
 1. 启用**商品比较**。
 2. 在**设置 → 商品比较**中，选择比较表中显示哪些字段（价格、属性、库存、评分……）。

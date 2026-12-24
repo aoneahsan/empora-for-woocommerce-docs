@@ -1,7 +1,7 @@
 ---
 id: size-guide
 title: "Guía de tallas y medidas"
-description: "Muestre una tabla de tallas en la página del producto y sugiera una talla a partir de las medidas que ingresa el comprador, para reducir las devoluciones por problemas de talla."
+description: "Muestre una tabla de tallas en la página de un producto de WooCommerce y sugiera una talla según las medidas que escribe el cliente, para que vuelvan menos pedidos por la talla equivocada."
 keywords:
   - woocommerce size guide
   - size chart
@@ -42,13 +42,7 @@ autorización `size-guide`.
 
 ## Pantalla de administración {#admin-screen}
 
-La pestaña **Guía de tallas** tiene dos pestañas, **Guías** y **Ajustes**. **Guías** lista las guías de tallas de la
-tienda. **Agregar guía de tallas** crea una: un nombre, la categoría en **Se aplica a** (0 aplica la guía a todos los
-productos) y si está **Activa**; una guía inactiva queda guardada, pero no se muestra a los compradores. **Editar**
-cambia esos datos, **Tabla** muestra las filas de medidas de la guía en cualquiera de los dos sistemas de unidades, y
-**Eliminar** la borra. Las filas en sí se definen con el campo `rows` de las rutas de creación y actualización de
-abajo; la pantalla de administración no tiene un editor de filas. **Ajustes** contiene las opciones de abajo,
-incluidas las **Unidades predeterminadas**.
+La pestaña **Guía de tallas** tiene dos pestañas, **Guías** y **Ajustes**. **Guías** lista las guías de tallas de la tienda. **Agregar guía de tallas** crea una: un nombre, la categoría en **Se aplica a** (0 aplica la guía a todos los productos) y si está **Activa**; una guía inactiva queda guardada, pero no se muestra a los clientes. **Editar** cambia esos datos, **Ver tabla** muestra las filas de medidas de la guía en cualquiera de los dos sistemas de unidades, y allí **Editar filas** agrega, renombra, reordena y quita tallas y medidas. **Eliminar** borra la guía. Puede pegar en las filas un bloque de celdas de una hoja de cálculo. **Ajustes** contiene las opciones de abajo, incluidas las **Unidades predeterminadas**.
 
 ## Ajustes {#settings}
 

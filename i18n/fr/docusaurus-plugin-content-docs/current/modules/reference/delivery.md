@@ -17,6 +17,8 @@ Les créneaux sont des modèles hebdomadaires, et non des lignes datées : un 
 
 Il s’adresse aux boutiques qui livrent elles-mêmes et doivent maîtriser le moment de la livraison.
 
+La date de livraison indique quand une commande doit arriver, pas où se trouve le colis. Pour ajouter un transporteur et un numéro de suivi aux e-mails de commande et au compte du client, activez [Suivi des expéditions](/modules/reference/shipment-tracking).
+
 ## Disponibilité {#availability}
 
 | Élément | Valeur |

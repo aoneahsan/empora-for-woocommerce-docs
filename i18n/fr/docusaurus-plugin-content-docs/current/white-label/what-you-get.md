@@ -1,7 +1,7 @@
 ---
 id: what-you-get
 title: "Ce que comprend une licence marque blanche"
-description: "Les deux parties d’Empora que vous pouvez prendre en licence à votre marque, l’extension WordPress et l’application web du tableau de bord, et ce que couvre chacune."
+description: "Les deux parties d’Empora que vous pouvez exploiter à votre marque, l’extension WordPress et l’application web du tableau de bord, ce que chacune couvre et les frais qui restent."
 slug: /white-label/what-you-get
 sidebar_position: 2
 last_update:

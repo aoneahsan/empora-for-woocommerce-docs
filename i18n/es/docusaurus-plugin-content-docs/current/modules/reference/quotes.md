@@ -1,7 +1,8 @@
 ---
 id: quotes
-title: "Solicitar una cotización"
-description: "Cambie agregar al carrito por una lista de cotización para precios negociados: una solicitud, una conversación con la tienda y una oferta que el cliente puede aceptar."
+title: "Solicitar una cotización: cesta y ofertas"
+sidebar_label: "Solicitar una cotización"
+description: "Los clientes llenan una cesta de cotización con productos de precio negociado, escriben a la tienda, reciben precios y, al aceptar, la cotización pasa a ser un pedido de WooCommerce."
 keywords:
   - woocommerce request a quote
   - quote basket
@@ -15,6 +16,10 @@ Cambiar “agregar al carrito” por “solicitar una cotización” en los prod
 reúne productos en una lista de cotización, envía una solicitud, intercambia mensajes con la tienda y recibe los
 precios ofrecidos. Una cotización aceptada se convierte en un pedido real de WooCommerce. Está pensado para tiendas que
 venden a profesionales, al por mayor o por encargo.
+
+Si la tienda solo necesita ocultar los precios y recibir consultas, sin ofertas con precio, [Modo catálogo](/modules/reference/catalog-mode) es el módulo más ligero.
+
+Si los clientes mayoristas pagan siempre el mismo precio rebajado, no hay nada que negociar: [Ventas al por mayor](/modules/reference/wholesale) se lo muestra en cuanto inician sesión.
 
 ## Nivel y autorización {#tier-and-entitlement}
 

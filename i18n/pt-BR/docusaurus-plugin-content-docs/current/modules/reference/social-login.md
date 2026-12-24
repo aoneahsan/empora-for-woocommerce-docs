@@ -1,7 +1,8 @@
 ---
 id: social-login
-title: "Login social"
-description: "Deixe os compradores entrarem ou se cadastrarem com Google, Facebook, Apple ou X, por um fluxo OAuth 2.0 completo, vinculado à conta deles no WordPress."
+title: "Login social: Google, Facebook, Apple e X"
+sidebar_label: "Login social"
+description: "Os clientes entram ou se cadastram com Google, Facebook, Apple ou X por um fluxo OAuth 2.0 completo, e a conta do provedor fica vinculada ao usuário deles no WordPress."
 keywords:
   - woocommerce social login
   - oauth sign in

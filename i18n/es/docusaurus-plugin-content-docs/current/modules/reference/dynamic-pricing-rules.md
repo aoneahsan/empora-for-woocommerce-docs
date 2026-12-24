@@ -1,7 +1,7 @@
 ---
 id: dynamic-pricing-rules
 title: "Reglas de precios dinámicos"
-description: "Precios premium por volumen y escalonados, con segmentación por producto, categoría y rol, insignias de descuento y un cálculo de precios guardado en caché."
+description: "El motor premium de precios por cantidad: reglas por tramos según producto, categoría o rol del cliente, con una insignia de descuento, el precio anterior tachado y una caché de precios."
 keywords:
   - woocommerce bulk pricing
   - tiered pricing
@@ -55,7 +55,7 @@ Los tres últimos se pasan al servicio de precios cuando arranca el módulo, as�
 | `rule_type` | El tipo de regla. De forma predeterminada, `bulk`. |
 | `discount_type` | `percentage` o `fixed`. De forma predeterminada, porcentaje. |
 | `discount_value` | El monto, guardado con cuatro decimales. |
-| `tiers` | Los tramos de cantidad y lo que cobra cada uno. |
+| `tiers` | Los tramos de una regla “Tramos de cantidad”: desde, hasta y descuento. |
 | `priority` | Qué regla se prefiere cuando coinciden varias. |
 | `stack_rules` | Reemplaza, solo para esta regla, el ajuste de acumulación de todo el módulo. |
 | `apply_to_sale_products` | Reemplaza, solo para esta regla, el ajuste de todo el módulo sobre los productos en oferta. |
@@ -63,6 +63,20 @@ Los tres últimos se pasan al servicio de precios cuando arranca el módulo, as�
 | `status` | De forma predeterminada, `active`: a diferencia del módulo gratuito, aquí una regla nueva entra en vigor de inmediato. |
 
 La segmentación es relacional, no JSON: los productos, las categorías y los roles de una regla están cada uno en su propia tabla, así que una regla puede nombrar muchos de cada uno y la coincidencia es un join, no un bloque decodificado.
+
+## Cuándo se aplica una regla {#when-a-rule-starts}
+
+| Condición | Lo que usted escribe | Se aplica cuando |
+| ------------------------- | ---------------------------------------------------- | -------------------------------------------------------------------------- |
+| La cantidad que se compra | Desde la cantidad | una línea del carrito llega a esa cantidad |
+| Tramos de cantidad | Tramos: desde qué cantidad, y el descuento de cada uno | una línea del carrito llega a un tramo; se aplica el más alto alcanzado |
+| El total del carrito | Desde qué total del carrito | los productos del carrito suman ese importe, antes de descuentos, extras, envío e impuestos |
+| Una combinación de productos | Al menos dos ID de producto | todos los productos indicados están en el carrito; el descuento se resta de esos productos |
+| Una categoría de productos | Al menos un ID de categoría | el producto está en una de ellas |
+| El rol del cliente | Al menos un rol | el cliente tiene uno de ellos |
+| Un rango de fechas | Una fecha de inicio, una de fin o ambas | empieza el día de inicio, y hasta que termina el día de fin |
+
+Una regla sin su número se rechaza al guardarla, porque descontaría todos los artículos de la tienda.
 
 ## Cómo se elige un precio {#how-a-price-is-chosen}
 

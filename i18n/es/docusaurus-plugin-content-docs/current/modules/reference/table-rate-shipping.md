@@ -19,6 +19,8 @@ Las filas se escriben a mano o se importan desde un CSV, que es como suele llega
 
 Está pensado para tiendas cuyo costo de envío sale de una tabla publicada y no de una regla.
 
+Cuando el costo depende de condiciones y no de un tramo, [Reglas de envío avanzadas](/modules/reference/advanced-shipping) es el método de envío que lo decide con reglas.
+
 ## Disponibilidad {#availability}
 
 | Elemento | Valor |

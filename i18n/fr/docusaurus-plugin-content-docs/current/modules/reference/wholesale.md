@@ -1,7 +1,8 @@
 ---
 id: wholesale
-title: "Vente en gros"
-description: "Donnez à vos clients professionnels approuvés leurs propres prix : rôles de vente en gros avec remises et exonération de taxe, et prix par rôle et par produit avec paliers de quantité."
+title: "Vente en gros : rôles et prix professionnels"
+sidebar_label: "Vente en gros"
+description: "Donnez à vos clients professionnels approuvés leurs propres prix : rôles de vente en gros avec remises et exonération de taxe, et prix par rôle et par produit avec paliers de quantité."
 keywords:
   - woocommerce wholesale
   - b2b pricing

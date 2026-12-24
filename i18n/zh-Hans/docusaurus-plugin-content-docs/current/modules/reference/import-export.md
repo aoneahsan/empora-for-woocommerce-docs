@@ -1,7 +1,7 @@
 ---
 id: import-export
 title: "商品导入/导出"
-description: "通过分批运行的任务，以 CSV 或 XML 格式导入和导出商品：免费套餐包含基本字段，付费套餐包含全部字段和变体，并提供逐行验证、日志和可重复使用的列对应关系。"
+description: "以 CSV 或 XML 分批导入和导出 WooCommerce 商品：免费套餐支持基本字段，付费套餐支持全部字段和变体，并逐行检查。"
 keywords:
   - woocommerce product import
   - csv export

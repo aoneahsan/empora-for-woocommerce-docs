@@ -1,7 +1,7 @@
 ---
 id: search
 title: "AJAX 实时搜索"
-description: "基于专用全文索引的即时商品搜索，支持同义词、模糊匹配、按行设置权重以及点击分析。"
+description: "把 WooCommerce 搜索框换成由模块自己的索引提供的实时结果，支持同义词、拼写容错、权重和点击分析。"
 keywords:
   - woocommerce ajax search
   - live product search
@@ -18,6 +18,8 @@ AJAX 实时搜索模块把 WooCommerce 的搜索框换成一个边输入边出�
 每次搜索都会连同结果数量一起记录下来；点击某个结果时，这次点击会记到产生它的那次搜索名下，这样才能回答“大家搜了什么、有没有找到”。
 
 它适合商品太多、难以逐一浏览的商店。
+
+它会替换搜索框。[智能商品搜索](/modules/reference/smart-search)是另一个搜索模块：保留主题自带的搜索框，并加上自动补全和热门搜索。
 
 ## 可用性 {#availability}
 

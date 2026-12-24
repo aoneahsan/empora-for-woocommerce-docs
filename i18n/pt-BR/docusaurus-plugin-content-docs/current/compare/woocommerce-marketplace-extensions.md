@@ -1,6 +1,7 @@
 ---
 id: woocommerce-marketplace-extensions
-title: "Migrar das extensões do WooCommerce.com (compradas uma a uma) para o Empora"
+title: "Como migrar das extensões do WooCommerce.com"
+sidebar_label: "Migrar das extensões do WooCommerce.com (compradas uma a uma) para o Empora"
 description: "As diferenças entre as extensões do WooCommerce.com (compradas uma a uma) e o Empora, com preços lidos nas páginas deles em 2026-12-22, e os passos para migrar uma loja WooCommerce."
 sidebar_position: 3
 keywords:

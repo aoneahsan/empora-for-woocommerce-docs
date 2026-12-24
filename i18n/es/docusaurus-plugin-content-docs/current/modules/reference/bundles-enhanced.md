@@ -1,7 +1,7 @@
 ---
 id: bundles-enhanced
 title: "Paquetes de productos (mejorado)"
-description: "Un constructor de paquetes configurable asociado a un producto, con configuraciones limitadas por reglas, precio dinámico o fijo y un shortcode."
+description: "Un paquete que el cliente arma sobre un producto existente, comprobado con su tabla de reglas antes de aceptarlo, a precio dinámico o fijo, o mediante un shortcode."
 keywords:
   - woocommerce bundle builder
   - configurable bundles

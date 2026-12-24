@@ -1,7 +1,8 @@
 ---
 id: access-keys
-title: "Clés d’accès"
-description: "Créez une clé d’accès Empora qui ne lit que les parties de votre compte que vous cochez, réaffichez-la, remplacez-la ou supprimez-la, et abandonnez les anciennes clés qui accèdent à tout."
+title: "Clés d’accès Empora et leurs autorisations"
+sidebar_label: "Clés d’accès"
+description: "Créez une clé d’accès Empora qui ne lit que les parties de votre compte que vous cochez, réaffichez-la, modifiez-la ou supprimez-la, et quittez les anciennes clés qui ouvrent tout."
 sidebar_position: 2
 keywords:
   - empora access key

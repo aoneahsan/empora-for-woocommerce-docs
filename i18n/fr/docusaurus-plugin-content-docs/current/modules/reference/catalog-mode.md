@@ -1,7 +1,7 @@
 ---
 id: catalog-mode
 title: "Mode catalogue et demande de devis"
-description: "Masquez les prix et le bouton d’ajout au panier et recevez des demandes à la place : pour les boutiques de gros, de fabrication sur commande et professionnelles, qui établissent un devis plutôt que d’afficher un prix."
+description: "Masquez les prix et le bouton d’ajout au panier et recevez des demandes à la place : pour les boutiques de gros, de fabrication sur commande et professionnelles, qui établissent un devis plutôt que d’afficher un prix."
 keywords:
   - woocommerce catalog mode
   - hide prices
@@ -14,6 +14,8 @@ format: md
 Le module Mode catalogue et demande de devis transforme une boutique WooCommerce en catalogue consultable : il peut masquer les prix, retirer le bouton d’ajout au panier et proposer un formulaire de demande à la place. Les demandes sont enregistrées, reçoivent une réponse depuis l’écran d’administration et sont envoyées par e-mail aux deux parties.
 
 Il s’adresse aux boutiques de gros, de fabrication sur commande et aux boutiques professionnelles, où un prix se donne sur devis au lieu d’être publié, ainsi qu’aux boutiques qui veulent garder leur catalogue ouvert pendant que le paiement est fermé.
+
+Ici, une demande est un message. Si la boutique doit envoyer des offres chiffrées que le client accepte et transforme en commande, c’est [Demander un devis](/modules/reference/quotes).
 
 ## Disponibilité {#availability}
 

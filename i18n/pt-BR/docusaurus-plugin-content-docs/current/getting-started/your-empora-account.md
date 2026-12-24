@@ -30,6 +30,10 @@ Cobrança, Indicações e Configurações, além de Como o Empora funciona, noti
 de sair. A ação principal de cada página fica logo acima da barra, ao alcance do polegar, e as janelas de diálogo abrem
 como painéis que sobem da parte de baixo da tela.
 
+## Quando o Empora pede que você atualize {#when-empora-asks-you-to-update}
+
+Se uma correção for importante, uma tela inteira explica o motivo e mostra um só botão: **Atualizar agora**. A nota da versão explica [a diferença entre atualizações urgentes e normais](/changelog/update-screen-and-corrected-policies-2026-11-06).
+
 ## Um tour em cada página {#a-tour-on-every-page}
 
 Visão geral, Licença, Downloads, Lojas, Rascunhos com IA, Cobrança, Indicações e Configurações têm, cada uma, um **botão

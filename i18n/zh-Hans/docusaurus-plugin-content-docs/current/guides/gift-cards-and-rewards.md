@@ -1,7 +1,7 @@
 ---
 id: gift-cards-and-rewards
 title: 礼品卡与奖励
-description: 为 WooCommerce 设置 Empora 的高级礼品卡、奖励积分和钱包模块，提升顾客忠诚度和复购。
+description: "把高级版的礼品卡、积分和钱包模块一起设置好，看看顾客如何通过这三者获得、保存和使用余额。"
 keywords:
   - woocommerce gift cards
   - woocommerce rewards points

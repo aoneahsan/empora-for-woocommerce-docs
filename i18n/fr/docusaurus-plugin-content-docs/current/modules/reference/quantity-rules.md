@@ -1,7 +1,7 @@
 ---
 id: quantity-rules
 title: "Règles de quantités minimum et maximum"
-description: "Des règles de quantité minimale, maximale et de pas par produit, variation, catégorie, rôle client ou pour tout le panier, appliquées au sélecteur de quantité et à chaque écriture dans le panier."
+description: "Quantités minimales, maximales et par multiples selon le produit, la variation, la catégorie, le rôle ou tout le panier, appliquées au champ de quantité et à chaque changement."
 keywords:
   - woocommerce minimum quantity
   - maximum order quantity

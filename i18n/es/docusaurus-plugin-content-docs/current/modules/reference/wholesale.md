@@ -1,6 +1,7 @@
 ---
 id: wholesale
-title: "Ventas al por mayor"
+title: "Ventas al por mayor: roles y precios propios"
+sidebar_label: "Ventas al por mayor"
 description: "Dé precios propios a los clientes mayoristas aprobados: roles mayoristas con descuentos y exención de impuestos, y precios de producto por rol con tramos por cantidad."
 keywords:
   - woocommerce wholesale

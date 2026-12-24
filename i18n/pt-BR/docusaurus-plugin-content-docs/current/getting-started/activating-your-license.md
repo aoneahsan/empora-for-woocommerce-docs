@@ -1,7 +1,7 @@
 ---
 id: activating-your-license
 title: Ativar sua licença
-description: Digite e ative uma licença premium do Empora para liberar os módulos premium, gerenciar os sites conectados e entender o que o seu plano libera.
+description: "Digite e ative uma chave de licença do Empora no seu site WordPress para liberar os módulos premium do seu plano e, depois, gerencie os sites em que essa chave está ativa."
 keywords:
   - empora license
   - activate woocommerce license

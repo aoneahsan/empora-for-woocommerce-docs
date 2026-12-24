@@ -1,7 +1,7 @@
 ---
 id: amazon-affiliates
 title: "Affiliation Amazon"
-description: "Importez des produits Amazon comme fiches affiliées WooCommerce, avec votre identifiant de suivi, le décompte des clics et la mention Amazon Associates. Vos propres clés de la Product Advertising API d’Amazon sont nécessaires ; sans elles, le module affiche Non connecté."
+description: "Importez des produits Amazon comme fiches d’affiliation dans WooCommerce, avec votre identifiant de suivi, le décompte des clics et la mention légale. Vos propres clés API sont requises."
 keywords:
   - woocommerce amazon affiliate
   - amazon associates woocommerce
@@ -20,6 +20,8 @@ Tant que ces trois éléments ne sont pas enregistrés, le module affiche **Non 
 :::
 
 C’est un module premium. Activez-le depuis **Empora → Modules** dès que votre licence inclut `amazon-affiliates` ; l’activer crée sa table des clics et planifie ses deux tâches.
+
+Ces liens envoient les clients chez Amazon. Pour payer ceux qui amènent des clients dans votre propre boutique, voir [gérer votre propre programme d’affiliation](/modules/reference/affiliates-advanced).
 
 ## Disponibilité {#availability}
 

@@ -1,7 +1,7 @@
 ---
 id: quantity-rules
 title: "Regras de quantidade mínima e máxima"
-description: "Regras de quantidade mínima, máxima e de incremento por produto, variação, categoria, função do cliente ou carrinho inteiro, aplicadas no controle de quantidade e em cada gravação no carrinho."
+description: "Quantidades mínimas, máximas e por múltiplos conforme produto, variação, categoria, função ou carrinho inteiro, aplicadas no campo de quantidade e a cada mudança do carrinho."
 keywords:
   - woocommerce minimum quantity
   - maximum order quantity

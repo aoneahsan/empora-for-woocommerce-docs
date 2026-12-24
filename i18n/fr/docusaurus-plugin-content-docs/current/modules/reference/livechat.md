@@ -1,7 +1,7 @@
 ---
 id: livechat
 title: "Chat en direct et service client"
-description: "Traitez les conversations d’assistance dans WordPress : un widget de chat sur la boutique, une liste d’agents, l’attribution et le transfert des sessions, et des messages relevés par interrogation périodique, sans service externe."
+description: "Répondez à vos clients dans WordPress : un widget de chat sur la boutique, une liste d’agents, des conversations attribuées et transférées, sans service de chat externe."
 keywords:
   - woocommerce live chat
   - customer support
@@ -11,9 +11,18 @@ format: md
 ---
 ## Présentation {#overview}
 
-Le module Chat en direct traite les conversations d’assistance client dans WordPress, et non par un service de chat tiers. Les visiteurs ouvrent une conversation depuis un widget affiché sur la boutique ; l’équipe y répond depuis l’écran d’administration de l’extension. Les messages sont relevés par interrogation périodique, pas par une connexion WebSocket : aucun service temps réel externe n’intervient, et une conversation reste sur le site. La seule exception est le formulaire hors ligne : ses messages sont envoyés à `offline_email`, ou à l’adresse e-mail d’administration du site quand ce réglage est vide.
+Le module Chat en direct traite les conversations d’assistance client dans WordPress, et non par un service de chat tiers. Les visiteurs ouvrent une conversation depuis un widget affiché sur la boutique ; l’équipe y répond depuis l’écran d’administration de l’extension. La conversation reste dans la base de données de votre propre site. La seule exception est le formulaire hors ligne : ses messages sont envoyés à `offline_email`, ou à l’adresse e-mail d’administration du site quand ce réglage est vide.
 
 C’est un module premium. Activez-le depuis **Empora → Modules** dès que votre licence inclut `livechat` ; son activation crée ses trois tables et enregistre les réglages par défaut.
+
+Ici, les conversations commencent et restent sur votre site. Pour écrire aux clients sur WhatsApp, avec votre propre compte professionnel, utilisez [Messagerie WhatsApp Cloud](/modules/reference/whatsapp-advanced).
+
+## Comment arrive un nouveau message {#how-a-new-message-arrives}
+
+- **Avec un service de notification connecté** (Pusher Channels, Ably ou votre propre serveur Soketi, dans **Chat en direct → Réglages → Mises à jour en direct**), le message apparaît de l’autre côté en une seconde environ. Le service apprend seulement qu’une conversation a changé. Il ne reçoit jamais le message, un nom ni une adresse.
+- **Sans service connecté**, chacun voit les nouveaux messages quand il en envoie un, ouvre le chat ou revient sur la page. Une réponse est aussi envoyée par e-mail au visiteur qui a laissé son adresse.
+
+[Enchères](/modules/reference/auctions) utilise la même connexion.
 
 ## Disponibilité {#availability}
 
@@ -33,7 +42,6 @@ D’après la classe du module et ses services :
 - Des sessions de chat ouvertes par le visiteur, avec, en option, la saisie d’un nom et d’une adresse e-mail avant le premier message.
 - Une liste d’agents conservée dans sa propre table, avec pour chaque agent un nom affiché, un nombre maximal de conversations simultanées et un statut en ligne ou hors ligne.
 - L’attribution des sessions : un agent prend en charge une session en attente et peut la transférer à un autre agent.
-- La relève des messages par interrogation périodique des deux côtés, avec un intervalle configurable.
 - Un formulaire hors ligne qui recueille un message quand aucun agent n’est disponible.
 - Des pièces jointes dans une session, avec une limite de taille configurable.
 - Une note et un champ de commentaire recueillis quand le visiteur termine la session.
@@ -57,7 +65,6 @@ Les réglages sont des options individuelles, chacune préfixée par `aiowc_lc_`
 | `require_email` | `false` | Indique si un visiteur doit fournir une adresse e-mail pour commencer une conversation |
 | `enable_file_upload` | `true` | Indique si les pièces jointes sont acceptées dans une session |
 | `max_file_size` | `5` | Taille maximale d’une pièce jointe, en mégaoctets |
-| `poll_interval` | `3000` | Millisecondes entre deux relèves des messages |
 | `session_retention_days` | `90` | Âge à partir duquel les sessions fermées peuvent être nettoyées |
 | `inactive_timeout_minutes` | `30` | Durée d’inactivité après laquelle la tâche d’expiration ferme une session |
 

@@ -1,7 +1,8 @@
 ---
 id: quotes
-title: "Demande de devis"
-description: "Remplacez l’ajout au panier par un panier de devis pour les prix négociés : une demande, un fil de messages avec la boutique et une offre que le client peut accepter."
+title: "Demander un devis : panier de devis et offres"
+sidebar_label: "Demande de devis"
+description: "Les clients remplissent un panier de devis avec des produits à prix négocié, écrivent à la boutique, reçoivent des prix, et le devis accepté devient une commande WooCommerce."
 keywords:
   - woocommerce request a quote
   - quote basket
@@ -12,6 +13,10 @@ format: md
 ## Objectif {#goal}
 
 Remplacer « Ajouter au panier » par « Demander un devis » pour les produits dont le prix se négocie. Un visiteur rassemble des produits dans un panier de devis, envoie une demande, échange des messages avec la boutique et reçoit des prix proposés. Un devis accepté est converti en véritable commande WooCommerce. Il s’adresse au commerce entre professionnels, à la vente en gros et aux boutiques qui fabriquent sur commande.
+
+Si la boutique doit seulement masquer les prix et recevoir des demandes, sans offres chiffrées, [Mode catalogue](/modules/reference/catalog-mode) est le module plus léger.
+
+Si les acheteurs professionnels paient toujours le même prix réduit, il n’y a rien à négocier : [Vente en gros](/modules/reference/wholesale) le leur affiche dès qu’ils se connectent.
 
 ## Niveau et droit {#tier-and-entitlement}
 

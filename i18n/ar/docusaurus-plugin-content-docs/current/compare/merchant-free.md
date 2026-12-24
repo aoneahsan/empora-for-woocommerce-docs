@@ -1,6 +1,7 @@
 ---
 id: merchant-free
-title: "الانتقال من Merchant (مجانية، WordPress.org) إلى Empora"
+title: "الانتقال من Merchant المجاني إلى Empora"
+sidebar_label: "الانتقال من Merchant (مجانية، WordPress.org) إلى Empora"
 description: "أوجه الاختلاف بين Merchant (مجانية، WordPress.org) وEmpora، بأسعار قرأناها في صفحاتهم بتاريخ 2026-12-22، وخطوات نقل متجر WooCommerce إليها."
 sidebar_position: 15
 keywords:

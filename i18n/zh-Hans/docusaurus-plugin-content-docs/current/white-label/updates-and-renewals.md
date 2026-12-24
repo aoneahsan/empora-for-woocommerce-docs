@@ -1,7 +1,7 @@
 ---
 id: updates-and-renewals
 title: "白标更新与续订"
-description: "白标版 Empora 中哪些算作更新、购买后更新持续多久，以及续订如何延长更新期。"
+description: "白标版 Empora 的更新包括什么，许可证或买断附带多少个月的更新，以及续订方案之后如何增加更多。"
 slug: /white-label/updates-and-renewals
 sidebar_position: 4
 last_update:

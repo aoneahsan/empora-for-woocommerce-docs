@@ -1,7 +1,7 @@
 ---
 id: configuring-modules
 title: إعداد الوحدات
-description: "كيف تعمل شبكة الوحدات وصفحة الإعدادات الموحّدة في Empora for WooCommerce: تفعيل كل وحدة وتعطيلها وإعدادها في علامات تبويب يحفظها مخزن إعدادات واحد."
+description: "كيف تعمل شبكة وحدات Empora وصفحة إعداداتها الوحيدة: تشغيل وحدة أو إيقافها، والعثور على إعداداتها في علامة تبويبها، ومعالجة ما تنبّه إليه اللوحة."
 keywords:
   - configure woocommerce modules
   - empora settings

@@ -1,6 +1,7 @@
 ---
 id: merchant-free
-title: "从 Merchant（免费，WordPress.org）迁移到 Empora"
+title: "从免费版 Merchant 迁移到 Empora"
+sidebar_label: "从 Merchant（免费，WordPress.org）迁移到 Empora"
 description: "Merchant（免费，WordPress.org）与 Empora 的区别、2026-12-22 从其页面读取的价格，以及把 WooCommerce 商店迁移过来的步骤。"
 sidebar_position: 15
 keywords:

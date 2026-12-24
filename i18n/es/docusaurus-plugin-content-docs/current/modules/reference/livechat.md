@@ -1,7 +1,7 @@
 ---
 id: livechat
 title: "Chat en vivo y atención al cliente"
-description: "Atienda las conversaciones de soporte dentro de WordPress: un widget de chat en la tienda, un equipo de agentes, asignación y transferencia de sesiones, y consulta periódica de mensajes sin ningún servicio externo."
+description: "Responda a los clientes dentro de WordPress: un widget de chat en la tienda, una lista de agentes, conversaciones que se asignan y transfieren, y ningún servicio de chat externo."
 keywords:
   - woocommerce live chat
   - customer support
@@ -11,15 +11,19 @@ format: md
 ---
 ## Descripción general {#overview}
 
-Chat en vivo atiende las conversaciones de soporte con los clientes dentro de WordPress, no a través de un servicio
-de chat de terceros. Los visitantes abren un chat desde un widget en la tienda; el personal responde desde la
-pantalla de administración del plugin. Los mensajes llegan por consulta periódica (polling), no por websocket, así
-que no interviene ningún servicio externo en tiempo real y una conversación se queda en el sitio. La única excepción
-es el formulario fuera de línea: sus mensajes se envían por correo a `offline_email`, o al correo del administrador
-del sitio cuando ese ajuste está vacío.
+Chat en vivo atiende las conversaciones de soporte con los clientes dentro de WordPress, no a través de un servicio de chat de terceros. Los visitantes abren un chat desde un widget en la tienda; el personal responde desde la pantalla de administración del plugin. La conversación se queda en la base de datos de su propio sitio. La única excepción es el formulario fuera de línea: sus mensajes se envían por correo a `offline_email`, o al correo del administrador del sitio cuando ese ajuste está vacío.
 
 Es un módulo premium. Actívelo en **Empora → Módulos** cuando su licencia incluya `livechat`; al activarlo se
 crean sus tres tablas y se escriben los ajustes predeterminados.
+
+Aquí los chats empiezan y se quedan en su sitio. Para escribir a los clientes por WhatsApp, con su propia cuenta de empresa, use [Mensajería de WhatsApp Cloud](/modules/reference/whatsapp-advanced).
+
+## Cómo llega un mensaje nuevo {#how-a-new-message-arrives}
+
+- **Con un servicio de notificaciones conectado** (Pusher Channels, Ably o su propio servidor Soketi, en **Chat en vivo → Ajustes → Actualizaciones en vivo**), el mensaje aparece del otro lado en un segundo, más o menos. Al servicio solo se le dice que un chat cambió. Nunca recibe el mensaje, un nombre ni una dirección.
+- **Sin ninguno conectado**, cada lado ve los mensajes nuevos cuando envía uno, abre el chat o vuelve a la página. La respuesta también se envía por correo al visitante que dejó su dirección.
+
+[Subastas](/modules/reference/auctions) usa la misma conexión.
 
 ## Disponibilidad {#availability}
 
@@ -40,7 +44,6 @@ Según la clase del módulo y sus servicios:
 - Un equipo de agentes guardado en su propia tabla, con nombre visible, máximo de chats simultáneos y estado
   conectado/desconectado para cada agente.
 - Asignación de sesiones: un agente toma una sesión pendiente y puede transferirla a otro agente.
-- Consulta periódica de mensajes desde los dos lados, con un intervalo configurable.
 - Un formulario fuera de línea que recoge un mensaje cuando no hay ningún agente disponible.
 - Archivos adjuntos en una sesión, con un límite de tamaño configurable.
 - Una valoración y un campo de comentarios al final del chat, que se recogen cuando el visitante cierra la sesión.
@@ -67,7 +70,6 @@ cuando la opción todavía no existe.
 | `require_email` | `false` | Si el visitante debe dar un correo para empezar un chat |
 | `enable_file_upload` | `true` | Si se aceptan archivos adjuntos en una sesión |
 | `max_file_size` | `5` | Límite de tamaño de los adjuntos, en megabytes |
-| `poll_interval` | `3000` | Milisegundos entre consultas de mensajes |
 | `session_retention_days` | `90` | Antigüedad a partir de la cual las sesiones cerradas pueden limpiarse |
 | `inactive_timeout_minutes` | `30` | Tiempo de inactividad tras el cual la tarea de tiempo de espera cierra una sesión |
 

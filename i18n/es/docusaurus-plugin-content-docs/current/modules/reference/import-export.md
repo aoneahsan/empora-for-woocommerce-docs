@@ -1,7 +1,7 @@
 ---
 id: import-export
 title: "Importación y exportación de productos"
-description: "Importe y exporte productos en CSV o XML mediante trabajos por lotes: los campos básicos en el plan Free y todos los campos con variaciones en un plan de pago, con validación por fila, un registro y asignaciones de columnas reutilizables."
+description: "Importe y exporte productos de WooCommerce en CSV o XML por lotes: los campos básicos en el plan gratuito, y todos los campos y variaciones en los planes de pago, revisados fila por fila."
 keywords:
   - woocommerce product import
   - csv export

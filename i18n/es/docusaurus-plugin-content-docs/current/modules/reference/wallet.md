@@ -1,7 +1,7 @@
 ---
 id: wallet
 title: "Monedero"
-description: "Dé a los clientes un saldo que recargan, gastan en el pago y ven vencer, con un libro de movimientos que registra el saldo que dejó cada movimiento."
+description: "Dinero que ingresa el cliente: un saldo que se recarga con un pedido, se gasta en el pago y puede vencer, con un libro que guarda el saldo después de cada movimiento."
 keywords:
   - woocommerce wallet
   - store credit balance

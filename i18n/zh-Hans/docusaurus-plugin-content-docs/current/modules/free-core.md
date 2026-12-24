@@ -1,7 +1,7 @@
 ---
 id: free-core
 title: 免费核心模块
-description: Empora for WooCommerce 的八个免费核心模块：商品筛选、评价、心愿单、商品比较、社交、SEO、基础版动态定价和商品导入/导出，无需任何许可证即可使用。
+description: "八个免费模块：商品筛选、评价、心愿单、商品比较、社交媒体、SEO、动态定价以及导入导出，无需许可证，也没有时间限制。"
 keywords:
   - free woocommerce plugin
   - woocommerce product filters

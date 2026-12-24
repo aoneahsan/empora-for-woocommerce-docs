@@ -1,7 +1,7 @@
 ---
 id: updates-and-renewals
 title: "Mises à jour et renouvellements en marque blanche"
-description: "Ce qui compte comme une mise à jour d’un Empora en marque blanche, combien de temps durent les mises à jour après l’achat, et comment un renouvellement les prolonge."
+description: "Ce qui compte comme mise à jour d’un Empora en marque blanche, combien de mois sont inclus dans une licence ou un rachat, et comment un renouvellement en ajoute ensuite."
 slug: /white-label/updates-and-renewals
 sidebar_position: 4
 last_update:

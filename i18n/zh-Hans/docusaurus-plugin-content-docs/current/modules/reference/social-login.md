@@ -1,7 +1,8 @@
 ---
 id: social-login
-title: "社交账号登录"
-description: "让顾客通过完整的 OAuth 2.0 流程，用 Google、Facebook、Apple 或 X 登录或注册，并关联到其 WordPress 账户。"
+title: "社交账号登录：Google、Facebook、Apple、X"
+sidebar_label: "社交账号登录"
+description: "顾客通过完整的 OAuth 2.0 流程用 Google、Facebook、Apple 或 X 登录或注册，服务商账号会关联到其 WordPress 用户。"
 keywords:
   - woocommerce social login
   - oauth sign in

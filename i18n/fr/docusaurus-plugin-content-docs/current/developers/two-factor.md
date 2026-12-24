@@ -1,7 +1,7 @@
 ---
 id: two-factor
 title: "Connexion à double authentification"
-description: "Activez la connexion à double authentification sur votre compte Empora, conservez vos dix codes de récupération, passez-vous du code pendant 7 jours sur un navigateur de confiance, et retrouvez l’accès après avoir perdu votre téléphone."
+description: "Activez la connexion en deux étapes sur votre compte Empora, gardez dix codes de secours, approuvez un navigateur pendant 7 jours et reconnectez-vous si vous perdez votre téléphone."
 sidebar_position: 6
 keywords:
   - empora two-factor

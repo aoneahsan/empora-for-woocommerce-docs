@@ -1,7 +1,7 @@
 ---
 id: multi-step-checkout
 title: "إتمام الطلب على خطوات"
-description: "تقسيم إتمام الطلب إلى خطوات محفوظة، مع تحقق لكل خطوة، واستعادة للتقدّم، وشارات ثقة، وعرض إضافي (order bump) بمنتج واحد."
+description: "تقسيم صفحة إتمام الطلب التقليدية في WooCommerce إلى خطوات تُحفظ أولًا بأول، مع التحقق من كل خطوة، واستعادة ما أُنجز، وعرض منتج إضافي."
 keywords:
   - woocommerce multi step checkout
   - checkout steps

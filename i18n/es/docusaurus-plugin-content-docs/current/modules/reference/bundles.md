@@ -1,7 +1,8 @@
 ---
 id: bundles
-title: "Paquetes de productos"
-description: "Venda varios productos como una sola compra, en kits fijos o conjuntos para combinar, con descuentos porcentuales, fijos o por artículo y un manejo agrupado en el carrito."
+title: "Paquetes de productos: fijos o a elección"
+sidebar_label: "Paquetes de productos"
+description: "Un paquete que es un producto en sí mismo: un conjunto fijo o una selección a elección del cliente, con descuento porcentual, fijo o por artículo, y con sus líneas siempre juntas."
 keywords:
   - woocommerce product bundles
   - mix and match
@@ -18,6 +19,10 @@ El descuento se define en el paquete: un porcentaje, un monto fijo o una rebaja 
 El carrito trata un paquete como un grupo: las líneas hijas están atadas a su línea principal, quitar la principal quita las hijas y el propio control de cantidad del paquete rige todo el grupo.
 
 Está pensado para tiendas que venden kits, canastas de regalo y conjuntos que arma el cliente.
+
+[Paquetes de productos (mejorado)](/modules/reference/bundles-enhanced) es el otro módulo de paquetes: allí el cliente arma un paquete sobre un producto existente, comprobado con reglas.
+
+Un paquete es un producto en sí mismo. Para ofrecer un artículo más junto a un producto, bajo el carrito o en el pago, use en su lugar [Embudos de venta y ventas adicionales](/modules/reference/upsells).
 
 ## Disponibilidad {#availability}
 

@@ -19,6 +19,8 @@ También guarda en caché los conjuntos de resultados por consulta, con un conta
 
 Está pensado para tiendas que quieren un mejor cuadro de búsqueda sin reemplazar su formulario de búsqueda.
 
+[Búsqueda AJAX en vivo](/modules/reference/search) es la que reemplaza el buscador y responde desde su propio índice de texto completo, con ponderación y sinónimos.
+
 ## Disponibilidad {#availability}
 
 | Elemento | Valor |
@@ -68,7 +70,7 @@ Como `source` distingue las sugerencias escritas a mano de las obtenidas, lo que
 
 Cada búsqueda escribe una fila con la consulta, una forma **normalizada** de ella, la cantidad de resultados, el producto en el que se hizo clic si lo hubo, la sesión y el usuario si hay una sesión iniciada.
 
-La normalización importa: es lo que permite que “Zapatos Rojos”, “zapatos rojos” y “zapatos  rojos” cuenten como la misma consulta cuando la tarea de tendencias las ordena, y no como tres consultas distintas.
+La normalización importa: hace que “Zapatos Rojos” y “zapatos rojos”, o las mismas palabras con un espacio de más, cuenten como una sola consulta cuando la tarea de tendencias las ordena.
 
 La tarea de tendencias se ejecuta a diario y convierte ese registro en sugerencias ponderadas. Los registros se depuran para conservar solo `analytics_retention` días.
 

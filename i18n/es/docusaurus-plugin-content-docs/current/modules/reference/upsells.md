@@ -62,7 +62,7 @@ Una prueba empareja dos ID de oferta como variante A y variante B con un reparto
 
 ## Pantalla de administración {#admin-screen}
 
-La pestaña **Ventas adicionales** muestra tres recuadros de resumen y una tabla de ofertas, y llama a `GET /upsells/offers`. **Crear oferta** abre un editor: las ofertas se crean aquí y las guarda el módulo Ventas adicionales.
+La pestaña **Ventas adicionales** muestra tres recuadros de resumen y una tabla de ofertas, y llama a `GET /upsells/offers`. **Crear oferta** abre un formulario para una oferta nueva, que guarda el módulo Ventas adicionales.
 
 ## Endpoints de la API REST {#rest-api-endpoints}
 

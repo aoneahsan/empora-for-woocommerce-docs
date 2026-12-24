@@ -1,7 +1,8 @@
 ---
 id: social-login
-title: "Inicio de sesión social"
-description: "Permita que los compradores inicien sesión o se registren con Google, Facebook, Apple o X mediante un flujo completo de OAuth 2.0 vinculado a su cuenta de WordPress."
+title: "Inicio de sesión social: Google, Facebook, Apple, X"
+sidebar_label: "Inicio de sesión social"
+description: "Los clientes inician sesión o se registran con Google, Facebook, Apple o X mediante un flujo OAuth 2.0 completo, y la cuenta del proveedor queda vinculada a su usuario de WordPress."
 keywords:
   - woocommerce social login
   - oauth sign in

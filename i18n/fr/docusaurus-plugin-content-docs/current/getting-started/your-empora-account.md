@@ -22,6 +22,10 @@ Sur la page d’accueil, **Voir comment fonctionne Empora** se trouve à côté 
 
 Sur un téléphone, le compte fonctionne comme une application. Le titre de la page est en haut, avec une action à côté, et une barre en bas de l’écran regroupe **Vue d’ensemble**, **Licences**, **Boutiques**, **Brouillons IA** et **Plus**. **Plus** contient Téléchargements, Facturation, Parrainage et Paramètres, ainsi que Comment fonctionne Empora, les notifications, les réglages d’apparence et la déconnexion. L’action principale de chaque page se trouve juste au-dessus de la barre, à portée de pouce, et les boîtes de dialogue s’ouvrent en panneaux depuis le bas de l’écran.
 
+## Quand Empora vous demande de mettre à jour {#when-empora-asks-you-to-update}
+
+Si une correction est importante, un écran entier en donne la raison et affiche un seul bouton : **Mettre à jour maintenant**. La note de version explique [en quoi une mise à jour urgente diffère d’une mise à jour normale](/changelog/update-screen-and-corrected-policies-2026-11-06).
+
 ## Une visite guidée sur chaque page {#a-tour-on-every-page}
 
 Vue d’ensemble, Licence, Téléchargements, Boutiques, Brouillons IA, Facturation, Parrainage et Paramètres ont chacune un **bouton à icône de carte** dans l’en-tête, intitulé **Visite guidée de cette page**. Il vous fait parcourir la page où vous êtes :

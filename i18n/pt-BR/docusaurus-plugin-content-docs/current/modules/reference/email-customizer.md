@@ -1,7 +1,7 @@
 ---
 id: email-customizer
 title: "Personalizador de templates de e-mail"
-description: "Coloque a sua marca nos e-mails que o WooCommerce já envia: logotipo, cores, fonte, tamanho do texto, blocos de conteúdo e CSS personalizado, com prévia em um pedido de exemplo e um e-mail de teste para o seu próprio endereço."
+description: "Dê a sua marca aos e-mails que o WooCommerce já envia, com logo, cores, fonte e blocos de conteúdo, confira com um pedido de exemplo e mande um teste para você."
 keywords:
   - woocommerce email customizer
   - woocommerce email template

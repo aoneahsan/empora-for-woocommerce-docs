@@ -1,7 +1,7 @@
 ---
 id: pre-orders-advanced
 title: "Preventas (avanzado)"
-description: "Venda antes de que llegue el stock: cobre un anticipo en el pago, siga la preventa por sus propios estados y cobre el saldo en el lanzamiento."
+description: "Venda un producto de WooCommerce antes de que lleguen las existencias: cobre un anticipo en el pago, siga cada preventa por sus propios estados y cobre el resto en el lanzamiento."
 keywords:
   - woocommerce pre-orders
   - deposit payment

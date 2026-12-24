@@ -21,6 +21,8 @@ As reservas têm um **fuso horário** e guardam os preços divididos em base, re
 
 Ele serve para agendamentos, reservas e locação.
 
+Aluguel com caução, devolução e multa por atraso fica com o [Aluguel de produtos](/modules/reference/rentals); este módulo vende o horário.
+
 ## Disponibilidade {#availability}
 
 | Item | Valor |

@@ -1,7 +1,7 @@
 ---
 id: amazon-affiliates
 title: "Afiliados da Amazon"
-description: "Importe produtos da Amazon como anúncios de afiliado no WooCommerce, com o seu ID de rastreamento, a contagem de cliques e o aviso de Associado. Exige as suas próprias chaves da Product Advertising API da Amazon; sem elas, o módulo mostra Não conectado."
+description: "Importe produtos da Amazon como itens de afiliado no WooCommerce, com seu ID de rastreamento, contagem de cliques e o aviso legal. É preciso ter suas próprias chaves da API da Amazon."
 keywords:
   - woocommerce amazon affiliate
   - amazon associates woocommerce
@@ -26,6 +26,8 @@ recusadas com a resposta `not_connected`, e nenhuma requisição é enviada à A
 
 É um módulo premium. Ative-o em **Empora → Módulos** quando a sua licença incluir `amazon-affiliates`; a ativação
 cria a tabela de cliques do módulo e agenda as duas tarefas dele.
+
+Estes links levam os clientes para a Amazon. Para pagar quem traz clientes para a sua própria loja, veja [como ter o seu programa de afiliados](/modules/reference/affiliates-advanced).
 
 ## Disponibilidade {#availability}
 

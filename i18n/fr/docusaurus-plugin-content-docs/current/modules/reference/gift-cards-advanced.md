@@ -1,7 +1,7 @@
 ---
 id: gift-cards-advanced
 title: "Cartes cadeaux et bons d’achat"
-description: "Un produit carte cadeau plus simple, avec des visuels à votre marque, un envoi programmé, une utilisation partielle et des limites de montant configurables."
+description: "Le plus petit des deux modules de cartes cadeaux d’Empora : une carte à votre image, envoyée maintenant ou à une date, utilisable par parties, dans les limites de montant que vous fixez."
 keywords:
   - woocommerce gift vouchers
   - gift card designs

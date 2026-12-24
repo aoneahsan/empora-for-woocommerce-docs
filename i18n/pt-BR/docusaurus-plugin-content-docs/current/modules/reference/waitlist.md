@@ -1,7 +1,7 @@
 ---
 id: waitlist
 title: "Lista de espera de produtos"
-description: "Deixe os clientes registrarem interesse em um produto ou uma variação esgotados e mande um e-mail quando o item voltar, de forma automática ou quando você decidir."
+description: "A lista de espera mais simples: uma caixa de consentimento, um formulário por produto ou variação e o e-mail de volta ao estoque, enviado sozinho ou quando você decidir."
 keywords:
   - woocommerce waitlist
   - out of stock

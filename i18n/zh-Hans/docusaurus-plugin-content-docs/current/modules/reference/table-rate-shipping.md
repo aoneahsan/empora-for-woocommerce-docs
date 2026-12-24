@@ -19,6 +19,8 @@ format: md
 
 它适合运费来自一张公布的费率表、而不是一条规则的商店。
 
+如果运费取决于条件而不是阶梯，[高级配送规则](/modules/reference/advanced-shipping)就是用规则来决定运费的配送方式。
+
 ## 可用性 {#availability}
 
 | 项目 | 值 |

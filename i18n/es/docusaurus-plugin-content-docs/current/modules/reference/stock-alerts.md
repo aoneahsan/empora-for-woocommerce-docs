@@ -1,7 +1,7 @@
 ---
 id: stock-alerts
 title: "Avisos de nueva disponibilidad"
-description: "Ponga un formulario de aviso en los productos agotados, conserve la lista de espera, avise por correo cuando vuelva el stock y vea qué productos espera la gente."
+description: "El módulo más completo para avisar de la reposición: un formulario con doble confirmación, un correo cuando vuelven las existencias, un registro de cada aviso y un informe de lo que se espera."
 keywords:
   - woocommerce back in stock
   - notify me
@@ -14,6 +14,8 @@ format: md
 El módulo Avisos de stock pone un formulario de “Avisarme” en los productos agotados, guarda la lista de las personas que esperan y les escribe por correo cuando el producto vuelve. Funciona con los productos simples y con cada variación de un producto variable.
 
 Está pensado para las tiendas que pierden ventas en las páginas de productos agotados y quieren saber qué productos espera de verdad la gente. El módulo también consolida esa demanda, de modo que la lista de espera sirve además como señal de qué conviene reponer.
+
+[Lista de espera de productos](/modules/reference/waitlist) hace el mismo trabajo de forma más sencilla: una casilla de consentimiento, sin confirmación doble y sin informe de demanda.
 
 Las suscripciones pueden exigir un clic de confirmación antes de contar (doble opt-in, activado de forma predeterminada), y cada correo de aviso lleva un enlace de baja que funciona sin iniciar sesión.
 

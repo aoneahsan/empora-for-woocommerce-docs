@@ -371,9 +371,55 @@
   "feed.category.modules": {
     "message": "módulos"
   },
-  "languageSwitch.footer.prefix": {
-    "message": "Idioma:",
-    "description": "Read aloud before the current language on the footer language button"
+  "plans.limit.products": {
+    "message": "Productos"
+  },
+  "plans.limit.orders": {
+    "message": "Pedidos"
+  },
+  "plans.limit.customers": {
+    "message": "Clientes"
+  },
+  "plans.price.free": {
+    "message": "Gratis",
+    "description": "The price cell of a plan that costs nothing"
+  },
+  "plans.price.perMonth": {
+    "message": "{price}/mes"
+  },
+  "plans.limit.unlimited": {
+    "message": "Ilimitado"
+  },
+  "plans.limit.notIncluded": {
+    "message": "No incluido"
+  },
+  "plans.sites.unlimited": {
+    "message": "Sitios ilimitados"
+  },
+  "plans.sites.count": {
+    "message": "1 sitio|{count} sitios",
+    "description": "Plural forms joined by |, in the order of the language’s plural categories; {count} is a number"
+  },
+  "plans.table.plan": {
+    "message": "Plan"
+  },
+  "plans.table.price": {
+    "message": "Precio"
+  },
+  "plans.table.modules": {
+    "message": "Módulos incluidos"
+  },
+  "plans.table.sites": {
+    "message": "Sitios"
+  },
+  "plans.table.importExport": {
+    "message": "Importar/Exportar"
+  },
+  "plans.importExport.core": {
+    "message": "Campos básicos"
+  },
+  "plans.importExport.every": {
+    "message": "Todos los campos"
   },
   "modules.category.discovery": {
     "message": "Tienda y descubrimiento de productos"
@@ -449,80 +495,9 @@
   "modules.status.notInRelease": {
     "message": "No está en la 1.0"
   },
-  "plans.limit.products": {
-    "message": "Productos"
-  },
-  "plans.limit.orders": {
-    "message": "Pedidos"
-  },
-  "plans.limit.customers": {
-    "message": "Clientes"
-  },
-  "plans.price.free": {
-    "message": "Gratis",
-    "description": "The price cell of a plan that costs nothing"
-  },
-  "plans.price.perMonth": {
-    "message": "{price}/mes"
-  },
-  "plans.limit.unlimited": {
-    "message": "Ilimitado"
-  },
-  "plans.limit.notIncluded": {
-    "message": "No incluido"
-  },
-  "plans.sites.unlimited": {
-    "message": "Sitios ilimitados"
-  },
-  "plans.sites.count": {
-    "message": "1 sitio|{count} sitios",
-    "description": "Plural forms joined by |, in the order of the language’s plural categories; {count} is a number"
-  },
-  "plans.table.plan": {
-    "message": "Plan"
-  },
-  "plans.table.price": {
-    "message": "Precio"
-  },
-  "plans.table.modules": {
-    "message": "Módulos incluidos"
-  },
-  "plans.table.sites": {
-    "message": "Sitios"
-  },
-  "plans.table.importExport": {
-    "message": "Importar/Exportar"
-  },
-  "plans.importExport.core": {
-    "message": "Campos básicos"
-  },
-  "plans.importExport.every": {
-    "message": "Todos los campos"
-  },
-  "platforms.web.name": {
-    "message": "Panel de Empora"
-  },
-  "platforms.web.title": {
-    "message": "Su cuenta de Empora"
-  },
-  "platforms.web.text": {
-    "message": "Planes, licencias y los módulos que activa para su tienda WooCommerce, en un solo panel."
-  },
-  "platforms.web.cta": {
-    "message": "Abrir Empora"
-  },
-  "platforms.docs.name": {
-    "message": "Documentación"
-  },
-  "platforms.docs.title": {
-    "message": "Esta documentación"
-  },
-  "platforms.docs.text": {
-    "message": "La instalación, un inicio rápido y una página para cada uno de los {count} módulos.",
-    "description": "{count} is the number of modules in the catalogue"
-  },
-  "platforms.docs.cta": {
-    "message": "Leer la documentación"
+  "languageSwitch.footer.prefix": {
+    "message": "Idioma:",
+    "description": "Read aloud before the current language on the footer language button"
   },
   "sitemap.group.guides.name": {
     "message": "Guías"
@@ -972,6 +947,31 @@
     "message": "ajustes, configuración, activar, desactivar",
     "description": "Search words for this page, comma-separated"
   },
+  "platforms.web.name": {
+    "message": "Panel de Empora"
+  },
+  "platforms.web.title": {
+    "message": "Su cuenta de Empora"
+  },
+  "platforms.web.text": {
+    "message": "Planes, licencias y los módulos que activa para su tienda WooCommerce, en un solo panel."
+  },
+  "platforms.web.cta": {
+    "message": "Abrir Empora"
+  },
+  "platforms.docs.name": {
+    "message": "Documentación"
+  },
+  "platforms.docs.title": {
+    "message": "Esta documentación"
+  },
+  "platforms.docs.text": {
+    "message": "La instalación, un inicio rápido y una página para cada uno de los {count} módulos.",
+    "description": "{count} is the number of modules in the catalogue"
+  },
+  "platforms.docs.cta": {
+    "message": "Leer la documentación"
+  },
   "blogList.dateRange": {
     "message": "del {first} al {last}",
     "description": "The first and last post dates a list page covers"
@@ -1190,6 +1190,10 @@
     "message": "En esta página",
     "description": "The label used by the button on the collapsible TOC component"
   },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "Lectura de un minuto|{readingTime} min de lectura",
+    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
   "theme.blog.post.readMore": {
     "message": "Leer más",
     "description": "The label used in blog post item excerpts to link to full blog posts"
@@ -1198,9 +1202,9 @@
     "message": "Leer más acerca de {title}",
     "description": "The ARIA label for the link to full blog posts from excerpts"
   },
-  "theme.blog.post.readingTime.plurals": {
-    "message": "Lectura de un minuto|{readingTime} min de lectura",
-    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "Activar o desactivar el ajuste de línea",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
   },
   "theme.CodeBlock.copy": {
     "message": "Copiar",
@@ -1213,10 +1217,6 @@
   "theme.CodeBlock.copyButtonAriaLabel": {
     "message": "Copiar código",
     "description": "The ARIA label for copy code blocks button"
-  },
-  "theme.CodeBlock.wordWrapToggle": {
-    "message": "Activar o desactivar el ajuste de línea",
-    "description": "The title attribute for toggle word wrapping button of code block lines"
   },
   "theme.docs.breadcrumbs.home": {
     "message": "Página de inicio",
@@ -1352,5 +1352,647 @@
   "theme.tags.tagsPageTitle": {
     "message": "Etiquetas",
     "description": "The title of the tag list page"
+  },
+  "feed.pageTitle": {
+    "message": "Canal de notas de versión de Empora"
+  },
+  "home.hour.heading": {
+    "message": "Su primera hora, en orden"
+  },
+  "home.hour.intro": {
+    "message": "La lista de arriba nombra las páginas. Esta es la misma ruta contada como una sola sesión, con lo que debería ver en cada punto, para que sepa pronto si algo salió mal."
+  },
+  "home.hour.versions.title": {
+    "message": "Antes de subir nada"
+  },
+  "home.hour.versions.body": {
+    "message": "En WordPress, abra Herramientas → Salud del sitio → Información y anote tres versiones. Empora necesita WordPress {wp}, PHP {php} y WooCommerce {wc} o posteriores. El propio WordPress rechaza un plugin cuyo mínimo de WordPress o PHP no se cumple, y explica por qué, así que una activación fallida casi siempre se debe a una versión."
+  },
+  "home.hour.versions.more": {
+    "message": "Requisitos y compatibilidad"
+  },
+  "home.hour.upload.title": {
+    "message": "Suba el ZIP"
+  },
+  "home.hour.upload.body": {
+    "message": "Inicie sesión con Google en su cuenta de Empora y descargue el ZIP desde Descargas. En WordPress, vaya a Plugins → Añadir nuevo → Subir plugin, elija el archivo, haga clic en Instalar ahora y después en Activar. Aparece un menú de Empora con Inicio, Módulos, Ajustes, Informes y Plan. Su tienda se ve exactamente igual que antes, porque activar el plugin no enciende ningún módulo."
+  },
+  "home.hour.upload.more": {
+    "message": "Instalación"
+  },
+  "home.hour.home.title": {
+    "message": "Lea la pantalla Inicio"
+  },
+  "home.hour.home.body": {
+    "message": "Inicio muestra el estado de su licencia (Free o el nombre de su plan), los módulos activos y las Tarjetas del panel. Una tarjeta marcada como todo es un paso obligatorio que falta. Enlaza a la pantalla donde se completa y pasa a ok cuando termina. En una instalación nueva, lea las tarjetas antes de activar nada."
+  },
+  "home.hour.module.title": {
+    "message": "Active un módulo gratuito"
+  },
+  "home.hour.module.body": {
+    "message": "Vaya a Empora → Módulos y active Filtros de producto, que está en el núcleo gratuito. Sus hooks y rutas REST se registran al instante. Después abra Empora → Ajustes, elija la pestaña Filtros de producto, marque los tipos de filtro que quiera (precio, atributo, categoría o valoración) y guarde."
+  },
+  "home.hour.module.more": {
+    "message": "El inicio rápido de cinco minutos"
+  },
+  "home.hour.shop.title": {
+    "message": "Compruébelo en la tienda"
+  },
+  "home.hour.shop.body": {
+    "message": "Abra una página de tienda o de categoría en una ventana privada. Los filtros deberían aparecer y reducir los productos sin recargar toda la página. Si no lo hacen, las dos causas habituales son una caché de página completa que sirve un marcado antiguo y un tema que reemplaza las plantillas de WooCommerce. El mapa de más abajo dice dónde mirar en cada caso."
+  },
+  "home.hour.next.title": {
+    "message": "Después, agregue el siguiente"
+  },
+  "home.hour.next.body": {
+    "message": "Con un módulo funcionando, ya sabe que el plugin va bien en su hosting. Agregue el siguiente del mismo modo, de uno en uno, para que si algo cambia en la tienda sepa cuál fue. Si compró un plan, conecte ahora la clave de licencia, como explica más abajo la sección sobre las dos versiones."
+  },
+  "home.hour.next.more": {
+    "message": "Configurar los módulos"
+  },
+  "home.fits.heading": {
+    "message": "Cómo encajan las piezas"
+  },
+  "home.fits.intro": {
+    "message": "Tres cosas llevan el nombre Empora, y solo una de ellas funciona en su servidor."
+  },
+  "home.fits.plugin.title": {
+    "message": "El plugin, en su sitio"
+  },
+  "home.fits.plugin.body": {
+    "message": "El plugin es la parte que usted instala. Cada función es un módulo dentro de un único registro de módulos, así que activar o desactivar un módulo es que el registro agregue o quite sus hooks, sus rutas y lo que muestra en la tienda. Los ajustes de cada módulo se guardan juntos en una sola opción de WordPress, y las pantallas de administración son una aplicación React que habla con las rutas REST del propio plugin, bajo aiowc/v1."
+  },
+  "home.fits.account.title": {
+    "message": "Su cuenta, en el navegador"
+  },
+  "home.fits.account.body": {
+    "message": "En su cuenta de empora.aoneahsan.com inicia sesión, descarga el ZIP, elige o cambia de plan, copia claves de licencia, libera un sitio y conecta tiendas al Resumen. Es la misma cuenta en una computadora y en un teléfono."
+  },
+  "home.fits.account.more": {
+    "message": "Su cuenta de Empora"
+  },
+  "home.fits.server.title": {
+    "message": "El servidor de licencias"
+  },
+  "home.fits.server.body": {
+    "message": "El servidor de licencias emite y comprueba las claves, y responde a las búsquedas de actualizaciones de la versión premium. Él decide qué módulos permite una clave: el plugin pregunta, no decide. Sus pedidos, clientes y productos nunca se le envían."
+  },
+  "home.fits.server.more": {
+    "message": "La arquitectura, en un diagrama"
+  },
+  "home.fits.outro": {
+    "message": "El plugin no envía estadísticas de uso ni informes de errores. Las únicas llamadas que hace por su cuenta son la comprobación de la licencia y la de actualizaciones, y solo cuando ya se escribió una clave; todas las demás vienen de una función o integración que usted mismo activó."
+  },
+  "home.builds.heading": {
+    "message": "Dos versiones y una clave de licencia"
+  },
+  "home.builds.intro": {
+    "message": "Hay dos archivos ZIP y una clave de licencia, y confundirlos causa la mayoría de los líos de la primera semana."
+  },
+  "home.builds.free.title": {
+    "message": "La versión gratuita"
+  },
+  "home.builds.free.body": {
+    "message": "Contiene los {free} módulos gratuitos y nada más. No necesita clave ni hace llamadas de licencia. Hasta que Empora aparezca en WordPress.org, se actualiza subiendo el ZIP más nuevo sobre la copia instalada; WordPress reemplaza los archivos del plugin y conserva sus ajustes y datos."
+  },
+  "home.builds.premium.title": {
+    "message": "La versión premium"
+  },
+  "home.builds.premium.body": {
+    "message": "Contiene los {count} módulos y el actualizador, que ofrece las versiones nuevas en Escritorio → Actualizaciones como cualquier otro plugin. Subirla no activa nada por sí sola. Qué módulos premium puede activar lo decide su clave de licencia, según informa el servidor de licencias, y no el archivo."
+  },
+  "home.builds.connect.title": {
+    "message": "Conectar la clave"
+  },
+  "home.builds.connect.body": {
+    "message": "Vaya a Empora → Plan, pegue la clave en Clave API y haga clic en Conectar licencia. La tarjeta Licencia muestra entonces el nombre del plan, el máximo de sitios que permite y la lista de módulos autorizados: exactamente los módulos premium que permite esa clave. Un módulo premium que no esté en la lista sigue en gris en la cuadrícula de Módulos."
+  },
+  "home.builds.connect.more": {
+    "message": "Activar su licencia"
+  },
+  "home.builds.checks.title": {
+    "message": "Qué pasa entre comprobaciones"
+  },
+  "home.builds.checks.body": {
+    "message": "El plugin vuelve a comprobar la clave cada 12 horas, más o menos. Si no puede comunicarse con el servidor de licencias, el sitio conserva sus módulos premium como máximo 72 horas desde la última comprobación correcta y después los desactiva hasta que el servidor responda de nuevo. Si el servidor responde que no, porque la clave se liberó o el plan terminó, se desactivan en esa misma comprobación. Los módulos gratuitos nunca entran en esto y siguen funcionando."
+  },
+  "home.builds.sites.title": {
+    "message": "Pasar una clave a otro sitio"
+  },
+  "home.builds.sites.body": {
+    "message": "Una clave cuenta todos los sitios donde está conectada, también las copias de pruebas. Para pasarla, libere primero el sitio anterior: Empora → Plan → Desconectar licencia en ese sitio, o desactívelo en la lista de sitios conectados de su cuenta. Después conecte la clave en el nuevo."
+  },
+  "home.choosing.heading": {
+    "message": "Elegir qué activar"
+  },
+  "home.choosing.intro": {
+    "message": "La cuadrícula de Módulos agrupa los {count} módulos según la parte de la tienda que cambian. Leer los grupos es más rápido que leer la lista completa desde arriba."
+  },
+  "home.choosing.storefront.title": {
+    "message": "Tienda y descubrimiento"
+  },
+  "home.choosing.storefront.body": {
+    "message": "Filtros, búsqueda, insignias, comparador, listas de deseos, reseñas, recomendaciones y marcado SEO. Cinco de los módulos gratuitos están aquí, así que una tienda nueva puede hacer mucho en este grupo sin clave."
+  },
+  "home.choosing.products.title": {
+    "message": "Los productos y de qué están hechos"
+  },
+  "home.choosing.products.body": {
+    "message": "Reservas y alquileres, paquetes, complementos y opciones, campos personalizados, variaciones, suscripciones y membresías. Cambian cómo se configura y se compra un producto, así que conviene probar cada uno antes en un producto de prueba."
+  },
+  "home.choosing.pricing.title": {
+    "message": "Precios y promociones"
+  },
+  "home.choosing.pricing.body": {
+    "message": "Precios dinámicos, reglas de cantidad, precios mayoristas, más de una moneda, solicitudes de cotización y subastas. Los tramos de cantidad de Precios dinámicos son gratuitos; los precios por rol y los programados necesitan un plan de pago."
+  },
+  "home.choosing.pricing.more": {
+    "message": "Precios dinámicos, con un ejemplo resuelto"
+  },
+  "home.choosing.checkout.title": {
+    "message": "Carrito, pago y pedidos"
+  },
+  "home.choosing.checkout.body": {
+    "message": "Recuperación de carritos abandonados, campos adicionales en el pago, fechas y franjas de entrega, pago en varios pasos, facturas en PDF y listas de empaque, preventas y devoluciones."
+  },
+  "home.choosing.shipping.title": {
+    "message": "Envíos y preparación de pedidos"
+  },
+  "home.choosing.shipping.body": {
+    "message": "Reglas de envío por condiciones o por tabla de tarifas, seguimiento de envíos y dropshipping."
+  },
+  "home.choosing.marketing.title": {
+    "message": "Marketing y fidelización"
+  },
+  "home.choosing.marketing.body": {
+    "message": "Automatizaciones de correo, tarjetas de regalo, saldo de tienda, puntos, referidos, afiliados, cupones, ventanas emergentes, contadores regresivos, mensajes por SMS y WhatsApp, e inicio de sesión social."
+  },
+  "home.choosing.marketing.more": {
+    "message": "Tarjetas de regalo y puntos"
+  },
+  "home.choosing.operations.title": {
+    "message": "Existencias y trastienda"
+  },
+  "home.choosing.operations.body": {
+    "message": "Inventario, informes, impuestos, avisos de nueva disponibilidad y listas de espera, códigos de barras y SKU, edición masiva, importación y exportación de productos, localizador de tiendas y gestión de vendedores."
+  },
+  "home.choosing.integrations.title": {
+    "message": "Otros servicios"
+  },
+  "home.choosing.integrations.body": {
+    "message": "Fichas de Google y feeds de compras, Instagram, Klaviyo, Square, chat en vivo, enlaces de afiliado de Amazon y el Centro de pagos. Cada uno sigue apagado hasta que usted lo activa y agrega sus propias claves de ese servicio."
+  },
+  "home.choosing.outro": {
+    "message": "Empiece con lo mínimo que resuelva una tarea real de su tienda, termine sus ajustes, compruébelo en la tienda y luego agregue lo siguiente. La página de cada módulo enumera sus ajustes y sus valores predeterminados, las rutas REST que registra y las tablas que crea, para que vea lo que un módulo agrega a WordPress antes de activarlo."
+  },
+  "home.live.heading": {
+    "message": "Antes de abrir la tienda"
+  },
+  "home.live.intro": {
+    "message": "Un repaso corto antes de que lleguen los clientes ahorra el primer correo de soporte. Cada comprobación toma uno o dos minutos."
+  },
+  "home.live.todo.title": {
+    "message": "Ningún todo pendiente"
+  },
+  "home.live.todo.body": {
+    "message": "Todos los elementos de las Tarjetas del panel dicen ok. Un todo es un paso obligatorio de un módulo activo, y ese módulo puede no funcionar bien hasta que se complete."
+  },
+  "home.live.shopper.title": {
+    "message": "Vista como un cliente"
+  },
+  "home.live.shopper.body": {
+    "message": "Abra en una ventana privada cada página que cambie un módulo activo y llegue hasta la confirmación con un pedido de prueba. La vista de administración oculta lo que ve un cliente que no ha iniciado sesión."
+  },
+  "home.live.cache.title": {
+    "message": "La caché sabe qué omitir"
+  },
+  "home.live.cache.body": {
+    "message": "Si el sitio tiene una caché de página completa, excluya las solicitudes AJAX que usan los módulos, como la de los filtros de producto, para que los clientes nunca reciban el marcado de ayer."
+  },
+  "home.live.licence.title": {
+    "message": "La licencia correcta en el sitio correcto"
+  },
+  "home.live.licence.body": {
+    "message": "Con un plan de pago, la tarjeta Licencia de Empora → Plan muestra el plan y la lista de módulos autorizados que espera, y la clave no sigue conectada a una copia de pruebas que ya no necesita."
+  },
+  "home.map.heading": {
+    "message": "Cuando algo no se ve bien"
+  },
+  "home.map.intro": {
+    "message": "Busque el síntoma, haga la primera comprobación y siga el enlace si con eso no basta."
+  },
+  "home.map.menu.title": {
+    "message": "No aparece el menú de Empora"
+  },
+  "home.map.menu.body": {
+    "message": "Compruebe que WooCommerce esté instalado y activo, y después compare PHP y WordPress con los mínimos. Si ambos están bien, busque en el registro de errores del servidor un error fatal de otro plugin."
+  },
+  "home.map.menu.more": {
+    "message": "No aparece el menú de Empora"
+  },
+  "home.map.woo.title": {
+    "message": "Empora muestra un aviso sobre WooCommerce"
+  },
+  "home.map.woo.body": {
+    "message": "WooCommerce falta, está desactivado o es anterior a {wc}, así que Empora se quedó en espera a propósito. Instale o actualice WooCommerce y el aviso desaparece al cargar la siguiente página de administración."
+  },
+  "home.map.woo.more": {
+    "message": "Si la instalación sale mal"
+  },
+  "home.map.greyed.title": {
+    "message": "Un módulo premium aparece en gris"
+  },
+  "home.map.greyed.body": {
+    "message": "Abra Empora → Plan y lea la lista de módulos autorizados. Solo se pueden activar los que están en ella. Si cambió de plan hace un momento, vuelva a cargar la pantalla Plan para que la lista se consulte de nuevo."
+  },
+  "home.map.greyed.more": {
+    "message": "Módulos en gris"
+  },
+  "home.map.licence.title": {
+    "message": "La clave de licencia no se conecta"
+  },
+  "home.map.licence.body": {
+    "message": "El mensaje dice cuál de tres cosas es. Clave de licencia no válida: un error al escribirla o una clave de otra cuenta, así que cópiela de nuevo desde la suya. Se alcanzó el límite de la licencia: todos los sitios del plan están en uso, así que libere uno o suba de plan. La solicitud falló o se agotó el tiempo: su servidor no puede comunicarse con empora-api.aoneahsan.com por HTTPS, algo que su hosting puede permitir."
+  },
+  "home.map.licence.more": {
+    "message": "Mensajes de licencia y sus soluciones"
+  },
+  "home.map.todo.title": {
+    "message": "Un todo no desaparece"
+  },
+  "home.map.todo.body": {
+    "message": "Abra la tarjeta. Enlaza a la pantalla exacta: un paso de la configuración inicial, una constante de seguridad o una clave de integración. El elemento pasa a ok cuando se completa el paso que comprueba."
+  },
+  "home.map.todo.more": {
+    "message": "Tarjetas del panel"
+  },
+  "home.map.storefront.title": {
+    "message": "Una función no aparece en la tienda"
+  },
+  "home.map.storefront.body": {
+    "message": "Compruebe que el módulo esté activo en la cuadrícula de Módulos y que su pestaña de Ajustes se haya guardado. Después descarte una caché de página completa que sirva un marcado antiguo y un tema que reemplace las plantillas de WooCommerce."
+  },
+  "home.map.storefront.more": {
+    "message": "Funciones de la tienda"
+  },
+  "home.map.stale.title": {
+    "message": "Un ajuste guardado no surte efecto"
+  },
+  "home.map.stale.body": {
+    "message": "Vacíe la caché de páginas y la de objetos, fuerce la recarga de la administración y abra Ajustes de nuevo."
+  },
+  "home.map.integration.title": {
+    "message": "Una integración no sincroniza"
+  },
+  "home.map.integration.body": {
+    "message": "Revise las claves en la pestaña de Ajustes de ese módulo y que su servidor pueda comunicarse con el proveedor por HTTPS. La página de privacidad enumera la dirección de cada proveedor."
+  },
+  "home.map.integration.more": {
+    "message": "Privacidad y tratamiento de datos"
+  },
+  "home.map.outro": {
+    "message": "Si nada de esto coincide, la página de solución de problemas tiene la lista completa, y la página de soporte dice adónde escribir y qué poner en el mensaje para que la primera respuesta ya sea útil."
+  },
+  "home.upkeep.heading": {
+    "message": "Actualizaciones, pruebas y desinstalación"
+  },
+  "home.upkeep.intro": {
+    "message": "Todo lo que hay aquí conserva sus datos salvo que un paso diga lo contrario, y solo un interruptor lo dice."
+  },
+  "home.upkeep.premium.title": {
+    "message": "Actualizar la versión premium"
+  },
+  "home.upkeep.premium.body": {
+    "message": "El actualizador pregunta al servidor de licencias si hay versiones nuevas y las ofrece en Escritorio → Actualizaciones, junto a las de los demás plugins. Para verlas necesita una licencia conectada. Cada versión se explica en el registro de cambios, que tiene un canal RSS."
+  },
+  "home.upkeep.premium.more": {
+    "message": "El registro de cambios"
+  },
+  "home.upkeep.free.title": {
+    "message": "Actualizar la versión gratuita"
+  },
+  "home.upkeep.free.body": {
+    "message": "Descargue el ZIP más nuevo y súbalo en Plugins → Añadir nuevo → Subir plugin. WordPress pregunta si quiere reemplazar la versión instalada; al hacerlo cambian los archivos del plugin y se conservan todos los ajustes y registros."
+  },
+  "home.upkeep.deactivate.title": {
+    "message": "Desactivarlo para hacer una prueba"
+  },
+  "home.upkeep.deactivate.body": {
+    "message": "Desactivar el plugin apaga sus módulos y deja los datos intactos, así que es una forma segura de confirmar o descartar a Empora cuando dos plugins chocan. Actívelo de nuevo y los datos están donde los dejó."
+  },
+  "home.upkeep.delete.title": {
+    "message": "Quitarlo para siempre"
+  },
+  "home.upkeep.delete.body": {
+    "message": "Eliminar el plugin conserva sus ajustes y los datos de los módulos, salvo que esté activada la opción Eliminar todos los datos de Empora al desinstalar en Empora → Tarjetas del panel. Con esa opción activada, la desinstalación borra los datos para siempre, así que exporte antes lo que quiera conservar."
+  },
+  "home.upkeep.delete.more": {
+    "message": "Desinstalar"
+  },
+  "home.upkeep.leaving.title": {
+    "message": "Cerrar o mover un sitio"
+  },
+  "home.upkeep.leaving.body": {
+    "message": "Libere primero su lugar en la licencia con Desconectar licencia, para que la clave quede libre para el próximo sitio. Si el sitio ya no existe, desactívelo en la lista de sitios conectados de su cuenta."
+  },
+  "home.glossary.heading": {
+    "message": "Palabras que usan estas páginas"
+  },
+  "home.glossary.intro": {
+    "message": "Cada una significa una sola cosa en toda la documentación, y las pantallas del plugin usan las mismas."
+  },
+  "home.glossary.freeCore.term": {
+    "message": "Núcleo gratuito"
+  },
+  "home.glossary.freeCore.body": {
+    "message": "Los {free} módulos que funcionan sin clave de licencia, en cualquier sitio y sin fecha de fin."
+  },
+  "home.glossary.premium.term": {
+    "message": "Versión premium"
+  },
+  "home.glossary.premium.body": {
+    "message": "El ZIP de los planes de pago. Lleva todos los módulos y el actualizador, y la licencia decide qué módulos se activan."
+  },
+  "home.glossary.key.term": {
+    "message": "Clave de licencia"
+  },
+  "home.glossary.key.body": {
+    "message": "La clave de su cuenta que vincula un sitio con un plan de pago. Se escribe en Clave API, en Empora → Plan."
+  },
+  "home.glossary.entitlements.term": {
+    "message": "Lista de módulos autorizados"
+  },
+  "home.glossary.entitlements.body": {
+    "message": "Los módulos premium que permite una clave, según informa el servidor de licencias, en la pantalla Plan."
+  },
+  "home.glossary.slot.term": {
+    "message": "Lugar para un sitio"
+  },
+  "home.glossary.slot.body": {
+    "message": "Un puesto en una licencia. Conectar un sitio lo ocupa y Desconectar licencia lo devuelve."
+  },
+  "home.glossary.grid.term": {
+    "message": "Cuadrícula de Módulos"
+  },
+  "home.glossary.grid.body": {
+    "message": "La pantalla Empora → Módulos, donde cada módulo tiene su propio interruptor, agrupados por categoría."
+  },
+  "home.glossary.cards.term": {
+    "message": "Tarjetas del panel"
+  },
+  "home.glossary.cards.body": {
+    "message": "Las comprobaciones de configuración del plugin, que también se ven en el Escritorio de WordPress. Cada elemento está en ok o en todo, y un todo enlaza a la pantalla donde se completa."
+  },
+  "home.glossary.dormant.term": {
+    "message": "En espera"
+  },
+  "home.glossary.dormant.body": {
+    "message": "Lo que hace Empora cuando WooCommerce falta o es demasiado antiguo: no carga ningún módulo y muestra un aviso en la administración, para que la tienda siga funcionando."
+  },
+  "home.glossary.hpos.term": {
+    "message": "HPOS"
+  },
+  "home.glossary.hpos.body": {
+    "message": "El almacenamiento de pedidos de alto rendimiento de WooCommerce. Empora se declara compatible, y WooCommerce → Estado lo confirma."
+  },
+  "home.glossary.moduleKey.term": {
+    "message": "Clave de módulo"
+  },
+  "home.glossary.moduleKey.body": {
+    "message": "El nombre corto de un módulo en el código y en la tabla de referencia, como product_filters o wishlist."
+  },
+  "home.dev.heading": {
+    "message": "Si desarrolla sobre Empora"
+  },
+  "home.dev.intro": {
+    "message": "Hay dos capas con las que trabajar. Dentro de WordPress, cada módulo registra sus propias rutas REST bajo aiowc/v1, y su página de referencia las enumera junto a los ajustes que leen. Fuera de WordPress, se puede llegar a su cuenta de Empora con una clave de acceso y la API, con un asistente como Claude o ChatGPT, o con un webhook a su propio servidor, en todos los planes, también en el gratuito."
+  },
+  "home.dev.scope": {
+    "message": "Esas herramientas de la cuenta solo llegan a lo que usted marca: licencias, sitios, plan y facturación, y conexiones de tienda. Ninguna llega a su tienda, a sus clientes ni a sus pedidos."
+  },
+  "home.map.link.all": {
+    "message": "Solución de problemas, completa"
+  },
+  "home.map.link.support": {
+    "message": "Soporte y contacto"
+  },
+  "home.dev.link.index": {
+    "message": "Empora para desarrolladores"
+  },
+  "home.dev.link.rest": {
+    "message": "La API REST del plugin"
+  },
+  "home.dev.link.licence": {
+    "message": "La API de licencias"
+  },
+  "home.dev.link.webhooks": {
+    "message": "Webhooks"
+  },
+  "home.start.versions.label": {
+    "message": "Compruebe sus versiones"
+  },
+  "home.start.versions.text": {
+    "message": "WordPress, WooCommerce y PHP tienen un mínimo cada uno, y WordPress rechaza el plugin por debajo del suyo."
+  },
+  "home.start.install.label": {
+    "message": "Suba y active el plugin"
+  },
+  "home.start.install.text": {
+    "message": "Toma unos dos minutos en un sitio que ya usa WooCommerce."
+  },
+  "home.start.first.label": {
+    "message": "Active su primer módulo"
+  },
+  "home.start.first.text": {
+    "message": "El inicio rápido usa Filtros de producto, que es gratuito, y termina en la página de su propia tienda."
+  },
+  "home.start.licence.label": {
+    "message": "Agregue su clave de licencia"
+  },
+  "home.start.licence.text": {
+    "message": "Solo si compró un plan. La clave se escribe en Empora → Plan."
+  },
+  "home.start.settings.label": {
+    "message": "Termine los ajustes de cada módulo"
+  },
+  "home.start.settings.text": {
+    "message": "Todo lo que siga marcado como “todo” enlaza a la pantalla donde se completa."
+  },
+  "home.guides.reference.label": {
+    "message": "Todos los módulos y su plan más bajo"
+  },
+  "home.guides.reference.text": {
+    "message": "Una tabla con búsqueda y una página detrás de cada nombre."
+  },
+  "home.guides.filters.label": {
+    "message": "Configurar los filtros de producto"
+  },
+  "home.guides.filters.text": {
+    "message": "Deje que los clientes acoten una categoría por precio, atributo o valoración sin recargar la página."
+  },
+  "home.guides.pricing.label": {
+    "message": "Dar un descuento por comprar más"
+  },
+  "home.guides.pricing.text": {
+    "message": "Tramos de cantidad en el plan gratuito, y precios por rol o programados en uno de pago, con un ejemplo resuelto."
+  },
+  "home.guides.reviews.label": {
+    "message": "Reseñas, listas de deseos y comparador"
+  },
+  "home.guides.reviews.text": {
+    "message": "Tres módulos gratuitos que trabajan en las mismas páginas de producto."
+  },
+  "home.guides.giftCards.label": {
+    "message": "Tarjetas de regalo y puntos"
+  },
+  "home.guides.giftCards.text": {
+    "message": "Venda un saldo, reparta puntos y deje que el cliente gaste ambos en el pago."
+  },
+  "home.guides.importExport.label": {
+    "message": "Llevar productos de una tienda a otra"
+  },
+  "home.guides.importExport.text": {
+    "message": "Qué columnas lleva un archivo CSV o XML en cada plan y cómo escribir las más difíciles."
+  },
+  "home.guides.account.label": {
+    "message": "Moverse por su cuenta"
+  },
+  "home.guides.account.text": {
+    "message": "Claves de licencia, descargas, tiendas conectadas y facturación, página por página."
+  },
+  "home.guides.privacy.label": {
+    "message": "Qué sale de su sitio"
+  },
+  "home.guides.privacy.text": {
+    "message": "Cada dirección a la que puede llamar el plugin, cuándo lo hace y qué envía."
+  },
+  "home.guides.api.label": {
+    "message": "Leer su cuenta desde un script"
+  },
+  "home.guides.api.text": {
+    "message": "Licencias, sitios activados y conexiones de tienda con la API de Empora."
+  },
+  "home.guides.trouble.label": {
+    "message": "Arreglar un módulo que no aparece"
+  },
+  "home.guides.trouble.text": {
+    "message": "Un menú que falta, una licencia rechazada, una caché vieja y las demás causas habituales."
+  },
+  "home.faq.file.question": {
+    "message": "¿Dónde consigo el archivo del plugin?"
+  },
+  "home.faq.file.answer": {
+    "message": "En Descargas, dentro de su cuenta de Empora, que se abre gratis con Google. Buscar desde WordPress no lo encontrará, porque todavía no está en el directorio de WordPress.org. En su lugar, suba el ZIP."
+  },
+  "home.faq.file.more": {
+    "message": "Instalación, paso a paso"
+  },
+  "home.faq.activate.question": {
+    "message": "¿Mi tienda se verá distinta cuando lo active?"
+  },
+  "home.faq.activate.answer": {
+    "message": "No. Al activarlo se agrega un menú de Empora a su administración. Los clientes ven algo nuevo solo después de que usted active un módulo, y desactivarlo conserva sus datos."
+  },
+  "home.faq.activate.more": {
+    "message": "Cómo funciona activar un módulo"
+  },
+  "home.faq.staging.question": {
+    "message": "¿Puedo probarlo antes en un sitio de pruebas?"
+  },
+  "home.faq.staging.answer": {
+    "message": "Sí, y es buena idea. Allí los módulos gratuitos no necesitan licencia. Una clave de pago también funciona en pruebas, pero ocupa uno de los sitios de su plan hasta que la desactive."
+  },
+  "home.faq.staging.more": {
+    "message": "Límites de sitios y traslado de una licencia"
+  },
+  "home.faq.plan.question": {
+    "message": "¿Cómo sé qué plan necesita un módulo?"
+  },
+  "home.faq.plan.answer": {
+    "message": "Búsquelo en la referencia de módulos y lea la columna “Plan más bajo”. Todos los planes por encima de ese también lo incluyen."
+  },
+  "home.faq.plan.more": {
+    "message": "Abrir la referencia de módulos"
+  },
+  "home.faq.wrong.question": {
+    "message": "Algo no funciona. ¿Qué les envío?"
+  },
+  "home.faq.wrong.answer": {
+    "message": "Los pasos que siguió, qué ocurrió, la clave del módulo, sus versiones de WordPress, WooCommerce, PHP y Empora, y cualquier texto de error copiado completo. Diga si sigue ocurriendo con sus otros plugins desactivados."
+  },
+  "home.faq.wrong.more": {
+    "message": "Adónde escribir y qué incluir"
+  },
+  "aboutDeveloper.description": {
+    "message": "Ahsan Mahmood creó Empora para que una tienda WooCommerce funcionara con un solo plugin en vez de decenas, cada uno con su licencia y sus actualizaciones. Así nació."
+  },
+  "apps.pageTitle": {
+    "message": "Consiga Empora: el panel y la documentación"
+  },
+  "ecosystem.pageDescription": {
+    "message": "Empora es uno de los productos que Ahsan Mahmood crea en Zaions. Aquí están los demás, cada uno con una línea para quien lleva el sitio de una tienda y una página propia."
+  },
+  "home.heading": {
+    "message": "Documentación de Empora for WooCommerce"
+  },
+  "home.definition": {
+    "message": "Empora for WooCommerce es un plugin de WordPress que reúne {count} módulos para la tienda, {free} de ellos gratuitos, para que una tienda WooCommerce active los que necesita en vez de instalar veinte plugins."
+  },
+  "home.lead": {
+    "message": "Estas páginas muestran cómo instalarlo, elegir sus módulos y poner cada uno en marcha en su tienda."
+  },
+  "home.intro.title": {
+    "message": "Qué va a configurar"
+  },
+  "home.intro.reader.link": {
+    "message": "una página propia"
+  },
+  "home.intro.before.plans": {
+    "message": "planes y precios"
+  },
+  "home.intro.before.apps": {
+    "message": "todos los lugares donde conseguirlo"
+  },
+  "home.intro.before.compare": {
+    "message": "las páginas de comparación"
+  },
+  "home.start.title": {
+    "message": "Empiece aquí"
+  },
+  "home.guides.title": {
+    "message": "Guías más leídas"
+  },
+  "home.faq.title": {
+    "message": "Antes de instalar"
+  },
+  "home.title": {
+    "message": "Instalar y configurar Empora for WooCommerce"
+  },
+  "home.description": {
+    "message": "Configure Empora for WooCommerce: instale el plugin, active un módulo, agregue una clave de licencia y consulte los ajustes de los {count} módulos, gratuitos y de pago."
+  },
+  "home.intro.plugin": {
+    "message": "{product} es un solo plugin de WordPress con {count} módulos para una tienda, desde filtros de producto y listas de deseos hasta reglas de envío, suscripciones y facturas. Active los que necesite; el resto no carga nada. {free} módulos son gratuitos y funcionan sin licencia todo el tiempo que quiera. Los otros {paid} vienen con un plan de pago."
+  },
+  "home.intro.reader": {
+    "message": "Estas páginas son para quien hace la configuración: el dueño de la tienda, un desarrollador o una agencia. Cada módulo tiene {reference}, con sus ajustes y valores predeterminados, las rutas que agrega a WordPress y las tablas que crea. Cuando un módulo guarda un ajuste que todavía no usa, su página lo dice, y conviene leerlo antes de prometerle la función a un cliente."
+  },
+  "home.intro.before": {
+    "message": "Dos cosas que conviene saber antes. WooCommerce tiene que estar activo antes que Empora. Y sus pedidos y clientes se quedan en su propia base de datos de WordPress, salvo que active un módulo cuyo trabajo sea enviarlos a otro servicio. El sitio del producto tiene los {plans}, una página de aquí enumera {apps} y, si viene de otro plugin, empiece por {compare}."
+  },
+  "home.updated": {
+    "message": "Actualizado el {date} por {team}."
+  },
+  "sitemap.products.tag": {
+    "message": "zaions"
+  },
+  "sitemap.products.name": {
+    "message": "Productos de Zaions"
+  },
+  "sitemap.products.blurb": {
+    "message": "Una página por producto, escrita desde el lado de quien lleva el sitio de una tienda."
+  },
+  "sitemap.pageTitle": {
+    "message": "Mapa del sitio de la documentación de Empora"
   }
 }

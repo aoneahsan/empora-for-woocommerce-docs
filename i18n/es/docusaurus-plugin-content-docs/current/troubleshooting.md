@@ -1,7 +1,8 @@
 ---
 id: troubleshooting
-title: Solución de problemas
-description: Soluciones para los problemas comunes de Empora for WooCommerce. Activación, licencia, módulos que no aparecen, funciones que no se muestran en la tienda y caché.
+title: "Solución de problemas de Empora for WooCommerce"
+sidebar_label: "Solución de problemas"
+description: "Soluciones a los problemas habituales de Empora: falta el menú, un módulo premium aparece atenuado, una licencia no se activa, algo no se muestra en la tienda, y la caché."
 keywords:
   - empora troubleshooting
   - woocommerce plugin not working
@@ -22,7 +23,7 @@ import compatibility from '@site/src/data/compatibility.json';
 ## Un módulo premium aparece en gris o no aparece {#a-premium-module-is-greyed-out--missing}
 
 - No forma parte de su plan. Abra **Empora → Plan** y lea la lista de módulos autorizados: solo se desbloquean los módulos de la lista.
-- Si acaba de subir de plan, espere a la siguiente validación de la licencia o vuelva a cargar la página Licencia para actualizar la lista de módulos autorizados.
+- Si acaba de subir de plan, espere a la siguiente validación de la licencia o vuelva a cargar **Empora → Plan** para actualizar la lista de módulos autorizados.
 
 ## La licencia no se activa {#license-wont-activate}
 

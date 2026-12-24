@@ -1,7 +1,7 @@
 ---
 id: countdown-timer
 title: "Comptes à rebours des promotions"
-description: "Des comptes à rebours planifiés et des compteurs de stock bas sur les pages produit, boutique et panier de WooCommerce. Chaque compte à rebours a une vraie fin, et une offre en pourcentage est un vrai prix qui n’existe que pendant le décompte."
+description: "Des comptes à rebours et des compteurs de stock bas sur les pages produit, boutique et panier. Chacun a une vraie fin, et son prix promotionnel n’existe que pendant qu’il tourne."
 keywords:
   - woocommerce countdown timer
   - sale countdown

@@ -1,7 +1,8 @@
 ---
 id: addons
-title: "Complementos de produto"
-description: "Acrescente campos configuráveis a um produto, como o texto de uma gravação, uma mensagem de presente ou um arquivo enviado, cobre por eles no item e leve as respostas até o pedido."
+title: "Complementos de produto: campos com preço"
+sidebar_label: "Complementos de produto"
+description: "Peça em um produto o texto da gravação, um recado de presente ou um arquivo, some o preço de cada resposta ao item e leve-a do carrinho até o pedido finalizado."
 keywords:
   - woocommerce product addons
   - product custom fields
@@ -13,9 +14,11 @@ format: md
 
 Complementos de produto acrescenta campos extras a um produto (o texto de uma gravação, uma mensagem de presente, uma lista de acabamentos, um arquivo enviado) e leva as respostas do cliente pelo carrinho até o pedido concluído. Cada complemento pode ajustar o preço, então o campo é ao mesmo tempo uma pergunta e uma fonte de receita.
 
-Um complemento é global (oferecido em todos os produtos) ou direcionado a produtos e categorias específicos, com uma lista de exclusões. As respostas são capturadas no item do carrinho, reaplicadas a cada cálculo de totais, mostradas ao cliente no carrinho e gravadas no item do pedido quando a compra é finalizada.
+Um complemento é global (oferecido em todos os produtos) ou direcionado a produtos e categorias específicos, com uma lista de exclusões. As respostas são capturadas no item do carrinho, somadas ao preço dele uma única vez, mostradas ao cliente no carrinho e gravadas no item do pedido quando a compra é finalizada.
 
 Ele serve para lojas que vendem produtos configuráveis ou personalizados.
+
+Cada complemento é configurado separadamente. Para reaproveitar um grupo de campos em muitos produtos, veja [Opções de produto](/modules/reference/product-options); para dados que a loja preenche, e não o cliente, [Campos personalizados de produto](/modules/reference/custom-fields).
 
 ## Disponibilidade {#availability}
 
@@ -74,11 +77,11 @@ Uma opção específica pode ter o próprio ajuste, que é comparado com o valor
 
 ## Envios de arquivo {#uploads}
 
-Um complemento de arquivo envia para `/addons/upload`. O serviço recusa um arquivo maior que `max_file_size` e aceita `image/jpeg`, `image/png`, `image/gif`, `image/webp`, `application/pdf` e `text/plain`, além de qualquer outro tipo `image/*`. O tipo MIME é deduzido de novo a partir do nome do arquivo, em vez de ser aceito como veio no envio.
+O arquivo de um complemento vai junto com o formulário de adicionar ao carrinho e fica guardado na pasta de uploads deste mesmo site. Um arquivo maior que `max_file_size`, ou cujo conteúdo não seja JPEG, PNG, GIF, WebP ou PDF, é recusado com um aviso, e nada entra no carrinho.
 
-`allow_file_upload` é aplicado onde o formulário é desenhado: com a configuração desligada, o campo de um complemento `file` é **pulado por completo**, em vez de desabilitado, porque um campo desabilitado que também é obrigatório não tem como ser preenchido e bloquearia a finalização da compra. A rota confere a mesma configuração; veja a mudança registrada abaixo.
+`allow_file_upload` vale tanto na rota de envio quanto onde o formulário é desenhado: com a configuração desligada, o campo de um complemento `file` é **pulado por completo**, em vez de desabilitado, porque um campo desabilitado que também é obrigatório não tem como ser preenchido e bloquearia a finalização da compra.
 
-Quando a loja tem um armazenamento de arquivos conectado, o envio é entregue a ele pelo filtro `aiowc_fileshub_store_file` e pela action `aiowc_fileshub_store`; caso contrário, o arquivo é guardado pelo próprio `wp_handle_upload()` do WordPress. Os envios que nunca chegam a um pedido são excluídos pela tarefa de limpeza.
+Um arquivo que chega a um pedido é mantido, e o endereço dele fica no item do pedido. O que nunca chega a um pedido é excluído depois de 30 dias.
 
 ## Tela de administração {#admin-screen}
 
@@ -108,11 +111,12 @@ As duas leituras públicas têm limite de requisições em vez de ficarem livres
 | Hook | O que o módulo faz |
 | --- | --- |
 | `woocommerce_before_add_to_cart_button` | Desenha o formulário de complementos na página do produto. |
-| `woocommerce_add_cart_item_data` | Captura as respostas enviadas no item do carrinho. |
+| `woocommerce_add_to_cart_validation` | Recusa o produto até que os complementos obrigatórios sejam respondidos. |
+| `woocommerce_add_cart_item_data` | Captura as respostas e os arquivos enviados no item do carrinho. |
 | `woocommerce_get_cart_item_from_session` | Restaura essas respostas quando o carrinho é remontado a partir da sessão. |
-| `woocommerce_before_calculate_totals` | Aplica os ajustes de preço, com prioridade 20. |
+| `woocommerce_before_calculate_totals` | Soma os complementos ao preço da linha uma única vez, por meio de `CartPrice`. |
 | `woocommerce_get_item_data` | Mostra as respostas abaixo do item no carrinho e na finalização da compra. |
-| `woocommerce_checkout_create_order_line_item` | Grava as respostas e o valor cobrado na linha do pedido. |
+| `woocommerce_checkout_create_order_line_item` | Grava cada resposta no item do pedido, com o rótulo do complemento. |
 | `woocommerce_product_data_tabs` / `_panels` | Acrescenta o painel de complementos à tela de edição do produto. |
 
 **Shortcode** `[aiowc_addons_for product_id="123"]` imprime uma lista somente leitura dos complementos que valem para um produto. Ele não retorna nada quando falta o id ou quando nenhum complemento se aplica.
@@ -123,28 +127,25 @@ As duas leituras públicas têm limite de requisições em vez de ficarem livres
 | --- | --- |
 | `{prefix}aiowc_addons` | O próprio complemento: nome, rótulo, tipo de campo, indicadores de obrigatório e de global, direcionamento por produto e categoria com exclusões, preço, regras condicionais, ordem de exibição e indicador de ativo. |
 | `{prefix}aiowc_addon_options` | As escolhas de um complemento de seleção, de opção única ou de seleção múltipla: valor, rótulo, o ajuste de preço próprio e a ordem de exibição. |
-| `{prefix}aiowc_addon_values` | Uma linha por resposta capturada: o pedido e o item do pedido a que ela pertence, o complemento e o rótulo dele naquele momento, o valor e o preço aplicado. |
+| `{prefix}aiowc_addon_uploads` | Arquivos que ainda não estão em um pedido: o endereço e quando foram salvos. |
 
-Uma resposta guarda `addon_label` junto com o id do complemento, então renomear um complemento depois não reescreve o que os pedidos antigos dizem que foi comprado.
+O item do pedido guarda como texto o rótulo do complemento e a resposta, então renomear um complemento depois não reescreve o que os pedidos antigos dizem que foi comprado.
 
 ## Tarefas em segundo plano {#background-jobs}
 
 | Hook | Intervalo | O que faz |
 | --- | --- | --- |
-| `aiowc_addons_cleanup_uploads` | diário | Exclui os valores capturados com mais de 7 dias que nunca chegaram a um pedido e pede ao armazenamento que exclua o arquivo. |
+| `aiowc_addons_cleanup_uploads` | diária | Exclui arquivos com mais de 30 dias que nunca chegaram a um pedido. |
 
 ## Hooks de ação para integradores {#action-hooks-for-integrators}
 
 | Hook | Disparado quando |
 | --- | --- |
-| `aiowc_fileshub_store` | Um envio é entregue ao armazenamento de arquivos. |
-| `aiowc_fileshub_store_file` | Filtro: permite que o armazenamento assuma o envio e retorne a URL onde ele ficou guardado. |
-| `aiowc_fileshub_delete` | A tarefa de limpeza descarta um envio abandonado. |
 | `aiowc_track_event` | O módulo é ativado ou desativado, e depois de cada execução da limpeza. |
 
 ## Limites da licença {#entitlement-limits}
 
-`addons` é liberado por inteiro ou não é liberado, sem limite para o número de complementos, opções ou valores capturados. Os limites numéricos são configurações da loja (o tamanho do envio), além do limite de requisições nas duas leituras públicas.
+`addons` é liberado por inteiro ou não é liberado, sem limite para o número de complementos ou opções. Os limites numéricos são configurações da loja (o tamanho do envio), além do limite de requisições nas duas leituras públicas.
 
 ## Verificação de saúde {#health-check}
 
@@ -157,17 +158,4 @@ O módulo informa um aviso quando as tabelas dele estão faltando ou o WooCommer
   de leitura (`for-product`, `calculate-price`) agora recusam com `addons_disabled` enquanto a chave está desligada.
   As rotas de **administrador** continuam acessíveis de propósito: é por elas que o módulo volta a ser ligado, e uma
   chave que desligasse o próprio controle nunca mais poderia ser religada.
-- A retenção de 7 dias da tarefa de limpeza é uma constante dentro da tarefa, não uma configuração.
-
-## O que mudou em 13 de setembro de 2026 {#changed-on-2026-09-13}
-
-Esta página registrava antes que **`allow_file_upload` escondia o campo sem fechar a rota**, então uma requisição
-enviada direto para `/addons/upload` era aceita com a configuração desligada. Agora a configuração é conferida no
-callback de permissão da rota, que recusa com `addon_upload_disabled` antes de qualquer arquivo ser lido ou guardado.
-Ou seja, a própria rota passa a recusar o envio, e esconder o campo deixou de ser a única coisa entre a
-configuração e um envio.
-
-Uma versão anterior desta página, publicada no mesmo dia, registrava então que as duas rotas públicas de leitura
-continuavam respondendo com `enable_addons` desligado. Agora elas recusam com `addons_disabled`, pelo mesmo motivo: a
-chave do próprio módulo deve controlar o que o servidor responde, não só o que a loja desenha. As rotas de
-administrador ficam de fora de propósito.
+- A retenção de 30 dias da tarefa de limpeza é uma constante dentro da tarefa, não uma configuração.

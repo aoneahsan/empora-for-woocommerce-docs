@@ -1,7 +1,7 @@
 ---
 id: overview
 title: 模块概览
-description: Empora for WooCommerce 的完整模块目录：免费核心模块，以及涵盖店面、营销、配送、支付和后台自动化的高级模块。
+description: "一页看完 Empora 的全部模块：免费核心与高级模块，按店面、营销、配送、支付和管理分组。"
 keywords:
   - empora modules
   - woocommerce modules list
@@ -38,7 +38,7 @@ Empora 由一个个独立的**模块**组成。每个模块都是一项自成一
 
 ## 按领域浏览模块目录 {#the-catalogue-by-area}
 
-插件清单中的每个模块都在这里，分组方式与[模块参考](/modules/reference)相同。八个免费核心模块标有 **Free**；其余模块都需要包含它们的付费套餐。（各套餐具体包含哪些模块，显示在您的[许可证页面](/getting-started/activating-your-license)上。）
+插件清单中的每个模块都在这里，分组方式与[模块参考](/modules/reference)相同。八个免费核心模块标有 **Free**；其余模块都需要包含它们的付费套餐。（各套餐具体包含哪些模块，显示在 **Empora → 套餐**中，参见[激活您的许可证](/getting-started/activating-your-license)。）
 
 ### 店面与商品发现 {#storefront--discovery}
 

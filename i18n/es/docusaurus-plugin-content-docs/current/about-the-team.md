@@ -1,7 +1,7 @@
 ---
 id: about-the-team
 title: Acerca del equipo de Empora
-description: Quién hace Empora for WooCommerce, dónde están el producto y esta documentación, y cómo comunicarse con el equipo.
+description: "Quiénes hacen Empora for WooCommerce, dónde están el plugin, el panel y esta documentación, cómo escribir al equipo por correo y cómo proponer una corrección en estas páginas."
 keywords:
   - empora team
   - empora for woocommerce

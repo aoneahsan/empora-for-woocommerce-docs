@@ -1,7 +1,7 @@
 ---
 id: overview
 title: Resumen de los módulos
-description: El catálogo completo de módulos de Empora for WooCommerce. Los módulos del núcleo gratuito y los módulos premium para la tienda, el marketing, los envíos, los pagos y la automatización de la gestión interna.
+description: "Todo el catálogo de módulos de Empora de un vistazo: el núcleo gratuito y los módulos premium, agrupados por tienda, marketing, envíos, pagos y administración."
 keywords:
   - empora modules
   - woocommerce modules list
@@ -41,9 +41,7 @@ Los detalles están en [Núcleo gratuito](/modules/free-core).
 
 ## El catálogo por áreas {#the-catalogue-by-area}
 
-Todos los módulos del manifiesto del plugin, agrupados igual que en la [referencia de módulos](/modules/reference).
-Los ocho módulos del núcleo gratuito llevan la marca **Free**; todos los demás necesitan un plan de pago que los
-incluya. (La disponibilidad exacta por plan aparece en su [página de licencia](/getting-started/activating-your-license).)
+Todos los módulos del manifiesto del plugin, agrupados igual que en la [referencia de módulos](/modules/reference). Los ocho módulos del núcleo gratuito llevan la marca **Free**; todos los demás necesitan un plan de pago que los incluya. (La disponibilidad exacta por plan aparece en **Empora → Plan**; vea [Activar su licencia](/getting-started/activating-your-license).)
 
 ### Tienda y descubrimiento de productos {#storefront--discovery}
 

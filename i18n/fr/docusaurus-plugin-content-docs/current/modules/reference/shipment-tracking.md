@@ -1,7 +1,7 @@
 ---
 id: shipment-tracking
 title: "Suivi des expéditions"
-description: "Ajoutez des numéros de suivi aux commandes et montrez le lien de suivi aux clients dans les e-mails de commande, sur la page de remerciement et dans Mon compte."
+description: "Ajoutez à une commande WooCommerce le numéro de suivi du transporteur et montrez le lien au client dans les e-mails de commande, sur la page de remerciement et dans Mon compte."
 keywords:
   - woocommerce shipment tracking
   - tracking number

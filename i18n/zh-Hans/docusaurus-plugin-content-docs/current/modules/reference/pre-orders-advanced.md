@@ -1,7 +1,7 @@
 ---
 id: pre-orders-advanced
 title: "预售（高级版）"
-description: "在到货之前就开始销售：结账时收取定金，用独立的状态跟踪每笔预售，并在发售时收取尾款。"
+description: "在到货之前销售 WooCommerce 商品：结账时收取定金，用独立的状态跟踪每笔预购，发售时再收取余款。"
 keywords:
   - woocommerce pre-orders
   - deposit payment

@@ -1,6 +1,7 @@
 ---
 id: installation
-title: 安装
+title: "在 WordPress 上安装 Empora 插件"
+sidebar_label: "安装"
 description: 把插件 ZIP 上传到 WordPress，即可安装 Empora for WooCommerce。本页介绍系统要求、启用、插件会创建什么、更新和卸载。
 keywords:
   - install empora

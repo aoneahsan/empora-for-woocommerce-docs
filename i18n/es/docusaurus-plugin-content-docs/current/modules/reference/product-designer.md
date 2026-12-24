@@ -1,7 +1,7 @@
 ---
 id: product-designer
 title: "Diseñador de productos"
-description: "Deje que sus clientes personalicen un producto con texto e imágenes dentro de las áreas de impresión que usted define. El diseño pasa del carrito al pedido con una vista previa y un archivo de producción, guardados en la carpeta de subidas de WordPress de su sitio."
+description: "Los clientes colocan su texto y sus imágenes dentro de las áreas de impresión que usted define. El diseño pasa del carrito al pedido con una vista previa y un archivo de producción en su sitio."
 keywords:
   - woocommerce product designer
   - product personalisation

@@ -1,6 +1,7 @@
 ---
 id: auctions
-title: "Subastas"
+title: "Subastas: pujas automáticas, cerradas y reserva"
+sidebar_label: "Subastas"
 description: "Subastas estándar, con puja automática y a sobre cerrado, con precio de reserva y de compra inmediata, incrementos de puja por tramos, extensiones contra pujas de último momento, plazos de pago para el ganador y nueva publicación."
 keywords:
   - woocommerce auctions
@@ -18,6 +19,10 @@ Alrededor está la mecánica que necesita una subasta de verdad: un precio de re
 Cuando una subasta termina, se determina el ganador, se le da un plazo para pagar y se le envían recordatorios; si no paga, se le puede ofrecer una segunda oportunidad al segundo mejor postor y la subasta se puede volver a publicar.
 
 Está pensado para tiendas que venden mediante pujas.
+
+## Cómo llega una puja nueva a una página abierta {#how-a-new-bid-reaches-an-open-page}
+
+Con un servicio de notificaciones conectado (**Subastas → Ajustes → Actualizaciones en vivo**, compartido con [Chat en vivo](/modules/reference/livechat)), una puja aparece en todas las páginas abiertas de la subasta en un segundo, más o menos. Al servicio solo se le dice que la subasta cambió. Nunca recibe la puja ni quién la hizo. Sin un servicio, la página lee la subasta cuando un cliente la abre, vuelve a ella o hace una puja.
 
 ## Disponibilidad {#availability}
 

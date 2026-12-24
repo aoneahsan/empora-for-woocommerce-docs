@@ -1,7 +1,7 @@
 ---
 id: index
 title: Migrar de outro plugin para o Empora
-description: "Como migrar uma loja WooCommerce para o Empora a partir de 14 outros plugins e pacotes de plugins, com os preços lidos nas próprias páginas deles e datados."
+description: "Como levar uma loja WooCommerce para o Empora a partir de outros 14 plugins e pacotes: os preços de cada um, lidos nas próprias páginas e com data, e as tarefas que o Empora cobre."
 slug: /compare
 sidebar_position: 1
 ---

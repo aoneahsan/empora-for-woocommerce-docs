@@ -1,6 +1,7 @@
 ---
 id: assistants
-title: Assistentes
+title: "Claude e ChatGPT na sua conta do Empora"
+sidebar_label: "Assistentes"
 description: Conecte o Claude, o ChatGPT, o Claude Code ou o Cursor à sua conta do Empora, escolha o que cada um pode fazer e veja por que desconectar uma loja sempre espera o seu sim.
 sidebar_position: 4
 keywords:

@@ -19,6 +19,8 @@ Les lignes sont saisies à la main ou importées depuis un fichier CSV, la forme
 
 Il s’adresse aux boutiques dont les frais de port suivent un barème publié plutôt qu’une règle.
 
+Quand le coût dépend de conditions et non d’un palier, [Règles de livraison avancées](/modules/reference/advanced-shipping) est la méthode de livraison qui le décide par des règles.
+
 ## Disponibilité {#availability}
 
 | Élément | Valeur |

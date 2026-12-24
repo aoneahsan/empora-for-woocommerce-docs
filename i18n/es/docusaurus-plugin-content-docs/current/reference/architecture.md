@@ -1,7 +1,8 @@
 ---
 id: architecture
-title: Arquitectura
-description: Cómo está construido Empora for WooCommerce. El plugin de WordPress con su registro de módulos y su administración en React, la aplicación web de marketing y panel, y el backend de licencias y facturación en Laravel.
+title: "Cómo está hecho Empora: plugin, app y servidor"
+sidebar_label: "Arquitectura"
+description: "Cómo encajan las partes de Empora: el plugin de WordPress con su registro de módulos y su administración en React, la aplicación web del panel y el servidor Laravel de licencias y facturas."
 keywords:
   - empora architecture
   - woocommerce plugin architecture
@@ -59,6 +60,8 @@ Una aplicación **React 19 + Vite + TanStack Router** (`empora.aoneahsan.com`) q
 - Una página de herramientas que enlaza a las utilidades gratuitas de ZTools.
 
 Un contenedor de **Capacitor** empaqueta esta misma versión web en una aplicación de Android (el proyecto de Android está en el repositorio; la aplicación es una capa delgada sobre la experiencia web).
+
+Dentro funcionan dos paquetes nuestros: [Strata Storage](/ecosystem/strata-storage) guarda lo que la aplicación conserva en el navegador y en el teléfono, y [Capacitor Auth Manager](/ecosystem/capacitor-auth-manager) pone el botón de inicio de sesión con Google tras una sola llamada, en la web y en la aplicación para Android.
 
 ## 3. La API del backend {#3-the-backend-api}
 

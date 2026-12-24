@@ -1,7 +1,7 @@
 ---
 id: popups
 title: "弹窗与离开意图挽留"
-description: "显示带有独立内容、触发条件和定向规则的定向弹窗，并分别统计每个弹窗的展示次数和转化次数。"
+description: "在店面上显示带有您自己内容的弹窗，设置离开意图等触发条件和定向规则，并统计每个弹窗的展示和转化。"
 keywords:
   - woocommerce popups
   - exit intent

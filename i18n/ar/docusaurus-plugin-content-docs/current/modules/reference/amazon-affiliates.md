@@ -1,7 +1,7 @@
 ---
 id: amazon-affiliates
 title: "التسويق بالعمولة مع Amazon"
-description: "استيراد منتجات Amazon إلى WooCommerce بوصفها منتجات بالعمولة، مع معرّف التتبع الخاص بك، وعدد النقرات، وإفصاح Associates. وتتطلب مفاتيح Amazon Product Advertising API الخاصة بك، ومن دونها تعرض الوحدة «غير متصل»."
+description: "استيراد منتجات Amazon كمنتجات تسويق بالعمولة في WooCommerce، مع معرّف التتبع وعدد النقرات وبيان الإفصاح. ويلزم وجود مفاتيحك الخاصة لواجهة Product Advertising API."
 keywords:
   - woocommerce amazon affiliate
   - amazon associates woocommerce
@@ -20,6 +20,8 @@ format: md
 :::
 
 وهي وحدة مميزة، تُفعَّل من **Empora، ثم الوحدات** متى تضمّن ترخيصك `amazon-affiliates`؛ ويُنشئ تفعيلها جدول النقرات الخاص بها، ويجدول مهمتيها.
+
+تنقل هذه الروابط المتسوقين إلى Amazon. وللدفع لمن يجلبون المتسوقين إلى متجرك، راجع [تشغيل برنامجك الخاص للتسويق بالعمولة](/modules/reference/affiliates-advanced).
 
 ## الإتاحة {#availability}
 

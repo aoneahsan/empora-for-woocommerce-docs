@@ -1,7 +1,7 @@
 ---
 id: gift-cards-advanced
 title: "礼品卡与代金券"
-description: "一种更简单的礼品卡商品，支持品牌卡面设计、定时发送、部分兑换，以及可配置的金额限制。"
+description: "Empora 两个礼品卡模块中较小的一个：带品牌设计的礼品卡，可立即或在指定日期发送，可分次使用，金额限制由您设定。"
 keywords:
   - woocommerce gift vouchers
   - gift card designs

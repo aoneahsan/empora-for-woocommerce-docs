@@ -17,6 +17,8 @@ Il tient aussi sa propre table de règles de taxe selon la localisation, et expo
 
 Il s’adresse aux boutiques qui vendent à des professionnels, ou d’un pays de l’UE à l’autre, quand certains clients ne doivent pas payer de taxe et que la boutique doit pouvoir en justifier la raison.
 
+Le rapport mensuel ne couvre que les taxes. Les chiffres de vente, de clients et de stock se trouvent dans [Rapports et statistiques avancés](/modules/reference/reporting).
+
 ## Disponibilité {#availability}
 
 | Élément | Valeur |

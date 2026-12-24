@@ -1,6 +1,7 @@
 ---
 id: woocommerce-marketplace-extensions
-title: "从 WooCommerce.com 扩展（逐个购买）迁移到 Empora"
+title: "从 WooCommerce.com 扩展迁移"
+sidebar_label: "从 WooCommerce.com 扩展（逐个购买）迁移到 Empora"
 description: "WooCommerce.com 扩展（逐个购买）与 Empora 的区别、2026-12-22 从其页面读取的价格，以及把 WooCommerce 商店迁移过来的步骤。"
 sidebar_position: 3
 keywords:

@@ -1,7 +1,7 @@
 ---
 id: activating-your-license
 title: Activar su licencia
-description: Escriba y active una licencia premium de Empora para desbloquear los módulos premium, administrar los sitios conectados y entender lo que incluye cada plan.
+description: "Escriba y active una clave de licencia de Empora en su sitio WordPress para desbloquear los módulos premium de su plan, y gestione después los sitios donde esa clave está activa."
 keywords:
   - empora license
   - activate woocommerce license

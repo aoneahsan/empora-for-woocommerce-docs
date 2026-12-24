@@ -17,6 +17,8 @@ Las franjas son plantillas semanales, no filas con fecha: una franja dice “mar
 
 Está pensado para tiendas que hacen sus propias entregas y necesitan controlar cuándo.
 
+Fecha de entrega registra cuándo debe llegar un pedido, no dónde está el paquete. Para poner un transportista y un número de seguimiento en los correos del pedido y en la cuenta del cliente, agregue [Seguimiento de envíos](/modules/reference/shipment-tracking).
+
 ## Disponibilidad {#availability}
 
 | Elemento | Valor |

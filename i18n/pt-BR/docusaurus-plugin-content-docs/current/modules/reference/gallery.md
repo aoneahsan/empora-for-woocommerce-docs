@@ -1,7 +1,8 @@
 ---
 id: gallery
-title: "Galeria de produto"
-description: "Troque a galeria do produto por uma que aceita vídeos e itens em 360 graus, com ordem e texto alternativo próprios e um layout que você define por produto."
+title: "Galeria de produto: vídeo e visão em 360°"
+sidebar_label: "Galeria de produto"
+description: "Troque a galeria de produto do WooCommerce por uma que aceita vídeo e visão em 360 graus, com ordem e texto alternativo próprios e um layout escolhido para cada produto."
 keywords:
   - woocommerce product gallery
   - product video

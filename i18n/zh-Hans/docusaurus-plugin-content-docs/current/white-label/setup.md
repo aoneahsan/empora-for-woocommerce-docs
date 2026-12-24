@@ -1,7 +1,7 @@
 ---
 id: setup
 title: "设置白标部署"
-description: "付款之后，白标版 Empora 如何设置：您的域名、您的品牌、构建，以及部署提供的许可证文件。"
+description: "通过 Wise 转账付款后，白标版 Empora 如何准备：您提供域名和品牌，我们制作版本以及由您的安装提供的许可证文件。"
 slug: /white-label/setup
 sidebar_position: 3
 last_update:

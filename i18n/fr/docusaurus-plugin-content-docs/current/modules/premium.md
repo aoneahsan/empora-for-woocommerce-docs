@@ -1,7 +1,8 @@
 ---
 id: premium
-title: "Modules premium"
-description: "Les modules premium d’Empora for WooCommerce, débloqués par une licence payante : livraison avancée, paiements, taxes, stocks, modification groupée, import et export de tous les champs, rapports, abonnements, cartes cadeaux, récompenses et intégrations."
+title: "Les modules premium des formules payantes"
+sidebar_label: "Modules premium"
+description: "Ce qu’apporte une licence payante : livraison, paiements, taxes, stocks, modification groupée, import et export de tous les champs, rapports, abonnements, cartes cadeaux, points, etc."
 keywords:
   - woocommerce premium modules
   - woocommerce advanced shipping
@@ -23,7 +24,7 @@ Les principaux modules premium :
 
 ## Livraison avancée {#advanced-shipping}
 
-Des tarifs selon le poids, la destination ou des paliers, et une logique de livraison complexe qui va bien au-delà des tarifs forfaitaires et de la livraison gratuite intégrés à WooCommerce. Se combine avec **Livraison par grille tarifaire** et **Règles de livraison** pour un contrôle fin, et avec **Suivi des expéditions** pour savoir où en est chaque commande après l’achat.
+Des tarifs selon le poids, la destination ou des paliers, et une logique de livraison complexe qui va bien au-delà des tarifs forfaitaires et de la livraison gratuite intégrés à WooCommerce. Se combine avec **Livraison par grille tarifaire** et **Règles de livraison conditionnelles** pour un contrôle fin, et avec [**Suivi des expéditions**](/modules/reference/shipment-tracking) pour savoir où en est chaque commande après l’achat.
 
 ## Centre de paiements {#payments-hub}
 
@@ -35,7 +36,7 @@ Un calcul automatique des taxes et des aides au reporting fiscal, qui allègent 
 
 ## Stocks {#inventory}
 
-**Gestion avancée des stocks** (`inventory`) compte le stock par emplacement, et pas seulement par produit : stock réparti entre un magasin et un entrepôt, transferts entre emplacements avec leur propre cycle de vie, journal d’audit de chaque modification avec son motif, et e-mail quotidien d’alerte de stock bas. Ce module fait partie de la formule Professional. Les modules Alertes de retour en stock et Liste d’attente couvrent séparément les alertes destinées aux clients. Tout le détail : [Gestion avancée des stocks](/modules/reference/inventory).
+**Gestion avancée des stocks** (`inventory`) compte le stock par emplacement, et pas seulement par produit : stock réparti entre un magasin et un entrepôt, transferts entre emplacements avec leur propre cycle de vie, journal d’audit de chaque modification avec son motif, et e-mail quotidien d’alerte de stock bas. Ce module fait partie de la formule Professional. Les modules Alertes de retour en stock et Liste d’attente couvrent séparément les alertes destinées aux clients. Tout le détail : [Gestion avancée des stocks](/modules/reference/inventory). Pour trouver un produit en le scannant, voir [créer et scanner des codes-barres](/modules/reference/barcode).
 
 ## Modification groupée {#bulk-edit}
 
@@ -47,7 +48,7 @@ L’import et l’export sont eux-mêmes gratuits, avec les champs essentiels. U
 
 ## Rapports {#reports}
 
-Des statistiques qui vont au-delà de celles de WooCommerce : commandes par jour, meilleurs produits, synthèses des remboursements, widgets du tableau de bord et **rapports programmés par e-mail**, pour suivre les tendances sans vous connecter.
+Des statistiques qui vont au-delà de celles de WooCommerce : commandes par jour, meilleurs produits, synthèses des remboursements, widgets du tableau de bord et **rapports programmés par e-mail**, pour suivre les tendances sans vous connecter. La [page des rapports](/modules/reference/reporting) liste les onze types de rapport et dit ce qu’un export produit réellement.
 
 ## Modes de vente {#selling-models}
 
@@ -59,7 +60,7 @@ Des statistiques qui vont au-delà de celles de WooCommerce : commandes par jo
 | **Enchères** | Vente aux enchères. |
 | **Précommandes** | Vendre avant l’arrivée du stock. |
 | **Devis** | Parcours de demande de devis pour le B2B. |
-| **Téléchargements numériques** | Livraison améliorée des produits numériques. |
+| [**Téléchargements numériques**](/modules/reference/digital-downloads) | Un lien de téléchargement propre à chaque fichier d’une commande payée, avec une limite, une date d’expiration et un journal de chaque tentative. |
 
 ## Conversion et fidélisation {#conversion--loyalty}
 
@@ -70,18 +71,19 @@ Des statistiques qui vont au-delà de celles de WooCommerce : commandes par jo
 | **Porte-monnaie** (`wallet`) | Un solde de compte que les clients alimentent eux-mêmes et dépensent au paiement. |
 | **Avoir boutique** (`store_credit`) | Un solde émis par la boutique : geste commercial, dédommagement, avoir sur un retour. Le paiement affiche un seul solde combiné avec le Porte-monnaie et dépense d’abord l’avoir émis. |
 | **Coupons intelligents** | Logique de coupons avancée. |
-| **Liste d’attente / Alertes de stock** | Notifications de retour en stock. |
+| **Alertes de retour en stock**, **Liste d’attente de produits** | Préviennent les clients quand un produit peut de nouveau être acheté. |
 | **Paniers abandonnés** | Récupérer les paiements inachevés. |
-| **Programme de parrainage / Affiliation** | Croissance par le bouche-à-oreille. |
+| [**Programme de parrainage**](/modules/reference/referral-program) | Une récompense pour le client dont un proche passe commande. |
+| [**Affiliation**](/modules/reference/affiliates-advanced) | Une commission pour les partenaires qui vous envoient des commandes, que vous versez vous-même. |
 | **Pop-ups** | Campagnes sur le site, avec tests A/B. |
 
 ## Canaux et marketing {#channels--marketing}
 
-Automatisation des e-mails, Marketing et notifications par SMS, Messagerie WhatsApp Cloud, **Klaviyo**, **Instagram Shop**, **Google Listings & Ads**, **Flux Google Shopping**, Connexion par réseau social. Ils relient votre boutique aux canaux où se trouvent déjà vos clients.
+[E-mails et automatisations](/modules/reference/email-automation), [Marketing et notifications par SMS](/modules/reference/sms-advanced), [Messagerie WhatsApp Cloud](/modules/reference/whatsapp-advanced), **Klaviyo**, **Instagram Shop**, **Google Listings & Ads**, **Flux Google Shopping**, Connexion par réseau social. Ils relient votre boutique aux canaux où se trouvent déjà vos clients.
 
 ## Multiboutique et B2B {#multi-store--b2b}
 
-Multidevise, prix de gros, adhésions, gestion des vendeurs (places de marché multivendeurs), champs personnalisés, localisateur de magasins.
+Multidevise, [prix de gros](/modules/reference/wholesale), adhésions, gestion des vendeurs (places de marché multivendeurs), champs personnalisés, localisateur de magasins.
 
 :::tip
 Les modules exacts que votre licence débloque sont listés dans **Empora → Formule**. Si un module que vous attendiez reste masqué, vérifiez d’abord sur cette page qu’il fait bien partie de votre formule.

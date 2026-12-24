@@ -1,7 +1,7 @@
 ---
 id: what-you-get
 title: "ما يتضمنه ترخيص العلامة البيضاء"
-description: "جزآ Empora اللذان يمكن ترخيصهما تحت علامتك التجارية، إضافة WordPress وتطبيق لوحة التحكم على الويب، وما يغطيه كلٌّ منهما."
+description: "جزءا Empora اللذان يمكن ترخيصهما بعلامتك التجارية، إضافة WordPress وتطبيق الويب للوحة التحكم، وما يغطيه كل منهما، والتكاليف التي تبقى عليك."
 slug: /white-label/what-you-get
 sidebar_position: 2
 last_update:

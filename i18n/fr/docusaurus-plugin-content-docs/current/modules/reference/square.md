@@ -1,7 +1,8 @@
 ---
 id: square
-title: "Synchronisation avec Square"
-description: "Une synchronisation bidirectionnelle des stocks avec un établissement Square, connectée par OAuth, avec un webhook signé pour des mises à jour quasi en direct et l’actualisation automatique des jetons."
+title: "Synchronisation Square : un stock à jour"
+sidebar_label: "Synchronisation avec Square"
+description: "Connectez un point de vente Square par OAuth et gardez les stocks de WooCommerce et de Square identiques dans les deux sens, avec un webhook signé et un jeton renouvelé seul."
 keywords:
   - square woocommerce
   - square inventory sync

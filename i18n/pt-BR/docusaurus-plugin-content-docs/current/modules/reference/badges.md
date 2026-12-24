@@ -1,7 +1,7 @@
 ---
 id: badges
 title: "Selos e etiquetas de produto"
-description: "Mostre etiquetas de promoção, de novidade e de sem estoque sobre as imagens dos produtos, colocadas à mão ou por regras que uma tarefa em segundo plano reavalia em todo o catálogo."
+description: "Mostre etiquetas de Promoção, Novo e Esgotado sobre as imagens dos produtos do WooCommerce, postas à mão ou por regras que uma tarefa em segundo plano confere no catálogo."
 keywords:
   - woocommerce product badges
   - sale labels

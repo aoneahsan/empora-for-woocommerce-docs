@@ -2,7 +2,7 @@
 id: index
 title: 面向开发者的 Empora
 sidebar_label: 概览
-description: 通过脚本、Claude 或 ChatGPT，或者您自己的服务器，访问您的 Empora 许可证、网站激活记录、套餐和商店连接，并由双重验证登录保护账户。
+description: "通过脚本、Claude 或 ChatGPT，或您自己的服务器，访问您的 Empora 许可证、网站激活、套餐和商店连接，并由两步登录保护。"
 slug: /developers
 sidebar_position: 1
 keywords:

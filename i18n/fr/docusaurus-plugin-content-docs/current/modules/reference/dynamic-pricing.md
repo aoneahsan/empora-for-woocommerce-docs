@@ -1,7 +1,8 @@
 ---
 id: dynamic-pricing
-title: "Prix dynamiques"
-description: "Le moteur de prix du noyau gratuit : règles de prix des produits, remises sur le panier et cadeaux ajoutés automatiquement, avec conditions, limites d’utilisation et exclusivité."
+title: "Prix dynamiques : les règles gratuites"
+sidebar_label: "Prix dynamiques"
+description: "Le moteur de prix du noyau gratuit, trois outils en un : des règles qui changent le prix d’un produit, des remises sur tout le panier et des cadeaux ajoutés quand les conditions sont là."
 keywords:
   - woocommerce dynamic pricing
   - cart discount rules
@@ -16,6 +17,8 @@ Le module Prix dynamiques est l’un des huit modules du noyau gratuit. Il appli
 Ce sont trois mécanismes vraiment différents. Une règle de prix de produit filtre les accesseurs de prix de WooCommerce : le nouveau prix apparaît donc partout où un prix s’affiche (liste de la boutique, page produit, prix des variations, ligne du panier). Une remise sur le panier prend la forme de frais négatifs dans les totaux du panier. Une règle de cadeau place un produit dans le panier et l’y garde selon les conditions du module, pas celles du client.
 
 C’est le moteur de prix du noyau gratuit, disponible avec toutes les formules.
+
+Pour des paliers de quantité selon le rôle du client, avec badge de remise et cache des prix, le module premium [Règles de prix dynamiques](/modules/reference/dynamic-pricing-rules) va plus loin, sur le seul prix du produit.
 
 ## Disponibilité {#availability}
 

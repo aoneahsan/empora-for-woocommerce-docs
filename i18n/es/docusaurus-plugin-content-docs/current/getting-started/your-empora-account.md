@@ -31,6 +31,10 @@ notificaciones, los ajustes de apariencia y el cierre de sesión. La acción pri
 de la barra, al alcance del pulgar, y los cuadros de diálogo se abren como paneles que suben desde la parte inferior de
 la pantalla.
 
+## Cuando Empora le pide que actualice {#when-empora-asks-you-to-update}
+
+Si una corrección es importante, una pantalla completa explica el motivo y muestra un solo botón: **Actualizar ahora**. La nota de la versión explica [en qué se diferencian las actualizaciones urgentes y las normales](/changelog/update-screen-and-corrected-policies-2026-11-06).
+
 ## Un recorrido en cada página {#a-tour-on-every-page}
 
 Resumen, Licencia, Descargas, Tiendas, Borradores con IA, Facturación, Recomendaciones y Ajustes tienen un **botón de

@@ -15,6 +15,8 @@ El módulo Recuperación de carritos abandonados registra los carritos que los c
 
 Está pensado para las tiendas que quieren dar seguimiento a las compras que quedaron a medias sin agregar un servicio externo. La captura, la programación, el envío y la limpieza se ejecutan dentro de la propia instalación de WordPress de la tienda, y el correo sale por `wp_mail`.
 
+Envía recordatorios de carrito y nada más. Para escribir a los clientes después de otros eventos, como un primer pedido, un reembolso o un producto que vuelve a tener existencias, cree un flujo en [Correo y automatizaciones](/modules/reference/email-automation).
+
 ## Disponibilidad {#availability}
 
 | Elemento | Valor |

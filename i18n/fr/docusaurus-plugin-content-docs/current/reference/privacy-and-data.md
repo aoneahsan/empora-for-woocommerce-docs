@@ -1,7 +1,7 @@
 ---
 id: privacy-and-data
 title: "Confidentialité et traitement des données"
-description: "Exactement quelles données Empora for WooCommerce envoie, vers quels points de terminaison et dans quelles conditions, et ce qui ne quitte jamais votre site."
+description: "Ce que l’extension Empora envoie, où et quand : vérifications de licence, mises à jour en direct, intégrations que vous activez, et les données qui restent sur votre site."
 keywords:
   - empora privacy
   - woocommerce gdpr
@@ -13,6 +13,8 @@ sidebar_position: 5
 # Confidentialité et traitement des données
 
 Cette page reprend la déclaration de confidentialité de l’extension elle-même (la version de référence est livrée dans le `readme.txt` de l’extension et publiée sur [empora.aoneahsan.com/privacy](https://empora.aoneahsan.com/privacy)). Le principe : **les données de votre boutique restent sur votre site**, sauf si vous activez vous-même une intégration qui les envoie ailleurs.
+
+Les politiques ont été comparées au code le 6 novembre 2026 et corrigées. La note de version liste [ce que l’extension envoie et ce qu’elle n’a jamais envoyé](/changelog/update-screen-and-corrected-policies-2026-11-06).
 
 ## Ce qui ne quitte jamais votre site {#what-never-leaves-your-site}
 
@@ -26,13 +28,9 @@ Les données personnelles des clients, le détail des commandes, votre catalogue
 - **Pourquoi :** pour vérifier la licence et déterminer les modules premium que ce site peut activer.
 - **Pour refuser :** ne saisissez pas de clé de licence. Sans clé, l’extension ne fait aucun appel ici et le noyau gratuit fonctionne entièrement.
 
-## 2. Envoi de fichiers et de médias (fonctions premium uniquement) {#2-file--media-uploads-premium-features-only}
+## 2. Les fichiers restent sur votre site {#2-file--media-uploads-premium-features-only}
 
-- **Point de terminaison :** `https://fileshub.zaions.com`
-- **De quoi il s’agit :** FilesHub, un **produit associé exploité par Zaions**, la même organisation qui publie Empora, et non un fournisseur tiers. Il conserve les médias qu’un module premium génère ou qu’un administrateur envoie.
-- **Quand :** uniquement quand un administrateur utilise une fonction qui envoie des médias : factures PDF, images de cartes cadeaux ou pièces jointes d’import et d’export. Rien n’est envoyé avec le noyau gratuit, et rien n’est envoyé en arrière-plan.
-- **Données envoyées :** le fichier que vous choisissez d’envoyer, plus un jeton d’authentification qui identifie le site. Aucune fiche client et aucune donnée de commande ne passent par ce chemin.
-- **Pour refuser :** n’activez pas les modules premium qui envoient des fichiers. Ils sont désactivés par défaut.
+Les factures que crée l’extension et les fichiers que les acheteurs joignent à un produit sont conservés dans le dossier des téléversements de votre propre site. L’extension n’envoie aucun fichier, ni à nous ni à un service de stockage.
 
 ### Les pages marque blanche et de vérification du site web {#the-websites-white-label-and-verify-pages}
 
@@ -49,6 +47,7 @@ Elles restent désactivées tant que vous n’activez pas le module et ne config
 | Google Listings & Ads | Google | Synchronisation du flux de produits. |
 | Taux du multidevise | exchangerate-api.com / openexchangerates.org | Uniquement la liste des codes de devise, aucune donnée de la boutique. |
 | Connexion par réseau social | Fournisseurs OAuth | Échange OAuth standard, quand un client choisit ce mode de connexion. |
+| Mises à jour en direct | Pusher Channels, Ably ou votre serveur Soketi | Un signal indiquant qu’une conversation ou une vente aux enchères a changé : aucun message, aucune enchère, aucun nom. Le navigateur du visiteur s’y connecte, le service voit donc son adresse IP. |
 | SMS | Twilio (etc.) | Corps du message et numéro du destinataire, uniquement quand les SMS sont activés. |
 
 ## 4. Télémétrie et statistiques d’utilisation {#4-telemetry--analytics}

@@ -1,7 +1,7 @@
 ---
 id: what-you-get
 title: "O que uma licença white-label inclui"
-description: "As duas partes do Empora que você pode licenciar com a sua marca, o plugin do WordPress e o aplicativo web do painel, e o que cada uma cobre."
+description: "As duas partes do Empora que você pode licenciar com a sua marca, o plugin de WordPress e o painel na web, o que cada uma cobre e os custos que continuam com você."
 slug: /white-label/what-you-get
 sidebar_position: 2
 last_update:

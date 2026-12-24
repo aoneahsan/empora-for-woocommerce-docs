@@ -1,7 +1,8 @@
 ---
 id: license-api
-title: API de licenças
-description: Os endpoints de ativação, validação e desativação de licença que o plugin do Empora para WordPress usa para liberar os módulos premium.
+title: "API de licenças: como o plugin é ativado"
+sidebar_label: "API de licenças"
+description: "As rotas de licença que o plugin Empora chama para ativar, conferir e liberar um site, como uma chave se vincula à URL de um site e quais módulos cada resposta libera."
 keywords:
   - empora license api
   - license activation endpoint
@@ -52,7 +53,7 @@ A resposta traz uma **lista de módulos liberados**: o conjunto de ids dos módu
 
 ## Contagem de sites {#site-counting}
 
-A ativação vincula a licença à **URL do seu site**. Cada site ativo conta no `maxSites` do plano. Para levar uma licença para um site novo, desative um antigo (pela página Licença do plugin ou pelo painel da sua conta) para liberar uma vaga.
+A ativação vincula a licença à **URL do seu site**. Cada site ativo conta no `maxSites` do plano. Para levar uma licença para um site novo, desative um antigo (pela tela **Plano** do plugin ou pelo painel da sua conta) para liberar uma vaga.
 
 ## Comportamento em caso de falha {#failure-behaviour}
 

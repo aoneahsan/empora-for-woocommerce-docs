@@ -1,7 +1,8 @@
 ---
 id: troubleshooting
-title: 问题排查
-description: Empora for WooCommerce 常见问题的解决方法：启用、许可证、模块不显示、店面显示和缓存。
+title: "Empora for WooCommerce 问题排查"
+sidebar_label: "问题排查"
+description: "Empora 常见问题的解决办法：找不到 Empora 菜单、高级模块呈灰色、许可证无法激活、功能没有显示在店面上，以及缓存。"
 keywords:
   - empora troubleshooting
   - woocommerce plugin not working
@@ -22,7 +23,7 @@ import compatibility from '@site/src/data/compatibility.json';
 ## 高级模块显示为灰色或不见了 {#a-premium-module-is-greyed-out--missing}
 
 - 该模块不在您的套餐中。打开 **Empora → 套餐**查看权益列表：只有列出的模块才会解锁。
-- 如果您刚刚升级，请等待下一次许可证验证，或重新加载“许可证”页面来刷新权益。
+- 如果您刚刚升级，请等待下一次许可证验证，或重新加载 **Empora → 套餐**来刷新权益。
 
 ## 许可证无法激活 {#license-wont-activate}
 

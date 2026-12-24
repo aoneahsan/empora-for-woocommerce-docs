@@ -1,7 +1,7 @@
 ---
 id: qa
 title: "Questions-réponses sur les produits"
-description: "Permettez aux acheteurs de poser des questions sur une page produit, et à la boutique ou aux autres clients d’y répondre, le tout conservé dans des tables dédiées plutôt que sous forme de commentaires."
+description: "Les clients posent une question sur la page d’un produit WooCommerce, et la boutique ou d’autres clients y répondent, dans des tables dédiées et non sous forme de commentaires."
 keywords:
   - woocommerce product questions
   - product q and a

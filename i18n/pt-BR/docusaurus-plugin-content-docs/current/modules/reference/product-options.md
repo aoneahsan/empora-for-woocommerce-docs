@@ -1,7 +1,8 @@
 ---
 id: product-options
-title: "Opções de produto"
-description: "Conjuntos de opções reutilizáveis, ligados a produtos, categorias ou tags, com lógica condicional, envio de arquivos e preço fixo, percentual ou por fórmula."
+title: "Opções de produto: conjuntos reutilizáveis"
+sidebar_label: "Opções de produto"
+description: "Um conjunto de opções, como Gravação ou Moldura, atribuído a muitos produtos, categorias ou tags, com campos condicionais, arquivos e preços fixos ou por fórmula."
 keywords:
   - woocommerce product options
   - option sets

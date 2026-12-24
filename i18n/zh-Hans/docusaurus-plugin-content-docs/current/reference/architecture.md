@@ -1,7 +1,8 @@
 ---
 id: architecture
-title: 架构
-description: Empora for WooCommerce 的构建方式：带有模块注册表和 React 管理界面的 WordPress 插件、官网与控制面板网页应用，以及基于 Laravel 的许可证和账单后端。
+title: "Empora 的构成：插件、应用与服务器"
+sidebar_label: "架构"
+description: "Empora 各部分如何配合：带有模块注册表和 React 管理界面的 WordPress 插件、控制面板网页应用，以及负责许可证和账单的 Laravel 服务器。"
 keywords:
   - empora architecture
   - woocommerce plugin architecture
@@ -59,6 +60,8 @@ flowchart LR
 - 一个工具页面，链接到 ZTools 上的免费实用工具。
 
 **Capacitor** 封装层把同一份网页构建打包成 Android 应用（Android 项目已提交到代码库；这个应用只是网页体验外面的一层薄封装）。
+
+其中用到了我们自己的两个软件包：[Strata Storage](/ecosystem/strata-storage) 保存应用在浏览器和手机上留存的数据，[Capacitor Auth Manager](/ecosystem/capacitor-auth-manager) 则让网页和 Android 应用只需一次调用就能使用 Google 登录按钮。
 
 ## 3. 后端 API {#3-the-backend-api}
 

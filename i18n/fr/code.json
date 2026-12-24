@@ -371,9 +371,55 @@
   "feed.category.modules": {
     "message": "modules"
   },
-  "languageSwitch.footer.prefix": {
-    "message": "Langue :",
-    "description": "Read aloud before the current language on the footer language button"
+  "plans.limit.products": {
+    "message": "Produits"
+  },
+  "plans.limit.orders": {
+    "message": "Commandes"
+  },
+  "plans.limit.customers": {
+    "message": "Clients"
+  },
+  "plans.price.free": {
+    "message": "Gratuit",
+    "description": "The price cell of a plan that costs nothing"
+  },
+  "plans.price.perMonth": {
+    "message": "{price}/mois"
+  },
+  "plans.limit.unlimited": {
+    "message": "Illimité"
+  },
+  "plans.limit.notIncluded": {
+    "message": "Non inclus"
+  },
+  "plans.sites.unlimited": {
+    "message": "Sites illimités"
+  },
+  "plans.sites.count": {
+    "message": "1 site|{count} sites",
+    "description": "Plural forms joined by |, in the order of the language’s plural categories; {count} is a number"
+  },
+  "plans.table.plan": {
+    "message": "Formule"
+  },
+  "plans.table.price": {
+    "message": "Prix"
+  },
+  "plans.table.modules": {
+    "message": "Modules inclus"
+  },
+  "plans.table.sites": {
+    "message": "Sites"
+  },
+  "plans.table.importExport": {
+    "message": "Import/export"
+  },
+  "plans.importExport.core": {
+    "message": "Champs de base"
+  },
+  "plans.importExport.every": {
+    "message": "Tous les champs"
   },
   "modules.category.discovery": {
     "message": "Vitrine et découverte"
@@ -449,80 +495,9 @@
   "modules.status.notInRelease": {
     "message": "Absent de la 1.0"
   },
-  "plans.limit.products": {
-    "message": "Produits"
-  },
-  "plans.limit.orders": {
-    "message": "Commandes"
-  },
-  "plans.limit.customers": {
-    "message": "Clients"
-  },
-  "plans.price.free": {
-    "message": "Gratuit",
-    "description": "The price cell of a plan that costs nothing"
-  },
-  "plans.price.perMonth": {
-    "message": "{price}/mois"
-  },
-  "plans.limit.unlimited": {
-    "message": "Illimité"
-  },
-  "plans.limit.notIncluded": {
-    "message": "Non inclus"
-  },
-  "plans.sites.unlimited": {
-    "message": "Sites illimités"
-  },
-  "plans.sites.count": {
-    "message": "1 site|{count} sites",
-    "description": "Plural forms joined by |, in the order of the language’s plural categories; {count} is a number"
-  },
-  "plans.table.plan": {
-    "message": "Formule"
-  },
-  "plans.table.price": {
-    "message": "Prix"
-  },
-  "plans.table.modules": {
-    "message": "Modules inclus"
-  },
-  "plans.table.sites": {
-    "message": "Sites"
-  },
-  "plans.table.importExport": {
-    "message": "Import/export"
-  },
-  "plans.importExport.core": {
-    "message": "Champs de base"
-  },
-  "plans.importExport.every": {
-    "message": "Tous les champs"
-  },
-  "platforms.web.name": {
-    "message": "Tableau de bord Empora"
-  },
-  "platforms.web.title": {
-    "message": "Votre compte Empora"
-  },
-  "platforms.web.text": {
-    "message": "Votre formule, vos licences et les modules que vous activez sur votre boutique WooCommerce, dans un seul tableau de bord."
-  },
-  "platforms.web.cta": {
-    "message": "Ouvrir le tableau de bord"
-  },
-  "platforms.docs.name": {
-    "message": "Documentation"
-  },
-  "platforms.docs.title": {
-    "message": "Cette documentation"
-  },
-  "platforms.docs.text": {
-    "message": "L’installation, un démarrage rapide et une page pour chacun des {count} modules.",
-    "description": "{count} is the number of modules in the catalogue"
-  },
-  "platforms.docs.cta": {
-    "message": "Lire la documentation"
+  "languageSwitch.footer.prefix": {
+    "message": "Langue :",
+    "description": "Read aloud before the current language on the footer language button"
   },
   "sitemap.group.guides.name": {
     "message": "Guides"
@@ -972,6 +947,31 @@
     "message": "réglages, configuration, activer, désactiver",
     "description": "Search words for this page, comma-separated"
   },
+  "platforms.web.name": {
+    "message": "Tableau de bord Empora"
+  },
+  "platforms.web.title": {
+    "message": "Votre compte Empora"
+  },
+  "platforms.web.text": {
+    "message": "Votre formule, vos licences et les modules que vous activez sur votre boutique WooCommerce, dans un seul tableau de bord."
+  },
+  "platforms.web.cta": {
+    "message": "Ouvrir le tableau de bord"
+  },
+  "platforms.docs.name": {
+    "message": "Documentation"
+  },
+  "platforms.docs.title": {
+    "message": "Cette documentation"
+  },
+  "platforms.docs.text": {
+    "message": "L’installation, un démarrage rapide et une page pour chacun des {count} modules.",
+    "description": "{count} is the number of modules in the catalogue"
+  },
+  "platforms.docs.cta": {
+    "message": "Lire la documentation"
+  },
   "blogList.dateRange": {
     "message": "du {first} au {last}",
     "description": "The first and last post dates a list page covers"
@@ -1130,10 +1130,6 @@
     "message": "Tags :",
     "description": "The label alongside a tag list"
   },
-  "theme.AnnouncementBar.closeButtonAriaLabel": {
-    "message": "Fermer",
-    "description": "The ARIA label for close button of announcement bar"
-  },
   "theme.admonition.caution": {
     "message": "attention",
     "description": "The default label used for the Caution admonition (:::caution)"
@@ -1157,6 +1153,10 @@
   "theme.admonition.warning": {
     "message": "attention",
     "description": "The default label used for the Warning admonition (:::warning)"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "Fermer",
+    "description": "The ARIA label for close button of announcement bar"
   },
   "theme.blog.sidebar.navAriaLabel": {
     "message": "Articles récents du blog",
@@ -1190,6 +1190,10 @@
     "message": "Sur cette page",
     "description": "The label used by the button on the collapsible TOC component"
   },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "Une minute de lecture|{readingTime} minutes de lecture",
+    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
   "theme.blog.post.readMore": {
     "message": "Lire la suite",
     "description": "The label used in blog post item excerpts to link to full blog posts"
@@ -1198,9 +1202,9 @@
     "message": "En savoir plus sur {title}",
     "description": "The ARIA label for the link to full blog posts from excerpts"
   },
-  "theme.blog.post.readingTime.plurals": {
-    "message": "Une minute de lecture|{readingTime} minutes de lecture",
-    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "Activer/désactiver le retour à la ligne",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
   },
   "theme.CodeBlock.copy": {
     "message": "Copier",
@@ -1213,10 +1217,6 @@
   "theme.CodeBlock.copyButtonAriaLabel": {
     "message": "Copier le code",
     "description": "The ARIA label for copy code blocks button"
-  },
-  "theme.CodeBlock.wordWrapToggle": {
-    "message": "Activer/désactiver le retour à la ligne",
-    "description": "The title attribute for toggle word wrapping button of code block lines"
   },
   "theme.docs.breadcrumbs.home": {
     "message": "Page d’accueil",
@@ -1352,5 +1352,647 @@
   "theme.tags.tagsPageTitle": {
     "message": "Tags",
     "description": "The title of the tag list page"
+  },
+  "feed.pageTitle": {
+    "message": "Flux des notes de version d’Empora"
+  },
+  "home.hour.heading": {
+    "message": "Votre première heure, dans l’ordre"
+  },
+  "home.hour.intro": {
+    "message": "La liste ci-dessus nomme les pages. Voici le même parcours raconté d’une traite, avec ce que vous devez voir à chaque étape, pour savoir tôt si quelque chose s’est mal passé."
+  },
+  "home.hour.versions.title": {
+    "message": "Avant de téléverser quoi que ce soit"
+  },
+  "home.hour.versions.body": {
+    "message": "Dans WordPress, ouvrez Outils → Santé du site → Informations et notez trois versions. Empora a besoin de WordPress {wp}, PHP {php} et WooCommerce {wc} ou plus récents. WordPress refuse lui-même une extension dont le minimum de WordPress ou de PHP n’est pas atteint, et dit pourquoi : une activation qui échoue est donc presque toujours une question de version."
+  },
+  "home.hour.versions.more": {
+    "message": "Configuration requise et compatibilité"
+  },
+  "home.hour.upload.title": {
+    "message": "Téléversez le ZIP"
+  },
+  "home.hour.upload.body": {
+    "message": "Connectez-vous à votre compte Empora avec Google et téléchargez le ZIP depuis Téléchargements. Dans WordPress, allez dans Extensions → Ajouter → Téléverser une extension, choisissez le fichier, cliquez sur Installer maintenant, puis sur Activer. Un menu Empora apparaît avec Accueil, Modules, Réglages, Rapports et Formule. Votre boutique reste exactement la même, car activer l’extension n’active aucun module."
+  },
+  "home.hour.upload.more": {
+    "message": "Installation"
+  },
+  "home.hour.home.title": {
+    "message": "Lisez l’écran Accueil"
+  },
+  "home.hour.home.body": {
+    "message": "Accueil montre l’état de votre licence (Free ou le nom de votre formule), les modules actifs et les Cartes du tableau de bord. Une carte marquée todo est une étape obligatoire qui reste à faire. Elle renvoie à l’écran où la terminer et passe à ok une fois l’étape faite. Sur une installation neuve, lisez les cartes avant d’activer quoi que ce soit."
+  },
+  "home.hour.module.title": {
+    "message": "Activez un module gratuit"
+  },
+  "home.hour.module.body": {
+    "message": "Allez dans Empora → Modules et activez Filtres de produits, qui fait partie du noyau gratuit. Ses hooks et ses routes REST sont enregistrés aussitôt. Ouvrez ensuite Empora → Réglages, choisissez l’onglet Filtres de produits, cochez les types de filtres voulus (prix, attribut, catégorie ou note) et enregistrez."
+  },
+  "home.hour.module.more": {
+    "message": "Le démarrage rapide en cinq minutes"
+  },
+  "home.hour.shop.title": {
+    "message": "Vérifiez sur la boutique"
+  },
+  "home.hour.shop.body": {
+    "message": "Ouvrez une page de boutique ou de catégorie dans une fenêtre privée. Les filtres doivent apparaître et réduire la liste sans recharger toute la page. Sinon, les deux causes habituelles sont un cache de page complète qui sert un ancien balisage et un thème qui remplace les modèles WooCommerce. La liste plus bas dit où chercher dans chaque cas."
+  },
+  "home.hour.next.title": {
+    "message": "Puis ajoutez le suivant"
+  },
+  "home.hour.next.body": {
+    "message": "Avec un module qui marche, vous savez que l’extension se porte bien chez votre hébergeur. Ajoutez le suivant de la même façon, un par un : si quelque chose change sur la boutique, vous saurez lequel en est la cause. Si vous avez acheté une formule, connectez maintenant la clé de licence, comme l’explique plus bas la section sur les deux versions."
+  },
+  "home.hour.next.more": {
+    "message": "Régler les modules"
+  },
+  "home.fits.heading": {
+    "message": "Comment les pièces s’assemblent"
+  },
+  "home.fits.intro": {
+    "message": "Trois choses portent le nom d’Empora, et une seule fonctionne sur votre serveur."
+  },
+  "home.fits.plugin.title": {
+    "message": "L’extension, sur votre site"
+  },
+  "home.fits.plugin.body": {
+    "message": "L’extension est la partie que vous installez. Chaque fonction est un module tenu dans un seul registre : activer ou désactiver un module, c’est le registre qui ajoute ou retire ses hooks, ses routes et ce qu’il affiche sur la boutique. Les réglages de chaque module sont réunis dans une seule option WordPress, et les écrans d’administration sont une application React qui dialogue avec les routes REST de l’extension, sous aiowc/v1."
+  },
+  "home.fits.account.title": {
+    "message": "Votre compte, dans le navigateur"
+  },
+  "home.fits.account.body": {
+    "message": "C’est dans votre compte, sur empora.aoneahsan.com, que vous vous connectez, téléchargez le ZIP, choisissez ou changez de formule, copiez les clés de licence, libérez un site et reliez des boutiques à la Vue d’ensemble. C’est le même compte sur un ordinateur et sur un téléphone."
+  },
+  "home.fits.account.more": {
+    "message": "Votre compte Empora"
+  },
+  "home.fits.server.title": {
+    "message": "Le serveur de licences"
+  },
+  "home.fits.server.body": {
+    "message": "Le serveur de licences délivre et vérifie les clés, et répond aux recherches de mises à jour de la version premium. C’est lui qui décide quels modules une clé autorise : l’extension demande, elle ne décide pas. Vos commandes, vos clients et vos produits ne lui sont jamais envoyés."
+  },
+  "home.fits.server.more": {
+    "message": "L’architecture, en schéma"
+  },
+  "home.fits.outro": {
+    "message": "L’extension n’envoie ni statistiques d’usage ni rapports d’erreur. Les seuls appels qu’elle fait d’elle-même sont la vérification de la licence et celle des mises à jour, et seulement une fois une clé saisie ; tous les autres viennent d’une fonction ou d’une intégration que vous avez vous-même activée."
+  },
+  "home.builds.heading": {
+    "message": "Deux versions et une clé de licence"
+  },
+  "home.builds.intro": {
+    "message": "Il y a deux fichiers ZIP et une clé de licence, et les confondre explique l’essentiel des problèmes de la première semaine."
+  },
+  "home.builds.free.title": {
+    "message": "La version gratuite"
+  },
+  "home.builds.free.body": {
+    "message": "Elle contient les {free} modules gratuits et rien d’autre. Elle n’a pas besoin de clé et ne fait aucun appel de licence. Tant qu’Empora n’est pas sur WordPress.org, vous la mettez à jour en téléversant le ZIP plus récent par-dessus la copie installée ; WordPress remplace les fichiers de l’extension et garde vos réglages et vos données."
+  },
+  "home.builds.premium.title": {
+    "message": "La version premium"
+  },
+  "home.builds.premium.body": {
+    "message": "Elle contient les {count} modules et l’outil de mise à jour, qui propose les nouvelles versions dans Tableau de bord → Mises à jour, comme toute autre extension. La téléverser n’active rien en soi. Ce sont votre clé de licence et la réponse du serveur de licences, et non le fichier, qui décident des modules premium que vous pouvez activer."
+  },
+  "home.builds.connect.title": {
+    "message": "Connecter la clé"
+  },
+  "home.builds.connect.body": {
+    "message": "Allez dans Empora → Formule, collez la clé dans Clé API et cliquez sur Connecter la licence. La carte Licence affiche alors le nom de la formule, le nombre maximal de sites et la liste des droits : exactement les modules premium que cette clé autorise. Un module premium absent de cette liste reste grisé dans la grille Modules."
+  },
+  "home.builds.connect.more": {
+    "message": "Activer votre licence"
+  },
+  "home.builds.checks.title": {
+    "message": "Ce qui se passe entre deux vérifications"
+  },
+  "home.builds.checks.body": {
+    "message": "L’extension revérifie la clé toutes les 12 heures environ. Si le serveur de licences est injoignable, le site garde ses modules premium au plus 72 heures après la dernière vérification réussie, puis les désactive jusqu’à ce que le serveur réponde à nouveau. Si le serveur répond non, parce que la clé a été libérée ou que la formule a pris fin, ils se désactivent dès cette vérification. Les modules gratuits ne sont jamais concernés et continuent de fonctionner."
+  },
+  "home.builds.sites.title": {
+    "message": "Déplacer une clé vers un autre site"
+  },
+  "home.builds.sites.body": {
+    "message": "Une clé compte tous les sites où elle est connectée, copies de test comprises. Pour la déplacer, libérez d’abord l’ancien site : Empora → Formule → Déconnecter la licence sur ce site, ou désactivez-le dans la liste des sites connectés de votre compte. Connectez ensuite la clé sur le nouveau."
+  },
+  "home.choosing.heading": {
+    "message": "Choisir ce que vous activez"
+  },
+  "home.choosing.intro": {
+    "message": "La grille Modules regroupe les {count} modules selon la partie de la boutique qu’ils changent. Lire les groupes va plus vite que lire toute la liste depuis le début."
+  },
+  "home.choosing.storefront.title": {
+    "message": "Vitrine et découverte"
+  },
+  "home.choosing.storefront.body": {
+    "message": "Filtres, recherche, badges, comparateur, listes de souhaits, avis, recommandations et balisage SEO. Cinq des modules gratuits sont ici : une nouvelle boutique peut déjà faire beaucoup dans ce groupe sans clé."
+  },
+  "home.choosing.products.title": {
+    "message": "Les produits et ce qui les compose"
+  },
+  "home.choosing.products.body": {
+    "message": "Réservations et locations, lots, suppléments et options, champs personnalisés, variations, abonnements et adhésions. Ils changent la façon de configurer et d’acheter un produit : essayez donc chacun d’abord sur un produit de test."
+  },
+  "home.choosing.pricing.title": {
+    "message": "Prix et promotions"
+  },
+  "home.choosing.pricing.body": {
+    "message": "Prix dynamiques, règles de quantité, prix de gros, plusieurs devises, demandes de devis et enchères. Les paliers de quantité de Prix dynamiques sont gratuits ; les prix par rôle et programmés demandent une formule payante."
+  },
+  "home.choosing.pricing.more": {
+    "message": "Les prix dynamiques, avec un exemple chiffré"
+  },
+  "home.choosing.checkout.title": {
+    "message": "Panier, paiement et commandes"
+  },
+  "home.choosing.checkout.body": {
+    "message": "Récupération des paniers abandonnés, champs supplémentaires au paiement, dates et créneaux de livraison, paiement en plusieurs étapes, factures PDF et bordereaux d’expédition, précommandes et retours."
+  },
+  "home.choosing.shipping.title": {
+    "message": "Livraison et préparation"
+  },
+  "home.choosing.shipping.body": {
+    "message": "Règles de livraison par condition ou par grille tarifaire, suivi des expéditions et dropshipping."
+  },
+  "home.choosing.marketing.title": {
+    "message": "Marketing et fidélité"
+  },
+  "home.choosing.marketing.body": {
+    "message": "Automatisations d’e-mails, cartes cadeaux, avoir boutique, points, parrainage, affiliation, codes promo, fenêtres pop-up, comptes à rebours, messages SMS et WhatsApp, et connexion par réseau social."
+  },
+  "home.choosing.marketing.more": {
+    "message": "Cartes cadeaux et points de fidélité"
+  },
+  "home.choosing.operations.title": {
+    "message": "Stock et arrière-boutique"
+  },
+  "home.choosing.operations.body": {
+    "message": "Stocks, rapports, taxes, alertes de retour en stock et listes d’attente, codes-barres et SKU, modification groupée, import et export de produits, localisateur de magasins et gestion des vendeurs."
+  },
+  "home.choosing.integrations.title": {
+    "message": "Autres services"
+  },
+  "home.choosing.integrations.body": {
+    "message": "Fiches Google et flux de produits, Instagram, Klaviyo, Square, chat en direct, liens d’affiliation Amazon et le Centre de paiements. Chacun reste désactivé tant que vous ne l’activez pas et n’ajoutez pas vos propres clés pour ce service."
+  },
+  "home.choosing.outro": {
+    "message": "Commencez par le minimum qui règle une vraie tâche de votre boutique, terminez ses réglages, vérifiez-le sur la vitrine, puis ajoutez le suivant. La page de chaque module liste ses réglages et leurs valeurs par défaut, les routes REST qu’il enregistre et les tables qu’il crée : vous voyez ce qu’un module ajoute à WordPress avant de l’activer."
+  },
+  "home.live.heading": {
+    "message": "Avant d’ouvrir la boutique"
+  },
+  "home.live.intro": {
+    "message": "Un court passage en revue avant l’arrivée des clients évite le premier e-mail d’assistance. Chaque vérification prend une minute ou deux."
+  },
+  "home.live.todo.title": {
+    "message": "Plus aucun todo"
+  },
+  "home.live.todo.body": {
+    "message": "Chaque élément des Cartes du tableau de bord indique ok. Un todo est une étape obligatoire d’un module actif, et ce module peut mal se comporter tant qu’elle n’est pas faite."
+  },
+  "home.live.shopper.title": {
+    "message": "Vue comme un client"
+  },
+  "home.live.shopper.body": {
+    "message": "Ouvrez dans une fenêtre privée chaque page que change un module actif, et allez jusqu’à la confirmation avec une commande de test. La vue administrateur masque ce que voit un client non connecté."
+  },
+  "home.live.cache.title": {
+    "message": "Le cache sait quoi laisser de côté"
+  },
+  "home.live.cache.body": {
+    "message": "Si le site a un cache de page complète, excluez les requêtes AJAX qu’utilisent les modules, comme celle des filtres de produits, pour que les clients ne reçoivent jamais le balisage de la veille."
+  },
+  "home.live.licence.title": {
+    "message": "La bonne licence sur le bon site"
+  },
+  "home.live.licence.body": {
+    "message": "Avec une formule payante, la carte Licence de Empora → Formule affiche la formule et la liste des droits attendues, et la clé n’est plus connectée à une copie de test devenue inutile."
+  },
+  "home.map.heading": {
+    "message": "Quand quelque chose cloche"
+  },
+  "home.map.intro": {
+    "message": "Trouvez le symptôme, faites la première vérification et suivez le lien si elle ne suffit pas."
+  },
+  "home.map.menu.title": {
+    "message": "Il n’y a pas de menu Empora"
+  },
+  "home.map.menu.body": {
+    "message": "Vérifiez que WooCommerce est installé et actif, puis comparez PHP et WordPress aux minimums. Si les deux conviennent, cherchez dans le journal d’erreurs du serveur une erreur fatale d’une autre extension."
+  },
+  "home.map.menu.more": {
+    "message": "Pas de menu Empora"
+  },
+  "home.map.woo.title": {
+    "message": "Empora affiche un avis sur WooCommerce"
+  },
+  "home.map.woo.body": {
+    "message": "WooCommerce est absent, désactivé ou antérieur à {wc} : Empora est donc resté en veille, volontairement. Installez ou mettez à jour WooCommerce, et l’avis disparaît à la page d’administration suivante."
+  },
+  "home.map.woo.more": {
+    "message": "Si l’installation se passe mal"
+  },
+  "home.map.greyed.title": {
+    "message": "Un module premium est grisé"
+  },
+  "home.map.greyed.body": {
+    "message": "Ouvrez Empora → Formule et lisez la liste des droits. Seuls les modules qui y figurent peuvent être activés. Si vous venez de changer de formule, rechargez l’écran Formule pour que la liste soit relue."
+  },
+  "home.map.greyed.more": {
+    "message": "Modules grisés"
+  },
+  "home.map.licence.title": {
+    "message": "La clé de licence ne se connecte pas"
+  },
+  "home.map.licence.body": {
+    "message": "Le message dit laquelle de ces trois choses est en cause. Clé de licence non valide : une faute de frappe ou la clé d’un autre compte ; recopiez-la depuis le vôtre. Limite de la licence atteinte : tous les sites de la formule sont pris ; libérez-en un ou passez à une formule supérieure. Échec de la requête ou délai dépassé : votre serveur n’arrive pas à joindre empora-api.aoneahsan.com en HTTPS, ce que votre hébergeur peut autoriser."
+  },
+  "home.map.licence.more": {
+    "message": "Les messages de licence et leurs solutions"
+  },
+  "home.map.todo.title": {
+    "message": "Un todo ne disparaît pas"
+  },
+  "home.map.todo.body": {
+    "message": "Ouvrez la carte. Elle renvoie à l’écran exact : une étape de prise en main, une constante de sécurité ou une clé d’intégration. L’élément passe à ok une fois faite l’étape qu’il vérifie."
+  },
+  "home.map.todo.more": {
+    "message": "Cartes du tableau de bord"
+  },
+  "home.map.storefront.title": {
+    "message": "Une fonction n’apparaît pas sur la boutique"
+  },
+  "home.map.storefront.body": {
+    "message": "Vérifiez que le module est actif dans la grille Modules et que son onglet dans Réglages a été enregistré. Écartez ensuite un cache de page complète qui sert un ancien balisage et un thème qui remplace les modèles WooCommerce."
+  },
+  "home.map.storefront.more": {
+    "message": "Fonctions de la boutique"
+  },
+  "home.map.stale.title": {
+    "message": "Un réglage enregistré n’a aucun effet"
+  },
+  "home.map.stale.body": {
+    "message": "Videz le cache de pages et le cache d’objets, forcez le rechargement de l’administration et rouvrez Réglages."
+  },
+  "home.map.integration.title": {
+    "message": "Une intégration ne se synchronise pas"
+  },
+  "home.map.integration.body": {
+    "message": "Vérifiez les clés dans l’onglet Réglages de ce module, et que votre serveur peut joindre le fournisseur en HTTPS. La page de confidentialité liste l’adresse de chaque fournisseur."
+  },
+  "home.map.integration.more": {
+    "message": "Confidentialité et traitement des données"
+  },
+  "home.map.outro": {
+    "message": "Si rien de tout cela ne correspond, la page de dépannage contient la liste complète, et la page d’assistance dit où écrire et que mettre dans le message pour que la première réponse soit déjà utile."
+  },
+  "home.upkeep.heading": {
+    "message": "Mises à jour, tests et suppression"
+  },
+  "home.upkeep.intro": {
+    "message": "Tout ce qui suit garde vos données sauf si une étape dit le contraire, et un seul interrupteur dit le contraire."
+  },
+  "home.upkeep.premium.title": {
+    "message": "Mettre à jour la version premium"
+  },
+  "home.upkeep.premium.body": {
+    "message": "L’outil de mise à jour demande au serveur de licences s’il y a de nouvelles versions et les propose dans Tableau de bord → Mises à jour, à côté de celles des autres extensions. Il faut une licence connectée pour les voir. Chaque version est décrite dans le journal des modifications, qui a un flux RSS."
+  },
+  "home.upkeep.premium.more": {
+    "message": "Le journal des modifications"
+  },
+  "home.upkeep.free.title": {
+    "message": "Mettre à jour la version gratuite"
+  },
+  "home.upkeep.free.body": {
+    "message": "Téléchargez le ZIP plus récent et téléversez-le par Extensions → Ajouter → Téléverser une extension. WordPress demande s’il faut remplacer la version installée ; le remplacement change les fichiers de l’extension et garde tous les réglages et toutes les données."
+  },
+  "home.upkeep.deactivate.title": {
+    "message": "La désactiver pour un test"
+  },
+  "home.upkeep.deactivate.body": {
+    "message": "Désactiver l’extension désactive ses modules et laisse les données en place : c’est donc une façon sûre de mettre Empora en cause ou hors de cause quand deux extensions entrent en conflit. Réactivez-la, et les données sont là où vous les aviez laissées."
+  },
+  "home.upkeep.delete.title": {
+    "message": "La supprimer pour de bon"
+  },
+  "home.upkeep.delete.body": {
+    "message": "Supprimer l’extension garde ses réglages et les données des modules, sauf si Supprimer toutes les données d’Empora à la désinstallation est activé dans Empora → Cartes du tableau de bord. Dans ce cas, la désinstallation efface les données pour de bon : exportez d’abord ce que vous voulez garder."
+  },
+  "home.upkeep.delete.more": {
+    "message": "Désinstallation"
+  },
+  "home.upkeep.leaving.title": {
+    "message": "Fermer ou déplacer un site"
+  },
+  "home.upkeep.leaving.body": {
+    "message": "Libérez d’abord sa place de licence avec Déconnecter la licence, pour que la clé serve au site suivant. Si le site n’existe déjà plus, désactivez-le plutôt dans la liste des sites connectés de votre compte."
+  },
+  "home.glossary.heading": {
+    "message": "Les mots de ces pages"
+  },
+  "home.glossary.intro": {
+    "message": "Chacun de ces mots a un seul sens dans toute la documentation, et les écrans de l’extension emploient les mêmes."
+  },
+  "home.glossary.freeCore.term": {
+    "message": "Noyau gratuit"
+  },
+  "home.glossary.freeCore.body": {
+    "message": "Les {free} modules qui fonctionnent sans clé de licence, sur n’importe quel site, sans date de fin."
+  },
+  "home.glossary.premium.term": {
+    "message": "Version premium"
+  },
+  "home.glossary.premium.body": {
+    "message": "Le ZIP des formules payantes. Il contient tous les modules et l’outil de mise à jour, et la licence décide lesquels s’activent."
+  },
+  "home.glossary.key.term": {
+    "message": "Clé de licence"
+  },
+  "home.glossary.key.body": {
+    "message": "La clé de votre compte qui relie un site à une formule payante. Elle se saisit dans Clé API, sous Empora → Formule."
+  },
+  "home.glossary.entitlements.term": {
+    "message": "Liste des droits"
+  },
+  "home.glossary.entitlements.body": {
+    "message": "Les modules premium qu’une clé autorise, tels que le serveur de licences les indique, sur l’écran Formule."
+  },
+  "home.glossary.slot.term": {
+    "message": "Place de site"
+  },
+  "home.glossary.slot.body": {
+    "message": "Un emplacement sur une licence. Connecter un site en prend un, et Déconnecter la licence le rend."
+  },
+  "home.glossary.grid.term": {
+    "message": "Grille Modules"
+  },
+  "home.glossary.grid.body": {
+    "message": "L’écran Empora → Modules, où chaque module a son propre interrupteur, classé par catégorie."
+  },
+  "home.glossary.cards.term": {
+    "message": "Cartes du tableau de bord"
+  },
+  "home.glossary.cards.body": {
+    "message": "Les vérifications de configuration de l’extension, affichées aussi sur le tableau de bord de WordPress. Chaque élément est ok ou todo, et un todo renvoie à l’écran où le terminer."
+  },
+  "home.glossary.dormant.term": {
+    "message": "En veille"
+  },
+  "home.glossary.dormant.body": {
+    "message": "Ce que fait Empora quand WooCommerce est absent ou trop ancien : aucun module n’est chargé et un avis s’affiche dans l’administration, pour que la boutique continue de fonctionner."
+  },
+  "home.glossary.hpos.term": {
+    "message": "HPOS"
+  },
+  "home.glossary.hpos.body": {
+    "message": "Le stockage des commandes haute performance de WooCommerce. Empora se déclare compatible, et WooCommerce → État le confirme."
+  },
+  "home.glossary.moduleKey.term": {
+    "message": "Clé de module"
+  },
+  "home.glossary.moduleKey.body": {
+    "message": "Le nom court d’un module dans le code et dans le tableau de référence, comme product_filters ou wishlist."
+  },
+  "home.dev.heading": {
+    "message": "Si vous développez avec Empora"
+  },
+  "home.dev.intro": {
+    "message": "Il y a deux couches avec lesquelles travailler. Dans WordPress, chaque module enregistre ses propres routes REST sous aiowc/v1, et sa page de référence les liste à côté des réglages qu’elles lisent. Hors de WordPress, votre compte Empora est accessible par une clé d’accès et l’API, par un assistant comme Claude ou ChatGPT, ou par un webhook vers votre propre serveur, avec toutes les formules, gratuite comprise."
+  },
+  "home.dev.scope": {
+    "message": "Ces outils de compte n’atteignent que ce que vous cochez : licences, sites, formule et facturation, connexions de boutique. Aucun n’atteint votre boutique, ses clients ni ses commandes."
+  },
+  "home.map.link.all": {
+    "message": "Le dépannage, en entier"
+  },
+  "home.map.link.support": {
+    "message": "Assistance et contact"
+  },
+  "home.dev.link.index": {
+    "message": "Empora pour les développeurs"
+  },
+  "home.dev.link.rest": {
+    "message": "L’API REST de l’extension"
+  },
+  "home.dev.link.licence": {
+    "message": "L’API de licence"
+  },
+  "home.dev.link.webhooks": {
+    "message": "Webhooks"
+  },
+  "home.start.versions.label": {
+    "message": "Vérifiez vos versions"
+  },
+  "home.start.versions.text": {
+    "message": "WordPress, WooCommerce et PHP ont chacun un minimum, et WordPress refuse l’extension en dessous du sien."
+  },
+  "home.start.install.label": {
+    "message": "Téléversez et activez l’extension"
+  },
+  "home.start.install.text": {
+    "message": "Comptez deux minutes environ sur un site qui utilise déjà WooCommerce."
+  },
+  "home.start.first.label": {
+    "message": "Activez votre premier module"
+  },
+  "home.start.first.text": {
+    "message": "Le démarrage rapide utilise Filtres de produits, qui est gratuit, et se termine sur la page de votre propre boutique."
+  },
+  "home.start.licence.label": {
+    "message": "Ajoutez votre clé de licence"
+  },
+  "home.start.licence.text": {
+    "message": "Seulement si vous avez acheté une formule. La clé se saisit sous Empora → Formule."
+  },
+  "home.start.settings.label": {
+    "message": "Terminez les réglages de chaque module"
+  },
+  "home.start.settings.text": {
+    "message": "Tout ce qui est encore marqué « todo » renvoie à l’écran où vous le terminez."
+  },
+  "home.guides.reference.label": {
+    "message": "Tous les modules et leur formule minimale"
+  },
+  "home.guides.reference.text": {
+    "message": "Un tableau avec recherche, et une page derrière chaque nom."
+  },
+  "home.guides.filters.label": {
+    "message": "Configurer les filtres de produits"
+  },
+  "home.guides.filters.text": {
+    "message": "Laissez les clients affiner une catégorie par prix, attribut ou note sans recharger la page."
+  },
+  "home.guides.pricing.label": {
+    "message": "Accorder une remise à qui achète plus"
+  },
+  "home.guides.pricing.text": {
+    "message": "Des paliers de quantité dans la formule gratuite, des prix par rôle ou programmés dans une formule payante, avec un exemple chiffré."
+  },
+  "home.guides.reviews.label": {
+    "message": "Avis, listes de souhaits et comparateur"
+  },
+  "home.guides.reviews.text": {
+    "message": "Trois modules gratuits qui travaillent sur les mêmes pages de produit."
+  },
+  "home.guides.giftCards.label": {
+    "message": "Cartes cadeaux et points de fidélité"
+  },
+  "home.guides.giftCards.text": {
+    "message": "Vendez un solde, distribuez des points et laissez le client dépenser l’un ou l’autre au paiement."
+  },
+  "home.guides.importExport.label": {
+    "message": "Passer des produits d’une boutique à l’autre"
+  },
+  "home.guides.importExport.text": {
+    "message": "Les colonnes qu’un fichier CSV ou XML contient selon la formule, et comment écrire les plus difficiles."
+  },
+  "home.guides.account.label": {
+    "message": "Vous repérer dans votre compte"
+  },
+  "home.guides.account.text": {
+    "message": "Clés de licence, téléchargements, boutiques connectées et facturation, page par page."
+  },
+  "home.guides.privacy.label": {
+    "message": "Ce qui quitte votre site"
+  },
+  "home.guides.privacy.text": {
+    "message": "Chaque adresse que l’extension peut appeler, quand elle l’appelle et ce qu’elle envoie."
+  },
+  "home.guides.api.label": {
+    "message": "Lire votre compte depuis un script"
+  },
+  "home.guides.api.text": {
+    "message": "Licences, sites activés et connexions de boutique par l’API Empora."
+  },
+  "home.guides.trouble.label": {
+    "message": "Réparer un module qui n’apparaît pas"
+  },
+  "home.guides.trouble.text": {
+    "message": "Un menu absent, une licence refusée, un cache périmé et les autres causes habituelles."
+  },
+  "home.faq.file.question": {
+    "message": "Où trouver le fichier de l’extension ?"
+  },
+  "home.faq.file.answer": {
+    "message": "Dans Téléchargements, sur votre compte Empora, gratuit à ouvrir avec Google. La recherche depuis WordPress ne le trouvera pas, car il n’est pas encore dans le répertoire de WordPress.org. Vous téléversez donc le ZIP."
+  },
+  "home.faq.file.more": {
+    "message": "L’installation, étape par étape"
+  },
+  "home.faq.activate.question": {
+    "message": "Ma boutique changera-t-elle d’aspect une fois l’extension active ?"
+  },
+  "home.faq.activate.answer": {
+    "message": "Non. L’activation ajoute un menu Empora à votre administration. Les clients ne voient du nouveau qu’après l’activation d’un module, et le désactiver garde ses données."
+  },
+  "home.faq.activate.more": {
+    "message": "Comment fonctionne l’activation d’un module"
+  },
+  "home.faq.staging.question": {
+    "message": "Puis-je d’abord l’essayer sur un site de test ?"
+  },
+  "home.faq.staging.answer": {
+    "message": "Oui, et c’est une bonne idée. Les modules gratuits n’y demandent aucune licence. Une clé payante marche aussi en test, mais elle occupe l’un des sites de votre formule jusqu’à ce que vous la désactiviez."
+  },
+  "home.faq.staging.more": {
+    "message": "Limites de sites et déplacement d’une licence"
+  },
+  "home.faq.plan.question": {
+    "message": "Comment savoir quelle formule un module demande ?"
+  },
+  "home.faq.plan.answer": {
+    "message": "Cherchez-le dans la référence des modules et lisez la colonne « Formule minimale ». Toutes les formules au-dessus l’incluent aussi."
+  },
+  "home.faq.plan.more": {
+    "message": "Ouvrir la référence des modules"
+  },
+  "home.faq.wrong.question": {
+    "message": "Quelque chose ne marche plus. Que dois-je vous envoyer ?"
+  },
+  "home.faq.wrong.answer": {
+    "message": "Les étapes suivies, ce qui s’est passé, la clé du module, vos versions de WordPress, WooCommerce, PHP et Empora, et tout texte d’erreur copié en entier. Dites si le problème persiste avec vos autres extensions désactivées."
+  },
+  "home.faq.wrong.more": {
+    "message": "Où écrire et que préciser"
+  },
+  "aboutDeveloper.description": {
+    "message": "Ahsan Mahmood a créé Empora pour qu’une boutique WooCommerce tourne avec une extension au lieu de dizaines, chacune avec sa licence et ses mises à jour. Voici son histoire."
+  },
+  "apps.pageTitle": {
+    "message": "Obtenir Empora : tableau de bord et docs"
+  },
+  "ecosystem.pageDescription": {
+    "message": "Empora est l’un des produits qu’Ahsan Mahmood crée chez Zaions. Voici les autres, chacun avec une ligne pour qui gère le site d’une boutique et une page sur ce qu’il fait."
+  },
+  "home.heading": {
+    "message": "Documentation d’Empora for WooCommerce"
+  },
+  "home.definition": {
+    "message": "Empora for WooCommerce est une extension WordPress qui réunit {count} modules de boutique, dont {free} gratuits : une boutique WooCommerce active ceux dont elle a besoin au lieu d’installer vingt extensions."
+  },
+  "home.lead": {
+    "message": "Ces pages montrent comment l’installer, choisir vos modules et les faire fonctionner un par un sur votre boutique."
+  },
+  "home.intro.title": {
+    "message": "Ce que vous mettez en place"
+  },
+  "home.intro.reader.link": {
+    "message": "sa propre page"
+  },
+  "home.intro.before.plans": {
+    "message": "formules et prix"
+  },
+  "home.intro.before.apps": {
+    "message": "tous les endroits où l’obtenir"
+  },
+  "home.intro.before.compare": {
+    "message": "les pages de comparaison"
+  },
+  "home.start.title": {
+    "message": "Commencez ici"
+  },
+  "home.guides.title": {
+    "message": "Guides les plus lus"
+  },
+  "home.faq.title": {
+    "message": "Avant d’installer"
+  },
+  "home.title": {
+    "message": "Installer et configurer Empora for WooCommerce"
+  },
+  "home.description": {
+    "message": "Configurez Empora for WooCommerce : installez l’extension, activez un module, ajoutez une clé de licence et consultez les réglages des {count} modules, gratuits et payants."
+  },
+  "home.intro.plugin": {
+    "message": "{product} est une seule extension WordPress avec {count} modules pour une boutique, des filtres de produits et listes de souhaits aux règles de livraison, abonnements et factures. Activez ceux qu’il vous faut ; les autres ne chargent rien. {free} modules sont gratuits et fonctionnent sans licence aussi longtemps que vous voulez. Les {paid} autres viennent avec une formule payante."
+  },
+  "home.intro.reader": {
+    "message": "Ces pages s’adressent à qui fait la mise en place : propriétaire de la boutique, développeur ou agence. Chaque module a {reference}, avec ses réglages et leurs valeurs par défaut, les routes qu’il ajoute à WordPress et les tables qu’il crée. Quand un module garde un réglage qu’il n’utilise pas encore, sa page le dit, et mieux vaut le lire avant de promettre la fonction à un client."
+  },
+  "home.intro.before": {
+    "message": "Deux choses à savoir d’abord. WooCommerce doit être actif avant Empora. Et vos commandes et vos clients restent dans votre propre base de données WordPress, sauf si vous activez un module dont le rôle est de les envoyer à un autre service. Le site du produit présente les {plans}, une page d’ici liste {apps}, et si vous quittez une autre extension, commencez par {compare}."
+  },
+  "home.updated": {
+    "message": "Mis à jour le {date} par {team}."
+  },
+  "sitemap.products.tag": {
+    "message": "zaions"
+  },
+  "sitemap.products.name": {
+    "message": "Les produits de Zaions"
+  },
+  "sitemap.products.blurb": {
+    "message": "Une page par produit, écrite du côté de qui gère le site d’une boutique."
+  },
+  "sitemap.pageTitle": {
+    "message": "Plan du site de la documentation Empora"
   }
 }

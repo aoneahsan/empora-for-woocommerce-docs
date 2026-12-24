@@ -1,7 +1,7 @@
 ---
 id: rewards-points
 title: "奖励与积分"
-description: "忠诚度积分账本：为购买、注册、评价和推荐设置积分规则，支持等级倍数、积分过期，以及在结账时兑换积分。"
+description: "会员积分账本：购物、注册、评价和推荐均可获得积分，更高等级有倍数，积分会过期，也可在结账时使用。"
 keywords:
   - woocommerce loyalty points
   - rewards program
