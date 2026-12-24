@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <atom:link href="https://empora-docs.aoneahsan.com/ar/changelog/rss.xml" rel="self" type="application/rss+xml"/>
+        <title>Empora for WooCommerce: الإصدارات</title>
+        <link>https://empora-docs.aoneahsan.com/ar/changelog/</link>
+        <description>ملاحظات إصدارات Empora for WooCommerce، الإضافة الشاملة لـWooCommerce.</description>
+        <lastBuildDate>Sat, 21 Nov 2026 00:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>ar</language>
+        <copyright>© 2026 Ahsan Mahmood</copyright>
+        <item>
+            <title><![CDATA[التطبيقات الأخرى والتحقق بخطوتين]]></title>
+            <link>https://empora-docs.aoneahsan.com/ar/changelog/other-apps-and-two-factor-2026-11-21/</link>
+            <guid isPermaLink="true">https://empora-docs.aoneahsan.com/ar/changelog/other-apps-and-two-factor-2026-11-21/</guid>
+            <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[أصبح بالإمكان الوصول إلى حسابك على Empora بمفاتيح الوصول، وClaude وChatGPT، وWebhooks، كلٌّ منها لما يُحدَّد له فقط، ويمكن للحساب أن يطلب رمزًا من هاتفك عند تسجيل الدخول.]]></description>
+            <content:encoded><![CDATA[<p>في الإعدادات في حسابك على Empora علامة تبويب جديدة، <strong>التطبيقات الأخرى</strong>، وأصبح <strong>الأمان</strong> يضم التحقق بخطوتين.</p>
+<p>تتيح <strong>التطبيقات الأخرى</strong> لنص برمجي خاص بك، أو لمساعد، أو لخادم خاص بك، العمل مع تراخيصك وتفعيلات مواقعك
+وخطتك واتصالات متاجرك. ولا يحصل كلٌّ منها إلا على ما يُحدَّد له، ومن حسابك أنت فقط. ولا يصل أيٌّ منها إلى
+متسوقيك أو طلباتك أو منتجاتك، فهي تبقى في متجرك.</p>
+<ul>
+<li class=""><strong>مفاتيح الوصول</strong> لنصوصك البرمجية وجداول بياناتك، التي تستدعي واجهة Empora البرمجية.</li>
+<li class=""><strong>المساعدون المتصلون</strong>: Claude وChatGPT وClaude Code وCursor. وفصل أي متجر ينتظر دائمًا موافقتك على Empora،
+أيًّا كان التطبيق الذي يطلبه.</li>
+<li class=""><strong>Webhooks</strong>: رسالة موقّعة إلى عنوان خاص بك عند تغيّر ترخيص أو موقع أو خطة أو اتصال.</li>
+</ul>
+<p>ومن <strong>الأمان</strong> يُفعَّل التحقق بخطوتين: رمز من هاتفك بعد Google، مع عشرة رموز استرداد تحسّبًا لفقدان الهاتف. وهو
+متوقف ما لم يُفعَّل.</p>
+<p>تتضمن كل الخطط كل هذا، ومنها Free، مع حدود لكل خطة. التفاصيل في <a class="" href="https://empora-docs.aoneahsan.com/ar/developers/">Empora للمطورين</a>.</p>]]></content:encoded>
+            <category>release</category>
+        </item>
+        <item>
+            <title><![CDATA[تنزيل مجاني من لوحة التحكم، وصفحات مصحّحة]]></title>
+            <link>https://empora-docs.aoneahsan.com/ar/changelog/plugin-download-and-corrected-pages-2026-11-07/</link>
+            <guid isPermaLink="true">https://empora-docs.aoneahsan.com/ar/changelog/plugin-download-and-corrected-pages-2026-11-07/</guid>
+            <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[أصبح بإمكان الحسابات المجانية تنزيل الإضافة من لوحة التحكم، وانتقلت الأدوات إلى ZTools، وصارت الصفحة الرئيسية وصفحة الأسعار تطابقان ما تفعله الإضافة.]]></description>
+            <content:encoded><![CDATA[<p>أصبح بإمكان الحسابات المجانية الآن تنزيل Empora for WooCommerce من صفحة <strong>التنزيلات</strong> في لوحة التحكم، إلى أن تُدرج الإضافة على WordPress.org.</p>
+<ul>
+<li class="">انتقلت أدواتنا المجانية إلى ZTools، وعناوين الأدوات القديمة توجّه مباشرة إلى الأداة نفسها هناك.</li>
+<li class="">صحّحنا الصفحة الرئيسية وصفحة الأسعار، اللتين ذكرتا أشياء لا تفعلها الإضافة، ومنها تسجيل الدخول عبر Apple والتصدير إلى Google Drive.</li>
+<li class="">أصبحت الصفحات تُفتح أسرع، ولم يعد عنوان المتجر الطويل يكسر بطاقة المتجر على الهاتف.</li>
+</ul>]]></content:encoded>
+            <category>release</category>
+        </item>
+        <item>
+            <title><![CDATA[شاشة للتحديث، وسياسات تطابق ما تفعله Empora]]></title>
+            <link>https://empora-docs.aoneahsan.com/ar/changelog/update-screen-and-corrected-policies-2026-11-06/</link>
+            <guid isPermaLink="true">https://empora-docs.aoneahsan.com/ar/changelog/update-screen-and-corrected-policies-2026-11-06/</guid>
+            <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[أصبح بإمكان Empora أن تطلب منك التحديث حين يكون الإصلاح مهمًا. وصُحّحت سياسة الخصوصية وسياسة ملفات تعريف الارتباط بمطابقتهما مع الشيفرة، وأصبح إحصاء الاستخدام يُذكر مرة واحدة أسفل الصفحة في أول زيارة.]]></description>
+            <content:encoded><![CDATA[<p>حين يكون الإصلاح مهمًا، أصبح بإمكان Empora أن تطلب منك التحديث قبل المتابعة، وأن تخبرك بالسبب.</p>
+<p>يعرض التحديث العاجل شاشة كاملة فيها السبب وزر واحد: <strong>التحديث الآن</strong>. أما التحديث العادي فيخبرك مرة واحدة، ثم يصبح إلزاميًا في المرة التالية التي تُفتح فيها Empora. وتبقى تراخيصك ومتاجرك محفوظة في الحالتين.</p>
+<p>وقرأنا كذلك سياسة الخصوصية وسياسة ملفات تعريف الارتباط مقابل الشيفرة، وصحّحناهما. لا ترسل الإضافة أي تقارير أخطاء، ولا عنوان البريد الإلكتروني للمسؤول. بل ترسل مفتاح ترخيصك، وعنوان URL للموقع، واسم الموقع، وأرقام الإصدارات.</p>
+<p>وأصبحت Empora تحصي طريقة استخدامها افتراضيًا، وتذكر ذلك مرة واحدة في الشريط أسفل الصفحة في أول زيارة. ولا يعمل تسجيل الجلسات إلا للزوار غير المسجّلين في الصفحات العامة، مع إخفاء النصوص والمدخلات. ولا تُسجَّل صفحات حسابك أبدًا، وأُزيلت لوحة تفضيلات الخصوصية.</p>]]></content:encoded>
+            <category>release</category>
+        </item>
+        <item>
+            <title><![CDATA[جولات الصفحات في التنزيلات ومسودات الذكاء الاصطناعي والإحالات]]></title>
+            <link>https://empora-docs.aoneahsan.com/ar/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/</link>
+            <guid isPermaLink="true">https://empora-docs.aoneahsan.com/ar/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/</guid>
+            <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[أصبحت لصفحات التنزيلات ومسودات الذكاء الاصطناعي والإحالات جولاتها الخاصة، فصارت لكل صفحة في حسابك على Empora جولة.]]></description>
+            <content:encoded><![CDATA[<p>أصبحت لكل صفحة في حسابك على Empora جولة.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="three-new-tours">ثلاث جولات جديدة<a href="https://empora-docs.aoneahsan.com/ar/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/#three-new-tours" class="hash-link" aria-label="رابط مباشر إلى ثلاث جولات جديدة" title="رابط مباشر إلى ثلاث جولات جديدة" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>التنزيلات</strong> تعرض النسخة المجانية، والتنزيل المميز لكل ترخيص، وطريقة تثبيته، وما تحتفظ به
+Empora.</li>
+<li class=""><strong>مسودات الذكاء الاصطناعي</strong> تعرض عدد المسودات المتبقية لك في خطتك هذا الشهر، ومكان طلب مسودة، وزر
+«إنشاء مسودة».</li>
+<li class=""><strong>الإحالات</strong> تعرض رابط الإحالة الخاص بك، ومدى قربك من الشهر المجاني التالي في خطتك، والتسجيلات عبر رابطك.</li>
+</ul>
+<p>تبدأ كل جولة من زر الخريطة في رأس الصفحة، وعنوانه <strong>جولة في هذه الصفحة</strong>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="smaller-changes">تغييرات أصغر<a href="https://empora-docs.aoneahsan.com/ar/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/#smaller-changes" class="hash-link" aria-label="رابط مباشر إلى تغييرات أصغر" title="رابط مباشر إلى تغييرات أصغر" translate="no">​</a></h2>
+<ul>
+<li class="">أصبح الترخيص المنتهي يحمل وسم <strong>منتهي</strong> في الفوترة، ثم التراخيص.</li>
+</ul>
+<p>التفاصيل في <a class="" href="https://empora-docs.aoneahsan.com/ar/getting-started/your-empora-account/">حسابك على Empora وجولات الصفحات</a>.</p>]]></content:encoded>
+            <category>release</category>
+        </item>
+        <item>
+            <title><![CDATA[حسابك على Empora بتصميم جديد، ومبني لهاتفك]]></title>
+            <link>https://empora-docs.aoneahsan.com/ar/changelog/your-account-on-a-phone-2026-10-29/</link>
+            <guid isPermaLink="true">https://empora-docs.aoneahsan.com/ar/changelog/your-account-on-a-phone-2026-10-29/</guid>
+            <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[حساب Empora بمظهر جديد في كل صفحة، وعلى الهاتف أصبح يعمل كتطبيق، مع شريط سفلي لنظرة عامة والتراخيص والمتاجر ومسودات الذكاء الاصطناعي والمزيد.]]></description>
+            <content:encoded><![CDATA[<p>لكل صفحة في حسابك على Empora مظهر جديد، وعلى الهاتف أصبح الحساب يعمل كتطبيق.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="a-bar-for-the-pages-you-use-most">شريط للصفحات الأكثر استخدامًا<a href="https://empora-docs.aoneahsan.com/ar/changelog/your-account-on-a-phone-2026-10-29/#a-bar-for-the-pages-you-use-most" class="hash-link" aria-label="رابط مباشر إلى شريط للصفحات الأكثر استخدامًا" title="رابط مباشر إلى شريط للصفحات الأكثر استخدامًا" translate="no">​</a></h2>
+<p>على الهاتف، يضم شريط في أسفل الشاشة <strong>نظرة عامة</strong> و<strong>التراخيص</strong> و<strong>المتاجر</strong> و<strong>مسودات الذكاء الاصطناعي</strong>
+و<strong>المزيد</strong>. وتحت <strong>المزيد</strong>: التنزيلات، والفوترة، والإحالات، والإعدادات، إلى جانب «كيف تعمل Empora»، والإشعارات،
+وإعدادات المظهر، وتسجيل الخروج.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="actions-within-reach">الإجراءات في متناول اليد<a href="https://empora-docs.aoneahsan.com/ar/changelog/your-account-on-a-phone-2026-10-29/#actions-within-reach" class="hash-link" aria-label="رابط مباشر إلى الإجراءات في متناول اليد" title="رابط مباشر إلى الإجراءات في متناول اليد" translate="no">​</a></h2>
+<p>يقع الإجراء الرئيسي لكل صفحة، مثل <strong>مزامنة كل المتاجر</strong> أو <strong>إنشاء مسودة</strong>، فوق الشريط مباشرة. وتُفتح مربعات
+الحوار كلوحات تنبثق من أسفل الشاشة، وتعمل جولات الصفحات على تخطيط الهاتف أيضًا.</p>
+<p>التفاصيل في <a class="" href="https://empora-docs.aoneahsan.com/ar/getting-started/your-empora-account/">حسابك على Empora وجولات الصفحات</a>.</p>]]></content:encoded>
+            <category>release</category>
+        </item>
+        <item>
+            <title><![CDATA[مسودات الذكاء الاصطناعي في حسابك على Empora]]></title>
+            <link>https://empora-docs.aoneahsan.com/ar/changelog/ai-drafts-2026-10-28/</link>
+            <guid isPermaLink="true">https://empora-docs.aoneahsan.com/ar/changelog/ai-drafts-2026-10-28/</guid>
+            <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[صفحة جديدة باسم «مسودات الذكاء الاصطناعي» تكتب وصف منتج من ملاحظاتك، أو تشرح طريقة عمل إعدادات وحدة، مع «إملاء» للإدخال الصوتي.]]></description>
+            <content:encoded><![CDATA[<p>في حسابك على Empora صفحة جديدة، <strong>مسودات الذكاء الاصطناعي</strong>، بعد صفحة المتاجر.</p>
+<p>صياغة وصف لمنتج، أو السؤال عن طريقة عمل إعدادات وحدة. وكل كلمة تمرّ عليك قبل أن تُستخدم في أي مكان.</p>
+<ul>
+<li class=""><strong>وصف منتج</strong> يحوّل الملاحظات الأولية إلى وصف جاهز للصق في WooCommerce.</li>
+<li class=""><strong>مساعدة في إعدادات الوحدات</strong> تشرح طريقة إعداد إحدى وحدات Empora، في خطوات قصيرة.</li>
+<li class=""><strong>إملاء</strong> يملأ المربع من صوتك، عبر خاصية التعرّف على الكلام في متصفحك.</li>
+</ul>
+<p>تتضمن كل خطة عددًا من المسودات شهريًا، يظهر أعلى الصفحة. التفاصيل في
+<a class="" href="https://empora-docs.aoneahsan.com/ar/getting-started/ai-drafts/">مسودات الذكاء الاصطناعي في حسابك على Empora</a>.</p>]]></content:encoded>
+            <category>release</category>
+        </item>
+        <item>
+            <title><![CDATA[تلميحات الجولات تتبع حسابك، و«كيف تعمل Empora» من الصفحة الرئيسية]]></title>
+            <link>https://empora-docs.aoneahsan.com/ar/changelog/tour-hints-follow-your-account-2026-10-28/</link>
+            <guid isPermaLink="true">https://empora-docs.aoneahsan.com/ar/changelog/tour-hints-follow-your-account-2026-10-28/</guid>
+            <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[أصبح عرض الجولة في سطر واحد يظهر مرة واحدة لحسابك على كل الأجهزة، وتربط الصفحة الرئيسية مباشرة بجولة «كيف تعمل Empora» التعريفية.]]></description>
+            <content:encoded><![CDATA[<p>أصبحت جولات الصفحات تتذكرك أنت، لا الجهاز الذي استخدمته فحسب.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="one-offer-per-page-on-every-device">عرض واحد لكل صفحة، على كل جهاز<a href="https://empora-docs.aoneahsan.com/ar/changelog/tour-hints-follow-your-account-2026-10-28/#one-offer-per-page-on-every-device" class="hash-link" aria-label="رابط مباشر إلى عرض واحد لكل صفحة، على كل جهاز" title="رابط مباشر إلى عرض واحد لكل صفحة، على كل جهاز" translate="no">​</a></h2>
+<p>عند فتح صفحة نظرة عامة أو الترخيص أو المتاجر أو الفوترة أو الإعدادات أول مرة، يعرض سطر واحد جولة تلك الصفحة. ومتى
+رآه حسابك، يُحتسب مرئيًا على كل جهاز يُسجَّل منه الدخول إلى حسابك. ويبقى زر الخريطة في رأس الصفحة يبدأ الجولة
+متى شئت.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-empora-works-from-the-home-page">«كيف تعمل Empora» من الصفحة الرئيسية<a href="https://empora-docs.aoneahsan.com/ar/changelog/tour-hints-follow-your-account-2026-10-28/#how-empora-works-from-the-home-page" class="hash-link" aria-label="رابط مباشر إلى «كيف تعمل Empora» من الصفحة الرئيسية" title="رابط مباشر إلى «كيف تعمل Empora» من الصفحة الرئيسية" translate="no">​</a></h2>
+<p>في الصفحة الرئيسية الآن زر ثالث، <strong>كيف تعمل Empora</strong>، بعد <strong>البدء الآن</strong> و<strong>استكشاف الميزات</strong>.
+ويفتح <a href="https://empora.aoneahsan.com/how-empora-works" target="_blank" rel="noopener noreferrer" class="">كيف تعمل Empora</a>، ست شاشات من الحساب، خطوة بخطوة، قبل
+تسجيل الدخول.</p>
+<p>التفاصيل في <a class="" href="https://empora-docs.aoneahsan.com/ar/getting-started/your-empora-account/">حسابك على Empora وجولات الصفحات</a>.</p>]]></content:encoded>
+            <category>release</category>
+        </item>
+        <item>
+            <title><![CDATA[جولات الصفحات في حسابك، وجولة «كيف تعمل Empora» التعريفية]]></title>
+            <link>https://empora-docs.aoneahsan.com/ar/changelog/page-tours-and-how-empora-works-2026-10-27/</link>
+            <guid isPermaLink="true">https://empora-docs.aoneahsan.com/ar/changelog/page-tours-and-how-empora-works-2026-10-27/</guid>
+            <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[أصبحت لصفحات نظرة عامة والترخيص والمتاجر والفوترة والإعدادات جولة خلف زر خريطة في رأس الصفحة، وتعرض «كيف تعمل Empora» ست شاشات من الحساب، خطوة بخطوة.]]></description>
+            <content:encoded><![CDATA[<p>أصبح حسابك على Empora يعرّفك بنفسه.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="a-tour-on-every-page">جولة في كل صفحة<a href="https://empora-docs.aoneahsan.com/ar/changelog/page-tours-and-how-empora-works-2026-10-27/#a-tour-on-every-page" class="hash-link" aria-label="رابط مباشر إلى جولة في كل صفحة" title="رابط مباشر إلى جولة في كل صفحة" translate="no">​</a></h2>
+<p>في رأس كل صفحة من صفحات نظرة عامة، والترخيص، والمتاجر، والفوترة، والإعدادات زر خريطة. يأخذك في جولة على الصفحة
+المفتوحة، جزءًا مُبرزًا تلو الآخر. ويمكنك تخطيها أو إغلاقها أو الانتقال إلى أي خطوة، ويعيد الزر تشغيلها متى شئت.
+وعلى الهاتف، تُفتح الخطوات في لوحة أسفل الشاشة.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-empora-works">كيف تعمل Empora<a href="https://empora-docs.aoneahsan.com/ar/changelog/page-tours-and-how-empora-works-2026-10-27/#how-empora-works" class="hash-link" aria-label="رابط مباشر إلى كيف تعمل Empora" title="رابط مباشر إلى كيف تعمل Empora" translate="no">​</a></h2>
+<p>تعرض صفحة <a href="https://empora.aoneahsan.com/how-empora-works" target="_blank" rel="noopener noreferrer" class="">كيف تعمل Empora</a> ست شاشات من الحساب، خطوة بخطوة،
+قبل تسجيل الدخول. وتنتهي بزر <strong>فتح لوحة التحكم</strong>.</p>
+<p>التفاصيل في <a class="" href="https://empora-docs.aoneahsan.com/ar/getting-started/your-empora-account/">حسابك على Empora وجولات الصفحات</a>.</p>]]></content:encoded>
+            <category>release</category>
+        </item>
+        <item>
+            <title><![CDATA[محتويات الحزم، والدفع من الرصيد في كتلة إتمام الطلب، والطلبات المدفوعة بزيادة]]></title>
+            <link>https://empora-docs.aoneahsan.com/ar/changelog/bundle-contents-and-checkout-balance-2026-10-26/</link>
+            <guid isPermaLink="true">https://empora-docs.aoneahsan.com/ar/changelog/bundle-contents-and-checkout-balance-2026-10-26/</guid>
+            <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[أصبح محرر الحزم يبني محتويات الحزمة ومواضع عرضها، وصار بإمكان العملاء الدفع من رصيد المتجر والمحفظة في كتلة إتمام الطلب، ويمكن للطلب الذي عُدّل ليُحصّل مبلغًا أقل أن يعيد الفرق.]]></description>
+            <content:encoded><![CDATA[<p>تغيرت ثلاثة أشياء في الإضافة منذ آخر تحديث هنا، وأصبحت الصفحات المرجعية تصفها.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="bundle-contents-in-the-bundles-editor">محتويات الحزمة في محرر الحزم<a href="https://empora-docs.aoneahsan.com/ar/changelog/bundle-contents-and-checkout-balance-2026-10-26/#bundle-contents-in-the-bundles-editor" class="hash-link" aria-label="رابط مباشر إلى محتويات الحزمة في محرر الحزم" title="رابط مباشر إلى محتويات الحزمة في محرر الحزم" translate="no">​</a></h2>
+<p>تبني نافذة الحزمة الحزمةَ كاملة: حتى 50 عنصرًا، لكلٍّ منها منتجه، ومتغيره حين يكون المنتج متغيرًا، والكميات
+الافتراضية والدنيا والقصوى، وخصم اختياري للعنصر، ومفتاح <strong>اختياري</strong>. وتُختار أيضًا صفحات المنتجات التي يظهر فيها
+العرض. ويتحقق الحفظ من كل شيء دفعة واحدة، ويشير إلى كل مشكلة. يُرجى الرجوع إلى
+<a class="" href="https://empora-docs.aoneahsan.com/ar/modules/reference/bundles/#bundle-contents">حزم المنتجات</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="paying-from-a-balance-on-the-checkout-block">الدفع من الرصيد في كتلة إتمام الطلب<a href="https://empora-docs.aoneahsan.com/ar/changelog/bundle-contents-and-checkout-balance-2026-10-26/#paying-from-a-balance-on-the-checkout-block" class="hash-link" aria-label="رابط مباشر إلى الدفع من الرصيد في كتلة إتمام الطلب" title="رابط مباشر إلى الدفع من الرصيد في كتلة إتمام الطلب" translate="no">​</a></h2>
+<p>أصبح بالإمكان الآن دفع جزء من الطلب أو كله من رصيد المتجر ومال المحفظة في كتلة إتمام الطلب، كما في صفحة إتمام
+الطلب الكلاسيكية. يُستخدم رصيد المتجر أولًا، ثم المحفظة، وحين يغطي الرصيد الطلب لا تلزم أي وسيلة دفع. يُرجى
+الرجوع إلى <a class="" href="https://empora-docs.aoneahsan.com/ar/modules/reference/wallet/#spending-at-checkout">المحفظة، قسم الإنفاق عند إتمام الطلب</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="overpaid-orders">الطلبات المدفوعة بزيادة<a href="https://empora-docs.aoneahsan.com/ar/changelog/bundle-contents-and-checkout-balance-2026-10-26/#overpaid-orders" class="hash-link" aria-label="رابط مباشر إلى الطلبات المدفوعة بزيادة" title="رابط مباشر إلى الطلبات المدفوعة بزيادة" translate="no">​</a></h2>
+<p>حين يُعدَّل طلب دُفع جزء منه من الرصيد ليُحصّل مبلغًا أقل، تعرض شاشة الطلب المبلغ المدفوع بزيادة، وتعيده إلى
+رصيد العميل بخطوة واحدة. يُرجى الرجوع إلى
+<a class="" href="https://empora-docs.aoneahsan.com/ar/modules/reference/wallet/#overpaid-orders">المحفظة، قسم الطلبات المدفوعة بزيادة</a>.</p>]]></content:encoded>
+            <category>modules</category>
+            <category>release</category>
+        </item>
+        <item>
+            <title><![CDATA[تصحيحات في الوثائق — الوحدات الـ78 كلها، وحدود الخطط الجديدة]]></title>
+            <link>https://empora-docs.aoneahsan.com/ar/changelog/documentation-corrections-2026-09-12/</link>
+            <guid isPermaLink="true">https://empora-docs.aoneahsan.com/ar/changelog/documentation-corrections-2026-09-12/</guid>
+            <pubDate>Sat, 12 Sep 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[وُثّقت ثلاث وحدات على أنها غير متاحة في الإصدار 1.0 بعد أن كانت قد فُعّلت بالفعل. وصُحّح ذلك في أنحاء الموقع، إلى جانب حدود السجلات في خطط Free وStarter وProfessional.]]></description>
+            <content:encoded><![CDATA[<p>ذكر هذا الموقع أن ثلاث وحدات لا يمكن تفعيلها في الإصدار 1.0. ولم يعد ذلك صحيحًا منذ سُجّلت، لكن الصفحات لم
+تُحدَّث معها. وصُحّح اليوم، إلى جانب حدود الخطط.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="all-78-modules-register">الوحدات الـ78 كلها تُسجَّل<a href="https://empora-docs.aoneahsan.com/ar/changelog/documentation-corrections-2026-09-12/#all-78-modules-register" class="hash-link" aria-label="رابط مباشر إلى الوحدات الـ78 كلها تُسجَّل" title="رابط مباشر إلى الوحدات الـ78 كلها تُسجَّل" translate="no">​</a></h2>
+<p>وُصفت <code>inventory</code> (إدارة المخزون المتقدمة) و<code>livechat</code> (الدردشة المباشرة ودعم العملاء) و<code>store_credit</code>
+(رصيد المتجر) في أنحاء هذا الموقع بأنها موجودة في الكتالوج لكن يستحيل تشغيلها. وقد سُجّلت في 2 سبتمبر،
+وظلت الوثائق تقول غير ذلك.</p>
+<p>كل وحدة من الوحدات الـ78 في ملف بيان الإضافة تُسجَّل ويمكن تفعيلها. والشيء الوحيد الذي يحدد إمكان تشغيل وحدة هو
+ما إذا كانت خطتك تتضمنها.</p>
+<p>وأُعيدت كتابة الصفحات المرجعية للوحدات الثلاث انطلاقًا من الشيفرة التي تشغّلها فعلًا، بدلًا من وصفها بأنها عمل
+لم يُطرح:</p>
+<ul>
+<li class=""><a class="" href="https://empora-docs.aoneahsan.com/ar/modules/reference/inventory/">إدارة المخزون المتقدمة</a> — المخزون لكل موقع، وعمليات نقل بدورة حياة خاصة بها،
+وسجل تدقيق، وتنبيه يومي بانخفاض المخزون.</li>
+<li class=""><a class="" href="https://empora-docs.aoneahsan.com/ar/modules/reference/livechat/">الدردشة المباشرة ودعم العملاء</a> — أداة الدردشة في واجهة المتجر، وقائمة الموظفين،
+وإسناد الجلسات ونقلها، والاستعلام الدوري عن الرسائل.</li>
+<li class=""><a class="" href="https://empora-docs.aoneahsan.com/ar/modules/reference/store-credit/">رصيد المتجر</a> — سجل الرصيد الصادر عن المتجر، وموقعه إلى جانب
+المحفظة.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="wallet-and-store-credit-are-two-ledgers-not-two-versions-of-one-feature">المحفظة ورصيد المتجر سجلّان منفصلان، لا نسختان من ميزة واحدة<a href="https://empora-docs.aoneahsan.com/ar/changelog/documentation-corrections-2026-09-12/#wallet-and-store-credit-are-two-ledgers-not-two-versions-of-one-feature" class="hash-link" aria-label="رابط مباشر إلى المحفظة ورصيد المتجر سجلّان منفصلان، لا نسختان من ميزة واحدة" title="رابط مباشر إلى المحفظة ورصيد المتجر سجلّان منفصلان، لا نسختان من ميزة واحدة" translate="no">​</a></h2>
+<p>أخطأت الوثائق التي عاملت رصيد المتجر على أنه نسخة مكررة ومُسقطة من المحفظة في فهم الغرض من الوحدتين. <strong>المحفظة</strong>
+تحفظ المال الذي دفعه العميل؛ و<strong>رصيد المتجر</strong> يحفظ القيمة التي أصدرها المتجر: بادرة حسن نية، أو تعويضًا، أو قيمة
+مرتجع. ولكلٍّ منهما سجل منفصل لأنهما ليسا المال نفسه. وعند إتمام الطلب، يرى العميل رصيدًا واحدًا مجمّعًا، ويُنفق
+الرصيد الصادر عن المتجر أولًا، لأنه التزام على المتجر نفسه ويمكن أن تنتهي صلاحيته.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="free-starter-and-professional-no-longer-cap-records">خطط Free وStarter وProfessional لم تعد تحدّ عدد السجلات<a href="https://empora-docs.aoneahsan.com/ar/changelog/documentation-corrections-2026-09-12/#free-starter-and-professional-no-longer-cap-records" class="hash-link" aria-label="رابط مباشر إلى خطط Free وStarter وProfessional لم تعد تحدّ عدد السجلات" title="رابط مباشر إلى خطط Free وStarter وProfessional لم تعد تحدّ عدد السجلات" translate="no">​</a></h2>
+<p>أُزيلت من خطط Free وStarter وProfessional الحدود على عدد المنتجات والطلبات والعملاء التي تعالجها وحدات Empora.
+وأصبحت الفئات الخمس كلها بلا حدود في هذه الأعداد الثلاثة.</p>
+<p>ولم تتغير الأسعار ولا أعداد المواقع ولا أعداد الوحدات: Free بسعر $0 (موقع واحد، 7 وحدات)، وStarter بسعر $19
+(27 وحدة)، وProfessional بسعر $49 (48 وحدة)، وBusiness بسعر $99 (3 مواقع، 68 وحدة)، وEnterprise بسعر $299
+(مواقع غير محدودة، والوحدات الـ78 كلها). ولم تتغير حصص الاستيراد والتصدير كذلك، فهي ما زالت الفرق العملي بين
+الفئات. يُرجى الرجوع إلى <a class="" href="https://empora-docs.aoneahsan.com/ar/pricing/">الخطط والأسعار</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="also-corrected">تصحيحات أخرى<a href="https://empora-docs.aoneahsan.com/ar/changelog/documentation-corrections-2026-09-12/#also-corrected" class="hash-link" aria-label="رابط مباشر إلى تصحيحات أخرى" title="رابط مباشر إلى تصحيحات أخرى" translate="no">​</a></h2>
+<ul>
+<li class="">كانت صفحة <a class="" href="https://empora-docs.aoneahsan.com/ar/modules/overview/">نظرة عامة على الوحدات</a> تسرد أسماء وحدات لم تعد موجودة بجانب بدائلها، وتزعم أن
+الإضافة تحمل «أكثر من 90 مجلد وحدات». وهي الآن تسرد الوحدات الحقيقية الـ78 حسب المجال، مع المفتاح الذي تستخدمه
+كل وحدة.</li>
+<li class="">كانت صفحة <a class="" href="https://empora-docs.aoneahsan.com/ar/modules/reference/referral-program/">برنامج الإحالة</a> تذكر أن أيًّا من نوعَي المكافأة ليس له ما يستمع
+إليه، فلم تُسلَّم أي مكافأة قط. وأصبح لكلا النوعين الآن مستمع، ولا تُعلَّم الإحالة مدفوعة إلا بعد تأكيد التسليم.
+ومكافأة رصيد المتجر تُضاف إلى محفظة العميل، لذا تحتاج إلى تفعيل وحدة المحفظة.</li>
+<li class="">وكان ملف <code>llms.txt</code>، الذي تقرؤه مساعدات الذكاء الاصطناعي، يحمل الادعاء الخاطئ نفسه عن الوحدات، وحدود الخطط
+القديمة.</li>
+</ul>]]></content:encoded>
+            <category>documentation</category>
+        </item>
+        <item>
+            <title><![CDATA[الإصدار 1.0.0 — قيد التحضير]]></title>
+            <link>https://empora-docs.aoneahsan.com/ar/changelog/1-0-0-in-preparation/</link>
+            <guid isPermaLink="true">https://empora-docs.aoneahsan.com/ar/changelog/1-0-0-in-preparation/</guid>
+            <pubDate>Sat, 29 Aug 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[لم يُطرح الإصدار 1.0.0 من Empora for WooCommerce بعد. ما يتضمنه الإصدار الأول، وما سيحمله سجل التغييرات هذا عند طرحه.]]></description>
+            <content:encoded><![CDATA[<p><strong>لم يُطرح الإصدار 1.0.0 من Empora for WooCommerce بعد.</strong> لم يُنشر أي إصدار على WordPress.org، ولا على CodeCanyon،
+ولا على متجر Play. هذه الصفحة هي سجل التغييرات الذي ستظهر فيه تلك الإصدارات، وهذا الإدخال الأول يسجّل ما يتضمنه
+الإصدار 1.0.0، كي تصف الوثائق والبرنامج الشيء نفسه عند طرحه.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-100-contains">ما يتضمنه الإصدار 1.0.0<a href="https://empora-docs.aoneahsan.com/ar/changelog/1-0-0-in-preparation/#what-100-contains" class="hash-link" aria-label="رابط مباشر إلى ما يتضمنه الإصدار 1.0.0" title="رابط مباشر إلى ما يتضمنه الإصدار 1.0.0" translate="no">​</a></h2>
+<p><strong>78 وحدة</strong>، يمكن تشغيل كلٍّ منها وإيقافها باستقلال، وكلها تُسجَّل وتعمل في هذا الإصدار.
+سبع منها هي النواة المجانية ولا تحتاج إلى ترخيص: فلاتر المنتجات، وتحسين المراجعات، وقائمة الأمنيات،
+ومقارنة المنتجات، والتكامل مع وسائل التواصل الاجتماعي، وتحسين محركات البحث وترميز Schema، والتسعير الديناميكي.
+والباقي تفتحه خطة. والقائمة الكاملة، مع الخطة التي تنتمي إليها كل وحدة، في
+<a class="" href="https://empora-docs.aoneahsan.com/ar/modules/reference/">مرجع الوحدات</a>.</p>
+<p><strong>لوحة إدارة واحدة.</strong> قائمة <strong>Empora</strong> واحدة في لوحة إدارة WordPress، تضم شبكة الوحدات، ومكانًا موحّدًا
+للإعدادات، ولوحة معلومات تعرض حالة الترخيص والوحدات، والتقارير.</p>
+<p><strong>التوافق مع HPOS.</strong> تعلن Empora توافقها مع تخزين الطلبات عالي الأداء في WooCommerce، وتقرأ الطلبات عبر واجهات
+الطلبات البرمجية في WooCommerce بدلًا من الاستعلام عن جداول المقالات مباشرة، لذا تعمل على المتاجر التي انتقلت
+إليه.</p>
+<p><strong>خطط يطبّقها البرنامج.</strong> خمس فئات، هي Free وStarter وProfessional وBusiness وEnterprise، لكلٍّ منها مجموعة وحدات
+وعدد مواقع وحدود للسجلات. يُرجى الرجوع إلى <a class="" href="https://empora-docs.aoneahsan.com/ar/pricing/">الخطط والأسعار</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="marketplace-status">حالة النشر في المتاجر<a href="https://empora-docs.aoneahsan.com/ar/changelog/1-0-0-in-preparation/#marketplace-status" class="hash-link" aria-label="رابط مباشر إلى حالة النشر في المتاجر" title="رابط مباشر إلى حالة النشر في المتاجر" translate="no">​</a></h2>
+<p><strong>تحديث 6 ديسمبر 2026:</strong> أصبح بالإمكان الآن شراء الخطط المدفوعة على <a class="" href="https://empora-docs.aoneahsan.com/ar/pricing/">موقع Empora</a> عبر صفحة الدفع
+المستضافة لدى Polar. أما الإدراج على WordPress.org فما زال معلّقًا.</p>
+<p>وإلى أن يُنشر ذلك الإدراج، يكون التثبيت برفع ملف ZIP الخاص بالإضافة؛ يُرجى الرجوع إلى <a class="" href="https://empora-docs.aoneahsan.com/ar/getting-started/installation/">التثبيت</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="requirements">المتطلبات<a href="https://empora-docs.aoneahsan.com/ar/changelog/1-0-0-in-preparation/#requirements" class="hash-link" aria-label="رابط مباشر إلى المتطلبات" title="رابط مباشر إلى المتطلبات" translate="no">​</a></h2>
+<p>WordPress 6.6 أو أحدث، وWooCommerce 8.0 أو أحدث، وPHP 8.1 أو أحدث. والتفاصيل وملاحظات الاستضافة في
+<a class="" href="https://empora-docs.aoneahsan.com/ar/reference/requirements/">المتطلبات والتوافق</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="subscribing">الاشتراك<a href="https://empora-docs.aoneahsan.com/ar/changelog/1-0-0-in-preparation/#subscribing" class="hash-link" aria-label="رابط مباشر إلى الاشتراك" title="رابط مباشر إلى الاشتراك" translate="no">​</a></h2>
+<p>ينشر سجل التغييرات هذا <a href="https://empora-docs.aoneahsan.com/changelog/rss.xml" target="_blank" rel="noopener noreferrer" class="">موجز RSS</a>. ويمكنك الاشتراك فيه
+لتصلك ملاحظات الإصدارات دون الحاجة إلى العودة للتحقق.</p>]]></content:encoded>
+            <category>release</category>
+        </item>
+    </channel>
+</rss>

@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkempora_for_woocommerce_docs)?globalThis.webpackChunkempora_for_woocommerce_docs:globalThis.webpackChunkempora_for_woocommerce_docs=[]).push([[1903],{1912(o){o.exports=JSON.parse('{"blogBasePath":"/ja/changelog","blogTitle":"Empora \u306e\u66f4\u65b0\u5c65\u6b74","authorsListPath":"/ja/changelog/authors"}')}}]);

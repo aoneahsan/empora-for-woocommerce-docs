@@ -1,0 +1,174 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Empora for WooCommerce — выпуски",
+    "home_page_url": "https://empora-docs.aoneahsan.com/ru/changelog/",
+    "description": "Примечания к выпускам Empora for WooCommerce — универсального плагина для WooCommerce.",
+    "items": [
+        {
+            "id": "https://empora-docs.aoneahsan.com/ru/changelog/other-apps-and-two-factor-2026-11-21/",
+            "content_html": "<p>В настройках аккаунта Empora появилась новая вкладка — <strong>Другие приложения</strong>, а на вкладке <strong>Безопасность</strong> теперь включается двухфакторный вход.</p>\n<p><strong>Другие приложения</strong> позволяют вашему скрипту, ассистенту или вашему серверу работать с лицензиями, активациями сайтов,\nтарифом и подключениями магазинов. Каждый получает только то, что вы отметили, и только из вашего собственного аккаунта. Ни один из них\nне имеет доступа к вашим покупателям, заказам и товарам: они остаются в магазине.</p>\n<ul>\n<li class=\"\"><strong>Ключи доступа</strong> — для ваших скриптов и таблиц, которые обращаются к API Empora.</li>\n<li class=\"\"><strong>Подключённые ассистенты</strong>: Claude, ChatGPT, Claude Code и Cursor. Отключение магазина всегда ждёт вашего\nподтверждения в Empora, какое бы приложение его ни запросило.</li>\n<li class=\"\"><strong>Вебхуки</strong> — подписанное сообщение на ваш адрес, когда меняется лицензия, сайт, тариф или подключение.</li>\n</ul>\n<p>На вкладке <strong>Безопасность</strong> включается двухфакторный вход: после Google вводится код с телефона, а на случай потери телефона\nесть десять кодов восстановления. Пока вы его не включите, он выключен.</p>\n<p>Всё это входит в каждый тариф, включая Free, с лимитами на каждом тарифе. Подробнее:\n<a class=\"\" href=\"https://empora-docs.aoneahsan.com/ru/developers/\">Empora для разработчиков</a>.</p>",
+            "url": "https://empora-docs.aoneahsan.com/ru/changelog/other-apps-and-two-factor-2026-11-21/",
+            "title": "Другие приложения и двухфакторный вход",
+            "summary": "Доступ к аккаунту Empora по ключам, из Claude, ChatGPT и через вебхуки — каждому только то, что вы отметите, — и защита входа кодом с телефона.",
+            "date_modified": "2026-11-21T00:00:00.000Z",
+            "author": {
+                "name": "The Empora team",
+                "url": "https://empora.aoneahsan.com"
+            },
+            "tags": [
+                "release"
+            ]
+        },
+        {
+            "id": "https://empora-docs.aoneahsan.com/ru/changelog/plugin-download-and-corrected-pages-2026-11-07/",
+            "content_html": "<p>Бесплатные аккаунты теперь могут скачать Empora for WooCommerce на странице <strong>Загрузки</strong> в панели — пока плагина нет на WordPress.org.</p>\n<ul>\n<li class=\"\">Наши бесплатные инструменты переехали в ZTools. Старые адреса инструментов ведут прямо к тем же инструментам там.</li>\n<li class=\"\">Мы исправили главную страницу и страницу цен: там были указаны вещи, которых плагин не делает, в том числе вход через Apple и экспорт в Google Drive.</li>\n<li class=\"\">Страницы открываются быстрее, а длинный адрес магазина больше не ломает карточку магазина на телефоне.</li>\n</ul>",
+            "url": "https://empora-docs.aoneahsan.com/ru/changelog/plugin-download-and-corrected-pages-2026-11-07/",
+            "title": "Бесплатная загрузка плагина в панели",
+            "summary": "Бесплатные аккаунты могут скачать плагин в панели, инструменты переехали в ZTools, а главная страница и страница цен теперь соответствуют тому, что делает плагин.",
+            "date_modified": "2026-11-07T00:00:00.000Z",
+            "author": {
+                "name": "The Empora team",
+                "url": "https://empora.aoneahsan.com"
+            },
+            "tags": [
+                "release"
+            ]
+        },
+        {
+            "id": "https://empora-docs.aoneahsan.com/ru/changelog/update-screen-and-corrected-policies-2026-11-06/",
+            "content_html": "<p>Когда исправление важно, Empora теперь может попросить вас обновиться, прежде чем продолжить, и объясняет почему.</p>\n<p>Срочное обновление показывает полноэкранное сообщение с причиной и одной кнопкой <strong>Обновить сейчас</strong>. Об обычном обновлении вам скажут один раз, а при следующем открытии Empora оно станет обязательным. Ваши лицензии и магазины в любом случае сохраняются.</p>\n<p>Ещё мы сверили Политику конфиденциальности и Политику в отношении cookie с кодом и исправили их. Плагин не отправляет ни отчётов об ошибках, ни адреса почты администратора. Он отправляет ваш лицензионный ключ, URL сайта, название сайта и номера версий.</p>\n<p>Теперь Empora по умолчанию учитывает, как им пользуются, и говорит об этом один раз — в полосе внизу экрана при первом посещении. Запись сеансов работает только для посетителей, не вошедших в аккаунт, на публичных страницах, а текст и поля ввода при этом скрываются. Страницы вашего аккаунта не записываются никогда, а панели настроек конфиденциальности больше нет.</p>",
+            "url": "https://empora-docs.aoneahsan.com/ru/changelog/update-screen-and-corrected-policies-2026-11-06/",
+            "title": "Экран обновления и политики, которые соответствуют тому, что делает Empora",
+            "summary": "Empora может попросить обновиться, когда исправление важно. Политики конфиденциальности и cookie сверены с кодом, об учёте использования говорится один раз.",
+            "date_modified": "2026-11-06T00:00:00.000Z",
+            "author": {
+                "name": "The Empora team",
+                "url": "https://empora.aoneahsan.com"
+            },
+            "tags": [
+                "release"
+            ]
+        },
+        {
+            "id": "https://empora-docs.aoneahsan.com/ru/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/",
+            "content_html": "<p>Теперь экскурсия есть на каждой странице аккаунта Empora.</p>\n<h2 class=\"anchor anchorTargetStickyNavbar_Vzrq\" id=\"three-new-tours\">Три новые экскурсии<a href=\"https://empora-docs.aoneahsan.com/ru/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/#three-new-tours\" class=\"hash-link\" aria-label=\"Прямая ссылка на раздел «Три новые экскурсии»\" title=\"Прямая ссылка на раздел «Три новые экскурсии»\" translate=\"no\">​</a></h2>\n<ul>\n<li class=\"\"><strong>Загрузки</strong>: бесплатная версия, премиум-загрузка для каждой лицензии, как её установить и что хранит\nEmpora.</li>\n<li class=\"\"><strong>Черновики ИИ</strong>: сколько черновиков осталось по тарифу в этом месяце, где попросить черновик и кнопка\n«Создать черновик».</li>\n<li class=\"\"><strong>Рефералы</strong>: ваша реферальная ссылка, сколько осталось до следующего бесплатного месяца тарифа и ваши регистрации.</li>\n</ul>\n<p>Запустить экскурсию можно кнопкой с картой в шапке с подписью <strong>Экскурсия по этой странице</strong>.</p>\n<h2 class=\"anchor anchorTargetStickyNavbar_Vzrq\" id=\"smaller-changes\">Мелкие изменения<a href=\"https://empora-docs.aoneahsan.com/ru/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/#smaller-changes\" class=\"hash-link\" aria-label=\"Прямая ссылка на раздел «Мелкие изменения»\" title=\"Прямая ссылка на раздел «Мелкие изменения»\" translate=\"no\">​</a></h2>\n<ul>\n<li class=\"\">У истёкшей лицензии в разделе «Оплата → Лицензии» теперь стоит метка <strong>Истекла</strong>.</li>\n</ul>\n<p>Подробнее: <a class=\"\" href=\"https://empora-docs.aoneahsan.com/ru/getting-started/your-empora-account/\">Аккаунт Empora и экскурсии по страницам</a>.</p>",
+            "url": "https://empora-docs.aoneahsan.com/ru/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/",
+            "title": "Экскурсии: «Загрузки», «Черновики ИИ», «Рефералы»",
+            "summary": "У «Загрузок», «Черновиков ИИ» и «Рефералов» появились свои экскурсии, так что теперь каждая страница аккаунта Empora может по шагам показать, что на ней есть.",
+            "date_modified": "2026-10-29T00:00:00.000Z",
+            "author": {
+                "name": "The Empora team",
+                "url": "https://empora.aoneahsan.com"
+            },
+            "tags": [
+                "release"
+            ]
+        },
+        {
+            "id": "https://empora-docs.aoneahsan.com/ru/changelog/your-account-on-a-phone-2026-10-29/",
+            "content_html": "<p>У всех страниц аккаунта Empora новый вид, а на телефоне аккаунт теперь работает как приложение.</p>\n<h2 class=\"anchor anchorTargetStickyNavbar_Vzrq\" id=\"a-bar-for-the-pages-you-use-most\">Меню для самых нужных страниц<a href=\"https://empora-docs.aoneahsan.com/ru/changelog/your-account-on-a-phone-2026-10-29/#a-bar-for-the-pages-you-use-most\" class=\"hash-link\" aria-label=\"Прямая ссылка на раздел «Меню для самых нужных страниц»\" title=\"Прямая ссылка на раздел «Меню для самых нужных страниц»\" translate=\"no\">​</a></h2>\n<p>На телефоне внизу экрана есть меню с пунктами <strong>Обзор</strong>, <strong>Лицензии</strong>, <strong>Магазины</strong>, <strong>Черновики ИИ</strong> и\n<strong>Ещё</strong>. В <strong>Ещё</strong> собраны «Загрузки», «Оплата», «Рефералы» и «Настройки», а также «Как работает Empora», уведомления,\nнастройки внешнего вида и выход из аккаунта.</p>\n<h2 class=\"anchor anchorTargetStickyNavbar_Vzrq\" id=\"actions-within-reach\">Действия под рукой<a href=\"https://empora-docs.aoneahsan.com/ru/changelog/your-account-on-a-phone-2026-10-29/#actions-within-reach\" class=\"hash-link\" aria-label=\"Прямая ссылка на раздел «Действия под рукой»\" title=\"Прямая ссылка на раздел «Действия под рукой»\" translate=\"no\">​</a></h2>\n<p>Главное действие каждой страницы, например <strong>Синхронизировать все магазины</strong> или <strong>Создать черновик</strong>, находится прямо над нижним меню. Диалоги\nоткрываются шторками снизу экрана, а экскурсии по страницам работают и в мобильной раскладке.</p>\n<p>Подробнее: <a class=\"\" href=\"https://empora-docs.aoneahsan.com/ru/getting-started/your-empora-account/\">Аккаунт Empora и экскурсии по страницам</a>.</p>",
+            "url": "https://empora-docs.aoneahsan.com/ru/changelog/your-account-on-a-phone-2026-10-29/",
+            "title": "Аккаунт Empora, сделанный под телефон",
+            "summary": "У всех страниц аккаунта Empora новый вид, а на телефоне аккаунт теперь работает как приложение: внизу меню с пунктами «Обзор», «Лицензии», «Магазины», «Черновики ИИ» и «Ещё».",
+            "date_modified": "2026-10-29T00:00:00.000Z",
+            "author": {
+                "name": "The Empora team",
+                "url": "https://empora.aoneahsan.com"
+            },
+            "tags": [
+                "release"
+            ]
+        },
+        {
+            "id": "https://empora-docs.aoneahsan.com/ru/changelog/ai-drafts-2026-10-28/",
+            "content_html": "<p>В аккаунте Empora появилась новая страница — <strong>Черновики ИИ</strong>, сразу после раздела «Магазины».</p>\n<p>Составьте черновик описания товара или спросите, как работают настройки модуля. Каждое слово вы прочитаете раньше, чем оно куда-либо попадёт.</p>\n<ul>\n<li class=\"\"><strong>Описание товара</strong> превращает черновые заметки в описание, которое можно вставить в WooCommerce.</li>\n<li class=\"\"><strong>Помощь с настройками модуля</strong> короткими шагами объясняет, как настроить модуль Empora.</li>\n<li class=\"\"><strong>Диктовать</strong> заполняет поле с голоса, через встроенное распознавание речи вашего браузера.</li>\n</ul>\n<p>В каждый тариф входит определённое число черновиков в месяц — оно показано вверху страницы. Подробнее:\n<a class=\"\" href=\"https://empora-docs.aoneahsan.com/ru/getting-started/ai-drafts/\">Черновики ИИ в аккаунте Empora</a>.</p>",
+            "url": "https://empora-docs.aoneahsan.com/ru/changelog/ai-drafts-2026-10-28/",
+            "title": "В аккаунте Empora появились черновики ИИ",
+            "summary": "Новая страница «Черновики ИИ» в аккаунте Empora пишет описание товара по вашим заметкам или объясняет настройки модуля; текст можно надиктовать.",
+            "date_modified": "2026-10-28T00:00:00.000Z",
+            "author": {
+                "name": "The Empora team",
+                "url": "https://empora.aoneahsan.com"
+            },
+            "tags": [
+                "release"
+            ]
+        },
+        {
+            "id": "https://empora-docs.aoneahsan.com/ru/changelog/tour-hints-follow-your-account-2026-10-28/",
+            "content_html": "<p>Экскурсии по страницам теперь запоминают вас, а не только устройство, с которого вы заходили.</p>\n<h2 class=\"anchor anchorTargetStickyNavbar_Vzrq\" id=\"one-offer-per-page-on-every-device\">Одно предложение на страницу на всех устройствах<a href=\"https://empora-docs.aoneahsan.com/ru/changelog/tour-hints-follow-your-account-2026-10-28/#one-offer-per-page-on-every-device\" class=\"hash-link\" aria-label=\"Прямая ссылка на раздел «Одно предложение на страницу на всех устройствах»\" title=\"Прямая ссылка на раздел «Одно предложение на страницу на всех устройствах»\" translate=\"no\">​</a></h2>\n<p>Когда вы впервые открываете страницу «Обзор», «Лицензии», «Магазины», «Оплата» или «Настройки», строка предлагает экскурсию\nпо ней. Как только ваш аккаунт её увидел, она считается просмотренной на всех устройствах, где вы входите. Кнопка с картой\nв шапке по-прежнему запускает экскурсию в любой момент.</p>\n<h2 class=\"anchor anchorTargetStickyNavbar_Vzrq\" id=\"how-empora-works-from-the-home-page\">«Как работает Empora» — с главной страницы<a href=\"https://empora-docs.aoneahsan.com/ru/changelog/tour-hints-follow-your-account-2026-10-28/#how-empora-works-from-the-home-page\" class=\"hash-link\" aria-label=\"Прямая ссылка на раздел ««Как работает Empora» — с главной страницы»\" title=\"Прямая ссылка на раздел ««Как работает Empora» — с главной страницы»\" translate=\"no\">​</a></h2>\n<p>На главной странице появилась третья кнопка — <strong>Как работает Empora</strong>, после <strong>Начать</strong> и <strong>Посмотреть\nвозможности</strong>. Она открывает <a href=\"https://empora.aoneahsan.com/how-empora-works\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"\">«Как работает Empora»</a>: шесть экранов\nаккаунта по шагу за раз, ещё до входа.</p>\n<p>Подробнее: <a class=\"\" href=\"https://empora-docs.aoneahsan.com/ru/getting-started/your-empora-account/\">Аккаунт Empora и экскурсии по страницам</a>.</p>",
+            "url": "https://empora-docs.aoneahsan.com/ru/changelog/tour-hints-follow-your-account-2026-10-28/",
+            "title": "Подсказки об экскурсиях привязаны к аккаунту, а «Как работает Empora» открывается с главной",
+            "summary": "Предложение экскурсии в одну строку теперь показывается один раз для аккаунта на всех устройствах, а с главной страницы есть прямая ссылка на обзор «Как работает Empora».",
+            "date_modified": "2026-10-28T00:00:00.000Z",
+            "author": {
+                "name": "The Empora team",
+                "url": "https://empora.aoneahsan.com"
+            },
+            "tags": [
+                "release"
+            ]
+        },
+        {
+            "id": "https://empora-docs.aoneahsan.com/ru/changelog/page-tours-and-how-empora-works-2026-10-27/",
+            "content_html": "<p>Теперь аккаунт Empora сам знакомит вас с собой.</p>\n<h2 class=\"anchor anchorTargetStickyNavbar_Vzrq\" id=\"a-tour-on-every-page\">Экскурсия по каждой странице<a href=\"https://empora-docs.aoneahsan.com/ru/changelog/page-tours-and-how-empora-works-2026-10-27/#a-tour-on-every-page\" class=\"hash-link\" aria-label=\"Прямая ссылка на раздел «Экскурсия по каждой странице»\" title=\"Прямая ссылка на раздел «Экскурсия по каждой странице»\" translate=\"no\">​</a></h2>\n<p>На страницах «Обзор», «Лицензии», «Магазины», «Оплата» и «Настройки» в шапке есть кнопка с картой. Она проводит вас по текущей\nстранице, выделяя по одной области за раз. Экскурсию можно пропустить, закрыть или перейти к любому шагу, а кнопка\nв любой момент запустит её снова. На телефоне шаги открываются в шторке внизу экрана.</p>\n<h2 class=\"anchor anchorTargetStickyNavbar_Vzrq\" id=\"how-empora-works\">Как работает Empora<a href=\"https://empora-docs.aoneahsan.com/ru/changelog/page-tours-and-how-empora-works-2026-10-27/#how-empora-works\" class=\"hash-link\" aria-label=\"Прямая ссылка на раздел «Как работает Empora»\" title=\"Прямая ссылка на раздел «Как работает Empora»\" translate=\"no\">​</a></h2>\n<p><a href=\"https://empora.aoneahsan.com/how-empora-works\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"\">«Как работает Empora»</a> показывает шесть экранов аккаунта по шагу\nза раз, ещё до входа. В конце — кнопка <strong>Открыть панель</strong>.</p>\n<p>Подробнее: <a class=\"\" href=\"https://empora-docs.aoneahsan.com/ru/getting-started/your-empora-account/\">Аккаунт Empora и экскурсии по страницам</a>.</p>",
+            "url": "https://empora-docs.aoneahsan.com/ru/changelog/page-tours-and-how-empora-works-2026-10-27/",
+            "title": "Экскурсии по страницам аккаунта и обзор «Как работает Empora»",
+            "summary": "На «Обзоре», «Лицензиях», «Магазинах», «Оплате» и «Настройках» — экскурсия за кнопкой с картой, а «Как работает Empora» показывает шесть экранов по шагам.",
+            "date_modified": "2026-10-27T00:00:00.000Z",
+            "author": {
+                "name": "The Empora team",
+                "url": "https://empora.aoneahsan.com"
+            },
+            "tags": [
+                "release"
+            ]
+        },
+        {
+            "id": "https://empora-docs.aoneahsan.com/ru/changelog/bundle-contents-and-checkout-balance-2026-10-26/",
+            "content_html": "<p>С прошлой записи в плагине изменились три вещи, и справочные страницы теперь их описывают.</p>\n<h2 class=\"anchor anchorTargetStickyNavbar_Vzrq\" id=\"bundle-contents-in-the-bundles-editor\">Состав комплекта в редакторе комплектов<a href=\"https://empora-docs.aoneahsan.com/ru/changelog/bundle-contents-and-checkout-balance-2026-10-26/#bundle-contents-in-the-bundles-editor\" class=\"hash-link\" aria-label=\"Прямая ссылка на раздел «Состав комплекта в редакторе комплектов»\" title=\"Прямая ссылка на раздел «Состав комплекта в редакторе комплектов»\" translate=\"no\">​</a></h2>\n<p>В окне комплекта собирается весь комплект: до 50 позиций, у каждой — товар, вариация (если товар\nвариативный), количество по умолчанию, минимальное и максимальное, необязательная скидка на позицию и переключатель\n<strong>необязательно</strong>. Ещё вы выбираете страницы товаров, на которых показывается предложение. При сохранении всё проверяется\nсразу, и каждая проблема указывается отдельно. См. <a class=\"\" href=\"https://empora-docs.aoneahsan.com/ru/modules/reference/bundles/#bundle-contents\">Комплекты товаров</a>.</p>\n<h2 class=\"anchor anchorTargetStickyNavbar_Vzrq\" id=\"paying-from-a-balance-on-the-checkout-block\">Оплата с баланса в блоке оформления заказа<a href=\"https://empora-docs.aoneahsan.com/ru/changelog/bundle-contents-and-checkout-balance-2026-10-26/#paying-from-a-balance-on-the-checkout-block\" class=\"hash-link\" aria-label=\"Прямая ссылка на раздел «Оплата с баланса в блоке оформления заказа»\" title=\"Прямая ссылка на раздел «Оплата с баланса в блоке оформления заказа»\" translate=\"no\">​</a></h2>\n<p>Бонусным балансом и деньгами из кошелька теперь можно оплатить часть заказа или весь заказ не только в классическом\nоформлении заказа, но и в блоке оформления заказа. Сначала списывается бонусный баланс, затем кошелёк, а если баланса\nхватает на весь заказ, способ оплаты не нужен. См. <a class=\"\" href=\"https://empora-docs.aoneahsan.com/ru/modules/reference/wallet/#spending-at-checkout\">Кошелёк → оплата при оформлении заказа</a>.</p>\n<h2 class=\"anchor anchorTargetStickyNavbar_Vzrq\" id=\"overpaid-orders\">Переплаченные заказы<a href=\"https://empora-docs.aoneahsan.com/ru/changelog/bundle-contents-and-checkout-balance-2026-10-26/#overpaid-orders\" class=\"hash-link\" aria-label=\"Прямая ссылка на раздел «Переплаченные заказы»\" title=\"Прямая ссылка на раздел «Переплаченные заказы»\" translate=\"no\">​</a></h2>\n<p>Если заказ, частично оплаченный с баланса, изменили так, что сумма к оплате уменьшилась, экран заказа показывает\nпереплату и одним действием возвращает её на баланс покупателя. См.\n<a class=\"\" href=\"https://empora-docs.aoneahsan.com/ru/modules/reference/wallet/#overpaid-orders\">Кошелёк → переплаченные заказы</a>.</p>",
+            "url": "https://empora-docs.aoneahsan.com/ru/changelog/bundle-contents-and-checkout-balance-2026-10-26/",
+            "title": "Состав комплектов, оплата с баланса в блоке оформления заказа и переплаченные заказы",
+            "summary": "Редактор комплектов собирает состав и места показа, блок оформления принимает бонусы и деньги кошелька, а за уменьшенный заказ можно вернуть разницу.",
+            "date_modified": "2026-10-26T00:00:00.000Z",
+            "author": {
+                "name": "The Empora team",
+                "url": "https://empora.aoneahsan.com"
+            },
+            "tags": [
+                "modules",
+                "release"
+            ]
+        },
+        {
+            "id": "https://empora-docs.aoneahsan.com/ru/changelog/documentation-corrections-2026-09-12/",
+            "content_html": "<p>На этом сайте говорилось, что три модуля нельзя включить в версии 1.0. Это перестало быть правдой, когда их\nзарегистрировали, но страницы тогда не обновили. Сегодня это исправлено вместе с лимитами тарифов.</p>\n<h2 class=\"anchor anchorTargetStickyNavbar_Vzrq\" id=\"all-78-modules-register\">Все 78 модулей регистрируются<a href=\"https://empora-docs.aoneahsan.com/ru/changelog/documentation-corrections-2026-09-12/#all-78-modules-register\" class=\"hash-link\" aria-label=\"Прямая ссылка на раздел «Все 78 модулей регистрируются»\" title=\"Прямая ссылка на раздел «Все 78 модулей регистрируются»\" translate=\"no\">​</a></h2>\n<p><code>inventory</code> («Расширенное управление запасами»), <code>livechat</code> («Онлайн-чат и поддержка покупателей») и <code>store_credit</code>\n(«Бонусный баланс») описывались на сайте как модули, которые есть в каталоге, но включить их нельзя.\nИх зарегистрировали 2 сентября, а документация продолжала утверждать обратное.</p>\n<p>Каждый из 78 модулей в манифесте плагина регистрируется и может быть включён. Можно ли включить модуль, решает\nтолько одно: входит ли он в ваш тариф.</p>\n<p>Справочные страницы трёх модулей переписаны по коду, который они на самом деле выполняют, а не описаны как\nневыпущенная работа:</p>\n<ul>\n<li class=\"\"><a class=\"\" href=\"https://empora-docs.aoneahsan.com/ru/modules/reference/inventory/\">Расширенное управление запасами</a> — остатки по складам, перемещения со своим\nжизненным циклом, журнал аудита и ежедневное оповещение о заканчивающихся товарах.</li>\n<li class=\"\"><a class=\"\" href=\"https://empora-docs.aoneahsan.com/ru/modules/reference/livechat/\">Онлайн-чат и поддержка покупателей</a> — виджет на витрине, список операторов,\nназначение и передача сеансов и опрос новых сообщений.</li>\n<li class=\"\"><a class=\"\" href=\"https://empora-docs.aoneahsan.com/ru/modules/reference/store-credit/\">Бонусный баланс</a> — учёт выданных магазином бонусов и то, как он\nустроен рядом с модулем «Кошелёк».</li>\n</ul>\n<h2 class=\"anchor anchorTargetStickyNavbar_Vzrq\" id=\"wallet-and-store-credit-are-two-ledgers-not-two-versions-of-one-feature\">Кошелёк и бонусный баланс — два разных счёта, а не две версии одной функции<a href=\"https://empora-docs.aoneahsan.com/ru/changelog/documentation-corrections-2026-09-12/#wallet-and-store-credit-are-two-ledgers-not-two-versions-of-one-feature\" class=\"hash-link\" aria-label=\"Прямая ссылка на раздел «Кошелёк и бонусный баланс — два разных счёта, а не две версии одной функции»\" title=\"Прямая ссылка на раздел «Кошелёк и бонусный баланс — два разных счёта, а не две версии одной функции»\" translate=\"no\">​</a></h2>\n<p>Документация, где модуль «Бонусный баланс» считался выброшенным дублем модуля «Кошелёк», ошибалась в том, для чего нужны\nэти два модуля. <strong>Кошелёк</strong> хранит деньги, которые внёс покупатель; <strong>Бонусный баланс</strong> — то, что выдал магазин:\nжест доброй воли, компенсацию, стоимость возврата. Учёт у них раздельный, потому что это разные деньги. При\nоформлении заказа покупатель видит один общий баланс, и первым тратится выданное магазином, потому что это\nсобственное обязательство магазина и у него может истечь срок.</p>\n<h2 class=\"anchor anchorTargetStickyNavbar_Vzrq\" id=\"free-starter-and-professional-no-longer-cap-records\">Free, Starter и Professional больше не ограничивают число записей<a href=\"https://empora-docs.aoneahsan.com/ru/changelog/documentation-corrections-2026-09-12/#free-starter-and-professional-no-longer-cap-records\" class=\"hash-link\" aria-label=\"Прямая ссылка на раздел «Free, Starter и Professional больше не ограничивают число записей»\" title=\"Прямая ссылка на раздел «Free, Starter и Professional больше не ограничивают число записей»\" translate=\"no\">​</a></h2>\n<p>С тарифов Free, Starter и Professional сняты ограничения на то, сколько товаров, заказов и покупателей обрабатывают\nмодули Empora. Теперь по этим трём показателям все пять уровней безлимитны.</p>\n<p>Цены, число сайтов и число модулей не изменились: Free 0&nbsp;$ (1 сайт, 7 модулей), Starter 19&nbsp;$ (27 модулей),\nProfessional 49&nbsp;$ (48 модулей), Business 99&nbsp;$ (3 сайта, 68 модулей), Enterprise 299&nbsp;$ (сайты без ограничений, все 78).\nЛимиты импорта и экспорта тоже прежние: на практике именно они отличают уровни друг от друга. См.\n<a class=\"\" href=\"https://empora-docs.aoneahsan.com/ru/pricing/\">Тарифы и цены</a>.</p>\n<h2 class=\"anchor anchorTargetStickyNavbar_Vzrq\" id=\"also-corrected\">Что ещё исправлено<a href=\"https://empora-docs.aoneahsan.com/ru/changelog/documentation-corrections-2026-09-12/#also-corrected\" class=\"hash-link\" aria-label=\"Прямая ссылка на раздел «Что ещё исправлено»\" title=\"Прямая ссылка на раздел «Что ещё исправлено»\" translate=\"no\">​</a></h2>\n<ul>\n<li class=\"\">В <a class=\"\" href=\"https://empora-docs.aoneahsan.com/ru/modules/overview/\">обзоре модулей</a> рядом с новыми названиями модулей стояли старые, которых больше нет, и\nутверждалось, что в плагине «90+ папок модулей». Теперь там перечислены 78 настоящих модулей по разделам, с\nключом каждого.</li>\n<li class=\"\">На странице <a class=\"\" href=\"https://empora-docs.aoneahsan.com/ru/modules/reference/referral-program/\">реферальной программы</a> говорилось, что ни у одного типа награды\nнет обработчика, поэтому ни одна выплата так и не доходила. Теперь обработчик есть у обоих типов, а реферал\nотмечается оплаченным только после того, как доставка награды подтверждена. Награда бонусным балансом зачисляется\nв кошелёк покупателя, поэтому для неё должен быть включён модуль «Кошелёк».</li>\n<li class=\"\">В <code>llms.txt</code>, который читают ИИ-ассистенты, было то же ложное утверждение о модулях и старые лимиты тарифов.</li>\n</ul>",
+            "url": "https://empora-docs.aoneahsan.com/ru/changelog/documentation-corrections-2026-09-12/",
+            "title": "Исправления в документации: все 78 модулей и новые лимиты тарифов",
+            "summary": "Три модуля значились недоступными в 1.0, хотя их уже включили. Исправлено по всему сайту, вместе с лимитами записей на Free, Starter и Professional.",
+            "date_modified": "2026-09-12T00:00:00.000Z",
+            "author": {
+                "name": "The Empora team",
+                "url": "https://empora.aoneahsan.com"
+            },
+            "tags": [
+                "documentation"
+            ]
+        },
+        {
+            "id": "https://empora-docs.aoneahsan.com/ru/changelog/1-0-0-in-preparation/",
+            "content_html": "<p><strong>Empora for WooCommerce 1.0.0 ещё не выпущен.</strong> Ни одна версия не опубликована ни на WordPress.org, ни на\nCodeCanyon, ни в Play Store. На этой странице будут появляться записи об этих выпусках, а эта первая запись\nфиксирует состав 1.0.0, чтобы к выходу документация и программа описывали одно и то же.</p>\n<h2 class=\"anchor anchorTargetStickyNavbar_Vzrq\" id=\"what-100-contains\">Что входит в 1.0.0<a href=\"https://empora-docs.aoneahsan.com/ru/changelog/1-0-0-in-preparation/#what-100-contains\" class=\"hash-link\" aria-label=\"Прямая ссылка на раздел «Что входит в 1.0.0»\" title=\"Прямая ссылка на раздел «Что входит в 1.0.0»\" translate=\"no\">​</a></h2>\n<p><strong>78 модулей</strong>, каждый включается отдельно, и все они в этой версии регистрируются и работают.\nСемь из них составляют бесплатное ядро, и лицензия им не нужна: «Фильтры товаров», «Улучшенные отзывы», «Список желаний»,\n«Сравнение товаров», «Интеграция с соцсетями», «SEO и разметка Schema» и «Динамические цены». Остальные\nоткрывает тариф. Полный список с тарифом для каждого модуля — в\n<a class=\"\" href=\"https://empora-docs.aoneahsan.com/ru/modules/reference/\">справочнике модулей</a>.</p>\n<p><strong>Одна админка.</strong> Единое меню <strong>Empora</strong> в админке WordPress: сетка модулей, общее хранилище\nнастроек, карточки в консоли с состоянием лицензии и модулей и отчёты.</p>\n<p><strong>Совместимость с HPOS.</strong> Empora заявляет совместимость с высокопроизводительным хранилищем заказов WooCommerce и\nчитает заказы через API заказов WooCommerce, а не напрямую из таблиц записей, поэтому работает в\nмагазинах, которые уже перешли на это хранилище.</p>\n<p><strong>Тарифы, которые соблюдает сама программа.</strong> Пять уровней — Free, Starter, Professional, Business и Enterprise —\nсо своим набором модулей, числом сайтов и лимитами записей. См. <a class=\"\" href=\"https://empora-docs.aoneahsan.com/ru/pricing/\">Тарифы и цены</a>.</p>\n<h2 class=\"anchor anchorTargetStickyNavbar_Vzrq\" id=\"marketplace-status\">Статус в каталогах<a href=\"https://empora-docs.aoneahsan.com/ru/changelog/1-0-0-in-preparation/#marketplace-status\" class=\"hash-link\" aria-label=\"Прямая ссылка на раздел «Статус в каталогах»\" title=\"Прямая ссылка на раздел «Статус в каталогах»\" translate=\"no\">​</a></h2>\n<p><strong>Обновлено 6 декабря 2026 г.:</strong> платные тарифы теперь можно купить на <a class=\"\" href=\"https://empora-docs.aoneahsan.com/ru/pricing/\">сайте Empora</a> через страницу\nоплаты Polar. Страница на WordPress.org всё ещё в ожидании.</p>\n<p>Пока её нет, устанавливайте плагин загрузкой ZIP-архива — см. <a class=\"\" href=\"https://empora-docs.aoneahsan.com/ru/getting-started/installation/\">Установка</a>.</p>\n<h2 class=\"anchor anchorTargetStickyNavbar_Vzrq\" id=\"requirements\">Требования<a href=\"https://empora-docs.aoneahsan.com/ru/changelog/1-0-0-in-preparation/#requirements\" class=\"hash-link\" aria-label=\"Прямая ссылка на раздел «Требования»\" title=\"Прямая ссылка на раздел «Требования»\" translate=\"no\">​</a></h2>\n<p>WordPress 6.6 или новее, WooCommerce 8.0 или новее, PHP 8.1 или новее. Подробности и советы по хостингу — в разделе\n<a class=\"\" href=\"https://empora-docs.aoneahsan.com/ru/reference/requirements/\">Требования и совместимость</a>.</p>\n<h2 class=\"anchor anchorTargetStickyNavbar_Vzrq\" id=\"subscribing\">Подписка<a href=\"https://empora-docs.aoneahsan.com/ru/changelog/1-0-0-in-preparation/#subscribing\" class=\"hash-link\" aria-label=\"Прямая ссылка на раздел «Подписка»\" title=\"Прямая ссылка на раздел «Подписка»\" translate=\"no\">​</a></h2>\n<p>У этого списка изменений есть <a href=\"https://empora-docs.aoneahsan.com/changelog/rss.xml\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"\">RSS-лента</a>. Подпишитесь, если хотите\nполучать примечания к выпускам, не заглядывая сюда.</p>",
+            "url": "https://empora-docs.aoneahsan.com/ru/changelog/1-0-0-in-preparation/",
+            "title": "1.0.0 — в подготовке",
+            "summary": "Empora for WooCommerce 1.0.0 ещё не выпущен. Что войдёт в первый выпуск и что этот список изменений будет сообщать о каждой версии после него.",
+            "date_modified": "2026-08-29T00:00:00.000Z",
+            "author": {
+                "name": "The Empora team",
+                "url": "https://empora.aoneahsan.com"
+            },
+            "tags": [
+                "release"
+            ]
+        }
+    ]
+}
