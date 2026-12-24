@@ -1,0 +1,37 @@
+/*
+ * Room for scripts taller than Latin. Arabic marks and Devanagari vowel signs run into the line above at Latin
+ * heading leading; Nastaliq climbs from right to left, so every line of Urdu needs about twice its own size.
+ */
+:root:is(:lang(ar), :lang(hi)) {
+  --ifm-line-height-base: 1.8;
+  --ifm-heading-line-height: 1.5;
+}
+
+:root:lang(ur) {
+  --ifm-font-family-base: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', 'Urdu Typesetting', system-ui, sans-serif;
+  --ifm-heading-font-family: var(--ifm-font-family-base);
+  --em-font-label: var(--ifm-font-family-base);
+  --ifm-line-height-base: 2.2;
+  --ifm-heading-line-height: 2;
+  --ifm-heading-margin-top: 0;
+  --ifm-h1-font-size: 2.25rem;
+  --ifm-h2-font-size: 1.65rem;
+  --ifm-h3-font-size: 1.3rem;
+}
+
+/* The home page sets its own leading for the big line. */
+:root:is(:lang(ar), :lang(hi), :lang(ja), :lang(zh)) .hero h1 {
+  line-height: 1.35;
+}
+:root:lang(ur) .hero h1 {
+  font-size: clamp(1.75rem, 4.2vw, 2.75rem);
+  line-height: 2;
+}
+
+/* Parts with a leading of their own, or a height that clips, on Urdu pages. */
+:root:lang(ur) :is(.button, .badge, .menu__link, .navbar__link, .dropdown__link, .breadcrumbs__link, .footer__title, .pagination-nav__label, .table-of-contents__link, figcaption, summary, th, td, li, dt, dd) {
+  line-height: 2;
+}
+:root:lang(ur) :is(code, pre, kbd) {
+  line-height: 1.7;
+}

@@ -415,7 +415,7 @@ const config: Config = {
           },
         },
         theme: {
-          customCss: './src/css/custom.css',
+          customCss: ['./src/css/custom.css', './src/css/scripts.css'],
         },
         sitemap: {
           // Google ignores changefreq and priority; a truthful lastmod is what counts.
