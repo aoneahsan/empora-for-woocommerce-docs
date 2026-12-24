@@ -1,5 +1,6 @@
 ---
 title: Tours das páginas na sua conta e a apresentação Como o Empora funciona
+title_meta: "Tours das páginas e Como o Empora funciona"
 description: Visão geral, Licença, Lojas, Cobrança e Configurações agora têm um tour da página no botão de mapa do cabeçalho, e Como o Empora funciona mostra seis telas da conta, um passo de cada vez.
 slug: page-tours-and-how-empora-works-2026-10-27
 authors:

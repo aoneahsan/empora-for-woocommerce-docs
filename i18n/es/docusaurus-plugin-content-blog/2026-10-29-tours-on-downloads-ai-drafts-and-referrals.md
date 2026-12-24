@@ -1,5 +1,6 @@
 ---
 title: Recorridos en Descargas, Borradores con IA y Recomendaciones
+title_meta: "Recorridos en Descargas, Borradores y Referidos"
 description: Descargas, Borradores con IA y Recomendaciones ahora tienen su propio recorrido, así que cada página de su cuenta de Empora tiene uno.
 slug: tours-on-downloads-ai-drafts-and-referrals-2026-10-29
 authors:

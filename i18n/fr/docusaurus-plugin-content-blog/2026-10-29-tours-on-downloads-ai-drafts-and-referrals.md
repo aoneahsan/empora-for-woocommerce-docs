@@ -1,5 +1,6 @@
 ---
 title: "Des visites guidées sur Téléchargements, Brouillons IA et Parrainage"
+title_meta: "Visites : Téléchargements, Brouillons, Parrainage"
 description: "Téléchargements, Brouillons IA et Parrainage ont désormais leur propre visite guidée : chaque page de votre compte Empora en a une."
 slug: tours-on-downloads-ai-drafts-and-referrals-2026-10-29
 authors:

@@ -1,5 +1,6 @@
 ---
 title: "Contenu des lots, paiement avec un solde dans le bloc de paiement, et commandes payées en trop"
+title_meta: "Contenu des lots et paiement avec un solde"
 description: "L’éditeur de lots compose désormais le contenu d’un lot et choisit où il s’affiche, les clients peuvent payer avec leur avoir boutique et leur porte-monnaie dans le bloc de paiement, et une commande modifiée pour facturer moins peut rendre la différence."
 slug: bundle-contents-and-checkout-balance-2026-10-26
 authors:

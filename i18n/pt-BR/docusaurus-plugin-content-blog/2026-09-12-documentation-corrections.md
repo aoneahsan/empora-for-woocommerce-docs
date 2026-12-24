@@ -1,5 +1,6 @@
 ---
 title: Correções na documentação — os 78 módulos e os novos limites dos planos
+title_meta: "Documentação corrigida e limites dos planos"
 description: Três módulos estavam documentados como indisponíveis na 1.0 depois de já terem sido liberados. Isso foi corrigido em todo o site, junto com os limites de registros dos planos gratuito, Starter e Professional.
 slug: documentation-corrections-2026-09-12
 authors:

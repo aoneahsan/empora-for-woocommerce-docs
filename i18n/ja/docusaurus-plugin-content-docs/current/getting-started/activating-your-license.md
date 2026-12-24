@@ -54,7 +54,7 @@ import PlanTable from '@site/src/components/PlanTable';
 
 1つのライセンスは、プランの上限まで複数のサイトに接続できます。枠を空けるには、次のどちらかを行います。
 
-- **WordPress から：** 解放したいサイトで **Empora → プラン → 無効化** を実行します。
+- **WordPress から：** 解放したいサイトで **Empora → プラン → ライセンスを切断** を実行します。
 - **アカウントから：** [empora.aoneahsan.com/dashboard/license](https://empora.aoneahsan.com/dashboard/license) → 接続済みのサイトの一覧から、サイトを無効化します。
 
 ## 有効化のトラブルシューティング {#troubleshooting-activation}

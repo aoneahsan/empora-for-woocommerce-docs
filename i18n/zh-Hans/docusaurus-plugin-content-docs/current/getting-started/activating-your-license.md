@@ -54,7 +54,7 @@ import PlanTable from '@site/src/components/PlanTable';
 
 一个许可证可以连接多个网站，最多不超过套餐的上限。要空出一个名额：
 
-- **在 WordPress 中**：在您要释放的网站上，点击 **Empora → 套餐 → 停用许可证**。
+- **在 WordPress 中**：在您要释放的网站上，点击 **Empora → 套餐 → 断开许可证**。
 - **在您的账户中**：[empora.aoneahsan.com/dashboard/license](https://empora.aoneahsan.com/dashboard/license) → 在已连接网站列表中停用一个网站。
 
 ## 激活问题排查 {#troubleshooting-activation}

@@ -1,5 +1,6 @@
 ---
 title: Las sugerencias de recorrido siguen a su cuenta, y Cómo funciona Empora desde la página de inicio
+title_meta: "Las sugerencias de recorrido siguen a su cuenta"
 description: La oferta de recorrido de una línea ahora aparece una sola vez por cuenta en todos sus dispositivos, y la página de inicio enlaza directamente al recorrido Cómo funciona Empora.
 slug: tour-hints-follow-your-account-2026-10-28
 authors:

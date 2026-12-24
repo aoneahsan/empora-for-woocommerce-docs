@@ -371,10 +371,6 @@
   "feed.category.modules": {
     "message": "模块"
   },
-  "languageSwitch.footer.prefix": {
-    "message": "语言：",
-    "description": "Read aloud before the current language on the footer language button"
-  },
   "plans.limit.products": {
     "message": "商品"
   },
@@ -498,6 +494,10 @@
   },
   "modules.status.notInRelease": {
     "message": "1.0 未包含"
+  },
+  "languageSwitch.footer.prefix": {
+    "message": "语言：",
+    "description": "Read aloud before the current language on the footer language button"
   },
   "sitemap.group.guides.name": {
     "message": "指南"
@@ -1130,10 +1130,6 @@
     "message": "标签：",
     "description": "The label alongside a tag list"
   },
-  "theme.AnnouncementBar.closeButtonAriaLabel": {
-    "message": "关闭",
-    "description": "The ARIA label for close button of announcement bar"
-  },
   "theme.admonition.caution": {
     "message": "警告",
     "description": "The default label used for the Caution admonition (:::caution)"
@@ -1157,6 +1153,10 @@
   "theme.admonition.warning": {
     "message": "注意",
     "description": "The default label used for the Warning admonition (:::warning)"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "关闭",
+    "description": "The ARIA label for close button of announcement bar"
   },
   "theme.blog.sidebar.navAriaLabel": {
     "message": "最近博文导航",
@@ -1190,6 +1190,10 @@
     "message": "本页总览",
     "description": "The label used by the button on the collapsible TOC component"
   },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "阅读需 {readingTime} 分钟",
+    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
   "theme.blog.post.readMore": {
     "message": "阅读更多",
     "description": "The label used in blog post item excerpts to link to full blog posts"
@@ -1198,9 +1202,9 @@
     "message": "阅读 {title} 的全文",
     "description": "The ARIA label for the link to full blog posts from excerpts"
   },
-  "theme.blog.post.readingTime.plurals": {
-    "message": "阅读需 {readingTime} 分钟",
-    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "切换自动换行",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
   },
   "theme.CodeBlock.copy": {
     "message": "复制",
@@ -1213,10 +1217,6 @@
   "theme.CodeBlock.copyButtonAriaLabel": {
     "message": "复制代码到剪贴板",
     "description": "The ARIA label for copy code blocks button"
-  },
-  "theme.CodeBlock.wordWrapToggle": {
-    "message": "切换自动换行",
-    "description": "The title attribute for toggle word wrapping button of code block lines"
   },
   "theme.docs.breadcrumbs.home": {
     "message": "主页面",
@@ -1352,5 +1352,647 @@
   "theme.tags.tagsPageTitle": {
     "message": "标签",
     "description": "The title of the tag list page"
+  },
+  "feed.pageTitle": {
+    "message": "Empora 版本说明订阅源"
+  },
+  "home.hour.heading": {
+    "message": "第一个小时，按顺序来"
+  },
+  "home.hour.intro": {
+    "message": "上面的列表给出了页面名称。这里是同一条路线，按一次完成的顺序讲述，并说明每一步应该看到什么，让您尽早发现哪里出了问题。"
+  },
+  "home.hour.versions.title": {
+    "message": "上传任何文件之前"
+  },
+  "home.hour.versions.body": {
+    "message": "在 WordPress 中打开“工具 → 站点健康 → 信息”，记下三个版本号。Empora 需要 WordPress {wp}、PHP {php} 和 WooCommerce {wc} 或更高版本。如果 WordPress 或 PHP 达不到插件的最低要求，WordPress 会自行拒绝并说明原因，因此启用失败几乎总是版本问题。"
+  },
+  "home.hour.versions.more": {
+    "message": "系统要求与兼容性"
+  },
+  "home.hour.upload.title": {
+    "message": "上传 ZIP"
+  },
+  "home.hour.upload.body": {
+    "message": "用 Google 登录您的 Empora 账户，从“下载”页面下载 ZIP。在 WordPress 中进入“插件 → 安装插件 → 上传插件”，选择文件，点击“立即安装”，然后点击“启用”。随后会出现 Empora 菜单，包含首页、模块、设置、报表和套餐。商店看起来和之前完全一样，因为启用插件不会开启任何模块。"
+  },
+  "home.hour.upload.more": {
+    "message": "安装"
+  },
+  "home.hour.home.title": {
+    "message": "查看首页"
+  },
+  "home.hour.home.body": {
+    "message": "首页显示您的许可证状态（Free，或您的套餐名称）、已开启的模块和仪表盘卡片。标为 todo 的卡片是尚未完成的必需步骤，它会链接到完成该步骤的页面，完成后变为 ok。全新安装时，请先看完这些卡片，再开启任何功能。"
+  },
+  "home.hour.module.title": {
+    "message": "开启一个免费模块"
+  },
+  "home.hour.module.body": {
+    "message": "进入“Empora → 模块”，开启免费核心中的“商品筛选”。它的钩子和 REST 路由会立即注册。然后打开“Empora → 设置”，选择“商品筛选”标签页，勾选需要的筛选类型（价格、属性、分类或评分）并保存。"
+  },
+  "home.hour.module.more": {
+    "message": "五分钟快速入门"
+  },
+  "home.hour.shop.title": {
+    "message": "在商店中检查"
+  },
+  "home.hour.shop.body": {
+    "message": "在无痕窗口中打开商店页或分类页。筛选器应当出现，并在不刷新整个页面的情况下缩小商品范围。如果没有，常见原因有两个：整页缓存输出了旧的页面代码，或主题覆盖了 WooCommerce 模板。下方的对照表说明了每种情况该去哪里查看。"
+  },
+  "home.hour.next.title": {
+    "message": "然后添加下一个"
+  },
+  "home.hour.next.body": {
+    "message": "有一个模块正常运行，就说明插件在您的主机上状态良好。用同样的方式逐个添加后面的模块，这样商店若有变化，您就知道是哪个开关造成的。如果您购买了套餐，现在就连接许可证密钥，方法见下方关于两个版本的部分。"
+  },
+  "home.hour.next.more": {
+    "message": "配置模块"
+  },
+  "home.fits.heading": {
+    "message": "各部分如何配合"
+  },
+  "home.fits.intro": {
+    "message": "有三样东西都叫 Empora，其中只有一样运行在您的服务器上。"
+  },
+  "home.fits.plugin.title": {
+    "message": "插件，在您的网站上"
+  },
+  "home.fits.plugin.body": {
+    "message": "插件是您安装的部分。每项功能都是同一个模块注册表中的一个模块，开启或关闭模块，就是由注册表添加或移除该模块的钩子、路由和店面内容。每个模块的设置都集中保存在一个 WordPress 选项中，管理界面则是一个 React 应用，通过 aiowc/v1 下的插件自有 REST 路由通信。"
+  },
+  "home.fits.account.title": {
+    "message": "您的账户，在浏览器中"
+  },
+  "home.fits.account.body": {
+    "message": "在 empora.aoneahsan.com 的账户中，您可以登录、下载 ZIP、选择或更换套餐、复制许可证密钥、释放网站，并把商店连接到概览。电脑和手机上使用的是同一个账户。"
+  },
+  "home.fits.account.more": {
+    "message": "您的 Empora 账户"
+  },
+  "home.fits.server.title": {
+    "message": "许可证服务器"
+  },
+  "home.fits.server.body": {
+    "message": "许可证服务器负责签发和检查密钥，并答复高级版的更新检查。一个密钥可以使用哪些模块由它决定：插件只是询问，不作决定。您的订单、顾客和商品绝不会发送给它。"
+  },
+  "home.fits.server.more": {
+    "message": "架构图"
+  },
+  "home.fits.outro": {
+    "message": "插件不发送使用统计，也不发送错误报告。它自行发起的请求只有许可证检查和更新检查，而且只在输入密钥之后才会进行；其他请求都来自您自己开启的功能或集成。"
+  },
+  "home.builds.heading": {
+    "message": "两个版本，一个许可证密钥"
+  },
+  "home.builds.intro": {
+    "message": "一共有两个 ZIP 文件和一个许可证密钥，第一周的困惑大多来自把它们弄混。"
+  },
+  "home.builds.free.title": {
+    "message": "免费版"
+  },
+  "home.builds.free.body": {
+    "message": "包含 {free} 个免费模块，除此之外没有别的。它不需要密钥，也不发出许可证请求。在 Empora 上架 WordPress.org 之前，更新方法是把新的 ZIP 上传覆盖已安装的版本；WordPress 会替换插件文件，并保留您的设置和数据。"
+  },
+  "home.builds.premium.title": {
+    "message": "高级版"
+  },
+  "home.builds.premium.body": {
+    "message": "包含全部 {count} 个模块和更新程序，像其他插件一样在“仪表盘 → 更新”中提供新版本。上传它本身不会开启任何功能。您可以开启哪些高级模块，取决于许可证服务器对您的密钥给出的答复，而不是这个文件。"
+  },
+  "home.builds.connect.title": {
+    "message": "连接密钥"
+  },
+  "home.builds.connect.body": {
+    "message": "进入“Empora → 套餐”，把密钥粘贴到“API 密钥”中，点击“连接许可证”。随后“许可证”卡片会显示套餐名称、允许的最多网站数和权益列表，也就是该密钥允许使用的全部高级模块。不在列表中的高级模块，在模块网格中会一直呈灰色。"
+  },
+  "home.builds.connect.more": {
+    "message": "激活您的许可证"
+  },
+  "home.builds.checks.title": {
+    "message": "两次检查之间会发生什么"
+  },
+  "home.builds.checks.body": {
+    "message": "插件大约每 12 小时重新检查一次密钥。如果无法连接许可证服务器，网站最多可在上次检查成功后的 72 小时内继续使用高级模块，之后会将其关闭，直到服务器再次响应。如果服务器答复“不可用”，例如密钥已被释放或套餐已结束，高级模块会在那次检查时关闭。免费模块不受任何影响，会一直运行。"
+  },
+  "home.builds.sites.title": {
+    "message": "把密钥转移到另一个网站"
+  },
+  "home.builds.sites.body": {
+    "message": "密钥会计入它连接的每一个网站，包括测试副本。要转移密钥，请先释放旧网站：在该网站上进入“Empora → 套餐 → 断开许可证”，或在账户的已连接网站列表中将其停用。然后在新网站上连接密钥。"
+  },
+  "home.choosing.heading": {
+    "message": "选择要开启哪些模块"
+  },
+  "home.choosing.intro": {
+    "message": "模块网格按照所影响的商店环节，把 {count} 个模块分成若干组。先看分组，比从头读完整个列表更快。"
+  },
+  "home.choosing.storefront.title": {
+    "message": "店面与发现"
+  },
+  "home.choosing.storefront.body": {
+    "message": "筛选、搜索、徽章、比较、心愿单、评价、推荐和 SEO 标记。其中有五个免费模块，新店不用密钥也能在这一组里完成许多事情。"
+  },
+  "home.choosing.products.title": {
+    "message": "商品及其构成"
+  },
+  "home.choosing.products.body": {
+    "message": "预订与租赁、套装、附加项与选项、自定义字段、变体、订阅和会员。它们会改变商品的设置和购买方式，因此都值得先在测试商品上试一试。"
+  },
+  "home.choosing.pricing.title": {
+    "message": "价格与促销"
+  },
+  "home.choosing.pricing.body": {
+    "message": "动态定价、数量规则、批发价、多种货币、询价和拍卖。动态定价的数量阶梯是免费的；按角色定价和定时价格需要付费套餐。"
+  },
+  "home.choosing.pricing.more": {
+    "message": "动态定价，附完整示例"
+  },
+  "home.choosing.checkout.title": {
+    "message": "购物车、结账与订单"
+  },
+  "home.choosing.checkout.body": {
+    "message": "弃购挽回、附加结账字段、配送日期与时段、分步结账、PDF 发票与装箱单、预售和退货。"
+  },
+  "home.choosing.shipping.title": {
+    "message": "配送与发货"
+  },
+  "home.choosing.shipping.body": {
+    "message": "按条件或按费率表设置的配送规则、物流跟踪和代发货。"
+  },
+  "home.choosing.marketing.title": {
+    "message": "营销与忠诚度"
+  },
+  "home.choosing.marketing.body": {
+    "message": "邮件自动化、礼品卡、抵用金、积分、推荐、联盟推广、优惠券、弹窗、倒计时、短信和 WhatsApp 消息，以及社交账号登录。"
+  },
+  "home.choosing.marketing.more": {
+    "message": "礼品卡与积分"
+  },
+  "home.choosing.operations.title": {
+    "message": "库存与后台"
+  },
+  "home.choosing.operations.body": {
+    "message": "库存、报表、税费、到货通知与候补名单、条形码与 SKU、批量编辑、商品导入导出、门店查找和商家管理。"
+  },
+  "home.choosing.integrations.title": {
+    "message": "其他服务"
+  },
+  "home.choosing.integrations.body": {
+    "message": "Google 商品信息与购物数据源、Instagram、Klaviyo、Square、在线客服、Amazon 联盟链接和支付中心。每一项都保持关闭，直到您开启它并填入自己在该服务的密钥。"
+  },
+  "home.choosing.outro": {
+    "message": "从能解决商店一项实际工作的最小组合开始，完成设置，在店面上检查，然后再添加下一个。每个模块的页面都列出了它的设置和默认值、注册的 REST 路由以及创建的数据表，让您在开启之前就知道它会给 WordPress 增加什么。"
+  },
+  "home.live.heading": {
+    "message": "商店上线之前"
+  },
+  "home.live.intro": {
+    "message": "在顾客到来之前快速检查一遍，可以省下第一封求助邮件。每项检查只需一两分钟。"
+  },
+  "home.live.todo.title": {
+    "message": "没有剩下的 todo"
+  },
+  "home.live.todo.body": {
+    "message": "仪表盘卡片中的每一项都显示 ok。todo 表示某个已开启模块的必需步骤，在完成之前，该模块可能无法正常工作。"
+  },
+  "home.live.shopper.title": {
+    "message": "以顾客的视角查看"
+  },
+  "home.live.shopper.body": {
+    "message": "在无痕窗口中打开每个受已开启模块影响的页面，并用测试订单一直走到订单确认。管理员视图会隐藏未登录顾客看到的内容。"
+  },
+  "home.live.cache.title": {
+    "message": "告诉缓存该跳过什么"
+  },
+  "home.live.cache.body": {
+    "message": "如果网站使用整页缓存，请排除模块使用的 AJAX 请求，例如商品筛选请求，以免顾客看到昨天的页面代码。"
+  },
+  "home.live.licence.title": {
+    "message": "正确的网站，正确的许可证"
+  },
+  "home.live.licence.body": {
+    "message": "使用付费套餐时，“Empora → 套餐”中的“许可证”卡片显示的套餐和权益列表应与您的预期一致，并且密钥没有仍连接在不再需要的测试副本上。"
+  },
+  "home.map.heading": {
+    "message": "当情况看起来不对时"
+  },
+  "home.map.intro": {
+    "message": "找到对应的现象，先做第一项检查；如果没有解决，再打开链接。"
+  },
+  "home.map.menu.title": {
+    "message": "没有 Empora 菜单"
+  },
+  "home.map.menu.body": {
+    "message": "检查 WooCommerce 是否已安装并启用，再把 PHP 和 WordPress 与最低版本对照。如果都没问题，请在服务器错误日志中查找其他插件引发的致命错误。"
+  },
+  "home.map.menu.more": {
+    "message": "没有 Empora 菜单"
+  },
+  "home.map.woo.title": {
+    "message": "Empora 显示关于 WooCommerce 的通知"
+  },
+  "home.map.woo.body": {
+    "message": "WooCommerce 未安装、已停用或低于 {wc}，因此 Empora 有意保持休眠。安装或更新 WooCommerce 后，下次加载管理页面时通知就会消失。"
+  },
+  "home.map.woo.more": {
+    "message": "如果安装出错"
+  },
+  "home.map.greyed.title": {
+    "message": "某个高级模块呈灰色"
+  },
+  "home.map.greyed.body": {
+    "message": "打开“Empora → 套餐”查看权益列表。只有列表中的模块才能开启。如果您刚刚更换了套餐，请重新加载“套餐”界面以重新获取列表。"
+  },
+  "home.map.greyed.more": {
+    "message": "呈灰色的模块"
+  },
+  "home.map.licence.title": {
+    "message": "许可证密钥无法连接"
+  },
+  "home.map.licence.body": {
+    "message": "提示会说明是三种情况中的哪一种。许可证密钥无效：输入有误，或密钥属于其他账户，请从您的账户重新复制。已达到许可证上限：套餐的所有网站名额都已用完，请释放一个或升级套餐。请求失败或超时：您的服务器无法通过 HTTPS 访问 empora-api.aoneahsan.com，可以请主机商放行。"
+  },
+  "home.map.licence.more": {
+    "message": "许可证提示及其解决方法"
+  },
+  "home.map.todo.title": {
+    "message": "某个 todo 一直不消失"
+  },
+  "home.map.todo.body": {
+    "message": "打开卡片。它会链接到确切的页面：某个引导步骤、安全常量或集成密钥。它所检查的步骤完成后，该项目就会变为 ok。"
+  },
+  "home.map.todo.more": {
+    "message": "仪表盘卡片"
+  },
+  "home.map.storefront.title": {
+    "message": "某项功能没有出现在商店中"
+  },
+  "home.map.storefront.body": {
+    "message": "检查该模块在模块网格中是否已开启，以及它在“设置”中的标签页是否已保存。然后排除整页缓存输出旧页面代码，以及主题覆盖 WooCommerce 模板这两种情况。"
+  },
+  "home.map.storefront.more": {
+    "message": "店面功能"
+  },
+  "home.map.stale.title": {
+    "message": "已保存的设置没有效果"
+  },
+  "home.map.stale.body": {
+    "message": "清除页面缓存和对象缓存，强制刷新管理后台，然后重新打开“设置”。"
+  },
+  "home.map.integration.title": {
+    "message": "某项集成没有同步"
+  },
+  "home.map.integration.body": {
+    "message": "检查该模块“设置”标签页中的密钥，以及您的服务器能否通过 HTTPS 访问该服务商。隐私页面列出了每个服务商的地址。"
+  },
+  "home.map.integration.more": {
+    "message": "隐私与数据处理"
+  },
+  "home.map.outro": {
+    "message": "如果都不符合，问题排查页面有完整列表，支持页面则说明写到哪里、邮件里该写什么，让第一封回复就能帮上忙。"
+  },
+  "home.upkeep.heading": {
+    "message": "更新、测试与移除"
+  },
+  "home.upkeep.intro": {
+    "message": "这里的所有操作都会保留您的数据，除非某一步另有说明，而只有一个开关会另有说明。"
+  },
+  "home.upkeep.premium.title": {
+    "message": "更新高级版"
+  },
+  "home.upkeep.premium.body": {
+    "message": "更新程序会向许可证服务器查询新版本，并在“仪表盘 → 更新”中与其他插件的更新一起提供。需要已连接许可证才能看到。每次发布都写在更新日志中，更新日志有 RSS 订阅源。"
+  },
+  "home.upkeep.premium.more": {
+    "message": "更新日志"
+  },
+  "home.upkeep.free.title": {
+    "message": "更新免费版"
+  },
+  "home.upkeep.free.body": {
+    "message": "下载新的 ZIP，通过“插件 → 安装插件 → 上传插件”上传。WordPress 会询问是否替换已安装的版本；替换只更换插件文件，所有设置和记录都会保留。"
+  },
+  "home.upkeep.deactivate.title": {
+    "message": "为测试而停用"
+  },
+  "home.upkeep.deactivate.body": {
+    "message": "停用插件会关闭它的模块，但不会动数据，因此当两个插件冲突时，这是判断是否与 Empora 有关的安全方法。重新启用后，数据仍在原处。"
+  },
+  "home.upkeep.delete.title": {
+    "message": "彻底移除"
+  },
+  "home.upkeep.delete.body": {
+    "message": "删除插件会保留它的设置和模块数据，除非在“Empora → 仪表盘卡片”中开启了“卸载时删除所有 Empora 数据”。开启后，卸载程序会永久删除数据，因此请先导出想保留的内容。"
+  },
+  "home.upkeep.delete.more": {
+    "message": "卸载"
+  },
+  "home.upkeep.leaving.title": {
+    "message": "关闭或迁移网站"
+  },
+  "home.upkeep.leaving.body": {
+    "message": "请先用“断开许可证”释放它的名额，让密钥可供下一个网站使用。如果网站已经不存在，请改为在账户的已连接网站列表中将其停用。"
+  },
+  "home.glossary.heading": {
+    "message": "这些页面使用的词语"
+  },
+  "home.glossary.intro": {
+    "message": "在整个文档中，每个词语只有一个含义，插件界面也使用同样的词语。"
+  },
+  "home.glossary.freeCore.term": {
+    "message": "免费核心"
+  },
+  "home.glossary.freeCore.body": {
+    "message": "无需许可证密钥即可运行的 {free} 个模块，适用于任何网站，没有截止日期。"
+  },
+  "home.glossary.premium.term": {
+    "message": "高级版"
+  },
+  "home.glossary.premium.body": {
+    "message": "付费套餐使用的 ZIP。它包含所有模块和更新程序，由许可证决定开启哪些模块。"
+  },
+  "home.glossary.key.term": {
+    "message": "许可证密钥"
+  },
+  "home.glossary.key.body": {
+    "message": "您账户中的密钥，用来把网站与付费套餐绑定。在“Empora → 套餐”的“API 密钥”中填写。"
+  },
+  "home.glossary.entitlements.term": {
+    "message": "权益列表"
+  },
+  "home.glossary.entitlements.body": {
+    "message": "一个密钥允许使用的高级模块，由许可证服务器给出，显示在“套餐”界面。"
+  },
+  "home.glossary.slot.term": {
+    "message": "网站名额"
+  },
+  "home.glossary.slot.body": {
+    "message": "许可证上的一个位置。连接网站会占用一个名额，“断开许可证”则会归还。"
+  },
+  "home.glossary.grid.term": {
+    "message": "模块网格"
+  },
+  "home.glossary.grid.body": {
+    "message": "“Empora → 模块”界面，每个模块都有自己的开关，并按分类排列。"
+  },
+  "home.glossary.cards.term": {
+    "message": "仪表盘卡片"
+  },
+  "home.glossary.cards.body": {
+    "message": "插件的配置检查，也显示在 WordPress 仪表盘上。每一项为 ok 或 todo，todo 会链接到完成它的页面。"
+  },
+  "home.glossary.dormant.term": {
+    "message": "休眠"
+  },
+  "home.glossary.dormant.body": {
+    "message": "WooCommerce 缺失或版本过旧时 Empora 的状态：不加载任何模块，只显示一条管理通知，让商店继续运行。"
+  },
+  "home.glossary.hpos.term": {
+    "message": "HPOS"
+  },
+  "home.glossary.hpos.body": {
+    "message": "WooCommerce 的高性能订单存储。Empora 声明与其兼容，可在“WooCommerce → 状态”中查看。"
+  },
+  "home.glossary.moduleKey.term": {
+    "message": "模块键名"
+  },
+  "home.glossary.moduleKey.body": {
+    "message": "模块在代码和参考表中的简短名称，例如 product_filters 或 wishlist。"
+  },
+  "home.dev.heading": {
+    "message": "如果您基于 Empora 开发"
+  },
+  "home.dev.intro": {
+    "message": "您可以使用两个层面。在 WordPress 内部，每个模块都在 aiowc/v1 下注册自己的 REST 路由，参考页面会把它们与所读取的设置列在一起。在 WordPress 之外，可以通过访问密钥和 API、Claude 或 ChatGPT 等助手，或发往您自己服务器的 Webhook 访问您的 Empora 账户，所有套餐均可使用，包括免费套餐。"
+  },
+  "home.dev.scope": {
+    "message": "这些账户工具只能访问您勾选的部分：许可证、网站、套餐与账单，以及商店连接。它们都无法访问您的商店、顾客或订单。"
+  },
+  "home.map.link.all": {
+    "message": "完整的问题排查"
+  },
+  "home.map.link.support": {
+    "message": "支持与联系"
+  },
+  "home.dev.link.index": {
+    "message": "面向开发者的 Empora"
+  },
+  "home.dev.link.rest": {
+    "message": "插件的 REST API"
+  },
+  "home.dev.link.licence": {
+    "message": "许可证 API"
+  },
+  "home.dev.link.webhooks": {
+    "message": "Webhook"
+  },
+  "home.start.versions.label": {
+    "message": "检查版本"
+  },
+  "home.start.versions.text": {
+    "message": "WordPress、WooCommerce 和 PHP 各有最低版本，低于要求时 WordPress 会拒绝该插件。"
+  },
+  "home.start.install.label": {
+    "message": "上传并启用插件"
+  },
+  "home.start.install.text": {
+    "message": "在已运行 WooCommerce 的网站上，大约需要两分钟。"
+  },
+  "home.start.first.label": {
+    "message": "开启第一个模块"
+  },
+  "home.start.first.text": {
+    "message": "快速入门使用免费的商品筛选模块，最后在您自己的商店页面上看到结果。"
+  },
+  "home.start.licence.label": {
+    "message": "添加许可证密钥"
+  },
+  "home.start.licence.text": {
+    "message": "仅在您购买了套餐时需要。在“Empora → 套餐”中填写密钥。"
+  },
+  "home.start.settings.label": {
+    "message": "完成每个模块的设置"
+  },
+  "home.start.settings.text": {
+    "message": "凡是仍标为“todo”的项目，都会链接到完成它的界面。"
+  },
+  "home.guides.reference.label": {
+    "message": "所有模块及其最低套餐"
+  },
+  "home.guides.reference.text": {
+    "message": "一张可搜索的表格，每个名称背后都有一个页面。"
+  },
+  "home.guides.filters.label": {
+    "message": "设置商品筛选"
+  },
+  "home.guides.filters.text": {
+    "message": "让顾客按价格、属性或评分缩小分类范围，无需刷新页面。"
+  },
+  "home.guides.pricing.label": {
+    "message": "买得越多，折扣越大"
+  },
+  "home.guides.pricing.text": {
+    "message": "免费套餐提供数量阶梯，付费套餐提供按角色或定时的价格，附完整示例。"
+  },
+  "home.guides.reviews.label": {
+    "message": "评价、心愿单与比较"
+  },
+  "home.guides.reviews.text": {
+    "message": "三个免费模块，作用于同样的商品页面。"
+  },
+  "home.guides.giftCards.label": {
+    "message": "礼品卡与积分"
+  },
+  "home.guides.giftCards.text": {
+    "message": "销售余额、发放积分，并让顾客在结账时使用。"
+  },
+  "home.guides.importExport.label": {
+    "message": "在商店之间迁移商品"
+  },
+  "home.guides.importExport.text": {
+    "message": "各套餐的 CSV 或 XML 文件包含哪些列，以及较难的列该怎么写。"
+  },
+  "home.guides.account.label": {
+    "message": "熟悉您的账户"
+  },
+  "home.guides.account.text": {
+    "message": "许可证密钥、下载、已连接的商店和账单，逐页说明。"
+  },
+  "home.guides.privacy.label": {
+    "message": "哪些数据会离开您的网站"
+  },
+  "home.guides.privacy.text": {
+    "message": "插件可能访问的每个地址、何时访问，以及发送什么。"
+  },
+  "home.guides.api.label": {
+    "message": "用脚本读取您的账户"
+  },
+  "home.guides.api.text": {
+    "message": "通过 Empora API 读取许可证、已激活的网站和商店连接。"
+  },
+  "home.guides.trouble.label": {
+    "message": "解决不显示的模块"
+  },
+  "home.guides.trouble.text": {
+    "message": "菜单缺失、许可证被拒、缓存过旧，以及其他常见原因。"
+  },
+  "home.faq.file.question": {
+    "message": "从哪里获取插件文件？"
+  },
+  "home.faq.file.answer": {
+    "message": "在 Empora 账户的“下载”页面中，用 Google 即可免费开通账户。在 WordPress 内搜索是找不到的，因为它还没有进入 WordPress.org 目录。请改为上传 ZIP。"
+  },
+  "home.faq.file.more": {
+    "message": "逐步安装说明"
+  },
+  "home.faq.activate.question": {
+    "message": "启用后，我的商店会变样吗？"
+  },
+  "home.faq.activate.answer": {
+    "message": "不会。启用后只会在管理后台增加一个 Empora 菜单。只有在您开启某个模块之后，顾客才会看到新内容；再次关闭该模块时，数据会保留。"
+  },
+  "home.faq.activate.more": {
+    "message": "开启模块时会发生什么"
+  },
+  "home.faq.staging.question": {
+    "message": "可以先在测试网站上试用吗？"
+  },
+  "home.faq.staging.answer": {
+    "message": "可以，这也是个好办法。免费模块在测试网站上不需要许可证。付费密钥在测试网站上同样有效，但在您停用之前，会占用套餐的一个网站名额。"
+  },
+  "home.faq.staging.more": {
+    "message": "网站数量限制与转移许可证"
+  },
+  "home.faq.plan.question": {
+    "message": "如何知道某个模块需要哪个套餐？"
+  },
+  "home.faq.plan.answer": {
+    "message": "在模块参考中找到它，查看“最低套餐”一列。该套餐以上的所有套餐也都包含这个模块。"
+  },
+  "home.faq.plan.more": {
+    "message": "打开模块参考"
+  },
+  "home.faq.wrong.question": {
+    "message": "出了问题，我应该提供什么？"
+  },
+  "home.faq.wrong.answer": {
+    "message": "您执行的步骤、发生的情况、模块键名、WordPress、WooCommerce、PHP 和 Empora 的版本，以及完整复制的错误文字。请说明停用其他插件后问题是否仍然存在。"
+  },
+  "home.faq.wrong.more": {
+    "message": "写到哪里，以及要包含什么"
+  },
+  "aboutDeveloper.description": {
+    "message": "Ahsan Mahmood 开发 Empora，是为了让 WooCommerce 商店只用一款插件，而不是几十款各有许可证和更新的插件。这里讲述它的由来。"
+  },
+  "apps.pageTitle": {
+    "message": "获取 Empora：控制面板与文档"
+  },
+  "ecosystem.pageDescription": {
+    "message": "Empora 是 Ahsan Mahmood 在 Zaions 开发的产品之一。这里介绍其他产品，每款都有一句写给商店网站负责人的话，以及一个说明其功能的页面。"
+  },
+  "home.heading": {
+    "message": "Empora for WooCommerce 文档"
+  },
+  "home.definition": {
+    "message": "Empora for WooCommerce 是一款 WordPress 插件，把 {count} 个商店模块集中在一处，其中 {free} 个免费，让 WooCommerce 商店只需开启所需模块，而不必安装二十款插件。"
+  },
+  "home.lead": {
+    "message": "这些页面介绍如何安装插件、选择模块，并让每个模块在您的商店中运行起来。"
+  },
+  "home.intro.title": {
+    "message": "您要设置的是什么"
+  },
+  "home.intro.reader.link": {
+    "message": "自己的页面"
+  },
+  "home.intro.before.plans": {
+    "message": "套餐与价格"
+  },
+  "home.intro.before.apps": {
+    "message": "所有获取途径"
+  },
+  "home.intro.before.compare": {
+    "message": "比较页面"
+  },
+  "home.start.title": {
+    "message": "从这里开始"
+  },
+  "home.guides.title": {
+    "message": "热门指南"
+  },
+  "home.faq.title": {
+    "message": "安装之前"
+  },
+  "home.title": {
+    "message": "安装并设置 Empora for WooCommerce"
+  },
+  "home.description": {
+    "message": "设置 Empora for WooCommerce：安装插件、开启模块、添加许可证密钥，并逐一查看全部 {count} 个免费和付费模块的设置。"
+  },
+  "home.intro.plugin": {
+    "message": "{product} 是一款 WordPress 插件，内含 {count} 个商店模块，从商品筛选、心愿单到配送规则、订阅和发票。开启需要的模块即可，其余模块不会加载任何内容。{free} 个模块免费，没有许可证也能一直使用。另外 {paid} 个包含在付费套餐中。"
+  },
+  "home.intro.reader": {
+    "message": "这些页面写给负责设置的人：店主、开发者或代理商。每个模块都有{reference}，列出它的设置和默认值、为 WordPress 添加的路由以及创建的数据表。如果某个模块保存了尚未使用的设置，页面上会写明，在向客户承诺该功能之前值得一读。"
+  },
+  "home.intro.before": {
+    "message": "先了解两件事。WooCommerce 必须先于 Empora 启用。您的订单和顾客始终保存在您自己的 WordPress 数据库中，除非您开启的模块本来就是用来把它们发送到其他服务的。产品网站上有{plans}，本站有一页列出{apps}；如果您正要离开另一款插件，请从{compare}开始。"
+  },
+  "home.updated": {
+    "message": "{date}由{team}更新。"
+  },
+  "sitemap.products.tag": {
+    "message": "zaions"
+  },
+  "sitemap.products.name": {
+    "message": "Zaions 的产品"
+  },
+  "sitemap.products.blurb": {
+    "message": "每款产品一个页面，都从商店网站负责人的角度撰写。"
+  },
+  "sitemap.pageTitle": {
+    "message": "Empora 文档网站地图"
   }
 }

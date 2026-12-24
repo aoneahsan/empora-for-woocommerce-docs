@@ -30,12 +30,12 @@ export type DocsLocale = {
 
 export const LOCALES: readonly DocsLocale[] = [
   { code: 'en', name: 'English', dir: 'ltr', format: 'en-GB', og: 'en_US', search: ['en'], ready: true },
-  { code: 'zh-Hans', name: '简体中文', dir: 'ltr', format: 'zh-Hans-CN', og: 'zh_CN', search: ['en', 'zh'], ready: false },
+  { code: 'zh-Hans', name: '简体中文', dir: 'ltr', format: 'zh-Hans-CN', og: 'zh_CN', search: ['en', 'zh'], ready: true },
   { code: 'hi', name: 'हिन्दी', dir: 'ltr', format: 'hi-IN', og: 'hi_IN', search: ['en', 'hi'], ready: true },
-  { code: 'es', name: 'Español', dir: 'ltr', format: 'es-419', og: 'es_LA', search: ['en', 'es'], ready: false },
-  { code: 'ar', name: 'العربية', dir: 'rtl', format: 'ar', og: 'ar_AR', search: ['en', 'ar'], ready: false },
-  { code: 'fr', name: 'Français', dir: 'ltr', format: 'fr-FR', og: 'fr_FR', search: ['en', 'fr'], ready: false },
-  { code: 'pt-BR', name: 'Português (Brasil)', dir: 'ltr', format: 'pt-BR', og: 'pt_BR', search: ['en', 'pt'], ready: false },
+  { code: 'es', name: 'Español', dir: 'ltr', format: 'es-419', og: 'es_LA', search: ['en', 'es'], ready: true },
+  { code: 'ar', name: 'العربية', dir: 'rtl', format: 'ar', og: 'ar_AR', search: ['en', 'ar'], ready: true },
+  { code: 'fr', name: 'Français', dir: 'ltr', format: 'fr-FR', og: 'fr_FR', search: ['en', 'fr'], ready: true },
+  { code: 'pt-BR', name: 'Português (Brasil)', dir: 'ltr', format: 'pt-BR', og: 'pt_BR', search: ['en', 'pt'], ready: true },
   { code: 'ru', name: 'Русский', dir: 'ltr', format: 'ru-RU', og: 'ru_RU', search: ['en', 'ru'], ready: true },
   { code: 'ja', name: '日本語', dir: 'ltr', format: 'ja-JP', og: 'ja_JP', search: ['en', 'ja'], ready: false },
   // lunr has no Urdu pipeline. Urdu is written in the Perso-Arabic script and the Persian pipeline's word characters

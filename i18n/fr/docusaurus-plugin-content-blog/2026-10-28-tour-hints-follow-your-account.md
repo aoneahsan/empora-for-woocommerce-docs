@@ -1,5 +1,6 @@
 ---
 title: "Les propositions de visite suivent votre compte, et Comment fonctionne Empora depuis la page d’accueil"
+title_meta: "Les propositions de visite suivent votre compte"
 description: "La proposition de visite tenant sur une ligne ne s’affiche plus qu’une fois pour votre compte, sur tous vos appareils, et la page d’accueil renvoie directement vers la présentation Comment fonctionne Empora."
 slug: tour-hints-follow-your-account-2026-10-28
 authors:

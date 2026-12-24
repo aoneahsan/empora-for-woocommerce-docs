@@ -1,5 +1,6 @@
 ---
 title: "Le téléchargement gratuit depuis votre tableau de bord, et des pages corrigées"
+title_meta: "Téléchargement gratuit et pages corrigées"
 description: "Les comptes gratuits peuvent télécharger l’extension depuis le tableau de bord, les outils ont déménagé sur ZTools, et les pages d’accueil et de tarifs correspondent désormais à ce que fait l’extension."
 slug: plugin-download-and-corrected-pages-2026-11-07
 authors:

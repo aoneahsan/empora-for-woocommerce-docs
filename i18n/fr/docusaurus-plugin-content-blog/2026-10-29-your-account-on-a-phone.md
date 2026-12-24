@@ -1,5 +1,6 @@
 ---
 title: "Votre compte Empora, repensé et conçu pour votre téléphone"
+title_meta: "Votre compte Empora, conçu pour le téléphone"
 description: "Le compte Empora a une nouvelle apparence sur chaque page, et sur un téléphone il fonctionne désormais comme une application, avec une barre en bas pour Vue d’ensemble, Licences, Boutiques, Brouillons IA et Plus."
 slug: your-account-on-a-phone-2026-10-29
 authors:

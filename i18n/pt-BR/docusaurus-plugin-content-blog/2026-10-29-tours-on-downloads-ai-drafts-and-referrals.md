@@ -1,5 +1,6 @@
 ---
 title: Tours das páginas em Downloads, Rascunhos com IA e Indicações
+title_meta: "Tours em Downloads, Rascunhos e Indicações"
 description: Downloads, Rascunhos com IA e Indicações agora têm o próprio tour da página, então todas as páginas da sua conta do Empora têm um.
 slug: tours-on-downloads-ai-drafts-and-referrals-2026-10-29
 authors:

@@ -331,10 +331,6 @@
   "ecosystem.slideLabel": {
     "message": "{total} میں سے {current}: {name}"
   },
-  "languageSwitch.footer.prefix": {
-    "message": "زبان:",
-    "description": "Read aloud before the current language on the footer language button"
-  },
   "feed.files.rss": {
     "message": "RSS 2.0: یہ پتا کسی بھی فیڈ ریڈر میں ڈالیں۔"
   },
@@ -374,31 +370,6 @@
   },
   "feed.category.modules": {
     "message": "ماڈیولز"
-  },
-  "platforms.web.name": {
-    "message": "Empora ڈیش بورڈ"
-  },
-  "platforms.web.title": {
-    "message": "آپ کا Empora اکاؤنٹ"
-  },
-  "platforms.web.text": {
-    "message": "پلانز، لائسنس، اور آپ کے WooCommerce اسٹور کے لیے آن کیے گئے ماڈیولز، ایک ہی ڈیش بورڈ میں۔"
-  },
-  "platforms.web.cta": {
-    "message": "Empora کھولیں"
-  },
-  "platforms.docs.name": {
-    "message": "دستاویزات"
-  },
-  "platforms.docs.title": {
-    "message": "یہ دستاویزات"
-  },
-  "platforms.docs.text": {
-    "message": "انسٹالیشن، فوری آغاز، اور {count} ماڈیولز میں سے ہر ایک کا الگ صفحہ۔",
-    "description": "{count} is the number of modules in the catalogue"
-  },
-  "platforms.docs.cta": {
-    "message": "دستاویزات پڑھیں"
   },
   "plans.limit.products": {
     "message": "پروڈکٹس"
@@ -523,6 +494,10 @@
   },
   "modules.status.notInRelease": {
     "message": "1.0 میں شامل نہیں"
+  },
+  "languageSwitch.footer.prefix": {
+    "message": "زبان:",
+    "description": "Read aloud before the current language on the footer language button"
   },
   "sitemap.group.guides.name": {
     "message": "گائیڈز"
@@ -972,6 +947,31 @@
     "message": "ترتیبات، کنفیگریشن، آن، آف",
     "description": "Search words for this page, comma-separated"
   },
+  "platforms.web.name": {
+    "message": "Empora ڈیش بورڈ"
+  },
+  "platforms.web.title": {
+    "message": "آپ کا Empora اکاؤنٹ"
+  },
+  "platforms.web.text": {
+    "message": "پلانز، لائسنس، اور آپ کے WooCommerce اسٹور کے لیے آن کیے گئے ماڈیولز، ایک ہی ڈیش بورڈ میں۔"
+  },
+  "platforms.web.cta": {
+    "message": "Empora کھولیں"
+  },
+  "platforms.docs.name": {
+    "message": "دستاویزات"
+  },
+  "platforms.docs.title": {
+    "message": "یہ دستاویزات"
+  },
+  "platforms.docs.text": {
+    "message": "انسٹالیشن، فوری آغاز، اور {count} ماڈیولز میں سے ہر ایک کا الگ صفحہ۔",
+    "description": "{count} is the number of modules in the catalogue"
+  },
+  "platforms.docs.cta": {
+    "message": "دستاویزات پڑھیں"
+  },
   "blogList.dateRange": {
     "message": "{first} سے {last} تک",
     "description": "The first and last post dates a list page covers"
@@ -1130,10 +1130,6 @@
     "message": "ٹیگز:",
     "description": "The label alongside a tag list"
   },
-  "theme.AnnouncementBar.closeButtonAriaLabel": {
-    "message": "بند کریں",
-    "description": "The ARIA label for close button of announcement bar"
-  },
   "theme.admonition.caution": {
     "message": "احتیاط",
     "description": "The default label used for the Caution admonition (:::caution)"
@@ -1157,6 +1153,10 @@
   "theme.admonition.warning": {
     "message": "انتباہ",
     "description": "The default label used for the Warning admonition (:::warning)"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "بند کریں",
+    "description": "The ARIA label for close button of announcement bar"
   },
   "theme.blog.sidebar.navAriaLabel": {
     "message": "بلاگ کی حالیہ پوسٹس کی نیویگیشن",
@@ -1352,5 +1352,647 @@
   "theme.tags.tagsPageTitle": {
     "message": "ٹیگز",
     "description": "The title of the tag list page"
+  },
+  "feed.pageTitle": {
+    "message": "Empora کے ریلیز نوٹس کی فیڈ"
+  },
+  "home.hour.heading": {
+    "message": "آپ کا پہلا گھنٹہ، ترتیب سے"
+  },
+  "home.hour.intro": {
+    "message": "اوپر کی فہرست میں صفحات کے نام ہیں۔ یہاں وہی راستہ ایک ہی نشست کی صورت میں بیان ہوا ہے، اور ہر مرحلے پر یہ بھی کہ کیا نظر آنا چاہیے، تاکہ کوئی خرابی ہو تو جلد پتا چل جائے۔"
+  },
+  "home.hour.versions.title": {
+    "message": "کچھ بھی اپ لوڈ کرنے سے پہلے"
+  },
+  "home.hour.versions.body": {
+    "message": "WordPress میں «ٹولز ← سائٹ ہیلتھ ← معلومات» کھولیں اور تین ورژن لکھ لیں۔ Empora کو WordPress {wp}، PHP {php} اور WooCommerce {wc} یا اس سے نئے ورژن چاہییں۔ جس پلگ اِن کی WordPress یا PHP کی کم از کم شرط پوری نہ ہو، WordPress اسے خود روک دیتا ہے اور وجہ بھی بتاتا ہے، اس لیے فعال نہ ہونے کی وجہ تقریباً ہمیشہ ورژن ہوتا ہے۔"
+  },
+  "home.hour.versions.more": {
+    "message": "ضروریات اور مطابقت"
+  },
+  "home.hour.upload.title": {
+    "message": "ZIP اپ لوڈ کریں"
+  },
+  "home.hour.upload.body": {
+    "message": "Google سے اپنے Empora اکاؤنٹ میں سائن اِن کریں اور «ڈاؤن لوڈز» سے ZIP ڈاؤن لوڈ کریں۔ WordPress میں «پلگ اِنز ← نیا شامل کریں ← پلگ اِن اپ لوڈ کریں» پر جائیں، فائل چنیں، «ابھی انسٹال کریں» اور پھر «فعال کریں» پر کلک کریں۔ Empora کا مینو آ جاتا ہے جس میں ہوم، ماڈیولز، ترتیبات، رپورٹس اور پلان ہیں۔ دکان بالکل پہلے جیسی نظر آتی ہے، کیونکہ پلگ اِن فعال کرنے سے کوئی ماڈیول آن نہیں ہوتا۔"
+  },
+  "home.hour.upload.more": {
+    "message": "انسٹالیشن"
+  },
+  "home.hour.home.title": {
+    "message": "ہوم اسکرین پڑھیں"
+  },
+  "home.hour.home.body": {
+    "message": "ہوم پر لائسنس کی حالت (Free یا آپ کے پلان کا نام)، آن ماڈیولز اور ڈیش بورڈ کارڈز نظر آتے ہیں۔ جس کارڈ پر todo لکھا ہو، وہ ایک لازمی مرحلہ ہے جو ابھی باقی ہے۔ وہ اس اسکرین تک لے جاتا ہے جہاں مرحلہ پورا ہوتا ہے، اور پورا ہونے پر ok ہو جاتا ہے۔ نئی انسٹالیشن پر کچھ بھی آن کرنے سے پہلے کارڈز پڑھ لیں۔"
+  },
+  "home.hour.module.title": {
+    "message": "ایک مفت ماڈیول آن کریں"
+  },
+  "home.hour.module.body": {
+    "message": "«Empora ← ماڈیولز» پر جائیں اور «پروڈکٹ فلٹرز» آن کریں، جو مفت حصے میں شامل ہے۔ اس کے ہکس اور REST روٹس فوراً رجسٹر ہو جاتے ہیں۔ پھر «Empora ← ترتیبات» کھولیں، «پروڈکٹ فلٹرز» کا ٹیب چنیں، مطلوبہ فلٹرز (قیمت، خصوصیت، زمرہ یا ریٹنگ) منتخب کریں اور محفوظ کریں۔"
+  },
+  "home.hour.module.more": {
+    "message": "پانچ منٹ کا فوری آغاز"
+  },
+  "home.hour.shop.title": {
+    "message": "دکان پر دیکھیں"
+  },
+  "home.hour.shop.body": {
+    "message": "پرائیویٹ ونڈو میں دکان یا کسی زمرے کا صفحہ کھولیں۔ فلٹرز نظر آنے چاہییں اور پورا صفحہ دوبارہ لوڈ ہوئے بغیر پروڈکٹس کم ہونی چاہییں۔ ایسا نہ ہو تو عام وجوہات دو ہیں: پورے صفحے کا کیشے جو پرانا مارک اپ دے رہا ہو، یا ایسی تھیم جو WooCommerce کے ٹیمپلیٹس بدل دیتی ہو۔ نیچے دی گئی فہرست بتاتی ہے کہ ہر صورت میں کہاں دیکھنا ہے۔"
+  },
+  "home.hour.next.title": {
+    "message": "پھر اگلا ماڈیول شامل کریں"
+  },
+  "home.hour.next.body": {
+    "message": "ایک ماڈیول چل جائے تو واضح ہو جاتا ہے کہ پلگ اِن آپ کی ہوسٹنگ پر ٹھیک کام کر رہا ہے۔ اگلے ماڈیولز بھی اسی طرح ایک ایک کر کے شامل کریں، تاکہ دکان پر کچھ بدلے تو معلوم ہو کہ کس سوئچ سے بدلا۔ اگر پلان خریدا ہے تو لائسنس کلید ابھی منسلک کریں، جیسا کہ نیچے دونوں بِلڈز والے حصے میں بتایا گیا ہے۔"
+  },
+  "home.hour.next.more": {
+    "message": "ماڈیولز ترتیب دینا"
+  },
+  "home.fits.heading": {
+    "message": "سب حصے آپس میں کیسے جڑتے ہیں"
+  },
+  "home.fits.intro": {
+    "message": "Empora کا نام تین چیزوں پر ہے، اور ان میں سے صرف ایک آپ کے سرور پر چلتی ہے۔"
+  },
+  "home.fits.plugin.title": {
+    "message": "پلگ اِن، آپ کی سائٹ پر"
+  },
+  "home.fits.plugin.body": {
+    "message": "پلگ اِن وہ حصہ ہے جو انسٹال ہوتا ہے۔ ہر فیچر ایک ماڈیول ہے جو ماڈیولز کی ایک ہی رجسٹری میں درج ہے، چنانچہ ماڈیول آن یا آف کرنے پر رجسٹری اس کے ہکس، روٹس اور دکان پر نظر آنے والی چیزیں شامل کرتی یا ہٹاتی ہے۔ ہر ماڈیول کی ترتیبات WordPress کے ایک ہی آپشن میں اکٹھی رہتی ہیں، اور ایڈمن اسکرینز ایک React ایپ ہیں جو ⁦aiowc/v1⁩ کے تحت پلگ اِن کے اپنے REST روٹس سے بات کرتی ہے۔"
+  },
+  "home.fits.account.title": {
+    "message": "آپ کا اکاؤنٹ، براؤزر میں"
+  },
+  "home.fits.account.body": {
+    "message": "empora.aoneahsan.com پر آپ کا اکاؤنٹ وہ جگہ ہے جہاں سائن اِن، ZIP کا ڈاؤن لوڈ، پلان کا انتخاب یا تبدیلی، لائسنس کلیدوں کی کاپی، سائٹ آزاد کرنا اور اسٹورز کو «جائزہ» سے جوڑنا ہوتا ہے۔ کمپیوٹر اور فون دونوں پر یہی ایک اکاؤنٹ ہے۔"
+  },
+  "home.fits.account.more": {
+    "message": "آپ کا Empora اکاؤنٹ"
+  },
+  "home.fits.server.title": {
+    "message": "لائسنس سرور"
+  },
+  "home.fits.server.body": {
+    "message": "لائسنس سرور کلیدیں جاری کرتا اور جانچتا ہے، اور پریمیم بِلڈ کی اپ ڈیٹ جانچ کا جواب دیتا ہے۔ کون سی کلید کن ماڈیولز کی اجازت دیتی ہے، یہ فیصلہ وہی کرتا ہے: پلگ اِن صرف پوچھتا ہے، فیصلہ نہیں کرتا۔ آپ کے آرڈرز، گاہک اور پروڈکٹس اسے کبھی نہیں بھیجے جاتے۔"
+  },
+  "home.fits.server.more": {
+    "message": "ساخت، خاکے کی صورت میں"
+  },
+  "home.fits.outro": {
+    "message": "پلگ اِن نہ استعمال کے اعداد و شمار بھیجتا ہے نہ خرابی کی رپورٹس۔ اپنے طور پر وہ صرف لائسنس اور اپ ڈیٹ کی جانچ کرتا ہے، اور وہ بھی کلید درج ہونے کے بعد؛ باقی ہر رابطہ کسی ایسے فیچر یا انٹیگریشن سے ہوتا ہے جسے آپ نے خود آن کیا ہو۔"
+  },
+  "home.builds.heading": {
+    "message": "دو بِلڈز اور ایک لائسنس کلید"
+  },
+  "home.builds.intro": {
+    "message": "ZIP فائلیں دو ہیں اور لائسنس کلید ایک، اور پہلے ہفتے کی زیادہ تر الجھن انہیں آپس میں ملا دینے سے ہوتی ہے۔"
+  },
+  "home.builds.free.title": {
+    "message": "مفت بِلڈ"
+  },
+  "home.builds.free.body": {
+    "message": "اس میں {free} مفت ماڈیولز ہیں اور کچھ نہیں۔ اسے کلید نہیں چاہیے اور یہ لائسنس کا کوئی رابطہ نہیں کرتا۔ جب تک Empora ⁦WordPress.org⁩ پر درج نہیں ہوتا، اسے اپ ڈیٹ کرنے کے لیے نئی ZIP انسٹال شدہ کاپی کے اوپر اپ لوڈ کریں؛ WordPress پلگ اِن کی فائلیں بدل دیتا ہے اور ترتیبات اور ڈیٹا برقرار رکھتا ہے۔"
+  },
+  "home.builds.premium.title": {
+    "message": "پریمیم بِلڈ"
+  },
+  "home.builds.premium.body": {
+    "message": "اس میں تمام {count} ماڈیولز اور اپ ڈیٹر ہے، جو باقی پلگ اِنز کی طرح نئے ورژن «ڈیش بورڈ ← اپ ڈیٹس» میں پیش کرتا ہے۔ اسے اپ لوڈ کرنے سے خود بخود کچھ آن نہیں ہوتا۔ کون سے پریمیم ماڈیولز آن ہو سکتے ہیں، یہ فائل نہیں بلکہ آپ کی لائسنس کلید طے کرتی ہے، جیسا کہ لائسنس سرور بتاتا ہے۔"
+  },
+  "home.builds.connect.title": {
+    "message": "کلید منسلک کرنا"
+  },
+  "home.builds.connect.body": {
+    "message": "«Empora ← پلان» پر جائیں، کلید «API کلید» میں پیسٹ کریں اور «لائسنس منسلک کریں» پر کلک کریں۔ پھر «لائسنس» کارڈ پر پلان کا نام، سائٹس کی زیادہ سے زیادہ تعداد اور حقوق کی فہرست نظر آتی ہے، یعنی ٹھیک وہی پریمیم ماڈیولز جن کی یہ کلید اجازت دیتی ہے۔ جو پریمیم ماڈیول اس فہرست میں نہ ہو، وہ ماڈیولز گرڈ میں دھندلا رہتا ہے۔"
+  },
+  "home.builds.connect.more": {
+    "message": "اپنا لائسنس فعال کرنا"
+  },
+  "home.builds.checks.title": {
+    "message": "دو جانچوں کے درمیان کیا ہوتا ہے"
+  },
+  "home.builds.checks.body": {
+    "message": "پلگ اِن تقریباً ہر 12 گھنٹے بعد کلید دوبارہ جانچتا ہے۔ اگر لائسنس سرور تک رسائی نہ ہو تو آخری کامیاب جانچ سے زیادہ سے زیادہ 72 گھنٹے تک سائٹ کے پریمیم ماڈیولز چلتے رہتے ہیں، پھر سرور کے دوبارہ جواب دینے تک آف ہو جاتے ہیں۔ اگر سرور انکار کر دے، کیونکہ کلید آزاد کر دی گئی یا پلان ختم ہو گیا، تو وہ اسی جانچ پر آف ہو جاتے ہیں۔ مفت ماڈیولز کا اس سے کوئی تعلق نہیں اور وہ چلتے رہتے ہیں۔"
+  },
+  "home.builds.sites.title": {
+    "message": "کلید کسی اور سائٹ پر منتقل کرنا"
+  },
+  "home.builds.sites.body": {
+    "message": "کلید ہر اس سائٹ کو گنتی ہے جس سے وہ منسلک ہو، اسٹیجنگ کی کاپیاں بھی۔ منتقل کرنے کے لیے پہلے پرانی سائٹ آزاد کریں: اس سائٹ پر «Empora ← پلان ← لائسنس کا کنکشن ختم کریں»، یا اپنے اکاؤنٹ میں منسلک سائٹس کی فہرست سے اسے غیر فعال کریں۔ پھر نئی سائٹ پر کلید منسلک کریں۔"
+  },
+  "home.choosing.heading": {
+    "message": "کیا آن کرنا ہے، اس کا انتخاب"
+  },
+  "home.choosing.intro": {
+    "message": "ماڈیولز گرڈ میں {count} ماڈیولز دکان کے اس حصے کے لحاظ سے گروپوں میں ہیں جسے وہ بدلتے ہیں۔ پوری فہرست شروع سے پڑھنے کے مقابلے میں گروپ دیکھنا تیز تر ہے۔"
+  },
+  "home.choosing.storefront.title": {
+    "message": "اسٹور فرنٹ اور تلاش"
+  },
+  "home.choosing.storefront.body": {
+    "message": "فلٹرز، سرچ، بیجز، موازنہ، وِش لسٹس، ریویوز، سفارشات اور SEO مارک اپ۔ مفت ماڈیولز میں سے پانچ یہیں ہیں، اس لیے نئی دکان کلید کے بغیر بھی اس گروپ میں بہت کچھ کر سکتی ہے۔"
+  },
+  "home.choosing.products.title": {
+    "message": "پروڈکٹس اور ان کے اجزا"
+  },
+  "home.choosing.products.body": {
+    "message": "بکنگز اور کرائے، بنڈلز، ایڈ آنز اور آپشنز، حسبِ ضرورت فیلڈز، ویری ایشنز، سبسکرپشنز اور ممبرشپس۔ یہ پروڈکٹ کی ترتیب اور خریداری کا طریقہ بدلتے ہیں، اس لیے ہر ایک کو پہلے کسی آزمائشی پروڈکٹ پر آزمانا بہتر ہے۔"
+  },
+  "home.choosing.pricing.title": {
+    "message": "قیمتیں اور پروموشنز"
+  },
+  "home.choosing.pricing.body": {
+    "message": "متحرک قیمتیں، تعداد کے اصول، ہول سیل قیمتیں، ایک سے زیادہ کرنسیاں، کوٹیشن کی درخواستیں اور نیلامیاں۔ «متحرک قیمتیں» میں تعداد کے درجے مفت ہیں؛ رول کے لحاظ سے اور مقررہ وقت کی قیمتوں کے لیے ادائیگی والا پلان چاہیے۔"
+  },
+  "home.choosing.pricing.more": {
+    "message": "متحرک قیمتیں، حل شدہ مثال کے ساتھ"
+  },
+  "home.choosing.checkout.title": {
+    "message": "کارٹ، چیک آؤٹ اور آرڈرز"
+  },
+  "home.choosing.checkout.body": {
+    "message": "چھوڑی گئی کارٹ کی ریکوری، چیک آؤٹ کے اضافی فیلڈز، ڈیلیوری کی تاریخیں اور وقت کے سلاٹس، کئی مراحل والا چیک آؤٹ، PDF انوائسز اور پیکنگ سلپس، پری آرڈرز اور ریٹرنز۔"
+  },
+  "home.choosing.shipping.title": {
+    "message": "شپنگ اور ترسیل"
+  },
+  "home.choosing.shipping.body": {
+    "message": "شرط یا ریٹ ٹیبل کے مطابق شپنگ کے اصول، شپمنٹ ٹریکنگ اور ڈراپ شپنگ۔"
+  },
+  "home.choosing.marketing.title": {
+    "message": "مارکیٹنگ اور وفادار گاہک"
+  },
+  "home.choosing.marketing.body": {
+    "message": "ای میل آٹومیشنز، گفٹ کارڈز، اسٹور کریڈٹ، انعامی پوائنٹس، ریفرلز، ایفیلیئیٹس، کوپنز، پاپ اپس، کاؤنٹ ڈاؤن ٹائمرز، SMS اور WhatsApp پیغامات، اور سوشل لاگ اِن۔"
+  },
+  "home.choosing.marketing.more": {
+    "message": "گفٹ کارڈز اور انعامی پوائنٹس"
+  },
+  "home.choosing.operations.title": {
+    "message": "اسٹاک اور انتظامی کام"
+  },
+  "home.choosing.operations.body": {
+    "message": "انوینٹری، رپورٹس، ٹیکس، اسٹاک واپس آنے کی اطلاعات اور ویٹ لسٹس، بارکوڈز اور SKUs، اجتماعی ترمیم، پروڈکٹس کی امپورٹ اور ایکسپورٹ، اسٹور لوکیٹر اور وینڈر مینجمنٹ۔"
+  },
+  "home.choosing.integrations.title": {
+    "message": "دوسری سروسز"
+  },
+  "home.choosing.integrations.body": {
+    "message": "Google لسٹنگز اور شاپنگ فیڈز، Instagram، Klaviyo، Square، لائیو چیٹ، Amazon ایفیلیئیٹ لنکس اور ادائیگیوں کا مرکز۔ ہر ایک اس وقت تک آف رہتا ہے جب تک اسے آن کر کے اس سروس کی اپنی کلیدیں شامل نہ کی جائیں۔"
+  },
+  "home.choosing.outro": {
+    "message": "سب سے چھوٹے مجموعے سے شروع کریں جو دکان کا ایک حقیقی کام پورا کرے، اس کی ترتیبات مکمل کریں، اسٹور فرنٹ پر دیکھیں، پھر اگلا شامل کریں۔ ہر ماڈیول کے صفحے پر اس کی ترتیبات اور طے شدہ قدریں، رجسٹر ہونے والے REST روٹس اور بننے والے ٹیبلز درج ہیں، تاکہ آن کرنے سے پہلے معلوم ہو کہ ماڈیول WordPress میں کیا شامل کرتا ہے۔"
+  },
+  "home.live.heading": {
+    "message": "دکان کھلنے سے پہلے"
+  },
+  "home.live.intro": {
+    "message": "گاہکوں کے آنے سے پہلے ایک مختصر جائزہ سپورٹ کی پہلی ای میل سے بچا لیتا ہے۔ ہر جانچ میں ایک دو منٹ لگتے ہیں۔"
+  },
+  "home.live.todo.title": {
+    "message": "کوئی todo باقی نہیں"
+  },
+  "home.live.todo.body": {
+    "message": "ڈیش بورڈ کارڈز کی ہر چیز پر ok لکھا ہے۔ todo کسی آن ماڈیول کا لازمی مرحلہ ہے، اور اس کے پورا ہونے تک ماڈیول ٹھیک کام نہ کرے، یہ ممکن ہے۔"
+  },
+  "home.live.shopper.title": {
+    "message": "گاہک کی نظر سے دیکھیں"
+  },
+  "home.live.shopper.body": {
+    "message": "ہر وہ صفحہ جسے کوئی آن ماڈیول بدلتا ہے، پرائیویٹ ونڈو میں کھولیں اور آزمائشی آرڈر کے ساتھ آرڈر کی تصدیق تک جائیں۔ ایڈمن کے منظر میں وہ چیزیں چھپ جاتی ہیں جو سائن اِن کے بغیر آنے والے گاہک کو نظر آتی ہیں۔"
+  },
+  "home.live.cache.title": {
+    "message": "کیشے کو بتائیں کہ کیا چھوڑنا ہے"
+  },
+  "home.live.cache.body": {
+    "message": "اگر سائٹ پر پورے صفحے کا کیشے ہے تو ماڈیولز کی AJAX درخواستیں، جیسے پروڈکٹ فلٹر کی درخواست، اس سے خارج کریں تاکہ گاہکوں کو کل کا مارک اپ نہ ملے۔"
+  },
+  "home.live.licence.title": {
+    "message": "صحیح سائٹ پر صحیح لائسنس"
+  },
+  "home.live.licence.body": {
+    "message": "ادائیگی والے پلان پر «Empora ← پلان» میں «لائسنس» کارڈ وہی پلان اور حقوق کی فہرست دکھائے جس کی توقع ہے، اور کلید کسی ایسی اسٹیجنگ کاپی سے منسلک نہ رہے جس کی اب ضرورت نہیں۔"
+  },
+  "home.map.heading": {
+    "message": "جب کچھ ٹھیک نہ لگے"
+  },
+  "home.map.intro": {
+    "message": "علامت تلاش کریں، پہلی جانچ کریں، اور اس سے مسئلہ حل نہ ہو تو لنک کھولیں۔"
+  },
+  "home.map.menu.title": {
+    "message": "Empora کا مینو موجود نہیں"
+  },
+  "home.map.menu.body": {
+    "message": "دیکھیں کہ WooCommerce انسٹال اور فعال ہے، پھر PHP اور WordPress کا کم از کم ورژن سے موازنہ کریں۔ دونوں ٹھیک ہوں تو سرور کے ایرر لاگ میں کسی اور پلگ اِن کی سنگین خرابی تلاش کریں۔"
+  },
+  "home.map.menu.more": {
+    "message": "Empora کا مینو نظر نہیں آتا"
+  },
+  "home.map.woo.title": {
+    "message": "Empora پر WooCommerce کے بارے میں نوٹس آتا ہے"
+  },
+  "home.map.woo.body": {
+    "message": "WooCommerce موجود نہیں، آف ہے یا {wc} سے پرانا ہے، اس لیے Empora جان بوجھ کر غیر متحرک ہے۔ WooCommerce انسٹال یا اپ ڈیٹ کریں، ایڈمن کا اگلا صفحہ لوڈ ہوتے ہی نوٹس ختم ہو جاتا ہے۔"
+  },
+  "home.map.woo.more": {
+    "message": "اگر انسٹالیشن میں مسئلہ ہو"
+  },
+  "home.map.greyed.title": {
+    "message": "کوئی پریمیم ماڈیول دھندلا ہے"
+  },
+  "home.map.greyed.body": {
+    "message": "«Empora ← پلان» کھولیں اور حقوق کی فہرست پڑھیں۔ صرف اس میں درج ماڈیولز آن ہو سکتے ہیں۔ اگر پلان ابھی بدلا ہے تو پلان کی اسکرین دوبارہ لوڈ کریں تاکہ فہرست نئے سرے سے آئے۔"
+  },
+  "home.map.greyed.more": {
+    "message": "دھندلے ماڈیولز"
+  },
+  "home.map.licence.title": {
+    "message": "لائسنس کلید منسلک نہیں ہوتی"
+  },
+  "home.map.licence.body": {
+    "message": "پیغام بتاتا ہے کہ تین میں سے کون سی وجہ ہے۔ «لائسنس کلید درست نہیں»: ٹائپنگ کی غلطی یا کسی اور اکاؤنٹ کی کلید، اس لیے اپنے اکاؤنٹ سے دوبارہ کاپی کریں۔ «لائسنس کی حد پوری ہو گئی»: پلان کی تمام سائٹس استعمال میں ہیں، ایک آزاد کریں یا بڑا پلان لیں۔ «درخواست ناکام» یا ٹائم آؤٹ: آپ کا سرور HTTPS پر empora-api.aoneahsan.com تک نہیں پہنچ پاتا، اور ہوسٹنگ کمپنی اس کی اجازت دے سکتی ہے۔"
+  },
+  "home.map.licence.more": {
+    "message": "لائسنس کے پیغامات اور ان کا حل"
+  },
+  "home.map.todo.title": {
+    "message": "کوئی todo ختم نہیں ہوتا"
+  },
+  "home.map.todo.body": {
+    "message": "کارڈ کھولیں۔ وہ ٹھیک اسی اسکرین تک لے جاتا ہے: ابتدائی ترتیب کا کوئی مرحلہ، سیکیورٹی کا کوئی کانسٹنٹ یا کسی انٹیگریشن کی کلید۔ جس مرحلے کی جانچ ہو رہی ہو، اس کے پورا ہوتے ہی وہ ok ہو جاتا ہے۔"
+  },
+  "home.map.todo.more": {
+    "message": "ڈیش بورڈ کارڈز"
+  },
+  "home.map.storefront.title": {
+    "message": "کوئی فیچر دکان پر نظر نہیں آتا"
+  },
+  "home.map.storefront.body": {
+    "message": "دیکھیں کہ ماڈیولز گرڈ میں ماڈیول آن ہے اور ترتیبات میں اس کا ٹیب محفوظ ہو چکا ہے۔ پھر پرانا مارک اپ دینے والے پورے صفحے کے کیشے اور WooCommerce کے ٹیمپلیٹس بدلنے والی تھیم کو جانچ لیں۔"
+  },
+  "home.map.storefront.more": {
+    "message": "اسٹور فرنٹ کے فیچرز"
+  },
+  "home.map.stale.title": {
+    "message": "محفوظ کی گئی ترتیب کا کوئی اثر نہیں"
+  },
+  "home.map.stale.body": {
+    "message": "صفحات اور آبجیکٹس کا کیشے صاف کریں، ایڈمن کو مکمل طور پر دوبارہ لوڈ کریں اور ترتیبات پھر سے کھولیں۔"
+  },
+  "home.map.integration.title": {
+    "message": "کوئی انٹیگریشن سنک نہیں ہوتا"
+  },
+  "home.map.integration.body": {
+    "message": "اس ماڈیول کے ترتیبات والے ٹیب میں کلیدیں دیکھیں، اور یہ بھی کہ آپ کا سرور HTTPS پر فراہم کنندہ تک پہنچ سکتا ہے۔ رازداری کے صفحے پر ہر فراہم کنندہ کا پتا درج ہے۔"
+  },
+  "home.map.integration.more": {
+    "message": "رازداری اور ڈیٹا کا استعمال"
+  },
+  "home.map.outro": {
+    "message": "اگر ان میں سے کچھ بھی مطابقت نہ رکھے تو مسائل کے حل والے صفحے پر پوری فہرست ہے، اور سپورٹ کا صفحہ بتاتا ہے کہ کہاں لکھنا ہے اور پیغام میں کیا شامل کرنا ہے، تاکہ پہلا جواب ہی کام کا ہو۔"
+  },
+  "home.upkeep.heading": {
+    "message": "اپ ڈیٹس، آزمائش اور ہٹانا"
+  },
+  "home.upkeep.intro": {
+    "message": "یہاں کا ہر کام آپ کا ڈیٹا برقرار رکھتا ہے، سوائے اس کے کہ کوئی مرحلہ کچھ اور کہے، اور صرف ایک سوئچ ایسا کہتا ہے۔"
+  },
+  "home.upkeep.premium.title": {
+    "message": "پریمیم بِلڈ اپ ڈیٹ کرنا"
+  },
+  "home.upkeep.premium.body": {
+    "message": "اپ ڈیٹر لائسنس سرور سے نئے ورژن پوچھتا ہے اور انہیں باقی پلگ اِنز کی اپ ڈیٹس کے ساتھ «ڈیش بورڈ ← اپ ڈیٹس» میں پیش کرتا ہے۔ انہیں دیکھنے کے لیے منسلک لائسنس ضروری ہے۔ ہر ریلیز کی تفصیل چینج لاگ میں ہے، جس کی RSS فیڈ بھی ہے۔"
+  },
+  "home.upkeep.premium.more": {
+    "message": "چینج لاگ"
+  },
+  "home.upkeep.free.title": {
+    "message": "مفت بِلڈ اپ ڈیٹ کرنا"
+  },
+  "home.upkeep.free.body": {
+    "message": "نئی ZIP ڈاؤن لوڈ کریں اور اسے «پلگ اِنز ← نیا شامل کریں ← پلگ اِن اپ لوڈ کریں» سے اپ لوڈ کریں۔ WordPress پوچھتا ہے کہ انسٹال شدہ ورژن بدلنا ہے یا نہیں؛ بدلنے پر پلگ اِن کی فائلیں تبدیل ہوتی ہیں اور ہر ترتیب اور ریکارڈ برقرار رہتا ہے۔"
+  },
+  "home.upkeep.deactivate.title": {
+    "message": "آزمائش کے لیے آف کرنا"
+  },
+  "home.upkeep.deactivate.body": {
+    "message": "پلگ اِن غیر فعال کرنے سے اس کے ماڈیولز آف ہو جاتے ہیں اور ڈیٹا جوں کا توں رہتا ہے، اس لیے دو پلگ اِنز کے ٹکراؤ میں یہ جاننے کا محفوظ طریقہ ہے کہ وجہ Empora ہے یا نہیں۔ دوبارہ فعال کریں تو ڈیٹا وہیں ملتا ہے۔"
+  },
+  "home.upkeep.delete.title": {
+    "message": "مستقل طور پر ہٹانا"
+  },
+  "home.upkeep.delete.body": {
+    "message": "پلگ اِن مٹانے پر اس کی ترتیبات اور ماڈیولز کا ڈیٹا برقرار رہتا ہے، سوائے اس کے کہ «Empora ← ڈیش بورڈ کارڈز» میں «ان انسٹال پر Empora کا تمام ڈیٹا مٹائیں» آن ہو۔ یہ آن ہو تو ان انسٹال کرنے پر ڈیٹا ہمیشہ کے لیے مٹ جاتا ہے، اس لیے جو رکھنا ہو اسے پہلے ایکسپورٹ کر لیں۔"
+  },
+  "home.upkeep.delete.more": {
+    "message": "ان انسٹال کرنا"
+  },
+  "home.upkeep.leaving.title": {
+    "message": "سائٹ بند کرنا یا منتقل کرنا"
+  },
+  "home.upkeep.leaving.body": {
+    "message": "پہلے «لائسنس کا کنکشن ختم کریں» سے لائسنس کی جگہ آزاد کریں، تاکہ کلید اگلی سائٹ کے لیے دستیاب ہو۔ اگر سائٹ پہلے ہی ختم ہو چکی ہے تو اسے اپنے اکاؤنٹ میں منسلک سائٹس کی فہرست سے غیر فعال کریں۔"
+  },
+  "home.glossary.heading": {
+    "message": "ان صفحات میں استعمال ہونے والے الفاظ"
+  },
+  "home.glossary.intro": {
+    "message": "تمام دستاویزات میں ان میں سے ہر لفظ کا ایک ہی مطلب ہے، اور پلگ اِن کی اسکرینز بھی یہی الفاظ استعمال کرتی ہیں۔"
+  },
+  "home.glossary.freeCore.term": {
+    "message": "مفت حصہ"
+  },
+  "home.glossary.freeCore.body": {
+    "message": "وہ {free} ماڈیولز جو لائسنس کلید کے بغیر، کسی بھی سائٹ پر، کسی آخری تاریخ کے بغیر چلتے ہیں۔"
+  },
+  "home.glossary.premium.term": {
+    "message": "پریمیم بِلڈ"
+  },
+  "home.glossary.premium.body": {
+    "message": "ادائیگی والے پلانز کی ZIP۔ اس میں ہر ماڈیول اور اپ ڈیٹر ہے، اور کون سے ماڈیولز آن ہوں گے، یہ لائسنس طے کرتا ہے۔"
+  },
+  "home.glossary.key.term": {
+    "message": "لائسنس کلید"
+  },
+  "home.glossary.key.body": {
+    "message": "آپ کے اکاؤنٹ کی وہ کلید جو سائٹ کو ادائیگی والے پلان سے جوڑتی ہے۔ یہ «Empora ← پلان» میں «API کلید» میں درج ہوتی ہے۔"
+  },
+  "home.glossary.entitlements.term": {
+    "message": "حقوق کی فہرست"
+  },
+  "home.glossary.entitlements.body": {
+    "message": "وہ پریمیم ماڈیولز جن کی کلید اجازت دیتی ہے، جیسا کہ لائسنس سرور بتاتا ہے؛ پلان کی اسکرین پر نظر آتی ہے۔"
+  },
+  "home.glossary.slot.term": {
+    "message": "سائٹ کی جگہ"
+  },
+  "home.glossary.slot.body": {
+    "message": "لائسنس پر ایک جگہ۔ سائٹ منسلک کرنے سے ایک جگہ استعمال ہوتی ہے اور «لائسنس کا کنکشن ختم کریں» سے واپس مل جاتی ہے۔"
+  },
+  "home.glossary.grid.term": {
+    "message": "ماڈیولز گرڈ"
+  },
+  "home.glossary.grid.body": {
+    "message": "«Empora ← ماڈیولز» کی اسکرین، جہاں ہر ماڈیول کا اپنا آن/آف سوئچ ہے اور سب زمروں میں بٹے ہیں۔"
+  },
+  "home.glossary.cards.term": {
+    "message": "ڈیش بورڈ کارڈز"
+  },
+  "home.glossary.cards.body": {
+    "message": "پلگ اِن کی ترتیب کی جانچ، جو WordPress کے ڈیش بورڈ پر بھی نظر آتی ہے۔ ہر چیز ok ہے یا todo، اور todo اس اسکرین تک لے جاتا ہے جہاں وہ پورا ہوتا ہے۔"
+  },
+  "home.glossary.dormant.term": {
+    "message": "غیر متحرک"
+  },
+  "home.glossary.dormant.body": {
+    "message": "WooCommerce موجود نہ ہو یا بہت پرانا ہو تو Empora کی حالت: وہ کوئی ماڈیول لوڈ نہیں کرتا اور ایڈمن میں ایک نوٹس دکھاتا ہے، تاکہ دکان چلتی رہے۔"
+  },
+  "home.glossary.hpos.term": {
+    "message": "HPOS"
+  },
+  "home.glossary.hpos.body": {
+    "message": "WooCommerce کا آرڈرز محفوظ کرنے کا تیز رفتار نظام۔ Empora خود کو اس سے ہم آہنگ قرار دیتا ہے، اور «WooCommerce ← اسٹیٹس» میں یہی نظر آتا ہے۔"
+  },
+  "home.glossary.moduleKey.term": {
+    "message": "ماڈیول کلید"
+  },
+  "home.glossary.moduleKey.body": {
+    "message": "کوڈ اور حوالہ جاتی ٹیبل میں ماڈیول کا مختصر نام، جیسے product_filters یا wishlist۔"
+  },
+  "home.dev.heading": {
+    "message": "اگر آپ Empora پر کچھ بنانا چاہیں"
+  },
+  "home.dev.intro": {
+    "message": "کام کے لیے دو سطحیں ہیں۔ WordPress کے اندر ہر ماڈیول ⁦aiowc/v1⁩ کے تحت اپنے REST روٹس رجسٹر کرتا ہے، اور حوالے میں اس کا صفحہ انہیں ان ترتیبات کے ساتھ درج کرتا ہے جنہیں وہ پڑھتے ہیں۔ WordPress سے باہر آپ کے Empora اکاؤنٹ تک رسائی کلید اور API سے، Claude یا ChatGPT جیسے اسسٹنٹ سے، یا آپ کے اپنے سرور کے ویب ہک سے پہنچا جا سکتا ہے، ہر پلان پر، مفت پلان سمیت۔"
+  },
+  "home.dev.scope": {
+    "message": "اکاؤنٹ کے یہ ٹولز صرف ان حصوں تک پہنچتے ہیں جنہیں آپ منتخب کریں: لائسنس، سائٹس، پلان اور بلنگ، اور اسٹور کنکشنز۔ ان میں سے کوئی بھی آپ کی دکان، گاہکوں یا آرڈرز تک نہیں پہنچتا۔"
+  },
+  "home.map.link.all": {
+    "message": "مسائل کا مکمل حل"
+  },
+  "home.map.link.support": {
+    "message": "سپورٹ اور رابطہ"
+  },
+  "home.dev.link.index": {
+    "message": "ڈیولپرز کے لیے Empora"
+  },
+  "home.dev.link.rest": {
+    "message": "پلگ اِن کا REST API"
+  },
+  "home.dev.link.licence": {
+    "message": "لائسنس API"
+  },
+  "home.dev.link.webhooks": {
+    "message": "ویب ہکس"
+  },
+  "home.start.versions.label": {
+    "message": "اپنے ورژن دیکھیں"
+  },
+  "home.start.versions.text": {
+    "message": "WordPress، WooCommerce اور PHP ہر ایک کا کم از کم ورژن مقرر ہے، اور اس سے کم پر WordPress پلگ اِن کو روک دیتا ہے۔"
+  },
+  "home.start.install.label": {
+    "message": "پلگ اِن اپ لوڈ اور فعال کریں"
+  },
+  "home.start.install.text": {
+    "message": "جس سائٹ پر WooCommerce پہلے سے چل رہا ہو، وہاں تقریباً دو منٹ لگتے ہیں۔"
+  },
+  "home.start.first.label": {
+    "message": "اپنا پہلا ماڈیول آن کریں"
+  },
+  "home.start.first.text": {
+    "message": "فوری آغاز میں مفت ماڈیول «پروڈکٹ فلٹرز» استعمال ہوتا ہے اور آخر میں آپ کی اپنی دکان کا صفحہ کھلتا ہے۔"
+  },
+  "home.start.licence.label": {
+    "message": "اپنی لائسنس کلید شامل کریں"
+  },
+  "home.start.licence.text": {
+    "message": "صرف اس صورت میں جب پلان خریدا ہو۔ کلید «Empora ← پلان» میں درج ہوتی ہے۔"
+  },
+  "home.start.settings.label": {
+    "message": "ہر ماڈیول کی ترتیبات مکمل کریں"
+  },
+  "home.start.settings.text": {
+    "message": "جس چیز پر اب بھی «todo» لکھا ہو، وہ اس اسکرین تک لے جاتی ہے جہاں اسے مکمل کیا جاتا ہے۔"
+  },
+  "home.guides.reference.label": {
+    "message": "ہر ماڈیول اور اس کا سب سے چھوٹا پلان"
+  },
+  "home.guides.reference.text": {
+    "message": "تلاش والا ٹیبل، اور ہر نام کے پیچھے ایک صفحہ۔"
+  },
+  "home.guides.filters.label": {
+    "message": "پروڈکٹ فلٹرز ترتیب دیں"
+  },
+  "home.guides.filters.text": {
+    "message": "گاہک صفحہ دوبارہ لوڈ کیے بغیر زمرے کو قیمت، خصوصیت یا ریٹنگ سے محدود کر سکیں۔"
+  },
+  "home.guides.pricing.label": {
+    "message": "زیادہ خریدنے پر رعایت دیں"
+  },
+  "home.guides.pricing.text": {
+    "message": "مفت پلان پر تعداد کے درجے، اور ادائیگی والے پلان پر رول کے لحاظ سے یا مقررہ وقت کی قیمتیں، حل شدہ مثال کے ساتھ۔"
+  },
+  "home.guides.reviews.label": {
+    "message": "ریویوز، وِش لسٹس اور موازنہ"
+  },
+  "home.guides.reviews.text": {
+    "message": "تین مفت ماڈیولز جو پروڈکٹ کے انہی صفحات پر کام کرتے ہیں۔"
+  },
+  "home.guides.giftCards.label": {
+    "message": "گفٹ کارڈز اور انعامی پوائنٹس"
+  },
+  "home.guides.giftCards.text": {
+    "message": "بیلنس بیچیں، پوائنٹس دیں، اور گاہک کو چیک آؤٹ پر دونوں میں سے کوئی بھی خرچ کرنے دیں۔"
+  },
+  "home.guides.importExport.label": {
+    "message": "ایک اسٹور سے دوسرے میں پروڈکٹس لے جائیں"
+  },
+  "home.guides.importExport.text": {
+    "message": "ہر پلان پر CSV یا XML فائل میں کون سے کالم ہوتے ہیں، اور مشکل کالم کیسے لکھے جاتے ہیں۔"
+  },
+  "home.guides.account.label": {
+    "message": "اپنے اکاؤنٹ سے واقف ہوں"
+  },
+  "home.guides.account.text": {
+    "message": "لائسنس کلیدیں، ڈاؤن لوڈز، منسلک اسٹورز اور بلنگ، صفحہ بہ صفحہ۔"
+  },
+  "home.guides.privacy.label": {
+    "message": "آپ کی سائٹ سے باہر کیا جاتا ہے"
+  },
+  "home.guides.privacy.text": {
+    "message": "ہر وہ پتا جس سے پلگ اِن رابطہ کر سکتا ہے، کب کرتا ہے اور کیا بھیجتا ہے۔"
+  },
+  "home.guides.api.label": {
+    "message": "اپنا اکاؤنٹ اسکرپٹ سے پڑھیں"
+  },
+  "home.guides.api.text": {
+    "message": "Empora API سے لائسنس، فعال سائٹس اور اسٹور کنکشنز۔"
+  },
+  "home.guides.trouble.label": {
+    "message": "نظر نہ آنے والا ماڈیول ٹھیک کریں"
+  },
+  "home.guides.trouble.text": {
+    "message": "غائب مینو، مسترد لائسنس، پرانا کیشے اور باقی عام وجوہات۔"
+  },
+  "home.faq.file.question": {
+    "message": "پلگ اِن کی فائل کہاں سے ملے گی؟"
+  },
+  "home.faq.file.answer": {
+    "message": "آپ کے Empora اکاؤنٹ کے «ڈاؤن لوڈز» سے، اور اکاؤنٹ Google سے مفت کھلتا ہے۔ WordPress کے اندر تلاش کرنے سے یہ نہیں ملے گا، کیونکہ یہ ابھی ⁦WordPress.org⁩ کی ڈائریکٹری میں نہیں ہے۔ اس کے بجائے ZIP اپ لوڈ کریں۔"
+  },
+  "home.faq.file.more": {
+    "message": "انسٹالیشن، قدم بہ قدم"
+  },
+  "home.faq.activate.question": {
+    "message": "کیا فعال ہونے کے بعد میری دکان بدلی ہوئی نظر آئے گی؟"
+  },
+  "home.faq.activate.answer": {
+    "message": "نہیں۔ فعال کرنے سے ایڈمن میں صرف Empora کا مینو شامل ہوتا ہے۔ گاہکوں کو نئی چیز تبھی نظر آتی ہے جب کوئی ماڈیول آن ہو، اور اسے دوبارہ آف کرنے پر ڈیٹا برقرار رہتا ہے۔"
+  },
+  "home.faq.activate.more": {
+    "message": "ماڈیول آن کرنا کیسے کام کرتا ہے"
+  },
+  "home.faq.staging.question": {
+    "message": "کیا اسے پہلے اسٹیجنگ سائٹ پر آزمایا جا سکتا ہے؟"
+  },
+  "home.faq.staging.answer": {
+    "message": "جی ہاں، اور یہ اچھا خیال ہے۔ وہاں مفت ماڈیولز کو لائسنس نہیں چاہیے۔ ادائیگی والی کلید بھی اسٹیجنگ پر چلتی ہے، مگر غیر فعال کرنے تک وہ آپ کے پلان کی ایک سائٹ استعمال کرتی ہے۔"
+  },
+  "home.faq.staging.more": {
+    "message": "سائٹس کی حد اور لائسنس منتقل کرنا"
+  },
+  "home.faq.plan.question": {
+    "message": "کیسے پتا چلے کہ کسی ماڈیول کو کون سا پلان چاہیے؟"
+  },
+  "home.faq.plan.answer": {
+    "message": "اسے ماڈیولز کے حوالے میں تلاش کریں اور «سب سے چھوٹا پلان» والا کالم پڑھیں۔ اس سے اوپر کے ہر پلان میں بھی وہ ماڈیول شامل ہے۔"
+  },
+  "home.faq.plan.more": {
+    "message": "ماڈیولز کا حوالہ کھولیں"
+  },
+  "home.faq.wrong.question": {
+    "message": "کچھ خراب ہے۔ آپ کو کیا بھیجا جائے؟"
+  },
+  "home.faq.wrong.answer": {
+    "message": "جو قدم اٹھائے گئے، جو ہوا، ماڈیول کلید، WordPress، WooCommerce، PHP اور Empora کے ورژن، اور خرابی کا پورا متن کاپی کر کے۔ یہ بھی لکھیں کہ باقی پلگ اِنز آف کرنے پر مسئلہ رہتا ہے یا نہیں۔"
+  },
+  "home.faq.wrong.more": {
+    "message": "کہاں لکھنا ہے، اور کیا شامل کرنا ہے"
+  },
+  "aboutDeveloper.description": {
+    "message": "Ahsan Mahmood نے Empora اس لیے بنایا کہ WooCommerce کی دکان درجنوں پلگ اِنز کے بجائے، جن میں ہر ایک کا اپنا لائسنس اور اپ ڈیٹس ہوں، ایک ہی پلگ اِن پر چل سکے۔ یہ اس کی کہانی ہے۔"
+  },
+  "apps.pageTitle": {
+    "message": "Empora حاصل کریں: ڈیش بورڈ اور دستاویزات"
+  },
+  "ecosystem.pageDescription": {
+    "message": "Empora ان پروڈکٹس میں سے ایک ہے جو Ahsan Mahmood ⁦Zaions⁩ میں بناتے ہیں۔ یہاں باقی پروڈکٹس ہیں، ہر ایک کے ساتھ دکان کی سائٹ چلانے والوں کے لیے ایک سطر اور اس کے کام کا ایک صفحہ۔"
+  },
+  "home.heading": {
+    "message": "Empora for WooCommerce کی دستاویزات"
+  },
+  "home.definition": {
+    "message": "Empora for WooCommerce ایک WordPress پلگ اِن ہے جو {count} اسٹور ماڈیولز ایک جگہ رکھتا ہے، جن میں سے {free} مفت ہیں، تاکہ WooCommerce کی دکان بیس پلگ اِنز انسٹال کرنے کے بجائے صرف ضرورت کے ماڈیولز آن کرے۔"
+  },
+  "home.lead": {
+    "message": "یہ صفحات بتاتے ہیں کہ اسے کیسے انسٹال کریں، ماڈیولز کیسے چنیں اور ہر ایک کو اپنی دکان پر کیسے چلائیں۔"
+  },
+  "home.intro.title": {
+    "message": "آپ کیا ترتیب دے رہے ہیں"
+  },
+  "home.intro.reader.link": {
+    "message": "اپنا الگ صفحہ"
+  },
+  "home.intro.before.plans": {
+    "message": "پلانز اور قیمتیں"
+  },
+  "home.intro.before.apps": {
+    "message": "اسے حاصل کرنے کی تمام جگہیں"
+  },
+  "home.intro.before.compare": {
+    "message": "موازنے کے صفحات"
+  },
+  "home.start.title": {
+    "message": "یہاں سے شروع کریں"
+  },
+  "home.guides.title": {
+    "message": "مقبول گائیڈز"
+  },
+  "home.faq.title": {
+    "message": "انسٹال کرنے سے پہلے"
+  },
+  "home.title": {
+    "message": "Empora for WooCommerce انسٹال اور ترتیب دیں"
+  },
+  "home.description": {
+    "message": "Empora for WooCommerce ترتیب دیں: پلگ اِن انسٹال کریں، ماڈیول آن کریں، لائسنس کلید شامل کریں، اور تمام {count} مفت اور ادائیگی والے ماڈیولز کی ترتیبات ایک ایک کر کے دیکھیں۔"
+  },
+  "home.intro.plugin": {
+    "message": "{product} ایک ہی WordPress پلگ اِن ہے جس میں دکان کے لیے {count} ماڈیولز ہیں، پروڈکٹ فلٹرز اور وِش لسٹس سے لے کر شپنگ کے اصول، سبسکرپشنز اور انوائسز تک۔ جن کی ضرورت ہو انہیں آن کریں؛ باقی کچھ لوڈ نہیں کرتے۔ {free} ماڈیولز مفت ہیں اور جب تک چاہیں لائسنس کے بغیر چلتے ہیں۔ باقی {paid} ادائیگی والے پلانز کے ساتھ آتے ہیں۔"
+  },
+  "home.intro.reader": {
+    "message": "یہ صفحات اس کے لیے ہیں جو ترتیب کا کام کرے: دکان کا مالک، کوئی ڈیولپر یا ایجنسی۔ ہر ماڈیول کا {reference} ہے، جس میں اس کی ترتیبات اور طے شدہ قدریں، WordPress میں شامل ہونے والے روٹس اور بننے والے ٹیبلز ہیں۔ جہاں کوئی ماڈیول ایسی ترتیب محفوظ کرتا ہے جو ابھی استعمال نہیں ہوتی، اس کا صفحہ یہ بتا دیتا ہے، اور کسی گاہک سے فیچر کا وعدہ کرنے سے پہلے اسے پڑھ لینا بہتر ہے۔"
+  },
+  "home.intro.before": {
+    "message": "دو باتیں پہلے جان لیں۔ WooCommerce کا Empora سے پہلے فعال ہونا ضروری ہے۔ اور آپ کے آرڈرز اور گاہک آپ کے اپنے WordPress ڈیٹا بیس میں رہتے ہیں، سوائے اس کے کہ آپ کوئی ایسا ماڈیول آن کریں جس کا کام ہی انہیں کسی اور سروس کو بھیجنا ہو۔ پروڈکٹ کی سائٹ پر {plans} ہیں، یہاں کے ایک صفحے پر {apps} درج ہیں، اور کسی اور پلگ اِن کو چھوڑ رہے ہوں تو {compare} سے شروع کریں۔"
+  },
+  "home.updated": {
+    "message": "{date} کو {team} نے اپ ڈیٹ کیا۔"
+  },
+  "sitemap.products.tag": {
+    "message": "zaions"
+  },
+  "sitemap.products.name": {
+    "message": "Zaions کی پروڈکٹس"
+  },
+  "sitemap.products.blurb": {
+    "message": "ہر پروڈکٹ کا ایک صفحہ، دکان کی سائٹ چلانے والوں کے نقطۂ نظر سے لکھا ہوا۔"
+  },
+  "sitemap.pageTitle": {
+    "message": "Empora کی دستاویزات کا سائٹ میپ"
   }
 }

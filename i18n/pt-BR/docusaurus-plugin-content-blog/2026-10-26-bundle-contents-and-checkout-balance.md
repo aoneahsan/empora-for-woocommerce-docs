@@ -1,5 +1,6 @@
 ---
 title: Conteúdo dos kits, pagamento com saldo no bloco Finalizar compra e pedidos pagos a mais
+title_meta: "Conteúdo dos kits e pagamento com saldo"
 description: O editor de Kits agora monta o conteúdo de um kit e define onde ele aparece, os clientes podem pagar com crédito na loja e carteira no bloco Finalizar compra, e um pedido editado para cobrar menos pode devolver a diferença.
 slug: bundle-contents-and-checkout-balance-2026-10-26
 authors:

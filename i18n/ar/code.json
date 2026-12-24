@@ -371,9 +371,55 @@
   "feed.category.modules": {
     "message": "وحدات"
   },
-  "languageSwitch.footer.prefix": {
-    "message": "اللغة:",
-    "description": "Read aloud before the current language on the footer language button"
+  "plans.limit.products": {
+    "message": "المنتجات"
+  },
+  "plans.limit.orders": {
+    "message": "الطلبات"
+  },
+  "plans.limit.customers": {
+    "message": "العملاء"
+  },
+  "plans.price.free": {
+    "message": "مجانًا",
+    "description": "The price cell of a plan that costs nothing"
+  },
+  "plans.price.perMonth": {
+    "message": "{price}/شهر"
+  },
+  "plans.limit.unlimited": {
+    "message": "غير محدود"
+  },
+  "plans.limit.notIncluded": {
+    "message": "غير مضمّن"
+  },
+  "plans.sites.unlimited": {
+    "message": "مواقع غير محدودة"
+  },
+  "plans.sites.count": {
+    "message": "لا مواقع|موقع واحد|موقعان|{count} مواقع|{count} موقعًا|{count} موقع",
+    "description": "Plural forms joined by |, in the order of the language’s plural categories; {count} is a number"
+  },
+  "plans.table.plan": {
+    "message": "الخطة"
+  },
+  "plans.table.price": {
+    "message": "السعر"
+  },
+  "plans.table.modules": {
+    "message": "الوحدات المضمّنة"
+  },
+  "plans.table.sites": {
+    "message": "المواقع"
+  },
+  "plans.table.importExport": {
+    "message": "الاستيراد/التصدير"
+  },
+  "plans.importExport.core": {
+    "message": "الحقول الأساسية"
+  },
+  "plans.importExport.every": {
+    "message": "كل الحقول"
   },
   "modules.category.discovery": {
     "message": "واجهة المتجر واستكشاف المنتجات"
@@ -449,80 +495,9 @@
   "modules.status.notInRelease": {
     "message": "ليست ضمن الإصدار 1.0"
   },
-  "plans.limit.products": {
-    "message": "المنتجات"
-  },
-  "plans.limit.orders": {
-    "message": "الطلبات"
-  },
-  "plans.limit.customers": {
-    "message": "العملاء"
-  },
-  "plans.price.free": {
-    "message": "مجانًا",
-    "description": "The price cell of a plan that costs nothing"
-  },
-  "plans.price.perMonth": {
-    "message": "{price}/شهر"
-  },
-  "plans.limit.unlimited": {
-    "message": "غير محدود"
-  },
-  "plans.limit.notIncluded": {
-    "message": "غير مضمّن"
-  },
-  "plans.sites.unlimited": {
-    "message": "مواقع غير محدودة"
-  },
-  "plans.sites.count": {
-    "message": "لا مواقع|موقع واحد|موقعان|{count} مواقع|{count} موقعًا|{count} موقع",
-    "description": "Plural forms joined by |, in the order of the language’s plural categories; {count} is a number"
-  },
-  "plans.table.plan": {
-    "message": "الخطة"
-  },
-  "plans.table.price": {
-    "message": "السعر"
-  },
-  "plans.table.modules": {
-    "message": "الوحدات المضمّنة"
-  },
-  "plans.table.sites": {
-    "message": "المواقع"
-  },
-  "plans.table.importExport": {
-    "message": "الاستيراد/التصدير"
-  },
-  "plans.importExport.core": {
-    "message": "الحقول الأساسية"
-  },
-  "plans.importExport.every": {
-    "message": "كل الحقول"
-  },
-  "platforms.web.name": {
-    "message": "لوحة تحكم Empora"
-  },
-  "platforms.web.title": {
-    "message": "حسابك على Empora"
-  },
-  "platforms.web.text": {
-    "message": "الخطط والتراخيص والوحدات المفعّلة في متجر WooCommerce الخاص بك، في لوحة تحكم واحدة."
-  },
-  "platforms.web.cta": {
-    "message": "فتح Empora"
-  },
-  "platforms.docs.name": {
-    "message": "التوثيق"
-  },
-  "platforms.docs.title": {
-    "message": "هذا التوثيق"
-  },
-  "platforms.docs.text": {
-    "message": "التثبيت، والبدء السريع، وصفحة لكل وحدة من الوحدات الـ{count}.",
-    "description": "{count} is the number of modules in the catalogue"
-  },
-  "platforms.docs.cta": {
-    "message": "قراءة التوثيق"
+  "languageSwitch.footer.prefix": {
+    "message": "اللغة:",
+    "description": "Read aloud before the current language on the footer language button"
   },
   "sitemap.group.guides.name": {
     "message": "الأدلة"
@@ -972,6 +947,31 @@
     "message": "إعدادات، تهيئة، تفعيل، تعطيل",
     "description": "Search words for this page, comma-separated"
   },
+  "platforms.web.name": {
+    "message": "لوحة تحكم Empora"
+  },
+  "platforms.web.title": {
+    "message": "حسابك على Empora"
+  },
+  "platforms.web.text": {
+    "message": "الخطط والتراخيص والوحدات المفعّلة في متجر WooCommerce الخاص بك، في لوحة تحكم واحدة."
+  },
+  "platforms.web.cta": {
+    "message": "فتح Empora"
+  },
+  "platforms.docs.name": {
+    "message": "التوثيق"
+  },
+  "platforms.docs.title": {
+    "message": "هذا التوثيق"
+  },
+  "platforms.docs.text": {
+    "message": "التثبيت، والبدء السريع، وصفحة لكل وحدة من الوحدات الـ{count}.",
+    "description": "{count} is the number of modules in the catalogue"
+  },
+  "platforms.docs.cta": {
+    "message": "قراءة التوثيق"
+  },
   "blogList.dateRange": {
     "message": "من {first} إلى {last}",
     "description": "The first and last post dates a list page covers"
@@ -1190,6 +1190,10 @@
     "message": "محتويات هذه الصفحة",
     "description": "The label used by the button on the collapsible TOC component"
   },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "أقل من دقيقة للقراءة|دقيقة واحدة للقراءة|دقيقتان للقراءة|{readingTime} دقائق للقراءة|{readingTime} دقيقة للقراءة|{readingTime} دقيقة للقراءة",
+    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
   "theme.blog.post.readMore": {
     "message": "قراءة المزيد",
     "description": "The label used in blog post item excerpts to link to full blog posts"
@@ -1198,9 +1202,9 @@
     "message": "قراءة المزيد عن {title}",
     "description": "The ARIA label for the link to full blog posts from excerpts"
   },
-  "theme.blog.post.readingTime.plurals": {
-    "message": "أقل من دقيقة للقراءة|دقيقة واحدة للقراءة|دقيقتان للقراءة|{readingTime} دقائق للقراءة|{readingTime} دقيقة للقراءة|{readingTime} دقيقة للقراءة",
-    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "تبديل التفاف النص",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
   },
   "theme.CodeBlock.copy": {
     "message": "نسخ",
@@ -1213,10 +1217,6 @@
   "theme.CodeBlock.copyButtonAriaLabel": {
     "message": "نسخ الشيفرة إلى الحافظة",
     "description": "The ARIA label for copy code blocks button"
-  },
-  "theme.CodeBlock.wordWrapToggle": {
-    "message": "تبديل التفاف النص",
-    "description": "The title attribute for toggle word wrapping button of code block lines"
   },
   "theme.docs.breadcrumbs.home": {
     "message": "الرئيسية",
@@ -1352,5 +1352,647 @@
   "theme.tags.tagsPageTitle": {
     "message": "الوسوم",
     "description": "The title of the tag list page"
+  },
+  "feed.pageTitle": {
+    "message": "موجز ملاحظات إصدارات Empora"
+  },
+  "home.hour.heading": {
+    "message": "ساعتك الأولى، بالترتيب"
+  },
+  "home.hour.intro": {
+    "message": "تذكر القائمة أعلاه أسماء الصفحات. وهذا هو المسار نفسه في جلسة واحدة، مع ما ينبغي أن يظهر عند كل نقطة، ليتضح مبكرًا إن كان هناك خطأ."
+  },
+  "home.hour.versions.title": {
+    "message": "قبل رفع أي ملف"
+  },
+  "home.hour.versions.body": {
+    "message": "في WordPress، افتح «الأدوات ← صحة الموقع ← معلومات» ودوّن ثلاثة إصدارات. يحتاج Empora إلى WordPress {wp} وPHP {php} وWooCommerce {wc} أو أحدث. ويرفض WordPress بنفسه أي إضافة لا يتحقق حدها الأدنى من WordPress أو PHP، ويذكر السبب، لذا يكون فشل التفعيل في الغالب مسألة إصدار."
+  },
+  "home.hour.versions.more": {
+    "message": "المتطلبات والتوافق"
+  },
+  "home.hour.upload.title": {
+    "message": "رفع ملف ZIP"
+  },
+  "home.hour.upload.body": {
+    "message": "بعد تسجيل الدخول إلى حساب Empora عبر Google، نزّل ملف ZIP من صفحة التنزيلات. وفي WordPress، انتقل إلى «الإضافات ← أضف جديد ← رفع إضافة»، واختر الملف، ثم «تنصيب الآن» ثم «تفعيل». تظهر قائمة Empora وفيها الرئيسية والوحدات والإعدادات والتقارير والخطة. ويبقى المتجر كما كان تمامًا، لأن تفعيل الإضافة لا يشغّل أي وحدة."
+  },
+  "home.hour.upload.more": {
+    "message": "التثبيت"
+  },
+  "home.hour.home.title": {
+    "message": "قراءة شاشة الرئيسية"
+  },
+  "home.hour.home.body": {
+    "message": "تعرض الرئيسية حالة الترخيص (Free أو اسم خطتك)، والوحدات المشغّلة، وبطاقات لوحة المعلومات. والبطاقة الموسومة بـ todo خطوة مطلوبة لم تكتمل بعد، وهي توصل إلى الشاشة التي تُستكمل فيها، وتتحول إلى ok بعد اكتمالها. وفي التثبيت الجديد، يُستحسن قراءة البطاقات قبل تشغيل أي شيء."
+  },
+  "home.hour.module.title": {
+    "message": "تشغيل وحدة مجانية واحدة"
+  },
+  "home.hour.module.body": {
+    "message": "انتقل إلى «Empora ← الوحدات» وشغّل «فلاتر المنتجات»، وهي من النواة المجانية. تُسجَّل خطافاتها ومسارات REST الخاصة بها فورًا. ثم افتح «Empora ← الإعدادات»، واختر علامة التبويب «فلاتر المنتجات»، وحدد أنواع الفلاتر المطلوبة (السعر أو السمة أو التصنيف أو التقييم)، ثم احفظ."
+  },
+  "home.hour.module.more": {
+    "message": "البداية السريعة في خمس دقائق"
+  },
+  "home.hour.shop.title": {
+    "message": "التحقق في المتجر"
+  },
+  "home.hour.shop.body": {
+    "message": "افتح صفحة المتجر أو صفحة تصنيف في نافذة خاصة. ينبغي أن تظهر الفلاتر وتضيّق المنتجات دون إعادة تحميل الصفحة كاملة. وإن لم يحدث ذلك، فالسببان المعتادان هما تخزين مؤقت للصفحات الكاملة يقدّم شيفرة قديمة، وقالب يستبدل قوالب WooCommerce. وتبيّن القائمة أدناه أين يُبحث عن كل منهما."
+  },
+  "home.hour.next.title": {
+    "message": "ثم إضافة الوحدة التالية"
+  },
+  "home.hour.next.body": {
+    "message": "عندما تعمل وحدة واحدة، يتأكد أن الإضافة سليمة على استضافتك. أضف الوحدة التالية بالطريقة نفسها، واحدةً تلو الأخرى، حتى يُعرف سبب أي تغيّر يطرأ على المتجر. وإن كنت قد اشتريت خطة، فصل مفتاح الترخيص الآن كما يشرح القسم الخاص بالنسختين أدناه."
+  },
+  "home.hour.next.more": {
+    "message": "إعداد الوحدات"
+  },
+  "home.fits.heading": {
+    "message": "كيف تترابط الأجزاء"
+  },
+  "home.fits.intro": {
+    "message": "ثلاثة أشياء تحمل اسم Empora، وواحد منها فقط يعمل على خادمك."
+  },
+  "home.fits.plugin.title": {
+    "message": "الإضافة، على موقعك"
+  },
+  "home.fits.plugin.body": {
+    "message": "الإضافة هي الجزء الذي يُثبَّت. وكل ميزة وحدة في سجل واحد للوحدات، فتشغيل وحدة أو إيقافها هو أن يضيف السجل خطافاتها ومساراتها وما تعرضه في المتجر أو يزيلها. وتُحفظ إعدادات كل وحدة معًا في خيار WordPress واحد، أما شاشات الإدارة فتطبيق React يتخاطب مع مسارات REST الخاصة بالإضافة تحت aiowc/v1."
+  },
+  "home.fits.account.title": {
+    "message": "حسابك، في المتصفح"
+  },
+  "home.fits.account.body": {
+    "message": "من حسابك على empora.aoneahsan.com يتم تسجيل الدخول، وتنزيل ملف ZIP، واختيار الخطة أو تغييرها، ونسخ مفاتيح الترخيص، وتحرير موقع، وتوصيل المتاجر بالنظرة العامة. وهو الحساب نفسه على الحاسوب والهاتف."
+  },
+  "home.fits.account.more": {
+    "message": "حساب Empora"
+  },
+  "home.fits.server.title": {
+    "message": "خادم التراخيص"
+  },
+  "home.fits.server.body": {
+    "message": "يصدر خادم التراخيص المفاتيح ويتحقق منها، ويجيب عن فحوص التحديث في النسخة المميزة. وهو الذي يقرر الوحدات التي يتيحها المفتاح: فالإضافة تسأل ولا تقرر. ولا تُرسل إليه طلباتك ولا عملاؤك ولا منتجاتك أبدًا."
+  },
+  "home.fits.server.more": {
+    "message": "البنية في رسم توضيحي"
+  },
+  "home.fits.outro": {
+    "message": "لا ترسل الإضافة إحصاءات استخدام ولا تقارير أخطاء. والاتصالات الوحيدة التي تجريها من تلقاء نفسها هي التحقق من الترخيص وفحص التحديثات، ولا يحدث ذلك إلا بعد إدخال مفتاح؛ وكل اتصال آخر مصدره ميزة أو تكامل شغّلته بنفسك."
+  },
+  "home.builds.heading": {
+    "message": "نسختان ومفتاح ترخيص واحد"
+  },
+  "home.builds.intro": {
+    "message": "هناك ملفا ZIP ومفتاح ترخيص واحد، والخلط بينها سبب معظم الالتباس في الأسبوع الأول."
+  },
+  "home.builds.free.title": {
+    "message": "النسخة المجانية"
+  },
+  "home.builds.free.body": {
+    "message": "فيها الوحدات المجانية وعددها {free} ولا شيء غيرها. لا تحتاج إلى مفتاح ولا تجري أي اتصال للترخيص. وإلى أن يُدرج Empora في WordPress.org، تُحدَّث برفع ملف ZIP الأحدث فوق النسخة المثبتة؛ فيستبدل WordPress ملفات الإضافة ويُبقي الإعدادات والبيانات."
+  },
+  "home.builds.premium.title": {
+    "message": "النسخة المميزة"
+  },
+  "home.builds.premium.body": {
+    "message": "فيها كل الوحدات وعددها {count}، ومعها المحدِّث الذي يعرض الإصدارات الجديدة في «لوحة التحكم ← التحديثات» كأي إضافة أخرى. ورفعها لا يشغّل شيئًا بذاته. أما الوحدات المميزة التي يمكن تشغيلها فيحددها مفتاح الترخيص وفق ما يبلّغ به خادم التراخيص، لا الملف."
+  },
+  "home.builds.connect.title": {
+    "message": "توصيل المفتاح"
+  },
+  "home.builds.connect.body": {
+    "message": "انتقل إلى «Empora ← الخطة»، والصق المفتاح في «مفتاح API»، ثم اضغط «تفعيل الترخيص». تعرض بطاقة «الترخيص» عندئذ اسم الخطة وأقصى عدد من المواقع وقائمة الاستحقاقات، وهي بالضبط الوحدات المميزة التي يتيحها هذا المفتاح. وأي وحدة مميزة غير موجودة في القائمة تبقى باهتة في شبكة الوحدات."
+  },
+  "home.builds.connect.more": {
+    "message": "تفعيل ترخيصك"
+  },
+  "home.builds.checks.title": {
+    "message": "ما يحدث بين فحص وآخر"
+  },
+  "home.builds.checks.body": {
+    "message": "تعيد الإضافة التحقق من المفتاح كل 12 ساعة تقريبًا. وإذا تعذر الوصول إلى خادم التراخيص، يحتفظ الموقع بوحداته المميزة مدة أقصاها 72 ساعة من آخر فحص ناجح، ثم يوقفها حتى يستجيب الخادم من جديد. وإذا أجاب الخادم بالرفض، لأن المفتاح حُرّر أو الخطة انتهت، تتوقف عند ذلك الفحص. ولا يشمل هذا الوحدات المجانية أبدًا، فهي تواصل العمل."
+  },
+  "home.builds.sites.title": {
+    "message": "نقل المفتاح إلى موقع آخر"
+  },
+  "home.builds.sites.body": {
+    "message": "يحتسب المفتاح كل موقع يتصل به، بما في ذلك النسخ التجريبية. ولنقله، يُحرَّر الموقع القديم أولًا: «Empora ← الخطة ← إلغاء تفعيل الترخيص» على ذلك الموقع، أو إلغاء تفعيله من قائمة المواقع المتصلة في حسابك. ثم يُوصَّل المفتاح بالموقع الجديد."
+  },
+  "home.choosing.heading": {
+    "message": "اختيار ما يُشغَّل"
+  },
+  "home.choosing.intro": {
+    "message": "تجمع شبكة الوحدات {count} وحدة حسب الجزء الذي تغيّره من المتجر. وقراءة المجموعات أسرع من قراءة القائمة كلها من أولها."
+  },
+  "home.choosing.storefront.title": {
+    "message": "واجهة المتجر والاكتشاف"
+  },
+  "home.choosing.storefront.body": {
+    "message": "الفلاتر والبحث والشارات والمقارنة وقوائم الأمنيات والمراجعات والتوصيات وترميز SEO. وخمس من الوحدات المجانية هنا، فيمكن لمتجر جديد أن ينجز الكثير في هذه المجموعة دون مفتاح."
+  },
+  "home.choosing.products.title": {
+    "message": "المنتجات ومكوناتها"
+  },
+  "home.choosing.products.body": {
+    "message": "الحجوزات والإيجارات، والحزم، والملحقات والخيارات، والحقول المخصصة، والمتغيرات، والاشتراكات، والعضويات. وهي تغيّر طريقة إعداد المنتج وشرائه، لذا يحسن تجربة كل منها على منتج تجريبي أولًا."
+  },
+  "home.choosing.pricing.title": {
+    "message": "الأسعار والعروض"
+  },
+  "home.choosing.pricing.body": {
+    "message": "التسعير الديناميكي، وقواعد الكمية، وأسعار الجملة، وأكثر من عملة، وطلبات عروض الأسعار، والمزادات. وشرائح الكمية في التسعير الديناميكي مجانية؛ أما أسعار الأدوار والأسعار المجدولة فتحتاج إلى خطة مدفوعة."
+  },
+  "home.choosing.pricing.more": {
+    "message": "التسعير الديناميكي مع مثال محلول"
+  },
+  "home.choosing.checkout.title": {
+    "message": "السلة وإتمام الطلب والطلبات"
+  },
+  "home.choosing.checkout.body": {
+    "message": "استرداد السلات المتروكة، وحقول إضافية عند إتمام الطلب، وتواريخ التسليم ومواعيده، وإتمام الطلب على خطوات، وفواتير PDF وقوائم التعبئة، والطلبات المسبقة، والمرتجعات."
+  },
+  "home.choosing.shipping.title": {
+    "message": "الشحن وتجهيز الطلبات"
+  },
+  "home.choosing.shipping.body": {
+    "message": "قواعد شحن حسب الشروط أو جدول الأسعار، وتتبع الشحنات، والشحن المباشر (Dropshipping)."
+  },
+  "home.choosing.marketing.title": {
+    "message": "التسويق والولاء"
+  },
+  "home.choosing.marketing.body": {
+    "message": "أتمتة البريد الإلكتروني، وبطاقات الهدايا، ورصيد المتجر، ونقاط المكافآت، والإحالات، والتسويق بالعمولة، والقسائم، والنوافذ المنبثقة، ومؤقتات العد التنازلي، ورسائل SMS وWhatsApp، وتسجيل الدخول عبر الشبكات الاجتماعية."
+  },
+  "home.choosing.marketing.more": {
+    "message": "بطاقات الهدايا ونقاط المكافآت"
+  },
+  "home.choosing.operations.title": {
+    "message": "المخزون والمكتب الخلفي"
+  },
+  "home.choosing.operations.body": {
+    "message": "المخزون، والتقارير، والضرائب، وإشعارات العودة إلى المخزون وقوائم الانتظار، والباركود ورموز SKU، والتعديل بالجملة، واستيراد المنتجات وتصديرها، ومحدد مواقع المتاجر، وإدارة البائعين."
+  },
+  "home.choosing.integrations.title": {
+    "message": "خدمات أخرى"
+  },
+  "home.choosing.integrations.body": {
+    "message": "قوائم Google وموجزات التسوق، وInstagram، وKlaviyo، وSquare، والدردشة المباشرة، وروابط Amazon التسويقية، ومركز المدفوعات. ويبقى كل منها متوقفًا حتى يُشغَّل وتُضاف مفاتيحك الخاصة لتلك الخدمة."
+  },
+  "home.choosing.outro": {
+    "message": "ابدأ بأصغر مجموعة تنجز عملًا حقيقيًا واحدًا في متجرك، وأكمل إعداداتها، وتحقق منها في واجهة المتجر، ثم أضف التالية. وتسرد صفحة كل وحدة إعداداتها وقيمها الافتراضية ومسارات REST التي تسجلها والجداول التي تنشئها، ليظهر ما تضيفه الوحدة إلى WordPress قبل تشغيلها."
+  },
+  "home.live.heading": {
+    "message": "قبل افتتاح المتجر"
+  },
+  "home.live.intro": {
+    "message": "مراجعة قصيرة قبل وصول العملاء توفّر أول رسالة دعم. ويستغرق كل فحص دقيقة أو دقيقتين."
+  },
+  "home.live.todo.title": {
+    "message": "لا todo متبقية"
+  },
+  "home.live.todo.body": {
+    "message": "كل عنصر في بطاقات لوحة المعلومات يعرض ok. وعلامة todo خطوة مطلوبة لوحدة مشغّلة، وقد لا تعمل تلك الوحدة كما ينبغي حتى تكتمل."
+  },
+  "home.live.shopper.title": {
+    "message": "كما يراه المتسوق"
+  },
+  "home.live.shopper.body": {
+    "message": "افتح في نافذة خاصة كل صفحة تغيّرها وحدة مشغّلة، وتابع حتى تأكيد الطلب بطلب تجريبي. فعرض المسؤول يخفي ما يراه المتسوق غير المسجل."
+  },
+  "home.live.cache.title": {
+    "message": "التخزين المؤقت يعرف ما يتخطاه"
+  },
+  "home.live.cache.body": {
+    "message": "إن كان في الموقع تخزين مؤقت للصفحات الكاملة، فاستثنِ طلبات AJAX التي تستخدمها الوحدات، مثل طلب فلاتر المنتجات، حتى لا تصل المتسوقين شيفرة الأمس."
+  },
+  "home.live.licence.title": {
+    "message": "الترخيص الصحيح على الموقع الصحيح"
+  },
+  "home.live.licence.body": {
+    "message": "في الخطة المدفوعة، تعرض بطاقة «الترخيص» في «Empora ← الخطة» الخطة وقائمة الاستحقاقات المتوقعة، ولا يبقى المفتاح متصلًا بنسخة تجريبية لم تعد لازمة."
+  },
+  "home.map.heading": {
+    "message": "عندما يبدو شيء ما خاطئًا"
+  },
+  "home.map.intro": {
+    "message": "ابحث عن العَرَض، وأجرِ الفحص الأول، ثم اتبع الرابط إن لم يكفِ ذلك."
+  },
+  "home.map.menu.title": {
+    "message": "لا توجد قائمة Empora"
+  },
+  "home.map.menu.body": {
+    "message": "تحقق من أن WooCommerce مثبّت ومفعّل، ثم قارن PHP وWordPress بالحد الأدنى. فإن كانا سليمين، فابحث في سجل أخطاء الخادم عن خطأ فادح من إضافة أخرى."
+  },
+  "home.map.menu.more": {
+    "message": "لا توجد قائمة Empora"
+  },
+  "home.map.woo.title": {
+    "message": "يعرض Empora إشعارًا عن WooCommerce"
+  },
+  "home.map.woo.body": {
+    "message": "WooCommerce غير موجود أو متوقف أو أقدم من {wc}، لذا بقي Empora خاملًا عن قصد. ثبّت WooCommerce أو حدّثه، فيختفي الإشعار عند تحميل صفحة الإدارة التالية."
+  },
+  "home.map.woo.more": {
+    "message": "إذا تعثر التثبيت"
+  },
+  "home.map.greyed.title": {
+    "message": "وحدة مميزة تظهر باهتة"
+  },
+  "home.map.greyed.body": {
+    "message": "افتح «Empora ← الخطة» واقرأ قائمة الاستحقاقات. فالوحدات الواردة فيها وحدها يمكن تشغيلها. وإن كانت الخطة قد تغيّرت للتو، فأعد تحميل شاشة الخطة لتُجلب القائمة من جديد."
+  },
+  "home.map.greyed.more": {
+    "message": "الوحدات الباهتة"
+  },
+  "home.map.licence.title": {
+    "message": "مفتاح الترخيص لا يتصل"
+  },
+  "home.map.licence.body": {
+    "message": "توضح الرسالة أي الأمور الثلاثة هو السبب. مفتاح ترخيص غير صالح: خطأ في الكتابة أو مفتاح من حساب آخر، فانسخه من حسابك مجددًا. بلغ الترخيص حد المواقع: كل مواقع الخطة مستخدمة، فحرّر موقعًا أو انتقل إلى خطة أعلى. فشل الطلب أو انتهت المهلة: خادمك لا يصل إلى empora-api.aoneahsan.com عبر HTTPS، ويمكن لشركة الاستضافة السماح بذلك."
+  },
+  "home.map.licence.more": {
+    "message": "رسائل الترخيص وحلولها"
+  },
+  "home.map.todo.title": {
+    "message": "علامة todo لا تختفي"
+  },
+  "home.map.todo.body": {
+    "message": "افتح البطاقة. فهي توصل إلى الشاشة المقصودة: خطوة في الإعداد الأولي أو ثابت أمني أو مفتاح تكامل. ويتحول العنصر إلى ok بعد إنجاز الخطوة التي يفحصها."
+  },
+  "home.map.todo.more": {
+    "message": "بطاقات لوحة المعلومات"
+  },
+  "home.map.storefront.title": {
+    "message": "ميزة لا تظهر في المتجر"
+  },
+  "home.map.storefront.body": {
+    "message": "تحقق من أن الوحدة مشغّلة في شبكة الوحدات وأن علامة تبويبها في الإعدادات محفوظة. ثم استبعد تخزينًا مؤقتًا للصفحات الكاملة يقدّم شيفرة قديمة، وقالبًا يستبدل قوالب WooCommerce."
+  },
+  "home.map.storefront.more": {
+    "message": "ميزات واجهة المتجر"
+  },
+  "home.map.stale.title": {
+    "message": "إعداد محفوظ بلا أثر"
+  },
+  "home.map.stale.body": {
+    "message": "امسح ذاكرة الصفحات وذاكرة الكائنات المؤقتتين، وأعد تحميل لوحة الإدارة تحميلًا كاملًا، ثم افتح الإعدادات من جديد."
+  },
+  "home.map.integration.title": {
+    "message": "تكامل لا يُزامن"
+  },
+  "home.map.integration.body": {
+    "message": "تحقق من المفاتيح في علامة تبويب تلك الوحدة في الإعدادات، ومن أن خادمك يصل إلى المزوّد عبر HTTPS. وتسرد صفحة الخصوصية عنوان كل مزوّد."
+  },
+  "home.map.integration.more": {
+    "message": "الخصوصية والتعامل مع البيانات"
+  },
+  "home.map.outro": {
+    "message": "إن لم ينطبق شيء من هذا، ففي صفحة حل المشكلات القائمة الكاملة، وتوضح صفحة الدعم إلى أين تُكتب الرسالة وما الذي تتضمنه، ليكون الرد الأول نافعًا."
+  },
+  "home.upkeep.heading": {
+    "message": "التحديثات والاختبار والإزالة"
+  },
+  "home.upkeep.intro": {
+    "message": "كل ما هنا يُبقي بياناتك إلا إذا ذكرت خطوة خلاف ذلك، ومفتاح واحد فقط يذكر خلاف ذلك."
+  },
+  "home.upkeep.premium.title": {
+    "message": "تحديث النسخة المميزة"
+  },
+  "home.upkeep.premium.body": {
+    "message": "يسأل المحدِّث خادم التراخيص عن الإصدارات الجديدة ويعرضها في «لوحة التحكم ← التحديثات» إلى جانب تحديثات الإضافات الأخرى. ويلزم ترخيص متصل لرؤيتها. وكل إصدار مشروح في سجل التغييرات، وله موجز RSS."
+  },
+  "home.upkeep.premium.more": {
+    "message": "سجل التغييرات"
+  },
+  "home.upkeep.free.title": {
+    "message": "تحديث النسخة المجانية"
+  },
+  "home.upkeep.free.body": {
+    "message": "نزّل ملف ZIP الأحدث وارفعه عبر «الإضافات ← أضف جديد ← رفع إضافة». يسأل WordPress عن استبدال النسخة المثبتة؛ والاستبدال يغيّر ملفات الإضافة ويُبقي كل إعداد وسجل."
+  },
+  "home.upkeep.deactivate.title": {
+    "message": "إيقافها من أجل اختبار"
+  },
+  "home.upkeep.deactivate.body": {
+    "message": "إلغاء تفعيل الإضافة يوقف وحداتها ولا يمس البيانات، فهو طريقة آمنة لمعرفة إن كان لـ Empora صلة بتعارض بين إضافتين. وعند تفعيلها مجددًا تكون البيانات في مكانها."
+  },
+  "home.upkeep.delete.title": {
+    "message": "إزالتها نهائيًا"
+  },
+  "home.upkeep.delete.body": {
+    "message": "حذف الإضافة يُبقي إعداداتها وبيانات وحداتها، إلا إذا كان خيار «حذف كل بيانات Empora عند إلغاء التثبيت» مشغّلًا في «Empora ← بطاقات لوحة المعلومات». وعند تشغيله، يزيل إلغاء التثبيت البيانات نهائيًا، لذا يلزم تصدير ما يُراد الاحتفاظ به أولًا."
+  },
+  "home.upkeep.delete.more": {
+    "message": "إلغاء التثبيت"
+  },
+  "home.upkeep.leaving.title": {
+    "message": "إغلاق موقع أو نقله"
+  },
+  "home.upkeep.leaving.body": {
+    "message": "حرّر مكانه في الترخيص أولًا عبر «إلغاء تفعيل الترخيص»، ليكون المفتاح متاحًا للموقع التالي. وإن كان الموقع قد زال، فألغِ تفعيله من قائمة المواقع المتصلة في حسابك."
+  },
+  "home.glossary.heading": {
+    "message": "كلمات تستخدمها هذه الصفحات"
+  },
+  "home.glossary.intro": {
+    "message": "لكل كلمة من هذه معنى واحد في كل الوثائق، وتستخدم شاشات الإضافة الكلمات نفسها."
+  },
+  "home.glossary.freeCore.term": {
+    "message": "النواة المجانية"
+  },
+  "home.glossary.freeCore.body": {
+    "message": "الوحدات التي تعمل دون مفتاح ترخيص، وعددها {free}، على أي موقع ودون تاريخ انتهاء."
+  },
+  "home.glossary.premium.term": {
+    "message": "النسخة المميزة"
+  },
+  "home.glossary.premium.body": {
+    "message": "ملف ZIP للخطط المدفوعة. فيه كل الوحدات والمحدِّث، والترخيص هو الذي يقرر أي الوحدات تعمل."
+  },
+  "home.glossary.key.term": {
+    "message": "مفتاح الترخيص"
+  },
+  "home.glossary.key.body": {
+    "message": "المفتاح الموجود في حسابك والذي يربط موقعًا بخطة مدفوعة. ويُدخل في «مفتاح API» ضمن «Empora ← الخطة»."
+  },
+  "home.glossary.entitlements.term": {
+    "message": "قائمة الاستحقاقات"
+  },
+  "home.glossary.entitlements.body": {
+    "message": "الوحدات المميزة التي يتيحها المفتاح، كما يبلّغ بها خادم التراخيص، وتظهر في شاشة الخطة."
+  },
+  "home.glossary.slot.term": {
+    "message": "مكان الموقع"
+  },
+  "home.glossary.slot.body": {
+    "message": "موضع واحد في الترخيص. توصيل موقع يشغل مكانًا، و«إلغاء تفعيل الترخيص» يعيده."
+  },
+  "home.glossary.grid.term": {
+    "message": "شبكة الوحدات"
+  },
+  "home.glossary.grid.body": {
+    "message": "شاشة «Empora ← الوحدات»، حيث لكل وحدة مفتاح تشغيل وإيقاف خاص بها، مجمّعةً حسب الفئة."
+  },
+  "home.glossary.cards.term": {
+    "message": "بطاقات لوحة المعلومات"
+  },
+  "home.glossary.cards.body": {
+    "message": "فحوص إعداد الإضافة، وتظهر أيضًا في لوحة تحكم WordPress. وكل عنصر إما ok وإما todo، وتوصل علامة todo إلى الشاشة التي تُستكمل فيها."
+  },
+  "home.glossary.dormant.term": {
+    "message": "خامل"
+  },
+  "home.glossary.dormant.body": {
+    "message": "ما يفعله Empora عند غياب WooCommerce أو قِدم إصداره: لا يحمّل أي وحدة ويعرض إشعارًا واحدًا في لوحة الإدارة، ليواصل المتجر العمل."
+  },
+  "home.glossary.hpos.term": {
+    "message": "HPOS"
+  },
+  "home.glossary.hpos.body": {
+    "message": "تخزين الطلبات عالي الأداء في WooCommerce. ويعلن Empora توافقه معه، ويظهر ذلك في «WooCommerce ← الحالة»."
+  },
+  "home.glossary.moduleKey.term": {
+    "message": "مفتاح الوحدة"
+  },
+  "home.glossary.moduleKey.body": {
+    "message": "الاسم القصير للوحدة في الشيفرة وفي الجدول المرجعي، مثل product_filters أو wishlist."
+  },
+  "home.dev.heading": {
+    "message": "للتطوير على Empora"
+  },
+  "home.dev.intro": {
+    "message": "هناك طبقتان للعمل معهما. داخل WordPress، تسجل كل وحدة مسارات REST الخاصة بها تحت aiowc/v1، وتسردها صفحتها المرجعية إلى جانب الإعدادات التي تقرؤها. وخارج WordPress، يمكن الوصول إلى حساب Empora بمفتاح وصول والواجهة البرمجية، أو بمساعد مثل Claude أو ChatGPT، أو عبر Webhook إلى خادمك، في كل الخطط، ومنها المجانية."
+  },
+  "home.dev.scope": {
+    "message": "ولا تصل أدوات الحساب هذه إلا إلى الأجزاء المحددة: التراخيص والمواقع والخطة والفوترة واتصالات المتاجر. ولا يصل أي منها إلى متجرك ولا متسوقيه ولا طلباته."
+  },
+  "home.map.link.all": {
+    "message": "حل المشكلات كاملًا"
+  },
+  "home.map.link.support": {
+    "message": "الدعم والتواصل"
+  },
+  "home.dev.link.index": {
+    "message": "Empora للمطورين"
+  },
+  "home.dev.link.rest": {
+    "message": "واجهة REST البرمجية للإضافة"
+  },
+  "home.dev.link.licence": {
+    "message": "واجهة الترخيص البرمجية"
+  },
+  "home.dev.link.webhooks": {
+    "message": "Webhooks"
+  },
+  "home.start.versions.label": {
+    "message": "التحقق من الإصدارات"
+  },
+  "home.start.versions.text": {
+    "message": "لكل من WordPress وWooCommerce وPHP حد أدنى، ويرفض WordPress الإضافة إن كان دون حدّه."
+  },
+  "home.start.install.label": {
+    "message": "رفع الإضافة وتفعيلها"
+  },
+  "home.start.install.text": {
+    "message": "يستغرق ذلك نحو دقيقتين على موقع يعمل عليه WooCommerce."
+  },
+  "home.start.first.label": {
+    "message": "تشغيل أول وحدة"
+  },
+  "home.start.first.text": {
+    "message": "تستخدم البداية السريعة فلاتر المنتجات المجانية، وتنتهي على صفحة متجرك."
+  },
+  "home.start.licence.label": {
+    "message": "إضافة مفتاح الترخيص"
+  },
+  "home.start.licence.text": {
+    "message": "فقط عند شراء خطة. ويُدخل المفتاح ضمن «Empora ← الخطة»."
+  },
+  "home.start.settings.label": {
+    "message": "إكمال إعدادات كل وحدة"
+  },
+  "home.start.settings.text": {
+    "message": "كل ما بقي موسومًا بـ «todo» يوصل إلى الشاشة التي يُستكمل فيها."
+  },
+  "home.guides.reference.label": {
+    "message": "كل وحدة وأدنى خطة لها"
+  },
+  "home.guides.reference.text": {
+    "message": "جدول قابل للبحث، ووراء كل اسم صفحة."
+  },
+  "home.guides.filters.label": {
+    "message": "إعداد فلاتر المنتجات"
+  },
+  "home.guides.filters.text": {
+    "message": "تمكين المتسوقين من تضييق التصنيف حسب السعر أو السمة أو التقييم دون إعادة تحميل الصفحة."
+  },
+  "home.guides.pricing.label": {
+    "message": "خصم لمن يشتري أكثر"
+  },
+  "home.guides.pricing.text": {
+    "message": "شرائح كمية في الخطة المجانية، وأسعار حسب الدور أو مجدولة في خطة مدفوعة، مع مثال محلول."
+  },
+  "home.guides.reviews.label": {
+    "message": "المراجعات وقوائم الأمنيات والمقارنة"
+  },
+  "home.guides.reviews.text": {
+    "message": "ثلاث وحدات مجانية تعمل على صفحات المنتجات نفسها."
+  },
+  "home.guides.giftCards.label": {
+    "message": "بطاقات الهدايا ونقاط المكافآت"
+  },
+  "home.guides.giftCards.text": {
+    "message": "بيع رصيد ومنح نقاط، وتمكين العميل من إنفاق أيٍّ منهما عند إتمام الطلب."
+  },
+  "home.guides.importExport.label": {
+    "message": "نقل المنتجات بين المتاجر"
+  },
+  "home.guides.importExport.text": {
+    "message": "الأعمدة التي يحملها ملف CSV أو XML في كل خطة، وكيفية كتابة الأصعب منها."
+  },
+  "home.guides.account.label": {
+    "message": "التعرف على حسابك"
+  },
+  "home.guides.account.text": {
+    "message": "مفاتيح الترخيص والتنزيلات والمتاجر المتصلة والفوترة، صفحة بصفحة."
+  },
+  "home.guides.privacy.label": {
+    "message": "ما الذي يغادر موقعك"
+  },
+  "home.guides.privacy.text": {
+    "message": "كل عنوان يمكن أن تتصل به الإضافة، ومتى تتصل به، وما ترسله."
+  },
+  "home.guides.api.label": {
+    "message": "قراءة حسابك من برنامج نصي"
+  },
+  "home.guides.api.text": {
+    "message": "التراخيص والمواقع المفعّلة واتصالات المتاجر عبر واجهة Empora البرمجية."
+  },
+  "home.guides.trouble.label": {
+    "message": "إصلاح وحدة لا تظهر"
+  },
+  "home.guides.trouble.text": {
+    "message": "قائمة غير موجودة، وترخيص مرفوض، وتخزين مؤقت قديم، وبقية الأسباب المعتادة."
+  },
+  "home.faq.file.question": {
+    "message": "أين يوجد ملف الإضافة؟"
+  },
+  "home.faq.file.answer": {
+    "message": "في صفحة التنزيلات ضمن حساب Empora، ويُفتح الحساب مجانًا عبر Google. ولن يعثر عليها البحث من داخل WordPress، لأنها ليست بعد في دليل WordPress.org، بل يُرفع ملف ZIP."
+  },
+  "home.faq.file.more": {
+    "message": "التثبيت خطوة بخطوة"
+  },
+  "home.faq.activate.question": {
+    "message": "هل يتغير شكل متجري بعد التفعيل؟"
+  },
+  "home.faq.activate.answer": {
+    "message": "لا. يضيف التفعيل قائمة Empora إلى لوحة الإدارة. ولا يرى المتسوقون شيئًا جديدًا إلا بعد تشغيل وحدة، وإيقافها من جديد يُبقي بياناتها."
+  },
+  "home.faq.activate.more": {
+    "message": "كيف يعمل تشغيل الوحدة"
+  },
+  "home.faq.staging.question": {
+    "message": "هل يمكن تجربته على موقع تجريبي أولًا؟"
+  },
+  "home.faq.staging.answer": {
+    "message": "نعم، وهي فكرة جيدة. لا تحتاج الوحدات المجانية هناك إلى ترخيص. ويعمل المفتاح المدفوع على الموقع التجريبي أيضًا، لكنه يشغل أحد مواقع خطتك حتى يُلغى تفعيله."
+  },
+  "home.faq.staging.more": {
+    "message": "حدود المواقع ونقل الترخيص"
+  },
+  "home.faq.plan.question": {
+    "message": "كيف تُعرف الخطة التي تحتاج إليها الوحدة؟"
+  },
+  "home.faq.plan.answer": {
+    "message": "ابحث عنها في مرجع الوحدات واقرأ عمود «أدنى خطة». وكل خطة أعلى منها تتضمن الوحدة أيضًا."
+  },
+  "home.faq.plan.more": {
+    "message": "فتح مرجع الوحدات"
+  },
+  "home.faq.wrong.question": {
+    "message": "هناك عطل. ما الذي ينبغي إرساله؟"
+  },
+  "home.faq.wrong.answer": {
+    "message": "الخطوات المتبعة، وما حدث، ومفتاح الوحدة، وإصدارات WordPress وWooCommerce وPHP وEmpora، وأي نص خطأ منسوخًا كاملًا. ويُذكر هل يستمر العطل بعد إيقاف الإضافات الأخرى."
+  },
+  "home.faq.wrong.more": {
+    "message": "إلى أين تُكتب الرسالة وما الذي تتضمنه"
+  },
+  "aboutDeveloper.description": {
+    "message": "بنى Ahsan Mahmood إضافة Empora ليعمل متجر WooCommerce بإضافة واحدة بدلًا من عشرات الإضافات، لكل منها ترخيصها وتحديثاتها. وهذه قصة نشأتها."
+  },
+  "apps.pageTitle": {
+    "message": "الحصول على Empora: لوحة التحكم والوثائق"
+  },
+  "ecosystem.pageDescription": {
+    "message": "Empora أحد المنتجات التي يبنيها Ahsan Mahmood في Zaions. وهذه بقية المنتجات، لكل منها سطر موجّه إلى من يدير موقع متجر، وصفحة تشرح ما يفعله."
+  },
+  "home.heading": {
+    "message": "وثائق Empora for WooCommerce"
+  },
+  "home.definition": {
+    "message": "Empora for WooCommerce إضافة WordPress تجمع {count} وحدة للمتجر في مكان واحد، منها {free} مجانية، فيشغّل متجر WooCommerce الوحدات التي يحتاج إليها بدلًا من تثبيت عشرين إضافة."
+  },
+  "home.lead": {
+    "message": "تشرح هذه الصفحات كيفية تثبيتها واختيار الوحدات وتشغيل كل منها في متجرك."
+  },
+  "home.intro.title": {
+    "message": "ما الذي يجري إعداده"
+  },
+  "home.intro.reader.link": {
+    "message": "صفحة خاصة بها"
+  },
+  "home.intro.before.plans": {
+    "message": "الخطط والأسعار"
+  },
+  "home.intro.before.apps": {
+    "message": "كل أماكن الحصول عليه"
+  },
+  "home.intro.before.compare": {
+    "message": "صفحات المقارنة"
+  },
+  "home.start.title": {
+    "message": "البداية من هنا"
+  },
+  "home.guides.title": {
+    "message": "الأدلة الأكثر قراءة"
+  },
+  "home.faq.title": {
+    "message": "قبل التثبيت"
+  },
+  "home.title": {
+    "message": "تثبيت Empora for WooCommerce وإعداده"
+  },
+  "home.description": {
+    "message": "إعداد Empora for WooCommerce: تثبيت الإضافة، وتشغيل وحدة، وإضافة مفتاح ترخيص، والاطلاع على إعدادات كل الوحدات وعددها {count}، المجانية والمدفوعة، واحدةً واحدة."
+  },
+  "home.intro.plugin": {
+    "message": "{product} إضافة WordPress واحدة فيها {count} وحدة للمتجر، من فلاتر المنتجات وقوائم الأمنيات إلى قواعد الشحن والاشتراكات والفواتير. تُشغَّل الوحدات المطلوبة، ولا يحمّل الباقي شيئًا. وعدد الوحدات المجانية {free}، وتعمل دون ترخيص بلا حد زمني. أما الوحدات الأخرى، وعددها {paid}، فتأتي مع خطة مدفوعة."
+  },
+  "home.intro.reader": {
+    "message": "هذه الصفحات لمن يتولى الإعداد: صاحب المتجر أو مطوّر أو وكالة. ولكل وحدة {reference}، فيها إعداداتها وقيمها الافتراضية والمسارات التي تضيفها إلى WordPress والجداول التي تنشئها. وحيث تحفظ وحدة إعدادًا لا تستخدمه بعد، تذكر صفحتها ذلك، ويحسن الاطلاع عليه قبل وعد أي عميل بالميزة."
+  },
+  "home.intro.before": {
+    "message": "أمران ينبغي معرفتهما أولًا. يجب أن يكون WooCommerce مفعّلًا قبل Empora. وتبقى طلباتك وعملاؤك في قاعدة بيانات WordPress الخاصة بك، إلا إذا شُغّلت وحدة مهمتها إرسالهم إلى خدمة أخرى. في موقع المنتج {plans}، وتسرد صفحة هنا {apps}، وعند الانتقال من إضافة أخرى تكون البداية من {compare}."
+  },
+  "home.updated": {
+    "message": "آخر تحديث في {date} من {team}."
+  },
+  "sitemap.products.tag": {
+    "message": "zaions"
+  },
+  "sitemap.products.name": {
+    "message": "منتجات من Zaions"
+  },
+  "sitemap.products.blurb": {
+    "message": "صفحة لكل منتج، مكتوبة من منظور من يدير موقع متجر."
+  },
+  "sitemap.pageTitle": {
+    "message": "خريطة موقع وثائق Empora"
   }
 }

@@ -1,5 +1,6 @@
 ---
 title: A sua conta do Empora, redesenhada e feita para o celular
+title_meta: "Sua conta do Empora, feita para o celular"
 description: A conta do Empora tem um visual novo em todas as páginas e, no celular, agora funciona como um aplicativo, com uma barra inferior para Visão geral, Licenças, Lojas, Rascunhos com IA e Mais.
 slug: your-account-on-a-phone-2026-10-29
 authors:

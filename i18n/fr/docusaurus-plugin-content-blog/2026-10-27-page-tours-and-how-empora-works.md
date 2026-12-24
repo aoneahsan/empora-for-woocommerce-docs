@@ -1,5 +1,6 @@
 ---
 title: "Des visites guidées dans votre compte, et la présentation Comment fonctionne Empora"
+title_meta: "Visites guidées et Comment fonctionne Empora"
 description: "Vue d’ensemble, Licence, Boutiques, Facturation et Paramètres ont désormais une visite guidée, derrière un bouton à icône de carte dans l’en-tête, et Comment fonctionne Empora montre six écrans du compte, une étape à la fois."
 slug: page-tours-and-how-empora-works-2026-10-27
 authors:

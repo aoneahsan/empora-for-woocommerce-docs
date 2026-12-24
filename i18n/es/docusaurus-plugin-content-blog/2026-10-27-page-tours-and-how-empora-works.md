@@ -1,5 +1,6 @@
 ---
 title: Recorridos por las páginas de su cuenta y el recorrido Cómo funciona Empora
+title_meta: "Recorridos y Cómo funciona Empora"
 description: Resumen, Licencia, Tiendas, Facturación y Ajustes ahora tienen un recorrido detrás de un botón de mapa en el encabezado, y Cómo funciona Empora muestra seis pantallas de la cuenta, un paso a la vez.
 slug: page-tours-and-how-empora-works-2026-10-27
 authors:

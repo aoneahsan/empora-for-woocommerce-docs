@@ -1,5 +1,6 @@
 ---
 title: "Un écran de mise à jour, et des politiques fidèles à ce que fait Empora"
+title_meta: "Écran de mise à jour et politiques corrigées"
 description: "Empora peut désormais vous demander de mettre à jour quand un correctif compte. La Politique de confidentialité et la Politique relative aux cookies ont été corrigées d’après le code, et la mesure de l’utilisation est désormais annoncée une fois, en bas de votre première visite."
 slug: update-screen-and-corrected-policies-2026-11-06
 authors:

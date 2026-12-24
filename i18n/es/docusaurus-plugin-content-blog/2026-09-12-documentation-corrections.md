@@ -1,5 +1,6 @@
 ---
 title: "Correcciones en la documentación: los 78 módulos y los nuevos límites de los planes"
+title_meta: "Documentación corregida y límites de los planes"
 description: La documentación decía que tres módulos no estaban disponibles en 1.0 cuando ya se podían activar. Eso se corrigió en todo el sitio, junto con los límites de registros de los planes Free, Starter y Professional.
 slug: documentation-corrections-2026-09-12
 authors:

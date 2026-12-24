@@ -1,5 +1,6 @@
 ---
 title: "Autres applications et connexion à double authentification"
+title_meta: "Autres applications et double authentification"
 description: "Votre compte Empora est désormais accessible par des clés d’accès, par Claude et ChatGPT, et par des webhooks, chacun limité à ce que vous cochez, et il peut vous demander un code depuis votre téléphone à la connexion."
 slug: other-apps-and-two-factor-2026-11-21
 authors:

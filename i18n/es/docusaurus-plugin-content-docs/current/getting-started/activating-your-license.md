@@ -54,7 +54,7 @@ Vea la [referencia de la API de licencias](/reference/license-api) para el contr
 
 Puede conectar una licencia a varios sitios, hasta el límite del plan. Para liberar un lugar:
 
-- **Desde WordPress:** **Empora → Plan → Desactivar licencia** en el sitio que quiere liberar.
+- **Desde WordPress:** **Empora → Plan → Desconectar licencia** en el sitio que quiere liberar.
 - **Desde su cuenta:** [empora.aoneahsan.com/dashboard/license](https://empora.aoneahsan.com/dashboard/license) → desactive un sitio de la lista de sitios conectados.
 
 ## Problemas al activar {#troubleshooting-activation}

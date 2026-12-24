@@ -54,7 +54,7 @@ import PlanTable from '@site/src/components/PlanTable';
 
 ایک لائسنس پلان کی حد تک کئی سائٹس سے جوڑا جا سکتا ہے۔ جگہ خالی کرنے کے لیے:
 
-- **WordPress سے:** جس سائٹ کو آزاد کرنا ہو، اس پر **⁦Empora⁩ ← پلان ← غیر فعال کریں**۔
+- **WordPress سے:** جس سائٹ کو آزاد کرنا ہو، اس پر **⁦Empora⁩ ← پلان ← لائسنس کا کنکشن ختم کریں**۔
 - **اپنے اکاؤنٹ سے:** [empora.aoneahsan.com/dashboard/license](https://empora.aoneahsan.com/dashboard/license) ← جڑی ہوئی سائٹس کی فہرست سے کوئی سائٹ غیر فعال کریں۔
 
 ## فعال کرنے کے مسائل کا حل {#troubleshooting-activation}

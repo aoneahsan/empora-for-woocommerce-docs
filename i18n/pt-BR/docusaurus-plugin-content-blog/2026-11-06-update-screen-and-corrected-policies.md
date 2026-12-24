@@ -1,5 +1,6 @@
 ---
 title: Uma tela de atualização e políticas que correspondem ao que o Empora faz
+title_meta: "Tela de atualização e políticas corrigidas"
 description: O Empora agora pode pedir que você atualize quando uma correção é importante. A Política de Privacidade e a Política de Cookies foram corrigidas com base no código, e a contagem de uso agora é informada uma vez, no rodapé da sua primeira visita.
 slug: update-screen-and-corrected-policies-2026-11-06
 authors:

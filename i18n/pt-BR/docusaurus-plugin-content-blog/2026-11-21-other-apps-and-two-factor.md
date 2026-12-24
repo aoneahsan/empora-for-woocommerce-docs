@@ -1,5 +1,6 @@
 ---
 title: Outros aplicativos e login com verificação em duas etapas
+title_meta: "Outros aplicativos e login em duas etapas"
 description: A sua conta do Empora agora pode ser acessada por chaves de acesso, pelo Claude e pelo ChatGPT, e por webhooks, cada um só para o que você marcar, e pode pedir um código do seu celular no login.
 slug: other-apps-and-two-factor-2026-11-21
 authors:

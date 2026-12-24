@@ -1,5 +1,6 @@
 ---
 title: Contenido de los paquetes, pagar con saldo en el bloque de pago y pedidos pagados de más
+title_meta: "Contenido de los paquetes y pago con saldo"
 description: El editor de paquetes ahora arma el contenido de un paquete y dónde se muestra, los clientes pueden pagar con saldo de tienda y monedero en el bloque de pago, y un pedido editado para cobrar menos puede devolver la diferencia.
 slug: bundle-contents-and-checkout-balance-2026-10-26
 authors:

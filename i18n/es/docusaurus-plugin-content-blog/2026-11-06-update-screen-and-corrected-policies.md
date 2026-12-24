@@ -1,5 +1,6 @@
 ---
 title: Una pantalla de actualización y políticas que coinciden con lo que hace Empora
+title_meta: "Pantalla de actualización y políticas corregidas"
 description: Empora ahora puede pedirle que actualice cuando una corrección es importante. La Política de privacidad y la Política de cookies se corrigieron comparándolas con el código, y el conteo de uso ahora se informa una sola vez al pie de su primera visita.
 slug: update-screen-and-corrected-policies-2026-11-06
 authors:

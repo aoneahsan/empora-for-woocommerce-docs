@@ -1,5 +1,6 @@
 ---
 title: Os convites para os tours seguem a sua conta, e Como o Empora funciona na página inicial
+title_meta: "Os convites para os tours seguem a sua conta"
 description: A linha que oferece o tour agora aparece uma vez para a sua conta, em todos os dispositivos, e a página inicial leva direto à apresentação Como o Empora funciona.
 slug: tour-hints-follow-your-account-2026-10-28
 authors:

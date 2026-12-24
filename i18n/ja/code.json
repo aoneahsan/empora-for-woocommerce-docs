@@ -259,46 +259,6 @@
   "sitemap.search.none": {
     "message": "検索に一致するページはありません。"
   },
-  "feed.files.rss": {
-    "message": "RSS 2.0 形式です。このアドレスを、お使いのフィードリーダーに貼り付けてください。"
-  },
-  "feed.files.atom": {
-    "message": "同じリリース情報の Atom フィードです。"
-  },
-  "feed.files.json": {
-    "message": "同じリリース情報の JSON Feed です。"
-  },
-  "feed.files.posts": {
-    "message": "記事の RSS フィードです。"
-  },
-  "feed.title": {
-    "message": "フィード"
-  },
-  "feed.description": {
-    "message": "Empora for WooCommerce のすべてのリリースノートを新しい順に掲載しています。購読できる RSS、Atom、JSON のフィードもあります。"
-  },
-  "feed.lede": {
-    "message": "Empora for WooCommerce のすべてのリリースノートを、新しい順に掲載しています。下のフィードを購読すれば、見に来なくても新しいバージョンがわかります。"
-  },
-  "feed.subscribe": {
-    "message": "購読"
-  },
-  "feed.posts": {
-    "message": "記事"
-  },
-  "feed.releases": {
-    "message": "リリース（{count}）",
-    "description": "{count} is the number of release notes"
-  },
-  "feed.category.release": {
-    "message": "リリース"
-  },
-  "feed.category.documentation": {
-    "message": "ドキュメント"
-  },
-  "feed.category.modules": {
-    "message": "モジュール"
-  },
   "ui.link.opensInNewTab": {
     "message": "（新しいタブで開きます）"
   },
@@ -371,9 +331,45 @@
   "ecosystem.slideLabel": {
     "message": "{current} / {total}：{name}"
   },
-  "languageSwitch.footer.prefix": {
-    "message": "言語：",
-    "description": "Read aloud before the current language on the footer language button"
+  "feed.files.rss": {
+    "message": "RSS 2.0 形式です。このアドレスを、お使いのフィードリーダーに貼り付けてください。"
+  },
+  "feed.files.atom": {
+    "message": "同じリリース情報の Atom フィードです。"
+  },
+  "feed.files.json": {
+    "message": "同じリリース情報の JSON Feed です。"
+  },
+  "feed.files.posts": {
+    "message": "記事の RSS フィードです。"
+  },
+  "feed.title": {
+    "message": "フィード"
+  },
+  "feed.description": {
+    "message": "Empora for WooCommerce のすべてのリリースノートを新しい順に掲載しています。購読できる RSS、Atom、JSON のフィードもあります。"
+  },
+  "feed.lede": {
+    "message": "Empora for WooCommerce のすべてのリリースノートを、新しい順に掲載しています。下のフィードを購読すれば、見に来なくても新しいバージョンがわかります。"
+  },
+  "feed.subscribe": {
+    "message": "購読"
+  },
+  "feed.posts": {
+    "message": "記事"
+  },
+  "feed.releases": {
+    "message": "リリース（{count}）",
+    "description": "{count} is the number of release notes"
+  },
+  "feed.category.release": {
+    "message": "リリース"
+  },
+  "feed.category.documentation": {
+    "message": "ドキュメント"
+  },
+  "feed.category.modules": {
+    "message": "モジュール"
   },
   "plans.limit.products": {
     "message": "商品"
@@ -424,31 +420,6 @@
   },
   "plans.importExport.every": {
     "message": "すべての項目"
-  },
-  "platforms.web.name": {
-    "message": "Empora ダッシュボード"
-  },
-  "platforms.web.title": {
-    "message": "Empora アカウント"
-  },
-  "platforms.web.text": {
-    "message": "プラン、ライセンス、WooCommerce ストアで有効にするモジュールを、1つのダッシュボードで。"
-  },
-  "platforms.web.cta": {
-    "message": "Empora を開く"
-  },
-  "platforms.docs.name": {
-    "message": "ドキュメント"
-  },
-  "platforms.docs.title": {
-    "message": "このドキュメント"
-  },
-  "platforms.docs.text": {
-    "message": "インストール、クイックスタート、そして{count}個のモジュールそれぞれのページ。",
-    "description": "{count} is the number of modules in the catalogue"
-  },
-  "platforms.docs.cta": {
-    "message": "ドキュメントを読む"
   },
   "modules.category.discovery": {
     "message": "ストアフロントと商品探し"
@@ -523,6 +494,10 @@
   },
   "modules.status.notInRelease": {
     "message": "1.0 には未収録"
+  },
+  "languageSwitch.footer.prefix": {
+    "message": "言語：",
+    "description": "Read aloud before the current language on the footer language button"
   },
   "sitemap.group.guides.name": {
     "message": "ガイド"
@@ -972,6 +947,31 @@
     "message": "設定、構成、有効化、無効化",
     "description": "Search words for this page, comma-separated"
   },
+  "platforms.web.name": {
+    "message": "Empora ダッシュボード"
+  },
+  "platforms.web.title": {
+    "message": "Empora アカウント"
+  },
+  "platforms.web.text": {
+    "message": "プラン、ライセンス、WooCommerce ストアで有効にするモジュールを、1つのダッシュボードで。"
+  },
+  "platforms.web.cta": {
+    "message": "Empora を開く"
+  },
+  "platforms.docs.name": {
+    "message": "ドキュメント"
+  },
+  "platforms.docs.title": {
+    "message": "このドキュメント"
+  },
+  "platforms.docs.text": {
+    "message": "インストール、クイックスタート、そして{count}個のモジュールそれぞれのページ。",
+    "description": "{count} is the number of modules in the catalogue"
+  },
+  "platforms.docs.cta": {
+    "message": "ドキュメントを読む"
+  },
   "blogList.dateRange": {
     "message": "{first}〜{last}",
     "description": "The first and last post dates a list page covers"
@@ -1118,21 +1118,17 @@
     "message": "{atDate}{byUser}最終更新",
     "description": "The sentence used to display when a page has been last updated, and by who"
   },
-  "theme.NotFound.title": {
-    "message": "ページが見つかりません",
-    "description": "The title of the 404 page"
-  },
   "theme.navbar.mobileVersionsDropdown.label": {
     "message": "他のバージョン",
     "description": "The label for the navbar versions dropdown on mobile view"
   },
+  "theme.NotFound.title": {
+    "message": "ページが見つかりません",
+    "description": "The title of the 404 page"
+  },
   "theme.tags.tagsListLabel": {
     "message": "タグ：",
     "description": "The label alongside a tag list"
-  },
-  "theme.AnnouncementBar.closeButtonAriaLabel": {
-    "message": "閉じる",
-    "description": "The ARIA label for close button of announcement bar"
   },
   "theme.admonition.caution": {
     "message": "注意",
@@ -1157,6 +1153,10 @@
   "theme.admonition.warning": {
     "message": "警告",
     "description": "The default label used for the Warning admonition (:::warning)"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "閉じる",
+    "description": "The ARIA label for close button of announcement bar"
   },
   "theme.blog.sidebar.navAriaLabel": {
     "message": "最近のブログ記事のナビゲーション",
@@ -1190,6 +1190,10 @@
     "message": "このページの見出し",
     "description": "The label used by the button on the collapsible TOC component"
   },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "約{readingTime}分",
+    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
   "theme.blog.post.readMore": {
     "message": "もっと見る",
     "description": "The label used in blog post item excerpts to link to full blog posts"
@@ -1198,9 +1202,9 @@
     "message": "{title}についてもっと見る",
     "description": "The ARIA label for the link to full blog posts from excerpts"
   },
-  "theme.blog.post.readingTime.plurals": {
-    "message": "約{readingTime}分",
-    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "折り返し",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
   },
   "theme.CodeBlock.copy": {
     "message": "コピー",
@@ -1213,10 +1217,6 @@
   "theme.CodeBlock.copyButtonAriaLabel": {
     "message": "クリップボードにコードをコピー",
     "description": "The ARIA label for copy code blocks button"
-  },
-  "theme.CodeBlock.wordWrapToggle": {
-    "message": "折り返し",
-    "description": "The title attribute for toggle word wrapping button of code block lines"
   },
   "theme.docs.breadcrumbs.home": {
     "message": "ホームページ",
@@ -1238,14 +1238,6 @@
     "message": "ナビゲーションバーを閉じる",
     "description": "The ARIA label for close button of mobile sidebar"
   },
-  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
-    "message": "ドロップダウンを開く",
-    "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
-  },
-  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
-    "message": "ドロップダウンを閉じる",
-    "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
-  },
   "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
     "message": "← メインメニューに戻る",
     "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
@@ -1253,6 +1245,14 @@
   "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
     "message": "ナビゲーションバーを開く",
     "description": "The ARIA label for hamburger menu button of mobile navigation"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "ドロップダウンを開く",
+    "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "ドロップダウンを閉じる",
+    "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
   },
   "theme.docs.sidebar.expandButtonTitle": {
     "message": "サイドバーを開く",
@@ -1352,5 +1352,647 @@
   "theme.tags.tagsPageTitle": {
     "message": "タグ",
     "description": "The title of the tag list page"
+  },
+  "feed.pageTitle": {
+    "message": "Empora リリースノートのフィード"
+  },
+  "home.hour.heading": {
+    "message": "最初の1時間でやること"
+  },
+  "home.hour.intro": {
+    "message": "上の一覧はページ名だけです。ここでは同じ道のりを一続きの作業として、各段階で何が見えるはずかとあわせて説明します。問題があれば早い段階で気づけます。"
+  },
+  "home.hour.versions.title": {
+    "message": "アップロードの前に"
+  },
+  "home.hour.versions.body": {
+    "message": "WordPress で「ツール → サイトヘルス → 情報」を開き、3つのバージョンを控えておきます。Empora には WordPress {wp}、PHP {php}、WooCommerce {wc} 以降が必要です。WordPress または PHP の最低要件を満たさないプラグインは WordPress 自身が拒否し、理由も表示します。そのため、有効化の失敗はほとんどがバージョンの問題です。"
+  },
+  "home.hour.versions.more": {
+    "message": "動作要件と互換性"
+  },
+  "home.hour.upload.title": {
+    "message": "ZIP をアップロードする"
+  },
+  "home.hour.upload.body": {
+    "message": "Google で Empora アカウントにログインし、「ダウンロード」から ZIP を入手します。WordPress で「プラグイン → 新規追加 → プラグインのアップロード」を開き、ファイルを選んで「今すぐインストール」、続けて「有効化」をクリックします。ホーム、モジュール、設定、レポート、プランを含む Empora メニューが現れます。プラグインを有効化してもモジュールは1つもオンにならないため、ショップの見た目は変わりません。"
+  },
+  "home.hour.upload.more": {
+    "message": "インストール"
+  },
+  "home.hour.home.title": {
+    "message": "ホーム画面を確認する"
+  },
+  "home.hour.home.body": {
+    "message": "ホームには、ライセンスの状態（Free、またはプラン名）、オンになっているモジュール、ダッシュボードのカードが表示されます。todo と表示されたカードは、まだ終わっていない必須の手順です。その手順を行う画面へのリンクがあり、完了すると ok に変わります。新しくインストールしたときは、何かをオンにする前にカードを読んでください。"
+  },
+  "home.hour.module.title": {
+    "message": "無料モジュールを1つオンにする"
+  },
+  "home.hour.module.body": {
+    "message": "「Empora → モジュール」を開き、無料コアに含まれる「商品フィルター」をオンにします。フックと REST ルートはすぐに登録されます。次に「Empora → 設定」の「商品フィルター」タブで、使いたいフィルターの種類（価格、属性、カテゴリー、評価）を選んで保存します。"
+  },
+  "home.hour.module.more": {
+    "message": "5分でできるクイックスタート"
+  },
+  "home.hour.shop.title": {
+    "message": "ショップで確認する"
+  },
+  "home.hour.shop.body": {
+    "message": "プライベートウィンドウでショップページかカテゴリーページを開きます。フィルターが表示され、ページ全体を再読み込みせずに商品が絞り込まれるはずです。そうならない場合、よくある原因は2つです。ページ全体のキャッシュが古いマークアップを返しているか、テーマが WooCommerce のテンプレートを上書きしています。それぞれの確認場所は、下の一覧にあります。"
+  },
+  "home.hour.next.title": {
+    "message": "次のモジュールを追加する"
+  },
+  "home.hour.next.body": {
+    "message": "モジュールが1つ動けば、お使いのサーバーでプラグインが正常に動くとわかります。次のモジュールも同じように1つずつ追加してください。ショップに変化があったとき、どのスイッチが原因かわかります。プランを購入した場合は、下の「2つのビルド」の説明に沿って、ここでライセンスキーを接続します。"
+  },
+  "home.hour.next.more": {
+    "message": "モジュールの設定"
+  },
+  "home.fits.heading": {
+    "message": "全体のしくみ"
+  },
+  "home.fits.intro": {
+    "message": "Empora という名前のものは3つあり、サーバー上で動くのはそのうち1つだけです。"
+  },
+  "home.fits.plugin.title": {
+    "message": "サイトで動くプラグイン"
+  },
+  "home.fits.plugin.body": {
+    "message": "インストールするのがこのプラグインです。各機能は、1つのモジュールレジストリに登録されたモジュールです。モジュールをオンまたはオフにすると、そのモジュールのフック、ルート、ストアフロントの表示をレジストリが追加または削除します。各モジュールの設定は1つの WordPress オプションにまとめて保存されます。管理画面は React アプリケーションで、aiowc/v1 以下にあるプラグイン自身の REST ルートと通信します。"
+  },
+  "home.fits.account.title": {
+    "message": "ブラウザーで使うアカウント"
+  },
+  "home.fits.account.body": {
+    "message": "empora.aoneahsan.com のアカウントでは、ログイン、ZIP のダウンロード、プランの選択と変更、ライセンスキーのコピー、サイトの解放、「概要」へのストアの接続ができます。パソコンでもスマートフォンでも同じアカウントです。"
+  },
+  "home.fits.account.more": {
+    "message": "Empora アカウント"
+  },
+  "home.fits.server.title": {
+    "message": "ライセンスサーバー"
+  },
+  "home.fits.server.body": {
+    "message": "ライセンスサーバーは、キーの発行と確認を行い、プレミアム版からの更新確認に応答します。キーで使えるモジュールを決めるのはこのサーバーで、プラグインは問い合わせるだけです。注文、顧客、商品の情報が送られることはありません。"
+  },
+  "home.fits.server.more": {
+    "message": "構成図で見るしくみ"
+  },
+  "home.fits.outro": {
+    "message": "プラグインは、使用統計もエラーレポートも送信しません。自動で行う通信はライセンスの確認と更新の確認だけで、それもキーを入力した後に限られます。それ以外の通信はすべて、ご自身でオンにした機能や連携によるものです。"
+  },
+  "home.builds.heading": {
+    "message": "2つのビルドと1つのライセンスキー"
+  },
+  "home.builds.intro": {
+    "message": "ZIP ファイルは2つ、ライセンスキーは1つです。最初の週の混乱の多くは、この取り違えから起こります。"
+  },
+  "home.builds.free.title": {
+    "message": "無料版"
+  },
+  "home.builds.free.body": {
+    "message": "{free} 個の無料モジュールだけが入っています。キーは不要で、ライセンスの通信も行いません。Empora が WordPress.org に掲載されるまでは、新しい ZIP をインストール済みのものに重ねてアップロードして更新します。WordPress がプラグインのファイルを置き換え、設定とデータは残ります。"
+  },
+  "home.builds.premium.title": {
+    "message": "プレミアム版"
+  },
+  "home.builds.premium.body": {
+    "message": "{count} 個すべてのモジュールとアップデーターが入っています。新しいバージョンは、ほかのプラグインと同じく「ダッシュボード → 更新」に表示されます。アップロードしただけでは何もオンになりません。どのプレミアムモジュールをオンにできるかは、ファイルではなく、ライセンスサーバーが返すライセンスキーの内容で決まります。"
+  },
+  "home.builds.connect.title": {
+    "message": "キーを接続する"
+  },
+  "home.builds.connect.body": {
+    "message": "「Empora → プラン」を開き、「API キー」にキーを貼り付けて「ライセンスを接続」をクリックします。すると「ライセンス」カードに、プラン名、使えるサイト数の上限、利用権の一覧が表示されます。この一覧が、そのキーで使えるプレミアムモジュールのすべてです。一覧にないプレミアムモジュールは、モジュール一覧でグレー表示のままになります。"
+  },
+  "home.builds.connect.more": {
+    "message": "ライセンスの有効化"
+  },
+  "home.builds.checks.title": {
+    "message": "確認と確認の間に起こること"
+  },
+  "home.builds.checks.body": {
+    "message": "プラグインは約12時間ごとにキーを確認します。ライセンスサーバーに接続できない場合、最後に確認できた時点から最長72時間はプレミアムモジュールをそのまま使えます。その後は、サーバーが再び応答するまでオフになります。キーが解放された、またはプランが終了したためにサーバーが「使用不可」と応答した場合は、その確認の時点でオフになります。無料モジュールはこの確認の対象外で、動き続けます。"
+  },
+  "home.builds.sites.title": {
+    "message": "キーを別のサイトに移す"
+  },
+  "home.builds.sites.body": {
+    "message": "キーは、ステージング用のコピーも含め、接続しているすべてのサイトを数えます。移すときは、先に元のサイトを解放します。そのサイトで「Empora → プラン → ライセンスを切断」を実行するか、アカウントの接続済みサイトの一覧で無効化してください。その後、新しいサイトでキーを接続します。"
+  },
+  "home.choosing.heading": {
+    "message": "オンにするモジュールを選ぶ"
+  },
+  "home.choosing.intro": {
+    "message": "モジュール一覧では、{count} 個のモジュールがショップのどの部分を変えるかで分類されています。一覧を上から順に読むより、分類から見るほうが早くつかめます。"
+  },
+  "home.choosing.storefront.title": {
+    "message": "ストアフロントと商品探し"
+  },
+  "home.choosing.storefront.body": {
+    "message": "フィルター、検索、バッジ、比較、ほしい物リスト、レビュー、おすすめ、SEO マークアップ。無料モジュールのうち5つがここにあり、新しいショップでもキーなしで多くのことができます。"
+  },
+  "home.choosing.products.title": {
+    "message": "商品とその構成"
+  },
+  "home.choosing.products.body": {
+    "message": "予約とレンタル、商品セット、アドオンとオプション、カスタム項目、バリエーション、サブスクリプション、会員制。商品の設定方法や買い方が変わるため、まずテスト用の商品で試すことをおすすめします。"
+  },
+  "home.choosing.pricing.title": {
+    "message": "価格とプロモーション"
+  },
+  "home.choosing.pricing.body": {
+    "message": "動的な価格設定、数量ルール、卸売価格、複数の通貨、見積もり依頼、オークション。動的な価格設定の数量別価格は無料です。権限グループ別の価格と期間指定の価格には有料プランが必要です。"
+  },
+  "home.choosing.pricing.more": {
+    "message": "動的な価格設定の具体例"
+  },
+  "home.choosing.checkout.title": {
+    "message": "カート、購入手続き、注文"
+  },
+  "home.choosing.checkout.body": {
+    "message": "かご落ち回復、購入手続きの追加項目、配達日と時間帯、複数ステップの購入手続き、PDF の請求書と納品書、予約注文、返品。"
+  },
+  "home.choosing.shipping.title": {
+    "message": "配送と出荷"
+  },
+  "home.choosing.shipping.body": {
+    "message": "条件または料金表による配送ルール、配送の追跡、ドロップシッピング。"
+  },
+  "home.choosing.marketing.title": {
+    "message": "マーケティングとリピーターづくり"
+  },
+  "home.choosing.marketing.body": {
+    "message": "メールの自動化、ギフトカード、ストアクレジット、ポイント、紹介、アフィリエイト、クーポン、ポップアップ、カウントダウンタイマー、SMS と WhatsApp のメッセージ、ソーシャルログイン。"
+  },
+  "home.choosing.marketing.more": {
+    "message": "ギフトカードとポイント"
+  },
+  "home.choosing.operations.title": {
+    "message": "在庫と店舗運営"
+  },
+  "home.choosing.operations.body": {
+    "message": "在庫、レポート、税、再入荷通知と入荷待ちリスト、バーコードと SKU、一括編集、商品のインポートとエクスポート、店舗検索、ベンダー管理。"
+  },
+  "home.choosing.integrations.title": {
+    "message": "外部サービス"
+  },
+  "home.choosing.integrations.body": {
+    "message": "Google のリスティングとショッピングフィード、Instagram、Klaviyo、Square、ライブチャット、Amazon アフィリエイトリンク、決済ハブ。どれも、オンにしてそのサービスのご自身のキーを追加するまでは動きません。"
+  },
+  "home.choosing.outro": {
+    "message": "まず、ショップの仕事を1つこなせる最小の組み合わせから始めます。設定を終え、ストアフロントで確認してから、次を追加してください。各モジュールのページには、設定と初期値、登録される REST ルート、作成されるテーブルが載っています。オンにする前に、WordPress に何が追加されるかを確認できます。"
+  },
+  "home.live.heading": {
+    "message": "ショップを公開する前に"
+  },
+  "home.live.intro": {
+    "message": "お客様が来る前に短い確認をしておくと、最初の問い合わせメールを防げます。どの確認も1～2分で終わります。"
+  },
+  "home.live.todo.title": {
+    "message": "todo が残っていない"
+  },
+  "home.live.todo.body": {
+    "message": "ダッシュボードのカードの項目がすべて ok になっています。todo は、オンになっているモジュールの必須の手順です。完了するまで、そのモジュールは正しく動かないことがあります。"
+  },
+  "home.live.shopper.title": {
+    "message": "お客様の目線で見る"
+  },
+  "home.live.shopper.body": {
+    "message": "オンにしたモジュールが変えるページを、それぞれプライベートウィンドウで開き、テスト注文で注文確認まで進みます。管理者の表示では、ログインしていないお客様に見えるものがわかりません。"
+  },
+  "home.live.cache.title": {
+    "message": "キャッシュの除外を設定する"
+  },
+  "home.live.cache.body": {
+    "message": "ページ全体のキャッシュを使っている場合は、商品フィルターのリクエストなど、モジュールが使う AJAX リクエストを除外します。お客様に古いマークアップが表示されるのを防げます。"
+  },
+  "home.live.licence.title": {
+    "message": "正しいサイトに正しいライセンス"
+  },
+  "home.live.licence.body": {
+    "message": "有料プランでは、「Empora → プラン」の「ライセンス」カードに想定どおりのプランと利用権の一覧が表示され、不要になったステージング用のコピーにキーが接続されたままになっていないことを確認します。"
+  },
+  "home.map.heading": {
+    "message": "うまくいかないとき"
+  },
+  "home.map.intro": {
+    "message": "当てはまる症状を探し、最初の確認をしてください。それで解決しなければリンク先へ進みます。"
+  },
+  "home.map.menu.title": {
+    "message": "Empora のメニューがない"
+  },
+  "home.map.menu.body": {
+    "message": "WooCommerce がインストールされ有効になっているかを確認し、次に PHP と WordPress を最低要件と比べます。どちらも問題なければ、サーバーのエラーログで、ほかのプラグインによる致命的なエラーを探します。"
+  },
+  "home.map.menu.more": {
+    "message": "Empora のメニューが表示されない"
+  },
+  "home.map.woo.title": {
+    "message": "WooCommerce についての通知が出る"
+  },
+  "home.map.woo.body": {
+    "message": "WooCommerce がない、無効になっている、または {wc} より古いため、Empora は意図的に休止しています。WooCommerce をインストールまたは更新すると、次に管理画面を読み込んだときに通知が消えます。"
+  },
+  "home.map.woo.more": {
+    "message": "インストールがうまくいかない場合"
+  },
+  "home.map.greyed.title": {
+    "message": "プレミアムモジュールがグレー表示になっている"
+  },
+  "home.map.greyed.body": {
+    "message": "「Empora → プラン」を開き、利用権の一覧を確認します。オンにできるのは一覧にあるモジュールだけです。プランを変更した直後の場合は、プラン画面を再読み込みすると一覧が取得し直されます。"
+  },
+  "home.map.greyed.more": {
+    "message": "グレー表示のモジュール"
+  },
+  "home.map.licence.title": {
+    "message": "ライセンスキーを接続できない"
+  },
+  "home.map.licence.body": {
+    "message": "原因は3つのうちどれかで、メッセージでわかります。「無効なライセンスキー」は、入力ミスか別のアカウントのキーです。アカウントからもう一度コピーしてください。「ライセンスの上限に到達」は、プランのサイト数をすべて使っています。1つ解放するか、上位のプランに変更してください。「リクエストの失敗」やタイムアウトは、サーバーから empora-api.aoneahsan.com に HTTPS で接続できない状態です。ホスティング会社に許可を依頼できます。"
+  },
+  "home.map.licence.more": {
+    "message": "ライセンスのメッセージと対処法"
+  },
+  "home.map.todo.title": {
+    "message": "todo が消えない"
+  },
+  "home.map.todo.body": {
+    "message": "カードを開くと、初期設定の手順、セキュリティ用の定数、連携のキーなど、対象の画面へのリンクがあります。確認している手順が終わると、項目は ok に変わります。"
+  },
+  "home.map.todo.more": {
+    "message": "ダッシュボードのカード"
+  },
+  "home.map.storefront.title": {
+    "message": "機能がショップに表示されない"
+  },
+  "home.map.storefront.body": {
+    "message": "モジュール一覧でモジュールがオンになっていること、「設定」のそのタブが保存されていることを確認します。次に、ページ全体のキャッシュが古いマークアップを返していないか、テーマが WooCommerce のテンプレートを上書きしていないかを調べます。"
+  },
+  "home.map.storefront.more": {
+    "message": "ストアフロントの機能"
+  },
+  "home.map.stale.title": {
+    "message": "保存した設定が反映されない"
+  },
+  "home.map.stale.body": {
+    "message": "ページキャッシュとオブジェクトキャッシュを削除し、管理画面を強制的に再読み込みしてから、「設定」を開き直します。"
+  },
+  "home.map.integration.title": {
+    "message": "連携が同期しない"
+  },
+  "home.map.integration.body": {
+    "message": "そのモジュールの「設定」タブのキーと、サーバーから提供元に HTTPS で接続できることを確認します。プライバシーのページに、各提供元のアドレスが載っています。"
+  },
+  "home.map.integration.more": {
+    "message": "プライバシーとデータの取り扱い"
+  },
+  "home.map.outro": {
+    "message": "どれにも当てはまらない場合は、「トラブルシューティング」のページにすべての項目があります。サポートのページには、連絡先と書くべき内容が載っています。最初の返信で解決に近づけます。"
+  },
+  "home.upkeep.heading": {
+    "message": "更新、テスト、削除"
+  },
+  "home.upkeep.intro": {
+    "message": "特に書かれていない限り、ここにある操作でデータが消えることはありません。例外はスイッチ1つだけです。"
+  },
+  "home.upkeep.premium.title": {
+    "message": "プレミアム版を更新する"
+  },
+  "home.upkeep.premium.body": {
+    "message": "アップデーターがライセンスサーバーに新しいバージョンを問い合わせ、ほかのプラグインの更新と並べて「ダッシュボード → 更新」に表示します。表示にはライセンスの接続が必要です。各リリースの内容は変更履歴に書かれており、RSS フィードもあります。"
+  },
+  "home.upkeep.premium.more": {
+    "message": "変更履歴"
+  },
+  "home.upkeep.free.title": {
+    "message": "無料版を更新する"
+  },
+  "home.upkeep.free.body": {
+    "message": "新しい ZIP をダウンロードし、「プラグイン → 新規追加 → プラグインのアップロード」からアップロードします。インストール済みのバージョンを置き換えるかどうかを WordPress が確認します。置き換えるとプラグインのファイルだけが入れ替わり、設定と記録はすべて残ります。"
+  },
+  "home.upkeep.deactivate.title": {
+    "message": "テストのためにオフにする"
+  },
+  "home.upkeep.deactivate.body": {
+    "message": "プラグインを停止すると、モジュールはオフになりますがデータはそのまま残ります。プラグイン同士が競合したとき、原因が Empora かどうかを安全に切り分けられます。もう一度有効化すれば、データは元のままです。"
+  },
+  "home.upkeep.delete.title": {
+    "message": "完全に削除する"
+  },
+  "home.upkeep.delete.body": {
+    "message": "プラグインを削除しても、設定とモジュールのデータは残ります。ただし、「Empora → ダッシュボードのカード」で「アンインストール時に Empora のデータをすべて削除する」がオンの場合は、アンインストール時にデータが完全に削除されます。残したいデータは先にエクスポートしてください。"
+  },
+  "home.upkeep.delete.more": {
+    "message": "アンインストール"
+  },
+  "home.upkeep.leaving.title": {
+    "message": "サイトを閉じる、移す"
+  },
+  "home.upkeep.leaving.body": {
+    "message": "先に「ライセンスを切断」でライセンスの枠を解放し、次のサイトでキーを使えるようにします。サイトがすでにない場合は、アカウントの接続済みサイトの一覧で無効化してください。"
+  },
+  "home.glossary.heading": {
+    "message": "このドキュメントで使う言葉"
+  },
+  "home.glossary.intro": {
+    "message": "ドキュメント全体で、それぞれの言葉は1つの意味だけで使います。プラグインの画面でも同じ言葉を使っています。"
+  },
+  "home.glossary.freeCore.term": {
+    "message": "無料コア"
+  },
+  "home.glossary.freeCore.body": {
+    "message": "ライセンスキーなしで、どのサイトでも期限なく使える {free} 個のモジュール。"
+  },
+  "home.glossary.premium.term": {
+    "message": "プレミアム版"
+  },
+  "home.glossary.premium.body": {
+    "message": "有料プラン用の ZIP。すべてのモジュールとアップデーターを含み、どのモジュールをオンにできるかはライセンスで決まります。"
+  },
+  "home.glossary.key.term": {
+    "message": "ライセンスキー"
+  },
+  "home.glossary.key.body": {
+    "message": "サイトを有料プランに結び付ける、アカウントのキー。「Empora → プラン」の「API キー」に入力します。"
+  },
+  "home.glossary.entitlements.term": {
+    "message": "利用権の一覧"
+  },
+  "home.glossary.entitlements.body": {
+    "message": "キーで使えるプレミアムモジュール。ライセンスサーバーが返した内容がプラン画面に表示されます。"
+  },
+  "home.glossary.slot.term": {
+    "message": "サイト枠"
+  },
+  "home.glossary.slot.body": {
+    "message": "ライセンスの1サイト分の枠。サイトを接続すると1つ使い、「ライセンスを切断」で戻ります。"
+  },
+  "home.glossary.grid.term": {
+    "message": "モジュール一覧"
+  },
+  "home.glossary.grid.body": {
+    "message": "「Empora → モジュール」の画面。モジュールごとにオン／オフのスイッチがあり、カテゴリー別に並んでいます。"
+  },
+  "home.glossary.cards.term": {
+    "message": "ダッシュボードのカード"
+  },
+  "home.glossary.cards.body": {
+    "message": "プラグインの設定状況の確認。WordPress のダッシュボードにも表示されます。各項目は ok か todo で、todo からは手順を行う画面へ移動できます。"
+  },
+  "home.glossary.dormant.term": {
+    "message": "休止"
+  },
+  "home.glossary.dormant.body": {
+    "message": "WooCommerce がない、または古すぎるときの Empora の状態。モジュールを読み込まず、管理画面に通知を1つだけ表示するので、ショップは動き続けます。"
+  },
+  "home.glossary.hpos.term": {
+    "message": "HPOS"
+  },
+  "home.glossary.hpos.body": {
+    "message": "WooCommerce の高性能注文ストレージ。Empora は互換性を宣言しており、「WooCommerce → ステータス」で確認できます。"
+  },
+  "home.glossary.moduleKey.term": {
+    "message": "モジュールキー"
+  },
+  "home.glossary.moduleKey.body": {
+    "message": "コードとリファレンスの表で使う、モジュールの短い名前。product_filters や wishlist など。"
+  },
+  "home.dev.heading": {
+    "message": "Empora で開発する場合"
+  },
+  "home.dev.intro": {
+    "message": "使える層は2つあります。WordPress の中では、各モジュールが aiowc/v1 以下に自分の REST ルートを登録します。リファレンスのページに、ルートとそれが読み取る設定が並べて載っています。WordPress の外からは、アクセスキーと API、Claude や ChatGPT などのアシスタント、ご自身のサーバーへの Webhook を通じて Empora アカウントを利用できます。Free を含むすべてのプランが対象です。"
+  },
+  "home.dev.scope": {
+    "message": "これらのアカウント用ツールが扱えるのは、ライセンス、サイト、プランと請求、ストア接続のうち、チェックを入れた部分だけです。ストア、そのお客様、注文には届きません。"
+  },
+  "home.map.link.all": {
+    "message": "トラブルシューティングの全項目"
+  },
+  "home.map.link.support": {
+    "message": "サポートとお問い合わせ"
+  },
+  "home.dev.link.index": {
+    "message": "開発者向けの Empora"
+  },
+  "home.dev.link.rest": {
+    "message": "プラグインの REST API"
+  },
+  "home.dev.link.licence": {
+    "message": "ライセンス API"
+  },
+  "home.dev.link.webhooks": {
+    "message": "Webhook"
+  },
+  "home.start.versions.label": {
+    "message": "バージョンを確認する"
+  },
+  "home.start.versions.text": {
+    "message": "WordPress、WooCommerce、PHP にはそれぞれ最低バージョンがあり、満たさない場合は WordPress がプラグインを拒否します。"
+  },
+  "home.start.install.label": {
+    "message": "プラグインをアップロードして有効化する"
+  },
+  "home.start.install.text": {
+    "message": "WooCommerce が動いているサイトなら、2分ほどで終わります。"
+  },
+  "home.start.first.label": {
+    "message": "最初のモジュールをオンにする"
+  },
+  "home.start.first.text": {
+    "message": "クイックスタートでは無料の商品フィルターを使い、最後にご自身のショップページで確認します。"
+  },
+  "home.start.licence.label": {
+    "message": "ライセンスキーを追加する"
+  },
+  "home.start.licence.text": {
+    "message": "プランを購入した場合のみ必要です。「Empora → プラン」で入力します。"
+  },
+  "home.start.settings.label": {
+    "message": "各モジュールの設定を終える"
+  },
+  "home.start.settings.text": {
+    "message": "「todo」と表示されている項目からは、手順を行う画面へ移動できます。"
+  },
+  "home.guides.reference.label": {
+    "message": "全モジュールと最低プラン"
+  },
+  "home.guides.reference.text": {
+    "message": "検索できる表です。それぞれの名前から詳しいページを開けます。"
+  },
+  "home.guides.filters.label": {
+    "message": "商品フィルターを設定する"
+  },
+  "home.guides.filters.text": {
+    "message": "ページを再読み込みせずに、価格、属性、評価でカテゴリーを絞り込めるようにします。"
+  },
+  "home.guides.pricing.label": {
+    "message": "まとめ買いを割引する"
+  },
+  "home.guides.pricing.text": {
+    "message": "無料プランでは数量別価格、有料プランでは権限グループ別や期間指定の価格が使えます。具体例つきです。"
+  },
+  "home.guides.reviews.label": {
+    "message": "レビュー、ほしい物リスト、比較"
+  },
+  "home.guides.reviews.text": {
+    "message": "同じ商品ページで働く、3つの無料モジュールです。"
+  },
+  "home.guides.giftCards.label": {
+    "message": "ギフトカードとポイント"
+  },
+  "home.guides.giftCards.text": {
+    "message": "残高を販売し、ポイントを付与し、お客様が購入手続きでどちらも使えるようにします。"
+  },
+  "home.guides.importExport.label": {
+    "message": "ストア間で商品を移す"
+  },
+  "home.guides.importExport.text": {
+    "message": "CSV や XML ファイルに含まれる列をプランごとに示し、書き方の難しい列も説明します。"
+  },
+  "home.guides.account.label": {
+    "message": "アカウントの使い方"
+  },
+  "home.guides.account.text": {
+    "message": "ライセンスキー、ダウンロード、接続済みストア、請求をページごとに説明します。"
+  },
+  "home.guides.privacy.label": {
+    "message": "サイトの外に送られるもの"
+  },
+  "home.guides.privacy.text": {
+    "message": "プラグインが接続する可能性のあるアドレスと、接続する時期、送る内容です。"
+  },
+  "home.guides.api.label": {
+    "message": "スクリプトからアカウントを読み取る"
+  },
+  "home.guides.api.text": {
+    "message": "Empora API で、ライセンス、有効化済みサイト、ストア接続を取得します。"
+  },
+  "home.guides.trouble.label": {
+    "message": "表示されないモジュールを直す"
+  },
+  "home.guides.trouble.text": {
+    "message": "メニューがない、ライセンスが拒否される、キャッシュが古いなど、よくある原因をまとめています。"
+  },
+  "home.faq.file.question": {
+    "message": "プラグインのファイルはどこで入手できますか？"
+  },
+  "home.faq.file.answer": {
+    "message": "Empora アカウントの「ダウンロード」にあります。アカウントは Google で無料で作成できます。まだ WordPress.org のディレクトリに掲載されていないため、WordPress 内の検索では見つかりません。代わりに ZIP をアップロードします。"
+  },
+  "home.faq.file.more": {
+    "message": "インストールの手順"
+  },
+  "home.faq.activate.question": {
+    "message": "有効化するとショップの見た目は変わりますか？"
+  },
+  "home.faq.activate.answer": {
+    "message": "変わりません。有効化で増えるのは、管理画面の Empora メニューだけです。お客様に新しいものが見えるのは、モジュールをオンにした後です。オフに戻してもデータは残ります。"
+  },
+  "home.faq.activate.more": {
+    "message": "モジュールをオンにするしくみ"
+  },
+  "home.faq.staging.question": {
+    "message": "先にステージングサイトで試せますか？"
+  },
+  "home.faq.staging.answer": {
+    "message": "はい、おすすめの方法です。無料モジュールは、ステージングサイトでもライセンスなしで使えます。有料のキーも使えますが、無効化するまではプランのサイト数を1つ使います。"
+  },
+  "home.faq.staging.more": {
+    "message": "サイト数の上限とライセンスの移動"
+  },
+  "home.faq.plan.question": {
+    "message": "モジュールに必要なプランはどうすればわかりますか？"
+  },
+  "home.faq.plan.answer": {
+    "message": "モジュールリファレンスで探し、「最低プラン」の列を見てください。それより上のプランにもすべて含まれています。"
+  },
+  "home.faq.plan.more": {
+    "message": "モジュールリファレンスを開く"
+  },
+  "home.faq.wrong.question": {
+    "message": "不具合があるとき、何を送ればよいですか？"
+  },
+  "home.faq.wrong.answer": {
+    "message": "行った操作、起きたこと、モジュールキー、WordPress、WooCommerce、PHP、Empora のバージョン、エラー文の全文をお送りください。ほかのプラグインを停止しても起こるかどうかも書いてください。"
+  },
+  "home.faq.wrong.more": {
+    "message": "連絡先と書くべき内容"
+  },
+  "aboutDeveloper.description": {
+    "message": "Ahsan Mahmood が Empora を作ったのは、ライセンスも更新も別々の何十ものプラグインではなく、1つのプラグインで WooCommerce ショップを動かせるようにするためです。その経緯を紹介します。"
+  },
+  "apps.pageTitle": {
+    "message": "Empora を入手：ダッシュボードとドキュメント"
+  },
+  "ecosystem.pageDescription": {
+    "message": "Empora は、Ahsan Mahmood が Zaions で作っている製品の1つです。ほかの製品を、ショップサイトの担当者向けの一言と、機能を説明するページで紹介します。"
+  },
+  "home.heading": {
+    "message": "Empora for WooCommerce ドキュメント"
+  },
+  "home.definition": {
+    "message": "Empora for WooCommerce は、{count} 個のストア向けモジュールを1つにまとめた WordPress プラグインです。うち {free} 個は無料です。20個のプラグインを入れる代わりに、必要なモジュールだけをオンにできます。"
+  },
+  "home.lead": {
+    "message": "インストールの方法、モジュールの選び方、ショップで1つずつ動かすまでの手順を説明します。"
+  },
+  "home.intro.title": {
+    "message": "これから設定するもの"
+  },
+  "home.intro.reader.link": {
+    "message": "専用のページ"
+  },
+  "home.intro.before.plans": {
+    "message": "プランと料金"
+  },
+  "home.intro.before.apps": {
+    "message": "入手先の一覧"
+  },
+  "home.intro.before.compare": {
+    "message": "比較ページ"
+  },
+  "home.start.title": {
+    "message": "はじめに"
+  },
+  "home.guides.title": {
+    "message": "よく読まれているガイド"
+  },
+  "home.faq.title": {
+    "message": "インストールの前に"
+  },
+  "home.title": {
+    "message": "Empora for WooCommerce のインストールと設定"
+  },
+  "home.description": {
+    "message": "Empora for WooCommerce の設定ガイド。プラグインのインストール、モジュールのオン、ライセンスキーの追加から、無料と有料の全 {count} モジュールの設定まで、1つずつ確認できます。"
+  },
+  "home.intro.plugin": {
+    "message": "{product} は、ショップ向けの {count} 個のモジュールを収めた1つの WordPress プラグインです。商品フィルターやほしい物リストから、配送ルール、サブスクリプション、請求書までそろっています。必要なものだけをオンにすれば、残りは何も読み込みません。{free} 個は無料で、ライセンスなしでいつまでも使えます。残りの {paid} 個は有料プランに含まれます。"
+  },
+  "home.intro.reader": {
+    "message": "このドキュメントは、設定を担当する方（ショップのオーナー、開発者、制作会社）に向けたものです。どのモジュールにも{reference}があり、設定と初期値、WordPress に追加されるルート、作成されるテーブルを載せています。保存はされるもののまだ使われていない設定がある場合は、そのページに明記しています。お客様に機能を約束する前に確認してください。"
+  },
+  "home.intro.before": {
+    "message": "先に知っておきたいことが2つあります。Empora より先に WooCommerce を有効にしておく必要があります。また、注文と顧客の情報は、ほかのサービスへ送ることが目的のモジュールをオンにしない限り、ご自身の WordPress データベースに残ります。製品サイトには{plans}、このサイトには{apps}のページがあります。ほかのプラグインから乗り換える場合は、{compare}から始めてください。"
+  },
+  "home.updated": {
+    "message": "{date}に{team}が更新しました。"
+  },
+  "sitemap.products.tag": {
+    "message": "zaions"
+  },
+  "sitemap.products.name": {
+    "message": "Zaions の製品"
+  },
+  "sitemap.products.blurb": {
+    "message": "製品ごとに1ページ、ショップサイトの担当者の目線で書いています。"
+  },
+  "sitemap.pageTitle": {
+    "message": "Empora ドキュメントのサイトマップ"
   }
 }

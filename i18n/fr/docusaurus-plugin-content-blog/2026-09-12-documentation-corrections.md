@@ -1,5 +1,6 @@
 ---
 title: "Corrections de la documentation : les 78 modules, et les nouvelles limites des formules"
+title_meta: "Documentation corrigée et limites des formules"
 description: "Trois modules étaient présentés comme indisponibles dans la version 1.0 alors qu’ils étaient déjà activables. C’est corrigé sur tout le site, avec les limites d’enregistrements des formules Free, Starter et Professional."
 slug: documentation-corrections-2026-09-12
 authors:
