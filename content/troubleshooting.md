@@ -23,7 +23,7 @@ import compatibility from '@site/src/data/compatibility.json';
 ## A premium module is greyed out / missing {#a-premium-module-is-greyed-out--missing}
 
 - It is not part of your plan. Open **Empora → Plan** and read the entitlement list — only listed modules are unlocked.
-- If you just upgraded, wait for the next licence validation or reload the Licence page to refresh entitlements.
+- If you just upgraded, wait for the next licence validation or reload **Empora → Plan** to refresh entitlements.
 
 ## Licence won't activate {#license-wont-activate}
 

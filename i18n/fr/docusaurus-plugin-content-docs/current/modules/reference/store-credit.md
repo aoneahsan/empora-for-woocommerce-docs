@@ -1,6 +1,6 @@
 ---
 id: store-credit
-title: "Avoir boutique et porte-monnaie"
+title: "Avoir boutique"
 description: "Un solde émis par la boutique (geste commercial, dédommagement ou avoir sur un retour), avec un registre qui consigne le solde produit par chaque mouvement, dépensé au paiement avant l’argent que le client a versé sur son porte-monnaie."
 keywords:
   - woocommerce store credit

@@ -1,6 +1,6 @@
 ---
 id: wallet
-title: "钱包 / 抵用金"
+title: "钱包"
 description: "为顾客提供一笔可以充值、在结账时使用、也会过期的余额，账本记录每笔变动之后的余额。"
 keywords:
   - woocommerce wallet

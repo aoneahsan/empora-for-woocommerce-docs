@@ -68,11 +68,11 @@ Une ligne d’avoir porte un solde, une source (`admin` par défaut), la command
 
 Avec un `reward_percent` supérieur à zéro, une commande terminée crédite au client un avoir égal à ce pourcentage de la commande, qui expire au bout de `credit_expiry_days`.
 
-🔴 **Les soldes vivent dans le registre du module Avoir boutique et porte-monnaie.** C’est [Avoir boutique et porte-monnaie](/modules/reference/store-credit) qui gère l’avoir boutique. Une fois son registre prêt (module activé dans sa version actuelle), chaque solde que ce module lit ou écrit passe par `StoreCreditLedger`, sous des clés d’idempotence préfixées par `smart_coupons:`, et le paiement dépense ce solde unique.
+🔴 **Les soldes vivent dans le registre du module Avoir boutique.** C’est [Avoir boutique](/modules/reference/store-credit) qui gère l’avoir boutique. Une fois son registre prêt (module activé dans sa version actuelle), chaque solde que ce module lit ou écrit passe par `StoreCreditLedger`, sous des clés d’idempotence préfixées par `smart_coupons:`, et le paiement dépense ce solde unique.
 
 Les lignes `aiowc_store_credits` propres à ce module passent une seule fois dans le registre : celles d’un client la première fois que son solde est lu, et les autres par lots de 100 lors du chargement des pages d’administration, jusqu’à la fin (option `aiowc_sc_ledger_migration_version`). Une ligne transférée garde son identifiant et son historique ; son solde passe à zéro avec une transaction `debit` qui porte la mention « Moved to the Store Credit ledger ». Rien n’est supprimé.
 
-Si le module Avoir boutique et porte-monnaie n’a jamais été activé, ce module continue d’utiliser ses propres tables, les soldes restent utilisables mais ne sont combinés avec aucun autre, et un avis d’administration sur l’écran Empora et sur le tableau de bord le signale.
+Si le module Avoir boutique n’a jamais été activé, ce module continue d’utiliser ses propres tables, les soldes restent utilisables mais ne sont combinés avec aucun autre, et un avis d’administration sur l’écran Empora et sur le tableau de bord le signale.
 
 ## Écran d’administration {#admin-screen}
 
@@ -146,7 +146,7 @@ Le module signale un avertissement quand ses tables manquent ou que WooCommerce 
 
 ## Limites connues {#known-gaps}
 
-- Tant que le module Avoir boutique et porte-monnaie n’est pas activé, les soldes de ce module restent séparés des cartes d’avoir du module Cartes cadeaux et avoirs ; l’avis d’administration est le seul signal.
+- Tant que le module Avoir boutique n’est pas activé, les soldes de ce module restent séparés des cartes d’avoir du module Cartes cadeaux et avoirs ; l’avis d’administration est le seul signal.
 - `reward_percent` vaut `0.0` par défaut : la récompense sur commande paraît inopérante tant que la boutique n’a pas remarqué ce réglage.
 - Aucun hook de cycle de vie n’est déclenché : une intégration ne peut donc pas observer un coupon qui s’applique automatiquement ni un avoir émis.
 - Les statistiques sont par coupon ; aucune vue d’ensemble de la boutique ne montre ce qu’a coûté l’application automatique.

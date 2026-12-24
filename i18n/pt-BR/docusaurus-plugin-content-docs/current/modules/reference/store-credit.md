@@ -1,6 +1,6 @@
 ---
 id: store-credit
-title: "Crédito na loja e carteira"
+title: "Crédito na loja"
 description: "Um saldo emitido pela loja (cortesia, compensação ou crédito de uma devolução), com um extrato que registra o saldo deixado por cada movimentação. Na finalização da compra, ele é gasto antes do dinheiro que o cliente pôs na carteira."
 keywords:
   - woocommerce store credit
@@ -11,7 +11,7 @@ format: md
 ---
 ## Visão geral {#overview}
 
-O módulo Crédito na loja e carteira guarda, para cada cliente, um saldo que a **loja** emitiu: uma cortesia, uma
+O módulo Crédito na loja guarda, para cada cliente, um saldo que a **loja** emitiu: uma cortesia, uma
 compensação, uma promoção ou o valor de uma devolução. Ao lado dele fica um extrato de transações em que só se
 acrescentam linhas. O crédito entra e sai por um único serviço, que grava a transação e o saldo resultante juntos,
 então cada movimentação traz o saldo que deixou.

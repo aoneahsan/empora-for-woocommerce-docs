@@ -80,7 +80,7 @@ Extended analytics beyond WooCommerce's defaults: orders-by-day, top products, r
 | **Wallet** (`wallet`) | Account balance customers top up themselves and spend at checkout. |
 | **Store Credit** (`store_credit`) | Balance the store issues — goodwill, compensation, a returns credit. Checkout shows one combined balance with Wallet and spends the issued credit first. |
 | **Smart Coupons** | Advanced coupon logic. |
-| **Waitlist / Stock Alerts** | Back-in-stock notifications. |
+| **Back-in-Stock Notifications**, **Waitlist** | Tell customers when a product can be bought again. |
 | **Abandoned Cart** | Recover incomplete checkouts. |
 | [**Referral Program**](/modules/reference/referral-program) | A reward for a customer whose friend orders. |
 | [**Affiliates**](/modules/reference/affiliates-advanced) | Commission for partners who send you orders, which you pay out yourself. |

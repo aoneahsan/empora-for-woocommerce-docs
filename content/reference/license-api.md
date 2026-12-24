@@ -53,7 +53,7 @@ The response carries an **entitlement list** — the set of premium module ids t
 
 ## Site counting {#site-counting}
 
-Activation binds the licence to your **site URL**. Each active site counts against the plan's `maxSites`. To move a licence to a new site, deactivate an old one (from the plugin's Licence page or your account dashboard) to free a slot.
+Activation binds the licence to your **site URL**. Each active site counts against the plan's `maxSites`. To move a licence to a new site, deactivate an old one (from the plugin's **Plan** screen or your account dashboard) to free a slot.
 
 ## Failure behaviour {#failure-behaviour}
 

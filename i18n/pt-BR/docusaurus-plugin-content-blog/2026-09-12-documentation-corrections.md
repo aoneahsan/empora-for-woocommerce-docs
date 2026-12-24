@@ -17,7 +17,7 @@ registrados, e as páginas não foram atualizadas junto. Corrigido hoje, junto c
 ## Os 78 módulos se registram {#all-78-modules-register}
 
 `inventory` (Gestão de estoque avançada), `livechat` (Chat ao vivo e atendimento) e `store_credit`
-(Crédito na loja e carteira) eram descritos em todo este site como parte do catálogo, mas impossíveis de ligar. Eles
+(Crédito na loja) eram descritos em todo este site como parte do catálogo, mas impossíveis de ligar. Eles
 foram registrados em 2 de setembro, e a documentação continuou dizendo o contrário.
 
 Cada um dos 78 módulos do manifesto do plugin se registra e pode ser ativado. A única coisa que decide se você pode ligar
@@ -30,7 +30,7 @@ descritas como trabalho ainda não lançado:
   vida, um registro de auditoria e o alerta diário de estoque baixo.
 - [Chat ao vivo e atendimento](/modules/reference/livechat) — o widget na loja, a lista de atendentes, a atribuição e a
   transferência de sessões, e a consulta periódica de mensagens.
-- [Crédito na loja e carteira](/modules/reference/store-credit) — o registro do crédito emitido, e como ele fica ao lado
+- [Crédito na loja](/modules/reference/store-credit) — o registro do crédito emitido, e como ele fica ao lado
   da Carteira.
 
 ## Carteira e Crédito na loja são dois registros, não duas versões de um mesmo recurso {#wallet-and-store-credit-are-two-ledgers-not-two-versions-of-one-feature}

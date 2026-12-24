@@ -68,11 +68,11 @@ Uma linha de crédito traz um saldo, uma origem (`admin` por padrão), o pedido 
 
 Com `reward_percent` acima de zero, um pedido concluído devolve ao cliente um crédito no valor desse percentual do pedido, que vence depois de `credit_expiry_days` dias.
 
-🔴 **Os saldos ficam no extrato do módulo Crédito na loja e carteira.** Quem cuida do crédito na loja é o módulo [Crédito na loja e carteira](/modules/reference/store-credit). Assim que o extrato dele está pronto (o módulo ligado na versão atual), todo saldo que este módulo lê ou grava passa por `StoreCreditLedger`, com chaves de idempotência que começam com `smart_coupons:`, e a finalização da compra gasta esse saldo único.
+🔴 **Os saldos ficam no extrato do módulo Crédito na loja.** Quem cuida do crédito na loja é o módulo [Crédito na loja](/modules/reference/store-credit). Assim que o extrato dele está pronto (o módulo ligado na versão atual), todo saldo que este módulo lê ou grava passa por `StoreCreditLedger`, com chaves de idempotência que começam com `smart_coupons:`, e a finalização da compra gasta esse saldo único.
 
 As linhas `aiowc_store_credits` deste módulo passam para o extrato uma única vez: as de um cliente quando o saldo dele é lido pela primeira vez, e o resto em lotes de 100 a cada carregamento de página da administração, até terminar (opção `aiowc_sc_ledger_migration_version`). Uma linha transferida mantém o id e o histórico; o saldo dela vai a zero com uma transação `debit` com o texto “Moved to the Store Credit ledger”. Nada é apagado.
 
-Se o módulo Crédito na loja e carteira nunca foi ligado, este módulo continua usando as próprias tabelas, os saldos continuam podendo ser gastos, mas não são somados a nenhum outro, e um aviso para o administrador na tela do Empora e no Painel informa isso.
+Se o módulo Crédito na loja nunca foi ligado, este módulo continua usando as próprias tabelas, os saldos continuam podendo ser gastos, mas não são somados a nenhum outro, e um aviso para o administrador na tela do Empora e no Painel informa isso.
 
 ## Tela de administração {#admin-screen}
 
@@ -146,7 +146,7 @@ O módulo informa um aviso quando as tabelas dele estão faltando ou o WooCommer
 
 ## Limitações conhecidas {#known-gaps}
 
-- Até o módulo Crédito na loja e carteira ser ligado, os saldos deste módulo ficam separados dos vales de crédito na loja do módulo Vales-presente e crédito na loja; o aviso na administração é o único sinal.
+- Até o módulo Crédito na loja ser ligado, os saldos deste módulo ficam separados dos vales de crédito na loja do módulo Vales-presente e crédito na loja; o aviso na administração é o único sinal.
 - `reward_percent` tem `0.0` como padrão, então o recurso de recompensa por pedido parece não fazer nada até a loja notar a configuração.
 - Nenhum hook de ciclo de vida é disparado, então uma integração não consegue perceber um cupom aplicado automaticamente nem um crédito emitido.
 - A análise é por cupom; não há uma visão da loja inteira sobre quanto o recurso de aplicação automática custou.

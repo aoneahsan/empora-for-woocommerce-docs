@@ -1,6 +1,6 @@
 ---
 id: wallet
-title: "Porte-monnaie / avoir boutique"
+title: "Porte-monnaie"
 description: "Offrez à vos clients un solde qu’ils rechargent, dépensent au paiement et voient expirer, avec un registre qui consigne le solde produit par chaque mouvement."
 keywords:
   - woocommerce wallet

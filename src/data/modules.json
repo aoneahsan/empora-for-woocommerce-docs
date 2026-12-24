@@ -748,7 +748,7 @@
     {
       "key": "store_credit",
       "entitlement": "store_credit",
-      "title": "Store Credit & Wallet",
+      "title": "Store Credit",
       "tier": "premium",
       "plan": "business",
       "category": "marketing",
@@ -798,7 +798,7 @@
     {
       "key": "wallet",
       "entitlement": "wallet",
-      "title": "Wallet / Store Credit",
+      "title": "Wallet",
       "tier": "premium",
       "plan": "business",
       "category": "marketing",

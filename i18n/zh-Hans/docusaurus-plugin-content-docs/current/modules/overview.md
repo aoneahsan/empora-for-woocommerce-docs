@@ -130,8 +130,8 @@ Empora 由一个个独立的**模块**组成。每个模块都是一项自成一
 | 短信营销与通知 | `sms-advanced` |
 | 社交账号登录 | `social_login` |
 | 社交媒体集成（高级版）（**Free**） | `social-advanced` |
-| 抵用金与钱包 | `store_credit` |
-| 钱包 / 抵用金 | `wallet` |
+| 抵用金 | `store_credit` |
+| 钱包 | `wallet` |
 | WhatsApp Cloud 消息 | `whatsapp-advanced` |
 
 钱包和抵用金是两本独立的账，而不是同一功能的两个版本：钱包存放顾客自己付进来的钱，抵用金存放商店发放的价值。结账时显示一个合并的余额，并先使用商店发放的抵用金。见[钱包](/modules/reference/wallet)和[抵用金](/modules/reference/store-credit)。

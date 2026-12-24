@@ -15,19 +15,19 @@ O módulo Vales-presente e crédito na loja acrescenta ao WooCommerce um **tipo 
 
 O vale tem um extrato de verdade, e não é um cupom: cada resgate grava uma transação com o valor, o saldo antes e depois e o pedido a que ela pertence. O uso parcial deixa o restante no vale, e o vale tem a própria moeda, com a taxa de câmbio travada na emissão, então um vale comprado em uma moeda mantém o valor quando é gasto em outra.
 
-A mesma tabela também pode guardar **crédito na loja**: um vale do tipo `store_credit`, emitido por um administrador em vez de comprado. Quem cuida do crédito na loja é o módulo [Crédito na loja e carteira](/modules/reference/store-credit), então isso só vale enquanto o extrato dele não está pronto; veja *Crédito na loja e o extrato* abaixo.
+A mesma tabela também pode guardar **crédito na loja**: um vale do tipo `store_credit`, emitido por um administrador em vez de comprado. Quem cuida do crédito na loja é o módulo [Crédito na loja](/modules/reference/store-credit), então isso só vale enquanto o extrato dele não está pronto; veja *Crédito na loja e o extrato* abaixo.
 
 Ele serve para lojas que vendem vales-presente e emitem crédito na conta do cliente.
 
 ## Crédito na loja e o extrato {#store-credit-and-the-ledger}
 
-Assim que o extrato do módulo Crédito na loja e carteira está pronto (o módulo ligado na versão atual), o crédito na loja deste módulo passa por `StoreCreditLedger`, com chaves de idempotência que começam com `gift_cards:`:
+Assim que o extrato do módulo Crédito na loja está pronto (o módulo ligado na versão atual), o crédito na loja deste módulo passa por `StoreCreditLedger`, com chaves de idempotência que começam com `gift_cards:`:
 
 - **Crédito na loja novo** (a rota `/store-credit/issue` ou um reembolso recebido como crédito na loja) é um crédito no extrato, e não um vale novo.
 - **Um vale `store_credit` que já existe** passa para o extrato na primeira vez em que o saldo do dono é lido, na primeira vez em que o código dele é tentado na finalização da compra ou por um lote limitado durante o carregamento das páginas de administração (opção `aiowc_gc_ledger_migration_version`). O extrato recebe um crédito com chave; o vale registra um débito `adjustment`, então o próprio histórico dele mostra para onde o dinheiro foi. O vale, o código e as transações dele continuam lá.
 - Um vale em uma moeda diferente da moeda da loja **não** é transferido; ele continua sendo um vale que pode ser gasto.
 
-Se o módulo Crédito na loja e carteira nunca foi ligado, este módulo continua emitindo e resgatando vales de crédito na loja como antes, os saldos não são somados aos de nenhum outro módulo, e um aviso para o administrador na tela do Empora e no Painel informa isso.
+Se o módulo Crédito na loja nunca foi ligado, este módulo continua emitindo e resgatando vales de crédito na loja como antes, os saldos não são somados aos de nenhum outro módulo, e um aviso para o administrador na tela do Empora e no Painel informa isso.
 
 ## Disponibilidade {#availability}
 
@@ -183,5 +183,5 @@ O módulo informa um aviso quando as tabelas dele estão faltando ou o WooCommer
 
 - **A alternativa do código QR chama um endpoint de terceiros, do Google, com a URL de resgate na query string**, porque nenhuma biblioteca de QR vem com o plugin. Instale `chillerlan/php-qrcode` ou `endroid/qr-code` para gerar a imagem localmente.
 - **A chave de liberação é `vouchers`, enquanto a chave do módulo é `gift_cards`**, o que é uma armadilha de verdade ao ler uma licença ou ao montar uma integração.
-- Até o módulo Crédito na loja e carteira ser ligado, os vales de crédito na loja daqui ficam separados dos saldos do módulo [Cupons inteligentes avançados](/modules/reference/smart-coupons-advanced); o aviso na administração é o único sinal.
+- Até o módulo Crédito na loja ser ligado, os vales de crédito na loja daqui ficam separados dos saldos do módulo [Cupons inteligentes avançados](/modules/reference/smart-coupons-advanced); o aviso na administração é o único sinal.
 - As configurações não são declaradas como padrões no módulo, então não existe um lugar único no código que diga quais são as configurações do módulo e quais são os valores padrão delas.

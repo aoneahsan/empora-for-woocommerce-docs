@@ -1,6 +1,6 @@
 ---
 id: wallet
-title: "Monedero / saldo de tienda"
+title: "Monedero"
 description: "Dé a los clientes un saldo que recargan, gastan en el pago y ven vencer, con un libro de movimientos que registra el saldo que dejó cada movimiento."
 keywords:
   - woocommerce wallet

@@ -1,6 +1,6 @@
 ---
 id: wallet
-title: "Carteira / crédito na loja"
+title: "Carteira"
 description: "Dê aos clientes um saldo que eles recarregam, gastam na finalização da compra e veem vencer, com um extrato que registra o saldo deixado por cada movimentação."
 keywords:
   - woocommerce wallet

@@ -1,6 +1,6 @@
 ---
 id: store-credit
-title: "抵用金与钱包"
+title: "抵用金"
 description: "由商店发放的余额，例如善意补偿、赔偿或退货抵用金；账本记录每笔变动之后的余额；结账时先于顾客自己钱包里的钱使用。"
 keywords:
   - woocommerce store credit

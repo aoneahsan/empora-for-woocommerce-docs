@@ -15,19 +15,19 @@ Le module Cartes cadeaux et avoirs ajoute à WooCommerce un **type de produit ca
 
 La carte est un vrai registre, pas un coupon : chaque utilisation écrit une transaction qui enregistre le montant, le solde avant et après, et la commande concernée. Une utilisation partielle laisse le reste sur la carte, et la carte porte sa propre devise, avec un taux de change bloqué à l’émission : une carte achetée dans une devise garde sa valeur quand elle est dépensée dans une autre.
 
-La même table peut aussi contenir de l’**avoir boutique** : une carte de type `store_credit`, émise par un administrateur au lieu d’être achetée. C’est le module [Avoir boutique et porte-monnaie](/modules/reference/store-credit) qui gère l’avoir boutique : ce fonctionnement ne vaut donc que tant que son registre n’est pas prêt (voir *L’avoir boutique et le registre* plus bas).
+La même table peut aussi contenir de l’**avoir boutique** : une carte de type `store_credit`, émise par un administrateur au lieu d’être achetée. C’est le module [Avoir boutique](/modules/reference/store-credit) qui gère l’avoir boutique : ce fonctionnement ne vaut donc que tant que son registre n’est pas prêt (voir *L’avoir boutique et le registre* plus bas).
 
 Il s’adresse aux boutiques qui vendent des cartes cadeaux et créditent un avoir sur le compte d’un client.
 
 ## L’avoir boutique et le registre {#store-credit-and-the-ledger}
 
-Une fois le registre du module Avoir boutique et porte-monnaie prêt (module activé dans sa version actuelle), l’avoir boutique de ce module passe par `StoreCreditLedger`, sous des clés d’idempotence préfixées par `gift_cards:` :
+Une fois le registre du module Avoir boutique prêt (module activé dans sa version actuelle), l’avoir boutique de ce module passe par `StoreCreditLedger`, sous des clés d’idempotence préfixées par `gift_cards:` :
 
 - **Un nouvel avoir** (par la route `/store-credit/issue`, ou un remboursement pris sous forme d’avoir) est un crédit dans le registre, et non une nouvelle carte.
 - **Une carte `store_credit` existante** passe dans le registre la première fois que le solde de son titulaire est lu, la première fois que son code est essayé au paiement, ou par lots limités lors du chargement des pages d’administration (option `aiowc_gc_ledger_migration_version`). Le registre reçoit un crédit doté d’une clé ; la carte enregistre un débit `adjustment`, pour que son propre historique montre où est allé l’argent. La carte, son code et ses transactions restent.
 - Une carte dans une autre devise que celle de la boutique n’est **pas** transférée ; elle reste une carte utilisable.
 
-Si le module Avoir boutique et porte-monnaie n’a jamais été activé, ce module continue d’émettre et d’utiliser des cartes d’avoir comme avant, les soldes ne sont combinés avec ceux d’aucun autre module, et un avis d’administration sur l’écran Empora et sur le tableau de bord le signale.
+Si le module Avoir boutique n’a jamais été activé, ce module continue d’émettre et d’utiliser des cartes d’avoir comme avant, les soldes ne sont combinés avec ceux d’aucun autre module, et un avis d’administration sur l’écran Empora et sur le tableau de bord le signale.
 
 ## Disponibilité {#availability}
 
@@ -183,5 +183,5 @@ Le module signale un avertissement quand ses tables manquent ou que WooCommerce 
 
 - **La solution de repli du code QR appelle un point de terminaison tiers de Google avec l’URL d’utilisation dans la chaîne de requête**, car aucune bibliothèque QR n’est livrée avec l’extension. Installez `chillerlan/php-qrcode` ou `endroid/qr-code` pour générer l’image localement.
 - **La clé de droit est `vouchers` alors que la clé du module est `gift_cards`**, un vrai piège quand on lit une licence ou qu’on branche une intégration.
-- Tant que le module Avoir boutique et porte-monnaie n’est pas activé, les cartes d’avoir de ce module restent séparées des soldes de [Coupons intelligents avancés](/modules/reference/smart-coupons-advanced) ; l’avis d’administration est le seul signal.
+- Tant que le module Avoir boutique n’est pas activé, les cartes d’avoir de ce module restent séparées des soldes de [Coupons intelligents avancés](/modules/reference/smart-coupons-advanced) ; l’avis d’administration est le seul signal.
 - Les réglages ne sont pas déclarés comme valeurs par défaut sur le module : aucun endroit unique du code n’indique quels sont ses réglages ni leurs valeurs par défaut.

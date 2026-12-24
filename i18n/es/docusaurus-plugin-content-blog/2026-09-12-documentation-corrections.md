@@ -17,7 +17,7 @@ registraron, y las páginas no se actualizaron con ellos. Hoy queda corregido, j
 ## Los 78 módulos se registran {#all-78-modules-register}
 
 `inventory` (Gestión de inventario avanzada), `livechat` (Chat en vivo y atención al cliente) y `store_credit`
-(Saldo de tienda y monedero) aparecían en este sitio como módulos del catálogo imposibles de activar. Se
+(Saldo de tienda) aparecían en este sitio como módulos del catálogo imposibles de activar. Se
 registraron el 2 de septiembre, y la documentación siguió diciendo lo contrario.
 
 Los 78 módulos del manifiesto del plugin se registran y se pueden activar. Lo único que decide si usted puede activar
@@ -30,7 +30,7 @@ describirlos como trabajo sin publicar:
   ciclo de vida, un registro de auditoría y la alerta diaria de stock bajo.
 - [Chat en vivo y atención al cliente](/modules/reference/livechat): el widget de la tienda, la lista de agentes, la
   asignación y transferencia de sesiones, y la consulta periódica de mensajes.
-- [Saldo de tienda y monedero](/modules/reference/store-credit): el registro del crédito emitido y cómo convive con
+- [Saldo de tienda](/modules/reference/store-credit): el registro del crédito emitido y cómo convive con
   Monedero.
 
 ## Monedero y Saldo de tienda llevan cuentas separadas, no son dos versiones de una misma función {#wallet-and-store-credit-are-two-ledgers-not-two-versions-of-one-feature}

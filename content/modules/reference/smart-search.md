@@ -70,7 +70,7 @@ Because `source` distinguishes hand-written from derived suggestions, an adminis
 
 Every search writes a row carrying the query, a **normalised** form of it, the result count, the product clicked if any, the session and the user where signed in.
 
-Normalising matters: it is what lets "Red Shoes", "red shoes" and "red  shoes" count as the same query when the trending job ranks them, rather than as three separate ones.
+Normalising matters: it lets "Red Shoes" and "red shoes", or the same words with a space too many, count as one query when the trending job ranks them.
 
 The trending job runs daily and turns that log into weighted suggestions. Records are pruned to `analytics_retention` days.
 

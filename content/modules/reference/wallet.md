@@ -1,6 +1,6 @@
 ---
 id: wallet
-title: "Wallet / Store Credit"
+title: "Wallet"
 description: "Money the customer pays in: a balance topped up through an order, spent at checkout and set to expire, with a ledger that keeps the balance after each movement."
 keywords:
   - woocommerce wallet

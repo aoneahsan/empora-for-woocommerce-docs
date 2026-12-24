@@ -39,11 +39,11 @@ Les hooks ne s’enregistrent que si `aiowc_module_enabled_referral-program` est
 
 | `reward_type` | Action déclenchée | Filtre de confirmation | Pris en charge par |
 | --- | --- | --- | --- |
-| `store_credit` | `aiowc_award_store_credit` | `aiowc_referral_store_credit_delivered` | Le module **Porte-monnaie / avoir boutique**, quand il est activé |
+| `store_credit` | `aiowc_award_store_credit` | `aiowc_referral_store_credit_delivered` | Le module **Porte-monnaie**, quand il est activé |
 | `coupon` | `aiowc_create_coupon_for_user` | `aiowc_referral_coupon_delivered` | Le module Programme de parrainage lui-même |
 | `cash` | Aucune action n’est déclenchée | — | Rien (voir ci-dessous) |
 
-Une récompense `store_credit` est créditée sur le porte-monnaie du client : elle exige donc que le module Porte-monnaie / avoir boutique soit activé. Si ce module est désactivé, rien ne répond au filtre, l’arrivée de la récompense n’est pas confirmée, et celle-ci reste `pending` au lieu d’être marquée comme payée. Un site peut fournir son propre écouteur pour l’un ou l’autre filtre.
+Une récompense `store_credit` est créditée sur le porte-monnaie du client : elle exige donc que le module Porte-monnaie soit activé. Si ce module est désactivé, rien ne répond au filtre, l’arrivée de la récompense n’est pas confirmée, et celle-ci reste `pending` au lieu d’être marquée comme payée. Un site peut fournir son propre écouteur pour l’un ou l’autre filtre.
 
 `cash` est absent à dessein : aucun versement n’est automatisé, la récompense reste donc `pending`, et le parrainage n’avance pas tant qu’une personne n’a pas enregistré le paiement.
 
@@ -133,7 +133,7 @@ Aucun bloc n’est enregistré.
 
 | Action | Déclenchée quand |
 | --- | --- |
-| `aiowc_award_store_credit` | Une récompense `store_credit` est émise (module Porte-monnaie / avoir boutique, quand il est activé) |
+| `aiowc_award_store_credit` | Une récompense `store_credit` est émise (module Porte-monnaie, quand il est activé) |
 | `aiowc_create_coupon_for_user` | Une récompense `coupon` est émise (module Programme de parrainage lui-même) |
 | `aiowc_track_event` avec `referral_reward_issued` | Une ligne de récompense est écrite |
 | `aiowc_track_event` avec `referral_reward_redeemed` | Une récompense est utilisée |

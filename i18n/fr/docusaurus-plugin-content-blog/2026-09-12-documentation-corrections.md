@@ -15,7 +15,7 @@ Ce site affirmait que trois modules ne pouvaient pas être activés dans la vers
 
 ## Les 78 modules s’enregistrent tous {#all-78-modules-register}
 
-`inventory` (Gestion avancée des stocks), `livechat` (Chat en direct et service client) et `store_credit` (Avoir boutique et porte-monnaie) étaient présentés sur tout ce site comme faisant partie du catalogue, mais impossibles à activer. Ils ont été enregistrés le 2 septembre, et la documentation a continué d’affirmer le contraire.
+`inventory` (Gestion avancée des stocks), `livechat` (Chat en direct et service client) et `store_credit` (Avoir boutique) étaient présentés sur tout ce site comme faisant partie du catalogue, mais impossibles à activer. Ils ont été enregistrés le 2 septembre, et la documentation a continué d’affirmer le contraire.
 
 Chacun des 78 modules du manifeste de l’extension s’enregistre et peut être activé. La seule chose qui décide si vous pouvez activer un module, c’est que votre formule l’inclue ou non.
 
@@ -23,7 +23,7 @@ Les pages de référence de ces trois modules ont été réécrites à partir du
 
 - [Gestion avancée des stocks](/modules/reference/inventory) : le stock par emplacement, les transferts avec leur propre cycle de vie, un journal d’audit et l’alerte quotidienne de stock bas.
 - [Chat en direct et service client](/modules/reference/livechat) : le widget côté boutique, la liste des agents, l’attribution et le transfert des sessions, et l’interrogation périodique des messages.
-- [Avoir boutique et porte-monnaie](/modules/reference/store-credit) : le registre des avoirs émis, et sa place à côté du Porte-monnaie.
+- [Avoir boutique](/modules/reference/store-credit) : le registre des avoirs émis, et sa place à côté du Porte-monnaie.
 
 ## Porte-monnaie et Avoir boutique sont deux registres, pas deux versions d’une même fonction {#wallet-and-store-credit-are-two-ledgers-not-two-versions-of-one-feature}
 

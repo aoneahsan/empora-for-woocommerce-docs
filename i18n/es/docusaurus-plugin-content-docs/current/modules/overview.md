@@ -135,8 +135,8 @@ incluya. (La disponibilidad exacta por plan aparece en su [página de licencia](
 | Marketing y notificaciones por SMS | `sms-advanced` |
 | Inicio de sesión social | `social_login` |
 | Integración con redes sociales (avanzado) — **Free** | `social-advanced` |
-| Saldo de tienda y monedero | `store_credit` |
-| Monedero / saldo de tienda | `wallet` |
+| Saldo de tienda | `store_credit` |
+| Monedero | `wallet` |
 | Mensajería de WhatsApp Cloud | `whatsapp-advanced` |
 
 Monedero y Saldo de tienda son dos cuentas separadas, no dos versiones de la misma función: Monedero guarda el dinero

@@ -43,7 +43,7 @@ See [Free core](/modules/free-core) for details.
 
 Every module in the plugin's manifest, grouped the same way the [module reference](/modules/reference) groups
 them. The eight free-core modules are marked **Free**; everything else needs a paid plan that includes it.
-(Exact availability per plan is shown on your [Licence page](/getting-started/activating-your-license).)
+(Exact availability per plan is listed under **Empora → Plan**, see [Activating your licence](/getting-started/activating-your-license).)
 
 ### Storefront & discovery {#storefront--discovery}
 
@@ -135,8 +135,8 @@ them. The eight free-core modules are marked **Free**; everything else needs a p
 | SMS Marketing & Notifications | `sms-advanced` |
 | Social Login | `social_login` |
 | Social Media Integration (Advanced) — **Free** | `social-advanced` |
-| Store Credit & Wallet | `store_credit` |
-| Wallet / Store Credit | `wallet` |
+| Store Credit | `store_credit` |
+| Wallet | `wallet` |
 | WhatsApp Cloud Messaging | `whatsapp-advanced` |
 
 Wallet and Store Credit are two ledgers, not two versions of one feature: Wallet holds money the customer

@@ -1,6 +1,6 @@
 ---
 id: store-credit
-title: "Saldo de tienda y monedero"
+title: "Saldo de tienda"
 description: "Un saldo que emite la tienda (por cortesía, como compensación o por una devolución) y que en el pago se gasta antes que el dinero del monedero del cliente, con un libro de movimientos que registra el saldo que dejó cada movimiento."
 keywords:
   - woocommerce store credit

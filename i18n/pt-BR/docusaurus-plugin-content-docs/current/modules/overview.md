@@ -135,8 +135,8 @@ que os inclua. (A disponibilidade exata em cada plano aparece na sua [página Li
 | Marketing e notificações por SMS | `sms-advanced` |
 | Login social | `social_login` |
 | Integração com redes sociais (avançado) — **Free** | `social-advanced` |
-| Crédito na loja e carteira | `store_credit` |
-| Carteira / crédito na loja | `wallet` |
+| Crédito na loja | `store_credit` |
+| Carteira | `wallet` |
 | Mensagens pelo WhatsApp Cloud | `whatsapp-advanced` |
 
 Carteira e Crédito na loja são dois registros, não duas versões do mesmo recurso: a Carteira guarda o dinheiro que o

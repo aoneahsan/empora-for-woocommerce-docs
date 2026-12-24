@@ -130,8 +130,8 @@ Tous les modules du manifeste de l’extension, regroupés comme dans la [réfé
 | Marketing et notifications par SMS | `sms-advanced` |
 | Connexion par réseau social | `social_login` |
 | Intégration aux réseaux sociaux (avancé) — **Free** | `social-advanced` |
-| Avoir boutique et porte-monnaie | `store_credit` |
-| Porte-monnaie / avoir boutique | `wallet` |
+| Avoir boutique | `store_credit` |
+| Porte-monnaie | `wallet` |
 | Messagerie WhatsApp Cloud | `whatsapp-advanced` |
 
 Porte-monnaie et Avoir boutique sont deux registres distincts, et non deux versions d’une même fonction : Porte-monnaie contient l’argent que le client a versé, Avoir boutique contient la valeur émise par la boutique. Le paiement affiche un seul solde combiné et dépense d’abord l’avoir émis. Voir [Porte-monnaie](/modules/reference/wallet) et [Avoir boutique](/modules/reference/store-credit).

@@ -62,7 +62,7 @@ A test pairs two offer ids as variant A and variant B with a traffic split, defa
 
 ## Admin screen {#admin-screen}
 
-The **Upsells** tab shows three summary tiles and a table of offers, and calls `GET /upsells/offers`. **Create Offer** opens an editor: offers are created here and stored by the Upsells module.
+The **Upsells** tab shows three summary tiles and a table of offers, and calls `GET /upsells/offers`. **Create Offer** opens a form for a new offer, which the Upsells module stores.
 
 ## REST API endpoints {#rest-api-endpoints}
 
