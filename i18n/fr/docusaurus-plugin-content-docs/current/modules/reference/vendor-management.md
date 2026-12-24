@@ -46,9 +46,9 @@ Stockés dans la ligne d’option groupée `aiowc_vm_settings` ; les anciennes
 | `commission_type` | `percentage` | `percentage`, `fixed` ou `tiered`. |
 | `minimum_payout_amount` | `50` | Un vendeur dont le solde est inférieur à ce montant est ignoré par le cycle de versement. |
 | `payout_schedule` | `monthly` | `weekly`, `biweekly` ou `monthly` : le moment où la tâche de versement s’estime due. |
-| `auto_approve_products` | `false` | Lu quand un produit est attribué, mais les deux branches donnent le même résultat (voir [Limites connues](#known-gaps)). |
+| `auto_approve_products` | `false` | Indique si un produit attribué est actif aussitôt. Désactivé, il attend à l’état `pending` et ne rapporte rien au vendeur tant qu’il n’est pas activé. |
 | `vendor_dashboard_page` | `0` | L’identifiant de la page qui contient le code court du tableau de bord. |
-| `enable_vendor_ratings` | `true` | Stocké, mais rien n’enregistre de note (voir [Limites connues](#known-gaps)). |
+| `enable_vendor_ratings` | `true` | Compte les avis produits approuvés dans la note du vendeur. |
 | `show_vendor_on_product` | `true` | Affiche la ligne « Vendu par » sur la page produit. |
 | `vendor_store_page_enabled` | `true` | Sert l’archive boutique `/vendor/{slug}/`. |
 
@@ -163,5 +163,3 @@ Le module signale un avertissement quand ses tables manquent ou que WooCommerce 
 - **Aucun paiement n’est exécuté.** Marquer un versement comme effectué enregistre une référence de transaction fournie par un administrateur ; rien n’est envoyé à un prestataire de paiement.
 - `commission_type` accepte `tiered`, et les fiches vendeur et produit portent chacune un type, mais il n’existe pas de table de paliers : un taux par paliers n’a nulle part où définir ses tranches.
 - Il n’y a pas d’écran d’administration pour attribuer des produits aux vendeurs, ni pour parcourir les lignes de commande d’un vendeur ; les deux ne passent que par REST.
-- **Les notes des vendeurs ne sont jamais enregistrées.** `enable_vendor_ratings` est un réglage, la ligne du vendeur a `rating_average` et `rating_count`, et `VendorRepository::updateRating()` existe, mais rien ne l’appelle, et aucune route ni aucun écran ne recueille de note.
-- **`auto_approve_products` n’a aucun effet.** Dans `VendorService::assignProduct()`, les deux branches de son opérateur ternaire produisent `'active'` : un produit attribué est donc actif dans tous les cas (`includes/Modules/VendorManagement/Service/VendorService.php:305`).

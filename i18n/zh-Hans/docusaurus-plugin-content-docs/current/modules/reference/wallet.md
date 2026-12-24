@@ -94,6 +94,7 @@ format: md
 | POST | `/wallet/spend` | 从已登录顾客的钱包扣款，可关联某个 `order_id`。 | 已登录用户 | `amount` |
 | GET | `/wallet/admin/balance` | 指定顾客的余额和分页历史记录。`per_page` 上限为 50。 | `manage_woocommerce` | `user_id` |
 | POST | `/wallet/{user_id}/adjust` | 为顾客入账或扣款。`amount` 的正负号决定操作。 | `manage_woocommerce` | `user_id`、`amount` |
+| GET / PATCH / PUT / POST | `/wallet/settings` | 读取和写入模块设置。 | `manage_woocommerce` | – |
 
 两个面向顾客的读取路由通过 `get_current_user_id()` 确定用户，因此返回的始终是调用者自己的数据，绝不会是其他顾客的。
 

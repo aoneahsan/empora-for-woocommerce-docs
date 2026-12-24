@@ -76,8 +76,12 @@ SVG запрещён, пока его не разрешит шаблон. Есл
 | --- | --- | --- | --- |
 | POST | `/product-designer/designs` | Витрина, в том числе гости | Сохранить дизайн с превью; возвращает ключ дизайна. |
 | POST | `/product-designer/uploads` | Витрина, в том числе гости | Загрузить изображение; возвращает ключ, размер, действительное разрешение в DPI и предупреждения. |
+| GET | `/product-designer/uploads/{key}` | Витрина, в том числе гости | Получить загруженное изображение по его ключу. |
 | GET | `/product-designer/products/{id}/template` | Администратор | Прочитать шаблон товара. |
 | PUT / PATCH / POST | `/product-designer/products/{id}/template` | Администратор | Сохранить шаблон товара. |
+| GET | `/product-designer/products` | Администратор | Товары, для которых можно создать дизайн. |
+| GET | `/product-designer/orders` | Администратор | Заказы с дизайнами. |
+| POST | `/product-designer/designs/{key}/production/retry` | Администратор | Создать файлы для печати дизайна заново. |
 | GET | `/product-designer/orders/{order_id}/designs` | Администратор | Дизайны в заказе. |
 | GET | `/product-designer/designs/{key}/preview` | Администратор | Скачать превью. |
 | GET | `/product-designer/designs/{key}/production` | Администратор | Скачать файл для печати. |

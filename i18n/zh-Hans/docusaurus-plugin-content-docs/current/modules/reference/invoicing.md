@@ -11,17 +11,17 @@ format: md
 ---
 ## 概述 {#overview}
 
-PDF 发票与装箱单模块会根据模板为每个订单生成一张单据（发票或装箱单），为其编号并保存，还会在订单邮件和“我的账户”中为顾客提供指向它的链接。商店员工可以在管理界面中生成、列出、查看和删除单据。
+PDF 发票与装箱单模块会根据模板为订单生成单据（发票、贷记单、装箱单或送货单），为其编号并保存，还会在订单邮件和“我的账户”中为顾客提供发票链接。商店员工可以在管理界面中生成、列出、查看和删除单据。
 
 它适合需要为每个订单开具带编号的单据，并在单据上印出自己的公司信息、税号和版式的商店。
 
 ## 模块生成的内容 {#what-the-module-produces}
 
-单据以 **HTML** 形式生成和存储，而不是 PDF 文件。`InvoiceGenerator` 渲染模板，把结果写入 `wp-content/uploads/aiowc-invoices/<year>/<month>/<invoice-number>.html`，并把这个路径保存在发票行的 `pdf_path` 列中。下载路由会在响应体中返回渲染好的 HTML。
+单据以 **PDF** 打开，由高级版自带的 Dompdf 在您自己的服务器上生成。顾客从“我的账户”和订单邮件中打开，员工从“发票”标签页和订单界面中打开。单据上有您的徽标、地址和税号，商品、运费、税费和总额，以及开具日期。
 
-另外还有一个 `PdfGeneratorService`，它本可以通过 TCPDF 或 Dompdf 渲染，两者都不存在时回退为写出 HTML。但这两个库都不是插件声明的依赖，随插件发布的代码也没有任何路径调用这个服务：生成器和 REST 路由走的都是上面的 HTML 路径。模块清单把这两个缺失的类记为已知问题。
+如果单据中有阿拉伯文、乌尔都文、希伯来文、印地文或其他印度文字、泰文、中文、日文或韩文，则会以网页形式打开，因为 PDF 字体无法正确排印这些文字。浏览器可以打印该网页，或将其另存为字形正确的 PDF。
 
-这个目录在创建时会放入一个拒绝访问的 `.htaccess` 和一个空的 `index.php` 加以保护，因此在 Apache 主机上，单据不会直接从上传目录中被访问到。
+每份单据的 HTML 副本保存在 `wp-content/uploads/aiowc-invoices/` 中。该文件夹由 `.htaccess` 文件禁止访问，文件名也无法猜出，因此即使服务器忽略 `.htaccess`，这些副本仍然是私密的。
 
 ## 可用性 {#availability}
 
@@ -48,9 +48,9 @@ PDF 发票与装箱单模块会根据模板为每个订单生成一张单据（�
 | `taxNumber` | `tax_number` | 空 | 税号或增值税登记号。 |
 | `invoicePrefix` | `invoice_prefix` | `INV-` | 生成的编号所带的前缀。 |
 | `nextInvoiceNumber` | `next_invoice_number` | `1` | 下一个序号。 |
-| `templateId` | `template_id` | `0` | 使用的模板；`0` 表示内置模板。 |
+| `templateId` | `template_id` | `0` | 模板表中您自己的模板；`0` 表示内置单据。 |
 | `autoAttachEmail` | `auto_attach_email` | `true` | 是否在顾客订单邮件中添加发票链接。 |
-| `paperSize` | `paper_size` | `a4` | 保存的纸张尺寸。只有那个未被使用的 PDF 服务会读取它，因此它对 HTML 输出没有影响。 |
+| `paperSize` | `paper_size` | `a4` | PDF 的纸张大小：A4 或 US Letter。 |
 
 ## 管理界面 {#admin-screens}
 
@@ -61,7 +61,7 @@ PDF 发票与装箱单模块会根据模板为每个订单生成一张单据（�
 | **发票** | 发票列表及其筛选条件、为订单生成单据、查看和删除。 |
 | **设置** | 一个表单，用于填写上述公司信息、编号和邮件设置。 |
 
-代码中有一个订单元框（`Frontend/OrderHandler.php`，带有用于生成和查看的 `admin_post` 处理程序），但它从未被注册：模块只初始化了邮件和账户的处理程序。在这个版本中，WooCommerce 订单编辑界面上没有任何发票控件。
+WooCommerce 的订单界面上也有一个发票框。它会列出该订单的单据，可以打开它们，也可以生成四种类型中的任意一种。
 
 ## REST API 端点 {#rest-api-endpoints}
 
@@ -69,11 +69,11 @@ PDF 发票与装箱单模块会根据模板为每个订单生成一张单据（�
 
 | 方法 | 路径 | 用途 | 必需参数 | 权限 |
 | --- | --- | --- | --- | --- |
-| POST | `/invoicing/generate` | 为订单生成单据；`type` 用于选择发票或装箱单。 | `order_id` | 管理 |
+| POST | `/invoicing/generate` | 为订单生成单据；`type` 用于选择发票、贷记单、装箱单或送货单。 | `order_id` | 管理 |
 | GET | `/invoicing/invoices` | 列出单据；接受 `page`、`per_page`、`type`、`status`、`order_id`、`search`。 | – | 管理 |
 | GET | `/invoicing/invoices/{id}` | 读取一条单据记录。 | `id` | 管理 |
 | DELETE | `/invoicing/invoices/{id}` | 删除这条记录及其存储的文件。 | `id` | 管理 |
-| GET | `/invoicing/invoices/{id}/download` | 返回渲染好的单据。 | `id` | 见下文 |
+| GET | `/invoicing/invoices/{id}/download` | 返回单据：`html`，以及 base64 格式的 `pdf`；以网页形式打开时为 `null`。 | `id` | 见下文 |
 | GET | `/invoicing/overview` | 管理概览中的各项计数。 | – | 管理 |
 | GET | `/invoicing/settings` | 读取上述设置。 | – | 管理 |
 | PUT / PATCH / POST | `/invoicing/settings` | 更新上述设置。 | – | 管理 |
@@ -109,7 +109,7 @@ PDF 发票与装箱单模块会根据模板为每个订单生成一张单据（�
 | `aiowc_invoice_cleanup` | 每周 | 删除超过 365 天的单据。保留期固定写在任务中，不是一项设置。 |
 | `aiowc_invoice_number_reset` | 每天 | 每个日历年执行一次：在发票前缀前面加上新的年份，并把下一个编号重置为 1。 |
 
-模块中有 `AutoGenerateJob`，但它从未被实例化或注册，因此订单状态变化时不会自动生成单据。要生成单据，必须专门调用 `POST /invoicing/generate`。
+订单变为处理中或已完成时，如果还没有发票，就会自动生成一张。这取决于 `autoAttachEmail` 设置：关闭后，只有在有人要求时才会生成发票。
 
 ## 权益限制 {#entitlement-limits}
 

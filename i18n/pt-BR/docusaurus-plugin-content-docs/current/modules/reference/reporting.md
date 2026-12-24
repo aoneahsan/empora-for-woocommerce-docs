@@ -41,10 +41,8 @@ Os endpoints de vendas e de clientes recebem `start_date`, `end_date` e `group_b
 
 `Service/ExportService.php` monta uma tabela HTML para o relatório escolhido e depois:
 
-- Se a classe `TCPDF` estiver disponível, gera um PDF A4 em paisagem a partir desse HTML.
-- Se não estiver, devolve o próprio HTML, para que quem fez a exportação o imprima como PDF.
-
-**O TCPDF não é uma dependência deste plugin.** Ele não está no `composer.json` nem na pasta vendor, e o manifesto do módulo registra essa falta como `missing classes: TCPDF`. Então, em uma instalação padrão, uma exportação em PDF devolve um HTML pronto para imprimir, e não um arquivo PDF. Um site que instale o TCPDF por conta própria passa a receber o PDF.
+- Com o Dompdf, que vem com o plugin, ele gera um PDF A4 em paisagem a partir desse HTML. Se o site tiver o TCPDF, é ele que é usado.
+- Sem nenhuma das duas bibliotecas, ele devolve o próprio HTML, para o navegador imprimir ou salvar em PDF.
 
 ## Configurações {#settings}
 
@@ -56,7 +54,6 @@ Lidas por `ModuleSettings`, com o prefixo `aiowc_rep_`; os padrões ficam em `Re
 | `email_reports` | `false` | Se os e-mails de relatório agendados são enviados |
 | `default_date_range` | `30` | Quantos dias um relatório cobre quando nenhum intervalo é informado |
 | `currency_display` | `symbol` | Se os valores aparecem com o símbolo da moeda ou com o código |
-| `cleanup_days` | `90` | A idade a partir da qual os dados de trabalho dos relatórios são apagados |
 | `snapshot_retention` | `365` | Por quantos dias os snapshots são guardados |
 
 ## Tela de administração {#admin-screen}
@@ -121,7 +118,7 @@ A configuração `snapshot_frequency` descreve a frequência pretendida; a recor
 
 ## Limites da licença {#entitlement-limits}
 
-A liberação `reporting` controla o módulo como um todo. O código do módulo não implementa nenhum teto para execuções de relatório, agendamentos ou linhas de snapshot; a retenção é definida por `cleanup_days` e `snapshot_retention`.
+A liberação `reporting` controla o módulo como um todo. O código do módulo não implementa nenhum teto para execuções de relatório, agendamentos ou linhas de snapshot; a retenção é definida por `snapshot_retention`.
 
 ## Documentação relacionada {#related-documentation}
 

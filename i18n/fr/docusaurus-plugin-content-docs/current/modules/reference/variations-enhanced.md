@@ -87,6 +87,7 @@ Toutes les routes sont dans `aiowc/v1` et répondent avec l’enveloppe `{ succe
 | POST | `/variations/swatches` | Crée une pastille. | `manage_woocommerce` | `attribute_slug`, `term_id`, `swatch_type` |
 | PATCH | `/variations/swatches/{id}` | Met à jour une pastille. | `manage_woocommerce` | `id` |
 | DELETE | `/variations/swatches/{id}` | Supprime une pastille. | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | `/variations/settings` | Lit et enregistre les réglages du module. | `manage_woocommerce` | – |
 
 Les deux routes d’écriture sur les données des variations exigent `edit_products` plutôt que `manage_woocommerce` : un gestionnaire de boutique ou un éditeur autorisé à modifier les produits peut donc les utiliser.
 

@@ -79,7 +79,7 @@ WooCommerce की अपनी रिपोर्ट से आगे के �
 
 ## चैनल और मार्केटिंग {#channels--marketing}
 
-[ईमेल और ऑटोमेशन](/modules/reference/email-automation), [SMS मार्केटिंग और सूचनाएं](/modules/reference/sms-advanced), [WhatsApp क्लाउड मैसेजिंग](/modules/reference/whatsapp-advanced), **Klaviyo**, **Instagram शॉप**, **Google लिस्टिंग और विज्ञापन**, **Google शॉपिंग फ़ीड**, सोशल लॉगिन। ये आपके स्टोर को उन चैनलों से जोड़ते हैं जहां ग्राहक पहले से मौजूद हैं।
+[ईमेल और ऑटोमेशन](/modules/reference/email-automation), [SMS मार्केटिंग और सूचनाएं](/modules/reference/sms-advanced), [WhatsApp क्लाउड मैसेजिंग](/modules/reference/whatsapp-advanced), **Klaviyo**, **Instagram शॉप**, **Google Listings & Ads**, **Google Shopping फ़ीड**, सोशल लॉगिन। ये आपके स्टोर को उन चैनलों से जोड़ते हैं जहां ग्राहक पहले से मौजूद हैं।
 
 ## मल्टी-स्टोर और B2B {#multi-store--b2b}
 

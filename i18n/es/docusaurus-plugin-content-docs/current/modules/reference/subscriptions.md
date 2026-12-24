@@ -99,6 +99,7 @@ Todas las rutas están en `aiowc/v1` y responden con la estructura `{ success, d
 | GET | `/subscriptions/{id}/orders` | Sus pedidos. | `id` |
 | GET | `/subscriptions/{id}/status-history` | Su registro de estados. | `id` |
 | GET | `/subscriptions/{id}/retry-history` | Sus intentos de pago. | `id` |
+| POST | `/subscriptions/cleanup` | Ejecutar la limpieza ahora. | – |
 | GET | `/subscriptions/overview` | MRR, tasa de cancelación y totales por estado. | – |
 | GET | `/subscriptions/diagnostics` | El detalle del estado del propio módulo. | – |
 | GET / PATCH / PUT / POST | `/subscriptions/settings` | Leer y escribir los ajustes. | – |

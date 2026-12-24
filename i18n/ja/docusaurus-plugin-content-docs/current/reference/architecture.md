@@ -1,7 +1,8 @@
 ---
 id: architecture
-title: アーキテクチャ
-description: Empora for WooCommerce の構成を説明します。モジュールレジストリと React の管理画面を備えた WordPress プラグイン、製品サイトとダッシュボードの Web アプリ、ライセンスとお支払いを扱う Laravel のバックエンドです。
+title: "Empora の仕組み：プラグイン、アプリ、バックエンド"
+sidebar_label: アーキテクチャ
+description: "Empora の全体像です。モジュールレジストリと React の管理画面を備えた WordPress プラグイン、ダッシュボードの Web アプリ、ライセンスと請求を扱う Laravel のバックエンドを説明します。"
 keywords:
   - empora architecture
   - woocommerce plugin architecture
@@ -59,6 +60,8 @@ flowchart LR
 - ZTools の無料ツールにリンクするツールページ。
 
 **Capacitor** のラッパーが、この同じ Web ビルドを Android アプリにまとめています（Android のプロジェクトはリポジトリに含まれており、アプリは Web 版をそのまま包んだ薄いラッパーです）。
+
+アプリの中では、当社のパッケージが2つ動いています。[Strata Storage](/ecosystem/strata-storage) は、アプリがブラウザーやスマートフォンに保存するものを扱います。[Capacitor Auth Manager](/ecosystem/capacitor-auth-manager) は、Web でも Android アプリでも、1回の呼び出しで Google ログインのボタンを使えるようにします。
 
 ## 3. バックエンド API {#3-the-backend-api}
 

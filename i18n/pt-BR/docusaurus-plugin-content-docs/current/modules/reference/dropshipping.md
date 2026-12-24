@@ -97,6 +97,10 @@ Todas as rotas ficam em `aiowc/v1`, respondem com o envelope `{ success, data, m
 | POST | `/dropshipping/orders/{wc_order_id}/forward` | Encaminha um pedido aos fornecedores dele. | `wc_order_id` |
 | POST / PUT | `/dropshipping/orders/{id}/tracking` | Registra o rastreamento em um pedido de dropshipping. | `id`, `tracking_number` |
 | GET | `/dropshipping/orders/{wc_order_id}/profit` | O lucro de um pedido. | `wc_order_id` |
+| GET | `/dropshipping/stats` | Totais para o resumo da administração. | – |
+| POST | `/dropshipping/sync-inventory` | Roda agora a sincronização de estoque. | – |
+| GET / PATCH / PUT / DELETE | `/dropshipping/suppliers/{id}` | Gerencia um fornecedor. | `id` |
+| GET / POST | `/dropshipping/suppliers` | Lista e adiciona fornecedores. | `name` |
 | GET | `/dropshipping/products/{product_id}/mapping` | O vínculo de um produto com o fornecedor. | `product_id` |
 | POST / PUT | `/dropshipping/products/{product_id}/mapping` | Vincula um produto a um fornecedor. | `product_id`, `supplier_id` |
 | DELETE | `/dropshipping/products/{product_id}/mapping` | Remove o vínculo. | `product_id` |

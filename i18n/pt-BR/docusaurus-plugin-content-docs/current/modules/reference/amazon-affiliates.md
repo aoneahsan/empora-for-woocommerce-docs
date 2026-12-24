@@ -99,7 +99,9 @@ conectado.
 | --- | --- | --- | --- |
 | GET | `/amazon-affiliates/status` | | Se está conectado ou não, quais chaves estão definidas e o marketplace. |
 | DELETE | `/amazon-affiliates/credentials` | | Apaga as duas chaves gravadas. |
+| POST | `/amazon-affiliates/credentials/verify` |  | Confere com a Amazon as chaves gravadas. |
 | POST | `/amazon-affiliates/import` | chaves | Importa um ASIN (`asin`) ou até dez (`asins`). |
+| DELETE | `/amazon-affiliates/products/{id}` |  | Remove o link da Amazon de um produto importado. |
 | GET | `/amazon-affiliates/search` | chaves | Busca na Amazon por palavras-chave, departamento e página. |
 | GET | `/amazon-affiliates/products` | | Os seus produtos importados. |
 | POST | `/amazon-affiliates/products/{id}/refresh` | chaves | Atualiza agora o preço de um produto. |

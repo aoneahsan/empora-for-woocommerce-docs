@@ -79,7 +79,9 @@ ASIN を指定して取り込むか（1件ずつ、または最大10件まとめ
 | --- | --- | --- | --- |
 | GET | `/amazon-affiliates/status` | | 接続済みかどうか、設定済みのキー、マーケットプレイス。 |
 | DELETE | `/amazon-affiliates/credentials` | | 保存済みの2つのキーを消去します。 |
+| POST | `/amazon-affiliates/credentials/verify` |  | 保存されたキーを Amazon に確認します。 |
 | POST | `/amazon-affiliates/import` | キー | ASIN を1件（`asin`）、または最大10件（`asins`）取り込みます。 |
+| DELETE | `/amazon-affiliates/products/{id}` |  | インポートした商品の Amazon リンクを外します。 |
 | GET | `/amazon-affiliates/search` | キー | キーワード、部門、ページを指定して Amazon を検索します。 |
 | GET | `/amazon-affiliates/products` | | 取り込んだ商品。 |
 | POST | `/amazon-affiliates/products/{id}/refresh` | キー | 1つの商品の価格を今すぐ更新します。 |

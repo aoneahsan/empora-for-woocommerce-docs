@@ -111,6 +111,9 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET               | `/bundles/{id}`             | One bundle, with its items.                             |
 | PATCH / PUT / POST | `/bundles/{id}`             | Update a bundle. All three verbs are registered.        |
 | DELETE            | `/bundles/{id}`             | Delete a bundle.                                        |
+| GET / PATCH / PUT / POST | `/bundles/{id}/contents` | Read and save the products inside a bundle. |
+| GET | `/bundles/products/{id}/variations` | The variations of a product. |
+| GET | `/bundles/product-search` | Find products to put in a bundle. |
 | POST              | `/bundles/{id}/items`       | Add an item to a bundle.                                |
 | PATCH / PUT / POST | `/bundles/items/{id}`       | Update a bundle item.                                   |
 | DELETE            | `/bundles/items/{id}`       | Remove a bundle item.                                   |

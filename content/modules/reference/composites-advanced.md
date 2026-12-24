@@ -79,6 +79,7 @@ All routes are on `aiowc/v1`.
 | GET    | `/composites/{id}`              | Read a composite with its components.                                                                                       | `id`                         | Open read, rate limited |
 | PATCH  | `/composites/{id}`              | Update a composite and its components.                                                                                      | –                            | Manage                  |
 | DELETE | `/composites/{id}`              | Delete a composite.                                                                                                         | `id`                         | Manage                  |
+| GET / PATCH / PUT / POST | `/composites/settings` | Read and write the module settings. | – | Manage |
 | POST   | `/composites/{id}/configure`    | Validate a pick set and price it, without saving.                                                                           | `id`, `selections`           | Public write            |
 | POST   | `/configurations/save`          | Save a pick set for the current user or guest session; accepts `name`.                                                      | `composite_id`, `selections` | Public write            |
 | GET    | `/configurations/{share_token}` | Load a saved configuration by its share token.                                                                              | `share_token`                | Open read, rate limited |

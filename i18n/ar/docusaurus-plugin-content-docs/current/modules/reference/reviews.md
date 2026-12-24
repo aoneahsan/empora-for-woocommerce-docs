@@ -115,6 +115,7 @@ format: md
 | POST | ⁦`/reviews/{id}/reply`⁩ | نشر رد المتجر على مراجعة | `id` و`reply` |
 | GET | ⁦`/reviews/media`⁩ | قائمة انتظار الوسائط، مع التصفية بـ `status`، حتى `limit` | — |
 | POST | ⁦`/reviews/media/{id}/approve`⁩ | اعتماد عنصر وسائط واحد | `id` |
+| GET | ⁦`/reviews/summary`⁩ | إجماليات التقييم للمتجر كله | — |
 | DELETE | ⁦`/reviews/media/{id}`⁩ | حذف عنصر وسائط واحد | `id` |
 | GET | ⁦`/reviews/settings`⁩ | قراءة الإعدادات | — |
 | POST | ⁦`/reviews/settings`⁩ | تحديث الإعدادات | — |

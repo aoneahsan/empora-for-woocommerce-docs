@@ -36,7 +36,7 @@ Activer le module crée les quatre tables ci-dessous et planifie les trois tâch
 
 ## Réglages {#settings}
 
-Ce module ne déclare aucune constante `DEFAULTS`. Ses réglages sont lus et enregistrés par `GET`/`PUT /rewards/settings` au lieu d’être déclarés dans la classe du module : c’est l’écran d’administration qui les définit.
+Les valeurs par défaut sont déclarées dans `Service/RewardsSettings.php` : un point par unité de devise et des points qui expirent au bout de 365 jours, entre autres. L’écran d’administration les lit et les enregistre par `GET`/`PUT /rewards/settings`.
 
 ## Gains {#earning}
 
@@ -93,6 +93,7 @@ Toutes les routes sont dans `aiowc/v1` et répondent avec l’enveloppe `{ succe
 | GET | `/rewards/customers` | Les clients et leurs soldes. |
 | GET | `/rewards/customers/{id}` | Un client. |
 | GET | `/rewards/customers/{id}/transactions` | Le registre de ce client. |
+| POST | `/rewards/customers/{id}/recalculate` | Recalcule maintenant le solde d’un client. |
 | POST | `/rewards/customers/{id}/adjust` | Ajoute ou retire des points (`points`). |
 | GET | `/rewards/top-earners` | Les soldes les plus élevés. |
 | GET | `/rewards/activity` | Les mouvements récents, tous clients confondus. |
@@ -102,6 +103,8 @@ Toutes les routes sont dans `aiowc/v1` et répondent avec l’enveloppe `{ succe
 | GET / PATCH / PUT / POST / DELETE | `/rewards/tiers/{id}` | Gère un niveau. |
 | GET | `/rewards/tiers/distribution` | La répartition des clients entre les niveaux. |
 | GET | `/rewards/diagnostics` | Le détail de santé propre au module. |
+| POST | `/rewards/diagnostics/recalculate` | Recalcule maintenant tous les soldes. |
+| POST | `/rewards/diagnostics/expire` | Fait expirer les points arrivés à échéance. |
 | GET / PATCH / PUT / POST | `/rewards/settings` | Lit et enregistre les réglages. |
 
 ### Routes clients {#customer-routes}
@@ -176,8 +179,7 @@ Le module signale un avertissement quand ses tables manquent ou que WooCommerce 
 
 ## Limites connues {#known-gaps}
 
-- **Le solde par client est un total mis en cache et rapproché chaque semaine.** Entre deux rapprochements, c’est lui que voient le panier et le client : un solde qui dérive peut rester faux jusqu’à une semaine, sauf si le recalcul est déclenché plus tôt. L’administration ne propose aucun moyen de le lancer à la demande.
+- **Le solde par client est un total mis en cache et rapproché chaque semaine.** Entre deux rapprochements, c’est lui que voient le panier et le client. Un administrateur peut recalculer le solde d’un client, ou de tous, à tout moment.
 - **Un événement de bonus de parrainage est déclenché, mais le module n’a aucun mécanisme de parrainage propre** : `aiowc_rp_referral_bonus_awarded` existe pour qu’autre chose l’appelle, et les points de parrainage dépendent donc d’un autre module ou d’un code personnalisé qui fournit le parrainage.
-- Les réglages ne sont pas déclarés comme valeurs par défaut dans le module : aucun endroit unique du code n’indique quels sont ces réglages ni leurs valeurs par défaut.
 - L’attribution du niveau est stockée sur la ligne de solde : elle est actualisée au même rythme que le solde, et non à l’instant où un seuil est franchi.
 - Les points sont une remise sur le panier ; il est impossible de les dépenser sur un produit précis ou de les convertir en avoir.

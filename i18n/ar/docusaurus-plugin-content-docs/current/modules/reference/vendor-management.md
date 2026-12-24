@@ -46,9 +46,9 @@ format: md
 | `commission_type` | `percentage` | `percentage` أو `fixed` أو `tiered`. |
 | `minimum_payout_amount` | `50` | البائع الذي يقل رصيده عن هذا المبلغ تتخطاه دورة الصرف. |
 | `payout_schedule` | `monthly` | `weekly` أو `biweekly` أو `monthly`: متى تعدّ مهمة الصرف نفسها مستحقة. |
-| `auto_approve_products` | `false` | يُقرأ عند إسناد منتج، لكن فرعيه كليهما يعطيان النتيجة نفسها؛ والتفاصيل في [ثغرات معروفة](#known-gaps). |
+| `auto_approve_products` | `false` | تفعيل المنتج المُسند فورًا. وعند إيقافه، ينتظر المنتج بالحالة `pending` ولا يحقق للبائع شيئًا حتى يُفعَّل. |
 | `vendor_dashboard_page` | `0` | معرّف الصفحة التي تحمل الرمز القصير للوحة التحكم. |
-| `enable_vendor_ratings` | `true` | يُحفظ، لكن لا شيء يكتب تقييمًا؛ والتفاصيل في [ثغرات معروفة](#known-gaps). |
+| `enable_vendor_ratings` | `true` | يحتسب مراجعات المنتجات المعتمدة في تقييم البائع. |
 | `show_vendor_on_product` | `true` | رسم سطر «يُباع من قِبل» في صفحة المنتج. |
 | `vendor_store_page_enabled` | `true` | تقديم أرشيف المتجر على ⁦`/vendor/{slug}/`⁩. |
 
@@ -163,5 +163,3 @@ format: md
 - **لا يُنفَّذ أي دفع.** فاستكمال عملية الصرف يسجّل مرجع معاملة يقدّمه المسؤول؛ ولا يُرسَل شيء إلى أي مزوّد دفع.
 - يقبل `commission_type` القيمة `tiered`، ويحمل كلٌّ من سجل البائع وسجل المنتج نوعًا، لكن لا يوجد جدول للشرائح؛ فلا مكان تُعرَّف فيه شرائح النسبة المتدرجة.
 - لا توجد شاشة إدارة لإسناد المنتجات إلى البائعين، ولا لتصفح بنود طلبات البائع؛ فكلاهما عبر REST فقط.
-- **تقييمات البائعين لا تُكتب أبدًا.** فـ `enable_vendor_ratings` إعداد موجود، وصف البائع فيه `rating_average` و`rating_count`، و⁦`VendorRepository::updateRating()`⁩ موجودة، لكن لا شيء يستدعيها، ولا يجمع أي مسار أو شاشة تقييمًا.
-- **الإعداد `auto_approve_products` بلا أثر.** ففي ⁦`VendorService::assignProduct()`⁩ يعطي فرعا العبارة الشرطية الثلاثية كلاهما ⁦`'active'`⁩، فيكون المنتج المسند نشطًا في الحالتين (`includes/Modules/VendorManagement/Service/VendorService.php:305`).

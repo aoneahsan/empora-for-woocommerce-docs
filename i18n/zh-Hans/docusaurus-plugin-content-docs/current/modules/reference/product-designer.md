@@ -76,8 +76,12 @@ format: md
 | --- | --- | --- | --- |
 | POST | `/product-designer/designs` | 店面，包括访客 | 保存设计及其预览图；返回一个设计键。 |
 | POST | `/product-designer/uploads` | 店面，包括访客 | 上传一张图片；返回它的键、大小、有效 DPI 以及任何警告。 |
+| GET | `/product-designer/uploads/{key}` | 店面，包括访客 | 按键读取已上传的图片。 |
 | GET | `/product-designer/products/{id}/template` | 管理员 | 读取商品的模板。 |
 | PUT / PATCH / POST | `/product-designer/products/{id}/template` | 管理员 | 保存商品的模板。 |
+| GET | `/product-designer/products` | 管理员 | 可以设计的商品。 |
+| GET | `/product-designer/orders` | 管理员 | 包含设计的订单。 |
+| POST | `/product-designer/designs/{key}/production/retry` | 管理员 | 重新生成某个设计的印刷文件。 |
 | GET | `/product-designer/orders/{order_id}/designs` | 管理员 | 订单上的设计。 |
 | GET | `/product-designer/designs/{key}/preview` | 管理员 | 下载预览图。 |
 | GET | `/product-designer/designs/{key}/production` | 管理员 | 下载生产文件。 |

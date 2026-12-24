@@ -89,8 +89,12 @@ mostrados aos clientes.
 | --- | --- | --- | --- |
 | POST | `/product-designer/designs` | Loja, inclusive visitantes sem conta | Salva um design com a prévia; devolve uma chave de design. |
 | POST | `/product-designer/uploads` | Loja, inclusive visitantes sem conta | Envia uma imagem; devolve a chave, o tamanho, o DPI efetivo e os avisos, se houver. |
+| GET | `/product-designer/uploads/{key}` | Loja, inclusive visitantes sem conta | Lê uma imagem enviada a partir da chave dela. |
 | GET | `/product-designer/products/{id}/template` | Administrador | Lê o template de um produto. |
 | PUT / PATCH / POST | `/product-designer/products/{id}/template` | Administrador | Salva o template de um produto. |
+| GET | `/product-designer/products` | Administrador | Produtos que podem ser personalizados. |
+| GET | `/product-designer/orders` | Administrador | Pedidos que contêm designs. |
+| POST | `/product-designer/designs/{key}/production/retry` | Administrador | Refaz os arquivos de impressão de um design. |
 | GET | `/product-designer/orders/{order_id}/designs` | Administrador | Os designs de um pedido. |
 | GET | `/product-designer/designs/{key}/preview` | Administrador | Baixa a imagem de prévia. |
 | GET | `/product-designer/designs/{key}/production` | Administrador | Baixa o arquivo de produção. |

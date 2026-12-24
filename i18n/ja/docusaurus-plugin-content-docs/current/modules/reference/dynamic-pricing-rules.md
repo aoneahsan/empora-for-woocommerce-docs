@@ -99,6 +99,7 @@ format: md
 | PUT, PATCH, POST | `/pricing-rules/{id}` | ルールを更新します。 | `manage_woocommerce` | `id` |
 | DELETE | `/pricing-rules/{id}` | ルールを削除します。 | `manage_woocommerce` | `id` |
 | GET | `/pricing-rules/{id}/usage` | ルールが適用された回数。 | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | `/pricing-rules/settings` | モジュールの設定を読み書きします。 | `manage_woocommerce` | – |
 | POST | `/pricing-rules/calculate` | 現在のルールで商品の価格を計算します。 | 公開、レート制限あり | `product_id` |
 
 `/calculate` が公開でレート制限付きなのは、お客様が数量を変えるのに合わせて、商品ページにその段階の価格を表示できるようにするためです。

@@ -87,6 +87,7 @@ format: md
 | POST | `/variations/swatches` | 创建色板。 | `manage_woocommerce` | `attribute_slug`、`term_id`、`swatch_type` |
 | PATCH | `/variations/swatches/{id}` | 更新色板。 | `manage_woocommerce` | `id` |
 | DELETE | `/variations/swatches/{id}` | 删除色板。 | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | `/variations/settings` | 读取和写入模块设置。 | `manage_woocommerce` | – |
 
 变体数据的两个写入路由需要的是 `edit_products`，而不是 `manage_woocommerce`，因此有权编辑商品的商店经理或编辑也可以使用它们。
 

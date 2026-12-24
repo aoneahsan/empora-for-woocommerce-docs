@@ -150,4 +150,4 @@ O módulo informa um aviso quando as tabelas dele estão faltando ou o WooCommer
 - A tarefa de limpeza do registro **não tem configuração de retenção**: ao contrário dos módulos [Busca inteligente de produtos](/modules/reference/smart-search) e [Filtros de produto avançados](/modules/reference/filters-advanced), que têm, cada um, uma configuração `analytics_retention`, o tempo de guarda dos registros de busca não aparece como opção.
 - Os termos buscados são guardados com um id de sessão e, para clientes logados, um id de usuário. São dados de comportamento de pessoas identificáveis e devem constar do aviso de privacidade da loja.
 - Não há filtro de relevância, então a ordem dos resultados só pode ser influenciada pelo peso de cada linha do índice.
-- `weight` fica na linha do índice, mas não há rota nem tela para defini-lo, então destacar um produto significa gravar direto na tabela.
+- `weight` é calculado a partir das vendas, da avaliação, do estoque e de o produto estar em destaque ou não. Não há tela para defini-lo à mão.

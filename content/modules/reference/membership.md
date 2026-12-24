@@ -45,13 +45,9 @@ licence permits the `membership` entitlement.
 - Renewal reminder and expiry emails, sent by two scheduled jobs.
 - Drip content, gated by a setting.
 
-### What is not wired {#what-is-not-wired}
+### Buying a membership {#what-is-not-wired}
 
-`MembershipService::processOrder()` exists and accepts an order ID, but nothing calls it: the module
-hooks no WooCommerce order or payment action. In this release a membership is created through the
-administrative REST endpoint, not automatically from a purchase. `createMembership()`, `renewMembership()`
-and `changeTier()` all accept an order ID, so the record can reference an order, but the link has to be
-made by the caller.
+An order for a product linked to a tier creates the membership, or renews the one the customer already has. This happens once per order, when payment completes or the order is marked completed. A guest order grants nothing, because a membership belongs to a customer account.
 
 ## Settings {#settings}
 

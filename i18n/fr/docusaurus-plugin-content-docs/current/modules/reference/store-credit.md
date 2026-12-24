@@ -86,6 +86,8 @@ Enregistrés par `StoreCreditRest::register_routes()` sur `rest_api_init`. Les r
 | GET | `/store-credit/users/{user_id}` | Le compte d’avoir d’un client, lu par un administrateur. |
 | POST | `/store-credit/adjust` | Ajuste le solde d’un client. |
 | POST | `/store-credit/bulk-adjust` | Ajuste plusieurs clients à la fois. |
+| GET | `/store-credit/reconciliation` | Soldes qui ne correspondent pas à leur registre. |
+| POST | `/store-credit/orders/{id}/return-overpayment` | Restitue l’avoir prélevé au-delà du total d’une commande. |
 | GET | `/store-credit/recent-transactions` | Les mouvements les plus récents du registre, tous clients confondus. |
 | GET | `/store-credit/settings` | Lit les réglages. |
 | PUT / PATCH / POST | `/store-credit/settings` | Met à jour les réglages. |

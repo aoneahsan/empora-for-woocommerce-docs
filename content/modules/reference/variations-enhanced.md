@@ -87,6 +87,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | POST   | `/variations/swatches`                  | Create a swatch.                                 | `manage_woocommerce`    | `attribute_slug`, `term_id`, `swatch_type` |
 | PATCH  | `/variations/swatches/{id}`             | Update a swatch.                                 | `manage_woocommerce`    | `id`                                       |
 | DELETE | `/variations/swatches/{id}`             | Delete a swatch.                                 | `manage_woocommerce`    | `id`                                       |
+| GET / PATCH / PUT / POST | `/variations/settings` | Read and write the module settings. | `manage_woocommerce` | – |
 
 The two write routes on variation data require `edit_products` rather than `manage_woocommerce`, so a shop manager or editor who may edit products can use them.
 

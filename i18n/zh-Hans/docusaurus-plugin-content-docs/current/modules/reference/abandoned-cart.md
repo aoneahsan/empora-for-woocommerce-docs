@@ -49,7 +49,7 @@ format: md
 
 `emailSequence` 以 JSON 数组的形式写入选项，读回时也是数组。每个值都会作为小时数传给 `strtotime()`，因此按出厂默认值，邮件会在购物车被标记为弃购后大约 1、3、7 小时发出，而不是 1、3、7 天。
 
-模块自带三个邮件主题（“You left something behind!”、“Your cart is waiting for you”、“Last chance! Complete your purchase”）。它们按位置分配；如果序列超过三项，之后的每封邮件都会重复使用第一个主题。这些主题不可配置。
+模块自带三个邮件主题（“您有东西忘在购物车里了。”、“您的购物车在等您”、“完成购买的最后机会”）。它们按位置分配；如果序列超过三项，之后的每封邮件都会重复使用第一个主题。这些主题不可配置。
 
 ## 管理界面 {#admin-screen}
 
@@ -71,6 +71,7 @@ format: md
 | GET | `/abandoned-carts/{id}` | 读取一个购物车。 | `id` |
 | POST | `/abandoned-carts/capture` | 从结账页面采集购物车及其邮箱地址。 | `email` |
 | GET | `/abandoned-carts/overview` | 管理概览中的各项计数。 | – |
+| GET / POST | `/abandoned-carts/unsubscribe` | 停止向签名邮件链接中的地址发送提醒；公开，有频率限制。 | `e`, `t` |
 | GET | `/abandoned-carts/stats` | 挽回统计数据。 | – |
 | GET | `/abandoned-carts/settings` | 读取上述设置。 | – |
 | PUT / PATCH / POST | `/abandoned-carts/settings` | 更新上述设置。 | – |

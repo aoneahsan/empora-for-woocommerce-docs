@@ -95,6 +95,7 @@ Todas as rotas ficam em `aiowc/v1`, respondem com o envelope `{ success, data, m
 | POST | `/shipping/rules` | Cria uma regra. | `name` |
 | PATCH / PUT / POST | `/shipping/rules/{id}` | Atualiza uma regra. Os três verbos estão registrados. | `id` |
 | DELETE | `/shipping/rules/{id}` | Exclui uma regra. | `id` |
+| GET / PATCH / PUT / POST | `/shipping/rules/settings` | Lê e grava as configurações do módulo. | – |
 | GET | `/shipping/zones` | Todas as áreas personalizadas. | – |
 | POST | `/shipping/zones` | Cria uma área personalizada. | `name` |
 | PATCH / PUT / POST | `/shipping/zones/{id}` | Atualiza uma área personalizada. | `id` |

@@ -84,6 +84,7 @@ format: md
 | POST | `/gift-cards-advanced/send` | Отправить карту получателю. | Проверка отправки | `card_id` |
 | GET | `/gift-cards-advanced/designs` | Доступные дизайны. | Публичный, с ограничением частоты | – |
 | POST | `/gift-cards-advanced/designs` | Создать дизайн. | `manage_woocommerce` | `name` |
+| GET / PATCH / PUT / POST | `/gift-cards-advanced/settings` | Прочитать и записать настройки модуля. | `manage_woocommerce` | – |
 | GET | `/gift-cards-advanced/{code}/balance` | Проверить баланс по коду. | Публичный, с ограничением частоты | – |
 | POST | `/gift-cards-advanced/{code}/apply` | Применить код к корзине. | Nonce и ограничение частоты | – |
 

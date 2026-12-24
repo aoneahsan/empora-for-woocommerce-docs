@@ -1,7 +1,7 @@
 ---
 id: activating-your-license
 title: ライセンスの有効化
-description: Empora のプレミアムライセンスを入力して有効化し、プレミアムモジュールを使えるようにします。接続したサイトの管理と、プランごとの利用権も説明します。
+description: "WordPress サイトで Empora のライセンスキーを入力して有効化し、プランに含まれるプレミアムモジュールを使えるようにします。キーが有効なサイトの管理方法も説明します。"
 keywords:
   - empora license
   - activate woocommerce license

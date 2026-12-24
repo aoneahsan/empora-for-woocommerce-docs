@@ -104,6 +104,7 @@ Toutes les routes sont dans `aiowc/v1`, répondent avec l’enveloppe `{ success
 | PATCH / PUT / POST | `/shipping/table-rates/{id}` | Met à jour une grille tarifaire. Les trois verbes sont enregistrés. | `id` |
 | DELETE | `/shipping/table-rates/{id}` | Supprime une grille tarifaire et ses tranches. | `id` |
 | POST | `/shipping/table-rates/{id}/clone` | Copie une grille tarifaire, avec ses tranches. | `id` |
+| GET / PATCH / PUT / POST | `/shipping/table-rates/settings` | Lit et enregistre les réglages du module. | – |
 | POST | `/shipping/import-rates` | Importe un fichier CSV de tranches dans une grille tarifaire. | – |
 | POST | `/shipping/test-rate` | Calcule le prix d’un panier d’exemple d’après les grilles. | – |
 

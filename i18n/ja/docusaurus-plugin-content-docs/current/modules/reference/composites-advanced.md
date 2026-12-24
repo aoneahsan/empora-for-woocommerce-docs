@@ -75,6 +75,7 @@ WooCommerce の商品データパネルに **組み合わせ** タブが追加�
 | GET | `/composites/{id}` | 組み合わせ商品を構成パーツとともに取得します。 | `id` | 公開の読み取り、レート制限あり |
 | PATCH | `/composites/{id}` | 組み合わせ商品とその構成パーツを更新します。 | – | 管理 |
 | DELETE | `/composites/{id}` | 組み合わせ商品を削除します。 | `id` | 管理 |
+| GET / PATCH / PUT / POST | `/composites/settings` | モジュールの設定を読み書きします。 | – | 管理 |
 | POST | `/composites/{id}/configure` | 選んだ内容を保存せずに検証し、価格を計算します。 | `id`、`selections` | 公開の書き込み |
 | POST | `/configurations/save` | 現在のユーザーまたはゲストのセッションに、選んだ内容を保存します。`name` を指定できます。 | `composite_id`、`selections` | 公開の書き込み |
 | GET | `/configurations/{share_token}` | 共有トークンで、保存した構成を読み込みます。 | `share_token` | 公開の読み取り、レート制限あり |

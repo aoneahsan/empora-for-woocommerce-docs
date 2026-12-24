@@ -62,6 +62,7 @@ format: md
 | PUT | `/inventory/locations/{id}` | जगह अपडेट करना। | `id` |
 | DELETE | `/inventory/locations/{id}` | जगह मिटाना। | `id` |
 | GET | `/inventory/logs` | ऑडिट लॉग; `product_id`, `location_id`, `change_type`, `start_date`, `end_date`, `limit`, `offset` स्वीकार करता है। | – |
+| POST | `/inventory/sync` | स्टॉक सिंक अभी चलाना। | – |
 | GET | `/inventory/low-stock` | किसी सीमा पर या उससे कम वाले प्रोडक्ट; `threshold`, `limit` स्वीकार करता है। | – |
 | POST | `/inventory/products/{product_id}/adjust` | स्टॉक घटाना-बढ़ाना; `reason` और `location_id` स्वीकार करता है। | `product_id`, `quantity` |
 | GET | `/inventory/products/{product_id}/history` | एक प्रोडक्ट के स्टॉक का इतिहास; `limit` स्वीकार करता है। | `product_id` |

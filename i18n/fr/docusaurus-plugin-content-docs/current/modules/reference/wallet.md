@@ -94,6 +94,7 @@ Toutes les routes sont dans `aiowc/v1` et répondent avec l’enveloppe `{ succe
 | POST | `/wallet/spend` | Débite le porte-monnaie du client connecté, éventuellement pour un `order_id`. | Utilisateur connecté | `amount` |
 | GET | `/wallet/admin/balance` | Le solde et l’historique paginé d’un client donné. `per_page` plafonné à 50. | `manage_woocommerce` | `user_id` |
 | POST | `/wallet/{user_id}/adjust` | Crédite ou débite un client. Le signe de `amount` détermine l’opération. | `manage_woocommerce` | `user_id`, `amount` |
+| GET / PATCH / PUT / POST | `/wallet/settings` | Lit et enregistre les réglages du module. | `manage_woocommerce` | – |
 
 Les deux lectures côté client déterminent l’utilisateur à partir de `get_current_user_id()` : elles décrivent donc toujours l’appelant, jamais un autre client.
 

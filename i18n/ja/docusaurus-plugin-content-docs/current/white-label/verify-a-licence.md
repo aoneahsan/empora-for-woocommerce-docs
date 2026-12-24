@@ -1,7 +1,7 @@
 ---
 id: verify-a-licence
 title: "Empora のライセンスの確認"
-description: "Empora のホワイトラベルライセンスを、キーまたは稼働中のドメインで確認する方法と、それぞれの結果の意味を説明します。"
+description: "Empora のホワイトラベルのライセンスを、確認ページで、証明書のキーまたは動作しているドメインから確認する方法と、それぞれの回答の意味を説明します。"
 slug: /white-label/verify-a-licence
 sidebar_position: 5
 last_update:

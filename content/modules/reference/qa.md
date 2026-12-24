@@ -51,15 +51,12 @@ Read through `ModuleSettings` with the `aiowc_qa_` prefix; defaults are `QaModul
 | `require_approval`      | `true`  | Whether new questions and answers start as pending | Yes — the question and answer services                                     |
 | `notify_admin`          | `true`  | Whether the shop is emailed about new activity     | Yes — the notification service                                             |
 | `enable_shortcode`      | `true`  | Whether `[aiowc_qa]` is registered at all          | Yes — checked before `add_shortcode`                                       |
-| `enable_voting`         | `true`  | Intended to switch voting off                      | **No** — the key is declared but never read, so voting is always available |
+| `enable_voting` | `true` | Whether answers can be voted on | Yes — with it off, the vote route answers 403 |
 
 The settings are editable from the **Settings** tab on the Product Q&A screen, over `GET` and
 `PATCH`/`POST`/`PUT` on `/qa/settings` (administrator-only). ⚠️ An earlier version of this page said there
 was no endpoint and that the values could only be changed through the option row; that route was added on
 2026-09-14.
-
-🔴 **A route is not the same as an effect.** `enable_voting` above is still declared and never read, so
-turning it off in the new form changes the stored value and not the behaviour. That is tracked separately.
 
 ## Admin screen {#admin-screen}
 

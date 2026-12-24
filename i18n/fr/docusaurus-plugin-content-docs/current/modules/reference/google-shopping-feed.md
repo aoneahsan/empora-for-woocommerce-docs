@@ -98,6 +98,7 @@ Toutes les routes sont dans `aiowc/v1` et répondent avec l’enveloppe `{ succe
 | POST | `/feeds/mappings` | Crée une correspondance. | `manage_woocommerce` | `type`, `local_value`, `mapped_value` |
 | DELETE | `/feeds/mappings/{id}` | Supprime une correspondance. | `manage_woocommerce` | `id` |
 | GET | `/feeds/logs` | Les générations et synchronisations passées. | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/feeds/settings` | Lit et enregistre les réglages du module. | `manage_woocommerce` | – |
 
 ## Intégration à WooCommerce {#woocommerce-integration}
 

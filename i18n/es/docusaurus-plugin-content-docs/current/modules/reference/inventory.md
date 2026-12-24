@@ -68,6 +68,7 @@ Los registra `InventoryRest` en `rest_api_init` y figuran en el archivo de contr
 | PUT | `/inventory/locations/{id}` | Actualizar una ubicación. | `id` |
 | DELETE | `/inventory/locations/{id}` | Borrar una ubicación. | `id` |
 | GET | `/inventory/logs` | Registro de auditoría; acepta `product_id`, `location_id`, `change_type`, `start_date`, `end_date`, `limit`, `offset`. | – |
+| POST | `/inventory/sync` | Ejecutar ahora la sincronización de existencias. | – |
 | GET | `/inventory/low-stock` | Productos con stock igual o inferior a un umbral; acepta `threshold`, `limit`. | – |
 | POST | `/inventory/products/{product_id}/adjust` | Ajustar el stock; acepta `reason` y `location_id`. | `product_id`, `quantity` |
 | GET | `/inventory/products/{product_id}/history` | Historial de stock de un producto; acepta `limit`. | `product_id` |

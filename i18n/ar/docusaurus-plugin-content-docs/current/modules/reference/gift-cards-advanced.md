@@ -84,6 +84,7 @@ format: md
 | POST | ⁦`/gift-cards-advanced/send`⁩ | إرسال بطاقة إلى مستلمها. | فحص الإرسال | `card_id` |
 | GET | ⁦`/gift-cards-advanced/designs`⁩ | التصاميم المتاحة. | عام، بحد لعدد الطلبات | – |
 | POST | ⁦`/gift-cards-advanced/designs`⁩ | إنشاء تصميم. | `manage_woocommerce` | `name` |
+| GET / PATCH / PUT / POST | ⁦`/gift-cards-advanced/settings`⁩ | قراءة إعدادات الوحدة وكتابتها. | `manage_woocommerce` | – |
 | GET | ⁦`/gift-cards-advanced/{code}/balance`⁩ | التحقق من رصيد رمز. | عام، بحد لعدد الطلبات | – |
 | POST | ⁦`/gift-cards-advanced/{code}/apply`⁩ | تطبيق رمز على السلة. | nonce، بحد لعدد الطلبات | – |
 

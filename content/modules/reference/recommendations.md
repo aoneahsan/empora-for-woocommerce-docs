@@ -61,7 +61,7 @@ Read through `ModuleSettings` with the `aiowc_rec_` prefix; defaults are
 | `interaction_days`       | `90`    | Age at which interaction rows are pruned          | Yes — passed to the cleanup job                      |
 | `show_on_product_page`   | `true`  | Whether the product-page rails render             | Yes — decides whether the hook is added at all       |
 | `show_on_cart`           | `true`  | Whether the cart cross-sells render               | Yes — decides whether the hook is added at all       |
-| `max_recommendations`    | `8`     | List length for the shortcodes                    | Yes — when a shortcode gives no `limit`; the product-page rail still uses `8` |
+| `max_recommendations` | `8` | How many products a list shows | Yes — on the product page, and in a shortcode that gives no `limit` |
 
 ## Admin screen {#admin-screen}
 

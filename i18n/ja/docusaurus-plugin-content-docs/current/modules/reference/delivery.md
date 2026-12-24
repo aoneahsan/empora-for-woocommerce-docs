@@ -79,6 +79,7 @@ format: md
 | POST | `/delivery/slots` | 時間帯テンプレートを作成します。 | `manage_woocommerce` | `day_of_week`、`start_time`、`end_time` |
 | PATCH / PUT / POST | `/delivery/slots/{id}` | 時間帯テンプレートを更新します。 | `manage_woocommerce` | – |
 | DELETE | `/delivery/slots/{id}` | 時間帯テンプレートを削除します。 | `manage_woocommerce` | – |
+| GET | `/delivery/shipping-methods` | 時間帯に結び付けられる配送方法。 | `manage_woocommerce` | – |
 | GET | `/delivery/slots/{date}` | 1つの日付で選べる時間帯と、残りの受付件数。 | 公開、レート制限あり | – |
 | GET | `/delivery/available-dates` | お客様が選べる日付。 | 公開、レート制限あり | – |
 | GET | `/delivery/blackout-dates` | すべての配送休止日。 | `manage_woocommerce` | – |

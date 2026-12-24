@@ -99,6 +99,7 @@ format: md
 | PUT, PATCH, POST | ⁦`/pricing-rules/{id}`⁩ | تحديث قاعدة. | `manage_woocommerce` | `id` |
 | DELETE | ⁦`/pricing-rules/{id}`⁩ | حذف قاعدة. | `manage_woocommerce` | `id` |
 | GET | ⁦`/pricing-rules/{id}/usage`⁩ | عدد المرات التي طُبّقت فيها القاعدة. | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | ⁦`/pricing-rules/settings`⁩ | قراءة إعدادات الوحدة وكتابتها. | `manage_woocommerce` | – |
 | POST | ⁦`/pricing-rules/calculate`⁩ | تسعير منتج وفق القواعد الحالية. | عام، بحد لعدد الطلبات | `product_id` |
 
 المسار ⁦`/calculate`⁩ عام ومحدود بعدد الطلبات، كي تعرض صفحة المنتج سعر الشريحة مباشرة أثناء تغيير العميل للكمية.

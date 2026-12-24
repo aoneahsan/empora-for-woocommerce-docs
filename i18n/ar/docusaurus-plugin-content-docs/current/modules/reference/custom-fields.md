@@ -77,6 +77,7 @@ format: md
 | PATCH | ⁦`/custom-fields/{id}`⁩ | تحديث تعريف حقل. | `manage_woocommerce` | `id` |
 | DELETE | ⁦`/custom-fields/{id}`⁩ | حذف تعريف حقل وقيمه. | `manage_woocommerce` | – |
 | POST | ⁦`/custom-fields/bulk`⁩ | تطبيق إجراء على عدة تعريفات دفعة واحدة. | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | ⁦`/custom-fields/settings`⁩ | قراءة إعدادات الوحدة وكتابتها. | `manage_woocommerce` | – |
 | GET | ⁦`/products/{id}/fields`⁩ | قيم الحقول لمنتج واحد. | عام، بحد لعدد الطلبات | `id` |
 | PUT | ⁦`/products/{id}/fields`⁩ | كتابة قيم الحقول لمنتج واحد. | `edit_products` | `id` |
 

@@ -45,11 +45,9 @@ Lus par `ModuleSettings` avec le préfixe `aiowc_qa_` ; les valeurs par défau
 | `require_approval` | `true` | Indique si les nouvelles questions et réponses commencent en attente | Oui : les services des questions et des réponses |
 | `notify_admin` | `true` | Indique si la boutique est prévenue par e-mail des nouvelles activités | Oui : le service de notification |
 | `enable_shortcode` | `true` | Indique si `[aiowc_qa]` est enregistré | Oui : vérifié avant `add_shortcode` |
-| `enable_voting` | `true` | Censé désactiver les votes | **Non** : la clé est déclarée mais jamais lue, si bien que les votes restent toujours possibles |
+| `enable_voting` | `true` | Indique si l’on peut voter sur les réponses | Oui : désactivé, la route de vote répond 403 |
 
 Les réglages se modifient depuis l’onglet **Réglages** de l’écran Questions-réponses produits, par `GET` et `PATCH`/`POST`/`PUT` sur `/qa/settings` (réservé aux administrateurs). ⚠️ Une version précédente de cette page indiquait qu’il n’existait pas de point de terminaison et que les valeurs ne pouvaient être modifiées que dans la ligne d’option ; cette route a été ajoutée le 14 septembre 2026.
-
-🔴 **Une route ne garantit pas un effet.** `enable_voting` ci-dessus est toujours déclaré et jamais lu : le désactiver dans le nouveau formulaire modifie la valeur stockée, pas le comportement. Ce point est suivi séparément.
 
 ## Écran d’administration {#admin-screen}
 

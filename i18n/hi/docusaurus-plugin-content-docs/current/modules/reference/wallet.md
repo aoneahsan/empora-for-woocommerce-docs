@@ -94,6 +94,7 @@ format: md
 | POST | `/wallet/spend` | साइन इन किए हुए ग्राहक के वॉलेट से घटाना, चाहें तो किसी `order_id` के नाम। | साइन इन किया हुआ उपयोगकर्ता | `amount` |
 | GET | `/wallet/admin/balance` | बताए गए ग्राहक का बैलेंस और पेजों में बंटा इतिहास। `per_page` ज़्यादा से ज़्यादा 50। | `manage_woocommerce` | `user_id` |
 | POST | `/wallet/{user_id}/adjust` | ग्राहक का बैलेंस बढ़ाना या घटाना। `amount` का चिह्न ही काम तय करता है। | `manage_woocommerce` | `user_id`, `amount` |
+| GET / PATCH / PUT / POST | `/wallet/settings` | मॉड्यूल की सेटिंग्स पढ़ना और लिखना। | `manage_woocommerce` | – |
 
 ग्राहक वाले दोनों पढ़ने के रूट उपयोगकर्ता को `get_current_user_id()` से पहचानते हैं, इसलिए वे हमेशा कॉल करने वाले का ही बताते हैं, किसी और ग्राहक का कभी नहीं।
 

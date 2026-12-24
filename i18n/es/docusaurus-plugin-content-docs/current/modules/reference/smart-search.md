@@ -149,7 +149,6 @@ El módulo emite una advertencia cuando faltan sus tablas o WooCommerce está in
 
 ## Limitaciones conocidas {#known-gaps}
 
-- `analytics_retention` no se puede poner en `0`. La tarea de tendencias documenta `0` como “conservar todo el historial de búsquedas” y lo implementa, pero el mínimo de la ruta es `1`, así que esa salida no se puede usar desde ninguna pantalla de administración. La pestaña ofrece de 1 a 3650 días.
 - **Se incluyen dos módulos de búsqueda, y cada uno mantiene sus propios datos.** Este y [Búsqueda AJAX en vivo](/modules/reference/search) tienen cada uno un registro de consultas y una tarea de reconstrucción aparte. Usar los dos indexa el catálogo dos veces y divide el registro de lo que buscaron los clientes. Una tienda debe elegir uno, y el otro módulo ofrece además sinónimos, seguimiento de clics y una columna de peso en el índice.
 - **Tres módulos se enganchan a `pre_get_posts` para cambiar la consulta de productos**: este, [Filtros de producto](/modules/reference/product-filters) y [Filtros de producto avanzados](/modules/reference/filters-advanced). Usar más de uno significa que varios módulos reescriben la misma consulta.
 - Las consultas de búsqueda se guardan con un ID de sesión y, en el caso de los clientes con sesión iniciada, con un ID de usuario, y se conservan 90 días de forma predeterminada. Eso debe figurar en el aviso de privacidad de la tienda.

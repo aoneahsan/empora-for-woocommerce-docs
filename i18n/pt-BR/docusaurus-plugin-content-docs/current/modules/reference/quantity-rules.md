@@ -76,6 +76,7 @@ Todas as rotas ficam em `aiowc/v1` e respondem com o envelope `{ success, data, 
 | PATCH / PUT / POST | `/quantity-rules/{id}` | Atualiza uma regra. Os três verbos estão registrados. | `manage_woocommerce` | `id` |
 | DELETE | `/quantity-rules/{id}` | Exclui uma regra. | `manage_woocommerce` | `id` |
 | POST | `/quantity-rules/bulk` | Aplica uma ação a várias regras de uma vez. | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/quantity-rules/settings` | Lê e grava as configurações do módulo. | `manage_woocommerce` | – |
 | POST | `/quantity-rules/validate` | Pergunta se uma quantidade seria permitida. | Pública, com limite de requisições | `product_id` |
 
 `/validate` é público e tem limite de requisições porque a página do produto o chama para visitantes que não estão logados; é também o que o testador da administração usa.

@@ -40,7 +40,6 @@ Stored in the bundled option row `aiowc_bis_settings`, written with autoload off
 | ----------------------------- | --------- | -------------------------------------------------------------------------- |
 | `enable_guest_subscriptions`  | `true`    | Accept subscriptions from shoppers who are not signed in.                  |
 | `require_double_optin`        | `true`    | A subscription only counts once the emailed confirmation link is followed. |
-| `notification_email_template` | `default` | Which template the notification email uses.                                |
 | `batch_size`                  | `50`      | Maximum notifications sent in one pass for one product.                    |
 | `auto_unsubscribe_after_days` | `90`      | Age at which the cleanup job removes stale subscriptions.                  |
 | `show_waitlist_count`         | `false`   | Show how many people are already waiting on the product page.              |
@@ -123,5 +122,4 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 ## Known gaps {#known-gaps}
 
 - The admin screen lists subscriptions only. The demand analytics and the notification history are reachable over REST but have no screen.
-- `notification_email_template` accepts a value, but the notification email is composed in `NotificationService` rather than selected from a set of templates.
 - `StockCheckJob` also carries its own `schedule()` helper that would register an hourly `wp_schedule_event`. The module does not call it — scheduling goes through the job queue at 30 minutes — so the helper is unused.

@@ -86,6 +86,7 @@ Toutes les routes sont dans `aiowc/v1` et répondent avec l’enveloppe `{ succe
 | PATCH | `/filters/sets/{id}` | Met à jour un jeu. | `manage_woocommerce` | – |
 | DELETE | `/filters/sets/{id}` | Supprime un jeu. | `manage_woocommerce` | `id` |
 | GET | `/filters/analytics` | Les filtres et les recherches utilisés par les clients. | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/filters/settings` | Lit et enregistre les réglages du module. | `manage_woocommerce` | – |
 | GET | `/products/filter` | Les produits qui correspondent à une combinaison de filtres. | Publique, avec limite de débit | – |
 
 Notez que `/filters/sets` et `/filters/sets/all` sont deux routes distinctes, avec deux permissions distinctes : la route publique ne renvoie que les jeux actifs, celle de l’administrateur renvoie tout.

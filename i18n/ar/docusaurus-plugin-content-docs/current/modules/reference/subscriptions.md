@@ -99,6 +99,7 @@ format: md
 | GET | ⁦`/subscriptions/{id}/orders`⁩ | طلباته. | `id` |
 | GET | ⁦`/subscriptions/{id}/status-history`⁩ | سجل حالاته. | `id` |
 | GET | ⁦`/subscriptions/{id}/retry-history`⁩ | محاولات الدفع الخاصة به. | `id` |
+| POST | ⁦`/subscriptions/cleanup`⁩ | تشغيل التنظيف الآن. | – |
 | GET | ⁦`/subscriptions/overview`⁩ | MRR ومعدل التسرب وأعداد الحالات. | – |
 | GET | ⁦`/subscriptions/diagnostics`⁩ | تفاصيل حالة الوحدة نفسها. | – |
 | GET / PATCH / PUT / POST | ⁦`/subscriptions/settings`⁩ | قراءة الإعدادات وكتابتها. | – |

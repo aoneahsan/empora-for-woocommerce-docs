@@ -79,7 +79,9 @@ format: md
 | --- | --- | --- | --- |
 | GET | ⁦`/amazon-affiliates/status`⁩ | | متصلة أم لا، والمفاتيح المضبوطة، والسوق. |
 | DELETE | ⁦`/amazon-affiliates/credentials`⁩ | | مسح المفتاحين المحفوظين. |
+| POST | ⁦`/amazon-affiliates/credentials/verify`⁩ |  | التحقق من المفاتيح المحفوظة لدى Amazon. |
 | POST | ⁦`/amazon-affiliates/import`⁩ | مفاتيح | استيراد ASIN واحد (`asin`) أو حتى عشرة (`asins`). |
+| DELETE | ⁦`/amazon-affiliates/products/{id}`⁩ |  | إزالة رابط Amazon من منتج مستورد. |
 | GET | ⁦`/amazon-affiliates/search`⁩ | مفاتيح | البحث في Amazon بالكلمات المفتاحية والقسم والصفحة. |
 | GET | ⁦`/amazon-affiliates/products`⁩ | | منتجاتك المستوردة. |
 | POST | ⁦`/amazon-affiliates/products/{id}/refresh`⁩ | مفاتيح | تحديث سعر منتج واحد الآن. |

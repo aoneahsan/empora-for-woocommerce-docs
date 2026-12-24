@@ -75,6 +75,7 @@ format: md
 | POST | `/checkout/steps/fields` | 创建一个步骤字段。 | `manage_woocommerce` | – |
 | PATCH | `/checkout/steps/fields/{id}` | 更新一个步骤字段。 | `manage_woocommerce` | `id` |
 | DELETE | `/checkout/steps/fields/{id}` | 删除一个步骤字段。 | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | `/checkout/steps/settings` | 读取和写入模块设置。 | `manage_woocommerce` | – |
 | POST | `/checkout/save-step` | 保存顾客在某一步的进度。 | 需要 nonce，有速率限制 | – |
 | POST | `/checkout/validate-step` | 验证单个步骤，但不提交订单。 | 需要 nonce，有速率限制 | – |
 | GET | `/checkout/restore` | 恢复已保存会话的步骤和数据。 | 公开，有速率限制 | – |

@@ -86,6 +86,7 @@ format: md
 | PATCH | `/filters/sets/{id}` | सेट अपडेट करना। | `manage_woocommerce` | – |
 | DELETE | `/filters/sets/{id}` | सेट मिटाना। | `manage_woocommerce` | `id` |
 | GET | `/filters/analytics` | ग्राहकों ने किससे फ़िल्टर किया और क्या खोजा। | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/filters/settings` | मॉड्यूल की सेटिंग्स पढ़ना और लिखना। | `manage_woocommerce` | – |
 | GET | `/products/filter` | फ़िल्टर के किसी जोड़ से मेल खाने वाले प्रोडक्ट। | सार्वजनिक, रेट लिमिट के साथ | – |
 
 ध्यान दें कि `/filters/sets` और `/filters/sets/all` दो अलग रूट हैं, दो अलग अनुमतियों के साथ: सार्वजनिक वाला सिर्फ़ चालू सेट लौटाता है, और एडमिनिस्ट्रेटर वाला सब कुछ।

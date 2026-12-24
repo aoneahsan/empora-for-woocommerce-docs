@@ -62,6 +62,7 @@ format: md
 | PUT | `/inventory/locations/{id}` | 拠点を更新します。 | `id` |
 | DELETE | `/inventory/locations/{id}` | 拠点を削除します。 | `id` |
 | GET | `/inventory/logs` | 監査ログ。`product_id`、`location_id`、`change_type`、`start_date`、`end_date`、`limit`、`offset` を指定できます。 | – |
+| POST | `/inventory/sync` | 在庫の同期を今すぐ実行します。 | – |
 | GET | `/inventory/low-stock` | 在庫がしきい値以下の商品。`threshold`、`limit` を指定できます。 | – |
 | POST | `/inventory/products/{product_id}/adjust` | 在庫を調整します。`reason` と `location_id` を指定できます。 | `product_id`、`quantity` |
 | GET | `/inventory/products/{product_id}/history` | 1つの商品の在庫履歴。`limit` を指定できます。 | `product_id` |

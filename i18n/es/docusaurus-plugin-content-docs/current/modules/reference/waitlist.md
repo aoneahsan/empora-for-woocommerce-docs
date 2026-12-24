@@ -32,7 +32,7 @@ Al activar el módulo se crean las dos tablas de abajo, se cargan los valores pr
 
 ## Ajustes {#settings}
 
-Se guardan en la fila de opciones `aiowc_wl_settings`, que se escribe con autoload desactivado. Solo se cargan cuando esa fila está vacía.
+Se guardan en la fila de opciones `aiowc_waitlist_settings`, que se escribe con autoload desactivado. Solo se cargan cuando esa fila está vacía.
 
 | Clave guardada | Valor predeterminado | Significado |
 | --- | --- | --- |
@@ -41,9 +41,6 @@ Se guardan en la fila de opciones `aiowc_wl_settings`, que se escribe con autolo
 | `auto_notify` | `true` | Enviar automáticamente cuando vuelve el stock. Desactivado, solo envía el control de la administración. |
 | `notification_delay` | `0` | Minutos de espera después de una reposición antes de enviar. Por encima de cero, se programa un evento único en lugar de enviar en el momento. |
 | `max_waitlist_size` | `0` | Tope por producto; `0` significa sin tope. Una lista llena rechaza con `waitlist_full`. |
-| `priority_window_hours` | `24` | Se carga, pero no se lee en ningún lado: vea [Limitaciones conocidas](#known-gaps). |
-
-> El prefijo de ajustes `aiowc_wl_` también lo usa el módulo [Lista de deseos](/modules/reference/wishlist), así que los dos escriben en la misma fila `aiowc_wl_settings`. Vea [Limitaciones conocidas](#known-gaps).
 
 ## Unirse a la lista {#joining}
 
@@ -107,8 +104,4 @@ El módulo indica una advertencia cuando faltan sus tablas o WooCommerce está i
 
 ## Limitaciones conocidas {#known-gaps}
 
-- **El prefijo de ajustes choca con Lista de deseos.** Los dos módulos declaran `SETTINGS_PREFIX = 'aiowc_wl_'` y los dos guardan en `aiowc_wl_settings`. Lista de espera solo carga sus valores predeterminados cuando esa fila está vacía, así que, si Lista de deseos se activa primero, la fila ya existe y las claves de Lista de espera nunca se escriben: su servicio recurre entonces a sus propios valores predeterminados, fijos en el código, y el administrador no puede cambiarlos.
-- ~~No hay ruta ni pantalla de ajustes.~~ **Corregido el 14 de septiembre de 2026:** los ajustes se pueden editar desde la pestaña **Ajustes** mediante `GET`/`PATCH /waitlist/settings`. 🔴 El choque de prefijos de arriba sigue vigente: un formulario no sirve de nada si Lista de deseos es dueña de la fila donde se escriben los valores.
-- `priority_window_hours` se carga y nunca se lee.
 - La tabla de avisos tiene una columna `opened_at`, pero nada la escribe: no hay seguimiento de aperturas.
-- La vía con retraso programa el hook de la tarea horaria como un evento único, así que avisa de todos los productos que volvieron a tener stock, no solo del que lo provocó.

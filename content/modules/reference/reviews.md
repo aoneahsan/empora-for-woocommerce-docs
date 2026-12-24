@@ -115,6 +115,7 @@ Permission: admin.
 | POST   | `/reviews/{id}/reply`         | Post the shop's reply to a review                  | `id`, `reply` |
 | GET    | `/reviews/media`              | Media queue, filterable by `status`, up to `limit` | —             |
 | POST   | `/reviews/media/{id}/approve` | Approve one media item                             | `id`          |
+| GET | `/reviews/summary` | Rating totals for the whole shop | — |
 | DELETE | `/reviews/media/{id}`         | Delete one media item                              | `id`          |
 | GET    | `/reviews/settings`           | Read settings                                      | —             |
 | POST   | `/reviews/settings`           | Update settings                                    | —             |

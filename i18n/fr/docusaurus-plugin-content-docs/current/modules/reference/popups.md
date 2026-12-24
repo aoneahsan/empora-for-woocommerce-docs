@@ -80,6 +80,7 @@ Permission : gestion.
 | DELETE | `/popups/{id}` | Supprime une pop-up | `id` |
 | POST | `/popups/{id}/ab-test` | Ajoute une variante A/B | `id`, `variant_name` |
 | GET | `/popups/{id}/analytics` | Impressions, conversions et chiffres des variantes | `id` |
+| GET / PATCH / PUT / POST | `/popups/settings` | Lit et enregistre les réglages du module | — |
 
 ### Boutique {#storefront}
 

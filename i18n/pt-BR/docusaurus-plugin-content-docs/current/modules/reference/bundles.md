@@ -110,6 +110,9 @@ Todas as rotas ficam em `aiowc/v1` e respondem com o envelope `{ success, data, 
 | GET | `/bundles/{id}` | Um kit, com os itens dele. |
 | PATCH / PUT / POST | `/bundles/{id}` | Atualiza um kit. Os três verbos estão registrados. |
 | DELETE | `/bundles/{id}` | Exclui um kit. |
+| GET / PATCH / PUT / POST | `/bundles/{id}/contents` | Lê e grava os produtos de um kit. |
+| GET | `/bundles/products/{id}/variations` | As variações de um produto. |
+| GET | `/bundles/product-search` | Encontra produtos para colocar em um kit. |
 | POST | `/bundles/{id}/items` | Acrescenta um item a um kit. |
 | PATCH / PUT / POST | `/bundles/items/{id}` | Atualiza um item do kit. |
 | DELETE | `/bundles/items/{id}` | Remove um item do kit. |

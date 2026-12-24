@@ -63,14 +63,12 @@ format: md
 
 ### 弃购挽回 {#abandoned-cart-recovery}
 
-- 自动检测购物车（无操作 60 分钟以上）
-- 按会话、用户和邮箱地址跟踪购物车
+- 购物车来自[弃购挽回](/modules/reference/abandoned-cart)模块，该模块只在顾客同意后才保存购物车
 - 挽回工作流触发器
 - 挽回状态跟踪
 
 ### 后台任务 {#background-jobs}
 
-- `aiowc_ea_detect_abandoned_carts`：每 15 分钟
 - `aiowc_ea_run_workflow_action`：执行延迟的操作
 - `aiowc_ea_cleanup_logs`：每天清理日志（保留 30 天）
 
@@ -82,8 +80,9 @@ format: md
 | `aiowc_email_templates` | 邮件模板内容 |
 | `aiowc_workflows` | 工作流定义 |
 | `aiowc_workflow_logs` | 执行历史 |
-| `aiowc_abandoned_carts` | 购物车跟踪 |
+| `aiowc_ea_abandoned_carts` | 购物车跟踪 |
 | `aiowc_workflow_executions` | 幂等性跟踪 |
+| `aiowc_ea_suppressions` | 已退订的地址 |
 
 ## 管理界面 {#admin-ui}
 
@@ -113,43 +112,20 @@ format: md
 | POST | `/email-automation/send-test` | 发送测试邮件 |
 | GET | `/email-automation/diagnostics` | 健康检查 |
 | POST | `/email-automation/cleanup` | 手动清理 |
+| GET/PUT | `/email-automation/settings` | 读取和写入模块设置。 |
+| GET | `/email-automation/triggers`, `/rules`, `/actions`, `/placeholders` | 工作流编辑器可提供的选项。 |
 
 ## 文件结构 {#file-structure}
 
 ```
 includes/Modules/EmailAutomation/
 ├── EmailAutomationModule.php
-├── Schema/DatabaseSchema.php
-├── DTO/
-│   ├── BrandProfile.php
-│   ├── EmailTemplate.php
-│   ├── Workflow.php
-│   ├── WorkflowAction.php
-│   ├── WorkflowRule.php
-│   └── WorkflowLog.php
-├── Repository/
-│   ├── BrandProfileRepository.php
-│   ├── EmailTemplateRepository.php
-│   ├── WorkflowRepository.php
-│   ├── WorkflowLogRepository.php
-│   └── AbandonedCartRepository.php
-├── Service/
-│   ├── EmailRenderer.php
-│   ├── TemplateOverrideService.php
-│   ├── PlaceholderResolver.php
-│   ├── TriggerRegistry.php
-│   ├── RuleEvaluator.php
-│   ├── ActionExecutor.php
-│   ├── WorkflowEngine.php
-│   ├── IdempotencyService.php
-│   ├── AbandonedCartDetector.php
-│   └── DiagnosticsService.php
-├── Rest/EmailAutomationRest.php
-├── Frontend/EmailPreviewHandler.php
-└── Jobs/
-    ├── AbandonedCartDetectorJob.php
-    ├── WorkflowRunnerJob.php
-    └── LogCleanupJob.php
+├── Schema/          tables and the default templates
+├── DTO/             BrandProfile, EmailTemplate, Workflow, WorkflowLog
+├── Repository/      brand profile, templates, workflows, logs
+├── Service/         rendering, placeholders, triggers, rules, actions, engine
+├── Rest/            routes and their endpoints
+└── Jobs/            WorkflowRunnerJob, LogCleanupJob
 ```
 
 ## 可观测性事件 {#observability-events}

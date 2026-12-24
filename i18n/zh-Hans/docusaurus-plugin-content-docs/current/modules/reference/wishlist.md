@@ -42,13 +42,11 @@ format: md
 | `enableForGuests` | `enable_for_guests` | `true` | 允许未登录的顾客使用心愿单。 |
 | `defaultPrivacy` | `default_privacy` | `private` | `private`、`shared`（通过链接）或 `public`。 |
 | `buttonPosition` | `button_position` | `after_add_to_cart` | 收藏按钮在商品页面上的显示位置。 |
-| `showCount` | `show_count` | `true` | 设置 API 会读取它，但没有任何前台处理程序读取，见[已知不足](#known-gaps)。 |
+| `showCount` | `show_count` | `true` | 在“我的账户”菜单中显示已保存商品的数量。 |
 | `priceDropThreshold` | `price_drop_threshold` | `10` | 价格下降多少百分比算作降价。 |
 | `priceDropEmail` | `price_drop_email` | `true` | 发送降价邮件。关闭后，任务不做检查就直接返回。 |
 | `maxWishlistsPerUser` | `max_wishlists_per_user` | `5` | 每位顾客最多可以有几个列表。 |
 | `cleanupDays` | `cleanup_days` | `90` | 被放弃的访客列表超过多少天后由清理任务删除。 |
-
-> 设置前缀 `aiowc_wl_` 与[商品候补名单](/modules/reference/waitlist)模块共用，因此两个模块写入同一个 `aiowc_wl_settings` 行。见[已知不足](#known-gaps)。
 
 ## 身份：已登录顾客与访客 {#identity-signed-in-and-guest}
 
@@ -87,6 +85,7 @@ format: md
 | GET | `/wishlists/{id}` | 读取一个列表及其中的商品。 | 会话检查 | `id` |
 | PUT / PATCH / POST | `/wishlists/{id}` | 重命名列表或更改其隐私设置。 | 会话检查 | `id` |
 | DELETE | `/wishlists/{id}` | 删除列表。 | 会话检查 | `id` |
+| POST | `/wishlists/quick-remove` | 从调用者的列表中移除一件商品。 | 会话检查 | `product_id` |
 | POST | `/wishlists/{id}/items` | 添加商品，可附带 `variation_id` 和 `quantity`。 | 会话检查 | `id`、`product_id` |
 | DELETE | `/wishlists/items/{item_id}` | 移除一件商品。 | 会话检查 | `item_id` |
 | POST | `/wishlists/{id}/move-to-cart` | 把列表中的所有商品移入购物车。 | 会话检查 | `id` |
@@ -136,7 +135,4 @@ format: md
 
 ## 已知不足 {#known-gaps}
 
-- **设置前缀与商品候补名单模块冲突**。两个模块都声明了 `SETTINGS_PREFIX = 'aiowc_wl_'`，也都保存到 `aiowc_wl_settings`。心愿单模块通过 `ModuleSettings` 读取设置，它会把自己的默认值与该行中的内容合并，因此心愿单仍能正常工作；但两个模块的键共用同一行，而只在该行为空时才写入默认值的商品候补名单模块，永远不会写入自己的键。
-- **默认心愿单的隐私设置是从旧版选项中读取的**。`WishlistRepository::createDefault()` 调用的是 `get_option('aiowc_wl_default_privacy', 'private')`，而不是合并后的设置。合并的选项行一旦存在，迁移就会删除这个旧版键，因此无论 `defaultPrivacy` 如何设置，新建的默认列表始终是 `private`（`includes/Modules/Wishlist/Repository/WishlistRepository.php:143`）。
-- **`showCount` 对店面没有任何效果**。它会被保存，由设置 API 返回，也出现在管理表单中，但没有任何前台处理程序读取它。
 - 没有用于浏览或编辑单个心愿单的管理界面；概览只报告总计数据和收藏最多的商品。

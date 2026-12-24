@@ -44,7 +44,7 @@ sidebar_position: 5
 | --- | --- | --- |
 | Square | `connect.squareup.com` | 商品和库存同步。 |
 | Klaviyo | `a.klaviyo.com` | 顾客和订单事件。 |
-| Google 商品信息与广告 | Google | 商品数据源同步。 |
+| Google Listings & Ads | Google | 商品数据源同步。 |
 | 多币种汇率 | exchangerate-api.com / openexchangerates.org | 仅货币代码列表，不含任何商店数据。 |
 | 社交账号登录 | OAuth 服务商 | 顾客选择该方式时进行的标准 OAuth 握手。 |
 | 实时更新 | Pusher Channels、Ably 或您的 Soketi 服务器 | 表示某个聊天或拍卖有变化的信号：不含消息、出价或姓名。访客的浏览器会连接该服务，因此它能看到访客的 IP 地址。 |

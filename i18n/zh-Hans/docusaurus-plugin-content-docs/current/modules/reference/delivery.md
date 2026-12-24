@@ -79,6 +79,7 @@ format: md
 | POST | `/delivery/slots` | 创建时段模板。 | `manage_woocommerce` | `day_of_week`、`start_time`、`end_time` |
 | PATCH / PUT / POST | `/delivery/slots/{id}` | 更新时段模板。 | `manage_woocommerce` | – |
 | DELETE | `/delivery/slots/{id}` | 删除时段模板。 | `manage_woocommerce` | – |
+| GET | `/delivery/shipping-methods` | 时段可以关联的配送方式。 | `manage_woocommerce` | – |
 | GET | `/delivery/slots/{date}` | 某一天可用的时段及其剩余容量。 | 公开，有速率限制 | – |
 | GET | `/delivery/available-dates` | 顾客可以选择的日期。 | 公开，有速率限制 | – |
 | GET | `/delivery/blackout-dates` | 所有不配送日期。 | `manage_woocommerce` | – |

@@ -86,6 +86,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | PATCH  | `/filters/sets/{id}`       | Update a set.                                               | `manage_woocommerce` | –             |
 | DELETE | `/filters/sets/{id}`       | Delete a set.                                               | `manage_woocommerce` | `id`          |
 | GET    | `/filters/analytics`       | What customers have filtered and searched by.               | `manage_woocommerce` | –             |
+| GET / PATCH / PUT / POST | `/filters/settings` | Read and write the module settings. | `manage_woocommerce` | – |
 | GET    | `/products/filter`         | Products matching a filter combination.                     | Public, rate-limited | –             |
 
 Note that `/filters/sets` and `/filters/sets/all` are two different routes with two different permissions: the public one returns active sets only, and the administrator one returns everything.

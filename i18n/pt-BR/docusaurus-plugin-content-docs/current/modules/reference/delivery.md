@@ -79,6 +79,7 @@ Todas as rotas ficam em `aiowc/v1` e respondem com o envelope `{ success, data, 
 | POST | `/delivery/slots` | Cria um modelo de faixa. | `manage_woocommerce` | `day_of_week`, `start_time`, `end_time` |
 | PATCH / PUT / POST | `/delivery/slots/{id}` | Atualiza um modelo de faixa. | `manage_woocommerce` | – |
 | DELETE | `/delivery/slots/{id}` | Exclui um modelo de faixa. | `manage_woocommerce` | – |
+| GET | `/delivery/shipping-methods` | Métodos de entrega aos quais uma faixa pode ser vinculada. | `manage_woocommerce` | – |
 | GET | `/delivery/slots/{date}` | As faixas disponíveis em uma data, com a capacidade restante. | Pública, com limite de requisições | – |
 | GET | `/delivery/available-dates` | As datas que o cliente pode escolher. | Pública, com limite de requisições | – |
 | GET | `/delivery/blackout-dates` | Todas as datas bloqueadas. | `manage_woocommerce` | – |

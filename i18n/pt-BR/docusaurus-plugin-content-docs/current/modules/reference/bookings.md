@@ -119,6 +119,7 @@ Todas as rotas ficam em `aiowc/v1` e respondem com o envelope `{ success, data, 
 | POST | `/bookings/{id}/no-show` | Registra que o cliente não compareceu. |
 | POST | `/bookings/{id}/reschedule` | Remarca a reserva. |
 | GET | `/bookings/{id}/logs` | O histórico de transições dela. |
+| GET | `/bookings/diagnostics` | Detalhes da saúde do próprio módulo. |
 | POST | `/bookings/bulk/confirm` / `/bulk/cancel` | Age sobre várias de uma vez. |
 | GET | `/bookings/export` | Exporta as reservas. |
 | GET / POST / PUT / PATCH | `/bookings/settings` | Lê o pacote de configurações; grava só as chaves enviadas. |

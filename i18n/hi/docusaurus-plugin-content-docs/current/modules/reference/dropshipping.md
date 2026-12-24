@@ -97,6 +97,10 @@ format: md
 | POST | `/dropshipping/orders/{wc_order_id}/forward` | ऑर्डर उसके सप्लायर को भेजना। | `wc_order_id` |
 | POST / PUT | `/dropshipping/orders/{id}/tracking` | ड्रॉपशिप ऑर्डर पर ट्रैकिंग दर्ज करना। | `id`, `tracking_number` |
 | GET | `/dropshipping/orders/{wc_order_id}/profit` | किसी ऑर्डर का मुनाफ़ा। | `wc_order_id` |
+| GET | `/dropshipping/stats` | एडमिन के सारांश के आंकड़े। | – |
+| POST | `/dropshipping/sync-inventory` | स्टॉक सिंक अभी चलाना। | – |
+| GET / PATCH / PUT / DELETE | `/dropshipping/suppliers/{id}` | एक सप्लायर को मैनेज करना। | `id` |
+| GET / POST | `/dropshipping/suppliers` | सप्लायर की सूची देखना और नए जोड़ना। | `name` |
 | GET | `/dropshipping/products/{product_id}/mapping` | प्रोडक्ट किस सप्लायर से जुड़ा है। | `product_id` |
 | POST / PUT | `/dropshipping/products/{product_id}/mapping` | प्रोडक्ट को सप्लायर से जोड़ना। | `product_id`, `supplier_id` |
 | DELETE | `/dropshipping/products/{product_id}/mapping` | यह जोड़ हटाना। | `product_id` |

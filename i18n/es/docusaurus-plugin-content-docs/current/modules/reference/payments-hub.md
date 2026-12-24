@@ -16,7 +16,7 @@ El Centro de pagos agrega a WooCommerce una pasarela de pago de tipo **compra ah
 
 Alrededor de la pasarela están las piezas que necesita una oferta de este tipo: **reglas de elegibilidad** que deciden a quién se le ofrece, **mensajes promocionales** en la página del producto y en el carrito para que la opción se vea antes del pago, y un registro de cada evento de un plan.
 
-🔴 **Lea la sección *Cómo se cobra* de abajo antes de activar esto en una tienda en funcionamiento.** La programación de los planes está completa; el cobro de las cuotas posteriores a la primera no lo está, y el módulo viene con el modo de prueba activado.
+🔴 **Lea la sección _Cómo se cobra_ de abajo antes de activar esto en una tienda en funcionamiento.** La programación de los planes está completa. Para cobrar las cuotas posteriores a la primera hace falta un controlador de pagos propio, y el módulo viene con el modo de prueba activado.
 
 ## Disponibilidad {#availability}
 
@@ -67,9 +67,7 @@ Esta es la parte que hay que entender antes de poner el módulo en marcha.
 
 1. **Modo de prueba, el predeterminado.** `testMode` viene en `true`, y en modo de prueba cada cobro devuelve éxito de inmediato con un identificador `test_…` generado. No se envía nada a ninguna pasarela.
 2. **Un filtro se encarga del cobro.** `aiowc_bnpl_process_gateway_payment` es el verdadero punto de integración. Una tienda que implemente este filtro puede cobrar con el token guardado a través de su propia pasarela y devolver el resultado, y ese resultado es el que se usa.
-3. 🔴 **Sin filtro y con el modo de prueba desactivado: el camino alternativo.** El módulo comprueba que la pasarela del pedido existe y admite tokenización, y después **agrega una nota al pedido, genera un id de transacción ficticio, dispara `aiowc_bnpl_installment_charged` y devuelve éxito.** **No** llama a la pasarela. La cuota se marca como `paid`, el contador avanza y el plan termina por completarse, **sin que se cobre dinero después del primer pago.**
-
-El código fuente no lo oculta: el camino del cobro está comentado como simulado.
+3. **Sin filtro y con el modo de prueba desactivado.** El cobro se rechaza. El pedido recibe una nota que indica que la cuota no se cobró, el fallo queda en el registro y la cuota sigue sin pagar.
 
 **Lo que el módulo sí hace bien alrededor de ese hueco** merece decirse, porque significa que la pieza que falta es de verdad la llamada de cobro y no el diseño que la rodea. El token de pago guardado se busca en los metadatos del pedido, se resuelve mediante `WC_Payment_Tokens` y **se comprueba que pertenece al propio cliente del pedido** antes de usarlo, así que el manejo del token es correcto. También se comprueba que la pasarela admite tokenización. Todo lo que rodea al cobro está; la llamada que mueve el dinero, no.
 
@@ -136,7 +134,7 @@ Se ejecutan con Action Scheduler, y que la tarea por lotes programe una acción 
 
 | Hook | Propósito |
 | --- | --- |
-| `aiowc_bnpl_process_gateway_payment` | 🔴 **Filtro: el punto de integración que de verdad cobra una cuota.** Devuelva un arreglo de resultado para cobrar; si devuelve `null`, el módulo sigue por el camino que no hace nada, descrito arriba. |
+| `aiowc_bnpl_process_gateway_payment` | 🔴 **Filtro: el punto de integración que cobra de verdad una cuota.** Devuelva un arreglo con el resultado para cobrar; si devuelve `null`, el cobro se rechaza. |
 | `aiowc_bnpl_installment_charged` | Se registró una cuota como cobrada. |
 | `aiowc_bnpl_plan_defaulted` | Un plan entró en incumplimiento. |
 
@@ -150,7 +148,7 @@ La ruta de diagnóstico del módulo informa de su estado de configuración, incl
 
 ## Limitaciones conocidas {#known-gaps}
 
-- 🔴 **Tal como viene, las cuotas posteriores a la primera no se cobran de verdad.** Con `testMode` activado, que es lo predeterminado, cada cobro es un éxito simulado. Con el modo de prueba desactivado y sin el filtro `aiowc_bnpl_process_gateway_payment` implementado, el módulo escribe una nota en el pedido, inventa un id de transacción y marca la cuota como pagada **sin llamar a la pasarela**. Una tienda tiene que implementar ese filtro antes de ofrecer cuotas con dinero real.
+- 🔴 **Tal como viene, las cuotas posteriores a la primera no se cobran.** Con `testMode` activado, que es lo predeterminado, cada cobro es un éxito simulado. Con el modo de prueba desactivado y sin el filtro `aiowc_bnpl_process_gateway_payment`, el cobro se rechaza y la cuota sigue sin pagar. Una tienda tiene que implementar ese filtro antes de ofrecer cuotas con dinero real.
 - El módulo ofrece cuotas, pero no hace ninguna evaluación de crédito; la elegibilidad son las propias reglas de la tienda sobre el importe del pedido y el cliente, no una comprobación de la capacidad de pago. Eso tiene implicaciones regulatorias sobre el crédito al consumo en muchas jurisdicciones, y le corresponde a la tienda resolverlas.
 - La pasarela se registra en WooCommerce antes de comprobar si el módulo está activado, así que puede aparecer en la lista de ajustes de pago de WooCommerce aunque el propio módulo esté desactivado.
 - El camino de pagos vencidos marca el plan como `defaulted`; nada cobra el saldo pendiente ni revierte el pedido.

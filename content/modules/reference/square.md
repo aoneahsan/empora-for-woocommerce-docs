@@ -56,7 +56,7 @@ Mappings tie a WooCommerce product to a Square item id and variation id with a s
 
 `POST /square/webhook` is a public, rate-limited route that receives Square's notifications, with its own settings pair for configuring it. That is what turns a scheduled mirror into a near-live one: a sale rung up on a Square terminal can reduce WooCommerce stock without waiting for the next run.
 
-Incoming notifications are authenticated by an **HMAC-SHA256 signature** in the `x-square-hmacsha256-signature` header, checked against a signature key from the webhook settings. 🔴 **When no signature key is configured, the check is skipped** — the code treats that as a development convenience. Configure the signature key as part of setting the webhook up; see the limits below.
+Incoming notifications are authenticated by an **HMAC-SHA256 signature** in the `x-square-hmacsha256-signature` header, checked against a signature key from the webhook settings. **When no signature key is saved, every notification is refused** and a warning is logged, so save the key as part of setting the webhook up.
 
 ## Admin screen {#admin-screen}
 
@@ -132,4 +132,3 @@ The diagnostics route reports the module's own state — connection, tokens, map
 - **A Square account and an OAuth application are required**, and none ships with the plugin, so the module does nothing until a store completes that setup on Square's side.
 - Only one location is synced at a time, so a chain with several Square locations mirrors one of them into WooCommerce, not the aggregate.
 - Inventory sync depends on the token refresh job running. If WP-Cron does not fire, the token expires and sync stops — reported as a sync failure rather than as an expiry.
-- 🔴 **The webhook skips signature validation when no signature key is configured.** The route is public, so with the key unset it accepts any request that reaches it and treats it as a Square notification — which drives inventory changes. Setting the signature key is not an optional hardening step; it is part of enabling the webhook at all.

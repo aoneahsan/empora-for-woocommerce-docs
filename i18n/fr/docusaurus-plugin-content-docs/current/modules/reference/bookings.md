@@ -119,6 +119,7 @@ Toutes les routes sont dans `aiowc/v1` et répondent avec l’enveloppe `{ succe
 | POST | `/bookings/{id}/no-show` | Indique que le client ne s’est pas présenté. |
 | POST | `/bookings/{id}/reschedule` | La déplace. |
 | GET | `/bookings/{id}/logs` | Son historique de transitions. |
+| GET | `/bookings/diagnostics` | Détail de l’état de santé du module. |
 | POST | `/bookings/bulk/confirm` / `/bulk/cancel` | Agit sur plusieurs réservations à la fois. |
 | GET | `/bookings/export` | Exporte les réservations. |
 | GET / POST / PUT / PATCH | `/bookings/settings` | Lit l’ensemble des réglages ; n’écrit que les clés envoyées. |

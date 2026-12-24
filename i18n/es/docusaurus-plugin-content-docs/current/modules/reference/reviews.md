@@ -118,6 +118,7 @@ Permiso: administrador.
 | POST | `/reviews/{id}/reply` | Publicar la respuesta de la tienda a una reseña | `id`, `reply` |
 | GET | `/reviews/media` | Cola de medios, con filtro por `status`, hasta `limit` | — |
 | POST | `/reviews/media/{id}/approve` | Aprobar un elemento multimedia | `id` |
+| GET | `/reviews/summary` | Totales de valoraciones de toda la tienda | — |
 | DELETE | `/reviews/media/{id}` | Borrar un elemento multimedia | `id` |
 | GET | `/reviews/settings` | Leer los ajustes | — |
 | POST | `/reviews/settings` | Actualizar los ajustes | — |

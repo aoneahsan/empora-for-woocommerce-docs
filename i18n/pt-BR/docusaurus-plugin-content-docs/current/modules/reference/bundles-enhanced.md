@@ -79,6 +79,7 @@ Todas as rotas ficam em `aiowc/v1` e respondem com o envelope `{ success, data, 
 | GET | `/bundles-enhanced/{id}` | Um kit, com os itens dele. Lido pela loja. | Pública, com limite de requisições | `id` |
 | PATCH | `/bundles-enhanced/{id}` | Atualiza um kit. | `manage_woocommerce` | – |
 | DELETE | `/bundles-enhanced/{id}` | Exclui um kit. | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | `/bundles-enhanced/settings` | Lê e grava as configurações do módulo. | `manage_woocommerce` | – |
 | POST | `/bundles-enhanced/{id}/configure` | Calcula o preço e valida uma configuração sem colocá-la no carrinho. | Nonce, com limite de requisições | `id`, `selections` |
 | POST | `/bundles-enhanced/add-to-cart` | Coloca um kit configurado no carrinho. | Nonce, com limite de requisições | `bundle_id`, `selections` |
 

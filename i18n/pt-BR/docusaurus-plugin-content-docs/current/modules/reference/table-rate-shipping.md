@@ -104,6 +104,7 @@ Todas as rotas ficam em `aiowc/v1`, respondem com o envelope `{ success, data, m
 | PATCH / PUT / POST | `/shipping/table-rates/{id}` | Atualiza uma tabela de frete. Os três verbos estão registrados. | `id` |
 | DELETE | `/shipping/table-rates/{id}` | Exclui uma tabela de frete e as faixas dela. | `id` |
 | POST | `/shipping/table-rates/{id}/clone` | Copia uma tabela de frete, com as faixas. | `id` |
+| GET / PATCH / PUT / POST | `/shipping/table-rates/settings` | Lê e grava as configurações do módulo. | – |
 | POST | `/shipping/import-rates` | Importa um CSV de faixas para uma tabela de frete. | – |
 | POST | `/shipping/test-rate` | Calcula o frete de um carrinho de exemplo com as tabelas. | – |
 

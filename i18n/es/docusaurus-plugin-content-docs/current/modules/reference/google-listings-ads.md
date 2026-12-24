@@ -87,6 +87,7 @@ Todas las rutas están en `aiowc/v1` y responden con la estructura `{ success, d
 | GET | `/google-listings-ads/sync/status` | Si hay una sincronización en curso. |
 | GET | `/google-listings-ads/sync/logs` | Sincronizaciones anteriores. |
 | GET | `/google-listings-ads/sync/logs/{id}` | Una ejecución en detalle. |
+| POST | `/google-listings-ads/sync/logs/clear` | Vaciar el registro de sincronización. |
 | GET | `/google-listings-ads/mappings` | Asignaciones de productos a Google y su estado. |
 | GET | `/google-listings-ads/diagnostics` | Problemas detectados. |
 | POST | `/google-listings-ads/diagnostics/repair` | Repararlos. |

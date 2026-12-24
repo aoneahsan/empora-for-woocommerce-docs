@@ -79,6 +79,7 @@ format: md
 | GET | `/bundles-enhanced/{id}` | Один комплект с его позициями. Читается витриной. | Публичный, с ограничением частоты | `id` |
 | PATCH | `/bundles-enhanced/{id}` | Обновить комплект. | `manage_woocommerce` | – |
 | DELETE | `/bundles-enhanced/{id}` | Удалить комплект. | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | `/bundles-enhanced/settings` | Прочитать и записать настройки модуля. | `manage_woocommerce` | – |
 | POST | `/bundles-enhanced/{id}/configure` | Рассчитать цену и проверить состав, не добавляя в корзину. | Nonce и ограничение частоты | `id`, `selections` |
 | POST | `/bundles-enhanced/add-to-cart` | Добавить собранный комплект в корзину. | Nonce и ограничение частоты | `bundle_id`, `selections` |
 

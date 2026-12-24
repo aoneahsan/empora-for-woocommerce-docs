@@ -27,7 +27,7 @@ Empora 自身のプランは [料金ページ](/pricing) にあります。
 |---|---|
 | ほしい物リスト | [ほしい物リスト](/modules/reference/wishlist) |
 | かご落ちリマインドメール | [かご落ちリマインドメール](/modules/reference/abandoned-cart) |
-| サブスクリプション | [サブスクリプション](/modules/reference/subscriptions) |
+| サブスクリプション | [定期購入](/modules/reference/subscriptions) |
 | オーダーバンプとアップセル | [オーダーバンプとアップセル](/modules/reference/upsells) |
 | 多通貨 | [多通貨](/modules/reference/multi-currency) |
 | PDF 請求書 | [PDF 請求書](/modules/reference/invoicing) |

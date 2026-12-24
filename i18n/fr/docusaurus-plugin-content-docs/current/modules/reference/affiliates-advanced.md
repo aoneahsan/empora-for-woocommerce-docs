@@ -40,10 +40,10 @@ Stockés dans la ligne d’option groupée `aiowc_aff_settings` ; les ancienne
 | `min_payout_amount` | `50.0` | Solde qu’un affilié doit atteindre pour qu’une demande de versement soit acceptée. |
 | `exclude_coupon_orders` | `false` | Activé, une commande qui a utilisé un coupon, quel qu’il soit, ne rapporte aucune commission. |
 | `two_tier_enabled` | `false` | Activé, le parent de l’affilié qui a apporté la vente gagne aussi la moitié de la commission de cet affilié. |
-| `commission_on_refund` | `deduct` | Règle enregistrée pour une commande remboursée. |
+| `commission_on_refund` | `deduct` | Ce que devient la commission quand sa commande est remboursée. |
 | `click_retention_days` | `180` | Âge à partir duquel la tâche de nettoyage supprime les lignes de clics. |
 
-Deux réglages n’atteignent pas le chemin REST. `AffiliatesController` construit ses propres `AffiliateService` et `PayoutService` sans arguments : `POST /affiliates/register` se comporte donc toujours comme si `require_approval` valait `true`, et `POST /affiliates/request-payout` applique toujours le minimum par défaut du service, soit 50. `commission_on_refund` est lu par le service des commissions et exposé par `commissionOnRefundPolicy()`, mais aucun hook de remboursement n’est enregistré et `markRefunded()` n’est appelé nulle part : pour l’instant, ce réglage ne change rien.
+`require_approval` et `min_payout_amount` s’appliquent aussi aux routes d’inscription et de versement. Quand une commande est remboursée, sa commission est elle aussi marquée comme remboursée, sauf si `commission_on_refund` vaut `keep`.
 
 ## Écran d’administration {#admin-screen}
 
@@ -85,6 +85,7 @@ Toutes les routes sont dans `aiowc/v1`. « Gestion » signifie `manage_wooco
 | DELETE | `/affiliates/admin/materials/{id}` | Supprime un élément de matériel promotionnel. | – |
 | GET | `/affiliates/admin/payouts` | Liste les demandes de versement. | – |
 | PUT / PATCH / POST | `/affiliates/admin/payouts/{id}` | Change l’état d’un versement ; accepte une `note`. | `status` |
+| GET / PATCH / PUT / POST | `/affiliates/settings` | Lit et enregistre les réglages du module. | – |
 
 ## Intégration à WooCommerce {#woocommerce-integration}
 

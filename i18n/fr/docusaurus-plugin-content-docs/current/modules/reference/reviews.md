@@ -105,6 +105,7 @@ Permission : administrateur.
 | POST | `/reviews/{id}/reply` | Publie la réponse de la boutique à un avis | `id`, `reply` |
 | GET | `/reviews/media` | La file des médias, filtrable par `status`, dans la limite de `limit` | — |
 | POST | `/reviews/media/{id}/approve` | Approuve un média | `id` |
+| GET | `/reviews/summary` | Totaux des notes de toute la boutique | — |
 | DELETE | `/reviews/media/{id}` | Supprime un média | `id` |
 | GET | `/reviews/settings` | Lit les réglages | — |
 | POST | `/reviews/settings` | Met à jour les réglages | — |

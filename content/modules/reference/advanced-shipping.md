@@ -177,5 +177,4 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 
 ## Known gaps {#known-gaps}
 
-- The rate cache is cleared on a schedule rather than on a rule edit, so a rate may be served from cache until the daily job runs.
 - The cleanup job depends on Action Scheduler, which WooCommerce ships; on a site where it is absent the job never runs and expired rules are never marked, with no warning raised by the health check.

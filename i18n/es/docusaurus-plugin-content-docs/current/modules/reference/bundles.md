@@ -110,6 +110,9 @@ Todas las rutas están en `aiowc/v1` y responden con la estructura `{ success, d
 | GET | `/bundles/{id}` | Un paquete, con sus artículos. |
 | PATCH / PUT / POST | `/bundles/{id}` | Actualizar un paquete. Los tres verbos están registrados. |
 | DELETE | `/bundles/{id}` | Borrar un paquete. |
+| GET / PATCH / PUT / POST | `/bundles/{id}/contents` | Leer y guardar los productos de un paquete. |
+| GET | `/bundles/products/{id}/variations` | Las variaciones de un producto. |
+| GET | `/bundles/product-search` | Buscar productos para agregar a un paquete. |
 | POST | `/bundles/{id}/items` | Agregar un artículo a un paquete. |
 | PATCH / PUT / POST | `/bundles/items/{id}` | Actualizar un artículo del paquete. |
 | DELETE | `/bundles/items/{id}` | Quitar un artículo del paquete. |

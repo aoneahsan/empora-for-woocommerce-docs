@@ -79,6 +79,7 @@ Toutes les routes sont dans `aiowc/v1` et répondent avec l’enveloppe `{ succe
 | POST | `/delivery/slots` | Crée un modèle de créneau. | `manage_woocommerce` | `day_of_week`, `start_time`, `end_time` |
 | PATCH / PUT / POST | `/delivery/slots/{id}` | Met à jour un modèle de créneau. | `manage_woocommerce` | – |
 | DELETE | `/delivery/slots/{id}` | Supprime un modèle de créneau. | `manage_woocommerce` | – |
+| GET | `/delivery/shipping-methods` | Méthodes de livraison auxquelles un créneau peut être lié. | `manage_woocommerce` | — |
 | GET | `/delivery/slots/{date}` | Les créneaux disponibles à une date, avec la capacité restante. | Publique, avec limite de débit | – |
 | GET | `/delivery/available-dates` | Les dates qu’un client peut choisir. | Publique, avec limite de débit | – |
 | GET | `/delivery/blackout-dates` | Toutes les dates bloquées. | `manage_woocommerce` | – |

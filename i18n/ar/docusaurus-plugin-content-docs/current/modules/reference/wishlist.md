@@ -42,13 +42,11 @@ format: md
 | `enableForGuests` | `enable_for_guests` | `true` | السماح بقوائم الأمنيات للمتسوقين الذين لم يسجّلوا الدخول. |
 | `defaultPrivacy` | `default_privacy` | `private` | `private` أو `shared` (عبر رابط) أو `public`. |
 | `buttonPosition` | `button_position` | `after_add_to_cart` | موضع رسم زر الحفظ في صفحة المنتج. |
-| `showCount` | `show_count` | `true` | تقرؤه واجهة الإعدادات البرمجية، لكن لا يقرؤه أي معالج في الواجهة الأمامية؛ والتفاصيل في [ثغرات معروفة](#known-gaps). |
+| `showCount` | `show_count` | `true` | يعرض عدد العناصر المحفوظة في قائمة «حسابي». |
 | `priceDropThreshold` | `price_drop_threshold` | `10` | نسبة الانخفاض المئوية التي تُعدّ انخفاضًا في السعر. |
 | `priceDropEmail` | `price_drop_email` | `true` | إرسال رسالة انخفاض السعر. وإيقافه يجعل المهمة تعود دون أي فحص. |
 | `maxWishlistsPerUser` | `max_wishlists_per_user` | `5` | الحد الأقصى لعدد القوائم لكل متسوق. |
 | `cleanupDays` | `cleanup_days` | `90` | العمر الذي تزيل عنده مهمة التنظيف قائمة زائر مهجورة. |
-
-> بادئة الإعدادات ⁦`aiowc_wl_`⁩ مشتركة مع وحدة [قائمة الانتظار](/modules/reference/waitlist)، فتكتب الوحدتان كلتاهما في الصف نفسه `aiowc_wl_settings`. والتفاصيل في [ثغرات معروفة](#known-gaps).
 
 ## الهوية: المسجّل الدخول والزائر {#identity-signed-in-and-guest}
 
@@ -87,6 +85,7 @@ format: md
 | GET | ⁦`/wishlists/{id}`⁩ | قراءة قائمة واحدة مع عناصرها. | حارس الجلسة | `id` |
 | PUT / PATCH / POST | ⁦`/wishlists/{id}`⁩ | إعادة تسمية قائمة أو تغيير خصوصيتها. | حارس الجلسة | `id` |
 | DELETE | ⁦`/wishlists/{id}`⁩ | حذف قائمة. | حارس الجلسة | `id` |
+| POST | ⁦`/wishlists/quick-remove`⁩ | إزالة منتج من قوائم صاحب الطلب. | حارس الجلسة | `product_id` |
 | POST | ⁦`/wishlists/{id}/items`⁩ | إضافة منتج، مع `variation_id` و`quantity`. | حارس الجلسة | `id` و`product_id` |
 | DELETE | ⁦`/wishlists/items/{item_id}`⁩ | إزالة عنصر. | حارس الجلسة | `item_id` |
 | POST | ⁦`/wishlists/{id}/move-to-cart`⁩ | نقل كل عناصر القائمة إلى السلة. | حارس الجلسة | `id` |
@@ -136,7 +135,4 @@ format: md
 
 ## ثغرات معروفة {#known-gaps}
 
-- **بادئة الإعدادات تتصادم مع وحدة قائمة الانتظار.** فالوحدتان كلتاهما تعرّفان ⁦`SETTINGS_PREFIX = 'aiowc_wl_'`⁩، وتحفظان في `aiowc_wl_settings`. وتقرأ وحدة قائمة الأمنيات عبر `ModuleSettings`، التي تدمج قيمها الافتراضية فوق ما يحمله الصف، فتواصل العمل؛ لكن مفاتيح الوحدتين تتشارك صفًا واحدًا، ووحدة قائمة الانتظار، التي لا تملأ قيمها إلا حين يكون الصف فارغًا، لا تكتب مفاتيحها أبدًا.
-- **خصوصية قائمة الأمنيات الافتراضية تُقرأ من خيار قديم.** فـ ⁦`WishlistRepository::createDefault()`⁩ تستدعي ⁦`get_option('aiowc_wl_default_privacy', 'private')`⁩ بدلًا من الإعداد المجمّع. ومتى وُجد الصف المجمّع، يحذف الترحيل ذلك المفتاح القديم، فتكون القائمة الافتراضية المنشأة حديثًا `private` دائمًا، أيًّا كانت قيمة `defaultPrivacy` (`includes/Modules/Wishlist/Repository/WishlistRepository.php:143`).
-- **لا أثر للإعداد `showCount` في واجهة المتجر.** فهو يُحفظ، وتُرجعه واجهة الإعدادات البرمجية، ويُعرض في نموذج الإدارة، لكن لا يقرؤه أي معالج في الواجهة الأمامية.
 - لا توجد شاشة إدارة لتصفح قوائم الأمنيات الفردية أو تعديلها؛ فالنظرة العامة لا تعرض إلا الإجماليات والمنتجات الأكثر حفظًا.

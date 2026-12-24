@@ -30,7 +30,7 @@ Empora کے اپنے پلان [قیمتوں کے صفحے](/pricing) پر ہیں
 | پروڈکٹ فلٹرز | [پروڈکٹ فلٹرز](/modules/reference/product-filters) |
 | آرڈر بمپس اور اپ سیلز | [آرڈر بمپس اور اپ سیلز](/modules/reference/upsells) |
 | کئی کرنسیاں | [کئی کرنسیاں](/modules/reference/multi-currency) |
-| کئی مراحل والا چیک آؤٹ (کلاسک چیک آؤٹ) | [کئی مراحل والا چیک آؤٹ (کلاسک چیک آؤٹ)](/modules/reference/multi-step-checkout) |
+| کئی مرحلوں والا چیک آؤٹ (کلاسک چیک آؤٹ) | [کئی مرحلوں والا چیک آؤٹ (کلاسک چیک آؤٹ)](/modules/reference/multi-step-checkout) |
 
 ## منتقل ہونے کا طریقہ {#moving-across}
 

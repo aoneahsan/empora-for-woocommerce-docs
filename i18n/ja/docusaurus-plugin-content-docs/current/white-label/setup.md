@@ -1,7 +1,7 @@
 ---
 id: setup
 title: "ホワイトラベルのデプロイのセットアップ"
-description: "お支払いの後、ホワイトラベル版 Empora がどのようにセットアップされるかを説明します。ドメイン、ブランド、ビルド、そしてデプロイが公開するライセンスファイルです。"
+description: "Wise の銀行振込でお支払いいただいた後の、ホワイトラベル版 Empora の設定の流れです。ドメインとブランドをお送りいただき、当社がビルドとライセンスファイルを用意します。"
 slug: /white-label/setup
 sidebar_position: 3
 last_update:

@@ -119,6 +119,7 @@ Todas las rutas están en `aiowc/v1` y responden con la estructura `{ success, d
 | POST | `/bookings/{id}/no-show` | Marcar que el cliente no se presentó. |
 | POST | `/bookings/{id}/reschedule` | Cambiarla de fecha. |
 | GET | `/bookings/{id}/logs` | Su historial de transiciones. |
+| GET | `/bookings/diagnostics` | El detalle de estado del propio módulo. |
 | POST | `/bookings/bulk/confirm` / `/bulk/cancel` | Actuar sobre varias a la vez. |
 | GET | `/bookings/export` | Exportar reservas. |
 | GET / POST / PUT / PATCH | `/bookings/settings` | Leer el grupo de ajustes; escribir solo las claves enviadas. |

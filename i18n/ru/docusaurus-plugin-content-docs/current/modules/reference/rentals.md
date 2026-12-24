@@ -130,6 +130,7 @@ format: md
 | PATCH / PUT / POST | `/rentals/{id}` | Обновить аренду. | `manage_woocommerce` | `id` |
 | POST | `/rentals/{id}/return` | Записать возврат. | `manage_woocommerce` | `id`, `return_date` |
 | POST | `/rentals/{id}/cancel` | Отменить аренду. | `manage_woocommerce` | `id` |
+| POST | `/rentals/quote` | Рассчитать цену аренды на выбранные даты; открытый маршрут с ограничением частоты. | Открытый, с ограничением частоты | `product_id`, `start`, `end`, `period` |
 | GET | `/rentals/overview` | Количества и суммы. | `manage_woocommerce` | – |
 | GET / POST | `/rentals/products/{product_id}/periods` | Прочитать и задать периоды аренды товара. | `manage_woocommerce` | `product_id`, `periods` при записи |
 | POST / DELETE | `/rentals/products/{product_id}/block-dates` | Закрыть и открыть даты. | `manage_woocommerce` | `product_id`, `start_date`, `end_date` |

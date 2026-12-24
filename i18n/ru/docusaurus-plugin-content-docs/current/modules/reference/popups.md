@@ -80,6 +80,7 @@ format: md
 | DELETE | `/popups/{id}` | Удалить окно | `id` |
 | POST | `/popups/{id}/ab-test` | Добавить вариант для A/B-теста | `id`, `variant_name` |
 | GET | `/popups/{id}/analytics` | Показы, конверсии и цифры по вариантам | `id` |
+| GET / PATCH / PUT / POST | `/popups/settings` | Прочитать и записать настройки модуля | — |
 
 ### Витрина {#storefront}
 

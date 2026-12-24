@@ -40,10 +40,10 @@ Gravadas na linha de opção única `aiowc_aff_settings`; as opções antigas se
 | `min_payout_amount` | `50.0` | Saldo de que o afiliado precisa para que uma solicitação de pagamento seja aceita. |
 | `exclude_coupon_orders` | `false` | Quando ligado, um pedido que usou qualquer cupom não gera comissão. |
 | `two_tier_enabled` | `false` | Quando ligado, o afiliado que está acima de quem indicou também ganha metade da comissão de quem indicou. |
-| `commission_on_refund` | `deduct` | Política gravada para um pedido reembolsado. |
+| `commission_on_refund` | `deduct` | O que acontece com a comissão quando o pedido dela é reembolsado. |
 | `click_retention_days` | `180` | Idade a partir da qual a tarefa de limpeza exclui as linhas de cliques. |
 
-Duas configurações não chegam ao caminho REST. `AffiliatesController` monta o próprio `AffiliateService` e o próprio `PayoutService` sem argumentos, então `POST /affiliates/register` sempre se comporta como se `require_approval` fosse `true`, e `POST /affiliates/request-payout` sempre aplica o mínimo padrão do próprio serviço, que é 50. `commission_on_refund` é lido pelo serviço de comissões e exposto por `commissionOnRefundPolicy()`, mas nenhum hook de reembolso está registrado e nada chama `markRefunded()`, então hoje essa configuração não muda nada.
+`require_approval` e `min_payout_amount` valem também para as rotas de cadastro e de pagamento. Quando um pedido é reembolsado, a comissão dele também é marcada como reembolsada, a menos que `commission_on_refund` seja `keep`.
 
 ## Tela de administração {#admin-screen}
 
@@ -85,6 +85,7 @@ Todas as rotas ficam em `aiowc/v1`. “Gerenciar” significa `manage_woocommerc
 | DELETE | `/affiliates/admin/materials/{id}` | Exclui um registro de material. | – |
 | GET | `/affiliates/admin/payouts` | Lista as solicitações de pagamento. | – |
 | PUT / PATCH / POST | `/affiliates/admin/payouts/{id}` | Muda a situação de um pagamento; aceita uma `note`. | `status` |
+| GET / PATCH / PUT / POST | `/affiliates/settings` | Lê e grava as configurações do módulo. | – |
 
 ## Integração com o WooCommerce {#woocommerce-integration}
 

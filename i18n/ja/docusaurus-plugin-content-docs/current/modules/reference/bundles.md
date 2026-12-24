@@ -110,6 +110,9 @@ format: md
 | GET | `/bundles/{id}` | 1つのセットと、その商品。 |
 | PATCH / PUT / POST | `/bundles/{id}` | セットを更新します。3つのメソッドすべてが登録されています。 |
 | DELETE | `/bundles/{id}` | セットを削除します。 |
+| GET / PATCH / PUT / POST | `/bundles/{id}/contents` | 商品セットに含まれる商品を読み取り、保存します。 |
+| GET | `/bundles/products/{id}/variations` | 商品のバリエーション。 |
+| GET | `/bundles/product-search` | 商品セットに入れる商品を探します。 |
 | POST | `/bundles/{id}/items` | セットに商品を追加します。 |
 | PATCH / PUT / POST | `/bundles/items/{id}` | セット内の商品を更新します。 |
 | DELETE | `/bundles/items/{id}` | セット内の商品を外します。 |

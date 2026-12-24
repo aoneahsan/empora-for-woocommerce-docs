@@ -86,8 +86,12 @@ download files through authenticated REST routes, and file paths are never shown
 | ------------------ | ---------------------------------------------- | --------------------------- | ---------------------------------------------------- |
 | POST               | `/product-designer/designs`                    | Storefront, guests included | Save a design with its preview; returns a design key. |
 | POST               | `/product-designer/uploads`                    | Storefront, guests included | Upload an image; returns its key, size, effective DPI and any warnings. |
+| GET | `/product-designer/uploads/{key}` | Storefront, guests included | Read back an uploaded image by its key. |
 | GET                | `/product-designer/products/{id}/template`     | Administrator               | Read a product's template.                           |
 | PUT / PATCH / POST | `/product-designer/products/{id}/template`     | Administrator               | Save a product's template.                           |
+| GET | `/product-designer/products` | Administrator | Products that can be designed. |
+| GET | `/product-designer/orders` | Administrator | Orders with designs in them. |
+| POST | `/product-designer/designs/{key}/production/retry` | Administrator | Make the print files of a design again. |
 | GET                | `/product-designer/orders/{order_id}/designs`  | Administrator               | The designs on an order.                             |
 | GET                | `/product-designer/designs/{key}/preview`      | Administrator               | Download the preview image.                          |
 | GET                | `/product-designer/designs/{key}/production`   | Administrator               | Download the production file.                        |

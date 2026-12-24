@@ -76,8 +76,12 @@ Sur nginx et les autres serveurs qui ignorent `.htaccess`, le nom de fichier al�
 | --- | --- | --- | --- |
 | POST | `/product-designer/designs` | Boutique, invités compris | Enregistre une création avec son aperçu ; renvoie une clé de création. |
 | POST | `/product-designer/uploads` | Boutique, invités compris | Téléverse une image ; renvoie sa clé, sa taille, sa résolution effective en DPI et les éventuels avertissements. |
+| GET | `/product-designer/uploads/{key}` | Boutique, invités compris | Relit une image téléversée à partir de sa clé. |
 | GET | `/product-designer/products/{id}/template` | Administrateur | Lit le modèle d’un produit. |
 | PUT / PATCH / POST | `/product-designer/products/{id}/template` | Administrateur | Enregistre le modèle d’un produit. |
+| GET | `/product-designer/products` | Administrateur | Produits personnalisables. |
+| GET | `/product-designer/orders` | Administrateur | Commandes qui contiennent des créations. |
+| POST | `/product-designer/designs/{key}/production/retry` | Administrateur | Recrée les fichiers d’impression d’une création. |
 | GET | `/product-designer/orders/{order_id}/designs` | Administrateur | Les créations d’une commande. |
 | GET | `/product-designer/designs/{key}/preview` | Administrateur | Télécharge l’image d’aperçu. |
 | GET | `/product-designer/designs/{key}/production` | Administrateur | Télécharge le fichier de production. |

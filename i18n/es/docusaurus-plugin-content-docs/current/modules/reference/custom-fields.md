@@ -77,6 +77,7 @@ Todas las rutas están en `aiowc/v1` y responden con la estructura `{ success, d
 | PATCH | `/custom-fields/{id}` | Actualizar una definición de campo. | `manage_woocommerce` | `id` |
 | DELETE | `/custom-fields/{id}` | Eliminar una definición de campo y sus valores. | `manage_woocommerce` | – |
 | POST | `/custom-fields/bulk` | Aplicar una acción a varias definiciones a la vez. | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/custom-fields/settings` | Leer y escribir los ajustes del módulo. | `manage_woocommerce` | – |
 | GET | `/products/{id}/fields` | Los valores de los campos de un producto. | Pública, con límite de solicitudes | `id` |
 | PUT | `/products/{id}/fields` | Escribir los valores de los campos de un producto. | `edit_products` | `id` |
 

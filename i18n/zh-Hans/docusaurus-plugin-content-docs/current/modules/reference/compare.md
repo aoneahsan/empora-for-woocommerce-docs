@@ -47,13 +47,11 @@ format: md
 
 ## 管理界面 {#admin-screen}
 
-**商品比较**标签页上有一个小型设置表单，包含三个控件：允许访客比较、最大商品数，以及在商店中显示按钮。
-
-这个表单提交的是 `guest_compare`、`max_items` 和 `show_on_shop`。而设置路由只接受 `maxProducts`、`compareFields`、`showButtonPosition`、`enableForGuests` 和 `comparePageId`，其他内容一律忽略，因此目前在这个界面上保存，不会改变已存储的设置。设置路由本身可以正常工作，只是界面的字段名与它不匹配。
+**比较**标签页是一个表单，用于修改上述设置。
 
 ## 列表与身份 {#lists-and-identity}
 
-列表要么属于已登录用户的 ID，要么属于访客的 WooCommerce 会话 ID。每次读写时，`getOrCreate` 都会为当前访客找到对应的列表。服务和仓储类中有一个合并例程，可以把访客列表转移到账户名下，但没有任何地方调用它，因此访客登录后，原来的列表不会随之转移。
+列表要么属于已登录用户的 ID，要么属于访客的 WooCommerce 会话 ID。每次读写时，`getOrCreate` 都会为当前访客找到对应的列表。访客登录后，其列表会并入账户中的列表。
 
 ## REST API 端点 {#rest-api-endpoints}
 

@@ -1,7 +1,7 @@
 ---
 id: updates-and-renewals
 title: "ホワイトラベルのアップデートと更新"
-description: "ホワイトラベル版 Empora で何がアップデートに当たるか、購入後どのくらいの期間アップデートが続くか、更新でどのように延長されるかを説明します。"
+description: "ホワイトラベル版 Empora のアップデートに含まれるもの、ライセンスや買い取りに付くアップデートの月数、その後に更新プランで期間を延ばす方法を説明します。"
 slug: /white-label/updates-and-renewals
 sidebar_position: 4
 last_update:

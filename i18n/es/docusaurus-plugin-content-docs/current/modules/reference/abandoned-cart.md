@@ -49,7 +49,7 @@ Los ajustes se guardan en una sola fila de opciones, `aiowc_ac_settings`, con `a
 
 `emailSequence` se escribe en la opción como un arreglo JSON y se vuelve a leer como arreglo. Cada valor se pasa a `strtotime()` como un número de horas, así que el valor predeterminado envía los correos aproximadamente 1, 3 y 7 horas después de que el carrito se marca como abandonado. Horas, no días.
 
-El módulo incluye tres asuntos (“¡Olvidó algo!”, “Su carrito le espera”, “¡Última oportunidad! Complete su compra”). Se asignan por posición, y una secuencia de más de tres entradas reutiliza el primer asunto en todos los mensajes siguientes. Los asuntos no se pueden configurar.
+El módulo incluye tres asuntos (“Dejó algo pendiente.”, “Su carrito le espera”, “Última oportunidad para completar su compra”). Se asignan por posición, y una secuencia de más de tres entradas reutiliza el primer asunto en todos los mensajes siguientes. Los asuntos no se pueden configurar.
 
 ## Pantalla de administración {#admin-screen}
 
@@ -71,6 +71,7 @@ Todas las rutas están en el espacio de nombres `aiowc/v1`. Abajo, “Administra
 | GET | `/abandoned-carts/{id}` | Leer un carrito. | `id` |
 | POST | `/abandoned-carts/capture` | Capturar un carrito y su correo desde la página de pago. | `email` |
 | GET | `/abandoned-carts/overview` | Totales para el resumen de la administración. | – |
+| GET / POST | `/abandoned-carts/unsubscribe` | Detener los recordatorios para la dirección de un enlace firmado del correo; pública y con límite de solicitudes. | `e`, `t` |
 | GET | `/abandoned-carts/stats` | Estadísticas de recuperación. | – |
 | GET | `/abandoned-carts/settings` | Leer los ajustes de arriba. | – |
 | PUT / PATCH / POST | `/abandoned-carts/settings` | Actualizar los ajustes de arriba. | – |

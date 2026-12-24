@@ -105,6 +105,7 @@ format: md
 | POST | `/reviews/{id}/reply` | Опубликовать ответ магазина на отзыв | `id`, `reply` |
 | GET | `/reviews/media` | Очередь медиа с фильтром по `status`, до `limit` | — |
 | POST | `/reviews/media/{id}/approve` | Одобрить один медиафайл | `id` |
+| GET | `/reviews/summary` | Итоги оценок по всему магазину | — |
 | DELETE | `/reviews/media/{id}` | Удалить один медиафайл | `id` |
 | GET | `/reviews/settings` | Прочитать настройки | — |
 | POST | `/reviews/settings` | Обновить настройки | — |

@@ -1,8 +1,8 @@
 ---
 id: social-login
-title: "社交账号登录：Google、Facebook、Apple、X"
+title: "社交账号登录：Google、Facebook、X"
 sidebar_label: "社交账号登录"
-description: "顾客通过完整的 OAuth 2.0 流程用 Google、Facebook、Apple 或 X 登录或注册，服务商账号会关联到其 WordPress 用户。"
+description: "顾客通过完整的 OAuth 2.0 流程，用 Google、Facebook 或 X 登录或注册，相应的账号会关联到其 WordPress 用户。"
 keywords:
   - woocommerce social login
   - oauth sign in
@@ -12,7 +12,7 @@ format: md
 ---
 ## 概述 {#overview}
 
-社交账号登录模块让顾客用 Google、Facebook、Apple 或 X（Twitter）登录或注册，而不必使用密码。它执行完整的 OAuth 2.0 授权码流程，把由此得到的服务商关联保存到某个 WordPress 用户上，并在后台持续刷新访问令牌。
+社交账号登录模块让顾客用 Google、Facebook 或 X（Twitter）登录或注册，而不必使用密码。它执行完整的 OAuth 2.0 授权码流程，把由此得到的服务商关联保存到某个 WordPress 用户上，并在后台持续刷新访问令牌。
 
 它适合希望减少结账时注册中途放弃的商店。每个服务商都必须先在该服务商自己的开发者控制台中完成设置：模块需要为每个要提供的服务商准备客户端 ID 和密钥。
 
@@ -43,9 +43,6 @@ format: md
 | `enable_facebook` | `false` | 提供 Facebook 按钮。 |
 | `facebook_app_id` | `''` | Meta 应用 ID。 |
 | `facebook_app_secret` | `''` | Meta 应用密钥。加密存储。 |
-| `enable_apple` | `false` | 提供 Apple 按钮。 |
-| `apple_client_id` | `''` | Apple 服务 ID。 |
-| `apple_team_id` | `''` | Apple 团队 ID。加密存储。 |
 | `enable_twitter` | `false` | 提供 X（Twitter）按钮。 |
 | `twitter_api_key` | `''` | X 的 API Key。 |
 | `twitter_api_secret` | `''` | X 的 API Secret。加密存储。 |
@@ -53,7 +50,7 @@ format: md
 | `login_redirect_url` | `''` | 登录成功后把顾客带到哪里。 |
 | `register_redirect_url` | `''` | 新账户创建后把顾客带到哪里。 |
 
-四个密钥字段在写入前会先加密，`GET /social-login/settings` 在返回时也会把它们隐去。
+三个机密字段在写入前会加密，`GET /social-login/settings` 在返回时会隐去它们。
 
 ## 服务商 {#providers}
 
@@ -61,10 +58,9 @@ format: md
 | --- | --- | --- |
 | Google | `accounts.google.com/o/oauth2/v2/auth` | `openid email profile` |
 | Facebook | `facebook.com/v18.0/dialog/oauth` | `email,public_profile` |
-| Apple | `appleid.apple.com/auth/authorize` | `name email` |
 | X | `twitter.com/i/oauth2/authorize` | `tweet.read users.read` |
 
-Apple 没有个人资料端点；个人资料从返回的 `id_token` 中解析出来。X 使用 PKCE，code verifier 保存在一个以 state 值为键、有效期十分钟的 transient 中。
+X 使用 PKCE，code verifier 保存在一个以 state 值为键、有效期十分钟的 transient 中。
 
 每个流程都会生成一个 32 个字符的 `state`，把它连同对应的服务商一起存入 transient；如果 state 缺失、已过期或属于另一个服务商，回调就会被拒绝。
 
@@ -84,7 +80,7 @@ Apple 没有个人资料端点；个人资料从返回的 `id_token` 中解析�
 
 - **OAuth 回调**：要粘贴到各服务商控制台中的回调 URL，带一个复制按钮，并显示已关联账号的数量。
 - **按钮与重定向**：按钮样式，以及登录后和注册后的重定向地址。
-- **每个服务商一张卡片**：Google、Facebook、Apple 和 X，每张都有启用开关和凭据字段。
+- **每个服务商一张卡片**：Google、Facebook 和 X，每张都有启用开关和凭据字段。
 
 它调用 `GET /social-login/settings` 和 `PUT /social-login/settings`。
 
@@ -140,10 +136,10 @@ Apple 没有个人资料端点；个人资料从返回的 `id_token` 中解析�
 
 ## 健康检查 {#health-check}
 
-当模块的数据表缺失，或者四个服务商都没有启用时，模块会报告警告；否则报告运行正常。
+当模块的数据表缺失，或者三个服务商都没有启用时，模块会报告警告；否则报告运行正常。
 
 ## 已知不足 {#known-gaps}
 
-- **Apple 的令牌交换发送了错误的凭据**。`OAuthService::getClientSecret()` 把 Apple 对应到 `apple_team_id`，并把它作为 `client_secret` 提交。Apple 要求的是一个用 `.p8` 私钥、其密钥 ID 和团队 ID 生成的签名 JWT，模块既没有用于这个值的字段，也不会生成它，因此按现有写法，Apple 的令牌交换不可能成功（`includes/Modules/SocialLogin/Service/OAuthService.php`，`getClientSecret()`）。
+- **不提供 Apple 登录**。它需要一个签名令牌，而模块不会生成这种令牌。
 - 没有可以查看谁关联了哪些账号的管理视图。`GET /social-login/accounts` 只返回调用者自己的数据，设置响应中也只有各服务商的数量。
-- 四个服务商密钥都以加密形式存储。`GET /social-login/settings` 会把每一个都置空，并在旁边加上一个 `<field>_set` 布尔值，这样界面无需接收密钥本身，就能显示密钥是否已设置。读取已关联账号时，也会以同样的方式去掉已存储的访问令牌和刷新令牌。
+- 三个服务商密钥都以加密形式存储。`GET /social-login/settings` 会把每一个都置空，并在旁边加上一个 `<field>_set` 布尔值，这样界面无需接收密钥本身，就能显示密钥是否已设置。读取已关联账号时，也会以同样的方式去掉已存储的访问令牌和刷新令牌。

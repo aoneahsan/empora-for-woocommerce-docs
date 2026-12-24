@@ -1,6 +1,7 @@
 ---
 id: installation
-title: インストール
+title: "Empora の WordPress プラグインのインストール"
+sidebar_label: インストール
 description: プラグインの ZIP を WordPress にアップロードして、Empora for WooCommerce をインストールします。動作要件、有効化、プラグインが作成するもの、アップデート、アンインストールを説明します。
 keywords:
   - install empora

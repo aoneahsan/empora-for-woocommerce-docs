@@ -32,7 +32,7 @@ Les hooks ne s’enregistrent que si `aiowc_module_enabled_quotes` est vrai et q
 
 ## Ce que fait le code {#what-the-code-does}
 
-- Un panier de devis propre à chaque visiteur, piloté par trois actions admin-ajax enregistrées pour les visiteurs connectés comme non connectés.
+- Un panier de devis propre à chaque visiteur, tenu par des routes REST qui fonctionnent pour les visiteurs connectés comme non connectés.
 - Un bouton **Ajouter au devis** affiché après le bouton d’ajout au panier, sur la fiche produit et dans les listes de produits de la boutique.
 - Des demandes de devis qui portent l’e-mail, le nom, le téléphone, l’entreprise et les notes du client, ainsi que les articles demandés.
 - Un fil de messages sur chaque devis, alimenté à la fois par le client et par la boutique.
@@ -126,11 +126,12 @@ Permission : gestion.
 
 ### Panier de devis {#basket}
 
-| Hook | Effet |
+| Méthode et chemin | Effet |
 | --- | --- |
-| `wp_ajax_aiowc_add_to_quote_basket` / `wp_ajax_nopriv_…` | Ajoute un article au panier de devis |
-| `wp_ajax_aiowc_remove_from_quote_basket` / `wp_ajax_nopriv_…` | Retire un article |
-| `wp_ajax_aiowc_update_quote_basket` / `wp_ajax_nopriv_…` | Met à jour les quantités |
+| `POST /quotes/basket/items` | Ajoute un article au panier de devis |
+| `DELETE /quotes/basket/items/{key}` | Retire un article |
+| `PUT /quotes/basket/items` | Met à jour les quantités |
+| `POST /quotes/basket/submit` | Envoie le panier comme demande de devis |
 
 ### Code court {#shortcode}
 

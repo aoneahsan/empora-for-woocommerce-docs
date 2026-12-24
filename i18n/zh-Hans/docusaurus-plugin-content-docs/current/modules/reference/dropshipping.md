@@ -97,6 +97,10 @@ format: md
 | POST | `/dropshipping/orders/{wc_order_id}/forward` | 把订单转发给它的供应商。 | `wc_order_id` |
 | POST / PUT | `/dropshipping/orders/{id}/tracking` | 为代发货订单记录物流跟踪信息。 | `id`、`tracking_number` |
 | GET | `/dropshipping/orders/{wc_order_id}/profit` | 订单的利润。 | `wc_order_id` |
+| GET | `/dropshipping/stats` | 管理概览的汇总数据。 | – |
+| POST | `/dropshipping/sync-inventory` | 立即运行库存同步。 | – |
+| GET / PATCH / PUT / DELETE | `/dropshipping/suppliers/{id}` | 管理一个供应商。 | `id` |
+| GET / POST | `/dropshipping/suppliers` | 列出和添加供应商。 | `name` |
 | GET | `/dropshipping/products/{product_id}/mapping` | 商品的供应商对应关系。 | `product_id` |
 | POST / PUT | `/dropshipping/products/{product_id}/mapping` | 把商品对应到供应商。 | `product_id`、`supplier_id` |
 | DELETE | `/dropshipping/products/{product_id}/mapping` | 移除对应关系。 | `product_id` |

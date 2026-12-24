@@ -1,7 +1,7 @@
 ---
 id: index
 title: ほかのプラグインから Empora への移行
-description: "ほかの14のプラグインとプラグインバンドルから WooCommerce ストアを Empora に移行する方法を、各ベンダー自身のページから読み取った日付付きの価格とともに説明します。"
+description: "14のプラグインやプラグインセットから WooCommerce ストアを Empora に移すときの案内です。各社のページで確認した日付入りの価格と、Empora で対応できる機能をまとめました。"
 slug: /compare
 sidebar_position: 1
 ---

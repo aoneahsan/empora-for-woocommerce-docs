@@ -49,7 +49,7 @@ Se o módulo Crédito na loja nunca foi ligado, este módulo continua emitindo e
 
 ## Configurações {#settings}
 
-Este módulo não tem a constante `DEFAULTS`. As configurações dele são lidas e gravadas por `GET`/`PUT /gift-cards/settings` e guardadas pelo próprio tratamento de configurações do módulo, em vez de declaradas como constante na classe do módulo.
+Os padrões são declarados na classe `SettingsShape` do módulo: os códigos começam com `GC` e têm 16 caracteres, e um cartão vence depois de 365 dias, entre outros. A tela de administração os lê e grava por `GET`/`PUT /gift-cards/settings`, e uma chave que o módulo não conhece é recusada.
 
 ## O vale {#the-card}
 
@@ -78,12 +78,7 @@ Os reembolsos também são tratados: o módulo se liga a `woocommerce_order_refu
 
 Um vale pode ser gerado em PDF a partir de um design gravado. A geração de PDF usa o **Dompdf**, que vem com o plugin; o TCPDF é usado no lugar dele quando o site por acaso o tem.
 
-O código QR do vale é gerado pela biblioteca que estiver disponível, nesta ordem: `chillerlan/php-qrcode`, depois `endroid/qr-code` e, se nenhuma das duas estiver instalada, o módulo recorre a **uma URL de imagem do Google Charts**.
-
-🔴 **Nenhuma das duas bibliotecas de QR vem com o plugin**, então, em uma instalação padrão, é essa alternativa que roda. Isso tem duas consequências, e as duas importam:
-
-- A imagem do QR do vale é carregada de um **endpoint de terceiros, do Google**, e a URL de resgate, que contém o código do vale-presente, vai na query string dessa requisição. Quem trata o código de um vale-presente como um token ao portador precisa levar isso em conta.
-- Esse endpoint é o antigo serviço Image Charts do Google. Uma loja que precisa de um código QR confiável deve instalar uma das duas bibliotecas de QR, o que faz o módulo gerar a imagem localmente.
+O QR code do vale é desenhado no seu próprio servidor com `chillerlan/php-qrcode`, que vem com o plugin. Nenhum serviço externo é chamado, então o código do vale-presente nunca sai do seu site.
 
 ## Várias moedas {#multi-currency}
 
@@ -110,11 +105,14 @@ Todas as rotas ficam em `aiowc/v1` e respondem com o envelope `{ success, data, 
 | GET | `/gift-cards/{id}/transactions` | O extrato desse vale. |
 | GET | `/gift-cards/statistics` | Totais de todos os vales. |
 | GET | `/gift-cards/diagnostics` | O detalhe de saúde do próprio módulo. |
+| POST | `/gift-cards/cleanup` | Roda a limpeza agora. |
 | GET / PATCH / PUT / POST | `/gift-cards/settings` | Lê e grava as configurações. |
 | GET / POST | `/gift-cards/templates` | Lista e cria designs de vale. |
 | GET / PATCH / PUT / POST / DELETE | `/gift-cards/templates/{id}` | Gerencia um design. |
 | GET | `/gift-cards/templates/{id}/preview` | Mostra um design para revisão. |
+| POST | `/gift-cards/templates/{id}/set-default` | Define um modelo visual como padrão. |
 | GET | `/store-credit/customer/{user_id}` | O crédito na loja de um cliente. |
+| GET | `/gift-cards/store-credit` | Clientes que têm crédito na loja. |
 | POST | `/store-credit/issue` | Emite crédito na loja (`user_id`, `amount`). |
 
 ### Rotas do cliente {#customer-routes}
@@ -183,7 +181,5 @@ O módulo informa um aviso quando as tabelas dele estão faltando ou o WooCommer
 
 ## Limitações conhecidas {#known-gaps}
 
-- **A alternativa do código QR chama um endpoint de terceiros, do Google, com a URL de resgate na query string**, porque nenhuma biblioteca de QR vem com o plugin. Instale `chillerlan/php-qrcode` ou `endroid/qr-code` para gerar a imagem localmente.
 - **A chave de liberação é `vouchers`, enquanto a chave do módulo é `gift_cards`**, o que é uma armadilha de verdade ao ler uma licença ou ao montar uma integração.
 - Até o módulo Crédito na loja ser ligado, os vales de crédito na loja daqui ficam separados dos saldos do módulo [Cupons inteligentes avançados](/modules/reference/smart-coupons-advanced); o aviso na administração é o único sinal.
-- As configurações não são declaradas como padrões no módulo, então não existe um lugar único no código que diga quais são as configurações do módulo e quais são os valores padrão delas.

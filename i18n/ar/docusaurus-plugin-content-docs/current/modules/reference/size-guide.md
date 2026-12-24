@@ -77,6 +77,7 @@ format: md
 | DELETE | ⁦`/size-guides/{id}`⁩ | حذف دليل | `id` | الإدارة |
 | POST | ⁦`/size-guides/{id}/recommend`⁩ | اقتراح مقاس من القياسات المرسلة | `id` و`product_id` | فحص الكتابة العامة |
 | GET | ⁦`/size-guides/analytics`⁩ | أرقام الاقتراحات | — | الإدارة |
+| GET / PATCH / PUT / POST | ⁦`/size-guides/settings`⁩ | قراءة إعدادات الوحدة وكتابتها | — | الإدارة |
 
 ## التكامل مع WooCommerce {#woocommerce-integration}
 

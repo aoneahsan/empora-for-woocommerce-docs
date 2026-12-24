@@ -76,6 +76,7 @@ format: md
 | PATCH / PUT / POST | `/quantity-rules/{id}` | Обновить правило. Зарегистрированы все три глагола. | `manage_woocommerce` | `id` |
 | DELETE | `/quantity-rules/{id}` | Удалить правило. | `manage_woocommerce` | `id` |
 | POST | `/quantity-rules/bulk` | Применить действие сразу к нескольким правилам. | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/quantity-rules/settings` | Прочитать и записать настройки модуля. | `manage_woocommerce` | – |
 | POST | `/quantity-rules/validate` | Узнать, допустимо ли количество. | Публичный, с ограничением частоты | `product_id` |
 
 `/validate` — публичный маршрут с ограничением частоты: страница товара вызывает его для посетителей без аккаунта, и его же использует проверка в админке.

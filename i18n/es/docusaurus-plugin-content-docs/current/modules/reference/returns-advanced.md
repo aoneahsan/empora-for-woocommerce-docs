@@ -42,21 +42,18 @@ de reembolsado.
   de forma automática; si no, lo inicia la tienda.
 - `restocking_fee_default` se aplica cuando se crea la solicitud.
 
-Cada solicitud recibe un número con la forma `RMA-<date>-<random>`.
+Cada solicitud recibe un número con la forma `RMA-<date>-<random>`. El ajuste `rma_number_prefix` cambia la primera parte.
 
-## Lo que no está conectado {#what-is-not-wired}
+## Etiquetas y cambios {#what-is-not-wired}
 
-Dos servicios existen en el módulo, pero nada dentro de él los llama, así que su comportamiento no está disponible
-en esta versión:
+La tienda puede hacer dos cosas más con una solicitud:
 
-| Servicio | Comportamiento previsto | Estado |
+| Servicio | Qué hace | Ruta |
 | --- | --- | --- |
-| `Service/LabelService.php` | Escribe una etiqueta de devolución imprimible en HTML en el directorio de subidas | Nada lo llama, y ninguna ruta REST lo expone |
-| `Service/ExchangeService.php` | Resuelve una devolución como un cambio en lugar de un reembolso | Nada lo llama |
+| `Service/LabelService.php` | Escribe una etiqueta de devolución imprimible en HTML en el directorio de subidas | `POST /rma/{id}/label` |
+| `Service/ExchangeService.php` | Resuelve una devolución con un cambio en lugar de un reembolso | `POST /rma/{id}/exchange` |
 
-Cuatro ajustes están declarados pero nunca se leen: `allow_exchange` y `allow_store_credit` (las resoluciones que
-describen no están implementadas), `notify_admin_email` y `rma_number_prefix`; el generador de números RMA tiene el
-prefijo `RMA` fijo en el código en lugar de leer el ajuste.
+`allow_exchange` y `allow_store_credit` deciden qué resoluciones puede elegir el cliente. El reembolso siempre es posible.
 
 ## Ajustes {#settings}
 
@@ -69,11 +66,12 @@ Se leen con `ModuleSettings` y el prefijo `aiowc_rma_`; los valores predetermina
 | `ship_back_window_days` | `14` | Días después de la aprobación para devolver la mercancía | Sí |
 | `require_approval` | `true` | Si una solicitud espera a la tienda antes de seguir | Sí |
 | `auto_refund` | `false` | Si el reembolso se emite sin un paso manual | Sí |
+| `refund_via_gateway` | `true` | Si el reembolso también se devuelve por la pasarela de pago | Sí |
 | `restocking_fee_default` | `0.0` | Cargo que se aplica al crear una solicitud | Sí |
-| `allow_exchange` | `true` | Pensado para ofrecer un cambio como resolución | **No** |
-| `allow_store_credit` | `true` | Pensado para ofrecer saldo de tienda como resolución | **No** |
-| `notify_admin_email` | vacío | Destinatario previsto de los avisos para la tienda | **No** |
-| `rma_number_prefix` | `RMA` | Prefijo previsto del número RMA | **No**: el prefijo está fijo en el código |
+| `allow_exchange` | `true` | Ofrece un cambio como resolución | Sí |
+| `allow_store_credit` | `true` | Ofrece saldo de tienda como resolución | Sí |
+| `notify_admin_email` | vacío | Quién recibe el recordatorio diario de las solicitudes en espera | Sí |
+| `rma_number_prefix` | `RMA` | Primera parte del número de solicitud | Sí |
 
 ## Pantallas de administración {#admin-screens}
 
@@ -121,6 +119,8 @@ Permiso: administrar.
 | POST | `/rma/{id}/reject` | Rechazar una solicitud, con una `note` opcional | `id` |
 | POST | `/rma/{id}/tracking` | Registrar el envío de la devolución | `id`, `carrier`, `number` |
 | POST | `/rma/{id}/refund` | Emitir el reembolso de WooCommerce | `id` |
+| POST | `/rma/{id}/label` | Crear la etiqueta de devolución imprimible | `id` |
+| POST | `/rma/{id}/exchange` | Resolver la devolución con un cambio | `id` |
 | POST | `/rma/reasons` | Crear un motivo; también acepta `slug`, `requires_evidence`, `sort_order`, `is_active` | `label` |
 | PATCH | `/rma/reasons/{id}` | Actualizar un motivo | `id` |
 | DELETE | `/rma/reasons/{id}` | Borrar un motivo | `id` |

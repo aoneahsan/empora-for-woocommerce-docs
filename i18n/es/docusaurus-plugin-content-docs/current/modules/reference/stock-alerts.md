@@ -40,7 +40,6 @@ Se guardan en la fila de opciones agrupada `aiowc_bis_settings`, que se escribe 
 | --- | --- | --- |
 | `enable_guest_subscriptions` | `true` | Aceptar suscripciones de compradores que no iniciaron sesión. |
 | `require_double_optin` | `true` | Una suscripción solo cuenta cuando se abre el enlace de confirmación enviado por correo. |
-| `notification_email_template` | `default` | Qué plantilla usa el correo de aviso. |
 | `batch_size` | `50` | Máximo de avisos que se envían en una pasada para un mismo producto. |
 | `auto_unsubscribe_after_days` | `90` | Antigüedad a partir de la cual la tarea de limpieza retira las suscripciones caducadas. |
 | `show_waitlist_count` | `false` | Mostrar en la página del producto cuántas personas ya están esperando. |
@@ -123,5 +122,4 @@ El módulo indica una advertencia cuando faltan sus tablas o WooCommerce está i
 ## Limitaciones conocidas {#known-gaps}
 
 - La pantalla de administración solo lista las suscripciones. El análisis de la demanda y el historial de avisos se pueden consultar por REST, pero no tienen pantalla.
-- `notification_email_template` acepta un valor, pero el correo de aviso se arma en `NotificationService` en lugar de elegirse de un conjunto de plantillas.
 - `StockCheckJob` también incluye su propio asistente `schedule()`, que registraría un `wp_schedule_event` cada hora. El módulo no lo llama (la programación pasa por la cola de tareas, cada 30 minutos), así que ese asistente no se usa.

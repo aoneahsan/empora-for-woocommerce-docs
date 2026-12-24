@@ -79,6 +79,7 @@ format: md
 | POST | `/delivery/slots` | स्लॉट टेम्पलेट बनाना। | `manage_woocommerce` | `day_of_week`, `start_time`, `end_time` |
 | PATCH / PUT / POST | `/delivery/slots/{id}` | स्लॉट टेम्पलेट अपडेट करना। | `manage_woocommerce` | – |
 | DELETE | `/delivery/slots/{id}` | स्लॉट टेम्पलेट मिटाना। | `manage_woocommerce` | – |
+| GET | `/delivery/shipping-methods` | शिपिंग के वे तरीके जिनसे स्लॉट जोड़ा जा सकता है। | `manage_woocommerce` | – |
 | GET | `/delivery/slots/{date}` | किसी एक तारीख के खाली स्लॉट, बची हुई क्षमता के साथ। | सार्वजनिक, रेट लिमिट के साथ | – |
 | GET | `/delivery/available-dates` | वे तारीखें जो ग्राहक चुन सकता है। | सार्वजनिक, रेट लिमिट के साथ | – |
 | GET | `/delivery/blackout-dates` | सभी बंद तारीखें। | `manage_woocommerce` | – |

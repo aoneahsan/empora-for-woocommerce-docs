@@ -105,6 +105,7 @@ Permissão: administrador.
 | POST | `/reviews/{id}/reply` | Publica a resposta da loja a uma avaliação | `id`, `reply` |
 | GET | `/reviews/media` | A fila de mídias, com filtro por `status`, até `limit` | — |
 | POST | `/reviews/media/{id}/approve` | Aprova uma mídia | `id` |
+| GET | `/reviews/summary` | Totais das avaliações da loja inteira | — |
 | DELETE | `/reviews/media/{id}` | Exclui uma mídia | `id` |
 | GET | `/reviews/settings` | Lê as configurações | — |
 | POST | `/reviews/settings` | Atualiza as configurações | — |

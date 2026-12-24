@@ -76,6 +76,7 @@ format: md
 | PATCH / PUT / POST | `/quantity-rules/{id}` | नियम अपडेट करना। तीनों मेथड रजिस्टर हैं। | `manage_woocommerce` | `id` |
 | DELETE | `/quantity-rules/{id}` | नियम मिटाना। | `manage_woocommerce` | `id` |
 | POST | `/quantity-rules/bulk` | एक साथ कई नियमों पर कोई एक्शन लगाना। | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/quantity-rules/settings` | मॉड्यूल की सेटिंग्स पढ़ना और लिखना। | `manage_woocommerce` | – |
 | POST | `/quantity-rules/validate` | पूछना कि कोई मात्रा मंज़ूर होगी या नहीं। | सार्वजनिक, रेट लिमिट के साथ | `product_id` |
 
 `/validate` सार्वजनिक है और उस पर रेट लिमिट है, क्योंकि प्रोडक्ट पेज उसे साइन इन न किए हुए विज़िटर के लिए कॉल करता है; एडमिन का टेस्टर भी यही इस्तेमाल करता है।

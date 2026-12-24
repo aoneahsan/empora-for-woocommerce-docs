@@ -95,6 +95,7 @@ format: md
 | POST | ⁦`/shipping/rules`⁩ | إنشاء قاعدة. | `name` |
 | PATCH / PUT / POST | ⁦`/shipping/rules/{id}`⁩ | تحديث قاعدة. والأفعال الثلاثة كلها مسجّلة. | `id` |
 | DELETE | ⁦`/shipping/rules/{id}`⁩ | حذف قاعدة. | `id` |
+| GET / PATCH / PUT / POST | ⁦`/shipping/rules/settings`⁩ | قراءة إعدادات الوحدة وكتابتها. | – |
 | GET | ⁦`/shipping/zones`⁩ | كل المناطق المخصصة. | – |
 | POST | ⁦`/shipping/zones`⁩ | إنشاء منطقة مخصصة. | `name` |
 | PATCH / PUT / POST | ⁦`/shipping/zones/{id}`⁩ | تحديث منطقة مخصصة. | `id` |

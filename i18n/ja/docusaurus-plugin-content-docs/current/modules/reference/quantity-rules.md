@@ -76,6 +76,7 @@ format: md
 | PATCH / PUT / POST | `/quantity-rules/{id}` | ルールを更新します。3つのメソッドすべてが登録されています。 | `manage_woocommerce` | `id` |
 | DELETE | `/quantity-rules/{id}` | ルールを削除します。 | `manage_woocommerce` | `id` |
 | POST | `/quantity-rules/bulk` | 複数のルールに同じ操作をまとめて適用します。 | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/quantity-rules/settings` | モジュールの設定を読み書きします。 | `manage_woocommerce` | – |
 | POST | `/quantity-rules/validate` | ある数量が認められるかどうかを確認します。 | 公開、レート制限あり | `product_id` |
 
 `/validate` が公開でレート制限付きなのは、ログインしていない訪問者のために商品ページから呼び出されるからです。管理画面のテスト機能も、これを使います。

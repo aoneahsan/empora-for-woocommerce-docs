@@ -16,7 +16,7 @@ Le module Centre de paiements ajoute à WooCommerce une passerelle de **paiement
 
 Autour de la passerelle se trouvent les éléments dont une offre BNPL a besoin : des **règles d’éligibilité** qui décident à qui elle est proposée, des **messages promotionnels** affichés sur la page produit et dans le panier pour que l’option soit visible avant le paiement, et un journal de chaque événement survenu sur un échéancier.
 
-🔴 **Lisez la section *Encaissement* ci-dessous avant d’activer ce module sur une boutique en production.** La planification des échéanciers est complète ; le prélèvement des échéances qui suivent la première ne l’est pas, et le module est livré avec le mode test activé.
+🔴 **Lisez la section _Encaissement_ ci-dessous avant d’activer ce module sur une boutique en production.** La planification des échéanciers est complète. Pour prélever les échéances qui suivent la première, il faut votre propre gestionnaire de paiement, et le module est livré avec le mode test activé.
 
 ## Disponibilité {#availability}
 
@@ -67,9 +67,7 @@ C’est la partie à comprendre avant la mise en production.
 
 1. **Le mode test, par défaut.** `testMode` est livré à `true`, et en mode test chaque prélèvement réussit immédiatement avec un identifiant généré `test_…`. Rien n’est envoyé à une passerelle.
 2. **Un filtre s’en charge.** `aiowc_bnpl_process_gateway_payment` est le véritable point d’intégration. Une boutique qui implémente ce filtre peut prélever le jeton enregistré via sa propre passerelle et renvoyer le résultat, et c’est ce résultat qui est utilisé.
-3. 🔴 **Pas de filtre, mode test désactivé : le repli.** Le module vérifie que la passerelle de la commande existe et prend en charge la tokenisation, puis **ajoute une note de commande, génère un identifiant de transaction fictif, déclenche `aiowc_bnpl_installment_charged` et renvoie un succès.** Il n’appelle **pas** la passerelle. L’échéance est marquée `paid`, le compteur avance et l’échéancier finit par se terminer, **sans qu’aucun argent ne soit encaissé après le premier paiement.**
-
-Le code source ne s’en cache pas : le chemin de prélèvement y est commenté comme simulé.
+3. **Pas de filtre, mode test désactivé.** Le prélèvement est refusé. La commande reçoit une note indiquant que l’échéance n’a pas été prélevée, l’échec est consigné dans le journal et l’échéance reste impayée.
 
 **Ce que le module fait correctement autour de ce manque** mérite d’être dit, car cela montre que la pièce manquante est bien l’appel de prélèvement, et non la conception qui l’entoure. Le jeton de paiement enregistré est retrouvé dans les métadonnées de la commande, résolu par `WC_Payment_Tokens` et **vérifié comme appartenant au client de la commande** avant toute utilisation : la gestion des jetons est donc saine. La prise en charge de la tokenisation par la passerelle est vérifiée. La tuyauterie est en place ; c’est l’appel qui fait circuler l’argent qui manque.
 
@@ -136,7 +134,7 @@ Elles tournent sur Action Scheduler, et la tâche par lot qui planifie une actio
 
 | Hook | Rôle |
 | --- | --- |
-| `aiowc_bnpl_process_gateway_payment` | 🔴 **Filtre : le point d’intégration qui prélève réellement une échéance.** Renvoyez un tableau de résultat pour encaisser ; renvoyez `null`, et le module se rabat sur le chemin sans effet décrit plus haut. |
+| `aiowc_bnpl_process_gateway_payment` | 🔴 **Filtre : le point d’intégration qui prélève réellement une échéance.** Renvoyez un tableau de résultat pour encaisser ; si vous renvoyez `null`, le prélèvement est refusé. |
 | `aiowc_bnpl_installment_charged` | Une échéance a été enregistrée comme prélevée. |
 | `aiowc_bnpl_plan_defaulted` | Un échéancier est tombé en défaut de paiement. |
 
@@ -150,7 +148,7 @@ La route de diagnostic du module indique l’état de sa configuration, y compri
 
 ## Limites connues {#known-gaps}
 
-- 🔴 **Tel que le module est livré, les échéances qui suivent la première ne sont pas réellement prélevées.** Avec `testMode` activé (la valeur par défaut), chaque prélèvement est un succès simulé. Avec le mode test désactivé et sans filtre `aiowc_bnpl_process_gateway_payment` implémenté, le module écrit une note de commande, invente un identifiant de transaction et marque l’échéance comme payée **sans appeler la passerelle**. Une boutique doit implémenter ce filtre avant de proposer des échéances contre de l’argent réel.
+- 🔴 **Tel que le module est livré, les échéances qui suivent la première ne sont pas prélevées.** Avec `testMode` activé (la valeur par défaut), chaque prélèvement est un succès simulé. Avec le mode test désactivé et sans filtre `aiowc_bnpl_process_gateway_payment`, le prélèvement est refusé et l’échéance reste impayée. Une boutique doit implémenter ce filtre avant de proposer des échéances pour de l’argent réel.
 - Le module propose des échéances mais n’évalue pas la solvabilité du client ; l’éligibilité repose sur les propres règles de la boutique concernant le montant de la commande et le client, et non sur une vérification de la capacité de remboursement. Cela a des conséquences réglementaires en matière de crédit à la consommation dans de nombreux pays, et c’est à la boutique de les traiter.
 - La passerelle est enregistrée auprès de WooCommerce avant la vérification d’activation : elle peut donc apparaître dans la liste des réglages de paiement de WooCommerce alors que le module lui-même est désactivé.
 - Le traitement des retards de paiement marque un échéancier `defaulted` ; rien ne recouvre le solde restant dû ni n’annule la commande.

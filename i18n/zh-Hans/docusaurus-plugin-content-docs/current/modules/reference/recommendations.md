@@ -52,7 +52,7 @@ format: md
 | `interaction_days` | `90` | 互动记录行存在多少天后被清理 | 是：传给清理任务 |
 | `show_on_product_page` | `true` | 是否显示商品页面上的推荐栏 | 是：决定是否添加这个钩子 |
 | `show_on_cart` | `true` | 是否显示购物车中的交叉销售商品 | 是：决定是否添加这个钩子 |
-| `max_recommendations` | `8` | 短代码列表的长度 | 是：在短代码没有提供 `limit` 时使用；商品页面上的推荐栏仍然使用 `8` |
+| `max_recommendations` | `8` | 列表显示多少件商品 | 是：用于商品页面，以及没有提供 `limit` 的短代码 |
 
 ## 管理界面 {#admin-screen}
 

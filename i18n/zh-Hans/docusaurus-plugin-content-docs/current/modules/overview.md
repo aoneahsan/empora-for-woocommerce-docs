@@ -149,16 +149,16 @@ Empora 由一个个独立的**模块**组成。每个模块都是一项自成一
 | 商品导入/导出（**Free**） | `import_export` |
 | 商品候补名单 | `waitlist` |
 | 门店查找 | `store_locator` |
-| 供应商管理 | `vendor_management` |
+| 商家管理 | `vendor_management` |
 
 ### 集成与支付 {#integrations--payments}
 
 | 模块 | 键 |
 |---|---|
 | Amazon 联盟 | `amazon-affiliates` |
-| Google 商品信息与广告 | `google_listings_ads` |
-| Google 购物数据源 | `google-shopping-feed` |
-| Instagram 商店集成（高级版） | `instagram-shop-advanced` |
+| Google Listings & Ads | `google_listings_ads` |
+| Google Shopping 商品 Feed | `google-shopping-feed` |
+| Instagram Shop 集成（高级） | `instagram-shop-advanced` |
 | Klaviyo 集成 | `klaviyo` |
 | 在线客服与顾客支持 | `livechat` |
 | 支付中心 | `payments_hub` |

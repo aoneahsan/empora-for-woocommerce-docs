@@ -1,7 +1,8 @@
 ---
 id: api
-title: Empora API
-description: Empora API のすべてのルートを、curl の例と実際の応答とともに説明します。ライセンス、サイト、プラン、ストアの接続の読み取り、サイトの無効化、接続の名前の変更に使えます。
+title: "Empora API：ルートと使用例"
+sidebar_label: Empora API
+description: "Empora API のすべてのルートを、curl の例と実際の応答とともに紹介します。ライセンス、サイト、プラン、ストア接続の読み取り、サイトの無効化、接続名の変更ができます。"
 sidebar_position: 3
 keywords:
   - empora api

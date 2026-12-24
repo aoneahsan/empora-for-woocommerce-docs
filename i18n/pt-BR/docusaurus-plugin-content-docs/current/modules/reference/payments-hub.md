@@ -16,7 +16,7 @@ O módulo Central de pagamentos acrescenta ao WooCommerce um gateway de pagament
 
 Em volta do gateway ficam as peças de que uma oferta de BNPL precisa: **regras de elegibilidade**, que decidem a quem ela é oferecida, **mensagens promocionais** mostradas na página do produto e no carrinho, para que a opção fique visível antes da finalização da compra, e um registro de cada evento de um plano.
 
-🔴 **Leia a seção *Cobrança*, abaixo, antes de ativar isto em uma loja em produção.** O agendamento do plano está completo; a cobrança das parcelas depois da primeira, não, e o módulo vem com o modo de teste ligado.
+🔴 **Leia a seção _Cobrança_, abaixo, antes de ativar isto em uma loja em produção.** O agendamento do plano está completo. Para cobrar as parcelas depois da primeira, é preciso um handler de pagamento seu, e o módulo vem com o modo de teste ligado.
 
 ## Disponibilidade {#availability}
 
@@ -67,9 +67,7 @@ Esta é a parte que você precisa entender antes de entrar em produção.
 
 1. **Modo de teste, o padrão.** `testMode` vem como `true`, e no modo de teste toda cobrança devolve sucesso na hora, com um identificador `test_…` gerado. Nada é enviado a um gateway.
 2. **Um filtro cuida da cobrança.** `aiowc_bnpl_process_gateway_payment` é o ponto de integração real. Uma loja que implementa esse filtro pode cobrar o token guardado pelo próprio gateway e devolver o resultado, e é esse resultado que vale.
-3. 🔴 **Sem filtro e com o modo de teste desligado: o caminho de reserva.** O módulo confere se o gateway do pedido existe e aceita tokenização e depois **acrescenta uma nota ao pedido, gera um id de transação fictício, dispara `aiowc_bnpl_installment_charged` e devolve sucesso.** Ele **não** chama o gateway. A parcela é marcada como `paid`, a contagem avança e o plano acaba sendo concluído **sem que nenhum dinheiro seja cobrado depois do primeiro pagamento.**
-
-O código-fonte é franco sobre isso: o caminho de cobrança está comentado como simulado.
+3. **Sem filtro e com o modo de teste desligado.** A cobrança é recusada. O pedido recebe uma nota dizendo que a parcela não foi cobrada, a falha vai para o log e a parcela continua em aberto.
 
 **Vale dizer o que o módulo faz direito em torno dessa lacuna**, porque isso mostra que a peça que falta é de fato a chamada de cobrança, e não o desenho em volta dela. O token de pagamento guardado é buscado nos metadados do pedido, resolvido por `WC_Payment_Tokens` e **conferido para garantir que pertence ao próprio cliente do pedido** antes do uso; portanto, o tratamento do token está correto. O gateway é conferido quanto ao suporte a tokenização. A estrutura está pronta; a chamada que movimenta o dinheiro, não.
 
@@ -136,7 +134,7 @@ Elas rodam no Action Scheduler, e a tarefa em lote que agenda uma ação por par
 
 | Hook | Finalidade |
 | --- | --- |
-| `aiowc_bnpl_process_gateway_payment` | 🔴 **Filtro: o ponto de integração que de fato cobra uma parcela.** Devolva um array de resultado para cobrar; devolva `null`, e o módulo segue para o caminho que não faz nada, descrito acima. |
+| `aiowc_bnpl_process_gateway_payment` | 🔴 **Filtro: o ponto de integração que de fato cobra uma parcela.** Devolva um array de resultado para receber o pagamento; se devolver `null`, a cobrança é recusada. |
 | `aiowc_bnpl_installment_charged` | Uma parcela foi registrada como cobrada. |
 | `aiowc_bnpl_plan_defaulted` | Um plano ficou inadimplente. |
 
@@ -150,7 +148,7 @@ A rota de diagnóstico do módulo informa a situação da configuração, inclus
 
 ## Limitações conhecidas {#known-gaps}
 
-- 🔴 **Na configuração de fábrica, as parcelas depois da primeira não são cobradas de verdade.** Com `testMode` ligado, que é o padrão, toda cobrança é um sucesso simulado. Com o modo de teste desligado e sem o filtro `aiowc_bnpl_process_gateway_payment` implementado, o módulo escreve uma nota no pedido, inventa um id de transação e marca a parcela como paga **sem chamar o gateway**. Uma loja precisa implementar esse filtro antes de oferecer parcelamento com dinheiro de verdade.
+- 🔴 **Na configuração de fábrica, as parcelas depois da primeira não são cobradas.** Com `testMode` ligado, que é o padrão, toda cobrança é um sucesso simulado. Com o modo de teste desligado e sem o filtro `aiowc_bnpl_process_gateway_payment`, a cobrança é recusada e a parcela continua em aberto. Uma loja precisa implementar esse filtro antes de oferecer parcelas com dinheiro de verdade.
 - O módulo oferece parcelamento, mas não faz nenhuma análise de crédito; a elegibilidade são as regras da própria loja sobre o valor do pedido e o cliente, e não uma verificação da capacidade de pagamento. Isso tem implicações regulatórias para crédito ao consumidor em muitas jurisdições, e cabe à loja resolvê-las.
 - O gateway é registrado no WooCommerce antes da verificação de ativação, então ele pode aparecer na lista de configurações de pagamento do WooCommerce com o módulo desligado.
 - O caminho de atraso marca o plano como `defaulted`; nada cobra o saldo devedor nem desfaz o pedido.

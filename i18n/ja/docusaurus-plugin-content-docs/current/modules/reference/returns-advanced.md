@@ -35,18 +35,18 @@ format: md
 - 返金は、WooCommerce 標準の `wc_create_refund()` で作成されます。`auto_refund` がオンの場合は自動的に行われ、そうでない場合はショップが操作します。
 - `restocking_fee_default` は、申請の作成時に適用されます。
 
-申請にはそれぞれ、`RMA-<date>-<random>` の形式の番号が付きます。
+申請にはそれぞれ、`RMA-<date>-<random>` の形式の番号が付きます。最初の部分は `rma_number_prefix` の設定で変えられます。
 
-## 接続されていない機能 {#what-is-not-wired}
+## 返送ラベルと交換 {#what-is-not-wired}
 
-モジュールには2つのサービスがありますが、モジュール内のどこからも呼び出されないため、このリリースではその機能を使えません。
+ストアは、申請に対してさらに2つの操作ができます。
 
-| サービス | 想定されている動作 | 状態 |
+| サービス | 動作 | ルート |
 | --- | --- | --- |
-| `Service/LabelService.php` | 印刷用の HTML の返送ラベルを、アップロードフォルダーに書き込みます | 呼び出し元がなく、公開している REST ルートもありません |
-| `Service/ExchangeService.php` | 返品を、返金ではなく交換として処理します | 呼び出し元がありません |
+| `Service/LabelService.php` | 印刷用の HTML の返送ラベルを、アップロードフォルダーに書き込みます | `POST /rma/{id}/label` |
+| `Service/ExchangeService.php` | 返品を、返金ではなく交換で解決します | `POST /rma/{id}/exchange` |
 
-宣言されているものの読み取られない設定が4つあります。`allow_exchange` と `allow_store_credit`（これらが表す解決方法は実装されていません）、`notify_admin_email`、`rma_number_prefix` です。RMA 番号の生成では、設定を読み取らずに、接頭辞 `RMA` がコードに直接書かれています。
+お客様が選べる解決方法は、`allow_exchange` と `allow_store_credit` で決まります。返金はいつでも選べます。
 
 ## 設定 {#settings}
 
@@ -58,11 +58,12 @@ format: md
 | `ship_back_window_days` | `14` | 承認後、商品を返送できる日数 | はい |
 | `require_approval` | `true` | 先に進む前に、ショップの承認を待つかどうか | はい |
 | `auto_refund` | `false` | 手動の操作なしで返金するかどうか | はい |
+| `refund_via_gateway` | `true` | 決済ゲートウェイを通じた返金も行うかどうか | はい |
 | `restocking_fee_default` | `0.0` | 申請の作成時に適用する返品手数料 | はい |
-| `allow_exchange` | `true` | 解決方法として交換を用意するためのもの | **いいえ** |
-| `allow_store_credit` | `true` | 解決方法としてストアクレジットを用意するためのもの | **いいえ** |
-| `notify_admin_email` | 空 | ショップへの通知の送信先にするためのもの | **いいえ** |
-| `rma_number_prefix` | `RMA` | RMA 番号の接頭辞にするためのもの | **いいえ**：接頭辞はコードに直接書かれています |
+| `allow_exchange` | `true` | 解決方法として交換を提供します | はい |
+| `allow_store_credit` | `true` | 解決方法としてストアクレジットを提供します | はい |
+| `notify_admin_email` | 空 | 対応待ちの申請について、毎日のリマインダーを受け取るアドレス | はい |
+| `rma_number_prefix` | `RMA` | 申請番号の最初の部分 | はい |
 
 ## 管理画面 {#admin-screens}
 
@@ -107,6 +108,8 @@ format: md
 | POST | `/rma/{id}/reject` | 申請を却下します。`note` を任意で付けられます | `id` |
 | POST | `/rma/{id}/tracking` | 返送を記録します | `id`、`carrier`、`number` |
 | POST | `/rma/{id}/refund` | WooCommerce の返金を行います | `id` |
+| POST | `/rma/{id}/label` | 印刷用の返送ラベルを作成します。 | `id` |
+| POST | `/rma/{id}/exchange` | 返品を交換で解決します。 | `id` |
 | POST | `/rma/reasons` | 返品理由を作成します。`slug`、`requires_evidence`、`sort_order`、`is_active` も指定できます | `label` |
 | PATCH | `/rma/reasons/{id}` | 返品理由を更新します | `id` |
 | DELETE | `/rma/reasons/{id}` | 返品理由を削除します | `id` |

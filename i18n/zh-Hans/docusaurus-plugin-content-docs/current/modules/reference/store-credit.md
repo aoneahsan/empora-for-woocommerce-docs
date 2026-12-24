@@ -86,6 +86,8 @@ format: md
 | GET | `/store-credit/users/{user_id}` | 由管理员读取的某位顾客的钱包。 |
 | POST | `/store-credit/adjust` | 调整某位顾客的余额。 |
 | POST | `/store-credit/bulk-adjust` | 一次调整多位顾客的余额。 |
+| GET | `/store-credit/reconciliation` | 与流水不一致的余额。 |
+| POST | `/store-credit/orders/{id}/return-overpayment` | 退还超出订单总额扣除的抵用金。 |
 | GET | `/store-credit/recent-transactions` | 所有顾客最近的账本记录。 |
 | GET | `/store-credit/settings` | 读取设置。 |
 | PUT / PATCH / POST | `/store-credit/settings` | 更新设置。 |

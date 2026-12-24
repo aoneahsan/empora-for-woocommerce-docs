@@ -100,6 +100,7 @@ format: md
 | POST | `/addons` | विकल्पों के साथ ऐड-ऑन बनाना। | `manage_woocommerce` | `name`, `label`, `field_type` |
 | PATCH | `/addons/{id}` | ऐड-ऑन अपडेट करना। | `manage_woocommerce` | – |
 | DELETE | `/addons/{id}` | ऐड-ऑन मिटाना। | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/addons/settings` | मॉड्यूल की सेटिंग्स पढ़ना और लिखना। | `manage_woocommerce` | – |
 | GET | `/addons/for-product/{product_id}` | किसी एक प्रोडक्ट पर लागू होने वाले ऐड-ऑन। | सार्वजनिक, रेट लिमिट के साथ | – |
 | POST | `/addons/calculate-price` | कार्ट को छुए बिना चुने हुए विकल्पों की कीमत निकालना। | सार्वजनिक, रेट लिमिट के साथ | `product_id`, `selections` |
 | POST | `/addons/upload` | फ़ाइल वाले ऐड-ऑन के लिए फ़ाइल अपलोड करना। | अपलोड की जांच | – |

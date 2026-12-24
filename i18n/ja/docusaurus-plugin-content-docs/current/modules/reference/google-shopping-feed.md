@@ -98,6 +98,7 @@ OAuth で接続せずにショッピングフィードを使いたいストア�
 | POST | `/feeds/mappings` | 対応付けを作成します。 | `manage_woocommerce` | `type`、`local_value`、`mapped_value` |
 | DELETE | `/feeds/mappings/{id}` | 対応付けを削除します。 | `manage_woocommerce` | `id` |
 | GET | `/feeds/logs` | 過去の生成と同期の実行履歴。 | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/feeds/settings` | モジュールの設定を読み書きします。 | `manage_woocommerce` | – |
 
 ## WooCommerce との連携 {#woocommerce-integration}
 

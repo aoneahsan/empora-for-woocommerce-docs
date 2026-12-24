@@ -130,6 +130,7 @@ Todas as rotas ficam em `aiowc/v1` e respondem com o envelope `{ success, data, 
 | PATCH / PUT / POST | `/rentals/{id}` | Atualiza um aluguel. | `manage_woocommerce` | `id` |
 | POST | `/rentals/{id}/return` | Registra a devolução. | `manage_woocommerce` | `id`, `return_date` |
 | POST | `/rentals/{id}/cancel` | Cancela um aluguel. | `manage_woocommerce` | `id` |
+| POST | `/rentals/quote` | Calcula o preço de um aluguel para as datas escolhidas; pública e com limite de requisições. | Pública, com limite de requisições | `product_id`, `start`, `end`, `period` |
 | GET | `/rentals/overview` | Contagens e totais. | `manage_woocommerce` | – |
 | GET / POST | `/rentals/products/{product_id}/periods` | Lê e define os períodos de aluguel de um produto. | `manage_woocommerce` | `product_id`, `periods` na gravação |
 | POST / DELETE | `/rentals/products/{product_id}/block-dates` | Bloqueia e desbloqueia datas. | `manage_woocommerce` | `product_id`, `start_date`, `end_date` |

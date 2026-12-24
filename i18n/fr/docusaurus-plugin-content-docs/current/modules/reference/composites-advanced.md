@@ -75,6 +75,7 @@ Toutes les routes sont dans `aiowc/v1`.
 | GET | `/composites/{id}` | Lit un produit composé avec ses composants. | `id` | Lecture ouverte, avec limite de débit |
 | PATCH | `/composites/{id}` | Met à jour un produit composé et ses composants. | – | Gestion |
 | DELETE | `/composites/{id}` | Supprime un produit composé. | `id` | Gestion |
+| GET / PATCH / PUT / POST | `/composites/settings` | Lit et enregistre les réglages du module. | – | Gestion |
 | POST | `/composites/{id}/configure` | Valide un ensemble de choix et calcule son prix, sans l’enregistrer. | `id`, `selections` | Écriture publique |
 | POST | `/configurations/save` | Enregistre un ensemble de choix pour l’utilisateur actuel ou la session du visiteur ; accepte `name`. | `composite_id`, `selections` | Écriture publique |
 | GET | `/configurations/{share_token}` | Charge une configuration enregistrée d’après son jeton de partage. | `share_token` | Lecture ouverte, avec limite de débit |

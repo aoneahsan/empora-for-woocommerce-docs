@@ -75,6 +75,7 @@ Toutes les routes sont dans `aiowc/v1` et répondent avec l’enveloppe `{ succe
 | POST | `/checkout/steps/fields` | Crée un champ d’étape. | `manage_woocommerce` | – |
 | PATCH | `/checkout/steps/fields/{id}` | Met à jour un champ d’étape. | `manage_woocommerce` | `id` |
 | DELETE | `/checkout/steps/fields/{id}` | Supprime un champ d’étape. | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | `/checkout/steps/settings` | Lit et enregistre les réglages du module. | `manage_woocommerce` | – |
 | POST | `/checkout/save-step` | Enregistre la progression du client à une étape. | Nonce, avec limite de débit | – |
 | POST | `/checkout/validate-step` | Valide une étape sans envoyer la commande. | Nonce, avec limite de débit | – |
 | GET | `/checkout/restore` | Restaure l’étape et les données d’une session enregistrée. | Publique, avec limite de débit | – |

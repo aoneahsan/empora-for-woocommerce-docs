@@ -110,6 +110,9 @@ format: md
 | GET | `/bundles/{id}` | Один комплект с его позициями. |
 | PATCH / PUT / POST | `/bundles/{id}` | Обновить комплект. Зарегистрированы все три глагола. |
 | DELETE | `/bundles/{id}` | Удалить комплект. |
+| GET / PATCH / PUT / POST | `/bundles/{id}/contents` | Прочитать и сохранить товары комплекта. |
+| GET | `/bundles/products/{id}/variations` | Вариации товара. |
+| GET | `/bundles/product-search` | Найти товары для комплекта. |
 | POST | `/bundles/{id}/items` | Добавить позицию в комплект. |
 | PATCH / PUT / POST | `/bundles/items/{id}` | Обновить позицию комплекта. |
 | DELETE | `/bundles/items/{id}` | Удалить позицию комплекта. |

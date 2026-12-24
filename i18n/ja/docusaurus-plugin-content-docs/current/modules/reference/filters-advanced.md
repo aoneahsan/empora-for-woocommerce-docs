@@ -86,6 +86,7 @@ format: md
 | PATCH | `/filters/sets/{id}` | セットを更新します。 | `manage_woocommerce` | – |
 | DELETE | `/filters/sets/{id}` | セットを削除します。 | `manage_woocommerce` | `id` |
 | GET | `/filters/analytics` | お客様が使った絞り込みと検索キーワード。 | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/filters/settings` | モジュールの設定を読み書きします。 | `manage_woocommerce` | – |
 | GET | `/products/filter` | 絞り込みの組み合わせに一致する商品。 | 公開、レート制限あり | – |
 
 `/filters/sets` と `/filters/sets/all` は、権限の異なる別々のルートです。公開ルートは有効なセットだけを返し、管理者用のルートはすべてを返します。

@@ -87,6 +87,7 @@ format: md
 | POST | `/variations/swatches` | स्वैच बनाना। | `manage_woocommerce` | `attribute_slug`, `term_id`, `swatch_type` |
 | PATCH | `/variations/swatches/{id}` | स्वैच अपडेट करना। | `manage_woocommerce` | `id` |
 | DELETE | `/variations/swatches/{id}` | स्वैच मिटाना। | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | `/variations/settings` | मॉड्यूल की सेटिंग्स पढ़ना और लिखना। | `manage_woocommerce` | – |
 
 वैरिएशन के डेटा पर लिखने वाले दोनों रूट के लिए `manage_woocommerce` के बजाय `edit_products` चाहिए, इसलिए प्रोडक्ट बदल सकने वाला शॉप मैनेजर या एडिटर भी उन्हें इस्तेमाल कर सकता है।
 

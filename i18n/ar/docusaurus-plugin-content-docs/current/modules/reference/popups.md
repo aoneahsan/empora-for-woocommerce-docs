@@ -92,6 +92,7 @@ format: md
 | DELETE | ⁦`/popups/{id}`⁩ | حذف نافذة منبثقة | `id` |
 | POST | ⁦`/popups/{id}/ab-test`⁩ | إضافة نسخة لاختبار A/B | `id` و`variant_name` |
 | GET | ⁦`/popups/{id}/analytics`⁩ | مرات الظهور، والتحويلات، وأرقام النسخ | `id` |
+| GET / PATCH / PUT / POST | ⁦`/popups/settings`⁩ | قراءة إعدادات الوحدة وكتابتها | — |
 
 ### واجهة المتجر {#storefront}
 

@@ -79,6 +79,7 @@ format: md
 | GET | `/bundles-enhanced/{id}` | एक बंडल, अपने आइटम के साथ। इसे स्टोरफ़्रंट पढ़ता है। | सार्वजनिक, रेट लिमिट के साथ | `id` |
 | PATCH | `/bundles-enhanced/{id}` | बंडल अपडेट करना। | `manage_woocommerce` | – |
 | DELETE | `/bundles-enhanced/{id}` | बंडल मिटाना। | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | `/bundles-enhanced/settings` | मॉड्यूल की सेटिंग्स पढ़ना और लिखना। | `manage_woocommerce` | – |
 | POST | `/bundles-enhanced/{id}/configure` | चुनाव को जोड़े बिना उसकी कीमत निकालना और जांचना। | Nonce, रेट लिमिट के साथ | `id`, `selections` |
 | POST | `/bundles-enhanced/add-to-cart` | चुनकर बनाया गया बंडल कार्ट में डालना। | Nonce, रेट लिमिट के साथ | `bundle_id`, `selections` |
 

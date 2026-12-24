@@ -77,6 +77,7 @@ format: md
 | PATCH | `/custom-fields/{id}` | 更新字段定义。 | `manage_woocommerce` | `id` |
 | DELETE | `/custom-fields/{id}` | 删除字段定义及其值。 | `manage_woocommerce` | – |
 | POST | `/custom-fields/bulk` | 对多个定义同时执行一项操作。 | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/custom-fields/settings` | 读取和写入模块设置。 | `manage_woocommerce` | – |
 | GET | `/products/{id}/fields` | 一个商品的字段值。 | 公开，有速率限制 | `id` |
 | PUT | `/products/{id}/fields` | 写入一个商品的字段值。 | `edit_products` | `id` |
 

@@ -98,6 +98,7 @@ Todas las rutas están en `aiowc/v1` y responden con la estructura `{ success, d
 | POST | `/feeds/mappings` | Crear una asignación. | `manage_woocommerce` | `type`, `local_value`, `mapped_value` |
 | DELETE | `/feeds/mappings/{id}` | Quitar una asignación. | `manage_woocommerce` | `id` |
 | GET | `/feeds/logs` | Generaciones y sincronizaciones anteriores. | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/feeds/settings` | Leer y escribir los ajustes del módulo. | `manage_woocommerce` | – |
 
 ## Integración con WooCommerce {#woocommerce-integration}
 

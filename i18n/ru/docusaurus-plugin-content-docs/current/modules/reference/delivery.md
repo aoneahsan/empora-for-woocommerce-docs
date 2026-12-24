@@ -79,6 +79,7 @@ format: md
 | POST | `/delivery/slots` | Создать шаблон слота. | `manage_woocommerce` | `day_of_week`, `start_time`, `end_time` |
 | PATCH / PUT / POST | `/delivery/slots/{id}` | Обновить шаблон слота. | `manage_woocommerce` | – |
 | DELETE | `/delivery/slots/{id}` | Удалить шаблон слота. | `manage_woocommerce` | – |
+| GET | `/delivery/shipping-methods` | Способы доставки, к которым можно привязать слот. | `manage_woocommerce` | – |
 | GET | `/delivery/slots/{date}` | Доступные слоты на одну дату и сколько мест осталось. | Публичный, с ограничением частоты | – |
 | GET | `/delivery/available-dates` | Даты, которые может выбрать покупатель. | Публичный, с ограничением частоты | – |
 | GET | `/delivery/blackout-dates` | Все дни без доставки. | `manage_woocommerce` | – |

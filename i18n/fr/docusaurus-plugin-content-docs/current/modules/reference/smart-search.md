@@ -149,7 +149,6 @@ Le module signale un avertissement quand ses tables manquent ou que WooCommerce 
 
 ## Limites connues {#known-gaps}
 
-- `analytics_retention` ne peut pas valoir `0`. La tâche des tendances documente `0` comme « conserver tout l’historique des recherches » et l’implémente, mais le minimum de la route est `1` : cette issue de secours est inaccessible depuis tout écran d’administration. L’onglet propose de 1 à 3 650 jours.
 - **Deux modules de recherche sont livrés, et chacun tient ses propres données.** Celui-ci et [Recherche instantanée AJAX](/modules/reference/search) gèrent chacun un journal de requêtes et une tâche de reconstruction distincts. Faire tourner les deux indexe le catalogue deux fois et coupe en deux l’historique de ce que les clients ont cherché. Une boutique devrait en choisir un ; l’autre module propose en plus des synonymes, le suivi des clics et une colonne de poids dans l’index.
 - **Trois modules s’accrochent à `pre_get_posts` pour modifier la requête de produits** : celui-ci, [Filtres de produits](/modules/reference/product-filters) et [Filtres de produits avancés](/modules/reference/filters-advanced). En faire tourner plus d’un, c’est laisser plusieurs modules réécrire la même requête.
 - Les requêtes de recherche sont stockées avec un identifiant de session et, pour les clients connectés, un identifiant d’utilisateur, et conservées 90 jours par défaut. Cela a sa place dans la politique de confidentialité de la boutique.

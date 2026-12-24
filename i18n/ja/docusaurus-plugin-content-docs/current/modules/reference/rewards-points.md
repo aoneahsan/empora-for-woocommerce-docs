@@ -36,7 +36,7 @@ format: md
 
 ## 設定 {#settings}
 
-このモジュールは `DEFAULTS` 定数を宣言していません。設定はモジュールのクラスで宣言されるのではなく、`GET`/`PUT /rewards/settings` を通じて読み書きされるため、管理画面が設定を定義する場所になります。
+既定値は `Service/RewardsSettings.php` で宣言されています。たとえば、通貨1単位につき1ポイントで、ポイントの有効期限は365日です。管理画面は `GET`/`PUT /rewards/settings` で読み書きします。
 
 ## ポイントの獲得 {#earning}
 
@@ -93,6 +93,7 @@ format: md
 | GET | `/rewards/customers` | お客様とその残高。 |
 | GET | `/rewards/customers/{id}` | 1人のお客様。 |
 | GET | `/rewards/customers/{id}/transactions` | そのお客様の台帳。 |
+| POST | `/rewards/customers/{id}/recalculate` | 1人のお客様の残高を今すぐ再計算します。 |
 | POST | `/rewards/customers/{id}/adjust` | ポイントを増減します（`points`）。 |
 | GET | `/rewards/top-earners` | 残高の上位。 |
 | GET | `/rewards/activity` | 全お客様の最近の増減。 |
@@ -102,6 +103,8 @@ format: md
 | GET / PATCH / PUT / POST / DELETE | `/rewards/tiers/{id}` | 1つのランクを管理します。 |
 | GET | `/rewards/tiers/distribution` | お客様のランクごとの分布。 |
 | GET | `/rewards/diagnostics` | モジュール自身の状態の詳細。 |
+| POST | `/rewards/diagnostics/recalculate` | すべての残高を今すぐ再計算します。 |
+| POST | `/rewards/diagnostics/expire` | 期限を迎えたポイントを失効させます。 |
 | GET / PATCH / PUT / POST | `/rewards/settings` | 設定を読み書きします。 |
 
 ### お客様用のルート {#customer-routes}
@@ -176,8 +179,7 @@ AJAX のハンドラーには **対応する `nopriv` がありません**。こ
 
 ## 既知の制限 {#known-gaps}
 
-- **お客様ごとの残高は、毎週照合されるキャッシュされた合計です。** 照合と照合の間は、カートにもお客様にもこの値が使われます。そのため、残高にずれが生じると、早めに再計算を実行しない限り、最長で1週間は誤ったままになります。必要なときに再計算を実行する操作は、管理画面にはありません。
+- **お客様ごとの残高は、毎週照合されるキャッシュされた合計です。** 照合と照合の間は、カートにもお客様にもこの値が使われます。管理者は、1人のお客様または全員の残高を、いつでも再計算できます。
 - **紹介ボーナスのイベントは実行されますが、このモジュール自体に紹介の仕組みはありません。** `aiowc_rp_referral_bonus_awarded` はほかから呼び出されるためのもので、紹介のポイントを使うには、紹介の情報を渡すほかのモジュールか独自のコードが必要です。
-- 設定はモジュールの既定値として宣言されていないため、どのような設定があり、既定値が何かをまとめて示す場所がコードにありません。
 - ランクの割り当ては残高の行に保存されるので、基準値を超えた瞬間ではなく、残高と同じ周期で更新されます。
 - ポイントはカートでの割引として使います。特定の商品に使ったり、ストアクレジットに交換したりする方法はありません。

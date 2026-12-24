@@ -100,6 +100,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | POST   | `/addons`                          | Create an add-on, with its options.                   | `manage_woocommerce` | `name`, `label`, `field_type` |
 | PATCH  | `/addons/{id}`                     | Update an add-on.                                     | `manage_woocommerce` | –                             |
 | DELETE | `/addons/{id}`                     | Delete an add-on.                                     | `manage_woocommerce` | –                             |
+| GET / PATCH / PUT / POST | `/addons/settings` | Read and write the module settings. | `manage_woocommerce` | – |
 | GET    | `/addons/for-product/{product_id}` | The add-ons that apply to one product.                | Public, rate-limited | –                             |
 | POST   | `/addons/calculate-price`          | Price a set of selections without touching the cart.  | Public, rate-limited | `product_id`, `selections`    |
 | POST   | `/addons/upload`                   | Upload a file for a file-type add-on.                 | Upload check         | –                             |

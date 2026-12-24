@@ -99,6 +99,7 @@ format: md
 | PUT, PATCH, POST | `/pricing-rules/{id}` | Обновить правило. | `manage_woocommerce` | `id` |
 | DELETE | `/pricing-rules/{id}` | Удалить правило. | `manage_woocommerce` | `id` |
 | GET | `/pricing-rules/{id}/usage` | Как часто применялось правило. | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | `/pricing-rules/settings` | Прочитать и записать настройки модуля. | `manage_woocommerce` | – |
 | POST | `/pricing-rules/calculate` | Рассчитать цену товара по действующим правилам. | Публичный, с ограничением частоты | `product_id` |
 
 `/calculate` открыт и ограничен по частоте, чтобы страница товара могла сразу показывать цену ступени, когда покупатель меняет количество.

@@ -47,13 +47,11 @@ Se guardan en la fila de opciones agrupada `aiowc_cmp_settings`; las opciones an
 
 ## Pantalla de administración {#admin-screen}
 
-La pestaña **Comparador** tiene un pequeño formulario de ajustes con tres controles: permitir la comparación a invitados, cantidad máxima de artículos y mostrar el botón en la tienda.
-
-El formulario envía `guest_compare`, `max_items` y `show_on_shop`. La ruta de ajustes solo acepta `maxProducts`, `compareFields`, `showButtonPosition`, `enableForGuests` y `comparePageId`, e ignora todo lo demás, así que hoy lo que se guarda desde esta pantalla no cambia los ajustes guardados. La ruta de ajustes funciona; los nombres de los campos de la pantalla no coinciden con ella.
+La pestaña **Comparar** es un formulario con los ajustes de arriba.
 
 ## Listas e identidad {#lists-and-identity}
 
-Una lista pertenece al identificador de un usuario con sesión iniciada o al identificador de sesión de WooCommerce de un invitado. `getOrCreate` asocia al visitante actual con una lista en cada lectura o escritura. En el servicio y en el repositorio existe una rutina de fusión que pasaría la lista de un invitado a una cuenta, pero nada la llama, así que la lista de un invitado no se conserva al iniciar sesión.
+Una lista pertenece al identificador de un usuario con sesión iniciada o al identificador de sesión de WooCommerce de un invitado. `getOrCreate` asocia al visitante actual con una lista en cada lectura o escritura. Cuando un invitado inicia sesión, su lista se une a la de su cuenta.
 
 ## Endpoints de la API REST {#rest-api-endpoints}
 

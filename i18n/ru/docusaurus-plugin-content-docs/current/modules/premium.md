@@ -79,7 +79,7 @@ sidebar_position: 3
 
 ## Каналы и маркетинг {#channels--marketing}
 
-[Письма и автоматизации](/modules/reference/email-automation), [SMS-маркетинг и уведомления](/modules/reference/sms-advanced), [Сообщения через WhatsApp Cloud](/modules/reference/whatsapp-advanced), **Klaviyo**, **Магазин в Instagram**, **Объявления и реклама в Google**, **Фид для Google Покупок**, «Вход через соцсети». Они связывают магазин с каналами, где покупатели уже есть.
+[Письма и автоматизации](/modules/reference/email-automation), [SMS-маркетинг и уведомления](/modules/reference/sms-advanced), [Сообщения через WhatsApp Cloud](/modules/reference/whatsapp-advanced), **Klaviyo**, **Магазин в Instagram**, **Google Listings & Ads**, **Фид Google Shopping**, «Вход через соцсети». Они связывают магазин с каналами, где покупатели уже есть.
 
 ## Несколько продавцов и B2B {#multi-store--b2b}
 

@@ -50,7 +50,7 @@ Settings live in a single option row, `aiowc_ac_settings`, stored with `autoload
 
 `emailSequence` is written to the option as a JSON array and read back as an array. Each value is passed to `strtotime()` as a number of hours, so the shipped default sends at roughly 1, 3 and 7 hours after the cart is marked abandoned — not days.
 
-Three subject lines ship with the module ("You left something behind!", "Your cart is waiting for you", "Last chance! Complete your purchase"). They are assigned by position, and a sequence longer than three entries reuses the first subject for every later message. The subjects are not configurable.
+Three subject lines ship with the module (“You left something behind.”, “Your cart is waiting for you”, “Last chance to complete your purchase”). They are assigned by position, and a sequence longer than three entries reuses the first subject for every later message. The subjects are not configurable.
 
 ## Admin screen {#admin-screen}
 
@@ -72,6 +72,7 @@ All routes sit on the `aiowc/v1` namespace. "Manage" below means the caller need
 | GET                | `/abandoned-carts/{id}`                   | Read one cart.                                    | `id`          |
 | POST               | `/abandoned-carts/capture`                | Capture a cart and its email from the checkout.   | `email`       |
 | GET                | `/abandoned-carts/overview`               | Counts for the admin overview.                    | –             |
+| GET / POST | `/abandoned-carts/unsubscribe` | Stop reminders for the address in a signed email link; public and rate-limited. | `e`, `t` |
 | GET                | `/abandoned-carts/stats`                  | Recovery statistics.                              | –             |
 | GET                | `/abandoned-carts/settings`               | Read the settings above.                          | –             |
 | PUT / PATCH / POST | `/abandoned-carts/settings`               | Update the settings above.                        | –             |

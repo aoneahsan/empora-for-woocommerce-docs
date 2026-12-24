@@ -99,6 +99,7 @@ format: md
 | PUT, PATCH, POST | `/pricing-rules/{id}` | नियम अपडेट करना। | `manage_woocommerce` | `id` |
 | DELETE | `/pricing-rules/{id}` | नियम मिटाना। | `manage_woocommerce` | `id` |
 | GET | `/pricing-rules/{id}/usage` | नियम कितनी बार लागू हुआ। | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | `/pricing-rules/settings` | मॉड्यूल की सेटिंग्स पढ़ना और लिखना। | `manage_woocommerce` | – |
 | POST | `/pricing-rules/calculate` | मौजूदा नियमों से किसी प्रोडक्ट की कीमत निकालना। | सार्वजनिक, रेट लिमिट के साथ | `product_id` |
 
 `/calculate` सार्वजनिक है और उस पर रेट लिमिट है, ताकि ग्राहक के मात्रा बदलते ही प्रोडक्ट पेज उस स्तर की कीमत दिखा सके।

@@ -32,7 +32,7 @@ Ativar o módulo cria as duas tabelas abaixo, grava os valores padrão e agenda 
 
 ## Configurações {#settings}
 
-Gravadas na linha de opção `aiowc_wl_settings`, com o autoload desligado. Os valores padrão só são gravados quando essa linha está vazia.
+Gravadas na linha de opção `aiowc_waitlist_settings`, com o autoload desligado. Os valores padrão só são gravados quando essa linha está vazia.
 
 | Chave armazenada | Padrão | Significado |
 | --- | --- | --- |
@@ -41,9 +41,6 @@ Gravadas na linha de opção `aiowc_wl_settings`, com o autoload desligado. Os v
 | `auto_notify` | `true` | Envia automaticamente quando o estoque volta. Desligada, só o controle da administração envia. |
 | `notification_delay` | `0` | Os minutos de espera depois de uma reposição antes do envio. Acima de zero, um evento único é agendado, em vez de o envio acontecer na hora. |
 | `max_waitlist_size` | `0` | O limite por produto; `0` significa sem limite. Uma lista cheia recusa com `waitlist_full`. |
-| `priority_window_hours` | `24` | Gravada, mas não é lida em lugar nenhum. Veja [Limitações conhecidas](#known-gaps). |
-
-> O prefixo de configurações `aiowc_wl_` é compartilhado com o módulo [Lista de desejos](/modules/reference/wishlist), então os dois gravam na mesma linha `aiowc_wl_settings`. Veja [Limitações conhecidas](#known-gaps).
 
 ## Inscrição {#joining}
 
@@ -107,8 +104,4 @@ O módulo informa um aviso quando as tabelas dele estão faltando ou o WooCommer
 
 ## Limitações conhecidas {#known-gaps}
 
-- **O prefixo de configurações colide com o da Lista de desejos.** Os dois módulos declaram `SETTINGS_PREFIX = 'aiowc_wl_'` e os dois gravam em `aiowc_wl_settings`. A Lista de espera só grava os valores padrão quando essa linha está vazia, então, se a Lista de desejos for ativada primeiro, a linha já existe e as chaves da Lista de espera nunca são gravadas. O serviço dela passa então a usar os próprios valores padrão fixos no código, e o administrador não consegue mudá-los.
-- ~~Não há rota nem tela de configurações.~~ **Corrigido em 14 de setembro de 2026:** as configurações podem ser editadas na aba **Configurações**, por `GET`/`PATCH /waitlist/settings`. 🔴 A colisão de prefixo acima continua valendo: um formulário não resolve se a Lista de desejos é a dona da linha em que os valores são gravados.
-- `priority_window_hours` é gravada e nunca lida.
 - A tabela de avisos tem uma coluna `opened_at`, mas nada grava nela: não há rastreamento de abertura.
-- O caminho com atraso agenda o hook da tarefa de hora em hora como um evento único, então ele avisa sobre todos os produtos que voltaram ao estoque, e não só sobre o que o disparou.

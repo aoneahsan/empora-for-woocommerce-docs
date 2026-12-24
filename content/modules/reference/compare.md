@@ -47,13 +47,11 @@ Stored in the bundled option row `aiowc_cmp_settings`; legacy per-key options `a
 
 ## Admin screen {#admin-screen}
 
-The **Compare** tab carries a small settings form with three controls — allow guest comparison, maximum items, and show the button on the shop.
-
-The form posts `guest_compare`, `max_items` and `show_on_shop`. The settings route accepts only `maxProducts`, `compareFields`, `showButtonPosition`, `enableForGuests` and `comparePageId`, and ignores anything else, so saves from this screen do not currently change stored settings. The settings route itself works; the screen's field names do not match it.
+The **Compare** tab is a form over the settings above.
 
 ## Lists and identity {#lists-and-identity}
 
-A list belongs either to a signed-in user id or to the WooCommerce session id of a guest. `getOrCreate` resolves the current visitor to a list on every read or write. A merge routine that would move a guest list onto an account exists in the service and the repository, but nothing calls it, so a guest list is not carried over on sign-in.
+A list belongs either to a signed-in user id or to the WooCommerce session id of a guest. `getOrCreate` resolves the current visitor to a list on every read or write. When a guest signs in, their list is merged into the one on their account.
 
 ## REST API endpoints {#rest-api-endpoints}
 

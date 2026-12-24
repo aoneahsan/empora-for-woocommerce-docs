@@ -28,7 +28,7 @@ Empora کے اپنے پلان [قیمتوں کے صفحے](/pricing) پر ہیں
 | متحرک قیمتیں اور تعداد پر رعایتیں | [متحرک قیمتیں اور تعداد پر رعایتیں](/modules/reference/dynamic-pricing) |
 | چھوڑی گئی کارٹ کی یاد دہانی ای میلز | [چھوڑی گئی کارٹ کی یاد دہانی ای میلز](/modules/reference/abandoned-cart) |
 | آرڈر بمپس اور اپ سیلز | [آرڈر بمپس اور اپ سیلز](/modules/reference/upsells) |
-| کئی مراحل والا چیک آؤٹ (کلاسک چیک آؤٹ) | [کئی مراحل والا چیک آؤٹ (کلاسک چیک آؤٹ)](/modules/reference/multi-step-checkout) |
+| کئی مرحلوں والا چیک آؤٹ (کلاسک چیک آؤٹ) | [کئی مرحلوں والا چیک آؤٹ (کلاسک چیک آؤٹ)](/modules/reference/multi-step-checkout) |
 
 ## منتقل ہونے کا طریقہ {#moving-across}
 

@@ -95,6 +95,7 @@ Todas las rutas están en `aiowc/v1`, responden con la estructura `{ success, da
 | POST | `/shipping/rules` | Crear una regla. | `name` |
 | PATCH / PUT / POST | `/shipping/rules/{id}` | Actualizar una regla. Los tres verbos están registrados. | `id` |
 | DELETE | `/shipping/rules/{id}` | Borrar una regla. | `id` |
+| GET / PATCH / PUT / POST | `/shipping/rules/settings` | Leer y escribir los ajustes del módulo. | – |
 | GET | `/shipping/zones` | Todas las zonas personalizadas. | – |
 | POST | `/shipping/zones` | Crear una zona personalizada. | `name` |
 | PATCH / PUT / POST | `/shipping/zones/{id}` | Actualizar una zona personalizada. | `id` |

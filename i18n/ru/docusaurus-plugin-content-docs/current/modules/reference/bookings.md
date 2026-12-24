@@ -119,6 +119,7 @@ format: md
 | POST | `/bookings/{id}/no-show` | Отметить, что покупатель не пришёл. |
 | POST | `/bookings/{id}/reschedule` | Перенести. |
 | GET | `/bookings/{id}/logs` | История её переходов. |
+| GET | `/bookings/diagnostics` | Сведения о состоянии самого модуля. |
 | POST | `/bookings/bulk/confirm` / `/bulk/cancel` | Действие сразу над несколькими. |
 | GET | `/bookings/export` | Экспортировать брони. |
 | GET / POST / PUT / PATCH | `/bookings/settings` | Прочитать набор настроек; записать только переданные ключи. |

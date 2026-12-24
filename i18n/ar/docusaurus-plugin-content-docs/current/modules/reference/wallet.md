@@ -94,6 +94,7 @@ format: md
 | POST | ⁦`/wallet/spend`⁩ | الخصم من محفظة العميل المسجّل الدخول، مقابل `order_id` اختياريًا. | مستخدم مسجّل الدخول | `amount` |
 | GET | ⁦`/wallet/admin/balance`⁩ | رصيد عميل محدد وسجله مقسّمًا إلى صفحات. والحد الأقصى لـ `per_page` هو 50. | `manage_woocommerce` | `user_id` |
 | POST | ⁦`/wallet/{user_id}/adjust`⁩ | إضافة رصيد لعميل أو الخصم منه. وإشارة `amount` تحدد العملية. | `manage_woocommerce` | `user_id` و`amount` |
+| GET / PATCH / PUT / POST | ⁦`/wallet/settings`⁩ | قراءة إعدادات الوحدة وكتابتها. | `manage_woocommerce` | – |
 
 ويحدد مسارا القراءة الموجّهان للعميل المستخدمَ من ⁦`get_current_user_id()`⁩، فيصفان المستدعي دائمًا، ولا يصفان عميلًا آخر أبدًا.
 

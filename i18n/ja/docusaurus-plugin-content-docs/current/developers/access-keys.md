@@ -1,7 +1,8 @@
 ---
 id: access-keys
-title: アクセスキー
-description: アカウントのうちチェックを入れた項目だけを読み取る Empora のアクセスキーを作成し、再表示、置き換え、削除する方法と、すべてにアクセスできる古いキーからの移行を説明します。
+title: "Empora のアクセスキーと読み取り範囲"
+sidebar_label: アクセスキー
+description: "アカウントのうちチェックを入れた項目だけを読み取る Empora のアクセスキーを作成し、再表示、置き換え、削除する方法と、すべてにアクセスできる古いキーからの移行を説明します。"
 sidebar_position: 2
 keywords:
   - empora access key

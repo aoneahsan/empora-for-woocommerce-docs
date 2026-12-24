@@ -526,7 +526,7 @@
     "description": "Search words for this page, comma-separated"
   },
   "sitemap.page.guides.dynamic-pricing.title": {
-    "message": "ダイナミックプライシング"
+    "message": "動的な価格設定"
   },
   "sitemap.page.guides.dynamic-pricing.description": {
     "message": "数量割引、割引率のルール、そして複数のルールが重なったときの扱い。"
@@ -1513,7 +1513,7 @@
     "message": "カート、購入手続き、注文"
   },
   "home.choosing.checkout.body": {
-    "message": "かご落ち回復、購入手続きの追加項目、配達日と時間帯、複数ステップの購入手続き、PDF の請求書と納品書、予約注文、返品。"
+    "message": "かご落ちの回復、購入手続きの追加項目、配送日と時間帯、複数ステップの購入手続き、PDF の請求書と梱包明細書、予約注文、返品。"
   },
   "home.choosing.shipping.title": {
     "message": "配送と出荷"
@@ -1534,7 +1534,7 @@
     "message": "在庫と店舗運営"
   },
   "home.choosing.operations.body": {
-    "message": "在庫、レポート、税、再入荷通知と入荷待ちリスト、バーコードと SKU、一括編集、商品のインポートとエクスポート、店舗検索、ベンダー管理。"
+    "message": "在庫、レポート、税、再入荷通知と入荷待ちリスト、バーコードと SKU、一括編集、商品のインポート/エクスポート、店舗検索、出店者管理。"
   },
   "home.choosing.integrations.title": {
     "message": "外部サービス"

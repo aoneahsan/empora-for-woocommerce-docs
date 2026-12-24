@@ -99,6 +99,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET    | `/subscriptions/{id}/orders`            | Its orders.                                | `id`                       |
 | GET    | `/subscriptions/{id}/status-history`    | Its status log.                            | `id`                       |
 | GET    | `/subscriptions/{id}/retry-history`     | Its payment attempts.                      | `id`                       |
+| POST | `/subscriptions/cleanup` | Run the cleanup now. | – |
 | GET    | `/subscriptions/overview`               | MRR, churn and status counts.              | –                          |
 | GET    | `/subscriptions/diagnostics`            | The module's own health detail.            | –                          |
 | GET / PATCH / PUT / POST | `/subscriptions/settings` | Read and write the settings.             | –                          |

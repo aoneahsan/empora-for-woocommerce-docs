@@ -100,6 +100,7 @@ format: md
 | POST | `/addons` | 创建附加项及其选项。 | `manage_woocommerce` | `name`、`label`、`field_type` |
 | PATCH | `/addons/{id}` | 更新附加项。 | `manage_woocommerce` | – |
 | DELETE | `/addons/{id}` | 删除附加项。 | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/addons/settings` | 读取和写入模块设置。 | `manage_woocommerce` | – |
 | GET | `/addons/for-product/{product_id}` | 获取适用于某个商品的附加项。 | 公开，有速率限制 | – |
 | POST | `/addons/calculate-price` | 计算一组选择的价格，不影响购物车。 | 公开，有速率限制 | `product_id`、`selections` |
 | POST | `/addons/upload` | 为文件类型的附加项上传文件。 | 上传检查 | – |

@@ -87,6 +87,7 @@ format: md
 | POST | ⁦`/variations/swatches`⁩ | إنشاء عيّنة. | `manage_woocommerce` | `attribute_slug` و`term_id` و`swatch_type` |
 | PATCH | ⁦`/variations/swatches/{id}`⁩ | تحديث عيّنة. | `manage_woocommerce` | `id` |
 | DELETE | ⁦`/variations/swatches/{id}`⁩ | حذف عيّنة. | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | ⁦`/variations/settings`⁩ | قراءة إعدادات الوحدة وكتابتها. | `manage_woocommerce` | – |
 
 ويتطلب مسارا الكتابة على بيانات المتغيرات `edit_products` بدلًا من `manage_woocommerce`، فيستطيع استخدامهما مدير المتجر أو المحرر الذي يملك صلاحية تعديل المنتجات.
 

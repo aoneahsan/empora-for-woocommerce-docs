@@ -27,8 +27,8 @@ Empora کے اپنے پلان [قیمتوں کے صفحے](/pricing) پر ہیں
 | متحرک قیمتیں اور تعداد پر رعایتیں | [متحرک قیمتیں اور تعداد پر رعایتیں](/modules/reference/dynamic-pricing) |
 | وِش لسٹ | [وِش لسٹ](/modules/reference/wishlist) |
 | آرڈر بمپس اور اپ سیلز | [آرڈر بمپس اور اپ سیلز](/modules/reference/upsells) |
-| ڈیلیوری کی تاریخ اور وقت کے سلاٹس | [ڈیلیوری کی تاریخ اور وقت کے سلاٹس](/modules/reference/delivery) |
-| کئی مراحل والا چیک آؤٹ (کلاسک چیک آؤٹ) | [کئی مراحل والا چیک آؤٹ (کلاسک چیک آؤٹ)](/modules/reference/multi-step-checkout) |
+| ڈیلیوری کی تاریخ اور وقت | [ڈیلیوری کی تاریخ اور وقت](/modules/reference/delivery) |
+| کئی مرحلوں والا چیک آؤٹ (کلاسک چیک آؤٹ) | [کئی مرحلوں والا چیک آؤٹ (کلاسک چیک آؤٹ)](/modules/reference/multi-step-checkout) |
 
 ## منتقل ہونے کا طریقہ {#moving-across}
 

@@ -130,6 +130,7 @@ format: md
 | PATCH / PUT / POST | ⁦`/rentals/{id}`⁩ | تحديث إيجار. | `manage_woocommerce` | `id` |
 | POST | ⁦`/rentals/{id}/return`⁩ | تسجيل الإرجاع. | `manage_woocommerce` | `id` و`return_date` |
 | POST | ⁦`/rentals/{id}/cancel`⁩ | إلغاء إيجار. | `manage_woocommerce` | `id` |
+| POST | ⁦`/rentals/quote`⁩ | حساب سعر تأجير للتواريخ المختارة؛ مسار عام محدود المعدل. | عام، محدود المعدل | `product_id`, `start`, `end`, `period` |
 | GET | ⁦`/rentals/overview`⁩ | الأعداد والإجماليات. | `manage_woocommerce` | – |
 | GET / POST | ⁦`/rentals/products/{product_id}/periods`⁩ | قراءة فترات التأجير لمنتج وضبطها. | `manage_woocommerce` | `product_id`، و`periods` عند الكتابة |
 | POST / DELETE | ⁦`/rentals/products/{product_id}/block-dates`⁩ | حجب التواريخ وإلغاء حجبها. | `manage_woocommerce` | `product_id` و`start_date` و`end_date` |

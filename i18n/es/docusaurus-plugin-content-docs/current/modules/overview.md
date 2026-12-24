@@ -164,7 +164,7 @@ combinado y gasta primero el crédito emitido. Vea [Monedero](/modules/reference
 | Afiliados de Amazon | `amazon-affiliates` |
 | Google Listings & Ads | `google_listings_ads` |
 | Feed de Google Shopping | `google-shopping-feed` |
-| Integración con Instagram Shop (avanzado) | `instagram-shop-advanced` |
+| Integración con Instagram Shop (avanzada) | `instagram-shop-advanced` |
 | Integración con Klaviyo | `klaviyo` |
 | Chat en vivo y atención al cliente | `livechat` |
 | Centro de pagos | `payments_hub` |

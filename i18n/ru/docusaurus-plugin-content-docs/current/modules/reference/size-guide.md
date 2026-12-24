@@ -72,6 +72,7 @@ format: md
 | DELETE | `/size-guides/{id}` | Удалить таблицу | `id` | Управление |
 | POST | `/size-guides/{id}/recommend` | Подсказать размер по присланным меркам | `id`, `product_id` | Публичная проверка записи |
 | GET | `/size-guides/analytics` | Цифры по подсказкам | — | Управление |
+| GET / PATCH / PUT / POST | `/size-guides/settings` | Прочитать и записать настройки модуля | — | Управление |
 
 ## Интеграция с WooCommerce {#woocommerce-integration}
 

@@ -63,14 +63,12 @@ format: md
 
 ### छोड़े गए कार्ट की रिकवरी {#abandoned-cart-recovery}
 
-- कार्ट अपने-आप पहचानना (60+ मिनट कोई हलचल नहीं)
-- सेशन, उपयोगकर्ता और ईमेल के साथ कार्ट ट्रैकिंग
+- कार्ट [छोड़े गए कार्ट की रिकवरी](/modules/reference/abandoned-cart) मॉड्यूल से आते हैं, जो उन्हें खरीदार की सहमति होने पर ही रखता है
 - रिकवरी वर्कफ़्लो के ट्रिगर
 - रिकवरी की स्थिति पर नज़र
 
 ### बैकग्राउंड जॉब {#background-jobs}
 
-- `aiowc_ea_detect_abandoned_carts` - हर 15 मिनट
 - `aiowc_ea_run_workflow_action` - देरी वाले एक्शन चलाना
 - `aiowc_ea_cleanup_logs` - लॉग की रोज़ाना सफ़ाई (30 दिन रखे जाते हैं)
 
@@ -82,8 +80,9 @@ format: md
 | `aiowc_email_templates` | ईमेल टेम्पलेट का कंटेंट |
 | `aiowc_workflows` | वर्कफ़्लो की परिभाषाएं |
 | `aiowc_workflow_logs` | चलने का इतिहास |
-| `aiowc_abandoned_carts` | कार्ट ट्रैकिंग |
+| `aiowc_ea_abandoned_carts` | कार्ट ट्रैकिंग |
 | `aiowc_workflow_executions` | एक ही काम दो बार न हो, इसका हिसाब |
+| `aiowc_ea_suppressions` | ईमेल बंद कराने वाले पते |
 
 ## एडमिन UI {#admin-ui}
 
@@ -113,43 +112,20 @@ format: md
 | POST | `/email-automation/send-test` | टेस्ट ईमेल भेजना |
 | GET | `/email-automation/diagnostics` | हेल्थ जांच |
 | POST | `/email-automation/cleanup` | हाथ से सफ़ाई |
+| GET/PUT | `/email-automation/settings` | मॉड्यूल की सेटिंग्स पढ़ना और लिखना। |
+| GET | `/email-automation/triggers`, `/rules`, `/actions`, `/placeholders` | वर्कफ़्लो बिल्डर में क्या-क्या चुना जा सकता है। |
 
 ## फ़ाइलों का ढांचा {#file-structure}
 
 ```
 includes/Modules/EmailAutomation/
 ├── EmailAutomationModule.php
-├── Schema/DatabaseSchema.php
-├── DTO/
-│   ├── BrandProfile.php
-│   ├── EmailTemplate.php
-│   ├── Workflow.php
-│   ├── WorkflowAction.php
-│   ├── WorkflowRule.php
-│   └── WorkflowLog.php
-├── Repository/
-│   ├── BrandProfileRepository.php
-│   ├── EmailTemplateRepository.php
-│   ├── WorkflowRepository.php
-│   ├── WorkflowLogRepository.php
-│   └── AbandonedCartRepository.php
-├── Service/
-│   ├── EmailRenderer.php
-│   ├── TemplateOverrideService.php
-│   ├── PlaceholderResolver.php
-│   ├── TriggerRegistry.php
-│   ├── RuleEvaluator.php
-│   ├── ActionExecutor.php
-│   ├── WorkflowEngine.php
-│   ├── IdempotencyService.php
-│   ├── AbandonedCartDetector.php
-│   └── DiagnosticsService.php
-├── Rest/EmailAutomationRest.php
-├── Frontend/EmailPreviewHandler.php
-└── Jobs/
-    ├── AbandonedCartDetectorJob.php
-    ├── WorkflowRunnerJob.php
-    └── LogCleanupJob.php
+├── Schema/          tables and the default templates
+├── DTO/             BrandProfile, EmailTemplate, Workflow, WorkflowLog
+├── Repository/      brand profile, templates, workflows, logs
+├── Service/         rendering, placeholders, triggers, rules, actions, engine
+├── Rest/            routes and their endpoints
+└── Jobs/            WorkflowRunnerJob, LogCleanupJob
 ```
 
 ## ऑब्ज़र्वेबिलिटी इवेंट {#observability-events}

@@ -75,6 +75,7 @@ format: md
 | GET | `/composites/{id}` | 读取一个组合商品及其组件。 | `id` | 公开读取，有速率限制 |
 | PATCH | `/composites/{id}` | 更新组合商品及其组件。 | – | 管理 |
 | DELETE | `/composites/{id}` | 删除组合商品。 | `id` | 管理 |
+| GET / PATCH / PUT / POST | `/composites/settings` | 读取和写入模块设置。 | – | 管理 |
 | POST | `/composites/{id}/configure` | 验证一组选择并计价，但不保存。 | `id`、`selections` | 公开写入 |
 | POST | `/configurations/save` | 为当前用户或访客会话保存一组选择；接受 `name`。 | `composite_id`、`selections` | 公开写入 |
 | GET | `/configurations/{share_token}` | 通过分享令牌加载已保存的配置。 | `share_token` | 公开读取，有速率限制 |

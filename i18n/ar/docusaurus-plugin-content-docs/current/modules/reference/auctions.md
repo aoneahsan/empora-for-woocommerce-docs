@@ -102,6 +102,8 @@ format: md
 | POST | ⁦`/auctions/{id}/cancel`⁩ | إلغاؤه، مع ذكر السبب. | `id` و`reason` |
 | POST | ⁦`/auctions/{id}/relist`⁩ | إعادة عرضه بموعد انتهاء جديد. | `id` و`end_datetime` |
 | GET | ⁦`/auctions/{id}/logs`⁩ | سجله. | `id` |
+| GET | ⁦`/auctions/bids`⁩ | المزايدات في كل المزادات. | – |
+| GET | ⁦`/auctions/export`⁩ | تصدير المزادات. | – |
 | POST | ⁦`/auctions/bulk/end` / `/bulk/cancel`⁩ | تنفيذ إجراء على عدة مزادات دفعة واحدة. | `ids` |
 | GET | ⁦`/auctions/{auction_id}/bids`⁩ | العروض على مزاد واحد. | `auction_id` |
 | DELETE | ⁦`/auctions/{auction_id}/bids/{bid_id}`⁩ | سحب عرض، **ويلزم ذكر السبب.** | `auction_id` و`bid_id` و`reason` |

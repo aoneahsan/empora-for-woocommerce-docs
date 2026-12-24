@@ -79,6 +79,7 @@ WooCommerce の **商品の編集画面** にもパネルが追加されるの�
 | GET | `/bundles-enhanced/{id}` | 1つのセットと、その商品。ストアフロントから読み取られます。 | 公開、レート制限あり | `id` |
 | PATCH | `/bundles-enhanced/{id}` | セットを更新します。 | `manage_woocommerce` | – |
 | DELETE | `/bundles-enhanced/{id}` | セットを削除します。 | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | `/bundles-enhanced/settings` | モジュールの設定を読み書きします。 | `manage_woocommerce` | – |
 | POST | `/bundles-enhanced/{id}/configure` | カートに追加せずに、選んだ内容の価格の計算と検証を行います。 | nonce、レート制限あり | `id`、`selections` |
 | POST | `/bundles-enhanced/add-to-cart` | 内容を選んだセットをカートに追加します。 | nonce、レート制限あり | `bundle_id`、`selections` |
 

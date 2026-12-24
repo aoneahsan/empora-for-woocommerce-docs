@@ -75,6 +75,7 @@ format: md
 | POST | `/checkout/steps/fields` | चरण का फ़ील्ड बनाना। | `manage_woocommerce` | – |
 | PATCH | `/checkout/steps/fields/{id}` | चरण का फ़ील्ड अपडेट करना। | `manage_woocommerce` | `id` |
 | DELETE | `/checkout/steps/fields/{id}` | चरण का फ़ील्ड मिटाना। | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | `/checkout/steps/settings` | मॉड्यूल की सेटिंग्स पढ़ना और लिखना। | `manage_woocommerce` | – |
 | POST | `/checkout/save-step` | किसी चरण पर ग्राहक की प्रगति सहेजना। | Nonce, रेट लिमिट के साथ | – |
 | POST | `/checkout/validate-step` | ऑर्डर भेजे बिना एक चरण की जांच करना। | Nonce, रेट लिमिट के साथ | – |
 | GET | `/checkout/restore` | सहेजे हुए सेशन का चरण और डेटा लौटाना। | सार्वजनिक, रेट लिमिट के साथ | – |

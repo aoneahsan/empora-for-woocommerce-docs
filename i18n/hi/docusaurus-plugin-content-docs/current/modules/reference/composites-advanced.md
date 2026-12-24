@@ -75,6 +75,7 @@ format: md
 | GET | `/composites/{id}` | कंपोज़िट को उसके हिस्सों के साथ पढ़ना। | `id` | पढ़ने के लिए खुला, रेट लिमिट के साथ |
 | PATCH | `/composites/{id}` | कंपोज़िट और उसके हिस्से अपडेट करना। | – | मैनेज |
 | DELETE | `/composites/{id}` | कंपोज़िट मिटाना। | `id` | मैनेज |
+| GET / PATCH / PUT / POST | `/composites/settings` | मॉड्यूल की सेटिंग्स पढ़ना और लिखना। | – | मैनेज |
 | POST | `/composites/{id}/configure` | चुनाव को सहेजे बिना जांचना और उसकी कीमत निकालना। | `id`, `selections` | सार्वजनिक, लिखने के लिए |
 | POST | `/configurations/save` | मौजूदा उपयोगकर्ता या गेस्ट सेशन के लिए चुनाव सहेजना; `name` स्वीकार करता है। | `composite_id`, `selections` | सार्वजनिक, लिखने के लिए |
 | GET | `/configurations/{share_token}` | सहेजा हुआ कॉन्फ़िगरेशन उसके शेयर टोकन से लोड करना। | `share_token` | पढ़ने के लिए खुला, रेट लिमिट के साथ |

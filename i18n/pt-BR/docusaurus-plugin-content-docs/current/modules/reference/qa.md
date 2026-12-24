@@ -51,15 +51,12 @@ Lidas por `ModuleSettings`, com o prefixo `aiowc_qa_`; os padrões ficam em `QaM
 | `require_approval` | `true` | Se perguntas e respostas novas começam como pendentes | Sim: os serviços de perguntas e de respostas |
 | `notify_admin` | `true` | Se a loja recebe e-mail sobre atividades novas | Sim: o serviço de notificações |
 | `enable_shortcode` | `true` | Se `[aiowc_qa]` chega a ser registrado | Sim: conferida antes de `add_shortcode` |
-| `enable_voting` | `true` | Deveria desligar os votos | **Não**: a chave é declarada, mas nunca é lida, então os votos ficam sempre disponíveis |
+| `enable_voting` | `true` | Se é possível votar nas respostas | Sim: desligada, a rota de votos responde 403 |
 
 As configurações podem ser editadas na aba **Configurações** da tela de Perguntas e respostas, por `GET` e
 `PATCH`/`POST`/`PUT` em `/qa/settings` (só para administradores). ⚠️ Uma versão anterior desta página dizia
 que não havia endpoint e que os valores só podiam ser alterados pela linha de opção; essa rota foi acrescentada
 em 14 de setembro de 2026.
-
-🔴 **Ter uma rota não é o mesmo que ter efeito.** O `enable_voting`, acima, continua declarado e nunca é lido,
-então desligá-lo no novo formulário muda o valor gravado, e não o comportamento. Isso é acompanhado à parte.
 
 ## Tela de administração {#admin-screen}
 

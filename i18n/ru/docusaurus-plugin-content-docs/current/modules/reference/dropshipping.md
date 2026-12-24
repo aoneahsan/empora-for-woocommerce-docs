@@ -97,6 +97,10 @@ format: md
 | POST | `/dropshipping/orders/{wc_order_id}/forward` | Передать заказ его поставщикам. | `wc_order_id` |
 | POST / PUT | `/dropshipping/orders/{id}/tracking` | Записать отслеживание в заказ поставщику. | `id`, `tracking_number` |
 | GET | `/dropshipping/orders/{wc_order_id}/profit` | Прибыль по заказу. | `wc_order_id` |
+| GET | `/dropshipping/stats` | Итоги для обзора в админке. | – |
+| POST | `/dropshipping/sync-inventory` | Запустить синхронизацию остатков сейчас. | – |
+| GET / PATCH / PUT / DELETE | `/dropshipping/suppliers/{id}` | Управлять одним поставщиком. | `id` |
+| GET / POST | `/dropshipping/suppliers` | Список поставщиков и добавление новых. | `name` |
 | GET | `/dropshipping/products/{product_id}/mapping` | Привязка товара к поставщику. | `product_id` |
 | POST / PUT | `/dropshipping/products/{product_id}/mapping` | Привязать товар к поставщику. | `product_id`, `supplier_id` |
 | DELETE | `/dropshipping/products/{product_id}/mapping` | Удалить привязку. | `product_id` |

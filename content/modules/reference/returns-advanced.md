@@ -42,21 +42,18 @@ statuses used by `Service/RMAService.php` are `pending`, `approved`, `rejected`,
   automatically; otherwise the shop triggers it.
 - `restocking_fee_default` is applied when the request is created.
 
-Each request gets a number of the form `RMA-<date>-<random>`.
+Each request gets a number of the form `RMA-<date>-<random>`. The `rma_number_prefix` setting changes the first part.
 
-## What is not wired {#what-is-not-wired}
+## Labels and exchanges {#what-is-not-wired}
 
-Two services exist in the module but have no caller anywhere in it, so their behaviour is not reachable
-in this release:
+The shop can do two more things with a request:
 
-| Service                       | Intended behaviour                                              | State                                   |
+| Service | What it does | Route |
 | ----------------------------- | --------------------------------------------------------------- | --------------------------------------- |
-| `Service/LabelService.php`    | Writes a printable HTML return label into the uploads directory | No caller, and no REST route exposes it |
-| `Service/ExchangeService.php` | Resolves a return as an exchange rather than a refund           | No caller                               |
+| `Service/LabelService.php` | Writes a printable HTML return label into the uploads directory | `POST /rma/{id}/label` |
+| `Service/ExchangeService.php` | Resolves a return as an exchange rather than a refund | `POST /rma/{id}/exchange` |
 
-Four settings are declared but never read: `allow_exchange` and `allow_store_credit` (the resolutions
-they describe are not implemented), `notify_admin_email`, and `rma_number_prefix` — the RMA number
-generator hardcodes the `RMA` prefix rather than reading the setting.
+`allow_exchange` and `allow_store_credit` decide which resolutions a customer can choose. A refund is always possible.
 
 ## Settings {#settings}
 
@@ -69,11 +66,12 @@ Read through `ModuleSettings` with the `aiowc_rma_` prefix; defaults are
 | `ship_back_window_days`  | `14`    | Days after approval to return the goods                | Yes                              |
 | `require_approval`       | `true`  | Whether a request waits for the shop before proceeding | Yes                              |
 | `auto_refund`            | `false` | Whether the refund is issued without a manual step     | Yes                              |
+| `refund_via_gateway` | `true` | Whether a refund also goes back through the payment gateway | Yes |
 | `restocking_fee_default` | `0.0`   | Fee applied when a request is created                  | Yes                              |
-| `allow_exchange`         | `true`  | Intended to offer exchange as a resolution             | **No**                           |
-| `allow_store_credit`     | `true`  | Intended to offer store credit as a resolution         | **No**                           |
-| `notify_admin_email`     | empty   | Intended recipient for shop notices                    | **No**                           |
-| `rma_number_prefix`      | `RMA`   | Intended prefix for the RMA number                     | **No** — the prefix is hardcoded |
+| `allow_exchange` | `true` | Offers an exchange as a resolution | Yes |
+| `allow_store_credit` | `true` | Offers store credit as a resolution | Yes |
+| `notify_admin_email` | empty | Who gets the daily reminder about waiting requests | Yes |
+| `rma_number_prefix` | `RMA` | First part of the request number | Yes |
 
 ## Admin screens {#admin-screens}
 
@@ -121,6 +119,8 @@ Permission: manage.
 | POST               | `/rma/{id}/reject`    | Reject a request, with an optional `note`                                            | `id`                      |
 | POST               | `/rma/{id}/tracking`  | Record the return shipment                                                           | `id`, `carrier`, `number` |
 | POST               | `/rma/{id}/refund`    | Issue the WooCommerce refund                                                         | `id`                      |
+| POST | `/rma/{id}/label` | Create the printable return label | `id` |
+| POST | `/rma/{id}/exchange` | Resolve the return as an exchange | `id` |
 | POST               | `/rma/reasons`        | Create a reason; also accepts `slug`, `requires_evidence`, `sort_order`, `is_active` | `label`                   |
 | PATCH              | `/rma/reasons/{id}`   | Update a reason                                                                      | `id`                      |
 | DELETE             | `/rma/reasons/{id}`   | Delete a reason                                                                      | `id`                      |

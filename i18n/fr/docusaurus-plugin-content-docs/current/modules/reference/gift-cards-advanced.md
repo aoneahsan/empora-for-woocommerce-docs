@@ -84,6 +84,7 @@ Toutes les routes sont dans `aiowc/v1` et répondent avec l’enveloppe `{ succe
 | POST | `/gift-cards-advanced/send` | Envoie une carte à son destinataire. | Contrôle d’envoi | `card_id` |
 | GET | `/gift-cards-advanced/designs` | Les visuels disponibles. | Publique, avec limite de débit | – |
 | POST | `/gift-cards-advanced/designs` | Crée un visuel. | `manage_woocommerce` | `name` |
+| GET / PATCH / PUT / POST | `/gift-cards-advanced/settings` | Lit et enregistre les réglages du module. | `manage_woocommerce` | – |
 | GET | `/gift-cards-advanced/{code}/balance` | Consulte le solde d’un code. | Publique, avec limite de débit | – |
 | POST | `/gift-cards-advanced/{code}/apply` | Applique un code au panier. | Nonce, avec limite de débit | – |
 

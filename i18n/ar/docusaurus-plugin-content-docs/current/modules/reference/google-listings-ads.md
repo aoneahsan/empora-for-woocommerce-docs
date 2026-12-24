@@ -87,6 +87,7 @@ format: md
 | GET | ⁦`/google-listings-ads/sync/status`⁩ | هل تجري مزامنة الآن. |
 | GET | ⁦`/google-listings-ads/sync/logs`⁩ | تشغيلات المزامنة السابقة. |
 | GET | ⁦`/google-listings-ads/sync/logs/{id}`⁩ | تشغيل واحد بالتفصيل. |
+| POST | ⁦`/google-listings-ads/sync/logs/clear`⁩ | مسح سجل المزامنة. |
 | GET | ⁦`/google-listings-ads/mappings`⁩ | روابط المنتجات بـ Google وحالاتها. |
 | GET | ⁦`/google-listings-ads/diagnostics`⁩ | المشكلات المكتشفة. |
 | POST | ⁦`/google-listings-ads/diagnostics/repair`⁩ | إصلاحها. |

@@ -104,6 +104,7 @@ min, max, cost, per_item, country, state, postcode, label
 | PATCH / PUT / POST | `/shipping/table-rates/{id}` | टेबल रेट अपडेट करना। तीनों क्रियाएं रजिस्टर हैं। | `id` |
 | DELETE | `/shipping/table-rates/{id}` | टेबल रेट और उसके दायरे मिटाना। | `id` |
 | POST | `/shipping/table-rates/{id}/clone` | टेबल रेट की, दायरों समेत, कॉपी बनाना। | `id` |
+| GET / PATCH / PUT / POST | `/shipping/table-rates/settings` | मॉड्यूल की सेटिंग्स पढ़ना और लिखना। | – |
 | POST | `/shipping/import-rates` | टेबल रेट में दायरों का CSV इंपोर्ट करना। | – |
 | POST | `/shipping/test-rate` | नमूने के कार्ट की कीमत टेबल से निकालना। | – |
 

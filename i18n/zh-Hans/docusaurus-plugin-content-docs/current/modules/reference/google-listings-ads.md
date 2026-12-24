@@ -1,6 +1,6 @@
 ---
 id: google-listings-ads
-title: "Google 商品信息与广告"
+title: "Google Listings & Ads"
 description: "通过 OAuth 连接并同步 Google Merchant Center：增量推送商品，读回商品信息状态和验证问题，令牌加密保存。"
 keywords:
   - google merchant center
@@ -11,7 +11,7 @@ format: md
 ---
 ## 概述 {#overview}
 
-Google 商品信息与广告模块通过 **OAuth** 把商店连接到 Google Merchant Center 账户，并通过 Content API 向它推送商品。每个商品都有一行对应记录，记下它的 Google offer ID、Google 报告的商品信息状态（待审核、已批准、未获批准或即将过期），以及 Google 提出的所有验证问题。
+Google Listings & Ads模块通过 **OAuth** 把商店连接到 Google Merchant Center 账户，并通过 Content API 向它推送商品。每个商品都有一行对应记录，记下它的 Google offer ID、Google 报告的商品信息状态（待审核、已批准、未获批准或即将过期），以及 Google 提出的所有验证问题。
 
 同步在设计上就是增量的：每条对应记录都带有一个**同步哈希**，因此每次运行只发送真正发生变化的内容，而不是整个商品目录。
 
@@ -55,7 +55,7 @@ Google 商品信息与广告模块通过 **OAuth** 把商店连接到 Google Mer
 
 它请求 `content` 和 `userinfo.email` 两个权限范围；断开连接时，会通过 Google 的撤销端点撤销令牌，而不只是在本地丢弃令牌。
 
-🔴 **令牌加密保存**。模块把令牌保存在一个专门的存储库中，写入前加密、读取时解密，而不是作为普通设置保存。这比同类的 [Google 购物数据源](/modules/reference/google-shopping-feed)模块要好得多，详见该页面列出的限制。
+🔴 **令牌加密保存**。模块把令牌保存在一个专门的存储库中，写入前加密、读取时解密，而不是作为普通设置保存。这比同类的 [Google Shopping 商品 Feed](/modules/reference/google-shopping-feed)模块要好得多，详见该页面列出的限制。
 
 ## 同步 {#syncing}
 
@@ -65,7 +65,7 @@ Google 商品信息与广告模块通过 **OAuth** 把商店连接到 Google Mer
 
 ## 管理界面 {#admin-screen}
 
-**Google 商品信息与广告**标签页用于管理连接，显示商家账户和概览，编辑数据源和同步设置，预览和下载生成的数据源，立即运行同步，显示同步状态和日志，列出商品对应记录，并运行诊断和修复操作。
+**Google Listings & Ads**标签页用于管理连接，显示商家账户和概览，编辑数据源和同步设置，预览和下载生成的数据源，立即运行同步，显示同步状态和日志，列出商品对应记录，并运行诊断和修复操作。
 
 ## REST API 端点 {#rest-api-endpoints}
 
@@ -87,6 +87,7 @@ Google 商品信息与广告模块通过 **OAuth** 把商店连接到 Google Mer
 | GET | `/google-listings-ads/sync/status` | 同步是否正在运行。 |
 | GET | `/google-listings-ads/sync/logs` | 以往的同步记录。 |
 | GET | `/google-listings-ads/sync/logs/{id}` | 单次运行的详情。 |
+| POST | `/google-listings-ads/sync/logs/clear` | 清空同步日志。 |
 | GET | `/google-listings-ads/mappings` | 商品与 Google 的对应记录及其状态。 |
 | GET | `/google-listings-ads/diagnostics` | 检测到的问题。 |
 | POST | `/google-listings-ads/diagnostics/repair` | 修复这些问题。 |
@@ -134,6 +135,6 @@ OAuth 令牌**不在**这些表中，而是保存在一个单独的加密选项�
 ## 已知不足 {#known-gaps}
 
 - **连接需要一个有 Merchant Center 访问权限的 Google 账户，以及一个 OAuth 客户端**。插件不附带这些，因此在商店于 Google 一侧完成设置之前，模块什么也不做。
-- **另一个功能重叠的模块也会向 Google 推送商品**：[Google 购物数据源](/modules/reference/google-shopping-feed)。两者各有各的表、设置和同步任务，也没有任何机制会检测到两者同时启用。商店应当二选一；这个模块是安全性更好的实现。
+- **另一个功能重叠的模块也会向 Google 推送商品**：[Google Shopping 商品 Feed](/modules/reference/google-shopping-feed)。两者各有各的表、设置和同步任务，也没有任何机制会检测到两者同时启用。商店应当二选一；这个模块是安全性更好的实现。
 - 模块没有挂接 WooCommerce 的任何钩子，因此在后台编辑的商品要等到下一次计划同步时才会推送。有了同步哈希，变化会被检测到，但不是立即检测到。
 - Google 的商品信息状态只反映上一次同步时的情况，因此两次运行之间 Google 作出的拒绝，要到下一次同步后才能看到。

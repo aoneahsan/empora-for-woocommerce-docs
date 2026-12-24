@@ -100,6 +100,7 @@ format: md
 | POST | `/addons` | アドオンを選択肢とともに作成します。 | `manage_woocommerce` | `name`、`label`、`field_type` |
 | PATCH | `/addons/{id}` | アドオンを更新します。 | `manage_woocommerce` | – |
 | DELETE | `/addons/{id}` | アドオンを削除します。 | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/addons/settings` | モジュールの設定を読み書きします。 | `manage_woocommerce` | – |
 | GET | `/addons/for-product/{product_id}` | 1つの商品に適用されるアドオン。 | 公開、レート制限あり | – |
 | POST | `/addons/calculate-price` | カートを変更せずに、選択内容の料金を計算します。 | 公開、レート制限あり | `product_id`、`selections` |
 | POST | `/addons/upload` | ファイル形式のアドオン用にファイルをアップロードします。 | アップロードの確認 | – |

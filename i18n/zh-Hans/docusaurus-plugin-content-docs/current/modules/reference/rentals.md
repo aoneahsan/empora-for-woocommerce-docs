@@ -130,6 +130,7 @@ format: md
 | PATCH / PUT / POST | `/rentals/{id}` | 更新一个租赁。 | `manage_woocommerce` | `id` |
 | POST | `/rentals/{id}/return` | 登记归还。 | `manage_woocommerce` | `id`、`return_date` |
 | POST | `/rentals/{id}/cancel` | 取消一个租赁。 | `manage_woocommerce` | `id` |
+| POST | `/rentals/quote` | 计算所选日期的租赁价格；公开，有频率限制。 | 公开，有频率限制 | `product_id`, `start`, `end`, `period` |
 | GET | `/rentals/overview` | 数量和总额。 | `manage_woocommerce` | – |
 | GET / POST | `/rentals/products/{product_id}/periods` | 读取和设置商品的租期。 | `manage_woocommerce` | `product_id`，写入时还需要 `periods` |
 | POST / DELETE | `/rentals/products/{product_id}/block-dates` | 封锁和解除封锁日期。 | `manage_woocommerce` | `product_id`、`start_date`、`end_date` |

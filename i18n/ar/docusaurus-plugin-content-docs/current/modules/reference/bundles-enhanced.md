@@ -79,6 +79,7 @@ format: md
 | GET | ⁦`/bundles-enhanced/{id}`⁩ | حزمة واحدة مع عناصرها. وتقرؤها واجهة المتجر. | عام، بحد لعدد الطلبات | `id` |
 | PATCH | ⁦`/bundles-enhanced/{id}`⁩ | تحديث حزمة. | `manage_woocommerce` | – |
 | DELETE | ⁦`/bundles-enhanced/{id}`⁩ | حذف حزمة. | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | ⁦`/bundles-enhanced/settings`⁩ | قراءة إعدادات الوحدة وكتابتها. | `manage_woocommerce` | – |
 | POST | ⁦`/bundles-enhanced/{id}/configure`⁩ | تسعير تكوين والتحقق منه دون إضافته. | nonce، بحد لعدد الطلبات | `id` و`selections` |
 | POST | ⁦`/bundles-enhanced/add-to-cart`⁩ | إضافة حزمة مكوَّنة إلى السلة. | nonce، بحد لعدد الطلبات | `bundle_id` و`selections` |
 

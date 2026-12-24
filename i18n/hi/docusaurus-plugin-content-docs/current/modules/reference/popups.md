@@ -80,6 +80,7 @@ format: md
 | DELETE | `/popups/{id}` | पॉपअप मिटाना | `id` |
 | POST | `/popups/{id}/ab-test` | A/B रूप जोड़ना | `id`, `variant_name` |
 | GET | `/popups/{id}/analytics` | दिखने, कन्वर्ज़न और हर रूप के आंकड़े | `id` |
+| GET / PATCH / PUT / POST | `/popups/settings` | मॉड्यूल की सेटिंग्स पढ़ना और लिखना। | — |
 
 ### स्टोरफ़्रंट {#storefront}
 

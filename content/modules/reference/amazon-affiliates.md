@@ -98,7 +98,9 @@ connected.
 | ------------------ | ------------------------------------------ | ---- | -------------------------------------------------------- |
 | GET                | `/amazon-affiliates/status`                |      | Connected or not, which keys are set, and the marketplace. |
 | DELETE             | `/amazon-affiliates/credentials`           |      | Clear both stored keys.                                  |
+| POST | `/amazon-affiliates/credentials/verify` |  | Check the stored keys with Amazon. |
 | POST               | `/amazon-affiliates/import`                | keys | Import one ASIN (`asin`) or up to ten (`asins`).         |
+| DELETE | `/amazon-affiliates/products/{id}` |  | Remove an imported product’s Amazon link. |
 | GET                | `/amazon-affiliates/search`                | keys | Search Amazon by keywords, department and page.          |
 | GET                | `/amazon-affiliates/products`              |      | Your imported products.                                  |
 | POST               | `/amazon-affiliates/products/{id}/refresh` | keys | Refresh one product's price now.                         |

@@ -1,7 +1,8 @@
 ---
 id: rest-api
-title: REST API
-description: Empora のダッシュボード専用のアカウント用ルートと、WordPress プラグイン内部の aiowc/v1 REST 名前空間のリファレンスです。ご自身のスクリプトから使う公開 API の案内もあります。
+title: "内部の REST ルート：ダッシュボードとプラグイン"
+sidebar_label: REST API
+description: "Empora ダッシュボードのアカウント用ルートと、プラグイン内部の aiowc/v1 REST 名前空間のリファレンスです。スクリプト向けの公開 API の場所も案内します。"
 keywords:
   - empora rest api
   - woocommerce plugin rest

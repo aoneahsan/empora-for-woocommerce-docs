@@ -41,10 +41,8 @@ format: md
 
 `Service/ExportService.php` 为所选报表生成一个 HTML 表格，然后：
 
-- 如果 `TCPDF` 类可用，就用这段 HTML 渲染出一份横向 A4 PDF。
-- 如果不可用，就直接返回 HTML，由客户端打印为 PDF。
-
-**TCPDF 不是本插件的依赖项**。`composer.json` 和 vendor 目录中都没有它，模块清单把这个缺口记为 `missing classes: TCPDF`。因此在默认安装上，PDF 导出返回的是可打印的 HTML，而不是 PDF 文件。自行安装了 TCPDF 的网站才会走 PDF 路径。
+- 使用插件自带的 Dompdf，根据这段 HTML 生成横向 A4 PDF。如果网站装有 TCPDF，则改用 TCPDF。
+- 两个库都没有时，返回 HTML 本身，由浏览器打印或另存为 PDF。
 
 ## 设置 {#settings}
 
@@ -56,7 +54,6 @@ format: md
 | `email_reports` | `false` | 是否发送按计划生成的报表邮件 |
 | `default_date_range` | `30` | 未指定范围时报表涵盖的天数 |
 | `currency_display` | `symbol` | 金额显示货币符号还是货币代码 |
-| `cleanup_days` | `90` | 报表工作数据存在多少天后被清理 |
 | `snapshot_retention` | `365` | 快照保留的天数 |
 
 ## 管理界面 {#admin-screen}
@@ -121,7 +118,7 @@ format: md
 
 ## 权益限制 {#entitlement-limits}
 
-`reporting` 权益控制整个模块。模块代码没有对报表运行次数、发送计划或快照行实施任何上限；保留期限由 `cleanup_days` 和 `snapshot_retention` 决定。
+`reporting` 权益控制整个模块。模块代码没有对报表运行次数、发送计划或快照行实施任何上限；保留期限由 `snapshot_retention` 决定。
 
 ## 相关文档 {#related-documentation}
 

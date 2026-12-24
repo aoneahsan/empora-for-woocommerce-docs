@@ -79,7 +79,9 @@ Amazon 要求您告知访客：您会从符合条件的购买中赚取收入。�
 | --- | --- | --- | --- |
 | GET | `/amazon-affiliates/status` | | 是否已连接、哪些密钥已设置，以及所选的站点。 |
 | DELETE | `/amazon-affiliates/credentials` | | 清除两个已保存的密钥。 |
+| POST | `/amazon-affiliates/credentials/verify` |  | 向 Amazon 验证已保存的密钥。 |
 | POST | `/amazon-affiliates/import` | 密钥 | 导入一个 ASIN（`asin`）或最多十个（`asins`）。 |
+| DELETE | `/amazon-affiliates/products/{id}` |  | 移除已导入商品的 Amazon 链接。 |
 | GET | `/amazon-affiliates/search` | 密钥 | 按关键词、品类和页码搜索 Amazon。 |
 | GET | `/amazon-affiliates/products` | | 您已导入的商品。 |
 | POST | `/amazon-affiliates/products/{id}/refresh` | 密钥 | 立即刷新某个商品的价格。 |

@@ -28,7 +28,7 @@ Empora کے اپنے پلان [قیمتوں کے صفحے](/pricing) پر ہیں
 | وِش لسٹ | [وِش لسٹ](/modules/reference/wishlist) |
 | پروڈکٹ فلٹرز | [پروڈکٹ فلٹرز](/modules/reference/product-filters) |
 | کئی کرنسیاں | [کئی کرنسیاں](/modules/reference/multi-currency) |
-| کئی مراحل والا چیک آؤٹ (کلاسک چیک آؤٹ) | [کئی مراحل والا چیک آؤٹ (کلاسک چیک آؤٹ)](/modules/reference/multi-step-checkout) |
+| کئی مرحلوں والا چیک آؤٹ (کلاسک چیک آؤٹ) | [کئی مرحلوں والا چیک آؤٹ (کلاسک چیک آؤٹ)](/modules/reference/multi-step-checkout) |
 
 ## منتقل ہونے کا طریقہ {#moving-across}
 

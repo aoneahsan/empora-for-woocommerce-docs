@@ -45,12 +45,8 @@ endpoint takes a stock `threshold`.
 
 `Service/ExportService.php` builds an HTML table for the chosen report, then:
 
-- If the `TCPDF` class is available, it renders a landscape A4 PDF from that HTML.
-- If it is not, it returns the HTML itself, for the client to print to PDF.
-
-**TCPDF is not a dependency of this plugin.** It is absent from `composer.json` and from the vendor tree,
-and the module manifest records the gap as `missing classes: TCPDF`. So on a stock install a PDF export
-returns printable HTML, not a PDF file. A site that installs TCPDF independently gets the PDF path.
+- With Dompdf, which ships with the plugin, it renders a landscape A4 PDF from that HTML. TCPDF is used instead when a site has it.
+- Without either library it returns the HTML itself, for the browser to print or save as a PDF.
 
 ## Settings {#settings}
 
@@ -62,7 +58,6 @@ Read through `ModuleSettings` with the `aiowc_rep_` prefix; defaults are `Report
 | `email_reports`      | `false`  | Whether scheduled report emails are sent         |
 | `default_date_range` | `30`     | Days a report covers when no range is given      |
 | `currency_display`   | `symbol` | Whether amounts show a currency symbol or a code |
-| `cleanup_days`       | `90`     | Age at which report working data is pruned       |
 | `snapshot_retention` | `365`    | Days snapshots are kept                          |
 
 ## Admin screen {#admin-screen}
@@ -134,9 +129,7 @@ fixed 6-hour interval above.
 
 ## Entitlement limits {#entitlement-limits}
 
-The `reporting` entitlement gates the module as a whole. No cap on report runs, schedules or snapshot
-rows is implemented in the module's code; retention is governed by `cleanup_days` and
-`snapshot_retention`.
+The `reporting` entitlement gates the module as a whole. No cap on report runs, schedules or snapshot rows is implemented in the module’s code; retention is governed by `snapshot_retention`.
 
 ## Related documentation {#related-documentation}
 

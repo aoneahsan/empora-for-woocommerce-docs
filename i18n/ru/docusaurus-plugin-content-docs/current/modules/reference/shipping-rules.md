@@ -95,6 +95,7 @@ format: md
 | POST | `/shipping/rules` | Создать правило. | `name` |
 | PATCH / PUT / POST | `/shipping/rules/{id}` | Обновить правило. Зарегистрированы все три глагола. | `id` |
 | DELETE | `/shipping/rules/{id}` | Удалить правило. | `id` |
+| GET / PATCH / PUT / POST | `/shipping/rules/settings` | Прочитать и записать настройки модуля. | – |
 | GET | `/shipping/zones` | Все собственные зоны. | – |
 | POST | `/shipping/zones` | Создать собственную зону. | `name` |
 | PATCH / PUT / POST | `/shipping/zones/{id}` | Обновить собственную зону. | `id` |

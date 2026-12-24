@@ -97,6 +97,10 @@ format: md
 | POST | `/dropshipping/orders/{wc_order_id}/forward` | 注文を仕入先に転送します。 | `wc_order_id` |
 | POST / PUT | `/dropshipping/orders/{id}/tracking` | ドロップシッピング注文に追跡情報を記録します。 | `id`、`tracking_number` |
 | GET | `/dropshipping/orders/{wc_order_id}/profit` | 注文の利益。 | `wc_order_id` |
+| GET | `/dropshipping/stats` | 管理画面の概要に表示する集計。 | – |
+| POST | `/dropshipping/sync-inventory` | 在庫の同期を今すぐ実行します。 | – |
+| GET / PATCH / PUT / DELETE | `/dropshipping/suppliers/{id}` | 1つの仕入先を管理します。 | `id` |
+| GET / POST | `/dropshipping/suppliers` | 仕入先を一覧表示し、追加します。 | `name` |
 | GET | `/dropshipping/products/{product_id}/mapping` | 商品と仕入先のひも付け。 | `product_id` |
 | POST / PUT | `/dropshipping/products/{product_id}/mapping` | 商品を仕入先にひも付けます。 | `product_id`、`supplier_id` |
 | DELETE | `/dropshipping/products/{product_id}/mapping` | ひも付けを解除します。 | `product_id` |

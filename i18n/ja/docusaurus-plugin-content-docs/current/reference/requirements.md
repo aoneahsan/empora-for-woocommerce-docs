@@ -1,7 +1,7 @@
 ---
 id: requirements
 title: 動作要件と互換性
-description: Empora for WooCommerce の動作要件（WordPress、WooCommerce、PHP のバージョン）と、HPOS への対応、ホスティングについての注意点です。
+description: "Empora に必要なバージョンは、WordPress 6.6、WooCommerce 8.0、PHP 8.1 以降です。HPOS への対応、マルチサイト、対応ブラウザー、ホスティングの注意点も説明します。"
 keywords:
   - empora requirements
   - woocommerce hpos compatible
@@ -31,7 +31,7 @@ Empora は **HPOS への完全対応** を宣言しています。WooCommerce �
 
 - プラグインが有効化と検証のためにライセンス・アップデートサーバーに接続できるよう、**外部への HTTPS 通信** を許可しておく必要があります。
 - 一般的な WooCommerce 向けのホスティング（PHP {compatibility.phpMinimum} 以上、MySQL または MariaDB）で十分です。コアには特別な PHP 拡張は必要ありません。画像やバーコードを生成する一部のモジュールは、一般的な画像処理の拡張が入っている環境のほうがうまく動きます。
-- 商品数の多いカタログでは、一括操作（商品の一括編集、商品のインポートとエクスポート）に足りるメモリーを PHP に割り当ててください。
+- 商品数の多いカタログでは、一括操作（商品の一括編集、商品のインポート/エクスポート）に足りるメモリーを PHP に割り当ててください。
 
 ## マルチサイト {#multisite}
 

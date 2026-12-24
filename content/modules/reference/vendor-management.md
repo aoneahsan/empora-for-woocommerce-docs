@@ -46,9 +46,9 @@ Stored in the bundled option row `aiowc_vm_settings`; legacy per-key options are
 | `commission_type`           | `percentage` | `percentage`, `fixed` or `tiered`.                                                                          |
 | `minimum_payout_amount`     | `50`         | A vendor below this balance is skipped by the payout cycle.                                                 |
 | `payout_schedule`           | `monthly`    | `weekly`, `biweekly` or `monthly` — when the payout job considers itself due.                               |
-| `auto_approve_products`     | `false`      | Read when a product is assigned, but both branches produce the same result — see [Known gaps](#known-gaps). |
+| `auto_approve_products` | `false` | Whether an assigned product is active at once. Off, it waits as `pending` and earns the vendor nothing until it is made active. |
 | `vendor_dashboard_page`     | `0`          | Page id holding the dashboard shortcode.                                                                    |
-| `enable_vendor_ratings`     | `true`       | Stored, but nothing writes a rating — see [Known gaps](#known-gaps).                                        |
+| `enable_vendor_ratings` | `true` | Counts approved product reviews into the vendor’s rating. |
 | `show_vendor_on_product`    | `true`       | Draw the "sold by" line on the product page.                                                                |
 | `vendor_store_page_enabled` | `true`       | Serve the `/vendor/{slug}/` store archive.                                                                  |
 
@@ -163,5 +163,3 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - **No payment is executed.** Completing a payout records a transaction reference an administrator supplies; nothing is sent to a payment provider.
 - `commission_type` accepts `tiered`, and the vendor and product records carry a type each, but there is no tier table — a tiered rate has nowhere to define its bands.
 - There is no admin screen for assigning products to vendors, or for browsing a vendor's order lines; both are REST-only.
-- **Vendor ratings are never written.** `enable_vendor_ratings` is a setting, the vendor row has `rating_average` and `rating_count`, and `VendorRepository::updateRating()` exists — but nothing calls it, and no route or screen collects a rating.
-- **`auto_approve_products` has no effect.** In `VendorService::assignProduct()` both branches of its ternary produce `'active'`, so an assigned product is active either way (`includes/Modules/VendorManagement/Service/VendorService.php:305`).

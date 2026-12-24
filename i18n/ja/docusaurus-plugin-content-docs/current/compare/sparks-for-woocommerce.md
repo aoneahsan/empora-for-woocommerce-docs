@@ -1,7 +1,8 @@
 ---
 id: sparks-for-woocommerce
-title: "Sparks for WooCommerce (Themeisle) から Empora への移行"
-description: "Sparks for WooCommerce (Themeisle) と Empora の違いを、2026-12-22 に相手のページで読み取った価格とともに説明し、WooCommerce ストアを移行する手順を紹介します。"
+title: "Sparks（Themeisle）から Empora への移行"
+sidebar_label: "Sparks for WooCommerce (Themeisle) から Empora への移行"
+description: "Sparks for WooCommerce（Themeisle）と Empora の違いを、2026-12-22 に各社のページで確認した価格とともに説明し、WooCommerce ストアを移す手順を案内します。"
 sidebar_position: 11
 keywords:
   - sparks for woocommerce alternative

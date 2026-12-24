@@ -62,6 +62,7 @@ format: md
 | PUT | ⁦`/inventory/locations/{id}`⁩ | تحديث موقع. | `id` |
 | DELETE | ⁦`/inventory/locations/{id}`⁩ | حذف موقع. | `id` |
 | GET | ⁦`/inventory/logs`⁩ | سجل التدقيق؛ ويقبل `product_id` و`location_id` و`change_type` و`start_date` و`end_date` و`limit` و`offset`. | – |
+| POST | ⁦`/inventory/sync`⁩ | تشغيل مزامنة المخزون الآن. | – |
 | GET | ⁦`/inventory/low-stock`⁩ | المنتجات التي بلغت حدًّا معيّنًا أو نزلت دونه؛ ويقبل `threshold` و`limit`. | – |
 | POST | ⁦`/inventory/products/{product_id}/adjust`⁩ | تعديل المخزون؛ ويقبل `reason` و`location_id`. | `product_id` و`quantity` |
 | GET | ⁦`/inventory/products/{product_id}/history`⁩ | سجل مخزون منتج واحد؛ ويقبل `limit`. | `product_id` |

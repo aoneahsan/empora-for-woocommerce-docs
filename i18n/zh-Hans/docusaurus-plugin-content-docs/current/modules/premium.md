@@ -79,7 +79,7 @@ sidebar_position: 3
 
 ## 渠道与营销 {#channels--marketing}
 
-[邮件与自动化](/modules/reference/email-automation)、[短信营销与通知](/modules/reference/sms-advanced)、[WhatsApp Cloud 消息](/modules/reference/whatsapp-advanced)、**Klaviyo**、**Instagram 商店**、**Google 商品信息与广告**、**Google 购物数据源**、社交账号登录。它们把您的商店连接到顾客已经在使用的渠道。
+[邮件与自动化](/modules/reference/email-automation)、[短信营销与通知](/modules/reference/sms-advanced)、[WhatsApp Cloud 消息](/modules/reference/whatsapp-advanced)、**Klaviyo**、**Instagram 商店**、**Google Listings & Ads**、**Google Shopping 商品 Feed**、社交账号登录。它们把您的商店连接到顾客已经在使用的渠道。
 
 ## 多商店与 B2B {#multi-store--b2b}
 

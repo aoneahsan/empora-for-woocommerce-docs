@@ -87,6 +87,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET        | `/google-listings-ads/sync/status`              | Whether a sync is running.                  |
 | GET        | `/google-listings-ads/sync/logs`                | Past sync runs.                             |
 | GET        | `/google-listings-ads/sync/logs/{id}`           | One run in detail.                          |
+| POST | `/google-listings-ads/sync/logs/clear` | Clear the sync log. |
 | GET        | `/google-listings-ads/mappings`                 | Product-to-Google mappings and their status.|
 | GET        | `/google-listings-ads/diagnostics`              | Detected problems.                          |
 | POST       | `/google-listings-ads/diagnostics/repair`       | Repair them.                                |

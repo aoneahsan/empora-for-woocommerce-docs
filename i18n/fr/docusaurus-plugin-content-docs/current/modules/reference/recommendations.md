@@ -52,7 +52,7 @@ Lus par `ModuleSettings` avec le préfixe `aiowc_rec_` ; les valeurs par défa
 | `interaction_days` | `90` | Âge à partir duquel les lignes d’interaction sont élaguées | Oui : transmis à la tâche de nettoyage |
 | `show_on_product_page` | `true` | Indique si les rangées de la page produit s’affichent | Oui : décide si le hook est ajouté ou non |
 | `show_on_cart` | `true` | Indique si les ventes croisées du panier s’affichent | Oui : décide si le hook est ajouté ou non |
-| `max_recommendations` | `8` | Longueur de la liste pour les codes courts | Oui, quand un code court n’indique pas de `limit` ; la rangée de la page produit utilise toujours `8` |
+| `max_recommendations` | `8` | Nombre de produits affichés par une liste | Oui, sur la page produit et dans un code court qui n’indique pas de `limit` |
 
 ## Écran d’administration {#admin-screen}
 

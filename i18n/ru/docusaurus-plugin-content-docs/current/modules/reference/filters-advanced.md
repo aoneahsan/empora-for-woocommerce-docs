@@ -86,6 +86,7 @@ format: md
 | PATCH | `/filters/sets/{id}` | Обновить набор. | `manage_woocommerce` | – |
 | DELETE | `/filters/sets/{id}` | Удалить набор. | `manage_woocommerce` | `id` |
 | GET | `/filters/analytics` | По чему фильтровали и что искали покупатели. | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/filters/settings` | Прочитать и записать настройки модуля. | `manage_woocommerce` | – |
 | GET | `/products/filter` | Товары, подходящие под сочетание фильтров. | Публичный, с ограничением частоты | – |
 
 Обратите внимание: `/filters/sets` и `/filters/sets/all` — два разных маршрута с разными правами. Публичный возвращает только активные наборы, административный — все.

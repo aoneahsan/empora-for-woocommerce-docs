@@ -40,10 +40,10 @@ format: md
 | `min_payout_amount` | `50.0` | Какой баланс нужен партнёру, чтобы заявка на выплату была принята. |
 | `exclude_coupon_orders` | `false` | Если включено, заказ с любым купоном не приносит комиссии. |
 | `two_tier_enabled` | `false` | Если включено, вышестоящий партнёр тоже получает половину комиссии приведённого им партнёра. |
-| `commission_on_refund` | `deduct` | Сохранённая политика для заказа с возмещением. |
+| `commission_on_refund` | `deduct` | Что происходит с комиссией, когда за её заказ возвращают деньги. |
 | `click_retention_days` | `180` | Через сколько дней задача очистки удаляет строки переходов. |
 
-До REST доходят не все настройки. `AffiliatesController` создаёт собственные `AffiliateService` и `PayoutService` без аргументов, поэтому `POST /affiliates/register` всегда работает так, будто `require_approval` равно `true`, а `POST /affiliates/request-payout` всегда применяет минимум самого сервиса — 50. `commission_on_refund` читается в сервис комиссий и доступна через `commissionOnRefundPolicy()`, но хук возмещения не зарегистрирован, а `markRefunded()` никто не вызывает, поэтому сейчас эта настройка ничего не меняет.
+`require_approval` и `min_payout_amount` действуют и в маршрутах регистрации и выплат. Когда за заказ возвращают деньги, его комиссия тоже помечается возвращённой, если только `commission_on_refund` не равно `keep`.
 
 ## Экран в админке {#admin-screen}
 
@@ -85,6 +85,7 @@ format: md
 | DELETE | `/affiliates/admin/materials/{id}` | Удалить запись материала. | – |
 | GET | `/affiliates/admin/payouts` | Список заявок на выплату. | – |
 | PUT / PATCH / POST | `/affiliates/admin/payouts/{id}` | Изменить статус выплаты; принимает `note`. | `status` |
+| GET / PATCH / PUT / POST | `/affiliates/settings` | Прочитать и записать настройки модуля. | – |
 
 ## Интеграция с WooCommerce {#woocommerce-integration}
 

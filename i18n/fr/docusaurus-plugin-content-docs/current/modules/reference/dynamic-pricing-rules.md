@@ -99,6 +99,7 @@ Toutes les routes sont dans `aiowc/v1` et répondent avec l’enveloppe `{ succe
 | PUT, PATCH, POST | `/pricing-rules/{id}` | Met à jour une règle. | `manage_woocommerce` | `id` |
 | DELETE | `/pricing-rules/{id}` | Supprime une règle. | `manage_woocommerce` | `id` |
 | GET | `/pricing-rules/{id}/usage` | Combien de fois la règle s’est appliquée. | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | `/pricing-rules/settings` | Lit et enregistre les réglages du module. | `manage_woocommerce` | – |
 | POST | `/pricing-rules/calculate` | Calcule le prix d’un produit selon les règles actuelles. | Publique, avec limite de débit | `product_id` |
 
 `/calculate` est public et limité en débit, pour que la page produit puisse afficher en direct le prix du palier quand le client change la quantité.

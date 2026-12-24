@@ -37,8 +37,7 @@ entitlement.
 
 ## What the code does {#what-the-code-does}
 
-- A quote basket held per visitor, driven by three admin-ajax actions that are registered for both
-  signed-in and signed-out visitors.
+- A quote basket held per visitor, kept through REST routes that work for signed-in and signed-out visitors.
 - An **Add to Quote** button rendered after the add-to-cart button on the single product page and in
   the shop loop.
 - Quote requests carrying the customer's email, name, phone, company and notes, plus the requested items.
@@ -137,11 +136,12 @@ Permission: manage.
 
 ### Basket {#basket}
 
-| Hook                                                          | Effect                     |
+| Method and path | Effect |
 | ------------------------------------------------------------- | -------------------------- |
-| `wp_ajax_aiowc_add_to_quote_basket` / `wp_ajax_nopriv_…`      | Adds an item to the basket |
-| `wp_ajax_aiowc_remove_from_quote_basket` / `wp_ajax_nopriv_…` | Removes an item            |
-| `wp_ajax_aiowc_update_quote_basket` / `wp_ajax_nopriv_…`      | Updates quantities         |
+| `POST /quotes/basket/items`      | Adds an item to the basket |
+| `DELETE /quotes/basket/items/{key}` | Removes an item            |
+| `PUT /quotes/basket/items`      | Updates quantities         |
+| `POST /quotes/basket/submit` | Sends the basket as a quote request |
 
 ### Shortcode {#shortcode}
 

@@ -130,6 +130,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | PATCH / PUT / POST | `/rentals/{id}`                                 | Update a rental.                                  | `manage_woocommerce` | `id`                                      |
 | POST              | `/rentals/{id}/return`                          | Record the return.                                | `manage_woocommerce` | `id`, `return_date`                       |
 | POST              | `/rentals/{id}/cancel`                          | Cancel a rental.                                  | `manage_woocommerce` | `id`                                      |
+| POST | `/rentals/quote` | Price a rental for the chosen dates; public and rate-limited. | Public, rate-limited | `product_id`, `start`, `end`, `period` |
 | GET               | `/rentals/overview`                             | Counts and totals.                                | `manage_woocommerce` | –                                         |
 | GET / POST        | `/rentals/products/{product_id}/periods`        | Read and set a product's rental periods.          | `manage_woocommerce` | `product_id`, `periods` on write          |
 | POST / DELETE     | `/rentals/products/{product_id}/block-dates`    | Block and unblock dates.                          | `manage_woocommerce` | `product_id`, `start_date`, `end_date`    |

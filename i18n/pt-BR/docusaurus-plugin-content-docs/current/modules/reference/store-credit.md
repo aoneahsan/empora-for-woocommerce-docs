@@ -115,6 +115,8 @@ Registradas por `StoreCreditRest::register_routes()` em `rest_api_init`. As rota
 | GET | `/store-credit/users/{user_id}` | A carteira de um cliente, lida por um administrador. |
 | POST | `/store-credit/adjust` | Ajusta o saldo de um cliente. |
 | POST | `/store-credit/bulk-adjust` | Ajusta vários clientes de uma vez. |
+| GET | `/store-credit/reconciliation` | Saldos que não batem com o extrato. |
+| POST | `/store-credit/orders/{id}/return-overpayment` | Devolve o crédito usado acima do total de um pedido. |
 | GET | `/store-credit/recent-transactions` | As entradas mais recentes do extrato, de todos os clientes. |
 | GET | `/store-credit/settings` | Lê as configurações. |
 | PUT / PATCH / POST | `/store-credit/settings` | Atualiza as configurações. |

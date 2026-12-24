@@ -86,6 +86,7 @@ Todas as rotas ficam em `aiowc/v1` e respondem com o envelope `{ success, data, 
 | PATCH | `/filters/sets/{id}` | Atualiza um conjunto. | `manage_woocommerce` | – |
 | DELETE | `/filters/sets/{id}` | Exclui um conjunto. | `manage_woocommerce` | `id` |
 | GET | `/filters/analytics` | Por quais filtros e termos os clientes filtraram e buscaram. | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/filters/settings` | Lê e grava as configurações do módulo. | `manage_woocommerce` | – |
 | GET | `/products/filter` | Os produtos que correspondem a uma combinação de filtros. | Pública, com limite de requisições | – |
 
 Repare que `/filters/sets` e `/filters/sets/all` são duas rotas diferentes, com duas permissões diferentes: a pública devolve só os conjuntos ativos, e a do administrador devolve tudo.

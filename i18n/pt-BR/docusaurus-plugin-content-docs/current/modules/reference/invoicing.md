@@ -11,17 +11,17 @@ format: md
 ---
 ## Visão geral {#overview}
 
-O módulo Faturas em PDF e romaneios numera e guarda um documento por pedido (uma fatura ou um romaneio), montado a partir de um template, e dá ao cliente um link para ele nos e-mails do pedido e em Minha conta. A equipe da loja gera, lista, visualiza e exclui os documentos na tela de administração.
+O módulo de faturas numera e guarda os documentos de um pedido (uma fatura, uma nota de crédito, um romaneio ou uma nota de entrega), montados a partir de um template, e dá ao cliente um link para a fatura nos e-mails do pedido e em Minha conta. A equipe da loja gera, lista, visualiza e exclui os documentos na tela de administração.
 
 Ele serve para lojas que precisam de um documento numerado por pedido, com os dados da própria empresa, o número de identificação fiscal e o layout dela.
 
 ## O que o módulo gera {#what-the-module-produces}
 
-Os documentos são gerados e guardados em **HTML**, e não como arquivos PDF. `InvoiceGenerator` renderiza o template, grava o resultado em `wp-content/uploads/aiowc-invoices/<year>/<month>/<invoice-number>.html` e guarda esse caminho na coluna `pdf_path` da linha da fatura. A rota de download devolve o HTML renderizado no corpo da resposta.
+O documento abre como **PDF**, criado no seu próprio servidor com o Dompdf, que vem com a edição premium. Os clientes o abrem em Minha conta e nos e-mails do pedido; a equipe, na aba Faturas e na tela do pedido. Ele mostra o logotipo, o endereço e o número fiscal da loja, os itens, o frete, os impostos e o total, e a data de emissão.
 
-Existe um `PdfGeneratorService` à parte, que renderizaria com TCPDF ou Dompdf e voltaria a gravar HTML quando nenhum dos dois estivesse presente. Nenhuma dessas bibliotecas é uma dependência declarada do plugin, e nenhum caminho do código distribuído chama esse serviço: o gerador e as rotas REST usam o caminho em HTML descrito acima. O manifesto do módulo registra as duas classes ausentes como um problema conhecido.
+Um documento com texto em árabe, urdu, hebraico, hindi ou outra escrita da Índia, tailandês, chinês, japonês ou coreano abre como página da web, porque as fontes do PDF não compõem essas escritas corretamente. O navegador imprime ou salva em PDF com as letras certas.
 
-Ao ser criado, o diretório recebe um `.htaccess` que nega o acesso e um `index.php` vazio, para que os documentos não sejam servidos diretamente da pasta de uploads em um servidor Apache.
+Uma cópia em HTML de cada documento fica em `wp-content/uploads/aiowc-invoices/`. A pasta é fechada por um arquivo `.htaccess`, e os nomes dos arquivos não podem ser adivinhados, então as cópias continuam privadas também nos servidores que ignoram o `.htaccess`.
 
 ## Disponibilidade {#availability}
 
@@ -48,9 +48,9 @@ Gravadas na linha de opção única `aiowc_inv_settings`; as opções antigas se
 | `taxNumber` | `tax_number` | vazio | O número de identificação fiscal ou de VAT. |
 | `invoicePrefix` | `invoice_prefix` | `INV-` | O prefixo dos números gerados. |
 | `nextInvoiceNumber` | `next_invoice_number` | `1` | O próximo número da sequência. |
-| `templateId` | `template_id` | `0` | O template usado; `0` significa o template embutido. |
+| `templateId` | `template_id` | `0` | Um template seu, da tabela de templates; `0` é o documento que já vem pronto. |
 | `autoAttachEmail` | `auto_attach_email` | `true` | Se um link para a fatura é acrescentado aos e-mails de pedido do cliente. |
-| `paperSize` | `paper_size` | `a4` | O tamanho gravado. Só o serviço de PDF, que não é usado, lê esse valor, então ele não tem efeito na saída em HTML. |
+| `paperSize` | `paper_size` | `a4` | Tamanho do papel do PDF: A4 ou US Letter. |
 
 ## Telas de administração {#admin-screens}
 
@@ -61,7 +61,7 @@ A aba **Faturas** tem duas subabas:
 | **Faturas** | A lista de faturas com os filtros, a geração para um pedido, a visualização e a exclusão. |
 | **Configurações** | Um formulário com os dados da empresa, a numeração e as configurações de e-mail acima. |
 
-Existe no código uma meta box de pedido (`Frontend/OrderHandler.php`, com handlers `admin_post` para gerar e visualizar), mas ela nunca é registrada: o módulo só inicializa os handlers de e-mail e de conta. Nesta versão, não há nenhum controle de fatura na tela de edição de pedido do WooCommerce.
+A tela do pedido no WooCommerce também tem um quadro de faturas. Ele lista os documentos do pedido, abre cada um e gera qualquer um dos quatro tipos.
 
 ## Endpoints da API REST {#rest-api-endpoints}
 
@@ -69,11 +69,11 @@ Todas as rotas ficam em `aiowc/v1`. “Gerenciar” significa `manage_woocommerc
 
 | Método | Caminho | Finalidade | Argumentos obrigatórios | Permissão |
 | --- | --- | --- | --- | --- |
-| POST | `/invoicing/generate` | Gera um documento para um pedido; `type` escolhe entre fatura e romaneio. | `order_id` | Gerenciar |
+| POST | `/invoicing/generate` | Gera um documento para um pedido; `type` escolhe entre fatura, nota de crédito, romaneio e nota de entrega. | `order_id` | Gerenciar |
 | GET | `/invoicing/invoices` | Lista os documentos; aceita `page`, `per_page`, `type`, `status`, `order_id`, `search`. | – | Gerenciar |
 | GET | `/invoicing/invoices/{id}` | Lê o registro de um documento. | `id` | Gerenciar |
 | DELETE | `/invoicing/invoices/{id}` | Exclui o registro e o arquivo guardado. | `id` | Gerenciar |
-| GET | `/invoicing/invoices/{id}/download` | Devolve o documento renderizado. | `id` | Veja abaixo |
+| GET | `/invoicing/invoices/{id}/download` | Devolve o documento: `html`, e `pdf` em base64, ou `null` quando ele abre como página da web. | `id` | Veja abaixo |
 | GET | `/invoicing/overview` | As contagens da visão geral da administração. | – | Gerenciar |
 | GET | `/invoicing/settings` | Lê as configurações acima. | – | Gerenciar |
 | PUT / PATCH / POST | `/invoicing/settings` | Atualiza as configurações acima. | – | Gerenciar |
@@ -109,7 +109,7 @@ As duas são ações recorrentes do Action Scheduler, no grupo `aiowc-invoicing`
 | `aiowc_invoice_cleanup` | Semanal | Exclui os documentos com mais de 365 dias. O prazo de retenção é fixo na tarefa, e não uma configuração. |
 | `aiowc_invoice_number_reset` | Diária | Uma vez por ano civil, coloca o novo ano antes do prefixo das faturas e volta o próximo número para 1. |
 
-`AutoGenerateJob` existe no módulo, mas nunca é instanciado nem registrado, então os documentos não são gerados automaticamente quando a situação de um pedido muda. A geração é sempre uma chamada intencional a `POST /invoicing/generate`.
+A fatura é gerada automaticamente quando um pedido passa para processando ou concluído, a menos que ele já tenha uma. Isso segue a configuração `autoAttachEmail`: com ela desligada, as faturas só são feitas quando alguém pede.
 
 ## Limites da licença {#entitlement-limits}
 

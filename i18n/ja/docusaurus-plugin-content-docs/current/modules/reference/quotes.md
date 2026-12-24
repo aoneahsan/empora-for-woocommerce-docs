@@ -32,7 +32,7 @@ format: md
 
 ## コードの動作 {#what-the-code-does}
 
-- 訪問者ごとに保持される見積もりリスト。ログイン中の訪問者とログインしていない訪問者の両方に登録された、3つの admin-ajax アクションで動きます。
+- 訪問者ごとに保持される見積もりリスト。ログインの有無にかかわらず使える REST ルートで保存されます。
 - 商品ページとショップの商品一覧で、カートに追加ボタンの後に表示される **見積もりに追加** ボタン。
 - お客様のメールアドレス、名前、電話番号、会社名、メモと、依頼する商品を含む見積もり依頼。
 - 見積もりごとのメッセージのやり取り。お客様とショップの両方が書き込めます。
@@ -126,11 +126,12 @@ format: md
 
 ### 見積もりリスト {#basket}
 
-| フック | 効果 |
+| メソッドとパス | 効果 |
 | --- | --- |
-| `wp_ajax_aiowc_add_to_quote_basket` / `wp_ajax_nopriv_…` | リストに商品を追加します |
-| `wp_ajax_aiowc_remove_from_quote_basket` / `wp_ajax_nopriv_…` | 商品を削除します |
-| `wp_ajax_aiowc_update_quote_basket` / `wp_ajax_nopriv_…` | 数量を更新します |
+| `POST /quotes/basket/items` | リストに商品を追加します |
+| `DELETE /quotes/basket/items/{key}` | 商品を削除します |
+| `PUT /quotes/basket/items` | 数量を更新します |
+| `POST /quotes/basket/submit` | リストを見積もり依頼として送信します |
 
 ### ショートコード {#shortcode}
 

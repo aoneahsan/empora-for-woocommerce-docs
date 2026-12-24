@@ -94,6 +94,7 @@ Todas las rutas están en `aiowc/v1` y responden con la estructura `{ success, d
 | POST | `/wallet/spend` | Debitar el monedero del cliente que inició sesión, si se desea asociado a un `order_id`. | Usuario con sesión iniciada | `amount` |
 | GET | `/wallet/admin/balance` | El saldo y el historial paginado de un cliente concreto. `per_page` con tope de 50. | `manage_woocommerce` | `user_id` |
 | POST | `/wallet/{user_id}/adjust` | Acreditar o debitar a un cliente. El signo de `amount` es la operación. | `manage_woocommerce` | `user_id`, `amount` |
+| GET / PATCH / PUT / POST | `/wallet/settings` | Leer y escribir los ajustes del módulo. | `manage_woocommerce` | – |
 
 Las dos lecturas para clientes obtienen el usuario de `get_current_user_id()`, así que siempre describen a quien hace la solicitud y nunca a otro cliente.
 

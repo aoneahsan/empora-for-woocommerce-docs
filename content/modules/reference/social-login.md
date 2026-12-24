@@ -1,8 +1,8 @@
 ---
 id: social-login
-title: "Social Login: Google, Facebook, Apple, X"
+title: "Social Login: Google, Facebook, X"
 sidebar_label: "Social Login"
-description: "Shoppers sign in or register with Google, Facebook, Apple or X through a full OAuth 2.0 flow, and the provider account is linked to their WordPress user."
+description: "Shoppers sign in or register with Google, Facebook or X through a full OAuth 2.0 flow, and the provider account is linked to their WordPress user."
 keywords:
   - woocommerce social login
   - oauth sign in
@@ -12,7 +12,7 @@ format: md
 ---
 ## Overview {#overview}
 
-The Social Login module lets a shopper sign in or register with Google, Facebook, Apple or X (Twitter) instead of a password. It runs a full OAuth 2.0 authorisation-code flow, stores the resulting provider link against a WordPress user, and keeps the access tokens refreshed in the background.
+The Social Login module lets a shopper sign in or register with Google, Facebook or X (Twitter) instead of a password. It runs a full OAuth 2.0 authorisation-code flow, stores the resulting provider link against a WordPress user, and keeps the access tokens refreshed in the background.
 
 It is for stores that want fewer abandoned registrations at checkout. Each provider has to be set up in that provider's own developer console first — the module needs a client id and secret for every provider it is asked to offer.
 
@@ -43,9 +43,6 @@ Stored in the bundled option row `aiowc_sl_settings`, written with autoload off.
 | `enable_facebook`       | `false`     | Offer the Facebook button.                                |
 | `facebook_app_id`       | `''`        | Meta app id.                                              |
 | `facebook_app_secret`   | `''`        | Meta app secret. Stored encrypted.                        |
-| `enable_apple`          | `false`     | Offer the Apple button.                                   |
-| `apple_client_id`       | `''`        | Apple services id.                                        |
-| `apple_team_id`         | `''`        | Apple team id. Stored encrypted.                          |
 | `enable_twitter`        | `false`     | Offer the X (Twitter) button.                             |
 | `twitter_api_key`       | `''`        | X API key.                                                |
 | `twitter_api_secret`    | `''`        | X API secret. Stored encrypted.                           |
@@ -53,7 +50,7 @@ Stored in the bundled option row `aiowc_sl_settings`, written with autoload off.
 | `login_redirect_url`    | `''`        | Where to send the shopper after a successful login.       |
 | `register_redirect_url` | `''`        | Where to send the shopper after a new account is created. |
 
-The four secret fields are encrypted before they are written, and `GET /social-login/settings` redacts them on the way out.
+The three secret fields are encrypted before they are written, and `GET /social-login/settings` redacts them on the way out.
 
 ## Providers {#providers}
 
@@ -61,10 +58,9 @@ The four secret fields are encrypted before they are written, and `GET /social-l
 | -------- | -------------------------------------- | ----------------------- |
 | Google   | `accounts.google.com/o/oauth2/v2/auth` | `openid email profile`  |
 | Facebook | `facebook.com/v18.0/dialog/oauth`      | `email,public_profile`  |
-| Apple    | `appleid.apple.com/auth/authorize`     | `name email`            |
 | X        | `twitter.com/i/oauth2/authorize`       | `tweet.read users.read` |
 
-Apple has no profile endpoint; the profile is parsed out of the returned `id_token`. X uses PKCE, and the code verifier is held in a ten-minute transient keyed by the state value.
+X uses PKCE, and the code verifier is held in a ten-minute transient keyed by the state value.
 
 Every flow generates a 32-character `state`, stores it in a transient with its provider, and refuses the callback when the state is missing, expired, or belongs to a different provider.
 
@@ -84,7 +80,7 @@ The **Social Login** tab is one screen:
 
 - **OAuth callback** — the callback URL to paste into each provider console, with a copy button, and a count of linked accounts.
 - **Buttons & redirects** — button style, and the post-login and post-registration redirects.
-- **One card per provider** — Google, Facebook, Apple and X, each with its enable switch and credential fields.
+- **One card per provider** — Google, Facebook and X, each with its enable switch and credential fields.
 
 It calls `GET /social-login/settings` and `PUT /social-login/settings`.
 
@@ -140,10 +136,10 @@ Both run through the plugin's job queue rather than a bare `wp_schedule_event`.
 
 ## Health check {#health-check}
 
-The module reports a warning when its table is missing, or when none of the four providers is enabled. Otherwise it reports that it is functioning normally.
+The module reports a warning when its table is missing, or when none of the three providers is enabled. Otherwise it reports that it is functioning normally.
 
 ## Known gaps {#known-gaps}
 
-- **Apple's token exchange sends the wrong credential.** `OAuthService::getClientSecret()` maps Apple to `apple_team_id` and posts it as `client_secret`. Apple expects a signed JWT built from a `.p8` private key, its key id and the team id — a value the module has no field for and does not generate — so the Apple exchange cannot succeed as written (`includes/Modules/SocialLogin/Service/OAuthService.php`, `getClientSecret()`).
+- **Apple is not offered.** Its sign-in needs a signed token that the module does not make.
 - There is no admin view of who has linked what. `GET /social-login/accounts` is scoped to the caller, and the settings response carries per-provider counts only.
-- The four provider secrets are encrypted at rest. `GET /social-login/settings` blanks each one and adds a `<field>_set` boolean beside it, so a screen can show whether a secret exists without ever receiving it. Linked-account reads strip the stored access and refresh tokens the same way.
+- The three provider secrets are encrypted at rest. `GET /social-login/settings` blanks each one and adds a `<field>_set` boolean beside it, so a screen can show whether a secret exists without ever receiving it. Linked-account reads strip the stored access and refresh tokens the same way.

@@ -102,6 +102,8 @@ format: md
 | POST | `/auctions/{id}/cancel` | 理由を付けてキャンセルします。 | `id`、`reason` |
 | POST | `/auctions/{id}/relist` | 新しい終了日時で再出品します。 | `id`、`end_datetime` |
 | GET | `/auctions/{id}/logs` | オークションの履歴。 | `id` |
+| GET | `/auctions/bids` | すべてのオークションの入札。 | – |
+| GET | `/auctions/export` | オークションをエクスポートします。 | – |
 | POST | `/auctions/bulk/end` / `/bulk/cancel` | 複数をまとめて処理します。 | `ids` |
 | GET | `/auctions/{auction_id}/bids` | 1つのオークションの入札。 | `auction_id` |
 | DELETE | `/auctions/{auction_id}/bids/{bid_id}` | 入札を取り消します。**理由が必須です。** | `auction_id`、`bid_id`、`reason` |

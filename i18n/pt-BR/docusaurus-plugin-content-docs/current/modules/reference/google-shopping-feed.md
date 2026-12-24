@@ -98,6 +98,7 @@ Todas as rotas ficam em `aiowc/v1` e respondem com o envelope `{ success, data, 
 | POST | `/feeds/mappings` | Cria um mapeamento. | `manage_woocommerce` | `type`, `local_value`, `mapped_value` |
 | DELETE | `/feeds/mappings/{id}` | Remove um mapeamento. | `manage_woocommerce` | `id` |
 | GET | `/feeds/logs` | As gerações e sincronizações anteriores. | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/feeds/settings` | Lê e grava as configurações do módulo. | `manage_woocommerce` | – |
 
 ## Integração com o WooCommerce {#woocommerce-integration}
 

@@ -1,7 +1,8 @@
 ---
 id: webhooks
-title: Webhook
-description: ライセンス、サイト、プラン、ストアの接続が変わったときに、Empora からご自身のサーバーに署名付きのメッセージを送る方法を、すべてのイベント、配信のサンプル、Node と PHP での署名の検証とともに説明します。
+title: "Empora の Webhook：イベントと署名"
+sidebar_label: Webhook
+description: "ライセンス、サイト、プラン、ストア接続が変わると、Empora は署名付きのメッセージをお使いのサーバーに送ります。全イベント、送信例、Node と PHP での検証方法を紹介します。"
 sidebar_position: 5
 keywords:
   - empora webhooks

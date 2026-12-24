@@ -86,6 +86,8 @@ Las registra `StoreCreditRest::register_routes()` en `rest_api_init`. Las rutas 
 | GET | `/store-credit/users/{user_id}` | El monedero de un cliente, leído por un administrador. |
 | POST | `/store-credit/adjust` | Ajustar el saldo de un cliente. |
 | POST | `/store-credit/bulk-adjust` | Ajustar el saldo de varios clientes a la vez. |
+| GET | `/store-credit/reconciliation` | Saldos que no coinciden con su libro de movimientos. |
+| POST | `/store-credit/orders/{id}/return-overpayment` | Devolver el saldo cobrado por encima del total de un pedido. |
 | GET | `/store-credit/recent-transactions` | Las entradas más recientes del libro de movimientos, de todos los clientes. |
 | GET | `/store-credit/settings` | Leer los ajustes. |
 | PUT / PATCH / POST | `/store-credit/settings` | Actualizar los ajustes. |

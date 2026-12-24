@@ -80,6 +80,7 @@ format: md
 | DELETE | `/popups/{id}` | 删除一个弹窗 | `id` |
 | POST | `/popups/{id}/ab-test` | 添加一个 A/B 变体 | `id`、`variant_name` |
 | GET | `/popups/{id}/analytics` | 展示次数、转化次数和各变体的数据 | `id` |
+| GET / PATCH / PUT / POST | `/popups/settings` | 读取和写入模块设置。 | — |
 
 ### 店面 {#storefront}
 

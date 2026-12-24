@@ -100,6 +100,7 @@ format: md
 | POST | ⁦`/addons`⁩ | إنشاء ملحق مع خياراته. | `manage_woocommerce` | `name` و`label` و`field_type` |
 | PATCH | ⁦`/addons/{id}`⁩ | تحديث ملحق. | `manage_woocommerce` | – |
 | DELETE | ⁦`/addons/{id}`⁩ | حذف ملحق. | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | ⁦`/addons/settings`⁩ | قراءة إعدادات الوحدة وكتابتها. | `manage_woocommerce` | – |
 | GET | ⁦`/addons/for-product/{product_id}`⁩ | الملحقات التي تنطبق على منتج واحد. | عام، بحد لعدد الطلبات | – |
 | POST | ⁦`/addons/calculate-price`⁩ | تسعير مجموعة اختيارات دون المساس بالسلة. | عام، بحد لعدد الطلبات | `product_id` و`selections` |
 | POST | ⁦`/addons/upload`⁩ | رفع ملف لملحق من نوع الملف. | فحص الرفع | – |

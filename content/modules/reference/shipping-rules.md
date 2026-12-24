@@ -95,6 +95,7 @@ All routes are on `aiowc/v1`, answer with the `{ success, data, message }` envel
 | POST              | `/shipping/rules`          | Create a rule.                                        | `name`        |
 | PATCH / PUT / POST | `/shipping/rules/{id}`     | Update a rule. All three verbs are registered.        | `id`          |
 | DELETE            | `/shipping/rules/{id}`     | Delete a rule.                                        | `id`          |
+| GET / PATCH / PUT / POST | `/shipping/rules/settings` | Read and write the module settings. | – |
 | GET               | `/shipping/zones`          | Every custom zone.                                    | –             |
 | POST              | `/shipping/zones`          | Create a custom zone.                                 | `name`        |
 | PATCH / PUT / POST | `/shipping/zones/{id}`     | Update a custom zone.                                 | `id`          |

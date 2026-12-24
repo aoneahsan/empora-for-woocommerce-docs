@@ -110,6 +110,9 @@ format: md
 | GET | `/bundles/{id}` | एक बंडल, अपने आइटम के साथ। |
 | PATCH / PUT / POST | `/bundles/{id}` | बंडल अपडेट करना। तीनों मेथड रजिस्टर हैं। |
 | DELETE | `/bundles/{id}` | बंडल मिटाना। |
+| GET / PATCH / PUT / POST | `/bundles/{id}/contents` | बंडल के प्रोडक्ट पढ़ना और सहेजना। |
+| GET | `/bundles/products/{id}/variations` | किसी प्रोडक्ट के वेरिएशन। |
+| GET | `/bundles/product-search` | बंडल में रखने के लिए प्रोडक्ट ढूंढना। |
 | POST | `/bundles/{id}/items` | बंडल में आइटम जोड़ना। |
 | PATCH / PUT / POST | `/bundles/items/{id}` | बंडल का आइटम अपडेट करना। |
 | DELETE | `/bundles/items/{id}` | बंडल का आइटम हटाना। |

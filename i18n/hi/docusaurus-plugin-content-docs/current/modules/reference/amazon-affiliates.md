@@ -79,7 +79,9 @@ ASIN से इंपोर्ट करें — एक-एक करके �
 | --- | --- | --- | --- |
 | GET | `/amazon-affiliates/status` |  | कनेक्ट है या नहीं, कौन-सी कुंजियां भरी हैं, और मार्केटप्लेस। |
 | DELETE | `/amazon-affiliates/credentials` |  | सहेजी हुई दोनों कुंजियां मिटाना। |
+| POST | `/amazon-affiliates/credentials/verify` |  | सहेजी गई कुंजियां Amazon से जांचना। |
 | POST | `/amazon-affiliates/import` | कुंजियां | एक ASIN (`asin`) या दस तक (`asins`) इंपोर्ट करना। |
+| DELETE | `/amazon-affiliates/products/{id}` |  | इंपोर्ट किए गए प्रोडक्ट का Amazon लिंक हटाना। |
 | GET | `/amazon-affiliates/search` | कुंजियां | कीवर्ड, डिपार्टमेंट और पेज से Amazon पर खोजना। |
 | GET | `/amazon-affiliates/products` |  | आपके इंपोर्ट किए हुए प्रोडक्ट। |
 | POST | `/amazon-affiliates/products/{id}/refresh` | कुंजियां | किसी एक प्रोडक्ट की कीमत अभी रीफ़्रेश करना। |

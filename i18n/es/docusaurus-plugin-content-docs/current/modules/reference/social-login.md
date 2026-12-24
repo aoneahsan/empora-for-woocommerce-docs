@@ -1,8 +1,8 @@
 ---
 id: social-login
-title: "Inicio de sesión social: Google, Facebook, Apple, X"
+title: "Inicio de sesión social: Google, Facebook, X"
 sidebar_label: "Inicio de sesión social"
-description: "Los clientes inician sesión o se registran con Google, Facebook, Apple o X mediante un flujo OAuth 2.0 completo, y la cuenta del proveedor queda vinculada a su usuario de WordPress."
+description: "Los compradores inician sesión o se registran con Google, Facebook o X mediante un flujo OAuth 2.0 completo, y la cuenta queda vinculada a su usuario de WordPress."
 keywords:
   - woocommerce social login
   - oauth sign in
@@ -12,7 +12,7 @@ format: md
 ---
 ## Descripción general {#overview}
 
-El módulo Inicio de sesión social permite que un comprador inicie sesión o se registre con Google, Facebook, Apple o X (Twitter) en lugar de usar una contraseña. Ejecuta un flujo completo de código de autorización de OAuth 2.0, guarda el vínculo con el proveedor asociado a un usuario de WordPress y mantiene actualizados los tokens de acceso en segundo plano.
+El módulo Inicio de sesión social permite que un comprador inicie sesión o se registre con Google, Facebook o X (Twitter) en lugar de usar una contraseña. Ejecuta un flujo completo de código de autorización de OAuth 2.0, guarda el vínculo con el proveedor asociado a un usuario de WordPress y mantiene actualizados los tokens de acceso en segundo plano.
 
 Está pensado para tiendas que quieren menos registros abandonados en el pago. Primero hay que configurar cada proveedor en su propia consola para desarrolladores: el módulo necesita un ID de cliente y un secreto para cada proveedor que deba ofrecer.
 
@@ -43,9 +43,6 @@ Se guardan en la fila de opciones agrupada `aiowc_sl_settings`, escrita con auto
 | `enable_facebook` | `false` | Ofrecer el botón de Facebook. |
 | `facebook_app_id` | `''` | ID de la aplicación de Meta. |
 | `facebook_app_secret` | `''` | Secreto de la aplicación de Meta. Se guarda cifrado. |
-| `enable_apple` | `false` | Ofrecer el botón de Apple. |
-| `apple_client_id` | `''` | ID de servicios de Apple. |
-| `apple_team_id` | `''` | ID de equipo de Apple. Se guarda cifrado. |
 | `enable_twitter` | `false` | Ofrecer el botón de X (Twitter). |
 | `twitter_api_key` | `''` | Clave de API de X. |
 | `twitter_api_secret` | `''` | Secreto de API de X. Se guarda cifrado. |
@@ -53,7 +50,7 @@ Se guardan en la fila de opciones agrupada `aiowc_sl_settings`, escrita con auto
 | `login_redirect_url` | `''` | A dónde enviar al comprador después de un inicio de sesión correcto. |
 | `register_redirect_url` | `''` | A dónde enviar al comprador después de crear una cuenta nueva. |
 
-Los cuatro campos secretos se cifran antes de escribirse, y `GET /social-login/settings` los oculta al devolverlos.
+Los tres campos secretos se cifran antes de guardarse, y `GET /social-login/settings` los oculta al devolverlos.
 
 ## Proveedores {#providers}
 
@@ -61,10 +58,9 @@ Los cuatro campos secretos se cifran antes de escribirse, y `GET /social-login/s
 | --- | --- | --- |
 | Google | `accounts.google.com/o/oauth2/v2/auth` | `openid email profile` |
 | Facebook | `facebook.com/v18.0/dialog/oauth` | `email,public_profile` |
-| Apple | `appleid.apple.com/auth/authorize` | `name email` |
 | X | `twitter.com/i/oauth2/authorize` | `tweet.read users.read` |
 
-Apple no tiene un endpoint de perfil; el perfil se extrae del `id_token` devuelto. X usa PKCE, y el verificador de código se guarda en un transient de diez minutos cuya clave es el valor de state.
+X usa PKCE, y el verificador de código se guarda en un transient de diez minutos cuya clave es el valor de state.
 
 Cada flujo genera un `state` de 32 caracteres, lo guarda en un transient junto con su proveedor y rechaza el callback cuando el state falta, venció o pertenece a otro proveedor.
 
@@ -84,7 +80,7 @@ La pestaña **Inicio de sesión social** es una sola pantalla:
 
 - **Callback de OAuth**: la URL de callback que hay que pegar en la consola de cada proveedor, con un botón para copiarla, y la cantidad de cuentas vinculadas.
 - **Botones y redirecciones**: el estilo de los botones y las redirecciones después del inicio de sesión y del registro.
-- **Una tarjeta por proveedor**: Google, Facebook, Apple y X, cada una con su interruptor de activación y sus campos de credenciales.
+- **Una tarjeta por proveedor**: Google, Facebook y X, cada una con su interruptor de activación y sus campos de credenciales.
 
 Llama a `GET /social-login/settings` y a `PUT /social-login/settings`.
 
@@ -140,10 +136,10 @@ Las dos se ejecutan mediante la cola de tareas del plugin y no con un simple `wp
 
 ## Comprobación de estado {#health-check}
 
-El módulo emite una advertencia cuando falta su tabla o cuando ninguno de los cuatro proveedores está activado. En los demás casos, indica que funciona con normalidad.
+El módulo emite una advertencia cuando falta su tabla o cuando ninguno de los tres proveedores está activado. En los demás casos, indica que funciona con normalidad.
 
 ## Limitaciones conocidas {#known-gaps}
 
-- **El canje de tokens de Apple envía la credencial equivocada.** `OAuthService::getClientSecret()` asigna a Apple el valor de `apple_team_id` y lo envía como `client_secret`. Apple espera un JWT firmado, construido a partir de una clave privada `.p8`, su ID de clave y el ID de equipo, un valor para el que el módulo no tiene ningún campo y que tampoco genera; así que, tal como está escrito, el canje con Apple no puede funcionar (`includes/Modules/SocialLogin/Service/OAuthService.php`, `getClientSecret()`).
+- **Apple no está disponible.** Su inicio de sesión necesita un token firmado que el módulo no genera.
 - No hay ninguna vista de administración de quién vinculó qué. `GET /social-login/accounts` se limita a quien llama, y la respuesta de ajustes solo trae conteos por proveedor.
-- Los cuatro secretos de los proveedores se guardan cifrados. `GET /social-login/settings` deja cada uno en blanco y agrega junto a él un booleano `<field>_set`, para que una pantalla pueda mostrar si existe un secreto sin recibirlo nunca. Las lecturas de cuentas vinculadas quitan de la misma forma los tokens de acceso y de actualización guardados.
+- Los tres secretos de los proveedores se guardan cifrados. `GET /social-login/settings` deja cada uno en blanco y agrega junto a él un booleano `<field>_set`, para que una pantalla pueda mostrar si existe un secreto sin recibirlo nunca. Las lecturas de cuentas vinculadas quitan de la misma forma los tokens de acceso y de actualización guardados.

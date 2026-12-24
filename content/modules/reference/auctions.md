@@ -105,6 +105,8 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | POST              | `/auctions/{id}/cancel`                     | Cancel it, with a reason.                             | `id`, `reason`                             |
 | POST              | `/auctions/{id}/relist`                     | Relist it with a new end time.                        | `id`, `end_datetime`                       |
 | GET               | `/auctions/{id}/logs`                       | Its history.                                          | `id`                                       |
+| GET | `/auctions/bids` | Bids across all auctions. | – |
+| GET | `/auctions/export` | Export the auctions. | – |
 | POST              | `/auctions/bulk/end` / `/bulk/cancel`       | Act on several at once.                               | `ids`                                      |
 | GET               | `/auctions/{auction_id}/bids`               | Bids on one auction.                                  | `auction_id`                               |
 | DELETE            | `/auctions/{auction_id}/bids/{bid_id}`      | Retract a bid — **a reason is required.**             | `auction_id`, `bid_id`, `reason`           |

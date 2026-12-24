@@ -22,7 +22,7 @@ Empora 自身のプランは [料金ページ](/pricing) にあります。
 
 | 相手のページの記載 | Empora のモジュール |
 |---|---|
-| ダイナミックプライシングと数量割引 | [ダイナミックプライシングと数量割引](/modules/reference/dynamic-pricing) |
+| 動的な価格設定と数量割引 | [動的な価格設定と数量割引](/modules/reference/dynamic-pricing) |
 | ギフトカード | [ギフトカード](/modules/reference/gift-cards) |
 
 ## 移行方法 {#moving-across}

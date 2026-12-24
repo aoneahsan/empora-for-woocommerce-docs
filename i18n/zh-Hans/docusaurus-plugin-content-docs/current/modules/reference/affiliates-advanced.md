@@ -40,10 +40,10 @@ format: md
 | `min_payout_amount` | `50.0` | 推广员的余额达到多少时，提现申请才会被接受。 |
 | `exclude_coupon_orders` | `false` | 开启后，使用了任何优惠券的订单都不产生佣金。 |
 | `two_tier_enabled` | `false` | 开启后，推荐订单的推广员的上级也能获得下级佣金的一半。 |
-| `commission_on_refund` | `deduct` | 为退款订单保存的处理策略。 |
+| `commission_on_refund` | `deduct` | 订单退款时如何处理对应的佣金。 |
 | `click_retention_days` | `180` | 点击记录行存在多少天后，由清理任务删除。 |
 
-有两项设置不会传到 REST 路径上。`AffiliatesController` 自行创建不带参数的 `AffiliateService` 和 `PayoutService`，因此 `POST /affiliates/register` 的行为始终等同于 `require_approval` 为 `true`，而 `POST /affiliates/request-payout` 始终使用服务自身默认的最低金额 50。`commission_on_refund` 会被读入佣金服务，并通过 `commissionOnRefundPolicy()` 公开，但模块没有注册任何退款钩子，`markRefunded()` 也没有调用方，所以这项设置目前不起任何作用。
+`require_approval` 和 `min_payout_amount` 对注册路由和付款路由同样生效。订单退款时，对应的佣金也会标记为已退款，除非 `commission_on_refund` 为 `keep`。
 
 ## 管理界面 {#admin-screen}
 
@@ -85,6 +85,7 @@ format: md
 | DELETE | `/affiliates/admin/materials/{id}` | 删除一条素材记录。 | – |
 | GET | `/affiliates/admin/payouts` | 列出提现申请。 | – |
 | PUT / PATCH / POST | `/affiliates/admin/payouts/{id}` | 更改提现申请的状态；接受 `note`。 | `status` |
+| GET / PATCH / PUT / POST | `/affiliates/settings` | 读取和写入模块设置。 | – |
 
 ## WooCommerce 集成 {#woocommerce-integration}
 

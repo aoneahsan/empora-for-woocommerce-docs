@@ -40,7 +40,6 @@ Gravadas na linha de opção única `aiowc_bis_settings`, com o autoload desliga
 | --- | --- | --- |
 | `enable_guest_subscriptions` | `true` | Aceita inscrições de clientes que não fizeram login. |
 | `require_double_optin` | `true` | Uma inscrição só vale depois que o cliente abre o link de confirmação enviado por e-mail. |
-| `notification_email_template` | `default` | Qual template o e-mail de aviso usa. |
 | `batch_size` | `50` | O máximo de avisos enviados em uma passada para um produto. |
 | `auto_unsubscribe_after_days` | `90` | A idade a partir da qual a tarefa de limpeza remove as inscrições antigas. |
 | `show_waitlist_count` | `false` | Mostra na página do produto quantas pessoas já estão esperando. |
@@ -123,5 +122,4 @@ O módulo informa um aviso quando as tabelas dele estão faltando ou o WooCommer
 ## Limitações conhecidas {#known-gaps}
 
 - A tela de administração lista só as inscrições. A análise de demanda e o histórico de avisos podem ser consultados pela API REST, mas não têm tela.
-- `notification_email_template` aceita um valor, mas o e-mail de aviso é montado em `NotificationService`, e não escolhido em um conjunto de templates.
 - `StockCheckJob` também traz um método auxiliar `schedule()` próprio, que registraria um `wp_schedule_event` de hora em hora. O módulo não o chama (o agendamento passa pela fila de tarefas, a cada 30 minutos), então esse método fica sem uso.

@@ -75,6 +75,7 @@ format: md
 | POST | `/checkout/steps/fields` | Создать поле шага. | `manage_woocommerce` | – |
 | PATCH | `/checkout/steps/fields/{id}` | Обновить поле шага. | `manage_woocommerce` | `id` |
 | DELETE | `/checkout/steps/fields/{id}` | Удалить поле шага. | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | `/checkout/steps/settings` | Прочитать и записать настройки модуля. | `manage_woocommerce` | – |
 | POST | `/checkout/save-step` | Сохранить прогресс покупателя на шаге. | Nonce и ограничение частоты | – |
 | POST | `/checkout/validate-step` | Проверить один шаг, не отправляя заказ. | Nonce и ограничение частоты | – |
 | GET | `/checkout/restore` | Восстановить шаг и данные сохранённого сеанса. | Публичный, с ограничением частоты | – |

@@ -86,6 +86,8 @@ format: md
 | GET | `/store-credit/users/{user_id}` | Кошелёк одного покупателя, чтение администратором. |
 | POST | `/store-credit/adjust` | Изменить баланс одного покупателя. |
 | POST | `/store-credit/bulk-adjust` | Изменить балансы нескольких покупателей сразу. |
+| GET | `/store-credit/reconciliation` | Балансы, которые не сходятся с журналом операций. |
+| POST | `/store-credit/orders/{id}/return-overpayment` | Вернуть баланс, списанный сверх суммы заказа. |
 | GET | `/store-credit/recent-transactions` | Самые недавние записи журнала по всем покупателям. |
 | GET | `/store-credit/settings` | Прочитать настройки. |
 | PUT / PATCH / POST | `/store-credit/settings` | Обновить настройки. |

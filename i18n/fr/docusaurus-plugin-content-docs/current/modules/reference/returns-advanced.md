@@ -35,18 +35,18 @@ Un client dépose une demande sur l’une de ses commandes, en choisissant un mo
 - Le remboursement est créé avec la fonction `wc_create_refund()` de WooCommerce elle-même. Avec `auto_refund` activé, il est émis automatiquement ; sinon, c’est la boutique qui le déclenche.
 - `restocking_fee_default` est appliqué à la création de la demande.
 
-Chaque demande reçoit un numéro de la forme `RMA-<date>-<random>`.
+Chaque demande reçoit un numéro de la forme `RMA-<date>-<random>`. Le réglage `rma_number_prefix` change la première partie.
 
-## Ce qui n’est pas branché {#what-is-not-wired}
+## Étiquettes et échanges {#what-is-not-wired}
 
-Deux services existent dans le module sans que rien ne les y appelle ; leur comportement n’est donc pas accessible dans cette version :
+La boutique peut faire deux choses de plus avec une demande :
 
-| Service | Comportement prévu | État |
+| Service | Ce qu’il fait | Route |
 | --- | --- | --- |
-| `Service/LabelService.php` | Écrit une étiquette de retour HTML imprimable dans le dossier des téléversements | Aucun appelant, et aucune route REST ne l’expose |
-| `Service/ExchangeService.php` | Règle un retour par un échange plutôt que par un remboursement | Aucun appelant |
+| `Service/LabelService.php` | Écrit une étiquette de retour HTML imprimable dans le dossier des téléversements | `POST /rma/{id}/label` |
+| `Service/ExchangeService.php` | Conclut un retour par un échange plutôt que par un remboursement | `POST /rma/{id}/exchange` |
 
-Quatre réglages sont déclarés mais jamais lus : `allow_exchange` et `allow_store_credit` (les solutions qu’ils décrivent ne sont pas implémentées), `notify_admin_email`, et `rma_number_prefix`, car le générateur de numéros RMA inscrit le préfixe `RMA` en dur au lieu de lire le réglage.
+`allow_exchange` et `allow_store_credit` déterminent les solutions qu’un client peut choisir. Le remboursement reste toujours possible.
 
 ## Réglages {#settings}
 
@@ -58,11 +58,12 @@ Lus par `ModuleSettings` avec le préfixe `aiowc_rma_` ; les valeurs par défa
 | `ship_back_window_days` | `14` | Le nombre de jours accordés après l’approbation pour renvoyer la marchandise | Oui |
 | `require_approval` | `true` | Indique si une demande attend la boutique avant d’avancer | Oui |
 | `auto_refund` | `false` | Indique si le remboursement est émis sans étape manuelle | Oui |
+| `refund_via_gateway` | `true` | Indique si le remboursement repasse aussi par la passerelle de paiement | Oui |
 | `restocking_fee_default` | `0.0` | Les frais appliqués à la création d’une demande | Oui |
-| `allow_exchange` | `true` | Prévu pour proposer l’échange comme solution | **Non** |
-| `allow_store_credit` | `true` | Prévu pour proposer un avoir comme solution | **Non** |
-| `notify_admin_email` | vide | Destinataire prévu des avis destinés à la boutique | **Non** |
-| `rma_number_prefix` | `RMA` | Préfixe prévu pour le numéro RMA | **Non** : le préfixe est codé en dur |
+| `allow_exchange` | `true` | Propose l’échange comme solution | Oui |
+| `allow_store_credit` | `true` | Propose l’avoir boutique comme solution | Oui |
+| `notify_admin_email` | vide | Destinataire du rappel quotidien sur les demandes en attente | Oui |
+| `rma_number_prefix` | `RMA` | Première partie du numéro de demande | Oui |
 
 ## Écrans d’administration {#admin-screens}
 
@@ -107,6 +108,8 @@ Permission : gestion.
 | POST | `/rma/{id}/reject` | Refuse une demande, avec une `note` facultative | `id` |
 | POST | `/rma/{id}/tracking` | Enregistre l’expédition du retour | `id`, `carrier`, `number` |
 | POST | `/rma/{id}/refund` | Émet le remboursement WooCommerce | `id` |
+| POST | `/rma/{id}/label` | Crée l’étiquette de retour imprimable | `id` |
+| POST | `/rma/{id}/exchange` | Conclut le retour par un échange | `id` |
 | POST | `/rma/reasons` | Crée un motif ; accepte aussi `slug`, `requires_evidence`, `sort_order`, `is_active` | `label` |
 | PATCH | `/rma/reasons/{id}` | Met à jour un motif | `id` |
 | DELETE | `/rma/reasons/{id}` | Supprime un motif | `id` |

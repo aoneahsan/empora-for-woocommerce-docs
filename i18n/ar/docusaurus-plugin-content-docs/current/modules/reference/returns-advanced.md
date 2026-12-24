@@ -41,20 +41,18 @@ format: md
   وإلا أطلقه المتجر بنفسه.
 - ويُطبَّق `restocking_fee_default` عند إنشاء الطلب.
 
-ويحصل كل طلب على رقم بالصيغة ⁦`RMA-<date>-<random>`⁩.
+ويحصل كل طلب على رقم بالصيغة ⁦`RMA-<date>-<random>`⁩. ويغيّر الإعداد `rma_number_prefix` الجزء الأول منه.
 
-## ما لم يُربط بعد {#what-is-not-wired}
+## الملصقات والاستبدال {#what-is-not-wired}
 
-في الوحدة خدمتان لا يستدعيهما أي جزء منها، فلا يمكن الوصول إلى سلوكهما في هذا الإصدار:
+يمكن للمتجر إجراء أمرين آخرين على الطلب:
 
-| الخدمة | السلوك المقصود | الحالة |
+| الخدمة | ما تفعله | المسار |
 | --- | --- | --- |
-| `Service/LabelService.php` | تكتب ملصق إرجاع بصيغة HTML قابلًا للطباعة في مجلد الملفات المرفوعة | لا يستدعيها شيء، ولا يكشفها أي مسار REST |
-| `Service/ExchangeService.php` | تعالج الإرجاع على أنه استبدال لا استرداد | لا يستدعيها شيء |
+| `Service/LabelService.php` | تكتب ملصق إرجاع بصيغة HTML قابلًا للطباعة في مجلد الملفات المرفوعة | ⁦`POST /rma/{id}/label`⁩ |
+| `Service/ExchangeService.php` | تُنهي الإرجاع بالاستبدال بدلًا من استرداد المبلغ | ⁦`POST /rma/{id}/exchange`⁩ |
 
-وأربعة إعدادات مُعرَّفة لكنها لا تُقرأ أبدًا: `allow_exchange` و`allow_store_credit` (فالحلول التي يصفانها غير
-منفّذة)، و`notify_admin_email`، و`rma_number_prefix`، إذ يكتب مولّد أرقام RMA البادئة `RMA` ثابتةً في الشيفرة
-بدلًا من قراءة الإعداد.
+يحدد `allow_exchange` و`allow_store_credit` الحلول التي يمكن للعميل اختيارها. أما استرداد المبلغ فمتاح دائمًا.
 
 ## الإعدادات {#settings}
 
@@ -67,11 +65,12 @@ format: md
 | `ship_back_window_days` | `14` | عدد الأيام بعد القبول لإعادة البضاعة | نعم |
 | `require_approval` | `true` | هل ينتظر الطلب قرار المتجر قبل المتابعة | نعم |
 | `auto_refund` | `false` | هل يصدر الاسترداد دون خطوة يدوية | نعم |
+| `refund_via_gateway` | `true` | إعادة المبلغ عبر بوابة الدفع أيضًا | نعم |
 | `restocking_fee_default` | `0.0` | رسم يُطبَّق عند إنشاء الطلب | نعم |
-| `allow_exchange` | `true` | يُقصد به عرض الاستبدال حلًّا | **لا** |
-| `allow_store_credit` | `true` | يُقصد به عرض رصيد المتجر حلًّا | **لا** |
-| `notify_admin_email` | فارغ | يُقصد به مستلم إشعارات المتجر | **لا** |
-| `rma_number_prefix` | `RMA` | يُقصد به بادئة رقم RMA | **لا**، فالبادئة ثابتة في الشيفرة |
+| `allow_exchange` | `true` | يعرض الاستبدال حلًّا | نعم |
+| `allow_store_credit` | `true` | يعرض رصيد المتجر حلًّا | نعم |
+| `notify_admin_email` | فارغ | من يتلقى التذكير اليومي بالطلبات المنتظرة | نعم |
+| `rma_number_prefix` | `RMA` | الجزء الأول من رقم الطلب | نعم |
 
 ## شاشات الإدارة {#admin-screens}
 
@@ -118,6 +117,8 @@ format: md
 | POST | ⁦`/rma/{id}/reject`⁩ | رفض طلب، مع `note` اختيارية | `id` |
 | POST | ⁦`/rma/{id}/tracking`⁩ | تسجيل شحنة الإرجاع | `id` و`carrier` و`number` |
 | POST | ⁦`/rma/{id}/refund`⁩ | إصدار الاسترداد في WooCommerce | `id` |
+| POST | ⁦`/rma/{id}/label`⁩ | إنشاء ملصق الإرجاع القابل للطباعة | `id` |
+| POST | ⁦`/rma/{id}/exchange`⁩ | إنهاء الإرجاع بالاستبدال | `id` |
 | POST | ⁦`/rma/reasons`⁩ | إنشاء سبب؛ ويقبل أيضًا `slug` و`requires_evidence` و`sort_order` و`is_active` | `label` |
 | PATCH | ⁦`/rma/reasons/{id}`⁩ | تحديث سبب | `id` |
 | DELETE | ⁦`/rma/reasons/{id}`⁩ | حذف سبب | `id` |

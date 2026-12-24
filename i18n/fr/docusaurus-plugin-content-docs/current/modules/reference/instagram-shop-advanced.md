@@ -1,6 +1,6 @@
 ---
 id: instagram-shop-advanced
-title: "Intégration Instagram Shop (avancé)"
+title: "Intégration Instagram Shop (avancée)"
 description: "Affichez sur la boutique une grille des publications d’un compte Instagram connecté, comptez les vues et les clics, et envoyez les produits vers le catalogue Facebook qui alimente Instagram Shop."
 keywords:
   - woocommerce instagram
@@ -46,16 +46,14 @@ Stockés dans la ligne d’option groupée `aiowc_ig_settings`.
 | `facebook_catalog_id` | vide | Le catalogue dans lequel les produits sont envoyés. |
 | `show_feed_on_site` | `false` | Activé, la grille du flux s’affiche dans le pied de page du site. |
 | `feed_count` | `12` | Nombre de publications affichées par défaut ; borné entre 1 et 50. |
-| `auto_sync_catalog` | `true` | Indicateur stocké pour la tâche du catalogue. |
-| `auto_refresh_feed` | `true` | Indicateur stocké pour la tâche du flux. |
+| `auto_sync_catalog` | `true` | Envoie les produits au catalogue une fois par jour. Désactivé, la tâche est retirée. |
+| `auto_refresh_feed` | `true` | Récupère les nouvelles publications toutes les heures. Désactivé, la tâche est retirée. |
 
-Sans informations de connexion enregistrées, le service d’API se déclare non configuré, et la récupération comme l’envoi échouent en restant fermés. Ce module n’a pas de route REST de réglages : ces valeurs ne peuvent donc pas être modifiées par l’API.
-
-Les deux indicateurs `auto_*` sont stockés mais jamais lus : les deux tâches sont planifiées dès que le module est activé et tournent dans tous les cas.
+Sans informations de connexion enregistrées, le service d’API se déclare non configuré ; la récupération et l’envoi s’arrêtent sans rien écrire.
 
 ## Écran d’administration {#admin-screen}
 
-L’onglet **Instagram** n’est qu’une maquette. Il affiche un titre, un bouton « Synchroniser maintenant », un champ en lecture seule qui montre un texte fixe à la place d’un jeton, un bouton « Reconnecter le compte Instagram » et quatre vignettes d’image vides. Aucun de ces éléments n’envoie de requête. Les routes ci-dessous ne sont accessibles qu’en appelant directement l’API, et les réglages de connexion ne peuvent être modifiés que dans la base de données.
+L’onglet **Instagram** comporte deux sous-onglets. **Flux** montre les publications enregistrées avec leurs chiffres : publications dans le flux, vues et clics sur 30 jours. **Réglages** contient les informations de connexion, les options d’affichage et les deux tâches automatiques.
 
 ## Points de terminaison de l’API REST {#rest-api-endpoints}
 
@@ -69,6 +67,7 @@ Toutes les routes sont dans `aiowc/v1`.
 | POST | `/instagram/tag-products` | Identifie un produit sur une publication aux coordonnées `x` et `y`. | `post_id`, `product_id` | Gestion |
 | DELETE | `/instagram/tags/{id}` | Retire une identification. | `id` | Gestion |
 | GET | `/instagram/analytics` | Vues et clics sur une fenêtre fixe de 30 jours. | – | Gestion |
+| GET / PATCH / PUT / POST | `/instagram/settings` | Lit et enregistre les réglages du module. | – | Gestion |
 
 « Gestion » signifie `manage_woocommerce`, plus un nonce REST pour les requêtes authentifiées par cookie. Les lectures ouvertes sont limitées à 120 requêtes par minute et par appelant ; les écritures publiques, à 30 par minute, et elles exigent un nonce REST.
 
@@ -104,7 +103,7 @@ La grille est une grille CSS adaptative dont les styles sont écrits en ligne, c
 | `aiowc_instagram_refresh_feed` | Toutes les heures | Récupère les publications récentes dans la table des publications. |
 | `aiowc_instagram_sync_catalog` | Tous les jours | Envoie les produits vers le catalogue Facebook. |
 
-Ce sont deux événements WP-Cron, planifiés à l’activation et retirés à la désactivation. Sans informations de connexion enregistrées, les deux tournent et échouent en restant fermés, sans rien écrire.
+Ce sont deux événements WP-Cron. Chacun est planifié tant que son réglage `auto_*` est activé, et les deux sont retirés quand le module est désactivé. Sans informations de connexion enregistrées, les deux tournent et s’arrêtent sans rien écrire.
 
 ## Limites des droits {#entitlement-limits}
 

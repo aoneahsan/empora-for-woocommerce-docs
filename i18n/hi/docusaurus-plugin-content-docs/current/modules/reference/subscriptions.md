@@ -99,6 +99,7 @@ format: md
 | GET | `/subscriptions/{id}/orders` | उसके ऑर्डर। | `id` |
 | GET | `/subscriptions/{id}/status-history` | उसकी स्थिति का लॉग। | `id` |
 | GET | `/subscriptions/{id}/retry-history` | उसके भुगतान की कोशिशें। | `id` |
+| POST | `/subscriptions/cleanup` | सफ़ाई अभी चलाना। | – |
 | GET | `/subscriptions/overview` | MRR, छोड़ने की दर और हर स्थिति की गिनती। | – |
 | GET | `/subscriptions/diagnostics` | मॉड्यूल की अपनी हेल्थ का विवरण। | – |
 | GET / PATCH / PUT / POST | `/subscriptions/settings` | सेटिंग्स पढ़ना और लिखना। | – |

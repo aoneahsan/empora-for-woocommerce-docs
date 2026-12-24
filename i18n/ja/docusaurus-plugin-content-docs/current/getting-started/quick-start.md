@@ -1,7 +1,8 @@
 ---
 id: quick-start
-title: クイックスタート
-description: Empora for WooCommerce を約5分で使い始めます。インストールし、最初のモジュールを有効にして、ひとつにまとまった管理画面から設定します。
+title: "クイックスタート：5分で始める Empora"
+sidebar_label: クイックスタート
+description: "Empora for WooCommerce を約5分で使い始めます。プラグインをインストールし、最初のモジュールをオンにして、1つの Empora 管理画面から設定します。"
 keywords:
   - empora quick start
   - woocommerce toolkit setup
@@ -54,3 +55,4 @@ WordPress の管理画面のサイドバーで **Empora** をクリックしま�
 - [すべてのモジュール](/modules/overview)：全モジュールの一覧。
 - [モジュールの設定](/modules/configuring-modules)：有効化・無効化と、モジュールごとの設定の仕組み。
 - [商品フィルターのガイド](/guides/product-filters)：さらに詳しい手順の解説。
+- [チームに相談する](/support)：問い合わせ先と、メッセージに書く内容。

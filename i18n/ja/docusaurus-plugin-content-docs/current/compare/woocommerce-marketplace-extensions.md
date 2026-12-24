@@ -1,7 +1,8 @@
 ---
 id: woocommerce-marketplace-extensions
-title: "WooCommerce.com の拡張機能（個別購入）から Empora への移行"
-description: "WooCommerce.com の拡張機能（個別購入）と Empora の違いを、2026-12-22 に相手のページで読み取った価格とともに説明し、WooCommerce ストアを移行する手順を紹介します。"
+title: "WooCommerce.com の拡張機能からの移行"
+sidebar_label: "WooCommerce.com の拡張機能（個別購入）から Empora への移行"
+description: "WooCommerce.com で1つずつ購入した拡張機能について、2026-12-22 に確認した価格、各機能に対応する Empora のモジュール、移行の手順を説明します。"
 sidebar_position: 3
 keywords:
   - woocommerce.com extensions alternative
@@ -26,9 +27,9 @@ Empora 自身のプランは [料金ページ](/pricing) にあります。
 
 | 相手のページの記載 | Empora のモジュール |
 |---|---|
-| ダイナミックプライシングと数量割引 | [ダイナミックプライシングと数量割引](/modules/reference/dynamic-pricing) |
+| 動的な価格設定と数量割引 | [動的な価格設定と数量割引](/modules/reference/dynamic-pricing) |
 | ギフトカード | [ギフトカード](/modules/reference/gift-cards) |
-| サブスクリプション | [サブスクリプション](/modules/reference/subscriptions) |
+| サブスクリプション | [定期購入](/modules/reference/subscriptions) |
 | 予約 | [予約](/modules/reference/bookings) |
 | リワードポイント | [リワードポイント](/modules/reference/rewards-points) |
 

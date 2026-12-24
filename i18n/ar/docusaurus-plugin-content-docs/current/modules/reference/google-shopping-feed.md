@@ -98,6 +98,7 @@ format: md
 | POST | ⁦`/feeds/mappings`⁩ | إنشاء ربط. | `manage_woocommerce` | `type` و`local_value` و`mapped_value` |
 | DELETE | ⁦`/feeds/mappings/{id}`⁩ | إزالة ربط. | `manage_woocommerce` | `id` |
 | GET | ⁦`/feeds/logs`⁩ | تشغيلات التوليد والمزامنة السابقة. | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | ⁦`/feeds/settings`⁩ | قراءة إعدادات الوحدة وكتابتها. | `manage_woocommerce` | – |
 
 ## التكامل مع WooCommerce {#woocommerce-integration}
 

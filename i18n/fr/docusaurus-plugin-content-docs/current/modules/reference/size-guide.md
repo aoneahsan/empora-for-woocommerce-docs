@@ -72,6 +72,7 @@ Espace de noms `aiowc/v1`. Toutes les réponses utilisent l’enveloppe partagé
 | DELETE | `/size-guides/{id}` | Supprime un guide | `id` | Gestion |
 | POST | `/size-guides/{id}/recommend` | Recommande une taille à partir des mensurations envoyées | `id`, `product_id` | Contrôle d’écriture publique |
 | GET | `/size-guides/analytics` | Les chiffres des recommandations | — | Gestion |
+| GET / PATCH / PUT / POST | `/size-guides/settings` | Lit et enregistre les réglages du module | — | Gestion |
 
 ## Intégration à WooCommerce {#woocommerce-integration}
 

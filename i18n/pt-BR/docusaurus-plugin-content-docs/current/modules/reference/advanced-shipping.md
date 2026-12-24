@@ -177,5 +177,4 @@ O módulo informa um aviso quando as tabelas dele estão faltando ou o WooCommer
 
 ## Limitações conhecidas {#known-gaps}
 
-- O cache de tarifas é limpo em um horário agendado, e não quando uma regra é editada, então uma tarifa pode sair do cache até a tarefa diária rodar.
 - A tarefa de limpeza depende do Action Scheduler, que vem com o WooCommerce; em um site onde ele não existe, a tarefa nunca roda e as regras vencidas nunca são marcadas, sem nenhum aviso da verificação de saúde.

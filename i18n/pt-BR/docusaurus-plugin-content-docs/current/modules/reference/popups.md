@@ -92,6 +92,7 @@ Permissão: gerenciar.
 | DELETE | `/popups/{id}` | Exclui um pop-up | `id` |
 | POST | `/popups/{id}/ab-test` | Acrescenta uma variante A/B | `id`, `variant_name` |
 | GET | `/popups/{id}/analytics` | Impressões, conversões e números das variantes | `id` |
+| GET / PATCH / PUT / POST | `/popups/settings` | Lê e grava as configurações do módulo | — |
 
 ### Loja {#storefront}
 

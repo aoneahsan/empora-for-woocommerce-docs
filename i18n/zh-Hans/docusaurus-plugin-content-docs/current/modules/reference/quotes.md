@@ -32,7 +32,7 @@ format: md
 
 ## 代码的实际作用 {#what-the-code-does}
 
-- 每位访客各有一个询价清单，由三个 admin-ajax 动作驱动，这些动作对已登录和未登录的访客都会注册。
+- 每位访客各有一个询价清单，通过 REST 路由保存，已登录和未登录的访客都能使用。
 - 在单个商品页面和商店的商品列表中，“加入购物车”按钮之后显示的 **Add to Quote**（加入询价清单）按钮。
 - 询价请求，包含顾客的邮箱地址、姓名、电话、公司和备注，以及所询价的商品。
 - 每张报价单都有一个消息线程，顾客和商店都可以在其中留言。
@@ -126,11 +126,12 @@ format: md
 
 ### 询价清单 {#basket}
 
-| 钩子 | 效果 |
+| 方法和路径 | 效果 |
 | --- | --- |
-| `wp_ajax_aiowc_add_to_quote_basket` / `wp_ajax_nopriv_…` | 向清单中添加一个商品 |
-| `wp_ajax_aiowc_remove_from_quote_basket` / `wp_ajax_nopriv_…` | 移除一个商品 |
-| `wp_ajax_aiowc_update_quote_basket` / `wp_ajax_nopriv_…` | 更新数量 |
+| `POST /quotes/basket/items` | 向清单中添加一个商品 |
+| `DELETE /quotes/basket/items/{key}` | 移除一个商品 |
+| `PUT /quotes/basket/items` | 更新数量 |
+| `POST /quotes/basket/submit` | 把清单作为询价申请提交 |
 
 ### 短代码 {#shortcode}
 

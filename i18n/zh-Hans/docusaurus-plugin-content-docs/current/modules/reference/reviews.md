@@ -105,6 +105,7 @@ format: md
 | POST | `/reviews/{id}/reply` | 发布商店对某条评价的回复 | `id`、`reply` |
 | GET | `/reviews/media` | 媒体队列，可按 `status` 筛选，最多 `limit` 条 | — |
 | POST | `/reviews/media/{id}/approve` | 批准一个媒体项目 | `id` |
+| GET | `/reviews/summary` | 整个商店的评分汇总。 | — |
 | DELETE | `/reviews/media/{id}` | 删除一个媒体项目 | `id` |
 | GET | `/reviews/settings` | 读取设置 | — |
 | POST | `/reviews/settings` | 更新设置 | — |

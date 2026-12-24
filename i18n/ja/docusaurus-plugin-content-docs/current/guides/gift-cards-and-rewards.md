@@ -1,7 +1,7 @@
 ---
 id: gift-cards-and-rewards
 title: ギフトカードとリワード
-description: Empora のプレミアムモジュールであるギフトカード、リワードとポイント、ウォレットを WooCommerce で設定し、お客様のロイヤルティとリピート購入を高めます。
+description: "プレミアムのギフトカード、リワードとポイント、ウォレットを並べて設定し、お客様がこの3つを通じて価値を獲得し、貯め、使う流れを確認します。"
 keywords:
   - woocommerce gift cards
   - woocommerce rewards points

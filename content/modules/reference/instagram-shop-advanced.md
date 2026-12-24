@@ -46,16 +46,14 @@ Stored in the bundled option row `aiowc_ig_settings`.
 | `facebook_catalog_id`   | empty   | Catalogue that products are pushed into.                        |
 | `show_feed_on_site`     | `false` | When on, the feed grid is printed in the site footer.           |
 | `feed_count`            | `12`    | Posts shown by default; clamped between 1 and 50.               |
-| `auto_sync_catalog`     | `true`  | Stored flag for the catalogue job.                              |
-| `auto_refresh_feed`     | `true`  | Stored flag for the feed job.                                   |
+| `auto_sync_catalog` | `true` | Pushes products into the catalogue once a day. Off removes the job. |
+| `auto_refresh_feed` | `true` | Fetches new posts every hour. Off removes the job. |
 
-With no credentials stored, the API service reports itself unconfigured and the fetch and push paths fail closed. There is no settings REST route for this module, so these values cannot be changed through the API.
-
-The two `auto_*` flags are stored but not read: both jobs are scheduled whenever the module is enabled and run regardless.
+With no credentials stored, the API service reports itself unconfigured, and fetching and pushing stop without writing anything.
 
 ## Admin screen {#admin-screen}
 
-The **Instagram** tab is a placeholder. It renders a heading, a "Sync Now" button, a read-only field showing a fixed placeholder string in place of a credential, a "Reconnect Instagram Account" button and four empty image tiles. Nothing on it is wired to a request. The routes below are reachable only by calling the API directly, and the connection settings can only be changed in the database.
+The **Instagram** tab has two sub-tabs. **Feed** shows the stored posts with their figures: posts in the feed, and views and clicks over 30 days. **Settings** holds the connection details, the display options and the two automatic jobs.
 
 ## REST API endpoints {#rest-api-endpoints}
 
@@ -69,6 +67,7 @@ All routes are on `aiowc/v1`.
 | POST   | `/instagram/tag-products`           | Tag a product onto a post at coordinates `x` and `y`.            | `post_id`, `product_id` | Manage                  |
 | DELETE | `/instagram/tags/{id}`              | Remove a tag.                                                    | `id`                    | Manage                  |
 | GET    | `/instagram/analytics`              | Views and clicks over a fixed 30-day window.                     | –                       | Manage                  |
+| GET / PATCH / PUT / POST | `/instagram/settings` | Read and write the module settings. | – | Manage |
 
 "Manage" means `manage_woocommerce` plus a REST nonce on cookie-authenticated requests. Open reads are limited to 120 requests a minute per caller; public writes to 30 a minute and they require a REST nonce.
 
@@ -104,7 +103,7 @@ The grid is a responsive CSS grid with its styles inlined, built from stored pos
 | `aiowc_instagram_refresh_feed` | Hourly   | Fetches recent media into the posts table.   |
 | `aiowc_instagram_sync_catalog` | Daily    | Pushes products into the Facebook catalogue. |
 
-Both are WP-Cron events, scheduled on enable and removed on disable. With no credentials stored, both run and fail closed without writing.
+Both are WP-Cron events. Each is scheduled while its `auto_*` setting is on, and both are removed when the module is disabled. With no credentials stored, both run and stop without writing anything.
 
 ## Entitlement limits {#entitlement-limits}
 

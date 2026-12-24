@@ -41,10 +41,8 @@ Les points de terminaison des ventes et des clients prennent un `start_date`, un
 
 `Service/ExportService.php` construit un tableau HTML pour le rapport choisi, puis :
 
-- Si la classe `TCPDF` est disponible, il en tire un PDF A4 au format paysage.
-- Sinon, il renvoie le HTML lui-même, que le client imprime en PDF.
-
-**TCPDF n’est pas une dépendance de cette extension.** Il est absent de `composer.json` et du dossier vendor, et le manifeste du module consigne ce manque sous la forme `missing classes: TCPDF`. Sur une installation standard, un export PDF renvoie donc du HTML imprimable, pas un fichier PDF. Un site qui installe TCPDF de son côté bénéficie du rendu PDF.
+- Avec Dompdf, livré avec l’extension, il produit un PDF A4 en paysage à partir de ce HTML. TCPDF est utilisé à la place quand le site en dispose.
+- Sans aucune des deux bibliothèques, il renvoie le HTML lui-même, que le navigateur peut imprimer ou enregistrer en PDF.
 
 ## Réglages {#settings}
 
@@ -56,7 +54,6 @@ Lus par `ModuleSettings` avec le préfixe `aiowc_rep_` ; les valeurs par défa
 | `email_reports` | `false` | Indique si les e-mails de rapports programmés sont envoyés |
 | `default_date_range` | `30` | Le nombre de jours couverts par un rapport quand aucune période n’est indiquée |
 | `currency_display` | `symbol` | Indique si les montants affichent le symbole ou le code de la devise |
-| `cleanup_days` | `90` | L’âge à partir duquel les données de travail des rapports sont élaguées |
 | `snapshot_retention` | `365` | Le nombre de jours de conservation des instantanés |
 
 ## Écran d’administration {#admin-screen}
@@ -121,7 +118,7 @@ Le réglage `snapshot_frequency` décrit la cadence voulue ; la récurrence r�
 
 ## Limites des droits {#entitlement-limits}
 
-Le droit `reporting` conditionne le module dans son ensemble. Le code du module n’implémente aucun plafond sur les exécutions de rapports, les envois programmés ou les lignes d’instantanés ; la conservation est régie par `cleanup_days` et `snapshot_retention`.
+Le droit `reporting` conditionne le module dans son ensemble. Le code du module n’implémente aucun plafond sur les exécutions de rapports, les envois programmés ou les lignes d’instantanés ; la conservation est régie par `snapshot_retention`.
 
 ## Documentation associée {#related-documentation}
 

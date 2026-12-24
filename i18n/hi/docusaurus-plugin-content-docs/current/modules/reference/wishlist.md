@@ -42,13 +42,11 @@ format: md
 | `enableForGuests` | `enable_for_guests` | `true` | साइन इन न किए हुए खरीदारों को भी विशलिस्ट देना। |
 | `defaultPrivacy` | `default_privacy` | `private` | `private`, `shared` (लिंक से) या `public`। |
 | `buttonPosition` | `button_position` | `after_add_to_cart` | प्रोडक्ट पेज पर सहेजने का बटन कहां दिखे। |
-| `showCount` | `show_count` | `true` | सेटिंग्स API इसे पढ़ता है, लेकिन फ़्रंट-एंड का कोई हैंडलर नहीं — [ज्ञात कमियां](#known-gaps) देखें। |
+| `showCount` | `show_count` | `true` | मेरा खाता के मेन्यू में सहेजे गए आइटम की संख्या दिखाता है। |
 | `priceDropThreshold` | `price_drop_threshold` | `10` | कितने प्रतिशत की गिरावट को कीमत घटना माना जाए। |
 | `priceDropEmail` | `price_drop_email` | `true` | कीमत घटने का ईमेल भेजना। बंद होने पर जॉब जांच किए बिना लौट जाता है। |
 | `maxWishlistsPerUser` | `max_wishlists_per_user` | `5` | हर खरीदार की सूचियों की सीमा। |
 | `cleanupDays` | `cleanup_days` | `90` | सफ़ाई वाला जॉब बिना साइन इन वाले की छोड़ी हुई सूची कितने समय बाद हटाए। |
-
-> सेटिंग्स का उपसर्ग `aiowc_wl_` [वेटलिस्ट](/modules/reference/waitlist) मॉड्यूल के साथ साझा है, इसलिए दोनों एक ही `aiowc_wl_settings` पंक्ति में लिखते हैं। [ज्ञात कमियां](#known-gaps) देखें।
 
 ## पहचान: साइन इन किए हुए और बिना साइन इन वाले {#identity-signed-in-and-guest}
 
@@ -87,6 +85,7 @@ format: md
 | GET | `/wishlists/{id}` | एक सूची उसके आइटम के साथ पढ़ना। | सेशन की जांच | `id` |
 | PUT / PATCH / POST | `/wishlists/{id}` | सूची का नाम या निजता बदलना। | सेशन की जांच | `id` |
 | DELETE | `/wishlists/{id}` | सूची मिटाना। | सेशन की जांच | `id` |
+| POST | `/wishlists/quick-remove` | कॉल करने वाले की सूचियों से प्रोडक्ट हटाना। | सेशन की जांच | `product_id` |
 | POST | `/wishlists/{id}/items` | प्रोडक्ट जोड़ना, `variation_id` और `quantity` के साथ। | सेशन की जांच | `id`, `product_id` |
 | DELETE | `/wishlists/items/{item_id}` | आइटम हटाना। | सेशन की जांच | `item_id` |
 | POST | `/wishlists/{id}/move-to-cart` | सूची का हर आइटम कार्ट में डालना। | सेशन की जांच | `id` |
@@ -136,7 +135,4 @@ format: md
 
 ## मौजूदा कमियां {#known-gaps}
 
-- **सेटिंग्स का उपसर्ग वेटलिस्ट से टकराता है।** दोनों मॉड्यूल `SETTINGS_PREFIX = 'aiowc_wl_'` घोषित करते हैं और दोनों `aiowc_wl_settings` में सहेजते हैं। विशलिस्ट `ModuleSettings` से पढ़ता है, जो पंक्ति में जो भी हो उसके साथ अपने डिफ़ॉल्ट मिला देता है, इसलिए वह चलता रहता है — लेकिन दोनों मॉड्यूल की कुंजियां एक ही पंक्ति में रहती हैं, और वेटलिस्ट, जो सिर्फ़ खाली पंक्ति में भरता है, अपनी कुंजियां कभी नहीं लिखता।
-- **डिफ़ॉल्ट विशलिस्ट की निजता पुराने ऑप्शन से पढ़ी जाती है।** `WishlistRepository::createDefault()` साझा सेटिंग के बजाय `get_option('aiowc_wl_default_privacy', 'private')` को कॉल करता है। साझा पंक्ति बन जाने के बाद माइग्रेशन वह पुरानी कुंजी मिटा देता है, इसलिए नई बनी डिफ़ॉल्ट सूची `defaultPrivacy` कुछ भी हो, हमेशा `private` होती है (`includes/Modules/Wishlist/Repository/WishlistRepository.php:143`)।
-- **`showCount` का स्टोरफ़्रंट पर कोई असर नहीं है।** वह सहेजा जाता है, सेटिंग्स API उसे लौटाता है और एडमिन फ़ॉर्म में दिखता है, लेकिन फ़्रंट-एंड का कोई हैंडलर उसे नहीं पढ़ता।
 - एक-एक विशलिस्ट देखने या बदलने की कोई एडमिन स्क्रीन नहीं है; ओवरव्यू सिर्फ़ कुल और सबसे ज़्यादा सहेजे गए प्रोडक्ट बताता है।

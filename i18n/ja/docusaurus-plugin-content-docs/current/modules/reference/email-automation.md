@@ -63,14 +63,12 @@ format: md
 
 ### かご落ちの回復 {#abandoned-cart-recovery}
 
-- カートの自動検出（60分以上操作がない場合）
-- セッション、ユーザー、メールアドレスによるカートの追跡
+- カートは[かご落ちの回復](/modules/reference/abandoned-cart)モジュールから渡されます。このモジュールは、買い物客の同意がある場合にだけカートを保存します
 - 回復ワークフローのトリガー
 - 回復の状態の追跡
 
 ### バックグラウンドジョブ {#background-jobs}
 
-- `aiowc_ea_detect_abandoned_carts`：15分ごと
 - `aiowc_ea_run_workflow_action`：待ち時間の後のアクションの実行
 - `aiowc_ea_cleanup_logs`：毎日のログのクリーンアップ（保存期間30日）
 
@@ -82,8 +80,9 @@ format: md
 | `aiowc_email_templates` | メールテンプレートの内容 |
 | `aiowc_workflows` | ワークフローの定義 |
 | `aiowc_workflow_logs` | 実行履歴 |
-| `aiowc_abandoned_carts` | カートの追跡 |
+| `aiowc_ea_abandoned_carts` | カートの追跡 |
 | `aiowc_workflow_executions` | 重複実行を防ぐための記録 |
+| `aiowc_ea_suppressions` | 配信を停止したアドレス |
 
 ## 管理画面 {#admin-ui}
 
@@ -113,43 +112,20 @@ format: md
 | POST | `/email-automation/send-test` | テストメールの送信 |
 | GET | `/email-automation/diagnostics` | ヘルスチェック |
 | POST | `/email-automation/cleanup` | 手動クリーンアップ |
+| GET/PUT | `/email-automation/settings` | モジュールの設定を読み書きします。 |
+| GET | `/email-automation/triggers`, `/rules`, `/actions`, `/placeholders` | ワークフローの作成画面で選べる項目。 |
 
 ## ファイル構成 {#file-structure}
 
 ```
 includes/Modules/EmailAutomation/
 ├── EmailAutomationModule.php
-├── Schema/DatabaseSchema.php
-├── DTO/
-│   ├── BrandProfile.php
-│   ├── EmailTemplate.php
-│   ├── Workflow.php
-│   ├── WorkflowAction.php
-│   ├── WorkflowRule.php
-│   └── WorkflowLog.php
-├── Repository/
-│   ├── BrandProfileRepository.php
-│   ├── EmailTemplateRepository.php
-│   ├── WorkflowRepository.php
-│   ├── WorkflowLogRepository.php
-│   └── AbandonedCartRepository.php
-├── Service/
-│   ├── EmailRenderer.php
-│   ├── TemplateOverrideService.php
-│   ├── PlaceholderResolver.php
-│   ├── TriggerRegistry.php
-│   ├── RuleEvaluator.php
-│   ├── ActionExecutor.php
-│   ├── WorkflowEngine.php
-│   ├── IdempotencyService.php
-│   ├── AbandonedCartDetector.php
-│   └── DiagnosticsService.php
-├── Rest/EmailAutomationRest.php
-├── Frontend/EmailPreviewHandler.php
-└── Jobs/
-    ├── AbandonedCartDetectorJob.php
-    ├── WorkflowRunnerJob.php
-    └── LogCleanupJob.php
+├── Schema/          tables and the default templates
+├── DTO/             BrandProfile, EmailTemplate, Workflow, WorkflowLog
+├── Repository/      brand profile, templates, workflows, logs
+├── Service/         rendering, placeholders, triggers, rules, actions, engine
+├── Rest/            routes and their endpoints
+└── Jobs/            WorkflowRunnerJob, LogCleanupJob
 ```
 
 ## オブザーバビリティのイベント {#observability-events}

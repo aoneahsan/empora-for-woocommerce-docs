@@ -94,6 +94,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | POST   | `/wallet/spend`            | Debit the signed-in customer's wallet, optionally against an `order_id`.      | Signed-in user       | `amount`            |
 | GET    | `/wallet/admin/balance`    | A named customer's balance and paged history. `per_page` capped at 50.        | `manage_woocommerce` | `user_id`           |
 | POST   | `/wallet/{user_id}/adjust` | Credit or debit a customer. The sign of `amount` is the operation.            | `manage_woocommerce` | `user_id`, `amount` |
+| GET / PATCH / PUT / POST | `/wallet/settings` | Read and write the module settings. | `manage_woocommerce` | – |
 
 The two customer-facing reads resolve the user from `get_current_user_id()`, so they always describe the caller and never another customer.
 

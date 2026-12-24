@@ -110,6 +110,9 @@ format: md
 | GET | ⁦`/bundles/{id}`⁩ | حزمة واحدة مع عناصرها. |
 | PATCH / PUT / POST | ⁦`/bundles/{id}`⁩ | تحديث حزمة. والأفعال الثلاثة كلها مسجّلة. |
 | DELETE | ⁦`/bundles/{id}`⁩ | حذف حزمة. |
+| GET / PATCH / PUT / POST | ⁦`/bundles/{id}/contents`⁩ | قراءة المنتجات داخل الحزمة وحفظها. |
+| GET | ⁦`/bundles/products/{id}/variations`⁩ | متغيرات المنتج. |
+| GET | ⁦`/bundles/product-search`⁩ | العثور على منتجات لوضعها في حزمة. |
 | POST | ⁦`/bundles/{id}/items`⁩ | إضافة عنصر إلى حزمة. |
 | PATCH / PUT / POST | ⁦`/bundles/items/{id}`⁩ | تحديث عنصر في حزمة. |
 | DELETE | ⁦`/bundles/items/{id}`⁩ | إزالة عنصر من حزمة. |

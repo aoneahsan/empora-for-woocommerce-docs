@@ -80,6 +80,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | POST              | `/delivery/slots`                 | Create a slot template.                                 | `manage_woocommerce` | `day_of_week`, `start_time`, `end_time` |
 | PATCH / PUT / POST | `/delivery/slots/{id}`            | Update a slot template.                                 | `manage_woocommerce` | –                          |
 | DELETE            | `/delivery/slots/{id}`            | Delete a slot template.                                 | `manage_woocommerce` | –                          |
+| GET | `/delivery/shipping-methods` | Shipping methods a slot can be tied to. | `manage_woocommerce` | – |
 | GET               | `/delivery/slots/{date}`          | The slots available on one date, with remaining capacity. | Public, rate-limited | –                        |
 | GET               | `/delivery/available-dates`       | The dates a customer may choose.                        | Public, rate-limited | –                          |
 | GET               | `/delivery/blackout-dates`        | Every blackout date.                                    | `manage_woocommerce` | –                          |

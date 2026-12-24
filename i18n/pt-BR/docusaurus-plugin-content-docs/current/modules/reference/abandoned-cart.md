@@ -49,7 +49,7 @@ As configurações ficam em uma única linha de opção, `aiowc_ac_settings`, gr
 
 `emailSequence` é gravado na opção como um array JSON e lido de volta como array. Cada valor é passado para `strtotime()` como um número de horas, então o padrão de fábrica envia por volta de 1, 3 e 7 horas depois de o carrinho ser marcado como abandonado. Horas, não dias.
 
-O módulo vem com três assuntos de e-mail (“You left something behind!”, “Your cart is waiting for you”, “Last chance! Complete your purchase”). Eles são atribuídos pela posição, e uma sequência com mais de três itens reutiliza o primeiro assunto em todas as mensagens seguintes. Os assuntos não são configuráveis.
+O módulo vem com três assuntos de e-mail (“Você deixou algo para trás.”, “Seu carrinho está esperando”, “Última chance de concluir sua compra”). Eles são atribuídos pela posição, e uma sequência com mais de três itens reutiliza o primeiro assunto em todas as mensagens seguintes. Os assuntos não são configuráveis.
 
 ## Tela de administração {#admin-screen}
 
@@ -71,6 +71,7 @@ Todas as rotas ficam no namespace `aiowc/v1`. Abaixo, “Gerenciar” significa 
 | GET | `/abandoned-carts/{id}` | Lê um carrinho. | `id` |
 | POST | `/abandoned-carts/capture` | Captura um carrinho e o e-mail dele na finalização da compra. | `email` |
 | GET | `/abandoned-carts/overview` | Contagens para a visão geral da administração. | – |
+| GET / POST | `/abandoned-carts/unsubscribe` | Interrompe os lembretes para o endereço de um link de e-mail assinado; pública e com limite de requisições. | `e`, `t` |
 | GET | `/abandoned-carts/stats` | Estatísticas de recuperação. | – |
 | GET | `/abandoned-carts/settings` | Lê as configurações acima. | – |
 | PUT / PATCH / POST | `/abandoned-carts/settings` | Atualiza as configurações acima. | – |

@@ -46,13 +46,9 @@ licencia permite la autorización `membership`.
 - Correos de recordatorio de renovación y de vencimiento, que envían dos tareas programadas.
 - Contenido por goteo, controlado por un ajuste.
 
-### Lo que no está conectado {#what-is-not-wired}
+### Comprar una membresía {#what-is-not-wired}
 
-`MembershipService::processOrder()` existe y acepta un ID de pedido, pero nada lo llama: el módulo no se engancha a
-ninguna acción de pedidos ni de pagos de WooCommerce. En esta versión, una membresía se crea con el endpoint REST de
-administración, no automáticamente a partir de una compra. `createMembership()`, `renewMembership()` y
-`changeTier()` aceptan un ID de pedido, así que el registro puede hacer referencia a un pedido, pero el vínculo lo
-tiene que crear quien llama.
+Un pedido de un producto vinculado a un nivel crea la membresía o renueva la que el cliente ya tiene. Ocurre una sola vez por pedido, cuando se completa el pago o el pedido se marca como completado. El pedido de un invitado no otorga nada, porque la membresía pertenece a una cuenta de cliente.
 
 ## Ajustes {#settings}
 

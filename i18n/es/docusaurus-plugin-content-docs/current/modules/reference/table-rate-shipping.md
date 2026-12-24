@@ -104,6 +104,7 @@ Todas las rutas están en `aiowc/v1`, responden con la estructura `{ success, da
 | PATCH / PUT / POST | `/shipping/table-rates/{id}` | Actualizar una tarifa de tabla. Los tres verbos están registrados. | `id` |
 | DELETE | `/shipping/table-rates/{id}` | Borrar una tarifa de tabla y sus tramos. | `id` |
 | POST | `/shipping/table-rates/{id}/clone` | Copiar una tarifa de tabla, con sus tramos. | `id` |
+| GET / PATCH / PUT / POST | `/shipping/table-rates/settings` | Leer y escribir los ajustes del módulo. | – |
 | POST | `/shipping/import-rates` | Importar un CSV de tramos en una tarifa de tabla. | – |
 | POST | `/shipping/test-rate` | Calcular el precio de un carrito de muestra con las tablas. | – |
 

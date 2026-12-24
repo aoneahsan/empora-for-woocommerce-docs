@@ -56,7 +56,7 @@ Os mapeamentos ligam um produto do WooCommerce a um id de item e a um id de vari
 
 `POST /square/webhook` é uma rota pública, com limite de requisições, que recebe as notificações do Square, com um par de rotas de configurações próprio. É isso que transforma um espelho agendado em um espelho quase em tempo real: uma venda registrada em um terminal do Square pode baixar o estoque do WooCommerce sem esperar a próxima execução.
 
-As notificações recebidas são autenticadas por uma **assinatura HMAC-SHA256** no cabeçalho `x-square-hmacsha256-signature`, conferida com uma chave de assinatura das configurações do webhook. 🔴 **Quando nenhuma chave de assinatura está configurada, a verificação é pulada**: o código trata isso como uma facilidade para desenvolvimento. Configure a chave de assinatura como parte da configuração do webhook; veja as limitações abaixo.
+As notificações recebidas são autenticadas por uma **assinatura HMAC-SHA256** no cabeçalho `x-square-hmacsha256-signature`, conferida com uma chave de assinatura das configurações do webhook. **Quando nenhuma chave de assinatura está gravada, todas as notificações são recusadas** e um aviso vai para o log; por isso, grave a chave ao configurar o webhook.
 
 ## Tela de administração {#admin-screen}
 
@@ -132,4 +132,3 @@ A rota de diagnóstico informa o estado do próprio módulo (conexão, tokens, m
 - **É preciso ter uma conta do Square e um aplicativo OAuth**, e nenhum dos dois vem com o plugin, então o módulo não faz nada até a loja concluir essa configuração do lado do Square.
 - Só um local é sincronizado por vez, então uma rede com vários locais no Square espelha um deles no WooCommerce, e não a soma de todos.
 - A sincronização do estoque depende de a tarefa de renovação do token rodar. Se o WP-Cron não disparar, o token vence e a sincronização para, e isso aparece como uma falha de sincronização, e não como um vencimento.
-- 🔴 **O webhook pula a validação da assinatura quando nenhuma chave de assinatura está configurada.** A rota é pública, então, sem a chave, ela aceita qualquer requisição que chegue até ela e a trata como uma notificação do Square, e são essas notificações que mudam o estoque. Definir a chave de assinatura não é um reforço opcional; faz parte de ativar o webhook.

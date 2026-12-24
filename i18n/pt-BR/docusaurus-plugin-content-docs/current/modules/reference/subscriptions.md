@@ -99,6 +99,7 @@ Todas as rotas ficam em `aiowc/v1` e respondem com o envelope `{ success, data, 
 | GET | `/subscriptions/{id}/orders` | Os pedidos dela. | `id` |
 | GET | `/subscriptions/{id}/status-history` | O registro de situações dela. | `id` |
 | GET | `/subscriptions/{id}/retry-history` | As tentativas de pagamento dela. | `id` |
+| POST | `/subscriptions/cleanup` | Roda a limpeza agora. | – |
 | GET | `/subscriptions/overview` | MRR, churn e contagens por situação. | – |
 | GET | `/subscriptions/diagnostics` | Os detalhes de saúde do próprio módulo. | – |
 | GET / PATCH / PUT / POST | `/subscriptions/settings` | Lê e grava as configurações. | – |

@@ -130,6 +130,7 @@ format: md
 | PATCH / PUT / POST | `/rentals/{id}` | レンタルを更新します。 | `manage_woocommerce` | `id` |
 | POST | `/rentals/{id}/return` | 返却を記録します。 | `manage_woocommerce` | `id`、`return_date` |
 | POST | `/rentals/{id}/cancel` | レンタルをキャンセルします。 | `manage_woocommerce` | `id` |
+| POST | `/rentals/quote` | 選んだ日付のレンタル料金を計算します。公開、レート制限あり。 | 公開、レート制限あり | `product_id`, `start`, `end`, `period` |
 | GET | `/rentals/overview` | 件数と合計。 | `manage_woocommerce` | – |
 | GET / POST | `/rentals/products/{product_id}/periods` | 商品のレンタル期間を取得し、設定します。 | `manage_woocommerce` | `product_id`、書き込み時は `periods` |
 | POST / DELETE | `/rentals/products/{product_id}/block-dates` | 日付をブロックし、解除します。 | `manage_woocommerce` | `product_id`、`start_date`、`end_date` |

@@ -40,7 +40,6 @@ Stockés dans la ligne d’option groupée `aiowc_bis_settings`, enregistrée av
 | --- | --- | --- |
 | `enable_guest_subscriptions` | `true` | Accepte les inscriptions des acheteurs qui ne sont pas connectés. |
 | `require_double_optin` | `true` | Une inscription n’est prise en compte qu’après un clic sur le lien de confirmation envoyé par e-mail. |
-| `notification_email_template` | `default` | Le modèle utilisé par l’e-mail de notification. |
 | `batch_size` | `50` | Le nombre maximal de notifications envoyées en un passage pour un même produit. |
 | `auto_unsubscribe_after_days` | `90` | L’ancienneté, en jours, au-delà de laquelle la tâche de nettoyage retire les inscriptions restées sans suite. |
 | `show_waitlist_count` | `false` | Affiche sur la page produit le nombre de personnes déjà en attente. |
@@ -123,5 +122,4 @@ Le module signale un avertissement quand ses tables manquent ou que WooCommerce 
 ## Limites connues {#known-gaps}
 
 - L’écran d’administration ne liste que les inscriptions. L’analyse de la demande et l’historique des notifications sont accessibles en REST, mais n’ont pas d’écran.
-- `notification_email_template` accepte une valeur, mais l’e-mail de notification est composé dans `NotificationService` au lieu d’être choisi dans un jeu de modèles.
 - `StockCheckJob` porte aussi sa propre fonction `schedule()`, qui enregistrerait un `wp_schedule_event` toutes les heures. Le module ne l’appelle pas (la planification passe par la file de tâches, toutes les 30 minutes) : cette fonction n’est donc jamais utilisée.

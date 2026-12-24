@@ -49,7 +49,7 @@ Si le module Avoir boutique n’a jamais été activé, ce module continue d’�
 
 ## Réglages {#settings}
 
-Ce module n’a pas de constante `DEFAULTS`. Ses réglages se lisent et s’écrivent par `GET`/`PUT /gift-cards/settings`, et sont stockés par la gestion des réglages propre au module au lieu d’être déclarés comme constante dans la classe du module.
+Les valeurs par défaut sont déclarées dans la classe `SettingsShape` du module : les codes commencent par `GC` et comptent 16 caractères, et une carte expire au bout de 365 jours, entre autres. L’écran d’administration les lit et les enregistre par `GET`/`PUT /gift-cards/settings`, et une clé inconnue du module est refusée.
 
 ## La carte {#the-card}
 
@@ -78,12 +78,7 @@ Les remboursements sont aussi gérés : le module s’accroche à `woocommerce
 
 Une carte peut être rendue sous forme de bon PDF à partir d’un modèle enregistré. La génération du PDF utilise **Dompdf**, livré avec l’extension ; TCPDF est utilisé à la place quand un site l’a déjà installé.
 
-Le code QR du bon est généré par la première bibliothèque disponible, dans cet ordre : `chillerlan/php-qrcode`, puis `endroid/qr-code` ; si aucune n’est installée, le module se rabat sur **une URL d’image Google Charts**.
-
-🔴 **Aucune des deux bibliothèques QR n’est livrée avec l’extension** : sur une installation par défaut, c’est donc la solution de repli qui s’exécute. Il en découle deux conséquences, toutes deux importantes :
-
-- L’image QR du bon est chargée depuis un **point de terminaison tiers de Google**, et l’URL d’utilisation, qui contient le code de la carte cadeau, est placée dans la chaîne de requête de cet appel. Quiconque traite un code de carte cadeau comme un jeton au porteur doit en tenir compte.
-- Ce point de terminaison est l’ancien service Image Charts de Google. Une boutique qui a besoin d’un code QR fiable doit installer l’une des deux bibliothèques QR : le module génère alors l’image localement.
+Le code QR du bon est dessiné sur votre propre serveur avec `chillerlan/php-qrcode`, livré avec l’extension. Aucun service extérieur n’est appelé, et le code de la carte cadeau ne quitte donc jamais votre site.
 
 ## Multidevise {#multi-currency}
 
@@ -110,11 +105,14 @@ Toutes les routes sont dans `aiowc/v1` et répondent avec l’enveloppe `{ succe
 | GET | `/gift-cards/{id}/transactions` | Le registre de cette carte. |
 | GET | `/gift-cards/statistics` | Les totaux sur toutes les cartes. |
 | GET | `/gift-cards/diagnostics` | Le détail de santé propre au module. |
+| POST | `/gift-cards/cleanup` | Lance le nettoyage maintenant. |
 | GET / PATCH / PUT / POST | `/gift-cards/settings` | Lit et écrit les réglages. |
 | GET / POST | `/gift-cards/templates` | Liste et crée des modèles de bons. |
 | GET / PATCH / PUT / POST / DELETE | `/gift-cards/templates/{id}` | Gère un modèle. |
 | GET | `/gift-cards/templates/{id}/preview` | Affiche un modèle pour vérification. |
+| POST | `/gift-cards/templates/{id}/set-default` | Définit un modèle visuel par défaut. |
 | GET | `/store-credit/customer/{user_id}` | L’avoir boutique d’un client. |
+| GET | `/gift-cards/store-credit` | Clients qui détiennent un avoir boutique. |
 | POST | `/store-credit/issue` | Émet un avoir boutique (`user_id`, `amount`). |
 
 ### Routes du client {#customer-routes}
@@ -183,7 +181,5 @@ Le module signale un avertissement quand ses tables manquent ou que WooCommerce 
 
 ## Limites connues {#known-gaps}
 
-- **La solution de repli du code QR appelle un point de terminaison tiers de Google avec l’URL d’utilisation dans la chaîne de requête**, car aucune bibliothèque QR n’est livrée avec l’extension. Installez `chillerlan/php-qrcode` ou `endroid/qr-code` pour générer l’image localement.
 - **La clé de droit est `vouchers` alors que la clé du module est `gift_cards`**, un vrai piège quand on lit une licence ou qu’on branche une intégration.
 - Tant que le module Avoir boutique n’est pas activé, les cartes d’avoir de ce module restent séparées des soldes de [Coupons intelligents avancés](/modules/reference/smart-coupons-advanced) ; l’avis d’administration est le seul signal.
-- Les réglages ne sont pas déclarés comme valeurs par défaut sur le module : aucun endroit unique du code n’indique quels sont ses réglages ni leurs valeurs par défaut.

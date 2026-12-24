@@ -45,13 +45,9 @@ licença permite a liberação `membership`.
 - E-mails de lembrete de renovação e de vencimento, enviados por duas tarefas agendadas.
 - Conteúdo liberado aos poucos (drip), controlado por uma configuração.
 
-### O que não está ligado {#what-is-not-wired}
+### Comprar uma assinatura {#what-is-not-wired}
 
-`MembershipService::processOrder()` existe e aceita um ID de pedido, mas nada o chama: o módulo não se liga a
-nenhuma ação de pedido ou de pagamento do WooCommerce. Nesta versão, uma assinatura é criada pelo endpoint REST
-de administração, e não automaticamente a partir de uma compra. `createMembership()`, `renewMembership()`
-e `changeTier()` aceitam um ID de pedido, então o registro pode apontar para um pedido, mas quem chama
-precisa fazer essa ligação.
+Um pedido de um produto vinculado a um nível cria a assinatura ou renova a que o cliente já tem. Isso acontece uma vez por pedido, quando o pagamento é concluído ou o pedido é marcado como concluído. Um pedido de visitante não concede nada, porque a assinatura pertence a uma conta de cliente.
 
 ## Configurações {#settings}
 

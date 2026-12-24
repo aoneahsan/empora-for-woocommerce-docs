@@ -77,6 +77,7 @@ format: md
 | PATCH | `/custom-fields/{id}` | फ़ील्ड की परिभाषा अपडेट करना। | `manage_woocommerce` | `id` |
 | DELETE | `/custom-fields/{id}` | फ़ील्ड की परिभाषा और उसके मान मिटाना। | `manage_woocommerce` | – |
 | POST | `/custom-fields/bulk` | एक साथ कई परिभाषाओं पर एक्शन लगाना। | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/custom-fields/settings` | मॉड्यूल की सेटिंग्स पढ़ना और लिखना। | `manage_woocommerce` | – |
 | GET | `/products/{id}/fields` | एक प्रोडक्ट के फ़ील्ड मान। | सार्वजनिक, रेट लिमिट के साथ | `id` |
 | PUT | `/products/{id}/fields` | एक प्रोडक्ट के फ़ील्ड मान लिखना। | `edit_products` | `id` |
 

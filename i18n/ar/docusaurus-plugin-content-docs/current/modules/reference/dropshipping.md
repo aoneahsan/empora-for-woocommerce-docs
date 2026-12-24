@@ -97,6 +97,10 @@ format: md
 | POST | ⁦`/dropshipping/orders/{wc_order_id}/forward`⁩ | تحويل طلب إلى مورّديه. | `wc_order_id` |
 | POST / PUT | ⁦`/dropshipping/orders/{id}/tracking`⁩ | تسجيل التتبع لطلب شحن مباشر. | `id` و`tracking_number` |
 | GET | ⁦`/dropshipping/orders/{wc_order_id}/profit`⁩ | الربح في طلب. | `wc_order_id` |
+| GET | ⁦`/dropshipping/stats`⁩ | الإجماليات لنظرة الإدارة العامة. | – |
+| POST | ⁦`/dropshipping/sync-inventory`⁩ | تشغيل مزامنة المخزون الآن. | – |
+| GET / PATCH / PUT / DELETE | ⁦`/dropshipping/suppliers/{id}`⁩ | إدارة مورّد واحد. | `id` |
+| GET / POST | ⁦`/dropshipping/suppliers`⁩ | سرد المورّدين وإضافتهم. | `name` |
 | GET | ⁦`/dropshipping/products/{product_id}/mapping`⁩ | ربط المنتج بمورّده. | `product_id` |
 | POST / PUT | ⁦`/dropshipping/products/{product_id}/mapping`⁩ | ربط منتج بمورّد. | `product_id` و`supplier_id` |
 | DELETE | ⁦`/dropshipping/products/{product_id}/mapping`⁩ | إزالة الربط. | `product_id` |

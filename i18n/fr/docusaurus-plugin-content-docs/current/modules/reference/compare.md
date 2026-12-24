@@ -47,13 +47,11 @@ Stockés dans la ligne d’option groupée `aiowc_cmp_settings` ; les ancienne
 
 ## Écran d’administration {#admin-screen}
 
-L’onglet **Comparateur** contient un petit formulaire de réglages avec trois commandes : autoriser la comparaison aux visiteurs non connectés, nombre maximal d’articles, et afficher le bouton dans la boutique.
-
-Le formulaire envoie `guest_compare`, `max_items` et `show_on_shop`. La route des réglages n’accepte que `maxProducts`, `compareFields`, `showButtonPosition`, `enableForGuests` et `comparePageId`, et ignore tout le reste : pour l’instant, les enregistrements faits depuis cet écran ne modifient donc pas les réglages stockés. La route des réglages fonctionne ; ce sont les noms des champs de l’écran qui ne lui correspondent pas.
+L’onglet **Comparer** est un formulaire qui reprend les réglages ci-dessus.
 
 ## Listes et identité {#lists-and-identity}
 
-Une liste appartient soit à l’identifiant d’un utilisateur connecté, soit à l’identifiant de session WooCommerce d’un visiteur. `getOrCreate` associe le visiteur actuel à une liste à chaque lecture ou écriture. Une routine de fusion qui transférerait la liste d’un visiteur vers un compte existe dans le service et le repository, mais rien ne l’appelle : la liste d’un visiteur n’est pas reprise à la connexion.
+Une liste appartient soit à l’identifiant d’un utilisateur connecté, soit à l’identifiant de session WooCommerce d’un visiteur. `getOrCreate` associe le visiteur actuel à une liste à chaque lecture ou écriture. Quand un visiteur se connecte, sa liste est fusionnée avec celle de son compte.
 
 ## Points de terminaison de l’API REST {#rest-api-endpoints}
 

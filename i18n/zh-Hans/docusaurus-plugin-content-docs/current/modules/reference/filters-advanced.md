@@ -86,6 +86,7 @@ format: md
 | PATCH | `/filters/sets/{id}` | 更新筛选组。 | `manage_woocommerce` | – |
 | DELETE | `/filters/sets/{id}` | 删除筛选组。 | `manage_woocommerce` | `id` |
 | GET | `/filters/analytics` | 顾客按什么筛选和搜索过。 | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/filters/settings` | 读取和写入模块设置。 | `manage_woocommerce` | – |
 | GET | `/products/filter` | 符合某个筛选组合的商品。 | 公开，有速率限制 | – |
 
 请注意，`/filters/sets` 和 `/filters/sets/all` 是两个不同的路由，权限也不同：公开路由只返回已启用的筛选组，管理员路由则返回全部。

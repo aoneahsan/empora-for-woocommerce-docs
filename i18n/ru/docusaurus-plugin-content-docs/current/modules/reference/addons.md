@@ -100,6 +100,7 @@ format: md
 | POST | `/addons` | Создать дополнение вместе с вариантами. | `manage_woocommerce` | `name`, `label`, `field_type` |
 | PATCH | `/addons/{id}` | Обновить дополнение. | `manage_woocommerce` | – |
 | DELETE | `/addons/{id}` | Удалить дополнение. | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/addons/settings` | Прочитать и записать настройки модуля. | `manage_woocommerce` | – |
 | GET | `/addons/for-product/{product_id}` | Дополнения, которые применяются к одному товару. | Публичный, с ограничением частоты | – |
 | POST | `/addons/calculate-price` | Рассчитать цену выбранных вариантов, не трогая корзину. | Публичный, с ограничением частоты | `product_id`, `selections` |
 | POST | `/addons/upload` | Загрузить файл для дополнения типа «файл». | Проверка загрузки | – |

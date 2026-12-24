@@ -35,18 +35,18 @@ format: md
 - 退款通过 WooCommerce 自带的 `wc_create_refund()` 创建。开启 `auto_refund` 时自动退款；否则由商店手动发起。
 - `restocking_fee_default` 在创建申请时计入。
 
-每个申请都会得到一个格式为 `RMA-<date>-<random>` 的编号。
+每个申请都会得到一个格式为 `RMA-<date>-<random>` 的编号。`rma_number_prefix` 设置可以更改第一部分。
 
-## 尚未接通的部分 {#what-is-not-wired}
+## 标签与换货 {#what-is-not-wired}
 
-模块中有两个服务，但模块内没有任何地方调用它们，因此在这个版本中无法用到它们的功能：
+商店还可以对申请执行两项操作：
 
-| 服务 | 预期行为 | 状态 |
+| 服务 | 作用 | 路由 |
 | --- | --- | --- |
-| `Service/LabelService.php` | 把可打印的 HTML 退货标签写入上传目录 | 没有调用方，也没有任何 REST 路由公开它 |
-| `Service/ExchangeService.php` | 以换货而不是退款的方式处理退货 | 没有调用方 |
+| `Service/LabelService.php` | 把可打印的 HTML 退货标签写入上传目录 | `POST /rma/{id}/label` |
+| `Service/ExchangeService.php` | 以换货而不是退款来完成退货 | `POST /rma/{id}/exchange` |
 
-有四项设置已声明但从未被读取：`allow_exchange` 和 `allow_store_credit`（它们描述的处理方式尚未实现）、`notify_admin_email`，以及 `rma_number_prefix`：RMA 编号生成器把 `RMA` 前缀写死在代码中，而不是读取这项设置。
+`allow_exchange` 和 `allow_store_credit` 决定顾客可以选择哪些处理方式。退款始终可选。
 
 ## 设置 {#settings}
 
@@ -58,11 +58,12 @@ format: md
 | `ship_back_window_days` | `14` | 批准后多少天内寄回商品 | 是 |
 | `require_approval` | `true` | 申请是否要等商店处理后才能继续 | 是 |
 | `auto_refund` | `false` | 退款是否无需手动操作 | 是 |
+| `refund_via_gateway` | `true` | 退款是否同时通过支付网关退回 | 是 |
 | `restocking_fee_default` | `0.0` | 创建申请时计入的费用 | 是 |
-| `allow_exchange` | `true` | 本意是提供换货这种处理方式 | **否** |
-| `allow_store_credit` | `true` | 本意是提供抵用金这种处理方式 | **否** |
-| `notify_admin_email` | 空 | 本意是接收商店通知的收件人 | **否** |
-| `rma_number_prefix` | `RMA` | 本意是 RMA 编号的前缀 | **否**：前缀已写死在代码中 |
+| `allow_exchange` | `true` | 提供换货这种处理方式 | 是 |
+| `allow_store_credit` | `true` | 提供抵用金这种处理方式 | 是 |
+| `notify_admin_email` | 空 | 接收待处理申请每日提醒的邮箱 | 是 |
+| `rma_number_prefix` | `RMA` | 申请编号的第一部分 | 是 |
 
 ## 管理界面 {#admin-screens}
 
@@ -107,6 +108,8 @@ format: md
 | POST | `/rma/{id}/reject` | 拒绝申请，可附带 `note` | `id` |
 | POST | `/rma/{id}/tracking` | 登记退货寄回的物流 | `id`、`carrier`、`number` |
 | POST | `/rma/{id}/refund` | 发起 WooCommerce 退款 | `id` |
+| POST | `/rma/{id}/label` | 创建可打印的退货标签。 | `id` |
+| POST | `/rma/{id}/exchange` | 以换货完成退货。 | `id` |
 | POST | `/rma/reasons` | 创建一个原因；还接受 `slug`、`requires_evidence`、`sort_order`、`is_active` | `label` |
 | PATCH | `/rma/reasons/{id}` | 更新一个原因 | `id` |
 | DELETE | `/rma/reasons/{id}` | 删除一个原因 | `id` |

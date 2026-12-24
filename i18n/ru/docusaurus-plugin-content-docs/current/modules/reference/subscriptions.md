@@ -99,6 +99,7 @@ format: md
 | GET | `/subscriptions/{id}/orders` | Её заказы. | `id` |
 | GET | `/subscriptions/{id}/status-history` | Её журнал статусов. | `id` |
 | GET | `/subscriptions/{id}/retry-history` | Её попытки оплаты. | `id` |
+| POST | `/subscriptions/cleanup` | Запустить очистку сейчас. | – |
 | GET | `/subscriptions/overview` | MRR, отток и число по статусам. | – |
 | GET | `/subscriptions/diagnostics` | Подробное состояние самого модуля. | – |
 | GET / PATCH / PUT / POST | `/subscriptions/settings` | Прочитать и записать настройки. | – |

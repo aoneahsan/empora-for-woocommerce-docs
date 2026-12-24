@@ -105,6 +105,7 @@ WooCommerce 標準の商品レビューを、置き換えるのではなく拡�
 | POST | `/reviews/{id}/reply` | レビューにショップの返信を投稿します | `id`、`reply` |
 | GET | `/reviews/media` | 画像と動画の一覧。`status` で絞り込め、最大 `limit` 件です | — |
 | POST | `/reviews/media/{id}/approve` | 画像または動画を1つ承認します | `id` |
+| GET | `/reviews/summary` | ストア全体の評価の集計。 | — |
 | DELETE | `/reviews/media/{id}` | 画像または動画を1つ削除します | `id` |
 | GET | `/reviews/settings` | 設定を取得します | — |
 | POST | `/reviews/settings` | 設定を更新します | — |

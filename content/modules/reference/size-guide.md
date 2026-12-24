@@ -83,6 +83,7 @@ Namespace `aiowc/v1`. All responses use the shared envelope.
 | DELETE             | `/size-guides/{id}`           | Delete a guide                                                                 | `id`               | Manage                   |
 | POST               | `/size-guides/{id}/recommend` | Recommend a size from submitted measurements                                   | `id`, `product_id` | Public write check       |
 | GET                | `/size-guides/analytics`      | Recommendation figures                                                         | —                  | Manage                   |
+| GET / PATCH / PUT / POST | `/size-guides/settings` | Read and write the module settings | — | Manage |
 
 ## WooCommerce integration {#woocommerce-integration}
 

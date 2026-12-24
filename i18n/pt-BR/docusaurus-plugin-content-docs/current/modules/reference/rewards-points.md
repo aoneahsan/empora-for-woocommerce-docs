@@ -36,7 +36,7 @@ Ativar o módulo cria as quatro tabelas abaixo e agenda as três tarefas.
 
 ## Configurações {#settings}
 
-Este módulo não declara nenhuma constante `DEFAULTS`. As configurações dele são lidas e gravadas por `GET`/`PUT /rewards/settings`, em vez de serem declaradas na classe do módulo, então é a tela de administração que as define.
+Os padrões são declarados em `Service/RewardsSettings.php`: um ponto por unidade de moeda e pontos que vencem depois de 365 dias, entre outros. A tela de administração os lê e grava por `GET`/`PUT /rewards/settings`.
 
 ## Acúmulo {#earning}
 
@@ -93,6 +93,7 @@ Todas as rotas ficam em `aiowc/v1` e respondem com o envelope `{ success, data, 
 | GET | `/rewards/customers` | Os clientes e os saldos deles. |
 | GET | `/rewards/customers/{id}` | Um cliente. |
 | GET | `/rewards/customers/{id}/transactions` | O extrato desse cliente. |
+| POST | `/rewards/customers/{id}/recalculate` | Recalcula agora o saldo de um cliente. |
 | POST | `/rewards/customers/{id}/adjust` | Acrescenta ou retira pontos (`points`). |
 | GET | `/rewards/top-earners` | Os maiores saldos. |
 | GET | `/rewards/activity` | As movimentações recentes de todos os clientes. |
@@ -102,6 +103,8 @@ Todas as rotas ficam em `aiowc/v1` e respondem com o envelope `{ success, data, 
 | GET / PATCH / PUT / POST / DELETE | `/rewards/tiers/{id}` | Gerencia um nível. |
 | GET | `/rewards/tiers/distribution` | Como os clientes se distribuem entre os níveis. |
 | GET | `/rewards/diagnostics` | Os detalhes de saúde do próprio módulo. |
+| POST | `/rewards/diagnostics/recalculate` | Recalcula agora todos os saldos. |
+| POST | `/rewards/diagnostics/expire` | Faz vencer os pontos que já chegaram ao prazo. |
 | GET / PATCH / PUT / POST | `/rewards/settings` | Lê e grava as configurações. |
 
 ### Rotas do cliente {#customer-routes}
@@ -176,8 +179,7 @@ O módulo informa um aviso quando as tabelas dele estão faltando ou o WooCommer
 
 ## Limitações conhecidas {#known-gaps}
 
-- **O saldo de cada cliente é um total em cache, conferido uma vez por semana.** Entre uma conferência e outra, é ele que o carrinho e o cliente veem, então um saldo que se desalinha fica errado por até uma semana, a menos que o recálculo seja disparado antes. Não há nenhum controle na administração para rodá-lo na hora.
+- **O saldo de cada cliente é um total em cache, conferido uma vez por semana.** Entre uma conferência e outra, é ele que o carrinho e o cliente veem. Um administrador pode recalcular o saldo de um cliente, ou de todos, a qualquer momento.
 - **Um evento de bônus por indicação é disparado, mas o módulo não tem um mecanismo de indicação próprio**: `aiowc_rp_referral_bonus_awarded` existe para outra coisa chamar, então os pontos por indicação dependem de outro módulo ou de código personalizado que forneça a indicação.
-- As configurações não são declaradas como padrões no módulo, então não há um lugar único no código que diga quais são e quais são os valores padrão delas.
 - O nível atribuído fica na linha de saldo, então é atualizado na mesma frequência que o saldo, e não no instante em que um limite é ultrapassado.
 - Os pontos são um desconto no carrinho; não há como gastá-los em um produto específico nem convertê-los em crédito na loja.

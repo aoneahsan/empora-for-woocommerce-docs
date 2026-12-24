@@ -105,6 +105,7 @@ WooCommerce के अपने प्रोडक्ट रिव्यू क�
 | POST | `/reviews/{id}/reply` | रिव्यू पर दुकान का जवाब देना | `id`, `reply` |
 | GET | `/reviews/media` | मीडिया की कतार, `status` से फ़िल्टर हो सकने वाली, `limit` तक | — |
 | POST | `/reviews/media/{id}/approve` | मीडिया का एक आइटम मंज़ूर करना | `id` |
+| GET | `/reviews/summary` | पूरे स्टोर की रेटिंग का जोड़। | — |
 | DELETE | `/reviews/media/{id}` | मीडिया का एक आइटम मिटाना | `id` |
 | GET | `/reviews/settings` | सेटिंग्स पढ़ना | — |
 | POST | `/reviews/settings` | सेटिंग्स अपडेट करना | — |

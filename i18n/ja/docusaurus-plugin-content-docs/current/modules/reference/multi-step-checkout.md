@@ -75,6 +75,7 @@ format: md
 | POST | `/checkout/steps/fields` | ステップの項目を作成します。 | `manage_woocommerce` | – |
 | PATCH | `/checkout/steps/fields/{id}` | ステップの項目を更新します。 | `manage_woocommerce` | `id` |
 | DELETE | `/checkout/steps/fields/{id}` | ステップの項目を削除します。 | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | `/checkout/steps/settings` | モジュールの設定を読み書きします。 | `manage_woocommerce` | – |
 | POST | `/checkout/save-step` | ステップでのお客様の進行状況を保存します。 | nonce、レート制限あり | – |
 | POST | `/checkout/validate-step` | 注文を送信せずに、1つのステップを検証します。 | nonce、レート制限あり | – |
 | GET | `/checkout/restore` | 保存されたセッションのステップとデータを復元します。 | 公開、レート制限あり | – |

@@ -99,6 +99,7 @@ format: md
 | GET | `/subscriptions/{id}/orders` | 它的订单。 | `id` |
 | GET | `/subscriptions/{id}/status-history` | 它的状态日志。 | `id` |
 | GET | `/subscriptions/{id}/retry-history` | 它的扣款尝试记录。 | `id` |
+| POST | `/subscriptions/cleanup` | 立即运行清理。 | – |
 | GET | `/subscriptions/overview` | MRR、流失率和各状态数量。 | – |
 | GET | `/subscriptions/diagnostics` | 模块自身的健康详情。 | – |
 | GET / PATCH / PUT / POST | `/subscriptions/settings` | 读取和写入设置。 | – |

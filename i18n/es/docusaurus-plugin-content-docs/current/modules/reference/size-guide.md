@@ -79,6 +79,7 @@ Espacio de nombres `aiowc/v1`. Todas las respuestas usan el sobre compartido.
 | DELETE | `/size-guides/{id}` | Borrar una guía | `id` | Administrar |
 | POST | `/size-guides/{id}/recommend` | Recomendar una talla a partir de las medidas enviadas | `id`, `product_id` | Comprobación de escritura pública |
 | GET | `/size-guides/analytics` | Cifras de las recomendaciones | — | Administrar |
+| GET / PATCH / PUT / POST | `/size-guides/settings` | Leer y escribir los ajustes del módulo | — | Administrar |
 
 ## Integración con WooCommerce {#woocommerce-integration}
 

@@ -1,8 +1,8 @@
 ---
 id: social-login
-title: "Connexion par réseau : Google, Facebook, Apple, X"
+title: "Connexion par réseau social : Google, Facebook, X"
 sidebar_label: "Connexion par réseau social"
-description: "Les clients se connectent ou s’inscrivent avec Google, Facebook, Apple ou X par un parcours OAuth 2.0 complet, et le compte du fournisseur est lié à leur utilisateur WordPress."
+description: "Les acheteurs se connectent ou s’inscrivent avec Google, Facebook ou X par un flux OAuth 2.0 complet, et le compte est relié à leur utilisateur WordPress."
 keywords:
   - woocommerce social login
   - oauth sign in
@@ -12,7 +12,7 @@ format: md
 ---
 ## Présentation {#overview}
 
-Le module Connexion par réseau social permet à un acheteur de se connecter ou de créer un compte avec Google, Facebook, Apple ou X (Twitter) au lieu d’un mot de passe. Il exécute un flux OAuth 2.0 complet à code d’autorisation, enregistre le lien obtenu avec le fournisseur sur un utilisateur WordPress, et actualise les jetons d’accès en arrière-plan.
+Le module Connexion par réseau social permet à un acheteur de se connecter ou de créer un compte avec Google, Facebook ou X (Twitter) au lieu d’un mot de passe. Il exécute un flux OAuth 2.0 complet à code d’autorisation, enregistre le lien obtenu avec le fournisseur sur un utilisateur WordPress, et actualise les jetons d’accès en arrière-plan.
 
 Il s’adresse aux boutiques qui veulent moins d’inscriptions abandonnées au paiement. Chaque fournisseur doit d’abord être configuré dans sa propre console de développeur : le module a besoin d’un identifiant client et d’un secret pour chaque fournisseur qu’il doit proposer.
 
@@ -43,9 +43,6 @@ Stockés dans la ligne d’option groupée `aiowc_sl_settings`, écrite avec l�
 | `enable_facebook` | `false` | Proposer le bouton Facebook. |
 | `facebook_app_id` | `''` | L’identifiant de l’application Meta. |
 | `facebook_app_secret` | `''` | Le secret de l’application Meta. Stocké chiffré. |
-| `enable_apple` | `false` | Proposer le bouton Apple. |
-| `apple_client_id` | `''` | L’identifiant de services Apple. |
-| `apple_team_id` | `''` | L’identifiant d’équipe Apple. Stocké chiffré. |
 | `enable_twitter` | `false` | Proposer le bouton X (Twitter). |
 | `twitter_api_key` | `''` | La clé d’API X. |
 | `twitter_api_secret` | `''` | Le secret d’API X. Stocké chiffré. |
@@ -53,7 +50,7 @@ Stockés dans la ligne d’option groupée `aiowc_sl_settings`, écrite avec l�
 | `login_redirect_url` | `''` | Où envoyer l’acheteur après une connexion réussie. |
 | `register_redirect_url` | `''` | Où envoyer l’acheteur après la création d’un compte. |
 
-Les quatre champs secrets sont chiffrés avant d’être écrits, et `GET /social-login/settings` les masque en sortie.
+Les trois champs secrets sont chiffrés avant d’être enregistrés, et `GET /social-login/settings` les masque à la sortie.
 
 ## Fournisseurs {#providers}
 
@@ -61,10 +58,9 @@ Les quatre champs secrets sont chiffrés avant d’être écrits, et `GET /socia
 | --- | --- | --- |
 | Google | `accounts.google.com/o/oauth2/v2/auth` | `openid email profile` |
 | Facebook | `facebook.com/v18.0/dialog/oauth` | `email,public_profile` |
-| Apple | `appleid.apple.com/auth/authorize` | `name email` |
 | X | `twitter.com/i/oauth2/authorize` | `tweet.read users.read` |
 
-Apple n’a pas de point de terminaison de profil : le profil est extrait du `id_token` renvoyé. X utilise PKCE, et le vérificateur de code est conservé dans un transient de dix minutes, indexé par la valeur du paramètre state.
+X utilise PKCE, et le vérificateur de code est conservé dans un transient de dix minutes, indexé par la valeur du paramètre state.
 
 Chaque flux génère un `state` de 32 caractères, le stocke dans un transient avec son fournisseur, et refuse le rappel quand le state manque, a expiré ou appartient à un autre fournisseur.
 
@@ -84,7 +80,7 @@ L’onglet **Connexion par réseau social** est un écran unique :
 
 - **Rappel OAuth** : l’URL de rappel à coller dans la console de chaque fournisseur, avec un bouton de copie, et le nombre de comptes liés.
 - **Boutons et redirections** : le style des boutons, et les redirections après la connexion et après l’inscription.
-- **Une carte par fournisseur** : Google, Facebook, Apple et X, chacune avec son interrupteur d’activation et ses champs d’identifiants.
+- **Une carte par fournisseur** : Google, Facebook et X, chacune avec son interrupteur d’activation et ses champs d’identifiants.
 
 Il appelle `GET /social-login/settings` et `PUT /social-login/settings`.
 
@@ -140,10 +136,10 @@ Les deux passent par la file de tâches de l’extension plutôt que par un simp
 
 ## Contrôle de santé {#health-check}
 
-Le module signale un avertissement quand sa table manque, ou quand aucun des quatre fournisseurs n’est activé. Sinon, il indique qu’il fonctionne normalement.
+Le module signale un avertissement quand sa table manque, ou quand aucun des trois fournisseurs n’est activé. Sinon, il indique qu’il fonctionne normalement.
 
 ## Limites connues {#known-gaps}
 
-- **L’échange de jeton d’Apple envoie le mauvais identifiant.** `OAuthService::getClientSecret()` associe Apple à `apple_team_id` et l’envoie comme `client_secret`. Apple attend un JWT signé, construit à partir d’une clé privée `.p8`, de son identifiant de clé et de l’identifiant d’équipe : une valeur pour laquelle le module n’a aucun champ et qu’il ne génère pas. L’échange avec Apple ne peut donc pas aboutir dans l’état actuel du code (`includes/Modules/SocialLogin/Service/OAuthService.php`, `getClientSecret()`).
+- **Apple n’est pas proposé.** Sa connexion exige un jeton signé que le module ne produit pas.
 - Aucune vue d’administration ne montre qui a lié quoi. `GET /social-login/accounts` se limite à l’appelant, et la réponse des réglages ne contient que des décomptes par fournisseur.
-- Les quatre secrets des fournisseurs sont chiffrés au repos. `GET /social-login/settings` vide chacun d’eux et ajoute à côté un booléen `<field>_set` : un écran peut ainsi indiquer qu’un secret existe sans jamais le recevoir. Les lectures des comptes liés retirent de la même façon les jetons d’accès et d’actualisation stockés.
+- Les trois secrets des fournisseurs sont chiffrés au repos. `GET /social-login/settings` vide chacun d’eux et ajoute à côté un booléen `<field>_set` : un écran peut ainsi indiquer qu’un secret existe sans jamais le recevoir. Les lectures des comptes liés retirent de la même façon les jetons d’accès et d’actualisation stockés.

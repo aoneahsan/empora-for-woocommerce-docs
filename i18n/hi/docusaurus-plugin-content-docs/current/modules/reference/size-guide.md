@@ -72,6 +72,7 @@ format: md
 | DELETE | `/size-guides/{id}` | गाइड मिटाना | `id` | मैनेज |
 | POST | `/size-guides/{id}/recommend` | भेजे गए नाप से साइज़ सुझाना | `id`, `product_id` | सार्वजनिक लेखन की जांच |
 | GET | `/size-guides/analytics` | सुझावों के आंकड़े | — | मैनेज |
+| GET / PATCH / PUT / POST | `/size-guides/settings` | मॉड्यूल की सेटिंग्स पढ़ना और लिखना। | — | मैनेज |
 
 ## WooCommerce से जुड़ाव {#woocommerce-integration}
 

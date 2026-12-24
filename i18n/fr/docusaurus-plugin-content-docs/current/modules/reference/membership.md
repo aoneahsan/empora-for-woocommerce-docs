@@ -38,9 +38,9 @@ Comme tout module, il n’enregistre ses hooks que si `aiowc_module_enabled_memb
 - Des e-mails de rappel de renouvellement et d’expiration, envoyés par deux tâches planifiées.
 - Du contenu diffusé progressivement, soumis à un réglage.
 
-### Ce qui n’est pas branché {#what-is-not-wired}
+### Acheter une adhésion {#what-is-not-wired}
 
-`MembershipService::processOrder()` existe et accepte un identifiant de commande, mais rien ne l’appelle : le module ne se greffe sur aucune action WooCommerce de commande ou de paiement. Dans cette version, une adhésion se crée par le point de terminaison REST d’administration, et non automatiquement à partir d’un achat. `createMembership()`, `renewMembership()` et `changeTier()` acceptent tous un identifiant de commande, si bien que la fiche peut faire référence à une commande, mais c’est à l’appelant d’établir ce lien.
+Une commande d’un produit relié à un niveau crée l’adhésion, ou renouvelle celle que le client possède déjà. Cela se produit une fois par commande, quand le paiement aboutit ou que la commande passe à l’état terminé. Une commande passée sans compte n’accorde rien, car une adhésion appartient à un compte client.
 
 ## Réglages {#settings}
 

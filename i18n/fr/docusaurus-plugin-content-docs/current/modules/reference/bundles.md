@@ -110,6 +110,9 @@ Toutes les routes sont dans `aiowc/v1` et répondent avec l’enveloppe `{ succe
 | GET | `/bundles/{id}` | Un lot, avec ses articles. |
 | PATCH / PUT / POST | `/bundles/{id}` | Met à jour un lot. Les trois verbes sont enregistrés. |
 | DELETE | `/bundles/{id}` | Supprime un lot. |
+| GET / PATCH / PUT / POST | `/bundles/{id}/contents` | Lit et enregistre les produits d’un lot. |
+| GET | `/bundles/products/{id}/variations` | Les variations d’un produit. |
+| GET | `/bundles/product-search` | Trouve des produits à mettre dans un lot. |
 | POST | `/bundles/{id}/items` | Ajoute un article à un lot. |
 | PATCH / PUT / POST | `/bundles/items/{id}` | Met à jour un article de lot. |
 | DELETE | `/bundles/items/{id}` | Retire un article de lot. |

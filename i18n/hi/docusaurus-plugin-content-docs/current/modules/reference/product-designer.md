@@ -76,8 +76,12 @@ nginx और `.htaccess` न मानने वाले दूसरे सर
 | --- | --- | --- | --- |
 | POST | `/product-designer/designs` | स्टोरफ़्रंट, बिना साइन इन वाले भी | डिज़ाइन उसकी झलक के साथ सहेजना; डिज़ाइन की कुंजी लौटाता है। |
 | POST | `/product-designer/uploads` | स्टोरफ़्रंट, बिना साइन इन वाले भी | तस्वीर अपलोड करना; उसकी कुंजी, आकार, असल DPI और कोई चेतावनी हो तो वह लौटाता है। |
+| GET | `/product-designer/uploads/{key}` | स्टोरफ़्रंट, बिना साइन इन वाले भी | अपलोड की गई तस्वीर उसकी कुंजी से पढ़ना। |
 | GET | `/product-designer/products/{id}/template` | एडमिनिस्ट्रेटर | प्रोडक्ट का टेम्पलेट पढ़ना। |
 | PUT / PATCH / POST | `/product-designer/products/{id}/template` | एडमिनिस्ट्रेटर | प्रोडक्ट का टेम्पलेट सहेजना। |
+| GET | `/product-designer/products` | एडमिनिस्ट्रेटर | डिज़ाइन किए जा सकने वाले प्रोडक्ट। |
+| GET | `/product-designer/orders` | एडमिनिस्ट्रेटर | डिज़ाइन वाले ऑर्डर। |
+| POST | `/product-designer/designs/{key}/production/retry` | एडमिनिस्ट्रेटर | किसी डिज़ाइन की प्रिंट फ़ाइलें दोबारा बनाना। |
 | GET | `/product-designer/orders/{order_id}/designs` | एडमिनिस्ट्रेटर | किसी ऑर्डर के डिज़ाइन। |
 | GET | `/product-designer/designs/{key}/preview` | एडमिनिस्ट्रेटर | झलक की तस्वीर डाउनलोड करना। |
 | GET | `/product-designer/designs/{key}/production` | एडमिनिस्ट्रेटर | छपाई की फ़ाइल डाउनलोड करना। |

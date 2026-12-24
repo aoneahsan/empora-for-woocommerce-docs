@@ -79,6 +79,7 @@ format: md
 | GET | `/bundles-enhanced/{id}` | 单个组合及其各项。由店面读取。 | 公开，有速率限制 | `id` |
 | PATCH | `/bundles-enhanced/{id}` | 更新组合。 | `manage_woocommerce` | – |
 | DELETE | `/bundles-enhanced/{id}` | 删除组合。 | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | `/bundles-enhanced/settings` | 读取和写入模块设置。 | `manage_woocommerce` | – |
 | POST | `/bundles-enhanced/{id}/configure` | 为一个配置计算价格并验证，但不加入购物车。 | 需要 nonce，有速率限制 | `id`、`selections` |
 | POST | `/bundles-enhanced/add-to-cart` | 把配置好的组合加入购物车。 | 需要 nonce，有速率限制 | `bundle_id`、`selections` |
 

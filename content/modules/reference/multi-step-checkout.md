@@ -75,6 +75,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | POST   | `/checkout/steps/fields`        | Create a step field.                                       | `manage_woocommerce` | –             |
 | PATCH  | `/checkout/steps/fields/{id}`   | Update a step field.                                       | `manage_woocommerce` | `id`          |
 | DELETE | `/checkout/steps/fields/{id}`   | Delete a step field.                                       | `manage_woocommerce` | `id`          |
+| GET / PATCH / PUT / POST | `/checkout/steps/settings` | Read and write the module settings. | `manage_woocommerce` | – |
 | POST   | `/checkout/save-step`           | Save the customer's progress at a step.                    | Nonce, rate-limited  | –             |
 | POST   | `/checkout/validate-step`       | Validate one step without submitting the order.            | Nonce, rate-limited  | –             |
 | GET    | `/checkout/restore`             | Restore a saved session's step and data.                   | Public, rate-limited | –             |

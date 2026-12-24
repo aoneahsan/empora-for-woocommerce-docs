@@ -95,6 +95,7 @@ format: md
 | POST | `/shipping/rules` | नियम बनाना। | `name` |
 | PATCH / PUT / POST | `/shipping/rules/{id}` | नियम अपडेट करना। तीनों मेथड रजिस्टर हैं। | `id` |
 | DELETE | `/shipping/rules/{id}` | नियम मिटाना। | `id` |
+| GET / PATCH / PUT / POST | `/shipping/rules/settings` | मॉड्यूल की सेटिंग्स पढ़ना और लिखना। | – |
 | GET | `/shipping/zones` | सभी अपने ज़ोन। | – |
 | POST | `/shipping/zones` | अपना ज़ोन बनाना। | `name` |
 | PATCH / PUT / POST | `/shipping/zones/{id}` | अपना ज़ोन अपडेट करना। | `id` |

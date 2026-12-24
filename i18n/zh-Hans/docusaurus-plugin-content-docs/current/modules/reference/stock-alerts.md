@@ -40,7 +40,6 @@ format: md
 | --- | --- | --- |
 | `enable_guest_subscriptions` | `true` | 接受未登录顾客的订阅。 |
 | `require_double_optin` | `true` | 顾客点击邮件中的确认链接之后，订阅才算数。 |
-| `notification_email_template` | `default` | 通知邮件使用哪个模板。 |
 | `batch_size` | `50` | 每次处理中，单个商品最多发送多少封通知。 |
 | `auto_unsubscribe_after_days` | `90` | 订阅存在多少天后，清理任务会将其作为过期订阅删除。 |
 | `show_waitlist_count` | `false` | 在商品页面上显示已有多少人在等待。 |
@@ -123,5 +122,4 @@ format: md
 ## 已知不足 {#known-gaps}
 
 - 管理界面只列出订阅。需求分析和通知历史可以通过 REST 获取，但没有对应的界面。
-- `notification_email_template` 可以保存一个值，但通知邮件是在 `NotificationService` 中拼装的，并不是从一组模板中选出来的。
 - `StockCheckJob` 还带有自己的 `schedule()` 辅助方法，它会注册一个每小时执行的 `wp_schedule_event`。模块并不调用它（任务通过任务队列每 30 分钟安排一次），因此这个辅助方法没有被使用。

@@ -86,6 +86,8 @@ format: md
 | GET | ⁦`/store-credit/users/{user_id}`⁩ | محفظة عميل واحد، يقرؤها المسؤول. |
 | POST | ⁦`/store-credit/adjust`⁩ | تعديل رصيد عميل واحد. |
 | POST | ⁦`/store-credit/bulk-adjust`⁩ | تعديل أرصدة عدة عملاء دفعة واحدة. |
+| GET | ⁦`/store-credit/reconciliation`⁩ | الأرصدة التي لا تطابق سجلها. |
+| POST | ⁦`/store-credit/orders/{id}/return-overpayment`⁩ | إعادة الرصيد المخصوم زيادةً على إجمالي الطلب. |
 | GET | ⁦`/store-credit/recent-transactions`⁩ | أحدث قيود الدفتر عبر العملاء. |
 | GET | ⁦`/store-credit/settings`⁩ | قراءة الإعدادات. |
 | PUT / PATCH / POST | ⁦`/store-credit/settings`⁩ | تحديث الإعدادات. |

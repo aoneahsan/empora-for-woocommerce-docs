@@ -11,17 +11,17 @@ format: md
 ---
 ## Overview {#overview}
 
-The Invoicing module numbers and stores a document per order — an invoice or a packing slip — built from a template, and gives the customer a link to it from the order emails and from My Account. Store staff generate, list, view and delete documents from the admin screen.
+The Invoicing module numbers and stores documents for an order — an invoice, a credit note, a packing slip or a delivery note — built from a template, and gives the customer a link to the invoice from the order emails and from My Account. Store staff generate, list, view and delete documents from the admin screen.
 
 It is for stores that need a numbered document per order with their own company details, tax number and layout on it.
 
 ## What the module produces {#what-the-module-produces}
 
-Documents are generated and stored as **HTML**, not as PDF files. `InvoiceGenerator` renders the template and writes the result to `wp-content/uploads/aiowc-invoices/<year>/<month>/<invoice-number>.html`, and stores that path in the invoice row's `pdf_path` column. The download route returns the rendered HTML in its response body.
+A document opens as a **PDF**, drawn on your own server with Dompdf, which ships with the premium build. Customers open it from My Account and the order emails, and staff from the Invoices tab and the order screen. It shows your logo, address and tax number, the items, shipping, tax and total, and the date it was issued.
 
-A separate `PdfGeneratorService` exists that would render through TCPDF or Dompdf, falling back to writing HTML when neither is present. Neither library is a declared dependency of the plugin, and no shipped code path calls that service: the generator and the REST routes both use the HTML path above. The module manifest records the two missing classes as a known issue.
+A document with text in Arabic, Urdu, Hebrew, Hindi or another Indian script, Thai, Chinese, Japanese or Korean opens as a web page instead, because the PDF fonts cannot set those scripts correctly. The browser prints it or saves it as a PDF with the right letters.
 
-The directory is protected on creation with an `.htaccess` denying access and an empty `index.php`, so documents are not served directly from uploads on an Apache host.
+An HTML copy of each document is kept in `wp-content/uploads/aiowc-invoices/`. The folder is closed with an `.htaccess` file, and the file names cannot be guessed, so the copies stay private on servers that ignore `.htaccess` as well.
 
 ## Availability {#availability}
 
@@ -48,9 +48,9 @@ Stored in the bundled option row `aiowc_inv_settings`; legacy per-key options `a
 | `taxNumber`         | `tax_number`          | empty      | Tax or VAT registration number.                                                            |
 | `invoicePrefix`     | `invoice_prefix`      | `INV-`     | Prefix on generated numbers.                                                               |
 | `nextInvoiceNumber` | `next_invoice_number` | `1`        | The next sequence number.                                                                  |
-| `templateId`        | `template_id`         | `0`        | Template used; `0` means the built-in one.                                                 |
+| `templateId` | `template_id` | `0` | A template of your own from the templates table; `0` means the built-in document. |
 | `autoAttachEmail`   | `auto_attach_email`   | `true`     | Whether a link to the invoice is added to customer order emails.                           |
-| `paperSize`         | `paper_size`          | `a4`       | Stored size. Only the unused PDF service reads it, so it has no effect on the HTML output. |
+| `paperSize` | `paper_size` | `a4` | Paper size of the PDF, A4 or US Letter. |
 
 ## Admin screens {#admin-screens}
 
@@ -61,7 +61,7 @@ The **Invoices** tab has two sub-tabs:
 | **Invoices** | The invoice list with its filters, generation for an order, viewing and deletion. |
 | **Settings** | A form over the company details, numbering and email settings above.              |
 
-An order meta box exists in the code (`Frontend/OrderHandler.php`, with `admin_post` handlers for generating and viewing) but it is never registered: the module initialises only the email and account handlers. There is no invoice control on the WooCommerce order edit screen in this release.
+The WooCommerce order screen has an invoicing box as well. It lists the documents of the order, opens them, and generates any of the four types.
 
 ## REST API endpoints {#rest-api-endpoints}
 
@@ -69,11 +69,11 @@ All routes are on `aiowc/v1`. "Manage" means `manage_woocommerce` plus a REST no
 
 | Method             | Path                                | Purpose                                                                             | Required args | Permission |
 | ------------------ | ----------------------------------- | ----------------------------------------------------------------------------------- | ------------- | ---------- |
-| POST               | `/invoicing/generate`               | Generate a document for an order; `type` selects invoice or packing slip.           | `order_id`    | Manage     |
+| POST | `/invoicing/generate` | Generate a document for an order; `type` selects invoice, credit note, packing slip or delivery note. | `order_id` | Manage |
 | GET                | `/invoicing/invoices`               | List documents; accepts `page`, `per_page`, `type`, `status`, `order_id`, `search`. | –             | Manage     |
 | GET                | `/invoicing/invoices/{id}`          | Read one document record.                                                           | `id`          | Manage     |
 | DELETE             | `/invoicing/invoices/{id}`          | Delete the record and its stored file.                                              | `id`          | Manage     |
-| GET                | `/invoicing/invoices/{id}/download` | Return the rendered document.                                                       | `id`          | See below  |
+| GET | `/invoicing/invoices/{id}/download` | Return the document: `html`, and `pdf` in base64, or `null` when it opens as a web page. | `id` | See below |
 | GET                | `/invoicing/overview`               | Counts for the admin overview.                                                      | –             | Manage     |
 | GET                | `/invoicing/settings`               | Read the settings above.                                                            | –             | Manage     |
 | PUT / PATCH / POST | `/invoicing/settings`               | Update the settings above.                                                          | –             | Manage     |
@@ -109,7 +109,7 @@ Both are Action Scheduler recurring actions in the `aiowc-invoicing` group.
 | `aiowc_invoice_cleanup`      | Weekly   | Deletes documents older than 365 days. The retention period is fixed in the job, not a setting.        |
 | `aiowc_invoice_number_reset` | Daily    | Once per calendar year, prefixes the invoice prefix with the new year and resets the next number to 1. |
 
-`AutoGenerateJob` exists in the module but is never instantiated or registered, so documents are not generated automatically on an order transition. Generation is a deliberate call to `POST /invoicing/generate`.
+An invoice is generated automatically when an order moves to processing or completed, unless it already has one. This follows the `autoAttachEmail` setting: with it off, invoices are made only when someone asks for them.
 
 ## Entitlement limits {#entitlement-limits}
 

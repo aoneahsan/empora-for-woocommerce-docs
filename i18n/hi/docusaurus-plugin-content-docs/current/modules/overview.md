@@ -156,9 +156,9 @@ Empora अलग-अलग, अपने-आप में पूरे **मॉ�
 | मॉड्यूल | कुंजी |
 | --- | --- |
 | Amazon एफ़िलिएट | `amazon-affiliates` |
-| Google लिस्टिंग और विज्ञापन | `google_listings_ads` |
-| Google शॉपिंग फ़ीड | `google-shopping-feed` |
-| Instagram शॉप इंटीग्रेशन (उन्नत) | `instagram-shop-advanced` |
+| Google Listings & Ads | `google_listings_ads` |
+| Google Shopping फ़ीड | `google-shopping-feed` |
+| Instagram Shop इंटीग्रेशन (उन्नत) | `instagram-shop-advanced` |
 | Klaviyo इंटीग्रेशन | `klaviyo` |
 | लाइव चैट और ग्राहक सहायता | `livechat` |
 | पेमेंट्स हब | `payments_hub` |

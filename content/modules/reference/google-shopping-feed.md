@@ -98,6 +98,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | POST   | `/feeds/mappings`               | Create a mapping.                                 | `manage_woocommerce` | `type`, `local_value`, `mapped_value` |
 | DELETE | `/feeds/mappings/{id}`          | Remove a mapping.                                 | `manage_woocommerce` | `id`                                  |
 | GET    | `/feeds/logs`                   | Past generation and sync runs.                    | `manage_woocommerce` | –                                     |
+| GET / PATCH / PUT / POST | `/feeds/settings` | Read and write the module settings. | `manage_woocommerce` | – |
 
 ## WooCommerce integration {#woocommerce-integration}
 

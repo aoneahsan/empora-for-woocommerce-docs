@@ -94,6 +94,7 @@ Permission: manage.
 | DELETE             | `/popups/{id}`           | Delete a popup                                                  | `id`                 |
 | POST               | `/popups/{id}/ab-test`   | Add an A/B variant                                              | `id`, `variant_name` |
 | GET                | `/popups/{id}/analytics` | Impressions, conversions and variant figures                    | `id`                 |
+| GET / PATCH / PUT / POST | `/popups/settings` | Read and write the module settings | — |
 
 ### Storefront {#storefront}
 

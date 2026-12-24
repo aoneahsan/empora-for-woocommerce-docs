@@ -1,8 +1,8 @@
 ---
 id: social-login
-title: "ソーシャルログイン：Google、Facebook、Apple、X"
+title: "ソーシャルログイン：Google、Facebook、X"
 sidebar_label: "ソーシャルログイン"
-description: "買い物客は Google、Facebook、Apple、X でログインや会員登録ができます。完全な OAuth 2.0 の手順で認証し、アカウントを WordPress ユーザーに連携します。"
+description: "買い物客は、OAuth 2.0 の完全なフローを通じて Google、Facebook、X でログインや会員登録ができ、そのアカウントが WordPress ユーザーに結び付けられます。"
 keywords:
   - woocommerce social login
   - oauth sign in
@@ -12,7 +12,7 @@ format: md
 ---
 ## 概要 {#overview}
 
-ソーシャルログインモジュールを使うと、買い物客はパスワードの代わりに、Google、Facebook、Apple、X（Twitter）でログインや会員登録ができます。OAuth 2.0 の認可コードフローをすべて実行し、その結果の連携を WordPress ユーザーに結び付けて保存し、アクセストークンをバックグラウンドで更新し続けます。
+ソーシャルログインモジュールを使うと、買い物客はパスワードの代わりに、Google、Facebook、X（Twitter）でログインや会員登録ができます。OAuth 2.0 の認可コードフローをすべて実行し、その結果の連携を WordPress ユーザーに結び付けて保存し、アクセストークンをバックグラウンドで更新し続けます。
 
 購入手続きでの会員登録の途中離脱を減らしたいストアに向いています。それぞれのプロバイダーは、先にそのプロバイダーの開発者コンソールで設定する必要があります。使うプロバイダーごとに、クライアント ID とシークレットが必要です。
 
@@ -43,9 +43,6 @@ format: md
 | `enable_facebook` | `false` | Facebook のボタンを表示します。 |
 | `facebook_app_id` | `''` | Meta のアプリ ID。 |
 | `facebook_app_secret` | `''` | Meta のアプリシークレット。暗号化して保存されます。 |
-| `enable_apple` | `false` | Apple のボタンを表示します。 |
-| `apple_client_id` | `''` | Apple の Services ID。 |
-| `apple_team_id` | `''` | Apple の Team ID。暗号化して保存されます。 |
 | `enable_twitter` | `false` | X（Twitter）のボタンを表示します。 |
 | `twitter_api_key` | `''` | X の API キー。 |
 | `twitter_api_secret` | `''` | X の API シークレット。暗号化して保存されます。 |
@@ -53,7 +50,7 @@ format: md
 | `login_redirect_url` | `''` | ログインに成功した買い物客の移動先。 |
 | `register_redirect_url` | `''` | 新しいアカウントが作成された買い物客の移動先。 |
 
-4つのシークレットの項目は書き込みの前に暗号化され、`GET /social-login/settings` では伏せて返されます。
+3つの秘密の項目は、書き込みの前に暗号化され、`GET /social-login/settings` では伏せて返されます。
 
 ## プロバイダー {#providers}
 
@@ -61,10 +58,9 @@ format: md
 | --- | --- | --- |
 | Google | `accounts.google.com/o/oauth2/v2/auth` | `openid email profile` |
 | Facebook | `facebook.com/v18.0/dialog/oauth` | `email,public_profile` |
-| Apple | `appleid.apple.com/auth/authorize` | `name email` |
 | X | `twitter.com/i/oauth2/authorize` | `tweet.read users.read` |
 
-Apple にはプロフィールのエンドポイントがないため、返された `id_token` からプロフィールを取り出します。X では PKCE を使い、コードベリファイアは、state の値をキーとする10分間の transient に保存されます。
+X では PKCE を使い、コードベリファイアは、state の値をキーとする10分間の transient に保存されます。
 
 どの手順でも、32文字の `state` を生成し、プロバイダーとともに transient に保存します。state がない場合、期限切れの場合、または別のプロバイダーのものである場合、コールバックは拒否されます。
 
@@ -84,7 +80,7 @@ Apple にはプロフィールのエンドポイントがないため、返さ�
 
 - **OAuth コールバック**：各プロバイダーのコンソールに貼り付けるコールバック URL。コピーボタンと、連携済みのアカウントの数が付きます。
 - **ボタンと移動先**：ボタンのスタイルと、ログイン後および会員登録後の移動先。
-- **プロバイダーごとに1つのカード**：Google、Facebook、Apple、X。それぞれに有効にするスイッチと、認証情報の入力欄があります。
+- **プロバイダーごとに1つのカード**：Google、Facebook、X。それぞれに有効にするスイッチと、認証情報の入力欄があります。
 
 `GET /social-login/settings` と `PUT /social-login/settings` を呼び出します。
 
@@ -140,10 +136,10 @@ Apple にはプロフィールのエンドポイントがないため、返さ�
 
 ## ヘルスチェック {#health-check}
 
-テーブルが見つからない場合、または4つのプロバイダーがどれも有効でない場合は、警告を報告します。それ以外の場合は、正常に動作していると報告します。
+テーブルが見つからない場合、または3つのプロバイダーがどれも有効でない場合は、警告を報告します。それ以外の場合は、正常に動作していると報告します。
 
 ## 既知の制限 {#known-gaps}
 
-- **Apple のトークン交換では、誤った認証情報が送信されます。** `OAuthService::getClientSecret()` は、Apple に `apple_team_id` を対応付け、`client_secret` として送信します。Apple が求めるのは、`.p8` の秘密鍵、その鍵の ID、Team ID から作成した署名付きの JWT です。モジュールにはその入力欄がなく、生成もしないため、現在のコードでは Apple の交換は成功しません（`includes/Modules/SocialLogin/Service/OAuthService.php` の `getClientSecret()`）。
+- **Apple でのログインはありません。** 署名付きのトークンが必要ですが、モジュールはそれを作成しません。
 - 誰が何を連携しているかを確認できる管理画面はありません。`GET /social-login/accounts` の対象は呼び出し元だけで、設定の応答に含まれるのはプロバイダーごとの件数だけです。
-- 4つのプロバイダーのシークレットは、暗号化して保存されます。`GET /social-login/settings` では、それぞれを空にし、横に `<field>_set` という真偽値を追加します。そのため、画面はシークレットを受け取らずに、設定済みかどうかを表示できます。連携済みのアカウントの読み取りでも、保存済みのアクセストークンとリフレッシュトークンが同様に取り除かれます。
+- 3つのプロバイダーのシークレットは、暗号化して保存されます。`GET /social-login/settings` では、それぞれを空にし、横に `<field>_set` という真偽値を追加します。そのため、画面はシークレットを受け取らずに、設定済みかどうかを表示できます。連携済みのアカウントの読み取りでも、保存済みのアクセストークンとリフレッシュトークンが同様に取り除かれます。

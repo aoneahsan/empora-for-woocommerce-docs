@@ -100,6 +100,7 @@ Todas las rutas están en `aiowc/v1` y responden con la estructura `{ success, d
 | POST | `/addons` | Crear un complemento, con sus opciones. | `manage_woocommerce` | `name`, `label`, `field_type` |
 | PATCH | `/addons/{id}` | Actualizar un complemento. | `manage_woocommerce` | – |
 | DELETE | `/addons/{id}` | Borrar un complemento. | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/addons/settings` | Leer y escribir los ajustes del módulo. | `manage_woocommerce` | – |
 | GET | `/addons/for-product/{product_id}` | Los complementos que se aplican a un producto. | Pública, con límite de solicitudes | – |
 | POST | `/addons/calculate-price` | Calcular el precio de una selección sin tocar el carrito. | Pública, con límite de solicitudes | `product_id`, `selections` |
 | POST | `/addons/upload` | Subir un archivo para un complemento de tipo archivo. | Comprobación de subida | – |

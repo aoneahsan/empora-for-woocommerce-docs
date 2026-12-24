@@ -84,6 +84,7 @@ format: md
 | POST | `/gift-cards-advanced/send` | カードを受取人に送ります。 | 送信用の確認 | `card_id` |
 | GET | `/gift-cards-advanced/designs` | 利用できるデザイン。 | 公開、レート制限あり | – |
 | POST | `/gift-cards-advanced/designs` | デザインを作成します。 | `manage_woocommerce` | `name` |
+| GET / PATCH / PUT / POST | `/gift-cards-advanced/settings` | モジュールの設定を読み書きします。 | `manage_woocommerce` | – |
 | GET | `/gift-cards-advanced/{code}/balance` | コードの残高を確認します。 | 公開、レート制限あり | – |
 | POST | `/gift-cards-advanced/{code}/apply` | コードをカートに適用します。 | nonce、レート制限あり | – |
 

@@ -84,6 +84,7 @@ format: md
 | POST | `/gift-cards-advanced/send` | कार्ड पाने वाले को भेजना। | भेजने की जांच | `card_id` |
 | GET | `/gift-cards-advanced/designs` | उपलब्ध डिज़ाइन। | सार्वजनिक, रेट लिमिट के साथ | – |
 | POST | `/gift-cards-advanced/designs` | डिज़ाइन बनाना। | `manage_woocommerce` | `name` |
+| GET / PATCH / PUT / POST | `/gift-cards-advanced/settings` | मॉड्यूल की सेटिंग्स पढ़ना और लिखना। | `manage_woocommerce` | – |
 | GET | `/gift-cards-advanced/{code}/balance` | कोड का बैलेंस देखना। | सार्वजनिक, रेट लिमिट के साथ | – |
 | POST | `/gift-cards-advanced/{code}/apply` | कोड कार्ट पर लगाना। | Nonce, रेट लिमिट के साथ | – |
 

@@ -80,6 +80,7 @@ format: md
 | DELETE | `/popups/{id}` | ポップアップを削除します | `id` |
 | POST | `/popups/{id}/ab-test` | A/B テストのバリエーションを追加します | `id`、`variant_name` |
 | GET | `/popups/{id}/analytics` | 表示回数、成約数、バリエーションごとの数値 | `id` |
+| GET / PATCH / PUT / POST | `/popups/settings` | モジュールの設定を読み書きします。 | — |
 
 ### ストアフロント {#storefront}
 

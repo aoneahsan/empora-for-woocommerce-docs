@@ -36,8 +36,7 @@ Los hooks se registran solo cuando `aiowc_module_enabled_quotes` es verdadero y 
 
 ## Qué hace el código {#what-the-code-does}
 
-- Una lista de cotización por visitante, que funciona con tres acciones de admin-ajax registradas tanto para los
-  visitantes con sesión iniciada como para los que no la tienen.
+- Una lista de cotización por visitante, que se guarda mediante rutas REST que funcionan con o sin la sesión iniciada.
 - Un botón **Agregar a la cotización** que se muestra después del botón de agregar al carrito, en la página individual
   del producto y en el listado de la tienda.
 - Solicitudes de cotización con el correo, el nombre, el teléfono, la empresa y las notas del cliente, además de los
@@ -138,11 +137,12 @@ Permiso: administrar.
 
 ### Lista de cotización {#basket}
 
-| Hook | Efecto |
+| Método y ruta | Efecto |
 | --- | --- |
-| `wp_ajax_aiowc_add_to_quote_basket` / `wp_ajax_nopriv_…` | Agrega un artículo a la lista |
-| `wp_ajax_aiowc_remove_from_quote_basket` / `wp_ajax_nopriv_…` | Quita un artículo |
-| `wp_ajax_aiowc_update_quote_basket` / `wp_ajax_nopriv_…` | Actualiza las cantidades |
+| `POST /quotes/basket/items` | Agrega un artículo a la lista |
+| `DELETE /quotes/basket/items/{key}` | Quita un artículo |
+| `PUT /quotes/basket/items` | Actualiza las cantidades |
+| `POST /quotes/basket/submit` | Envía la lista como solicitud de cotización |
 
 ### Shortcode {#shortcode}
 

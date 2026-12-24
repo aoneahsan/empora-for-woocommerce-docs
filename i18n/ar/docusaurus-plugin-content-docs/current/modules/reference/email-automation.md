@@ -63,14 +63,12 @@ format: md
 
 ### استرداد السلات المتروكة {#abandoned-cart-recovery}
 
-- اكتشاف تلقائي للسلات (بعد 60 دقيقة فأكثر من عدم النشاط)
-- تتبع السلات بالجلسة والمستخدم والبريد الإلكتروني
+- تأتي السلال من وحدة [استرداد السلات المتروكة](/modules/reference/abandoned-cart)، التي لا تحتفظ بها إلا بموافقة المتسوق
 - مشغّلات لمسارات عمل الاسترداد
 - تتبع حالة الاسترداد
 
 ### المهام في الخلفية {#background-jobs}
 
-- `aiowc_ea_detect_abandoned_carts`: كل 15 دقيقة
 - `aiowc_ea_run_workflow_action`: تنفيذ الإجراءات المؤجلة
 - `aiowc_ea_cleanup_logs`: تنظيف يومي للسجلات (احتفاظ لمدة 30 يومًا)
 
@@ -82,8 +80,9 @@ format: md
 | `aiowc_email_templates` | محتوى قوالب البريد الإلكتروني |
 | `aiowc_workflows` | تعريفات مسارات العمل |
 | `aiowc_workflow_logs` | سجل التنفيذ |
-| `aiowc_abandoned_carts` | تتبع السلات |
+| `aiowc_ea_abandoned_carts` | تتبع السلات |
 | `aiowc_workflow_executions` | تتبع منع التكرار (idempotency) |
+| `aiowc_ea_suppressions` | العناوين التي ألغت الاشتراك |
 
 ## واجهة الإدارة {#admin-ui}
 
@@ -113,43 +112,20 @@ format: md
 | POST | ⁦`/email-automation/send-test`⁩ | إرسال رسالة تجريبية |
 | GET | ⁦`/email-automation/diagnostics`⁩ | فحوص السلامة |
 | POST | ⁦`/email-automation/cleanup`⁩ | تنظيف يدوي |
+| GET/PUT | ⁦`/email-automation/settings`⁩ | قراءة إعدادات الوحدة وكتابتها |
+| GET | ⁦`/email-automation/triggers`, `/rules`, `/actions`, `/placeholders`⁩ | ما يمكن أن يعرضه منشئ سير العمل |
 
 ## بنية الملفات {#file-structure}
 
 ```
 includes/Modules/EmailAutomation/
 ├── EmailAutomationModule.php
-├── Schema/DatabaseSchema.php
-├── DTO/
-│   ├── BrandProfile.php
-│   ├── EmailTemplate.php
-│   ├── Workflow.php
-│   ├── WorkflowAction.php
-│   ├── WorkflowRule.php
-│   └── WorkflowLog.php
-├── Repository/
-│   ├── BrandProfileRepository.php
-│   ├── EmailTemplateRepository.php
-│   ├── WorkflowRepository.php
-│   ├── WorkflowLogRepository.php
-│   └── AbandonedCartRepository.php
-├── Service/
-│   ├── EmailRenderer.php
-│   ├── TemplateOverrideService.php
-│   ├── PlaceholderResolver.php
-│   ├── TriggerRegistry.php
-│   ├── RuleEvaluator.php
-│   ├── ActionExecutor.php
-│   ├── WorkflowEngine.php
-│   ├── IdempotencyService.php
-│   ├── AbandonedCartDetector.php
-│   └── DiagnosticsService.php
-├── Rest/EmailAutomationRest.php
-├── Frontend/EmailPreviewHandler.php
-└── Jobs/
-    ├── AbandonedCartDetectorJob.php
-    ├── WorkflowRunnerJob.php
-    └── LogCleanupJob.php
+├── Schema/          tables and the default templates
+├── DTO/             BrandProfile, EmailTemplate, Workflow, WorkflowLog
+├── Repository/      brand profile, templates, workflows, logs
+├── Service/         rendering, placeholders, triggers, rules, actions, engine
+├── Rest/            routes and their endpoints
+└── Jobs/            WorkflowRunnerJob, LogCleanupJob
 ```
 
 ## أحداث المراقبة {#observability-events}

@@ -71,6 +71,7 @@ format: md
 | GET | `/abandoned-carts/{id}` | 1つのカートを取得します。 | `id` |
 | POST | `/abandoned-carts/capture` | 購入手続きから、カートとメールアドレスを記録します。 | `email` |
 | GET | `/abandoned-carts/overview` | 管理画面の概要に表示する件数。 | – |
+| GET / POST | `/abandoned-carts/unsubscribe` | 署名付きのメールリンクにあるアドレスへのリマインダーを停止します。公開、レート制限あり。 | `e`, `t` |
 | GET | `/abandoned-carts/stats` | 回復の統計。 | – |
 | GET | `/abandoned-carts/settings` | 上記の設定を取得します。 | – |
 | PUT / PATCH / POST | `/abandoned-carts/settings` | 上記の設定を更新します。 | – |

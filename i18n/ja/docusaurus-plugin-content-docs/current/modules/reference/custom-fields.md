@@ -77,6 +77,7 @@ WooCommerce に入力欄のないデータをカタログで扱うストアに�
 | PATCH | `/custom-fields/{id}` | 項目の定義を更新します。 | `manage_woocommerce` | `id` |
 | DELETE | `/custom-fields/{id}` | 項目の定義とその値を削除します。 | `manage_woocommerce` | – |
 | POST | `/custom-fields/bulk` | 複数の定義に同じ操作をまとめて適用します。 | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/custom-fields/settings` | モジュールの設定を読み書きします。 | `manage_woocommerce` | – |
 | GET | `/products/{id}/fields` | 1つの商品の項目の値。 | 公開、レート制限あり | `id` |
 | PUT | `/products/{id}/fields` | 1つの商品の項目の値を書き込みます。 | `edit_products` | `id` |
 

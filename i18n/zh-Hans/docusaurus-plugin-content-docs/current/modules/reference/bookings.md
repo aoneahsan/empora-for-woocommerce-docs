@@ -119,6 +119,7 @@ format: md
 | POST | `/bookings/{id}/no-show` | 标记顾客未到场。 |
 | POST | `/bookings/{id}/reschedule` | 改期。 |
 | GET | `/bookings/{id}/logs` | 状态变更历史。 |
+| GET | `/bookings/diagnostics` | 模块自身的健康详情。 |
 | POST | `/bookings/bulk/confirm` / `/bulk/cancel` | 同时处理多个预订。 |
 | GET | `/bookings/export` | 导出预订。 |
 | GET / POST / PUT / PATCH | `/bookings/settings` | 读取设置包；只写入请求中发送的键。 |

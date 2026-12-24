@@ -99,6 +99,7 @@ format: md
 | PUT, PATCH, POST | `/pricing-rules/{id}` | 更新规则。 | `manage_woocommerce` | `id` |
 | DELETE | `/pricing-rules/{id}` | 删除规则。 | `manage_woocommerce` | `id` |
 | GET | `/pricing-rules/{id}/usage` | 规则应用过多少次。 | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | `/pricing-rules/settings` | 读取和写入模块设置。 | `manage_woocommerce` | – |
 | POST | `/pricing-rules/calculate` | 按当前规则计算商品价格。 | 公开，有速率限制 | `product_id` |
 
 `/calculate` 是公开的，有速率限制，这样顾客更改数量时，商品页面就能实时显示阶梯价格。

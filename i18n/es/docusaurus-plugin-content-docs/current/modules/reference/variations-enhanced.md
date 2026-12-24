@@ -87,6 +87,7 @@ Todas las rutas están en `aiowc/v1` y responden con la estructura `{ success, d
 | POST | `/variations/swatches` | Crear una muestra. | `manage_woocommerce` | `attribute_slug`, `term_id`, `swatch_type` |
 | PATCH | `/variations/swatches/{id}` | Actualizar una muestra. | `manage_woocommerce` | `id` |
 | DELETE | `/variations/swatches/{id}` | Borrar una muestra. | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | `/variations/settings` | Leer y escribir los ajustes del módulo. | `manage_woocommerce` | – |
 
 Las dos rutas de escritura de datos de variación requieren `edit_products` en lugar de `manage_woocommerce`, así que un gestor de la tienda o un editor que pueda editar productos puede usarlas.
 

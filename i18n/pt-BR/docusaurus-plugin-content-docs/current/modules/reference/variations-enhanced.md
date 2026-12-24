@@ -87,6 +87,7 @@ Todas as rotas ficam em `aiowc/v1` e respondem com o envelope `{ success, data, 
 | POST | `/variations/swatches` | Cria uma amostra. | `manage_woocommerce` | `attribute_slug`, `term_id`, `swatch_type` |
 | PATCH | `/variations/swatches/{id}` | Atualiza uma amostra. | `manage_woocommerce` | `id` |
 | DELETE | `/variations/swatches/{id}` | Exclui uma amostra. | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | `/variations/settings` | Lê e grava as configurações do módulo. | `manage_woocommerce` | – |
 
 As duas rotas de gravação dos dados das variações exigem `edit_products`, e não `manage_woocommerce`, então um gerente de loja ou um editor com permissão para editar produtos pode usá-las.
 

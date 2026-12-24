@@ -130,6 +130,7 @@ format: md
 | PATCH / PUT / POST | `/rentals/{id}` | किराया अपडेट करना। | `manage_woocommerce` | `id` |
 | POST | `/rentals/{id}/return` | वापसी दर्ज करना। | `manage_woocommerce` | `id`, `return_date` |
 | POST | `/rentals/{id}/cancel` | किराया रद्द करना। | `manage_woocommerce` | `id` |
+| POST | `/rentals/quote` | चुनी गई तारीखों का किराया निकालना; सार्वजनिक, अनुरोधों की सीमा के साथ। | सार्वजनिक, अनुरोधों की सीमा के साथ | `product_id`, `start`, `end`, `period` |
 | GET | `/rentals/overview` | गिनती और कुल आंकड़े। | `manage_woocommerce` | – |
 | GET / POST | `/rentals/products/{product_id}/periods` | प्रोडक्ट की किराया अवधियां पढ़ना और रखना। | `manage_woocommerce` | लिखते समय `product_id`, `periods` |
 | POST / DELETE | `/rentals/products/{product_id}/block-dates` | तारीखें बंद करना और खोलना। | `manage_woocommerce` | `product_id`, `start_date`, `end_date` |

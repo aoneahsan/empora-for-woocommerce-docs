@@ -16,7 +16,7 @@ Payments Hub adds a **buy-now-pay-later** payment gateway to WooCommerce. At che
 
 Around the gateway sit the parts a BNPL offer needs: **eligibility rules** deciding who is offered it, **promotional messaging** shown on the product page and in the cart so the option is visible before checkout, and a log of every event against a plan.
 
-🔴 **Read the *Taking payment* section below before enabling this on a live store.** The plan scheduling is complete; the charging of instalments after the first is not, and the module ships with test mode on.
+🔴 **Read the _Taking payment_ section below before enabling this on a live store.** The plan scheduling is complete. Charging the instalments after the first needs a payment handler of your own, and the module ships with test mode on.
 
 ## Availability {#availability}
 
@@ -67,9 +67,7 @@ This is the part to understand before going live.
 
 1. **Test mode — the default.** `testMode` ships as `true`, and in test mode every charge returns success immediately with a generated `test_…` identifier. Nothing is sent to a gateway.
 2. **A filter handles it.** `aiowc_bnpl_process_gateway_payment` is the real integration point. A store that implements this filter can charge the stored token through its own gateway and return the result, and that result is used.
-3. 🔴 **No filter, test mode off — the fallback.** The module checks that the order's gateway exists and supports tokenization, then **adds an order note, generates a synthetic transaction id, fires `aiowc_bnpl_installment_charged`, and returns success.** It does **not** call the gateway. The instalment is marked `paid`, the count advances, and the plan eventually completes — **with no money taken after the first payment.**
-
-The source is candid about this: the charge path is commented as simulated.
+3. **No filter, test mode off.** The charge is refused. The order gets a note saying the instalment was not charged, the failure is logged, and the instalment stays unpaid.
 
 **What the module does do correctly around that gap** is worth stating, because it means the missing piece is genuinely the charge call and not the surrounding design. The stored payment token is looked up from order meta, resolved through `WC_Payment_Tokens`, and **checked to belong to the order's own customer** before use — so the token handling is sound. The gateway is checked for tokenization support. The plumbing is there; the call that moves money is not.
 
@@ -136,7 +134,7 @@ They run on Action Scheduler, and the batch job scheduling one action per instal
 
 | Hook                                     | Purpose                                                                   |
 | ---------------------------------------- | --------------------------------------------------------------------------- |
-| `aiowc_bnpl_process_gateway_payment`     | 🔴 **Filter — the integration point that actually charges an instalment.** Return a result array to take payment; return `null` and the module falls through to the no-op path described above. |
+| `aiowc_bnpl_process_gateway_payment` | 🔴 **Filter — the integration point that actually charges an instalment.** Return a result array to take payment; return `null` and the charge is refused. |
 | `aiowc_bnpl_installment_charged`         | An instalment was recorded as charged.                                     |
 | `aiowc_bnpl_plan_defaulted`              | A plan defaulted.                                                          |
 
@@ -150,7 +148,7 @@ The module's diagnostics route reports its configuration state, including whethe
 
 ## Known gaps {#known-gaps}
 
-- 🔴 **Instalments after the first are not actually charged out of the box.** With `testMode` on — the default — every charge is a simulated success. With test mode off and no `aiowc_bnpl_process_gateway_payment` filter implemented, the module writes an order note, invents a transaction id and marks the instalment paid **without calling the gateway**. A store must implement that filter before offering instalments for real money.
+- 🔴 **Instalments after the first are not charged out of the box.** With `testMode` on, the default, every charge is a simulated success. With test mode off and no `aiowc_bnpl_process_gateway_payment` filter, the charge is refused and the instalment stays unpaid. A store must implement that filter before offering instalments for real money.
 - The module offers instalments but does not perform a credit assessment; eligibility is the store's own rules on order value and customer, not an affordability check. That has regulatory implications for consumer credit in many jurisdictions, and they are the store's to resolve.
 - The gateway is registered with WooCommerce before the enabled check, so it can appear in WooCommerce's payment settings list while the module itself is off.
 - The overdue path marks a plan `defaulted`; nothing collects the outstanding balance or reverses the order.

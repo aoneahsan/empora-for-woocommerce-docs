@@ -86,6 +86,8 @@ format: md
 | GET | `/store-credit/users/{user_id}` | एक ग्राहक का वॉलेट, एडमिनिस्ट्रेटर के पढ़ने के लिए। |
 | POST | `/store-credit/adjust` | एक ग्राहक का बैलेंस बदलना। |
 | POST | `/store-credit/bulk-adjust` | एक साथ कई ग्राहकों का बैलेंस बदलना। |
+| GET | `/store-credit/reconciliation` | बहीखाते से मेल न खाने वाले बैलेंस। |
+| POST | `/store-credit/orders/{id}/return-overpayment` | ऑर्डर की कुल रकम से ज़्यादा लिया गया क्रेडिट लौटाना। |
 | GET | `/store-credit/recent-transactions` | सभी ग्राहकों की सबसे हाल की बही-खाता एंट्री। |
 | GET | `/store-credit/settings` | सेटिंग्स पढ़ना। |
 | PUT / PATCH / POST | `/store-credit/settings` | सेटिंग्स अपडेट करना। |

@@ -62,6 +62,7 @@ format: md
 | PUT | `/inventory/locations/{id}` | 更新一个地点。 | `id` |
 | DELETE | `/inventory/locations/{id}` | 删除一个地点。 | `id` |
 | GET | `/inventory/logs` | 审计日志；接受 `product_id`、`location_id`、`change_type`、`start_date`、`end_date`、`limit`、`offset`。 | – |
+| POST | `/inventory/sync` | 立即运行库存同步。 | – |
 | GET | `/inventory/low-stock` | 库存等于或低于某个阈值的商品；接受 `threshold`、`limit`。 | – |
 | POST | `/inventory/products/{product_id}/adjust` | 调整库存；接受 `reason` 和 `location_id`。 | `product_id`、`quantity` |
 | GET | `/inventory/products/{product_id}/history` | 单个商品的库存历史；接受 `limit`。 | `product_id` |

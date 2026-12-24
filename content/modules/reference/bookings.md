@@ -119,6 +119,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | POST   | `/bookings/{id}/no-show`            | Mark the customer as not having arrived.     |
 | POST   | `/bookings/{id}/reschedule`         | Move it.                                     |
 | GET    | `/bookings/{id}/logs`               | Its transition history.                      |
+| GET | `/bookings/diagnostics` | The module’s own health detail. |
 | POST   | `/bookings/bulk/confirm` / `/bulk/cancel` | Act on several at once.                |
 | GET    | `/bookings/export`                  | Export bookings.                             |
 | GET / POST / PUT / PATCH | `/bookings/settings`  | Read the settings bundle; write only the keys sent. |

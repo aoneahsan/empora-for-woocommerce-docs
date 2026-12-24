@@ -36,7 +36,7 @@ Enabling the module creates the four tables below and schedules the three jobs.
 
 ## Settings {#settings}
 
-This module declares no `DEFAULTS` constant. Its settings are read and written through `GET`/`PUT /rewards/settings` rather than being declared in the module class, so the admin screen is the place they are defined.
+The defaults are declared in `Service/RewardsSettings.php`: one point per unit of currency, and points that expire after 365 days, among others. The admin screen reads and writes them through `GET`/`PUT /rewards/settings`.
 
 ## Earning {#earning}
 
@@ -93,6 +93,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET               | `/rewards/customers`                     | Customers and their balances.               |
 | GET               | `/rewards/customers/{id}`                | One customer.                               |
 | GET               | `/rewards/customers/{id}/transactions`   | That customer's ledger.                     |
+| POST | `/rewards/customers/{id}/recalculate` | Recalculate one customer’s balance now. |
 | POST              | `/rewards/customers/{id}/adjust`         | Add or remove points (`points`).            |
 | GET               | `/rewards/top-earners`                   | The highest balances.                       |
 | GET               | `/rewards/activity`                      | Recent movements across all customers.      |
@@ -102,6 +103,8 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET / PATCH / PUT / POST / DELETE | `/rewards/tiers/{id}`    | Manage one tier.                            |
 | GET               | `/rewards/tiers/distribution`            | How customers are spread across tiers.      |
 | GET               | `/rewards/diagnostics`                   | The module's own health detail.             |
+| POST | `/rewards/diagnostics/recalculate` | Recalculate every balance now. |
+| POST | `/rewards/diagnostics/expire` | Expire the points that are due now. |
 | GET / PATCH / PUT / POST | `/rewards/settings`               | Read and write the settings.                |
 
 ### Customer routes {#customer-routes}
@@ -176,8 +179,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 
 ## Known gaps {#known-gaps}
 
-- **The per-customer balance is a cached total reconciled weekly.** Between reconciliations it is what the cart and the customer see, so a balance that drifts stays wrong for up to a week unless the recalculation is triggered sooner. There is no admin control to run it on demand.
+- **The per-customer balance is a cached total reconciled weekly.** Between reconciliations it is what the cart and the customer see. An administrator can recalculate one customer, or everyone, at any time.
 - **A referral bonus event is fired but the module has no referral mechanism of its own** — `aiowc_rp_referral_bonus_awarded` exists for something else to call, so referral points depend on another module or on custom code supplying the referral.
-- Settings are not declared as defaults on the module, so there is no single place in the code stating what they are and what they default to.
 - Tier assignment is stored on the balance row, so it is refreshed on the same cadence as the balance rather than the instant a threshold is crossed.
 - Points are a discount at the cart; there is no way to spend them on a specific product or to convert them into store credit.

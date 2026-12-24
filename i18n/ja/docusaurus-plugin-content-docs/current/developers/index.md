@@ -2,7 +2,7 @@
 id: index
 title: 開発者向けの Empora
 sidebar_label: 概要
-description: スクリプト、Claude や ChatGPT、ご自身のサーバーから、Empora のライセンス、サイトの有効化、プラン、ストアの接続にアクセスできます。アカウントは2段階認証ログインで守られます。
+description: "Empora のライセンス、有効化したサイト、プラン、ストア接続に、スクリプト、Claude や ChatGPT、ご自身のサーバーからアクセスできます。2段階認証ログインにも対応しています。"
 slug: /developers
 sidebar_position: 1
 keywords:

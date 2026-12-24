@@ -158,7 +158,7 @@ Porte-monnaie et Avoir boutique sont deux registres distincts, et non deux versi
 | Affiliation Amazon | `amazon-affiliates` |
 | Google Listings & Ads | `google_listings_ads` |
 | Flux Google Shopping | `google-shopping-feed` |
-| Intégration Instagram Shop (avancé) | `instagram-shop-advanced` |
+| Intégration Instagram Shop (avancée) | `instagram-shop-advanced` |
 | Intégration Klaviyo | `klaviyo` |
 | Chat en direct et service client | `livechat` |
 | Centre de paiements | `payments_hub` |

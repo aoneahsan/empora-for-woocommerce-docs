@@ -56,7 +56,7 @@ Las asignaciones vinculan un producto de WooCommerce con un ID de artículo y un
 
 `POST /square/webhook` es una ruta pública, con límite de solicitudes, que recibe las notificaciones de Square y tiene su propio par de rutas de ajustes para configurarla. Es lo que convierte un reflejo programado en uno casi en tiempo real: una venta registrada en una terminal de Square puede descontar stock de WooCommerce sin esperar a la próxima ejecución.
 
-Las notificaciones entrantes se autentican con una **firma HMAC-SHA256** en el encabezado `x-square-hmacsha256-signature`, que se comprueba contra una clave de firma de los ajustes del webhook. 🔴 **Cuando no hay ninguna clave de firma configurada, la comprobación se omite**: el código lo trata como una comodidad para el desarrollo. Configure la clave de firma como parte de la configuración del webhook; vea las limitaciones más abajo.
+Las notificaciones entrantes se autentican con una **firma HMAC-SHA256** en el encabezado `x-square-hmacsha256-signature`, que se comprueba contra una clave de firma de los ajustes del webhook. **Si no hay ninguna clave de firma guardada, se rechazan todas las notificaciones** y queda una advertencia en el registro, así que guarde la clave al configurar el webhook.
 
 ## Pantalla de administración {#admin-screen}
 
@@ -132,4 +132,3 @@ La ruta de diagnóstico informa el estado del propio módulo (conexión, tokens,
 - **Se necesitan una cuenta de Square y una aplicación OAuth**, y el plugin no incluye ninguna, así que el módulo no hace nada hasta que una tienda completa esa configuración del lado de Square.
 - Solo se sincroniza una ubicación a la vez, así que una cadena con varias ubicaciones de Square refleja una de ellas en WooCommerce, no el total combinado.
 - La sincronización del inventario depende de que se ejecute la tarea de renovación de tokens. Si WP-Cron no se dispara, el token vence y la sincronización se detiene, y eso se informa como un fallo de sincronización y no como un vencimiento.
-- 🔴 **El webhook omite la validación de la firma cuando no hay ninguna clave de firma configurada.** La ruta es pública, así que, sin la clave, acepta cualquier solicitud que le llegue y la trata como una notificación de Square, lo que provoca cambios en el inventario. Definir la clave de firma no es un refuerzo de seguridad opcional: es parte de activar el webhook.

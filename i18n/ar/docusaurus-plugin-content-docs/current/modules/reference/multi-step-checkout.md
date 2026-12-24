@@ -75,6 +75,7 @@ format: md
 | POST | ⁦`/checkout/steps/fields`⁩ | إنشاء حقل خطوة. | `manage_woocommerce` | – |
 | PATCH | ⁦`/checkout/steps/fields/{id}`⁩ | تحديث حقل خطوة. | `manage_woocommerce` | `id` |
 | DELETE | ⁦`/checkout/steps/fields/{id}`⁩ | حذف حقل خطوة. | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | ⁦`/checkout/steps/settings`⁩ | قراءة إعدادات الوحدة وكتابتها. | `manage_woocommerce` | – |
 | POST | ⁦`/checkout/save-step`⁩ | حفظ تقدّم العميل عند خطوة. | nonce، بحد لعدد الطلبات | – |
 | POST | ⁦`/checkout/validate-step`⁩ | التحقق من خطوة واحدة دون إرسال الطلب. | nonce، بحد لعدد الطلبات | – |
 | GET | ⁦`/checkout/restore`⁩ | استعادة خطوة جلسة محفوظة وبياناتها. | عامة، بحد لعدد الطلبات | – |

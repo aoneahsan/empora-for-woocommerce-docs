@@ -119,6 +119,7 @@ format: md
 | POST | ⁦`/bookings/{id}/no-show`⁩ | وسم العميل بأنه لم يحضر. |
 | POST | ⁦`/bookings/{id}/reschedule`⁩ | نقله إلى موعد آخر. |
 | GET | ⁦`/bookings/{id}/logs`⁩ | سجل انتقالاته. |
+| GET | ⁦`/bookings/diagnostics`⁩ | تفاصيل سلامة الوحدة نفسها. |
 | POST | ⁦`/bookings/bulk/confirm` / `/bulk/cancel`⁩ | تنفيذ إجراء على عدة حجوزات دفعة واحدة. |
 | GET | ⁦`/bookings/export`⁩ | تصدير الحجوزات. |
 | GET / POST / PUT / PATCH | ⁦`/bookings/settings`⁩ | قراءة مجموعة الإعدادات، وكتابة المفاتيح المرسلة فقط. |

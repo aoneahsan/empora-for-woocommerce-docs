@@ -119,6 +119,7 @@ format: md
 | POST | `/bookings/{id}/no-show` | दर्ज करना कि ग्राहक नहीं आया। |
 | POST | `/bookings/{id}/reschedule` | उसका समय बदलना। |
 | GET | `/bookings/{id}/logs` | उसकी स्थिति बदलने का इतिहास। |
+| GET | `/bookings/diagnostics` | मॉड्यूल की अपनी सेहत का ब्योरा। |
 | POST | `/bookings/bulk/confirm` / `/bulk/cancel` | एक साथ कई पर एक्शन लगाना। |
 | GET | `/bookings/export` | बुकिंग एक्सपोर्ट करना। |
 | GET / POST / PUT / PATCH | `/bookings/settings` | सेटिंग्स का समूह पढ़ना; सिर्फ़ भेजी गई कुंजियां लिखना। |

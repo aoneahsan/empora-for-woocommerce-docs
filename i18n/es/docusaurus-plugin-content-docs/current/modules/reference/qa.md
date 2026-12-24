@@ -51,15 +51,12 @@ Se leen con `ModuleSettings` y el prefijo `aiowc_qa_`; los valores predeterminad
 | `require_approval` | `true` | Si las preguntas y respuestas nuevas empiezan como pendientes | Sí: los servicios de preguntas y de respuestas |
 | `notify_admin` | `true` | Si a la tienda se le envía un correo sobre la actividad nueva | Sí: el servicio de avisos |
 | `enable_shortcode` | `true` | Si `[aiowc_qa]` se registra o no | Sí: se comprueba antes de `add_shortcode` |
-| `enable_voting` | `true` | Pensado para desactivar la votación | **No**: la clave está declarada, pero nunca se lee, así que la votación siempre está disponible |
+| `enable_voting` | `true` | Si se puede votar en las respuestas | Sí: desactivado, la ruta de votos responde 403 |
 
 Los ajustes se pueden editar desde la pestaña **Ajustes** de la pantalla Preguntas y respuestas, con `GET` y
 `PATCH`/`POST`/`PUT` en `/qa/settings` (solo administradores). ⚠️ Una versión anterior de esta página decía que no
 había ningún endpoint y que los valores solo se podían cambiar en la fila de opciones; esa ruta se agregó el 14 de
 septiembre de 2026.
-
-🔴 **Una ruta no es lo mismo que un efecto.** `enable_voting`, de arriba, sigue declarado y nada lo lee, así que
-apagarlo en el formulario nuevo cambia el valor guardado, pero no el comportamiento. Eso se sigue por separado.
 
 ## Pantalla de administración {#admin-screen}
 

@@ -49,7 +49,7 @@ format: md
 
 ## 设置 {#settings}
 
-这个模块没有 `DEFAULTS` 常量。它的设置通过 `GET`/`PUT /gift-cards/settings` 读写，由模块自己的设置处理逻辑保存，而不是在模块类中声明为常量。
+默认值在模块的 `SettingsShape` 类中声明，例如：代码以 `GC` 开头，长度为 16 个字符，礼品卡在 365 天后过期。管理界面通过 `GET`/`PUT /gift-cards/settings` 读写这些值，模块不认识的键会被拒绝。
 
 ## 礼品卡 {#the-card}
 
@@ -78,12 +78,7 @@ format: md
 
 礼品卡可以按已保存的设计渲染成 PDF 代金券。PDF 由 **Dompdf** 生成，它随插件一起提供；如果网站恰好装有 TCPDF，则改用 TCPDF。
 
-代金券上的二维码按以下顺序，由第一个可用的库生成：先是 `chillerlan/php-qrcode`，然后是 `endroid/qr-code`；两者都未安装时，会退而使用 **Google Charts 图片 URL**。
-
-🔴 **插件不附带这两个二维码库中的任何一个**，因此在默认安装中，实际运行的就是这个后备方案。由此带来两个后果，而且都很重要：
-
-- 代金券的二维码图片从**第三方 Google 端点**加载，而兑换 URL（其中包含礼品卡卡码）会放在该请求的查询字符串中。把礼品卡卡码当作持有者令牌看待的人，应当考虑到这一点。
-- 这个端点是 Google 的旧版 Image Charts 服务。需要二维码稳定可靠的商店，应当安装两个二维码库中的一个，这样模块就会在本地生成图片。
+礼券上的二维码由插件自带的 `chillerlan/php-qrcode` 在您自己的服务器上绘制。整个过程不调用任何外部服务，因此礼品卡代码不会离开您的网站。
 
 ## 多币种 {#multi-currency}
 
@@ -110,11 +105,14 @@ format: md
 | GET | `/gift-cards/{id}/transactions` | 这张礼品卡的流水账。 |
 | GET | `/gift-cards/statistics` | 所有礼品卡的汇总数据。 |
 | GET | `/gift-cards/diagnostics` | 模块自身的健康详情。 |
+| POST | `/gift-cards/cleanup` | 立即运行清理。 |
 | GET / PATCH / PUT / POST | `/gift-cards/settings` | 读写设置。 |
 | GET / POST | `/gift-cards/templates` | 列出和创建代金券设计。 |
 | GET / PATCH / PUT / POST / DELETE | `/gift-cards/templates/{id}` | 管理单个设计。 |
 | GET | `/gift-cards/templates/{id}/preview` | 渲染设计以供查看。 |
+| POST | `/gift-cards/templates/{id}/set-default` | 把某个设计设为默认。 |
 | GET | `/store-credit/customer/{user_id}` | 某位顾客的抵用金。 |
+| GET | `/gift-cards/store-credit` | 持有抵用金的顾客。 |
 | POST | `/store-credit/issue` | 发放抵用金（`user_id`、`amount`）。 |
 
 ### 顾客路由 {#customer-routes}
@@ -183,7 +181,5 @@ format: md
 
 ## 已知不足 {#known-gaps}
 
-- **二维码的后备方案会调用第三方 Google 端点，并把兑换 URL 放在查询字符串中**，因为插件不附带任何二维码库。请安装 `chillerlan/php-qrcode` 或 `endroid/qr-code`，在本地生成图片。
 - **权益键是 `vouchers`，而模块键是 `gift_cards`**，阅读许可证或接入集成时，这是一个实实在在的陷阱。
 - 在开启抵用金模块之前，这里的抵用金卡与[智能优惠券（高级版）](/modules/reference/smart-coupons-advanced)的余额保持分离；后台提示是唯一的信号。
-- 设置没有在模块中声明为默认值，因此代码中没有一个统一的地方说明模块有哪些设置、默认值是什么。

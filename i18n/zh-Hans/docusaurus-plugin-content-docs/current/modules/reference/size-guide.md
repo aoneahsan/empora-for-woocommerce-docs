@@ -72,6 +72,7 @@ format: md
 | DELETE | `/size-guides/{id}` | 删除一个指南 | `id` | 管理 |
 | POST | `/size-guides/{id}/recommend` | 根据提交的尺寸推荐尺码 | `id`、`product_id` | 公开写入检查 |
 | GET | `/size-guides/analytics` | 推荐的统计数据 | — | 管理 |
+| GET / PATCH / PUT / POST | `/size-guides/settings` | 读取和写入模块设置。 | — | 管理 |
 
 ## WooCommerce 集成 {#woocommerce-integration}
 

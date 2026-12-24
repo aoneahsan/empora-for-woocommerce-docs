@@ -89,8 +89,12 @@ muestran a los clientes.
 | --- | --- | --- | --- |
 | POST | `/product-designer/designs` | Tienda, invitados incluidos | Guardar un diseño con su vista previa; devuelve una clave de diseño. |
 | POST | `/product-designer/uploads` | Tienda, invitados incluidos | Subir una imagen; devuelve su clave, su tamaño, sus DPI efectivos y los avisos que haya. |
+| GET | `/product-designer/uploads/{key}` | Tienda, invitados incluidos | Leer una imagen subida por su clave. |
 | GET | `/product-designer/products/{id}/template` | Administrador | Leer la plantilla de un producto. |
 | PUT / PATCH / POST | `/product-designer/products/{id}/template` | Administrador | Guardar la plantilla de un producto. |
+| GET | `/product-designer/products` | Administrador | Productos que se pueden diseñar. |
+| GET | `/product-designer/orders` | Administrador | Pedidos que incluyen diseños. |
+| POST | `/product-designer/designs/{key}/production/retry` | Administrador | Volver a crear los archivos de impresión de un diseño. |
 | GET | `/product-designer/orders/{order_id}/designs` | Administrador | Los diseños de un pedido. |
 | GET | `/product-designer/designs/{key}/preview` | Administrador | Descargar la imagen de vista previa. |
 | GET | `/product-designer/designs/{key}/production` | Administrador | Descargar el archivo de producción. |

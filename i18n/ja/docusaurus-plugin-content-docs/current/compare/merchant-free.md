@@ -1,7 +1,8 @@
 ---
 id: merchant-free
-title: "Merchant（無料、WordPress.org）から Empora への移行"
-description: "Merchant（無料、WordPress.org）と Empora の違いを、2026-12-22 に相手のページで読み取った価格とともに説明し、WooCommerce ストアを移行する手順を紹介します。"
+title: "無料版 Merchant から Empora への移行"
+sidebar_label: "Merchant（無料、WordPress.org）から Empora への移行"
+description: "Merchant（無料、WordPress.org）と Empora の違いを、2026-12-22 に各社のページで確認した価格とともに説明し、WooCommerce ストアを移す手順を案内します。"
 sidebar_position: 15
 keywords:
   - merchant alternative
@@ -26,7 +27,7 @@ Empora 自身のプランは [料金ページ](/pricing) にあります。
 
 Empora には、Merchant（無料、WordPress.org）の設定を取り込む機能はありません。設定はモジュールごとに入力し直すことになるため、移行はストアのステージング用のコピーで行うのが最も安全です。
 
-1. Merchant（無料、WordPress.org）で使っている機能を書き出します。上の表を手がかりにし、漏れがないよう、ご自身の設定画面ですべてを確認します。
+1. Merchant（無料、WordPress.org）で使っている機能を書き出します。[モジュールリファレンス](/modules/reference) を手がかりにし、漏れがないよう、ご自身の設定画面ですべてを確認します。
 2. ステージング用のコピーに [Empora をインストール](/getting-started/installation) します。
 3. 有料モジュールが必要な機能がある場合は、[ライセンスを有効化](/getting-started/activating-your-license) します。
 4. それらの機能のモジュールを [オンにして設定](/modules/configuring-modules) し、これまでの設定をそのつど入力していきます。

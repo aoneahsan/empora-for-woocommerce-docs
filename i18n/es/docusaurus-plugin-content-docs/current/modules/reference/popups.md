@@ -93,6 +93,7 @@ Permiso: administrar.
 | DELETE | `/popups/{id}` | Borrar una ventana emergente | `id` |
 | POST | `/popups/{id}/ab-test` | Agregar una variante A/B | `id`, `variant_name` |
 | GET | `/popups/{id}/analytics` | Impresiones, conversiones y cifras de las variantes | `id` |
+| GET / PATCH / PUT / POST | `/popups/settings` | Leer y escribir los ajustes del módulo | — |
 
 ### Tienda {#storefront}
 

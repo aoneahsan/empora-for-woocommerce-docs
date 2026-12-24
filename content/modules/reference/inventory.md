@@ -69,6 +69,7 @@ Registered by `InventoryRest` on `rest_api_init` and listed in the REST contract
 | PUT    | `/inventory/locations/{id}`                | Update a location.                                                                                          | `id`                                                           |
 | DELETE | `/inventory/locations/{id}`                | Delete a location.                                                                                          | `id`                                                           |
 | GET    | `/inventory/logs`                          | Audit log; accepts `product_id`, `location_id`, `change_type`, `start_date`, `end_date`, `limit`, `offset`. | –                                                              |
+| POST | `/inventory/sync` | Run the stock sync now. | – |
 | GET    | `/inventory/low-stock`                     | Products at or below a threshold; accepts `threshold`, `limit`.                                             | –                                                              |
 | POST   | `/inventory/products/{product_id}/adjust`  | Adjust stock; accepts `reason` and `location_id`.                                                           | `product_id`, `quantity`                                       |
 | GET    | `/inventory/products/{product_id}/history` | Stock history for one product; accepts `limit`.                                                             | `product_id`                                                   |

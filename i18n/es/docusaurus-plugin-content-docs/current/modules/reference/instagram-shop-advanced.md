@@ -1,6 +1,6 @@
 ---
 id: instagram-shop-advanced
-title: "Integración con Instagram Shop (avanzado)"
+title: "Integración con Instagram Shop (avanzada)"
 description: "Muestre en la tienda una cuadrícula con las publicaciones de una cuenta de Instagram conectada, registre vistas y clics, y envíe productos al catálogo de Facebook en el que se apoya Instagram Shop."
 keywords:
   - woocommerce instagram
@@ -46,16 +46,14 @@ Se guardan en la fila de opciones agrupada `aiowc_ig_settings`.
 | `facebook_catalog_id` | vacío | El catálogo al que se envían los productos. |
 | `show_feed_on_site` | `false` | Si está activado, la cuadrícula del feed se imprime en el pie de página del sitio. |
 | `feed_count` | `12` | Publicaciones que se muestran de forma predeterminada; se ajusta a un valor entre 1 y 50. |
-| `auto_sync_catalog` | `true` | Indicador guardado para la tarea del catálogo. |
-| `auto_refresh_feed` | `true` | Indicador guardado para la tarea del feed. |
+| `auto_sync_catalog` | `true` | Envía los productos al catálogo una vez al día. Desactivado, quita la tarea. |
+| `auto_refresh_feed` | `true` | Trae las publicaciones nuevas cada hora. Desactivado, quita la tarea. |
 
-Sin credenciales guardadas, el servicio de la API se declara sin configurar, y tanto la lectura del feed como el envío al catálogo fallan de forma segura, sin hacer nada. Este módulo no tiene una ruta REST de ajustes, así que estos valores no se pueden cambiar a través de la API.
-
-Los dos indicadores `auto_*` se guardan, pero nada los lee: las dos tareas se programan siempre que el módulo está activado y se ejecutan de todos modos.
+Sin credenciales guardadas, el servicio de la API informa que no está configurado, y tanto la lectura como el envío se detienen sin escribir nada.
 
 ## Pantalla de administración {#admin-screen}
 
-La pestaña **Instagram** es provisional. Muestra un encabezado, un botón “Sincronizar ahora”, un campo de solo lectura con un texto fijo de ejemplo en lugar de una credencial, un botón “Volver a conectar la cuenta de Instagram” y cuatro recuadros de imagen vacíos. Nada de eso está conectado a una solicitud. A las rutas de abajo solo se llega llamando directamente a la API, y los ajustes de conexión solo se pueden cambiar en la base de datos.
+La pestaña **Instagram** tiene dos subpestañas. **Feed** muestra las publicaciones guardadas con sus cifras: publicaciones en el feed, y vistas y clics en 30 días. **Ajustes** reúne los datos de conexión, las opciones de visualización y las dos tareas automáticas.
 
 ## Endpoints de la API REST {#rest-api-endpoints}
 
@@ -69,6 +67,7 @@ Todas las rutas están en `aiowc/v1`.
 | POST | `/instagram/tag-products` | Etiquetar un producto en una publicación, en las coordenadas `x` e `y`. | `post_id`, `product_id` | Administrar |
 | DELETE | `/instagram/tags/{id}` | Quitar una etiqueta. | `id` | Administrar |
 | GET | `/instagram/analytics` | Vistas y clics en una ventana fija de 30 días. | – | Administrar |
+| GET / PATCH / PUT / POST | `/instagram/settings` | Leer y escribir los ajustes del módulo. | – | Administrar |
 
 “Administrar” significa `manage_woocommerce` más un nonce REST en las solicitudes autenticadas por cookie. Las lecturas abiertas tienen un límite de 120 solicitudes por minuto por solicitante; las escrituras públicas, de 30 por minuto, y además requieren un nonce REST.
 
@@ -104,7 +103,7 @@ La cuadrícula es una cuadrícula CSS adaptable con los estilos en línea, y se 
 | `aiowc_instagram_refresh_feed` | Cada hora | Trae las publicaciones recientes a la tabla de publicaciones. |
 | `aiowc_instagram_sync_catalog` | Diaria | Envía los productos al catálogo de Facebook. |
 
-Las dos son eventos de WP-Cron que se programan al activar el módulo y se quitan al desactivarlo. Sin credenciales guardadas, las dos se ejecutan y fallan de forma segura, sin escribir nada.
+Las dos son eventos de WP-Cron. Cada una se programa mientras su ajuste `auto_*` está activado, y las dos se quitan al desactivar el módulo. Sin credenciales guardadas, las dos se ejecutan y se detienen sin escribir nada.
 
 ## Límites de la autorización {#entitlement-limits}
 

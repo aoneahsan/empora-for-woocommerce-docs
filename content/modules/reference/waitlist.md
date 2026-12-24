@@ -32,7 +32,7 @@ Enabling the module creates the two tables below, seeds the defaults and schedul
 
 ## Settings {#settings}
 
-Stored in the option row `aiowc_wl_settings`, written with autoload off. They are seeded only when that row is empty.
+Stored in the option row `aiowc_waitlist_settings`, written with autoload off. They are seeded only when that row is empty.
 
 | Stored key              | Default | Meaning                                                                                                            |
 | ----------------------- | ------- | ------------------------------------------------------------------------------------------------------------------ |
@@ -41,9 +41,6 @@ Stored in the option row `aiowc_wl_settings`, written with autoload off. They ar
 | `auto_notify`           | `true`  | Send automatically when stock returns. Off means only the admin control sends.                                     |
 | `notification_delay`    | `0`     | Minutes to wait after a restock before sending. Above zero, a single event is scheduled instead of sending inline. |
 | `max_waitlist_size`     | `0`     | Cap per product; `0` means no cap. A full list refuses with `waitlist_full`.                                       |
-| `priority_window_hours` | `24`    | Seeded but read nowhere — see [Known gaps](#known-gaps).                                                           |
-
-> The settings prefix `aiowc_wl_` is shared with the [Wishlist](/modules/reference/wishlist) module, so both write to the same `aiowc_wl_settings` row. See [Known gaps](#known-gaps).
 
 ## Joining {#joining}
 
@@ -107,8 +104,4 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 
 ## Known gaps {#known-gaps}
 
-- **The settings prefix collides with Wishlist.** Both modules declare `SETTINGS_PREFIX = 'aiowc_wl_'` and both persist to `aiowc_wl_settings`. Waitlist only seeds its defaults when that row is empty, so if Wishlist is enabled first the row already exists and Waitlist's keys are never written — its service then falls back to its own hardcoded defaults and the admin cannot change them.
-- ~~No settings route and no settings screen.~~ **Fixed 2026-09-14:** the settings are editable from the **Settings** tab over `GET`/`PATCH /waitlist/settings`. 🔴 The prefix collision above still applies — a form cannot help if Wishlist owns the row the values are written to.
-- `priority_window_hours` is seeded and never read.
 - The notifications table has an `opened_at` column, but nothing writes it — there is no open tracking.
-- The delayed path schedules the hourly job's hook as a one-off, so it notifies every product that is back in stock, not only the one that triggered it.

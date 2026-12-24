@@ -85,8 +85,12 @@ format: md
 | --- | --- | --- | --- |
 | POST | ⁦`/product-designer/designs`⁩ | واجهة المتجر، بما فيها الزوار | حفظ تصميم مع معاينته؛ ويعيد مفتاح التصميم. |
 | POST | ⁦`/product-designer/uploads`⁩ | واجهة المتجر، بما فيها الزوار | رفع صورة؛ ويعيد مفتاحها، وحجمها، ودقتها الفعلية بوحدة DPI، وأي تحذيرات. |
+| GET | ⁦`/product-designer/uploads/{key}`⁩ | واجهة المتجر، بما فيها الزوار | قراءة صورة مرفوعة بمفتاحها. |
 | GET | ⁦`/product-designer/products/{id}/template`⁩ | المسؤول | قراءة قالب منتج. |
 | PUT / PATCH / POST | ⁦`/product-designer/products/{id}/template`⁩ | المسؤول | حفظ قالب منتج. |
+| GET | ⁦`/product-designer/products`⁩ | المسؤول | المنتجات القابلة للتصميم. |
+| GET | ⁦`/product-designer/orders`⁩ | المسؤول | الطلبات التي تتضمن تصاميم. |
+| POST | ⁦`/product-designer/designs/{key}/production/retry`⁩ | المسؤول | إعادة إنشاء ملفات الطباعة لتصميم. |
 | GET | ⁦`/product-designer/orders/{order_id}/designs`⁩ | المسؤول | التصاميم في طلب ما. |
 | GET | ⁦`/product-designer/designs/{key}/preview`⁩ | المسؤول | تنزيل صورة المعاينة. |
 | GET | ⁦`/product-designer/designs/{key}/production`⁩ | المسؤول | تنزيل ملف الإنتاج. |

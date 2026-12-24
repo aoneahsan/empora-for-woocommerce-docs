@@ -87,6 +87,7 @@ format: md
 | POST | `/variations/swatches` | Создать образец. | `manage_woocommerce` | `attribute_slug`, `term_id`, `swatch_type` |
 | PATCH | `/variations/swatches/{id}` | Обновить образец. | `manage_woocommerce` | `id` |
 | DELETE | `/variations/swatches/{id}` | Удалить образец. | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | `/variations/settings` | Прочитать и записать настройки модуля. | `manage_woocommerce` | – |
 
 Два маршрута записи данных вариаций требуют `edit_products` вместо `manage_woocommerce`, поэтому ими может пользоваться менеджер магазина или редактор, которому разрешено менять товары.
 

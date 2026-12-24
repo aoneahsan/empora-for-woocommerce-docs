@@ -87,6 +87,7 @@ Google を通じてカタログを宣伝するストアに向いています。
 | GET | `/google-listings-ads/sync/status` | 同期が実行中かどうか。 |
 | GET | `/google-listings-ads/sync/logs` | 過去の同期の実行履歴。 |
 | GET | `/google-listings-ads/sync/logs/{id}` | 1回の実行の詳細。 |
+| POST | `/google-listings-ads/sync/logs/clear` | 同期ログを消去します。 |
 | GET | `/google-listings-ads/mappings` | 商品と Google の対応付けと、その状態。 |
 | GET | `/google-listings-ads/diagnostics` | 検出された問題。 |
 | POST | `/google-listings-ads/diagnostics/repair` | 問題を修復します。 |

@@ -56,7 +56,7 @@ Les correspondances rattachent un produit WooCommerce à un identifiant d’arti
 
 `POST /square/webhook` est une route publique, avec limite de débit, qui reçoit les notifications de Square et qui a sa propre paire de routes de réglages pour sa configuration. C’est ce qui transforme un reflet planifié en reflet quasi en direct : une vente encaissée sur un terminal Square peut réduire le stock WooCommerce sans attendre la prochaine exécution.
 
-Les notifications entrantes sont authentifiées par une **signature HMAC-SHA256** dans l’en-tête `x-square-hmacsha256-signature`, vérifiée avec une clé de signature tirée des réglages du webhook. 🔴 **Quand aucune clé de signature n’est configurée, la vérification est sautée** : le code y voit une commodité de développement. Configurez la clé de signature au moment même où vous mettez en place le webhook ; voir les limites ci-dessous.
+Les notifications entrantes sont authentifiées par une **signature HMAC-SHA256** dans l’en-tête `x-square-hmacsha256-signature`, vérifiée avec une clé de signature tirée des réglages du webhook. **Tant qu’aucune clé de signature n’est enregistrée, toutes les notifications sont refusées** et un avertissement est consigné ; enregistrez donc la clé en mettant en place le webhook.
 
 ## Écran d’administration {#admin-screen}
 
@@ -132,4 +132,3 @@ La route des diagnostics indique l’état propre au module (connexion, jetons, 
 - **Un compte Square et une application OAuth sont nécessaires**, et l’extension n’en fournit aucun : le module reste inactif tant que la boutique n’a pas terminé cette configuration du côté de Square.
 - Un seul établissement est synchronisé à la fois : une enseigne qui a plusieurs établissements Square n’en reflète qu’un seul dans WooCommerce, pas l’ensemble.
 - La synchronisation des stocks dépend de l’exécution de la tâche d’actualisation des jetons. Si WP-Cron ne se déclenche pas, le jeton expire et la synchronisation s’arrête, ce qui est signalé comme un échec de synchronisation plutôt que comme une expiration.
-- 🔴 **Le webhook saute la validation de la signature quand aucune clé de signature n’est configurée.** La route est publique : sans clé, elle accepte donc toute requête qui l’atteint et la traite comme une notification de Square, laquelle modifie les stocks. Définir la clé de signature n’est pas un renforcement facultatif ; cela fait partie intégrante de l’activation du webhook.

@@ -104,6 +104,7 @@ min, max, cost, per_item, country, state, postcode, label
 | PATCH / PUT / POST | `/shipping/table-rates/{id}` | 更新表格费率。三种请求方法都已注册。 | `id` |
 | DELETE | `/shipping/table-rates/{id}` | 删除表格费率及其区间。 | `id` |
 | POST | `/shipping/table-rates/{id}/clone` | 复制表格费率及其区间。 | `id` |
+| GET / PATCH / PUT / POST | `/shipping/table-rates/settings` | 读取和写入模块设置。 | – |
 | POST | `/shipping/import-rates` | 把区间 CSV 导入表格费率。 | – |
 | POST | `/shipping/test-rate` | 按各张费率表为示例购物车计算运费。 | – |
 

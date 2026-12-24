@@ -36,7 +36,7 @@ format: md
 
 ## 设置 {#settings}
 
-这个模块没有声明 `DEFAULTS` 常量。它的设置通过 `GET`/`PUT /rewards/settings` 读取和写入，而不是在模块类中声明，因此这些设置是在管理界面中定义的。
+默认值在 `Service/RewardsSettings.php` 中声明，例如：每一单位货币获得一个积分，积分在 365 天后过期。管理界面通过 `GET`/`PUT /rewards/settings` 读写这些值。
 
 ## 获取积分 {#earning}
 
@@ -93,6 +93,7 @@ format: md
 | GET | `/rewards/customers` | 顾客及其余额。 |
 | GET | `/rewards/customers/{id}` | 单个顾客。 |
 | GET | `/rewards/customers/{id}/transactions` | 该顾客的账本记录。 |
+| POST | `/rewards/customers/{id}/recalculate` | 立即重新计算一位顾客的余额。 |
 | POST | `/rewards/customers/{id}/adjust` | 增加或扣除积分（`points`）。 |
 | GET | `/rewards/top-earners` | 余额最高的顾客。 |
 | GET | `/rewards/activity` | 所有顾客的近期积分变动。 |
@@ -102,6 +103,8 @@ format: md
 | GET / PATCH / PUT / POST / DELETE | `/rewards/tiers/{id}` | 管理单个等级。 |
 | GET | `/rewards/tiers/distribution` | 顾客在各等级中的分布。 |
 | GET | `/rewards/diagnostics` | 模块自身的健康详情。 |
+| POST | `/rewards/diagnostics/recalculate` | 立即重新计算所有余额。 |
+| POST | `/rewards/diagnostics/expire` | 让已到期的积分失效。 |
 | GET / PATCH / PUT / POST | `/rewards/settings` | 读取和写入设置。 |
 
 ### 顾客路由 {#customer-routes}
@@ -176,8 +179,7 @@ format: md
 
 ## 已知不足 {#known-gaps}
 
-- **每位顾客的余额是一个每周核对一次的缓存总数**。在两次核对之间，购物车和顾客看到的都是它，因此一旦余额出现偏差，除非提前触发重新计算，否则可能会错上整整一周。管理界面中没有按需运行重新计算的控件。
+- **每位顾客的余额是一个每周核对一次的缓存总数**。在两次核对之间，购物车和顾客看到的都是它。管理员可以随时重新计算某位顾客或所有顾客的余额。
 - **模块会触发推荐奖励事件，但它本身没有推荐机制**：`aiowc_rp_referral_bonus_awarded` 是留给其他代码调用的，因此推荐积分取决于另一个模块或自定义代码提供推荐信息。
-- 设置没有在模块上声明默认值，因此代码中没有一个地方能说明有哪些设置以及它们的默认值。
 - 等级归属保存在余额行上，因此它与余额按同样的节奏刷新，而不是在越过门槛的那一刻立即更新。
 - 积分只能作为购物车折扣使用；无法用于指定商品，也无法转换为抵用金。

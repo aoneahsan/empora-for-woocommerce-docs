@@ -102,6 +102,8 @@ Todas las rutas están en `aiowc/v1` y responden con la estructura `{ success, d
 | POST | `/auctions/{id}/cancel` | Cancelarla, con un motivo. | `id`, `reason` |
 | POST | `/auctions/{id}/relist` | Volver a publicarla con una nueva hora de fin. | `id`, `end_datetime` |
 | GET | `/auctions/{id}/logs` | Su historial. | `id` |
+| GET | `/auctions/bids` | Pujas de todas las subastas. | – |
+| GET | `/auctions/export` | Exportar las subastas. | – |
 | POST | `/auctions/bulk/end` / `/bulk/cancel` | Actuar sobre varias a la vez. | `ids` |
 | GET | `/auctions/{auction_id}/bids` | Las pujas de una subasta. | `auction_id` |
 | DELETE | `/auctions/{auction_id}/bids/{bid_id}` | Retirar una puja: **el motivo es obligatorio.** | `auction_id`, `bid_id`, `reason` |

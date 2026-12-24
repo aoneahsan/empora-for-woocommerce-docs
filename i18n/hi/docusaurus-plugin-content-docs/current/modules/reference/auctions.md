@@ -102,6 +102,8 @@ format: md
 | POST | `/auctions/{id}/cancel` | वजह बताकर उसे रद्द करना। | `id`, `reason` |
 | POST | `/auctions/{id}/relist` | खत्म होने के नए समय के साथ दोबारा लिस्ट करना। | `id`, `end_datetime` |
 | GET | `/auctions/{id}/logs` | उसका इतिहास। | `id` |
+| GET | `/auctions/bids` | सभी नीलामियों की बोलियां। | – |
+| GET | `/auctions/export` | नीलामियां एक्सपोर्ट करना। | – |
 | POST | `/auctions/bulk/end` / `/bulk/cancel` | एक साथ कई पर एक्शन लगाना। | `ids` |
 | GET | `/auctions/{auction_id}/bids` | एक नीलामी की बोलियां। | `auction_id` |
 | DELETE | `/auctions/{auction_id}/bids/{bid_id}` | बोली वापस लेना — **वजह बताना ज़रूरी है।** | `auction_id`, `bid_id`, `reason` |

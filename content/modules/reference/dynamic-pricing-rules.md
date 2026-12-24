@@ -99,6 +99,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | PUT, PATCH, POST | `/pricing-rules/{id}` | Update a rule.                                       | `manage_woocommerce` | `id`          |
 | DELETE | `/pricing-rules/{id}`         | Delete a rule.                                       | `manage_woocommerce` | `id`          |
 | GET    | `/pricing-rules/{id}/usage`   | How often the rule has applied.                      | `manage_woocommerce` | `id`          |
+| GET / PATCH / PUT / POST | `/pricing-rules/settings` | Read and write the module settings. | `manage_woocommerce` | – |
 | POST   | `/pricing-rules/calculate`    | Price a product under the current rules.             | Public, rate-limited | `product_id`  |
 
 `/calculate` is public and rate-limited so the product page can show a live tier price as the customer changes the quantity.

@@ -79,6 +79,7 @@ Todas las rutas están en `aiowc/v1` y responden con la estructura `{ success, d
 | POST | `/delivery/slots` | Crear una plantilla de franja. | `manage_woocommerce` | `day_of_week`, `start_time`, `end_time` |
 | PATCH / PUT / POST | `/delivery/slots/{id}` | Actualizar una plantilla de franja. | `manage_woocommerce` | – |
 | DELETE | `/delivery/slots/{id}` | Eliminar una plantilla de franja. | `manage_woocommerce` | – |
+| GET | `/delivery/shipping-methods` | Métodos de envío a los que se puede vincular una franja. | `manage_woocommerce` | – |
 | GET | `/delivery/slots/{date}` | Las franjas disponibles en una fecha, con el cupo restante. | Pública, con límite de solicitudes | – |
 | GET | `/delivery/available-dates` | Las fechas que puede elegir un cliente. | Pública, con límite de solicitudes | – |
 | GET | `/delivery/blackout-dates` | Todas las fechas bloqueadas. | `manage_woocommerce` | – |

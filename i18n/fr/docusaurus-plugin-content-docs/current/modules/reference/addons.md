@@ -100,6 +100,7 @@ Toutes les routes sont dans `aiowc/v1` et répondent avec l’enveloppe `{ succe
 | POST | `/addons` | Crée une option supplémentaire, avec ses choix. | `manage_woocommerce` | `name`, `label`, `field_type` |
 | PATCH | `/addons/{id}` | Met à jour une option supplémentaire. | `manage_woocommerce` | – |
 | DELETE | `/addons/{id}` | Supprime une option supplémentaire. | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/addons/settings` | Lit et enregistre les réglages du module. | `manage_woocommerce` | – |
 | GET | `/addons/for-product/{product_id}` | Les options supplémentaires qui s’appliquent à un produit. | Publique, avec limite de débit | – |
 | POST | `/addons/calculate-price` | Calcule le prix d’une sélection sans toucher au panier. | Publique, avec limite de débit | `product_id`, `selections` |
 | POST | `/addons/upload` | Téléverse un fichier pour une option supplémentaire de type fichier. | Contrôle du téléversement | – |

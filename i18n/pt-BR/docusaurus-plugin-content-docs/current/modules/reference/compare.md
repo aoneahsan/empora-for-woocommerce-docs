@@ -47,13 +47,11 @@ Gravadas na linha de opção única `aiowc_cmp_settings`; as opções antigas se
 
 ## Tela de administração {#admin-screen}
 
-A aba **Comparador** traz um pequeno formulário de configurações com três controles: permitir comparação para visitantes, número máximo de itens e mostrar o botão na loja.
-
-O formulário envia `guest_compare`, `max_items` e `show_on_shop`. A rota de configurações só aceita `maxProducts`, `compareFields`, `showButtonPosition`, `enableForGuests` e `comparePageId` e ignora todo o resto, então, hoje, salvar nesta tela não muda as configurações gravadas. A rota de configurações em si funciona; os nomes dos campos da tela é que não batem com ela.
+A aba **Comparar** é um formulário com as configurações acima.
 
 ## Listas e identidade {#lists-and-identity}
 
-Uma lista pertence ao id de um usuário logado ou ao id de sessão do WooCommerce de um visitante. `getOrCreate` associa o visitante atual a uma lista em toda leitura ou gravação. Existe no serviço e no repositório uma rotina de junção que levaria a lista de um visitante para uma conta, mas nada a chama, então a lista de um visitante não é levada junto quando ele faz login.
+Uma lista pertence ao id de um usuário logado ou ao id de sessão do WooCommerce de um visitante. `getOrCreate` associa o visitante atual a uma lista em toda leitura ou gravação. Quando um visitante faz login, a lista dele é unida à lista da conta.
 
 ## Endpoints da API REST {#rest-api-endpoints}
 

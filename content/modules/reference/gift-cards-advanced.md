@@ -84,6 +84,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | POST   | `/gift-cards-advanced/send`              | Send a card to its recipient.                     | Send check           | `card_id`     |
 | GET    | `/gift-cards-advanced/designs`           | The available designs.                            | Public, rate-limited | –             |
 | POST   | `/gift-cards-advanced/designs`           | Create a design.                                  | `manage_woocommerce` | `name`        |
+| GET / PATCH / PUT / POST | `/gift-cards-advanced/settings` | Read and write the module settings. | `manage_woocommerce` | – |
 | GET    | `/gift-cards-advanced/{code}/balance`    | Check a code's balance.                           | Public, rate-limited | –             |
 | POST   | `/gift-cards-advanced/{code}/apply`      | Apply a code to the cart.                         | Nonce, rate-limited  | –             |
 

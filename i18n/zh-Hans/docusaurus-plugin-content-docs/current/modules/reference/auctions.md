@@ -102,6 +102,8 @@ format: md
 | POST | `/auctions/{id}/cancel` | 取消拍卖，并注明原因。 | `id`、`reason` |
 | POST | `/auctions/{id}/relist` | 以新的结束时间重新上架。 | `id`、`end_datetime` |
 | GET | `/auctions/{id}/logs` | 拍卖的历史记录。 | `id` |
+| GET | `/auctions/bids` | 所有拍卖的出价。 | – |
+| GET | `/auctions/export` | 导出拍卖。 | – |
 | POST | `/auctions/bulk/end` / `/bulk/cancel` | 同时处理多场拍卖。 | `ids` |
 | GET | `/auctions/{auction_id}/bids` | 某场拍卖的出价。 | `auction_id` |
 | DELETE | `/auctions/{auction_id}/bids/{bid_id}` | 撤回一次出价，**必须注明原因。** | `auction_id`、`bid_id`、`reason` |

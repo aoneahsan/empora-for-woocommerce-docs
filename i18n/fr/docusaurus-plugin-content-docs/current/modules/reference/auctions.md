@@ -102,6 +102,8 @@ Toutes les routes sont dans `aiowc/v1` et répondent avec l’enveloppe `{ succe
 | POST | `/auctions/{id}/cancel` | L’annule, avec un motif. | `id`, `reason` |
 | POST | `/auctions/{id}/relist` | La remet en vente avec une nouvelle heure de fin. | `id`, `end_datetime` |
 | GET | `/auctions/{id}/logs` | Son historique. | `id` |
+| GET | `/auctions/bids` | Enchères de toutes les ventes. | – |
+| GET | `/auctions/export` | Exporte les ventes aux enchères. | – |
 | POST | `/auctions/bulk/end` / `/bulk/cancel` | Agit sur plusieurs enchères à la fois. | `ids` |
 | GET | `/auctions/{auction_id}/bids` | Les offres d’une enchère. | `auction_id` |
 | DELETE | `/auctions/{auction_id}/bids/{bid_id}` | Retire une offre : **un motif est obligatoire.** | `auction_id`, `bid_id`, `reason` |

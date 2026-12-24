@@ -1,6 +1,7 @@
 ---
 id: assistants
-title: アシスタント
+title: "Empora アカウントで Claude と ChatGPT を使う"
+sidebar_label: アシスタント
 description: Claude、ChatGPT、Claude Code、Cursor を Empora アカウントに接続し、それぞれにできることを選ぶ方法と、ストアの接続解除が必ずご自身の承認を待つ理由を説明します。
 sidebar_position: 4
 keywords:

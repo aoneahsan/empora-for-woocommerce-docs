@@ -1,7 +1,7 @@
 ---
 id: what-you-get
 title: "ホワイトラベルライセンスに含まれるもの"
-description: "自社ブランドでライセンスを取得できる Empora の2つのパーツ、WordPress プラグインとダッシュボードの Web アプリについて、それぞれの対象範囲を説明します。"
+description: "自社ブランドでライセンスを取得できる Empora の2つのパーツ、WordPress プラグインとダッシュボードの Web アプリの範囲と、お客様側に残る費用を説明します。"
 slug: /white-label/what-you-get
 sidebar_position: 2
 last_update:

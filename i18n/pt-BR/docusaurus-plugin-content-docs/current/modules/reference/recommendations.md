@@ -61,7 +61,7 @@ Lidas por `ModuleSettings`, com o prefixo `aiowc_rec_`; os padrões ficam em
 | `interaction_days` | `90` | A idade a partir da qual as linhas de interação são apagadas | Sim: repassada à tarefa de limpeza |
 | `show_on_product_page` | `true` | Se as faixas da página do produto aparecem | Sim: decide se o hook chega a ser acrescentado |
 | `show_on_cart` | `true` | Se as vendas cruzadas do carrinho aparecem | Sim: decide se o hook chega a ser acrescentado |
-| `max_recommendations` | `8` | O tamanho da lista nos shortcodes | Sim: quando um shortcode não informa `limit`; a faixa da página do produto continua usando `8` |
+| `max_recommendations` | `8` | Quantos produtos uma lista mostra | Sim: na página do produto e em um shortcode que não informa `limit` |
 
 ## Tela de administração {#admin-screen}
 

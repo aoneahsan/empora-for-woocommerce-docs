@@ -40,10 +40,10 @@ Se guardan en la fila de opciones agrupada `aiowc_aff_settings`; las opciones an
 | `min_payout_amount` | `50.0` | Saldo que necesita un afiliado para que se acepte una solicitud de pago. |
 | `exclude_coupon_orders` | `false` | Si está activado, un pedido en el que se usó cualquier cupón no genera comisión. |
 | `two_tier_enabled` | `false` | Si está activado, cuando el afiliado que refiere tiene un afiliado superior, este también gana la mitad de la comisión del primero. |
-| `commission_on_refund` | `deduct` | Política guardada para un pedido reembolsado. |
+| `commission_on_refund` | `deduct` | Qué pasa con la comisión cuando se reembolsa su pedido. |
 | `click_retention_days` | `180` | Antigüedad a partir de la cual la tarea de limpieza borra las filas de clics. |
 
-Dos ajustes no llegan a la ruta REST. `AffiliatesController` crea sus propios `AffiliateService` y `PayoutService` sin argumentos, así que `POST /affiliates/register` siempre se comporta como si `require_approval` fuera `true`, y `POST /affiliates/request-payout` siempre aplica el mínimo predeterminado del propio servicio, 50. `commission_on_refund` se carga en el servicio de comisiones y se expone con `commissionOnRefundPolicy()`, pero no hay ningún hook de reembolso registrado y nada llama a `markRefunded()`, así que hoy ese ajuste no cambia nada.
+`require_approval` y `min_payout_amount` también se aplican a las rutas de registro y de pago. Cuando se reembolsa un pedido, su comisión también queda marcada como reembolsada, salvo que `commission_on_refund` sea `keep`.
 
 ## Pantalla de administración {#admin-screen}
 
@@ -85,6 +85,7 @@ Todas las rutas están en `aiowc/v1`. “Administrar” significa `manage_woocom
 | DELETE | `/affiliates/admin/materials/{id}` | Borrar un registro de material. | – |
 | GET | `/affiliates/admin/payouts` | Listar las solicitudes de pago. | – |
 | PUT / PATCH / POST | `/affiliates/admin/payouts/{id}` | Cambiar el estado de un pago; acepta una `note`. | `status` |
+| GET / PATCH / PUT / POST | `/affiliates/settings` | Leer y escribir los ajustes del módulo. | – |
 
 ## Integración con WooCommerce {#woocommerce-integration}
 

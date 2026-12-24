@@ -79,6 +79,7 @@ Todas las rutas están en `aiowc/v1` y responden con la estructura `{ success, d
 | GET | `/bundles-enhanced/{id}` | Un paquete, con sus artículos. Lo lee la tienda. | Pública, con límite de solicitudes | `id` |
 | PATCH | `/bundles-enhanced/{id}` | Actualizar un paquete. | `manage_woocommerce` | – |
 | DELETE | `/bundles-enhanced/{id}` | Borrar un paquete. | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | `/bundles-enhanced/settings` | Leer y escribir los ajustes del módulo. | `manage_woocommerce` | – |
 | POST | `/bundles-enhanced/{id}/configure` | Calcular el precio y validar una configuración sin agregarla. | Nonce, con límite de solicitudes | `id`, `selections` |
 | POST | `/bundles-enhanced/add-to-cart` | Agregar al carrito un paquete configurado. | Nonce, con límite de solicitudes | `bundle_id`, `selections` |
 

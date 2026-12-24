@@ -102,6 +102,8 @@ format: md
 | POST | `/auctions/{id}/cancel` | Отменить с указанием причины. | `id`, `reason` |
 | POST | `/auctions/{id}/relist` | Запустить заново с новым временем окончания. | `id`, `end_datetime` |
 | GET | `/auctions/{id}/logs` | Его история. | `id` |
+| GET | `/auctions/bids` | Ставки по всем аукционам. | – |
+| GET | `/auctions/export` | Экспортировать аукционы. | – |
 | POST | `/auctions/bulk/end` / `/bulk/cancel` | Действие сразу над несколькими. | `ids` |
 | GET | `/auctions/{auction_id}/bids` | Ставки одного аукциона. | `auction_id` |
 | DELETE | `/auctions/{auction_id}/bids/{bid_id}` | Отозвать ставку — **причина обязательна.** | `auction_id`, `bid_id`, `reason` |

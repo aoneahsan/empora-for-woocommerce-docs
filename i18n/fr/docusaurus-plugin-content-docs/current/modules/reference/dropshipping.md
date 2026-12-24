@@ -97,6 +97,10 @@ Toutes les routes sont dans `aiowc/v1`, répondent avec l’enveloppe `{ success
 | POST | `/dropshipping/orders/{wc_order_id}/forward` | Transmet une commande à ses fournisseurs. | `wc_order_id` |
 | POST / PUT | `/dropshipping/orders/{id}/tracking` | Enregistre le suivi d’une commande de dropshipping. | `id`, `tracking_number` |
 | GET | `/dropshipping/orders/{wc_order_id}/profit` | Le bénéfice d’une commande. | `wc_order_id` |
+| GET | `/dropshipping/stats` | Totaux pour la vue d’ensemble de l’administration. | – |
+| POST | `/dropshipping/sync-inventory` | Lance maintenant la synchronisation du stock. | – |
+| GET / PATCH / PUT / DELETE | `/dropshipping/suppliers/{id}` | Gère un fournisseur. | `id` |
+| GET / POST | `/dropshipping/suppliers` | Liste et ajoute des fournisseurs. | `name` |
 | GET | `/dropshipping/products/{product_id}/mapping` | L’association d’un produit à son fournisseur. | `product_id` |
 | POST / PUT | `/dropshipping/products/{product_id}/mapping` | Associe un produit à un fournisseur. | `product_id`, `supplier_id` |
 | DELETE | `/dropshipping/products/{product_id}/mapping` | Supprime l’association. | `product_id` |

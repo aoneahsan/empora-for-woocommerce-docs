@@ -49,7 +49,7 @@ Les réglages sont stockés dans une seule ligne d’option, `aiowc_ac_settings`
 
 `emailSequence` est écrit dans l’option sous forme de tableau JSON et relu comme un tableau. Chaque valeur est passée à `strtotime()` comme un nombre d’heures : la valeur par défaut envoie donc les e-mails environ 1, 3 et 7 heures après que le panier a été marqué comme abandonné. Des heures, pas des jours.
 
-Trois objets d’e-mail sont livrés avec le module (« You left something behind! », « Your cart is waiting for you », « Last chance! Complete your purchase »). Ils sont attribués selon leur position, et une séquence de plus de trois envois réutilise le premier objet pour tous les messages suivants. Les objets ne sont pas configurables.
+Trois objets d’e-mail sont livrés avec le module (« Vous avez oublié quelque chose. », « Votre panier vous attend », « Dernière chance de terminer votre achat »). Ils sont attribués selon leur position, et une séquence de plus de trois envois réutilise le premier objet pour tous les messages suivants. Les objets ne sont pas configurables.
 
 ## Écran d’administration {#admin-screen}
 
@@ -71,6 +71,7 @@ Toutes les routes se trouvent dans l’espace de noms `aiowc/v1`. Ci-dessous, «
 | GET | `/abandoned-carts/{id}` | Lit un panier. | `id` |
 | POST | `/abandoned-carts/capture` | Capture un panier et son adresse e-mail depuis la page de paiement. | `email` |
 | GET | `/abandoned-carts/overview` | Totaux pour la vue d’ensemble de l’administration. | – |
+| GET / POST | `/abandoned-carts/unsubscribe` | Arrête les rappels pour l’adresse d’un lien d’e-mail signé ; publique et à débit limité. | `e`, `t` |
 | GET | `/abandoned-carts/stats` | Statistiques de récupération. | – |
 | GET | `/abandoned-carts/settings` | Lit les réglages ci-dessus. | – |
 | PUT / PATCH / POST | `/abandoned-carts/settings` | Met à jour les réglages ci-dessus. | – |

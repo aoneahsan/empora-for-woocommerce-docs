@@ -150,4 +150,4 @@ El módulo emite una advertencia cuando faltan sus tablas o WooCommerce está in
 - La tarea de limpieza del registro **no tiene un ajuste de conservación**: a diferencia de [Búsqueda inteligente de productos](/modules/reference/smart-search) y [Filtros de producto avanzados](/modules/reference/filters-advanced), que tienen cada uno un ajuste `analytics_retention`, el tiempo que se guardan los registros de búsqueda no se ofrece como opción.
 - Las consultas de búsqueda se guardan con un ID de sesión y, en el caso de los clientes con sesión iniciada, con un ID de usuario. Son datos de comportamiento de personas identificables y deben figurar en el aviso de privacidad de la tienda.
 - No hay ningún filtro de relevancia, así que el orden de los resultados solo se puede influir mediante el peso de cada fila del índice.
-- `weight` está en la fila del índice, pero no hay ninguna ruta ni pantalla para definirlo, así que para destacar un producto hay que escribir directamente en la tabla.
+- `weight` se calcula a partir de las ventas, la valoración, las existencias y de si el producto es destacado. No hay ninguna pantalla para fijarlo a mano.

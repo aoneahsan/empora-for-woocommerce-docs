@@ -77,6 +77,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | PATCH  | `/custom-fields/{id}`      | Update a field definition.                          | `manage_woocommerce` | `id`                              |
 | DELETE | `/custom-fields/{id}`      | Delete a field definition and its values.           | `manage_woocommerce` | –                                 |
 | POST   | `/custom-fields/bulk`      | Apply an action to several definitions at once.     | `manage_woocommerce` | –                                 |
+| GET / PATCH / PUT / POST | `/custom-fields/settings` | Read and write the module settings. | `manage_woocommerce` | – |
 | GET    | `/products/{id}/fields`    | The field values for one product.                   | Public, rate-limited | `id`                              |
 | PUT    | `/products/{id}/fields`    | Write the field values for one product.             | `edit_products`      | `id`                              |
 

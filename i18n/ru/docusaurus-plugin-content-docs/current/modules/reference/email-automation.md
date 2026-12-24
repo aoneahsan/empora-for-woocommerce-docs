@@ -63,14 +63,12 @@ format: md
 
 ### Возврат брошенных корзин {#abandoned-cart-recovery}
 
-- Автоматическое обнаружение корзин (60 и более минут бездействия)
-- Отслеживание корзины по сеансу, пользователю и email
+- Корзины приходят из модуля [Возврат брошенных корзин](/modules/reference/abandoned-cart), который хранит их только с согласия покупателя
 - Триггеры процессов возврата
 - Отслеживание статуса возврата
 
 ### Фоновые задачи {#background-jobs}
 
-- `aiowc_ea_detect_abandoned_carts` — каждые 15 минут
 - `aiowc_ea_run_workflow_action` — отложенное выполнение действия
 - `aiowc_ea_cleanup_logs` — ежедневная очистка журналов (хранение 30 дней)
 
@@ -82,8 +80,9 @@ format: md
 | `aiowc_email_templates` | Содержимое шаблонов писем |
 | `aiowc_workflows` | Описания процессов |
 | `aiowc_workflow_logs` | История выполнения |
-| `aiowc_abandoned_carts` | Отслеживание корзин |
+| `aiowc_ea_abandoned_carts` | Отслеживание корзин |
 | `aiowc_workflow_executions` | Защита от повторного выполнения |
+| `aiowc_ea_suppressions` | Адреса, отказавшиеся от писем |
 
 ## Интерфейс в админке {#admin-ui}
 
@@ -113,43 +112,20 @@ format: md
 | POST | `/email-automation/send-test` | Отправить пробное письмо |
 | GET | `/email-automation/diagnostics` | Проверки состояния |
 | POST | `/email-automation/cleanup` | Ручная очистка |
+| GET/PUT | `/email-automation/settings` | Прочитать и записать настройки модуля |
+| GET | `/email-automation/triggers`, `/rules`, `/actions`, `/placeholders` | Что доступно в конструкторе сценариев |
 
 ## Структура файлов {#file-structure}
 
 ```
 includes/Modules/EmailAutomation/
 ├── EmailAutomationModule.php
-├── Schema/DatabaseSchema.php
-├── DTO/
-│   ├── BrandProfile.php
-│   ├── EmailTemplate.php
-│   ├── Workflow.php
-│   ├── WorkflowAction.php
-│   ├── WorkflowRule.php
-│   └── WorkflowLog.php
-├── Repository/
-│   ├── BrandProfileRepository.php
-│   ├── EmailTemplateRepository.php
-│   ├── WorkflowRepository.php
-│   ├── WorkflowLogRepository.php
-│   └── AbandonedCartRepository.php
-├── Service/
-│   ├── EmailRenderer.php
-│   ├── TemplateOverrideService.php
-│   ├── PlaceholderResolver.php
-│   ├── TriggerRegistry.php
-│   ├── RuleEvaluator.php
-│   ├── ActionExecutor.php
-│   ├── WorkflowEngine.php
-│   ├── IdempotencyService.php
-│   ├── AbandonedCartDetector.php
-│   └── DiagnosticsService.php
-├── Rest/EmailAutomationRest.php
-├── Frontend/EmailPreviewHandler.php
-└── Jobs/
-    ├── AbandonedCartDetectorJob.php
-    ├── WorkflowRunnerJob.php
-    └── LogCleanupJob.php
+├── Schema/          tables and the default templates
+├── DTO/             BrandProfile, EmailTemplate, Workflow, WorkflowLog
+├── Repository/      brand profile, templates, workflows, logs
+├── Service/         rendering, placeholders, triggers, rules, actions, engine
+├── Rest/            routes and their endpoints
+└── Jobs/            WorkflowRunnerJob, LogCleanupJob
 ```
 
 ## События наблюдаемости {#observability-events}

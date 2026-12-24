@@ -1,6 +1,6 @@
 ---
 id: instagram-shop-advanced
-title: "Instagram 商店集成（高级版）"
+title: "Instagram Shop 集成（高级）"
 description: "在商店中展示已连接 Instagram 账户的媒体网格，记录浏览和点击，并把商品推送到支撑 Instagram 商店的 Facebook 商品目录。"
 keywords:
   - woocommerce instagram
@@ -46,16 +46,14 @@ Instagram 模块会把已连接 Instagram 账户的近期媒体拉取到商店�
 | `facebook_catalog_id` | 空 | 商品要推送到的目录。 |
 | `show_feed_on_site` | `false` | 开启时，在网站页脚输出动态网格。 |
 | `feed_count` | `12` | 默认显示的帖子数；限制在 1 到 50 之间。 |
-| `auto_sync_catalog` | `true` | 为商品目录任务保存的标志。 |
-| `auto_refresh_feed` | `true` | 为动态任务保存的标志。 |
+| `auto_sync_catalog` | `true` | 每天把商品推送到目录一次。关闭后会移除该任务。 |
+| `auto_refresh_feed` | `true` | 每小时获取新帖子。关闭后会移除该任务。 |
 
-没有保存凭据时，API 服务会报告自身尚未配置，抓取和推送都会直接失败，不再继续。这个模块没有设置 REST 路由，因此无法通过 API 修改这些值。
-
-两个 `auto_*` 标志会被保存，但从不被读取：只要模块启用，两个任务就会被安排，并且不管这两个标志怎样都会运行。
+没有保存凭据时，API 服务会报告自己尚未配置，获取和推送都会停止，不写入任何内容。
 
 ## 管理界面 {#admin-screen}
 
-**Instagram** 标签页只是一个占位界面。它显示一个标题、一个“立即同步”按钮、一个只读字段（显示的是固定的占位字符串，而不是凭据）、一个“重新连接 Instagram 账户”按钮，以及四个空白的图片格。界面上没有任何控件会发出请求。下文的路由只能通过直接调用 API 访问，连接设置也只能在数据库中修改。
+**Instagram** 标签页有两个子标签页。**Feed** 显示已保存的帖子及其数据：帖子数量，以及 30 天内的浏览量和点击量。**设置**包含连接信息、显示选项和两个自动任务。
 
 ## REST API 端点 {#rest-api-endpoints}
 
@@ -69,6 +67,7 @@ Instagram 模块会把已连接 Instagram 账户的近期媒体拉取到商店�
 | POST | `/instagram/tag-products` | 在帖子的 `x`、`y` 坐标处标记一个商品。 | `post_id`、`product_id` | 管理 |
 | DELETE | `/instagram/tags/{id}` | 移除一个标记。 | `id` | 管理 |
 | GET | `/instagram/analytics` | 固定 30 天窗口内的浏览和点击数。 | – | 管理 |
+| GET / PATCH / PUT / POST | `/instagram/settings` | 读取和写入模块设置。 | – | 管理 |
 
 “管理”表示需要 `manage_woocommerce` 权限；通过 cookie 进行身份验证的请求还需要 REST nonce。公开读取限制为每个调用方每分钟 120 次请求；公开写入限制为每分钟 30 次，并且需要 REST nonce。
 
@@ -104,7 +103,7 @@ Instagram 模块会把已连接 Instagram 账户的近期媒体拉取到商店�
 | `aiowc_instagram_refresh_feed` | 每小时 | 把近期媒体抓取到帖子表中。 |
 | `aiowc_instagram_sync_catalog` | 每天 | 把商品推送到 Facebook 商品目录。 |
 
-两者都是 WP-Cron 事件，在模块启用时安排，停用时移除。没有保存凭据时，两个任务照常运行，但会直接失败，不写入任何内容。
+两者都是 WP-Cron 事件。各自的 `auto_*` 设置开启时，任务会保持安排；停用模块时，两个任务都会移除。没有保存凭据时，两个任务照常运行，但会直接停止，不写入任何内容。
 
 ## 权益限制 {#entitlement-limits}
 

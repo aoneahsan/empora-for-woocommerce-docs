@@ -130,6 +130,7 @@ Todas las rutas están en `aiowc/v1` y responden con la estructura `{ success, d
 | PATCH / PUT / POST | `/rentals/{id}` | Actualizar un alquiler. | `manage_woocommerce` | `id` |
 | POST | `/rentals/{id}/return` | Registrar la devolución. | `manage_woocommerce` | `id`, `return_date` |
 | POST | `/rentals/{id}/cancel` | Cancelar un alquiler. | `manage_woocommerce` | `id` |
+| POST | `/rentals/quote` | Calcular el precio de un alquiler para las fechas elegidas; pública y con límite de solicitudes. | Pública, con límite de solicitudes | `product_id`, `start`, `end`, `period` |
 | GET | `/rentals/overview` | Conteos y totales. | `manage_woocommerce` | – |
 | GET / POST | `/rentals/products/{product_id}/periods` | Leer y definir los períodos de alquiler de un producto. | `manage_woocommerce` | `product_id`, `periods` al escribir |
 | POST / DELETE | `/rentals/products/{product_id}/block-dates` | Bloquear y desbloquear fechas. | `manage_woocommerce` | `product_id`, `start_date`, `end_date` |

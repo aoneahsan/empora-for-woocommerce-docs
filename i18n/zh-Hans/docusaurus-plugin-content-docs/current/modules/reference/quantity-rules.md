@@ -76,6 +76,7 @@ format: md
 | PATCH / PUT / POST | `/quantity-rules/{id}` | 更新一条规则。三个动词都已注册。 | `manage_woocommerce` | `id` |
 | DELETE | `/quantity-rules/{id}` | 删除一条规则。 | `manage_woocommerce` | `id` |
 | POST | `/quantity-rules/bulk` | 同时对多条规则执行一项操作。 | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/quantity-rules/settings` | 读取和写入模块设置。 | `manage_woocommerce` | – |
 | POST | `/quantity-rules/validate` | 查询某个数量是否被允许。 | 公开，有速率限制 | `product_id` |
 
 `/validate` 是公开的，并且有速率限制，因为商品页面会为未登录的访客调用它；管理界面的测试工具使用的也是它。

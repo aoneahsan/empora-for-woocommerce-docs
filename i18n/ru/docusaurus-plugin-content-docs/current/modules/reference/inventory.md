@@ -62,6 +62,7 @@ format: md
 | PUT | `/inventory/locations/{id}` | Обновить место хранения. | `id` |
 | DELETE | `/inventory/locations/{id}` | Удалить место хранения. | `id` |
 | GET | `/inventory/logs` | Журнал аудита; принимает `product_id`, `location_id`, `change_type`, `start_date`, `end_date`, `limit`, `offset`. | – |
+| POST | `/inventory/sync` | Запустить синхронизацию остатков сейчас. | – |
 | GET | `/inventory/low-stock` | Товары с остатком не больше порога; принимает `threshold`, `limit`. | – |
 | POST | `/inventory/products/{product_id}/adjust` | Изменить остаток; принимает `reason` и `location_id`. | `product_id`, `quantity` |
 | GET | `/inventory/products/{product_id}/history` | История остатков одного товара; принимает `limit`. | `product_id` |

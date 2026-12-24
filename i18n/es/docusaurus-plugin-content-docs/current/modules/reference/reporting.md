@@ -46,13 +46,8 @@ inventario recibe un `threshold` de stock.
 
 `Service/ExportService.php` arma una tabla HTML con el informe elegido y luego:
 
-- Si la clase `TCPDF` está disponible, genera a partir de ese HTML un PDF A4 horizontal.
-- Si no lo está, devuelve el propio HTML, para que el cliente que lo solicitó lo imprima como PDF.
-
-**TCPDF no es una dependencia de este plugin.** No está en `composer.json` ni en el directorio vendor, y el
-manifiesto del módulo registra la carencia como `missing classes: TCPDF`. Así que, en una instalación estándar, una
-exportación a PDF devuelve HTML imprimible, no un archivo PDF. Un sitio que instale TCPDF por su cuenta sí recibe el
-PDF.
+- Con Dompdf, que viene con el plugin, genera un PDF A4 horizontal a partir de ese HTML. Si el sitio tiene TCPDF, se usa TCPDF.
+- Sin ninguna de las dos bibliotecas, devuelve el propio HTML para que el navegador lo imprima o lo guarde como PDF.
 
 ## Ajustes {#settings}
 
@@ -64,7 +59,6 @@ Se leen con `ModuleSettings` y el prefijo `aiowc_rep_`; los valores predetermina
 | `email_reports` | `false` | Si se envían los correos de informes programados |
 | `default_date_range` | `30` | Días que abarca un informe cuando no se indica un rango |
 | `currency_display` | `symbol` | Si los montos muestran el símbolo o el código de la moneda |
-| `cleanup_days` | `90` | Antigüedad a partir de la cual se depuran los datos de trabajo de los informes |
 | `snapshot_retention` | `365` | Días que se conservan las instantáneas |
 
 ## Pantalla de administración {#admin-screen}
@@ -136,9 +130,7 @@ intervalo fijo de 6 horas de arriba.
 
 ## Límites de la autorización {#entitlement-limits}
 
-La autorización `reporting` controla el módulo completo. El código del módulo no implementa ningún tope en
-ejecuciones de informes, programaciones o filas de instantáneas; la conservación depende de `cleanup_days` y
-`snapshot_retention`.
+La autorización `reporting` controla el módulo completo. El código del módulo no implementa ningún tope en ejecuciones de informes, programaciones o filas de instantáneas; la conservación depende de `snapshot_retention`.
 
 ## Documentación relacionada {#related-documentation}
 

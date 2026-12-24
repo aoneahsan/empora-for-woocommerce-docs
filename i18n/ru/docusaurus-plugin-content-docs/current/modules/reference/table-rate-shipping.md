@@ -104,6 +104,7 @@ min, max, cost, per_item, country, state, postcode, label
 | PATCH / PUT / POST | `/shipping/table-rates/{id}` | Обновить табличный тариф. Зарегистрированы все три метода. | `id` |
 | DELETE | `/shipping/table-rates/{id}` | Удалить табличный тариф и его диапазоны. | `id` |
 | POST | `/shipping/table-rates/{id}/clone` | Скопировать табличный тариф вместе с диапазонами. | `id` |
+| GET / PATCH / PUT / POST | `/shipping/table-rates/settings` | Прочитать и записать настройки модуля. | – |
 | POST | `/shipping/import-rates` | Загрузить в тариф CSV с диапазонами. | – |
 | POST | `/shipping/test-rate` | Рассчитать по таблицам пробную корзину. | – |
 

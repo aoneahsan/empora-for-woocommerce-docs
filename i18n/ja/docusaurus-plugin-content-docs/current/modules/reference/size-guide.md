@@ -72,6 +72,7 @@ format: md
 | DELETE | `/size-guides/{id}` | ガイドを削除します | `id` | 管理 |
 | POST | `/size-guides/{id}/recommend` | 送信された採寸値からサイズを提案します | `id`、`product_id` | 公開の書き込み用の確認 |
 | GET | `/size-guides/analytics` | 提案の集計値 | — | 管理 |
+| GET / PATCH / PUT / POST | `/size-guides/settings` | モジュールの設定を読み書きします。 | — | 管理 |
 
 ## WooCommerce との連携 {#woocommerce-integration}
 

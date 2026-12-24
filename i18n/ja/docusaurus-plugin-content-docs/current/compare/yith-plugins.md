@@ -1,7 +1,8 @@
 ---
 id: yith-plugins
-title: "YITH のプラグイン（個別購入）から Empora への移行"
-description: "YITH のプラグイン（個別購入）と Empora の違いを、2026-12-22 に相手のページで読み取った価格とともに説明し、WooCommerce ストアを移行する手順を紹介します。"
+title: "YITH のプラグインから Empora への移行"
+sidebar_label: "YITH のプラグイン（個別購入）から Empora への移行"
+description: "YITH のプラグイン（個別購入）と Empora の違いを、2026-12-22 に各社のページで確認した価格とともに説明し、WooCommerce ストアを移す手順を案内します。"
 sidebar_position: 14
 keywords:
   - yith plugins alternative
@@ -24,7 +25,7 @@ Empora 自身のプランは [料金ページ](/pricing) にあります。
 | 相手のページの記載 | Empora のモジュール |
 |---|---|
 | ほしい物リスト | [ほしい物リスト](/modules/reference/wishlist) |
-| サブスクリプション | [サブスクリプション](/modules/reference/subscriptions) |
+| サブスクリプション | [定期購入](/modules/reference/subscriptions) |
 
 ## 移行方法 {#moving-across}
 

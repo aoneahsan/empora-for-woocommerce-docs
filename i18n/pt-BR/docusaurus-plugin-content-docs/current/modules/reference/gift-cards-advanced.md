@@ -84,6 +84,7 @@ Todas as rotas ficam em `aiowc/v1` e respondem com o envelope `{ success, data, 
 | POST | `/gift-cards-advanced/send` | Envia um vale ao destinatário. | Verificação de envio | `card_id` |
 | GET | `/gift-cards-advanced/designs` | Os designs disponíveis. | Pública, com limite de requisições | – |
 | POST | `/gift-cards-advanced/designs` | Cria um design. | `manage_woocommerce` | `name` |
+| GET / PATCH / PUT / POST | `/gift-cards-advanced/settings` | Lê e grava as configurações do módulo. | `manage_woocommerce` | – |
 | GET | `/gift-cards-advanced/{code}/balance` | Consulta o saldo de um código. | Pública, com limite de requisições | – |
 | POST | `/gift-cards-advanced/{code}/apply` | Aplica um código ao carrinho. | Nonce, com limite de requisições | – |
 

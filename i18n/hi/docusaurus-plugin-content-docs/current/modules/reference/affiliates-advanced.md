@@ -40,10 +40,10 @@ format: md
 | `min_payout_amount` | `50.0` | भुगतान का अनुरोध स्वीकार होने के लिए एफ़िलिएट का कम से कम कितना बैलेंस हो। |
 | `exclude_coupon_orders` | `false` | चालू हो, तो जिस ऑर्डर में कोई भी कूपन लगा हो उस पर कमीशन नहीं मिलता। |
 | `two_tier_enabled` | `false` | चालू हो, तो रेफ़र करने वाले एफ़िलिएट के ऊपर वाले एफ़िलिएट को भी उस कमीशन का आधा मिलता है। |
-| `commission_on_refund` | `deduct` | रिफ़ंड हुए ऑर्डर के लिए सहेजी गई नीति। |
+| `commission_on_refund` | `deduct` | ऑर्डर का रिफ़ंड होने पर उसके कमीशन का क्या होता है। |
 | `click_retention_days` | `180` | इतने पुराने होने पर क्लिक की पंक्तियां सफ़ाई वाला जॉब मिटा देता है। |
 
-दो सेटिंग्स REST के रास्ते तक नहीं पहुंचतीं। `AffiliatesController` अपने `AffiliateService` और `PayoutService` बिना आर्गुमेंट के बनाता है, इसलिए `POST /affiliates/register` हमेशा ऐसे चलता है मानो `require_approval` का मान `true` हो, और `POST /affiliates/request-payout` हमेशा सर्विस की अपनी डिफ़ॉल्ट न्यूनतम रकम 50 लगाता है। `commission_on_refund` कमीशन सर्विस में पढ़ा जाता है और `commissionOnRefundPolicy()` से मिलता है, लेकिन रिफ़ंड का कोई हुक रजिस्टर नहीं है और `markRefunded()` को कोई कॉल नहीं करता, इसलिए फ़िलहाल इस सेटिंग से कुछ नहीं बदलता।
+`require_approval` और `min_payout_amount` रजिस्ट्रेशन और भुगतान के रूट पर भी लागू होती हैं। ऑर्डर का रिफ़ंड होने पर उसका कमीशन भी रिफ़ंड हुआ दर्ज होता है, जब तक `commission_on_refund` का मान `keep` न हो।
 
 ## एडमिन स्क्रीन {#admin-screen}
 
@@ -85,6 +85,7 @@ format: md
 | DELETE | `/affiliates/admin/materials/{id}` | सामग्री का रिकॉर्ड मिटाना। | – |
 | GET | `/affiliates/admin/payouts` | भुगतान के अनुरोधों की सूची। | – |
 | PUT / PATCH / POST | `/affiliates/admin/payouts/{id}` | भुगतान की स्थिति बदलना; `note` स्वीकार करता है। | `status` |
+| GET / PATCH / PUT / POST | `/affiliates/settings` | मॉड्यूल की सेटिंग्स पढ़ना और लिखना। | – |
 
 ## WooCommerce से जुड़ाव {#woocommerce-integration}
 

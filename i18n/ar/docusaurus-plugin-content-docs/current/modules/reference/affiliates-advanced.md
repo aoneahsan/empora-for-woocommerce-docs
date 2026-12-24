@@ -40,10 +40,10 @@ format: md
 | `min_payout_amount` | `50.0` | الرصيد الذي يلزم المسوّق قبل قبول طلب الصرف. |
 | `exclude_coupon_orders` | `false` | عند تشغيله، لا يكسب الطلب الذي استُخدمت فيه أي قسيمة أي عمولة. |
 | `two_tier_enabled` | `false` | عند تشغيله، يكسب المسوّق الأصل للمسوّق المُحيل أيضًا نصف عمولة التابع. |
-| `commission_on_refund` | `deduct` | السياسة المحفوظة للطلب الذي استُرد مبلغه. |
+| `commission_on_refund` | `deduct` | ما يحدث للعمولة عند استرداد مبلغ طلبها. |
 | `click_retention_days` | `180` | العمر الذي تحذف عنده مهمة التنظيف صفوف النقرات. |
 
-إعدادان لا يصلان إلى مسار REST. إذ يبني `AffiliatesController` نسختيه الخاصتين من `AffiliateService` و`PayoutService` دون وسائط، فيتصرف `POST /affiliates/register` دائمًا كأن قيمة `require_approval` هي `true`، ويطبّق `POST /affiliates/request-payout` دائمًا الحد الأدنى الافتراضي للخدمة نفسها، وهو 50. أما `commission_on_refund` فيُقرأ في خدمة العمولات وتعرضه ⁦`commissionOnRefundPolicy()`⁩، لكن لا يوجد خطاف مسجَّل للاسترداد، ولا يستدعي شيءٌ ⁦`markRefunded()`⁩، فهذا الإعداد لا يغيّر شيئًا حاليًا.
+ينطبق `require_approval` و`min_payout_amount` على مسارَي التسجيل والصرف أيضًا. وعند استرداد مبلغ طلب، تُعلَّم عمولته بأنها مستردة كذلك، إلا إذا كانت قيمة `commission_on_refund` هي `keep`.
 
 ## شاشة الإدارة {#admin-screen}
 
@@ -85,6 +85,7 @@ format: md
 | DELETE | ⁦`/affiliates/admin/materials/{id}`⁩ | حذف سجل مادة ترويجية. | – |
 | GET | ⁦`/affiliates/admin/payouts`⁩ | سرد طلبات الصرف. | – |
 | PUT / PATCH / POST | ⁦`/affiliates/admin/payouts/{id}`⁩ | تغيير حالة طلب صرف؛ ويقبل `note`. | `status` |
+| GET / PATCH / PUT / POST | ⁦`/affiliates/settings`⁩ | قراءة إعدادات الوحدة وكتابتها. | – |
 
 ## التكامل مع WooCommerce {#woocommerce-integration}
 

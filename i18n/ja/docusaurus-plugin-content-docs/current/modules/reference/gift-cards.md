@@ -49,7 +49,7 @@ format: md
 
 ## 設定 {#settings}
 
-このモジュールには `DEFAULTS` 定数がありません。設定は `GET`/`PUT /gift-cards/settings` を通じて読み書きされ、モジュールのクラスに定数として宣言されるのではなく、モジュール独自の設定処理によって保存されます。
+既定値は、モジュールの `SettingsShape` クラスで宣言されています。たとえば、コードは `GC` で始まる16文字で、カードの有効期限は365日です。管理画面は `GET`/`PUT /gift-cards/settings` で読み書きし、モジュールにないキーは拒否されます。
 
 ## カード {#the-card}
 
@@ -78,12 +78,7 @@ format: md
 
 カードは、保存済みのデザインから PDF のギフト券として作成できます。PDF の生成には、プラグインに同梱の **Dompdf** を使います。サイトに TCPDF がある場合は、代わりに TCPDF を使います。
 
-ギフト券の QR コードは、利用できるライブラリで生成されます。順番は `chillerlan/php-qrcode`、次に `endroid/qr-code` で、どちらもインストールされていない場合は **Google Charts の画像 URL** で代用します。
-
-🔴 **どちらの QR ライブラリもプラグインには同梱されていない** ため、標準のインストールではこの代用が使われます。そこから、次の2つの重要な点が生じます。
-
-- ギフト券の QR 画像は **第三者である Google のエンドポイント** から読み込まれ、ギフトカードのコードを含む利用 URL が、そのリクエストのクエリ文字列に入ります。ギフトカードのコードを、持っているだけで使える認証情報として扱う場合は、この点を考慮してください。
-- このエンドポイントは、Google の旧来の Image Charts サービスです。QR コードを確実に表示したい場合は、2つの QR ライブラリのどちらかをインストールしてください。モジュールが画像をローカルで生成するようになります。
+ギフト券の QR コードは、プラグインに同梱の `chillerlan/php-qrcode` を使って、ご自身のサーバーで描画されます。外部のサービスは呼び出さないため、ギフトカードのコードがサイトの外に出ることはありません。
 
 ## 多通貨 {#multi-currency}
 
@@ -110,11 +105,14 @@ format: md
 | GET | `/gift-cards/{id}/transactions` | そのカードの台帳。 |
 | GET | `/gift-cards/statistics` | すべてのカードの合計。 |
 | GET | `/gift-cards/diagnostics` | モジュール自身の状態の詳細。 |
+| POST | `/gift-cards/cleanup` | クリーンアップを今すぐ実行します。 |
 | GET / PATCH / PUT / POST | `/gift-cards/settings` | 設定を読み書きします。 |
 | GET / POST | `/gift-cards/templates` | ギフト券のデザインの一覧を取得し、作成します。 |
 | GET / PATCH / PUT / POST / DELETE | `/gift-cards/templates/{id}` | 1つのデザインを管理します。 |
 | GET | `/gift-cards/templates/{id}/preview` | 確認用にデザインを表示します。 |
+| POST | `/gift-cards/templates/{id}/set-default` | デザインを既定にします。 |
 | GET | `/store-credit/customer/{user_id}` | お客様のストアクレジット。 |
+| GET | `/gift-cards/store-credit` | ストアクレジットを持つお客様。 |
 | POST | `/store-credit/issue` | ストアクレジットを発行します（`user_id`、`amount`）。 |
 
 ### お客様用のルート {#customer-routes}
@@ -183,7 +181,5 @@ format: md
 
 ## 既知の制限 {#known-gaps}
 
-- **QR コードの代用では、利用 URL をクエリ文字列に入れて、第三者である Google のエンドポイントを呼び出します**。QR ライブラリがプラグインに同梱されていないためです。画像をローカルで生成するには、`chillerlan/php-qrcode` または `endroid/qr-code` をインストールしてください。
 - **モジュールキーが `gift_cards` であるのに対し、利用権キーは `vouchers` です**。ライセンスを読むときや連携を組むときに、間違えやすい点です。
 - ストアクレジットをオンにするまで、このモジュールのストアクレジットのカードは、[スマートクーポン（高度）](/modules/reference/smart-coupons-advanced) の残高とは別のままです。それを知らせるのは、管理画面の通知だけです。
-- 設定はモジュールの既定値として宣言されていないため、どのような設定があり、既定値が何であるかを1か所で確認できるコードはありません。

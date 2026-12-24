@@ -43,13 +43,11 @@ Stored in the bundled option row `aiowc_wl_settings`; legacy per-key options `ai
 | `enableForGuests`     | `enable_for_guests`      | `true`              | Allow wishlists for shoppers who are not signed in.                                        |
 | `defaultPrivacy`      | `default_privacy`        | `private`           | `private`, `shared` (by link) or `public`.                                                 |
 | `buttonPosition`      | `button_position`        | `after_add_to_cart` | Where the save button is drawn on the product page.                                        |
-| `showCount`           | `show_count`             | `true`              | Read by the settings API but not by any front-end handler — see [Known gaps](#known-gaps). |
+| `showCount` | `show_count` | `true` | Shows the number of saved items in the My Account menu. |
 | `priceDropThreshold`  | `price_drop_threshold`   | `10`                | Percentage fall that counts as a price drop.                                               |
 | `priceDropEmail`      | `price_drop_email`       | `true`              | Send the price-drop email. Off makes the job return without checking.                      |
 | `maxWishlistsPerUser` | `max_wishlists_per_user` | `5`                 | Cap on lists per shopper.                                                                  |
 | `cleanupDays`         | `cleanup_days`           | `90`                | Age at which the cleanup job removes an abandoned guest list.                              |
-
-> The settings prefix `aiowc_wl_` is shared with the [Waitlist](/modules/reference/waitlist) module, so both write to the same `aiowc_wl_settings` row. See [Known gaps](#known-gaps).
 
 ## Identity: signed-in and guest {#identity-signed-in-and-guest}
 
@@ -88,6 +86,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET                | `/wishlists/{id}`              | Read one list with its items.                                      | Session guard           | `id`               |
 | PUT / PATCH / POST | `/wishlists/{id}`              | Rename a list or change its privacy.                               | Session guard           | `id`               |
 | DELETE             | `/wishlists/{id}`              | Delete a list.                                                     | Session guard           | `id`               |
+| POST | `/wishlists/quick-remove` | Take a product off the caller’s lists. | Session guard | `product_id` |
 | POST               | `/wishlists/{id}/items`        | Add a product, with `variation_id` and `quantity`.                 | Session guard           | `id`, `product_id` |
 | DELETE             | `/wishlists/items/{item_id}`   | Remove an item.                                                    | Session guard           | `item_id`          |
 | POST               | `/wishlists/{id}/move-to-cart` | Move every item on the list into the cart.                         | Session guard           | `id`               |
@@ -137,7 +136,4 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 
 ## Known gaps {#known-gaps}
 
-- **The settings prefix collides with Waitlist.** Both modules declare `SETTINGS_PREFIX = 'aiowc_wl_'` and both persist to `aiowc_wl_settings`. Wishlist reads through `ModuleSettings`, which merges its own defaults over whatever the row holds, so it keeps working — but the two modules' keys share one row, and Waitlist, which seeds only when the row is empty, never writes its own.
-- **A default wishlist's privacy is read from a legacy option.** `WishlistRepository::createDefault()` calls `get_option('aiowc_wl_default_privacy', 'private')` rather than the bundled setting. Once the bundled row exists the migration deletes that legacy key, so a newly created default list is always `private` regardless of `defaultPrivacy` (`includes/Modules/Wishlist/Repository/WishlistRepository.php:143`).
-- **`showCount` has no effect on the storefront.** It is stored, returned by the settings API and offered in the admin form, but no front-end handler reads it.
 - There is no admin screen for browsing or editing individual wishlists; the overview reports totals and the most-saved products only.

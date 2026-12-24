@@ -110,6 +110,9 @@ format: md
 | GET | `/bundles/{id}` | 单个组合及其各项。 |
 | PATCH / PUT / POST | `/bundles/{id}` | 更新组合。三种方法都已注册。 |
 | DELETE | `/bundles/{id}` | 删除组合。 |
+| GET / PATCH / PUT / POST | `/bundles/{id}/contents` | 读取和保存组合中的商品。 |
+| GET | `/bundles/products/{id}/variations` | 某个商品的变体。 |
+| GET | `/bundles/product-search` | 查找可以放入组合的商品。 |
 | POST | `/bundles/{id}/items` | 向组合添加一项。 |
 | PATCH / PUT / POST | `/bundles/items/{id}` | 更新组合项。 |
 | DELETE | `/bundles/items/{id}` | 删除组合项。 |

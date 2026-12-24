@@ -99,6 +99,7 @@ Toutes les routes sont dans `aiowc/v1` et répondent avec l’enveloppe `{ succe
 | GET | `/subscriptions/{id}/orders` | Ses commandes. | `id` |
 | GET | `/subscriptions/{id}/status-history` | Son journal des états. | `id` |
 | GET | `/subscriptions/{id}/retry-history` | Ses tentatives de paiement. | `id` |
+| POST | `/subscriptions/cleanup` | Lance le nettoyage maintenant. | – |
 | GET | `/subscriptions/overview` | MRR, attrition et nombre d’abonnements par état. | – |
 | GET | `/subscriptions/diagnostics` | Le détail de santé propre au module. | – |
 | GET / PATCH / PUT / POST | `/subscriptions/settings` | Lit et écrit les réglages. | – |

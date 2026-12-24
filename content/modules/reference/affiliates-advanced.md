@@ -40,10 +40,10 @@ Stored in the bundled option row `aiowc_aff_settings`; legacy per-key options `a
 | `min_payout_amount`       | `50.0`   | Balance an affiliate needs before a payout request is accepted.                    |
 | `exclude_coupon_orders`   | `false`  | When on, an order that used any coupon earns no commission.                        |
 | `two_tier_enabled`        | `false`  | When on, a referring affiliate's parent also earns half of the child commission.   |
-| `commission_on_refund`    | `deduct` | Stored policy for a refunded order.                                                |
+| `commission_on_refund` | `deduct` | What happens to the commission when its order is refunded. |
 | `click_retention_days`    | `180`    | Age at which click rows are deleted by the cleanup job.                            |
 
-Two settings do not reach the REST path. `AffiliatesController` builds its own `AffiliateService` and `PayoutService` without arguments, so `POST /affiliates/register` always behaves as if `require_approval` were `true`, and `POST /affiliates/request-payout` always applies the service's own default minimum of 50. `commission_on_refund` is read into the commission service and exposed by `commissionOnRefundPolicy()`, but no refund hook is registered and `markRefunded()` has no caller, so the setting currently changes nothing.
+`require_approval` and `min_payout_amount` apply to the registration and payout routes as well. When an order is refunded, its commission is marked refunded too, unless `commission_on_refund` is `keep`.
 
 ## Admin screen {#admin-screen}
 
@@ -85,6 +85,7 @@ All routes are on `aiowc/v1`. "Manage" means `manage_woocommerce` plus a REST no
 | DELETE             | `/affiliates/admin/materials/{id}`  | Delete a material record.                                          | –             |
 | GET                | `/affiliates/admin/payouts`         | List payout requests.                                              | –             |
 | PUT / PATCH / POST | `/affiliates/admin/payouts/{id}`    | Change a payout's status; accepts a `note`.                        | `status`      |
+| GET / PATCH / PUT / POST | `/affiliates/settings` | Read and write the module settings. | – |
 
 ## WooCommerce integration {#woocommerce-integration}
 

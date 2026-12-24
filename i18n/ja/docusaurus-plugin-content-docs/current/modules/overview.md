@@ -99,7 +99,7 @@ Empora は、独立した **モジュール** で構成されています。モ�
 | 購入手続きの独自項目 | `checkout` |
 | 配送日と時間帯 | `delivery` |
 | 複数ステップの購入手続き | `multi-step-checkout` |
-| PDF 請求書と納品書 | `invoicing` |
+| PDF 請求書と梱包明細書 | `invoicing` |
 | 予約注文（高度） | `pre-orders-advanced` |
 | 返品と返金（高度） | `returns-advanced` |
 

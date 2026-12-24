@@ -76,8 +76,12 @@ nginx など、`.htaccess` を無視するサーバーでは、直接のダウ�
 | --- | --- | --- | --- |
 | POST | `/product-designer/designs` | ストアフロント（ゲストを含む） | デザインをプレビューとともに保存し、デザインのキーを返します。 |
 | POST | `/product-designer/uploads` | ストアフロント（ゲストを含む） | 画像をアップロードし、キー、サイズ、実効 DPI、警告を返します。 |
+| GET | `/product-designer/uploads/{key}` | ストアフロント（ゲストを含む） | アップロードした画像を、キーで読み取ります。 |
 | GET | `/product-designer/products/{id}/template` | 管理者 | 商品のテンプレートを取得します。 |
 | PUT / PATCH / POST | `/product-designer/products/{id}/template` | 管理者 | 商品のテンプレートを保存します。 |
+| GET | `/product-designer/products` | 管理者 | デザインできる商品。 |
+| GET | `/product-designer/orders` | 管理者 | デザインを含む注文。 |
+| POST | `/product-designer/designs/{key}/production/retry` | 管理者 | デザインの印刷用ファイルを作り直します。 |
 | GET | `/product-designer/orders/{order_id}/designs` | 管理者 | 注文に含まれるデザイン。 |
 | GET | `/product-designer/designs/{key}/preview` | 管理者 | プレビュー画像をダウンロードします。 |
 | GET | `/product-designer/designs/{key}/production` | 管理者 | 制作用ファイルをダウンロードします。 |

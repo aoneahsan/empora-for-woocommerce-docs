@@ -114,6 +114,8 @@ Registered by `StoreCreditRest::register_routes()` on `rest_api_init`. The custo
 | GET                | `/store-credit/users/{user_id}`     | One customer's wallet, read by an administrator.       |
 | POST               | `/store-credit/adjust`              | Adjust one customer's balance.                         |
 | POST               | `/store-credit/bulk-adjust`         | Adjust several customers at once.                      |
+| GET | `/store-credit/reconciliation` | Balances that do not match their ledger. |
+| POST | `/store-credit/orders/{id}/return-overpayment` | Return credit taken beyond an order’s total. |
 | GET                | `/store-credit/recent-transactions` | The most recent ledger entries across customers.       |
 | GET                | `/store-credit/settings`            | Read the settings.                                     |
 | PUT / PATCH / POST | `/store-credit/settings`            | Update the settings.                                   |

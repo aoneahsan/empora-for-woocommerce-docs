@@ -1,7 +1,8 @@
 ---
 id: troubleshooting
-title: トラブルシューティング
-description: Empora for WooCommerce でよくある問題の解決方法です。有効化、ライセンス、表示されないモジュール、ストアフロントでの表示、キャッシュについて説明します。
+title: "Empora for WooCommerce のトラブルシューティング"
+sidebar_label: トラブルシューティング
+description: "Empora のメニューがない、プレミアムモジュールが灰色になる、ライセンスを有効化できない、機能が表示されない、キャッシュなど、よくある問題の解決方法です。"
 keywords:
   - empora troubleshooting
   - woocommerce plugin not working
@@ -22,7 +23,7 @@ import compatibility from '@site/src/data/compatibility.json';
 ## プレミアムモジュールがグレー表示になっている、または見当たらない {#a-premium-module-is-greyed-out--missing}
 
 - そのモジュールがプランに含まれていません。**Empora → プラン** を開き、利用権の一覧を確認してください。使えるようになるのは、一覧に載っているモジュールだけです。
-- アップグレードした直後なら、次のライセンス検証を待つか、ライセンスページを再読み込みして利用権を更新してください。
+- アップグレードした直後なら、次のライセンス検証を待つか、**Empora → プラン** を再読み込みして利用権を更新してください。
 
 ## ライセンスを有効化できない {#license-wont-activate}
 

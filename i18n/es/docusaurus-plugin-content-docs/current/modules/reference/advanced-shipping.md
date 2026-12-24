@@ -177,5 +177,4 @@ El módulo emite una advertencia cuando faltan sus tablas o WooCommerce está in
 
 ## Limitaciones conocidas {#known-gaps}
 
-- La caché de tarifas se limpia según un calendario y no al editar una regla, así que una tarifa puede servirse desde la caché hasta que se ejecute la tarea diaria.
 - La tarea de limpieza depende de Action Scheduler, que viene con WooCommerce; en un sitio donde falta, la tarea nunca se ejecuta y las reglas vencidas nunca se marcan, sin que la comprobación de estado muestre ninguna advertencia.

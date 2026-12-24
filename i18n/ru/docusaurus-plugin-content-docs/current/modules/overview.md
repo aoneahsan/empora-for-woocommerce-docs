@@ -156,9 +156,9 @@ Empora состоит из независимых **модулей**. Кажды
 | Модуль | Ключ |
 | --- | --- |
 | Партнёрская программа Amazon | `amazon-affiliates` |
-| Объявления и реклама в Google | `google_listings_ads` |
-| Фид для Google Покупок | `google-shopping-feed` |
-| Магазин в Instagram (расширенная версия) | `instagram-shop-advanced` |
+| Google Listings & Ads | `google_listings_ads` |
+| Фид Google Shopping | `google-shopping-feed` |
+| Интеграция с Instagram Shop (расширенная) | `instagram-shop-advanced` |
 | Интеграция с Klaviyo | `klaviyo` |
 | Онлайн-чат и поддержка покупателей | `livechat` |
 | Центр платежей | `payments_hub` |

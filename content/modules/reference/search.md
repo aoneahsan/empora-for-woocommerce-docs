@@ -150,4 +150,4 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 - The log-cleanup job has **no retention setting** — unlike [Smart Product Search](/modules/reference/smart-search) and [Advanced Product Filters](/modules/reference/filters-advanced), which each have an `analytics_retention` setting, how long search logs are kept is not exposed as an option.
 - Search queries are stored with a session id and, for signed-in customers, a user id. That is behavioural data about identifiable people and belongs in the store's privacy notice.
 - There is no relevance filter, so result ordering can only be influenced through the per-row index weight.
-- `weight` is on the index row but there is no route or screen for setting it, so promoting a product means writing to the table directly.
+- `weight` is worked out from sales, rating, stock and whether a product is featured. There is no screen for setting it by hand.

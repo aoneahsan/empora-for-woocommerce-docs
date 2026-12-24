@@ -76,6 +76,7 @@ format: md
 | PATCH / PUT / POST | ⁦`/quantity-rules/{id}`⁩ | تحديث قاعدة. والأفعال الثلاثة كلها مسجّلة. | `manage_woocommerce` | `id` |
 | DELETE | ⁦`/quantity-rules/{id}`⁩ | حذف قاعدة. | `manage_woocommerce` | `id` |
 | POST | ⁦`/quantity-rules/bulk`⁩ | تطبيق إجراء على عدة قواعد معًا. | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | ⁦`/quantity-rules/settings`⁩ | قراءة إعدادات الوحدة وكتابتها. | `manage_woocommerce` | – |
 | POST | ⁦`/quantity-rules/validate`⁩ | السؤال عمّا إذا كانت كمية ما مسموحة. | عامة، بحد لعدد الطلبات | `product_id` |
 
 و⁦`/validate`⁩ عام وبحد لعدد الطلبات لأن صفحة المنتج تستدعيه للزوار غير المسجّلين الدخول؛ وهو أيضًا ما تستخدمه أداة الاختبار في الإدارة.

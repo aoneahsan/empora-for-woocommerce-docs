@@ -79,6 +79,7 @@ Toutes les routes sont dans `aiowc/v1` et répondent avec l’enveloppe `{ succe
 | GET | `/bundles-enhanced/{id}` | Un lot, avec ses articles. Lu par la boutique. | Publique, avec limite de débit | `id` |
 | PATCH | `/bundles-enhanced/{id}` | Met à jour un lot. | `manage_woocommerce` | – |
 | DELETE | `/bundles-enhanced/{id}` | Supprime un lot. | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | `/bundles-enhanced/settings` | Lit et enregistre les réglages du module. | `manage_woocommerce` | – |
 | POST | `/bundles-enhanced/{id}/configure` | Calcule le prix d’une configuration et la valide sans l’ajouter. | Nonce, avec limite de débit | `id`, `selections` |
 | POST | `/bundles-enhanced/add-to-cart` | Ajoute un lot configuré au panier. | Nonce, avec limite de débit | `bundle_id`, `selections` |
 

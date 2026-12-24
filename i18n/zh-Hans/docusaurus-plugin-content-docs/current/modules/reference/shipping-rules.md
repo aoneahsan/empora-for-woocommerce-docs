@@ -95,6 +95,7 @@ format: md
 | POST | `/shipping/rules` | 创建一条规则。 | `name` |
 | PATCH / PUT / POST | `/shipping/rules/{id}` | 更新一条规则。三个动词都已注册。 | `id` |
 | DELETE | `/shipping/rules/{id}` | 删除一条规则。 | `id` |
+| GET / PATCH / PUT / POST | `/shipping/rules/settings` | 读取和写入模块设置。 | – |
 | GET | `/shipping/zones` | 所有自定义区域。 | – |
 | POST | `/shipping/zones` | 创建一个自定义区域。 | `name` |
 | PATCH / PUT / POST | `/shipping/zones/{id}` | 更新一个自定义区域。 | `id` |

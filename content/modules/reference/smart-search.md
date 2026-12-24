@@ -149,7 +149,6 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 
 ## Known gaps {#known-gaps}
 
-- `analytics_retention` cannot be set to `0`. The trending job documents `0` as "keep the full search history" and implements it, but the route's minimum is `1`, so the escape hatch is unreachable from any admin screen. The tab offers 1–3650 days.
 - **Two search modules ship and both maintain their own data.** This one and [AJAX Live Search](/modules/reference/search) each keep a separate query log and rebuild job. Running both indexes the catalogue twice and splits the record of what customers searched for. A store should pick one — and the other module additionally offers synonyms, click tracking and an index-weight column.
 - **Three modules hook `pre_get_posts` to change the product query** — this one, [Product Filters](/modules/reference/product-filters) and [Advanced Product Filters](/modules/reference/filters-advanced). Running more than one means several modules rewriting the same query.
 - Search queries are stored with a session id and, for signed-in customers, a user id, retained 90 days by default. That belongs in the store's privacy notice.

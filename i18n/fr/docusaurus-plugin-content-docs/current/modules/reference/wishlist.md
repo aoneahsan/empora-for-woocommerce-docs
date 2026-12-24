@@ -42,13 +42,11 @@ Stockés dans la ligne d’option groupée `aiowc_wl_settings` ; les anciennes
 | `enableForGuests` | `enable_for_guests` | `true` | Autorise les listes de souhaits pour les acheteurs non connectés. |
 | `defaultPrivacy` | `default_privacy` | `private` | `private`, `shared` (par lien) ou `public`. |
 | `buttonPosition` | `button_position` | `after_add_to_cart` | L’endroit où le bouton d’enregistrement s’affiche sur la page produit. |
-| `showCount` | `show_count` | `true` | Lu par l’API des réglages, mais par aucun gestionnaire côté boutique (voir [Limites connues](#known-gaps)). |
+| `showCount` | `show_count` | `true` | Affiche le nombre d’articles enregistrés dans le menu Mon compte. |
 | `priceDropThreshold` | `price_drop_threshold` | `10` | La baisse, en pourcentage, qui compte comme une baisse de prix. |
 | `priceDropEmail` | `price_drop_email` | `true` | Envoie l’e-mail de baisse de prix. Désactivé, la tâche s’arrête sans rien vérifier. |
 | `maxWishlistsPerUser` | `max_wishlists_per_user` | `5` | Le nombre maximal de listes par acheteur. |
 | `cleanupDays` | `cleanup_days` | `90` | L’ancienneté à partir de laquelle la tâche de nettoyage supprime une liste abandonnée par un visiteur non connecté. |
-
-> Le préfixe de réglages `aiowc_wl_` est partagé avec le module [Liste d’attente de produits](/modules/reference/waitlist) : les deux écrivent donc dans la même ligne `aiowc_wl_settings`. Voir [Limites connues](#known-gaps).
 
 ## Identité : clients connectés et visiteurs {#identity-signed-in-and-guest}
 
@@ -87,6 +85,7 @@ Toutes les routes sont dans `aiowc/v1` et répondent avec l’enveloppe `{ succe
 | GET | `/wishlists/{id}` | Lit une liste avec ses articles. | Contrôle de session | `id` |
 | PUT / PATCH / POST | `/wishlists/{id}` | Renomme une liste ou change sa confidentialité. | Contrôle de session | `id` |
 | DELETE | `/wishlists/{id}` | Supprime une liste. | Contrôle de session | `id` |
+| POST | `/wishlists/quick-remove` | Retire un produit des listes de l’appelant. | Contrôle de session | `product_id` |
 | POST | `/wishlists/{id}/items` | Ajoute un produit, avec `variation_id` et `quantity`. | Contrôle de session | `id`, `product_id` |
 | DELETE | `/wishlists/items/{item_id}` | Retire un article. | Contrôle de session | `item_id` |
 | POST | `/wishlists/{id}/move-to-cart` | Déplace tous les articles de la liste dans le panier. | Contrôle de session | `id` |
@@ -136,7 +135,4 @@ Le module signale un avertissement quand ses tables manquent ou que WooCommerce 
 
 ## Limites connues {#known-gaps}
 
-- **Le préfixe des réglages entre en collision avec celui de Liste d’attente.** Les deux modules déclarent `SETTINGS_PREFIX = 'aiowc_wl_'` et enregistrent tous deux dans `aiowc_wl_settings`. Liste de souhaits lit ses réglages via `ModuleSettings`, qui superpose ses propres valeurs par défaut à ce que contient la ligne : le module continue donc de fonctionner. Mais les clés des deux modules partagent une seule ligne, et Liste d’attente, qui n’initialise ses valeurs que si la ligne est vide, n’écrit jamais les siennes.
-- **La confidentialité d’une liste par défaut est lue dans une ancienne option.** `WishlistRepository::createDefault()` appelle `get_option('aiowc_wl_default_privacy', 'private')` au lieu du réglage groupé. Dès que la ligne groupée existe, la migration supprime cette ancienne clé : une liste par défaut nouvellement créée est donc toujours `private`, quelle que soit la valeur de `defaultPrivacy` (`includes/Modules/Wishlist/Repository/WishlistRepository.php:143`).
-- **`showCount` n’a aucun effet sur la boutique.** Il est stocké, renvoyé par l’API des réglages et proposé dans le formulaire d’administration, mais aucun gestionnaire côté boutique ne le lit.
 - Il n’existe pas d’écran d’administration pour parcourir ou modifier une liste de souhaits en particulier ; la vue d’ensemble ne donne que les totaux et les produits les plus enregistrés.

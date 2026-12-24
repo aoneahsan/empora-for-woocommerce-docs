@@ -63,14 +63,12 @@ Oferecer aos donos de loja templates de e-mail personalizáveis e fluxos de auto
 
 ### Recuperação de carrinhos abandonados {#abandoned-cart-recovery}
 
-- Detecção automática de carrinhos (60 minutos ou mais de inatividade)
-- Rastreamento do carrinho com sessão, usuário e e-mail
+- Os carrinhos vêm do módulo [Recuperação de carrinhos abandonados](/modules/reference/abandoned-cart), que só os guarda com o consentimento do comprador
 - Gatilhos de fluxos de recuperação
 - Acompanhamento da situação da recuperação
 
 ### Tarefas em segundo plano {#background-jobs}
 
-- `aiowc_ea_detect_abandoned_carts` - A cada 15 minutos
 - `aiowc_ea_run_workflow_action` - Execução das ações que têm espera
 - `aiowc_ea_cleanup_logs` - Limpeza diária dos registros (retenção de 30 dias)
 
@@ -82,8 +80,9 @@ Oferecer aos donos de loja templates de e-mail personalizáveis e fluxos de auto
 | `aiowc_email_templates` | Conteúdo dos templates de e-mail |
 | `aiowc_workflows` | Definições dos fluxos |
 | `aiowc_workflow_logs` | Histórico de execuções |
-| `aiowc_abandoned_carts` | Rastreamento de carrinhos |
+| `aiowc_ea_abandoned_carts` | Rastreamento de carrinhos |
 | `aiowc_workflow_executions` | Controle de idempotência |
+| `aiowc_ea_suppressions` | Endereços que cancelaram o recebimento |
 
 ## Interface de administração {#admin-ui}
 
@@ -113,43 +112,20 @@ Oferecer aos donos de loja templates de e-mail personalizáveis e fluxos de auto
 | POST | `/email-automation/send-test` | Envia um e-mail de teste |
 | GET | `/email-automation/diagnostics` | Verificações de saúde |
 | POST | `/email-automation/cleanup` | Limpeza manual |
+| GET/PUT | `/email-automation/settings` | Lê e grava as configurações do módulo |
+| GET | `/email-automation/triggers`, `/rules`, `/actions`, `/placeholders` | O que o editor de fluxos pode oferecer |
 
 ## Estrutura de arquivos {#file-structure}
 
 ```
 includes/Modules/EmailAutomation/
 ├── EmailAutomationModule.php
-├── Schema/DatabaseSchema.php
-├── DTO/
-│   ├── BrandProfile.php
-│   ├── EmailTemplate.php
-│   ├── Workflow.php
-│   ├── WorkflowAction.php
-│   ├── WorkflowRule.php
-│   └── WorkflowLog.php
-├── Repository/
-│   ├── BrandProfileRepository.php
-│   ├── EmailTemplateRepository.php
-│   ├── WorkflowRepository.php
-│   ├── WorkflowLogRepository.php
-│   └── AbandonedCartRepository.php
-├── Service/
-│   ├── EmailRenderer.php
-│   ├── TemplateOverrideService.php
-│   ├── PlaceholderResolver.php
-│   ├── TriggerRegistry.php
-│   ├── RuleEvaluator.php
-│   ├── ActionExecutor.php
-│   ├── WorkflowEngine.php
-│   ├── IdempotencyService.php
-│   ├── AbandonedCartDetector.php
-│   └── DiagnosticsService.php
-├── Rest/EmailAutomationRest.php
-├── Frontend/EmailPreviewHandler.php
-└── Jobs/
-    ├── AbandonedCartDetectorJob.php
-    ├── WorkflowRunnerJob.php
-    └── LogCleanupJob.php
+├── Schema/          tables and the default templates
+├── DTO/             BrandProfile, EmailTemplate, Workflow, WorkflowLog
+├── Repository/      brand profile, templates, workflows, logs
+├── Service/         rendering, placeholders, triggers, rules, actions, engine
+├── Rest/            routes and their endpoints
+└── Jobs/            WorkflowRunnerJob, LogCleanupJob
 ```
 
 ## Eventos de observabilidade {#observability-events}

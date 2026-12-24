@@ -24,7 +24,7 @@ Empora 自身のプランは [料金ページ](/pricing) にあります。
 
 | 相手のページの記載 | Empora のモジュール |
 |---|---|
-| ダイナミックプライシングと数量割引 | [ダイナミックプライシングと数量割引](/modules/reference/dynamic-pricing) |
+| 動的な価格設定と数量割引 | [動的な価格設定と数量割引](/modules/reference/dynamic-pricing) |
 | かご落ちリマインドメール | [かご落ちリマインドメール](/modules/reference/abandoned-cart) |
 | ギフトカード | [ギフトカード](/modules/reference/gift-cards) |
 | オーダーバンプとアップセル | [オーダーバンプとアップセル](/modules/reference/upsells) |

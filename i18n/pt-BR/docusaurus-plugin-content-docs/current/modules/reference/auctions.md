@@ -102,6 +102,8 @@ Todas as rotas ficam em `aiowc/v1` e respondem com o envelope `{ success, data, 
 | POST | `/auctions/{id}/cancel` | Cancela o leilão, com um motivo. | `id`, `reason` |
 | POST | `/auctions/{id}/relist` | Publica o leilão de novo, com um novo horário de término. | `id`, `end_datetime` |
 | GET | `/auctions/{id}/logs` | O histórico dele. | `id` |
+| GET | `/auctions/bids` | Lances de todos os leilões. | – |
+| GET | `/auctions/export` | Exporta os leilões. | – |
 | POST | `/auctions/bulk/end` / `/bulk/cancel` | Age sobre vários de uma vez. | `ids` |
 | GET | `/auctions/{auction_id}/bids` | Os lances de um leilão. | `auction_id` |
 | DELETE | `/auctions/{auction_id}/bids/{bid_id}` | Retira um lance: **o motivo é obrigatório.** | `auction_id`, `bid_id`, `reason` |

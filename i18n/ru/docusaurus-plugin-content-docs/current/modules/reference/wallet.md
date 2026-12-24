@@ -94,6 +94,7 @@ format: md
 | POST | `/wallet/spend` | Списать с кошелька вошедшего покупателя; можно указать `order_id`. | Вошедший пользователь | `amount` |
 | GET | `/wallet/admin/balance` | Баланс и история указанного покупателя по страницам. `per_page` не больше 50. | `manage_woocommerce` | `user_id` |
 | POST | `/wallet/{user_id}/adjust` | Зачислить покупателю или списать. Операцию задаёт знак `amount`. | `manage_woocommerce` | `user_id`, `amount` |
+| GET / PATCH / PUT / POST | `/wallet/settings` | Прочитать и записать настройки модуля. | `manage_woocommerce` | – |
 
 Два чтения для покупателя определяют пользователя через `get_current_user_id()`, поэтому всегда описывают вызывающего и никогда — другого покупателя.
 

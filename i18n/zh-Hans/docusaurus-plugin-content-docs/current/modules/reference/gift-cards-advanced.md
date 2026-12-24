@@ -84,6 +84,7 @@ format: md
 | POST | `/gift-cards-advanced/send` | 把礼品卡发送给收卡人。 | 发送权限检查 | `card_id` |
 | GET | `/gift-cards-advanced/designs` | 可用的卡面设计。 | 公开，有速率限制 | – |
 | POST | `/gift-cards-advanced/designs` | 创建卡面设计。 | `manage_woocommerce` | `name` |
+| GET / PATCH / PUT / POST | `/gift-cards-advanced/settings` | 读取和写入模块设置。 | `manage_woocommerce` | – |
 | GET | `/gift-cards-advanced/{code}/balance` | 查询卡码的余额。 | 公开，有速率限制 | – |
 | POST | `/gift-cards-advanced/{code}/apply` | 在购物车中使用卡码。 | 需要 nonce，有速率限制 | – |
 

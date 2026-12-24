@@ -104,6 +104,7 @@ min, max, cost, per_item, country, state, postcode, label
 | PATCH / PUT / POST | ⁦`/shipping/table-rates/{id}`⁩ | تحديث جدول أسعار. والأفعال الثلاثة كلها مسجّلة. | `id` |
 | DELETE | ⁦`/shipping/table-rates/{id}`⁩ | حذف جدول أسعار مع شرائحه. | `id` |
 | POST | ⁦`/shipping/table-rates/{id}/clone`⁩ | نسخ جدول أسعار مع شرائحه. | `id` |
+| GET / PATCH / PUT / POST | ⁦`/shipping/table-rates/settings`⁩ | قراءة إعدادات الوحدة وكتابتها. | – |
 | POST | ⁦`/shipping/import-rates`⁩ | استيراد ملف CSV للشرائح إلى جدول أسعار. | – |
 | POST | ⁦`/shipping/test-rate`⁩ | تسعير سلة تجريبية وفق الجداول. | – |
 

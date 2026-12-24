@@ -75,6 +75,7 @@ Todas las rutas están en `aiowc/v1` y responden con el sobre `{ success, data, 
 | POST | `/checkout/steps/fields` | Crear un campo de paso. | `manage_woocommerce` | – |
 | PATCH | `/checkout/steps/fields/{id}` | Actualizar un campo de paso. | `manage_woocommerce` | `id` |
 | DELETE | `/checkout/steps/fields/{id}` | Borrar un campo de paso. | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | `/checkout/steps/settings` | Leer y escribir los ajustes del módulo. | `manage_woocommerce` | – |
 | POST | `/checkout/save-step` | Guardar el progreso del cliente en un paso. | Nonce, con límite de solicitudes | – |
 | POST | `/checkout/validate-step` | Validar un paso sin enviar el pedido. | Nonce, con límite de solicitudes | – |
 | GET | `/checkout/restore` | Recuperar el paso y los datos de una sesión guardada. | Público, con límite de solicitudes | – |

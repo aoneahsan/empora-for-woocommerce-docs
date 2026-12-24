@@ -87,6 +87,7 @@ Toutes les routes sont dans `aiowc/v1` et répondent avec l’enveloppe `{ succe
 | GET | `/google-listings-ads/sync/status` | Indique si une synchronisation est en cours. |
 | GET | `/google-listings-ads/sync/logs` | Les synchronisations passées. |
 | GET | `/google-listings-ads/sync/logs/{id}` | Le détail d’un passage. |
+| POST | `/google-listings-ads/sync/logs/clear` | Vide le journal de synchronisation. |
 | GET | `/google-listings-ads/mappings` | Les associations entre produits et Google, avec leur état. |
 | GET | `/google-listings-ads/diagnostics` | Les problèmes détectés. |
 | POST | `/google-listings-ads/diagnostics/repair` | Les répare. |

@@ -24,10 +24,10 @@ Empora 自身のプランは [料金ページ](/pricing) にあります。
 
 | 相手のページの記載 | Empora のモジュール |
 |---|---|
-| ダイナミックプライシングと数量割引 | [ダイナミックプライシングと数量割引](/modules/reference/dynamic-pricing) |
+| 動的な価格設定と数量割引 | [動的な価格設定と数量割引](/modules/reference/dynamic-pricing) |
 | ほしい物リスト | [ほしい物リスト](/modules/reference/wishlist) |
 | オーダーバンプとアップセル | [オーダーバンプとアップセル](/modules/reference/upsells) |
-| 配達日と時間帯 | [配達日と時間帯](/modules/reference/delivery) |
+| 配送日と時間帯 | [配送日と時間帯](/modules/reference/delivery) |
 | 複数ステップの購入手続き（クラシック版） | [複数ステップの購入手続き（クラシック版）](/modules/reference/multi-step-checkout) |
 
 ## 移行方法 {#moving-across}

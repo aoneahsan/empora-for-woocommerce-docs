@@ -25,7 +25,7 @@ Empora 自身のプランは [料金ページ](/pricing) にあります。
 | 相手のページの記載 | Empora のモジュール |
 |---|---|
 | ギフトカード | [ギフトカード](/modules/reference/gift-cards) |
-| サブスクリプション | [サブスクリプション](/modules/reference/subscriptions) |
+| サブスクリプション | [定期購入](/modules/reference/subscriptions) |
 | 予約 | [予約](/modules/reference/bookings) |
 | オーダーバンプとアップセル | [オーダーバンプとアップセル](/modules/reference/upsells) |
 | リワードポイント | [リワードポイント](/modules/reference/rewards-points) |

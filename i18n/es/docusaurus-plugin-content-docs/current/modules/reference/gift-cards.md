@@ -49,7 +49,7 @@ Si Saldo de tienda nunca se activó, este módulo sigue emitiendo y canjeando ta
 
 ## Ajustes {#settings}
 
-Este módulo no tiene una constante `DEFAULTS`. Sus ajustes se leen y se escriben mediante `GET`/`PUT /gift-cards/settings`, y los guarda el propio manejo de ajustes del módulo en lugar de declararse como una constante en la clase del módulo.
+Los valores predeterminados están declarados en la clase `SettingsShape` del módulo: los códigos empiezan con `GC` y tienen 16 caracteres, y una tarjeta vence a los 365 días, entre otros. La pantalla de administración los lee y los escribe mediante `GET`/`PUT /gift-cards/settings`, y se rechaza cualquier clave que el módulo no conozca.
 
 ## La tarjeta {#the-card}
 
@@ -78,12 +78,7 @@ También se manejan los reembolsos: el módulo se engancha a `woocommerce_order_
 
 Una tarjeta se puede generar como vale en PDF a partir de un diseño guardado. Los PDF se generan con **Dompdf**, que viene con el plugin; si el sitio tiene TCPDF, se usa TCPDF en su lugar.
 
-El código QR del vale lo genera la primera biblioteca disponible, en este orden: `chillerlan/php-qrcode` y luego `endroid/qr-code`; si no está instalada ninguna de las dos, recurre a **una URL de imagen de Google Charts**.
-
-🔴 **Ninguna de las dos bibliotecas de QR viene con el plugin**, así que en una instalación predeterminada se usa la alternativa. Eso tiene dos consecuencias, y las dos importan:
-
-- La imagen QR del vale se carga desde un **endpoint externo de Google**, y la URL de canje, que contiene el código de la tarjeta de regalo, va en la cadena de consulta de esa solicitud. Quien trate el código de una tarjeta de regalo como un token de portador debe tenerlo en cuenta.
-- Ese endpoint es el antiguo servicio Image Charts de Google. Una tienda que necesite un código QR confiable debe instalar una de las dos bibliotecas de QR, y así el módulo genera la imagen localmente.
+El código QR del vale se dibuja en su propio servidor con `chillerlan/php-qrcode`, que viene con el plugin. No se llama a ningún servicio externo, así que el código de la tarjeta de regalo nunca sale de su sitio.
 
 ## Multimoneda {#multi-currency}
 
@@ -110,11 +105,14 @@ Todas las rutas están en `aiowc/v1` y responden con la estructura `{ success, d
 | GET | `/gift-cards/{id}/transactions` | El libro de movimientos de esa tarjeta. |
 | GET | `/gift-cards/statistics` | Totales de todas las tarjetas. |
 | GET | `/gift-cards/diagnostics` | El detalle del estado del propio módulo. |
+| POST | `/gift-cards/cleanup` | Ejecutar la limpieza ahora. |
 | GET / PATCH / PUT / POST | `/gift-cards/settings` | Leer y escribir los ajustes. |
 | GET / POST | `/gift-cards/templates` | Listar y crear diseños de vales. |
 | GET / PATCH / PUT / POST / DELETE | `/gift-cards/templates/{id}` | Administrar un diseño. |
 | GET | `/gift-cards/templates/{id}/preview` | Generar un diseño para revisarlo. |
+| POST | `/gift-cards/templates/{id}/set-default` | Usar un diseño como predeterminado. |
 | GET | `/store-credit/customer/{user_id}` | El saldo de tienda de un cliente. |
+| GET | `/gift-cards/store-credit` | Clientes que tienen saldo de tienda. |
 | POST | `/store-credit/issue` | Emitir saldo de tienda (`user_id`, `amount`). |
 
 ### Rutas para clientes {#customer-routes}
@@ -183,7 +181,5 @@ El módulo indica una advertencia cuando faltan sus tablas o cuando WooCommerce 
 
 ## Limitaciones conocidas {#known-gaps}
 
-- **La alternativa para el código QR llama a un endpoint externo de Google con la URL de canje en la cadena de consulta**, porque el plugin no incluye ninguna biblioteca de QR. Instale `chillerlan/php-qrcode` o `endroid/qr-code` para generar la imagen localmente.
 - **La clave de autorización es `vouchers`, mientras que la clave del módulo es `gift_cards`**: una trampa real al leer una licencia o al conectar una integración.
 - Hasta que se active Saldo de tienda, las tarjetas de saldo de tienda de este módulo siguen separadas de los saldos de [Cupones inteligentes avanzados](/modules/reference/smart-coupons-advanced); el aviso de administración es la única señal.
-- Los ajustes no se declaran como valores predeterminados en el módulo, así que no hay un único lugar en el código que diga cuáles son los ajustes del módulo y sus valores predeterminados.

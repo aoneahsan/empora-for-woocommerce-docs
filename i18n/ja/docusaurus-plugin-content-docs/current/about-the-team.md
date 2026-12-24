@@ -1,7 +1,7 @@
 ---
 id: about-the-team
 title: Empora チームについて
-description: Empora for WooCommerce を作っているチーム、製品とこのドキュメントの場所、チームへの連絡方法を紹介します。
+description: "Empora for WooCommerce を作っている人、プラグインとダッシュボードとドキュメントの場所、チームへのメールでの連絡方法、このページの修正を提案する方法を紹介します。"
 keywords:
   - empora team
   - empora for woocommerce

@@ -1,6 +1,6 @@
 ---
 id: instagram-shop-advanced
-title: "Integração com o Instagram Shop (avançado)"
+title: "Integração com o Instagram Shop (avançada)"
 description: "Mostre na loja uma grade com as mídias de uma conta conectada do Instagram, registre visualizações e cliques e envie produtos ao catálogo do Facebook que abastece o Instagram Shop."
 keywords:
   - woocommerce instagram
@@ -46,16 +46,14 @@ Gravadas na linha de opção única `aiowc_ig_settings`.
 | `facebook_catalog_id` | vazio | O catálogo para onde os produtos são enviados. |
 | `show_feed_on_site` | `false` | Quando ligado, a grade do feed é impressa no rodapé do site. |
 | `feed_count` | `12` | Quantos posts aparecem por padrão; limitado entre 1 e 50. |
-| `auto_sync_catalog` | `true` | Indicador gravado para a tarefa do catálogo. |
-| `auto_refresh_feed` | `true` | Indicador gravado para a tarefa do feed. |
+| `auto_sync_catalog` | `true` | Envia os produtos ao catálogo uma vez por dia. Desligada, remove a tarefa. |
+| `auto_refresh_feed` | `true` | Busca as publicações novas a cada hora. Desligada, remove a tarefa. |
 
-Sem credenciais gravadas, o serviço da API se declara não configurado, e a busca e o envio falham sem fazer nada. Este módulo não tem rota REST de configurações, então esses valores não podem ser alterados pela API.
-
-Os dois indicadores `auto_*` são gravados, mas ninguém os lê: as duas tarefas são agendadas sempre que o módulo é ativado e rodam de qualquer forma.
+Sem credenciais gravadas, o serviço da API informa que não está configurado, e a busca e o envio param sem gravar nada.
 
 ## Tela de administração {#admin-screen}
 
-A aba **Instagram** é provisória. Ela mostra um título, um botão “Sincronizar agora”, um campo somente leitura que exibe um texto fixo no lugar de uma credencial, um botão “Reconectar conta do Instagram” e quatro quadros de imagem vazios. Nada nela está ligado a uma requisição. As rotas abaixo só podem ser alcançadas chamando a API diretamente, e as configurações de conexão só podem ser alteradas no banco de dados.
+A aba **Instagram** tem duas subabas. **Feed** mostra as publicações guardadas com seus números: publicações no feed, e visualizações e cliques em 30 dias. **Configurações** reúne os dados de conexão, as opções de exibição e as duas tarefas automáticas.
 
 ## Endpoints da API REST {#rest-api-endpoints}
 
@@ -69,6 +67,7 @@ Todas as rotas ficam em `aiowc/v1`.
 | POST | `/instagram/tag-products` | Marca um produto em um post, nas coordenadas `x` e `y`. | `post_id`, `product_id` | Gerenciar |
 | DELETE | `/instagram/tags/{id}` | Remove uma marcação. | `id` | Gerenciar |
 | GET | `/instagram/analytics` | Visualizações e cliques em uma janela fixa de 30 dias. | – | Gerenciar |
+| GET / PATCH / PUT / POST | `/instagram/settings` | Lê e grava as configurações do módulo. | – | Gerenciar |
 
 “Gerenciar” significa `manage_woocommerce` mais um nonce REST nas requisições autenticadas por cookie. As leituras abertas têm limite de 120 requisições por minuto para cada chamador; as gravações públicas, de 30 por minuto, e elas exigem um nonce REST.
 
@@ -104,7 +103,7 @@ A grade é um CSS grid responsivo, com os estilos embutidos no próprio HTML, mo
 | `aiowc_instagram_refresh_feed` | De hora em hora | Busca as mídias recentes e grava na tabela de posts. |
 | `aiowc_instagram_sync_catalog` | Diária | Envia os produtos ao catálogo do Facebook. |
 
-As duas são eventos do WP-Cron, agendados na ativação e removidos na desativação. Sem credenciais gravadas, as duas rodam e falham sem gravar nada.
+As duas são eventos do WP-Cron. Cada uma fica agendada enquanto a sua configuração `auto_*` está ligada, e as duas são removidas quando o módulo é desativado. Sem credenciais gravadas, as duas rodam e param sem gravar nada.
 
 ## Limites da licença {#entitlement-limits}
 

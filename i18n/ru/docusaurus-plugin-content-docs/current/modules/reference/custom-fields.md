@@ -77,6 +77,7 @@ format: md
 | PATCH | `/custom-fields/{id}` | Обновить описание поля. | `manage_woocommerce` | `id` |
 | DELETE | `/custom-fields/{id}` | Удалить описание поля и его значения. | `manage_woocommerce` | – |
 | POST | `/custom-fields/bulk` | Применить действие сразу к нескольким описаниям. | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/custom-fields/settings` | Прочитать и записать настройки модуля. | `manage_woocommerce` | – |
 | GET | `/products/{id}/fields` | Значения полей одного товара. | Публичный, с ограничением частоты | `id` |
 | PUT | `/products/{id}/fields` | Записать значения полей одного товара. | `edit_products` | `id` |
 

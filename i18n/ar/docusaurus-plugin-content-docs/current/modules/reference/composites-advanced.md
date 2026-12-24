@@ -75,6 +75,7 @@ format: md
 | GET | ⁦`/composites/{id}`⁩ | قراءة منتج مركّب مع مكوّناته. | `id` | قراءة مفتوحة، بحد لعدد الطلبات |
 | PATCH | ⁦`/composites/{id}`⁩ | تحديث منتج مركّب ومكوّناته. | – | الإدارة |
 | DELETE | ⁦`/composites/{id}`⁩ | حذف منتج مركّب. | `id` | الإدارة |
+| GET / PATCH / PUT / POST | ⁦`/composites/settings`⁩ | قراءة إعدادات الوحدة وكتابتها. | – | الإدارة |
 | POST | ⁦`/composites/{id}/configure`⁩ | التحقق من مجموعة اختيارات وتسعيرها، دون حفظ. | `id` و`selections` | كتابة عامة |
 | POST | ⁦`/configurations/save`⁩ | حفظ مجموعة اختيارات للمستخدم الحالي أو لجلسة الزائر؛ ويقبل `name`. | `composite_id` و`selections` | كتابة عامة |
 | GET | ⁦`/configurations/{share_token}`⁩ | تحميل تشكيلة محفوظة برمز المشاركة الخاص بها. | `share_token` | قراءة مفتوحة، بحد لعدد الطلبات |

@@ -99,6 +99,7 @@ Todas as rotas ficam em `aiowc/v1` e respondem com o envelope `{ success, data, 
 | PUT, PATCH, POST | `/pricing-rules/{id}` | Atualiza uma regra. | `manage_woocommerce` | `id` |
 | DELETE | `/pricing-rules/{id}` | Exclui uma regra. | `manage_woocommerce` | `id` |
 | GET | `/pricing-rules/{id}/usage` | Quantas vezes a regra foi aplicada. | `manage_woocommerce` | `id` |
+| GET / PATCH / PUT / POST | `/pricing-rules/settings` | Lê e grava as configurações do módulo. | `manage_woocommerce` | – |
 | POST | `/pricing-rules/calculate` | Calcula o preço de um produto com as regras atuais. | Pública, com limite de requisições | `product_id` |
 
 `/calculate` é pública e tem limite de requisições para que a página do produto possa mostrar o preço da faixa em tempo real enquanto o cliente muda a quantidade.

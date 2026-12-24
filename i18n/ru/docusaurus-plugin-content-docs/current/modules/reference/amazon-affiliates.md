@@ -79,7 +79,9 @@ Amazon требует сообщать посетителям, что вы за�
 | --- | --- | --- | --- |
 | GET | `/amazon-affiliates/status` |  | Подключён ли модуль, какие ключи заданы и какая выбрана площадка. |
 | DELETE | `/amazon-affiliates/credentials` |  | Стереть оба сохранённых ключа. |
+| POST | `/amazon-affiliates/credentials/verify` |  | Проверить сохранённые ключи в Amazon. |
 | POST | `/amazon-affiliates/import` | ключи | Импортировать один ASIN (`asin`) или до десяти (`asins`). |
+| DELETE | `/amazon-affiliates/products/{id}` |  | Убрать ссылку на Amazon у импортированного товара. |
 | GET | `/amazon-affiliates/search` | ключи | Искать на Amazon по ключевым словам, отделу и странице. |
 | GET | `/amazon-affiliates/products` |  | Ваши импортированные товары. |
 | POST | `/amazon-affiliates/products/{id}/refresh` | ключи | Обновить цену одного товара сейчас. |

@@ -84,6 +84,7 @@ Todas las rutas están en `aiowc/v1` y responden con la estructura `{ success, d
 | POST | `/gift-cards-advanced/send` | Enviar una tarjeta a su destinatario. | Comprobación de envío | `card_id` |
 | GET | `/gift-cards-advanced/designs` | Los diseños disponibles. | Pública, con límite de solicitudes | – |
 | POST | `/gift-cards-advanced/designs` | Crear un diseño. | `manage_woocommerce` | `name` |
+| GET / PATCH / PUT / POST | `/gift-cards-advanced/settings` | Leer y escribir los ajustes del módulo. | `manage_woocommerce` | – |
 | GET | `/gift-cards-advanced/{code}/balance` | Consultar el saldo de un código. | Pública, con límite de solicitudes | – |
 | POST | `/gift-cards-advanced/{code}/apply` | Aplicar un código al carrito. | Nonce, con límite de solicitudes | – |
 

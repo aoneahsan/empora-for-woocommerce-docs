@@ -177,5 +177,4 @@ Le module signale un avertissement quand ses tables manquent ou que WooCommerce 
 
 ## Limites connues {#known-gaps}
 
-- Le cache des tarifs est vidé selon un calendrier, et non à la modification d’une règle : un tarif peut donc venir du cache jusqu’au passage de la tâche quotidienne.
 - La tâche de nettoyage dépend d’Action Scheduler, livré avec WooCommerce ; sur un site où il manque, la tâche ne tourne jamais et les règles expirées ne sont jamais marquées, sans que le contrôle de santé lève le moindre avertissement.

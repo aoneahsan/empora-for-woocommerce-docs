@@ -76,6 +76,7 @@ Toutes les routes sont dans `aiowc/v1` et répondent avec l’enveloppe `{ succe
 | PATCH / PUT / POST | `/quantity-rules/{id}` | Met à jour une règle. Les trois verbes sont enregistrés. | `manage_woocommerce` | `id` |
 | DELETE | `/quantity-rules/{id}` | Supprime une règle. | `manage_woocommerce` | `id` |
 | POST | `/quantity-rules/bulk` | Applique une action à plusieurs règles à la fois. | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/quantity-rules/settings` | Lit et enregistre les réglages du module. | `manage_woocommerce` | – |
 | POST | `/quantity-rules/validate` | Demande si une quantité serait autorisée. | Publique, avec limite de débit | `product_id` |
 
 `/validate` est public et limité en débit, car la page produit l’appelle pour des visiteurs non connectés ; c’est aussi lui qu’utilise le testeur de l’administration.

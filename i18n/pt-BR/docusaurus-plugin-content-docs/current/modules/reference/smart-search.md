@@ -149,7 +149,6 @@ O módulo informa um aviso quando as tabelas dele estão faltando ou o WooCommer
 
 ## Limitações conhecidas {#known-gaps}
 
-- `analytics_retention` não pode ser definido como `0`. A tarefa de buscas em alta documenta `0` como “manter todo o histórico de buscas” e implementa isso, mas o mínimo da rota é `1`, então essa saída não pode ser alcançada por nenhuma tela de administração. A aba oferece de 1 a 3650 dias.
 - **O plugin traz dois módulos de busca, e cada um mantém os próprios dados.** Este e [Busca AJAX em tempo real](/modules/reference/search) mantêm, cada um, um registro de buscas e uma tarefa de reconstrução separados. Usar os dois indexa o catálogo duas vezes e divide o registro do que os clientes buscaram. Uma loja deve escolher um, e o outro módulo oferece, além disso, sinônimos, rastreamento de cliques e uma coluna de peso no índice.
 - **Três módulos se ligam a `pre_get_posts` para mudar a consulta de produtos**: este, [Filtros de produto](/modules/reference/product-filters) e [Filtros de produto avançados](/modules/reference/filters-advanced). Usar mais de um significa ter vários módulos reescrevendo a mesma consulta.
 - Os termos buscados são guardados com um id de sessão e, para clientes logados, um id de usuário, por 90 dias por padrão. Isso deve constar do aviso de privacidade da loja.

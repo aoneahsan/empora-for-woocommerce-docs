@@ -29,7 +29,7 @@ Empora کے اپنے پلان [قیمتوں کے صفحے](/pricing) پر ہیں
 | گفٹ کارڈز | [گفٹ کارڈز](/modules/reference/gift-cards) |
 | آرڈر بمپس اور اپ سیلز | [آرڈر بمپس اور اپ سیلز](/modules/reference/upsells) |
 | انعامی پوائنٹس | [انعامی پوائنٹس](/modules/reference/rewards-points) |
-| کئی مراحل والا چیک آؤٹ (کلاسک چیک آؤٹ) | [کئی مراحل والا چیک آؤٹ (کلاسک چیک آؤٹ)](/modules/reference/multi-step-checkout) |
+| کئی مرحلوں والا چیک آؤٹ (کلاسک چیک آؤٹ) | [کئی مرحلوں والا چیک آؤٹ (کلاسک چیک آؤٹ)](/modules/reference/multi-step-checkout) |
 
 ## منتقل ہونے کا طریقہ {#moving-across}
 

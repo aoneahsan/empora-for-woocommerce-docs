@@ -1,6 +1,6 @@
 ---
 id: google-shopping-feed
-title: "Google 购物数据源"
+title: "Google Shopping 商品 Feed"
 description: "公开的商品数据源，每个商品都可设 GTIN、MPN、品牌和 Google 类别，支持分类对应、数据源验证，以及可选的 Content API 同步。"
 keywords:
   - google shopping feed
@@ -11,7 +11,7 @@ format: md
 ---
 ## 概述 {#overview}
 
-Google 购物数据源模块在一个公开 URL 上生成商品数据源，Google Merchant Center 或任何其他读取商品数据源的服务都可以定期抓取它。这是把商品目录送进 Google 的两种方式中较简单的一种，而且不需要 OAuth。
+Google Shopping 商品 Feed模块在一个公开 URL 上生成商品数据源，Google Merchant Center 或任何其他读取商品数据源的服务都可以定期抓取它。这是把商品目录送进 Google 的两种方式中较简单的一种，而且不需要 OAuth。
 
 商品带有购物数据源所需的标识：**GTIN**、**MPN**、品牌和 Google 商品类别，都可以在 WooCommerce 的库存标签页中按商品编辑。一张对应表会把商店自己的分类和取值转换为 Google 的分类和取值。
 
@@ -80,7 +80,7 @@ Google 购物数据源模块在一个公开 URL 上生成商品数据源，Googl
 
 ## 管理界面 {#admin-screen}
 
-**Google 购物数据源**标签页列出数据源中的商品并编辑它们的标识，管理分类和取值的对应关系，生成数据源，运行同步，验证数据源，并查看运行日志。
+**Google Shopping 商品 Feed**标签页列出数据源中的商品并编辑它们的标识，管理分类和取值的对应关系，生成数据源，运行同步，验证数据源，并查看运行日志。
 
 ## REST API 端点 {#rest-api-endpoints}
 
@@ -98,6 +98,7 @@ Google 购物数据源模块在一个公开 URL 上生成商品数据源，Googl
 | POST | `/feeds/mappings` | 创建对应关系。 | `manage_woocommerce` | `type`、`local_value`、`mapped_value` |
 | DELETE | `/feeds/mappings/{id}` | 移除对应关系。 | `manage_woocommerce` | `id` |
 | GET | `/feeds/logs` | 以往的生成和同步记录。 | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | `/feeds/settings` | 读取和写入模块设置。 | `manage_woocommerce` | – |
 
 ## WooCommerce 集成 {#woocommerce-integration}
 
@@ -145,6 +146,6 @@ Google 购物数据源模块在一个公开 URL 上生成商品数据源，Googl
 - Content API 访问令牌**加密保存**（AES-256-GCM，密钥由网站的 `AUTH_KEY` 派生），读取设置时从不返回它，只返回一个 `access_token_set` 布尔值。早期版本以明文写入的令牌，会在第一次读取时迁移为加密形式。如果令牌因网站更换了密钥而无法解密，它会被拒绝使用：同步会报告缺少凭据，而不会发送一个已损坏的持有者令牌。
 - 🔴 加密密钥由 `AUTH_KEY` 派生。**更改这个常量会让已保存的令牌无法读取**，必须重新粘贴。
 - 这里没有 OAuth 流程：`access_token` 必须从别处获取后粘贴进来，而且没有任何机制会刷新它。因此令牌过期后 API 同步就会停止，失败显示为同步错误，而不是过期提示。
-- **另一个功能重叠的模块也会向 Google 推送商品**：[Google 商品信息与广告](/modules/reference/google-listings-ads)。同时运行两者，就意味着针对同一个 Merchant Center 账户有两套商品对应关系和两套同步计划。商店应当二选一。
+- **另一个功能重叠的模块也会向 Google 推送商品**：[Google Listings & Ads](/modules/reference/google-listings-ads)。同时运行两者，就意味着针对同一个 Merchant Center 账户有两套商品对应关系和两套同步计划。商店应当二选一。
 - 模块不触发任何数据源或同步事件，因此只有查看日志才能发现失败。
 - 数据源在设计上就是公开的；对于不想公开发布商品目录的商店，没有带签名或令牌的数据源 URL 可用。

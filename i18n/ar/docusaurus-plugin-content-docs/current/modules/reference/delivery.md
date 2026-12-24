@@ -79,6 +79,7 @@ format: md
 | POST | ⁦`/delivery/slots`⁩ | إنشاء قالب موعد. | `manage_woocommerce` | `day_of_week` و`start_time` و`end_time` |
 | PATCH / PUT / POST | ⁦`/delivery/slots/{id}`⁩ | تحديث قالب موعد. | `manage_woocommerce` | – |
 | DELETE | ⁦`/delivery/slots/{id}`⁩ | حذف قالب موعد. | `manage_woocommerce` | – |
+| GET | ⁦`/delivery/shipping-methods`⁩ | طرق الشحن التي يمكن ربط موعد بها. | `manage_woocommerce` | – |
 | GET | ⁦`/delivery/slots/{date}`⁩ | المواعيد المتاحة في تاريخ واحد، مع السعة المتبقية. | عام، بحد لعدد الطلبات | – |
 | GET | ⁦`/delivery/available-dates`⁩ | التواريخ التي يجوز للعميل اختيارها. | عام، بحد لعدد الطلبات | – |
 | GET | ⁦`/delivery/blackout-dates`⁩ | كل التواريخ المستثناة. | `manage_woocommerce` | – |

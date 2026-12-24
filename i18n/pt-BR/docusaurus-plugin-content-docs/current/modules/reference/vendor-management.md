@@ -46,9 +46,9 @@ Gravadas na linha de opção única `aiowc_vm_settings`; as opções antigas sep
 | `commission_type` | `percentage` | `percentage`, `fixed` ou `tiered`. |
 | `minimum_payout_amount` | `50` | Um vendedor com saldo abaixo disso fica de fora do ciclo de repasses. |
 | `payout_schedule` | `monthly` | `weekly`, `biweekly` ou `monthly`: quando a tarefa de repasse considera que está na hora. |
-| `auto_approve_products` | `false` | Lida quando um produto é atribuído, mas os dois caminhos dão o mesmo resultado. Veja [Limitações conhecidas](#known-gaps). |
+| `auto_approve_products` | `false` | Se um produto atribuído fica ativo na hora. Desligada, ele espera como `pending` e não rende nada ao vendedor até ser ativado. |
 | `vendor_dashboard_page` | `0` | O id da página que tem o shortcode do painel. |
-| `enable_vendor_ratings` | `true` | Gravada, mas nada grava uma avaliação. Veja [Limitações conhecidas](#known-gaps). |
+| `enable_vendor_ratings` | `true` | Conta as avaliações de produtos aprovadas na nota do vendedor. |
 | `show_vendor_on_product` | `true` | Mostra a linha de “vendido por” na página do produto. |
 | `vendor_store_page_enabled` | `true` | Publica a listagem da loja do vendedor em `/vendor/{slug}/`. |
 
@@ -163,5 +163,3 @@ O módulo informa um aviso quando as tabelas dele estão faltando ou o WooCommer
 - **Nenhum pagamento é executado.** Concluir um repasse registra uma referência de transação informada por um administrador; nada é enviado a um provedor de pagamento.
 - `commission_type` aceita `tiered`, e os registros de vendedor e de produto trazem um tipo cada um, mas não existe tabela de níveis: uma taxa por níveis não tem onde definir as faixas.
 - Não há tela de administração para atribuir produtos a vendedores nem para ver as linhas de pedido de um vendedor; as duas coisas só existem pela API REST.
-- **As avaliações dos vendedores nunca são gravadas.** `enable_vendor_ratings` é uma configuração, a linha do vendedor tem `rating_average` e `rating_count`, e `VendorRepository::updateRating()` existe, mas nada o chama, e nenhuma rota ou tela coleta uma avaliação.
-- **`auto_approve_products` não tem efeito.** Em `VendorService::assignProduct()`, os dois lados do operador ternário dão `'active'`, então um produto atribuído fica ativo de qualquer jeito (`includes/Modules/VendorManagement/Service/VendorService.php:305`).

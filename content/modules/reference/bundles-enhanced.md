@@ -79,6 +79,7 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET    | `/bundles-enhanced/{id}`              | One bundle, with its items. Read by the storefront.      | Public, rate-limited | `id`                     |
 | PATCH  | `/bundles-enhanced/{id}`              | Update a bundle.                                         | `manage_woocommerce` | –                        |
 | DELETE | `/bundles-enhanced/{id}`              | Delete a bundle.                                         | `manage_woocommerce` | `id`                     |
+| GET / PATCH / PUT / POST | `/bundles-enhanced/settings` | Read and write the module settings. | `manage_woocommerce` | – |
 | POST   | `/bundles-enhanced/{id}/configure`    | Price and validate a configuration without adding it.    | Nonce, rate-limited  | `id`, `selections`       |
 | POST   | `/bundles-enhanced/add-to-cart`       | Add a configured bundle to the cart.                     | Nonce, rate-limited  | `bundle_id`, `selections`|
 

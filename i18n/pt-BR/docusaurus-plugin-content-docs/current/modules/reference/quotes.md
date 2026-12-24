@@ -36,8 +36,7 @@ Os hooks só são registrados quando `aiowc_module_enabled_quotes` é verdadeiro
 
 ## O que o código faz {#what-the-code-does}
 
-- Uma cesta de orçamento guardada por visitante, movida por três ações de admin-ajax registradas tanto para
-  visitantes logados quanto para os que não estão logados.
+- Uma cesta de orçamento guardada por visitante, mantida por rotas REST que funcionam com e sem login.
 - Um botão **Add to Quote**, mostrado depois do botão de adicionar ao carrinho, na página do produto e
   na listagem da loja.
 - Solicitações de orçamento com e-mail, nome, telefone, empresa e observações do cliente, além dos itens
@@ -138,11 +137,12 @@ Permissão: gerenciar.
 
 ### Cesta {#basket}
 
-| Hook | Efeito |
+| Método e caminho | Efeito |
 | --- | --- |
-| `wp_ajax_aiowc_add_to_quote_basket` / `wp_ajax_nopriv_…` | Acrescenta um item à cesta |
-| `wp_ajax_aiowc_remove_from_quote_basket` / `wp_ajax_nopriv_…` | Remove um item |
-| `wp_ajax_aiowc_update_quote_basket` / `wp_ajax_nopriv_…` | Atualiza as quantidades |
+| `POST /quotes/basket/items` | Acrescenta um item à cesta |
+| `DELETE /quotes/basket/items/{key}` | Remove um item |
+| `PUT /quotes/basket/items` | Atualiza as quantidades |
+| `POST /quotes/basket/submit` | Envia a cesta como pedido de orçamento |
 
 ### Shortcode {#shortcode}
 

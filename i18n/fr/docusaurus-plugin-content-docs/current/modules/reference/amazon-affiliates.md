@@ -79,7 +79,9 @@ Toutes les routes exigent un administrateur. Celles marquées **clés** réponde
 | --- | --- | --- | --- |
 | GET | `/amazon-affiliates/status` | | Connecté ou non, les clés définies et la place de marché. |
 | DELETE | `/amazon-affiliates/credentials` | | Efface les deux clés stockées. |
+| POST | `/amazon-affiliates/credentials/verify` |  | Vérifie auprès d’Amazon les clés enregistrées. |
 | POST | `/amazon-affiliates/import` | clés | Importe un ASIN (`asin`) ou jusqu’à dix (`asins`). |
+| DELETE | `/amazon-affiliates/products/{id}` |  | Retire le lien Amazon d’un produit importé. |
 | GET | `/amazon-affiliates/search` | clés | Cherche sur Amazon par mots-clés, rayon et page. |
 | GET | `/amazon-affiliates/products` | | Vos produits importés. |
 | POST | `/amazon-affiliates/products/{id}/refresh` | clés | Actualise tout de suite le prix d’un produit. |

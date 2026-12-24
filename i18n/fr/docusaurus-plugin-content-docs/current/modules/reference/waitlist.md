@@ -32,7 +32,7 @@ Activer le module crée les deux tables ci-dessous, enregistre les valeurs par d
 
 ## Réglages {#settings}
 
-Stockés dans la ligne d’option `aiowc_wl_settings`, enregistrée avec l’autoload désactivé. Ils ne sont initialisés que si cette ligne est vide.
+Stockés dans la ligne d’option `aiowc_waitlist_settings`, enregistrée avec l’autoload désactivé. Ils ne sont initialisés que si cette ligne est vide.
 
 | Clé stockée | Valeur par défaut | Signification |
 | --- | --- | --- |
@@ -41,9 +41,6 @@ Stockés dans la ligne d’option `aiowc_wl_settings`, enregistrée avec l’aut
 | `auto_notify` | `true` | Envoie automatiquement au retour du stock. Désactivé, seul le bouton de l’écran d’administration déclenche l’envoi. |
 | `notification_delay` | `0` | Les minutes d’attente après un réapprovisionnement avant l’envoi. Au-dessus de zéro, un événement unique est planifié au lieu d’un envoi immédiat. |
 | `max_waitlist_size` | `0` | Le plafond par produit ; `0` signifie aucun plafond. Une liste pleine refuse avec `waitlist_full`. |
-| `priority_window_hours` | `24` | Initialisé mais lu nulle part (voir [Limites connues](#known-gaps)). |
-
-> Le préfixe de réglages `aiowc_wl_` est partagé avec le module [Liste de souhaits](/modules/reference/wishlist) : les deux écrivent donc dans la même ligne `aiowc_wl_settings`. Voir [Limites connues](#known-gaps).
 
 ## Inscription {#joining}
 
@@ -107,8 +104,4 @@ Le module signale un avertissement quand ses tables manquent ou que WooCommerce 
 
 ## Limites connues {#known-gaps}
 
-- **Le préfixe des réglages entre en collision avec celui de Liste de souhaits.** Les deux modules déclarent `SETTINGS_PREFIX = 'aiowc_wl_'` et enregistrent tous deux dans `aiowc_wl_settings`. Ce module n’initialise ses valeurs par défaut que si cette ligne est vide : si Liste de souhaits est activé en premier, la ligne existe déjà et les clés de la liste d’attente ne sont jamais écrites. Son service se rabat alors sur ses propres valeurs par défaut codées en dur, et l’administrateur ne peut pas les modifier.
-- ~~Pas de route ni d’écran de réglages.~~ **Corrigé le 14 septembre 2026 :** les réglages se modifient depuis l’onglet **Réglages**, via `GET`/`PATCH /waitlist/settings`. 🔴 La collision de préfixe décrite ci-dessus s’applique toujours : un formulaire n’y peut rien si Liste de souhaits possède la ligne dans laquelle les valeurs sont écrites.
-- `priority_window_hours` est initialisé mais jamais lu.
 - La table des notifications a une colonne `opened_at`, mais rien ne l’écrit : il n’y a aucun suivi des ouvertures.
-- Le chemin différé planifie le hook de la tâche horaire comme un événement ponctuel : il prévient donc pour tous les produits de retour en stock, et pas seulement pour celui qui l’a déclenché.

@@ -46,9 +46,9 @@ Se guardan en la fila de opciones agrupada `aiowc_vm_settings`; las opciones ant
 | `commission_type` | `percentage` | `percentage`, `fixed` o `tiered`. |
 | `minimum_payout_amount` | `50` | El ciclo de pagos omite a los vendedores con un saldo inferior a este. |
 | `payout_schedule` | `monthly` | `weekly`, `biweekly` o `monthly`: cuándo considera la tarea de pagos que le toca ejecutarse. |
-| `auto_approve_products` | `false` | Se lee al asignar un producto, pero las dos ramas dan el mismo resultado: vea [Limitaciones conocidas](#known-gaps). |
+| `auto_approve_products` | `false` | Si un producto asignado queda activo de inmediato. Desactivado, espera como `pending` y no le genera nada al vendedor hasta que se activa. |
 | `vendor_dashboard_page` | `0` | ID de la página que contiene el shortcode del panel. |
-| `enable_vendor_ratings` | `true` | Se guarda, pero nada escribe una valoración: vea [Limitaciones conocidas](#known-gaps). |
+| `enable_vendor_ratings` | `true` | Suma las reseñas de productos aprobadas a la valoración del vendedor. |
 | `show_vendor_on_product` | `true` | Dibujar la línea “Vendido por” en la página del producto. |
 | `vendor_store_page_enabled` | `true` | Servir el archivo de tienda `/vendor/{slug}/`. |
 
@@ -163,5 +163,3 @@ El módulo indica una advertencia cuando faltan sus tablas o WooCommerce está i
 - **No se ejecuta ningún pago.** Completar un pago registra una referencia de transacción que aporta un administrador; no se envía nada a ningún proveedor de pagos.
 - `commission_type` acepta `tiered`, y los registros de vendedor y de producto llevan cada uno un tipo, pero no existe una tabla de escalones: una tasa escalonada no tiene dónde definir sus tramos.
 - No hay pantalla de administración para asignar productos a los vendedores ni para consultar las líneas de pedido de un vendedor; las dos cosas solo se pueden hacer por REST.
-- **Las valoraciones de vendedores nunca se escriben.** `enable_vendor_ratings` es un ajuste, la fila del vendedor tiene `rating_average` y `rating_count`, y existe `VendorRepository::updateRating()`, pero nada lo llama, y ninguna ruta ni pantalla recoge una valoración.
-- **`auto_approve_products` no tiene ningún efecto.** En `VendorService::assignProduct()`, las dos ramas de su operador ternario dan `'active'`, así que un producto asignado queda activo en cualquier caso (`includes/Modules/VendorManagement/Service/VendorService.php:305`).

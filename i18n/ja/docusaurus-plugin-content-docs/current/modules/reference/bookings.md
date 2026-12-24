@@ -119,6 +119,7 @@ format: md
 | POST | `/bookings/{id}/no-show` | お客様が来店しなかったことを記録します。 |
 | POST | `/bookings/{id}/reschedule` | 日時を変更します。 |
 | GET | `/bookings/{id}/logs` | 状態遷移の履歴。 |
+| GET | `/bookings/diagnostics` | モジュール自体の状態の詳細。 |
 | POST | `/bookings/bulk/confirm` / `/bulk/cancel` | 複数をまとめて処理します。 |
 | GET | `/bookings/export` | 予約をエクスポートします。 |
 | GET / POST / PUT / PATCH | `/bookings/settings` | まとまった設定を取得します。書き込みでは、送信されたキーだけを更新します。 |

@@ -61,7 +61,7 @@ Se leen con `ModuleSettings` y el prefijo `aiowc_rec_`; los valores predetermina
 | `interaction_days` | `90` | Antigüedad a partir de la cual se depuran las filas de interacciones | Sí: se pasa a la tarea de limpieza |
 | `show_on_product_page` | `true` | Si se muestran las filas de productos de la página del producto | Sí: decide si el hook se agrega o no |
 | `show_on_cart` | `true` | Si se muestran las ventas cruzadas del carrito | Sí: decide si el hook se agrega o no |
-| `max_recommendations` | `8` | Longitud de la lista de los shortcodes | Sí: cuando un shortcode no indica `limit`; la fila de la página del producto sigue usando `8` |
+| `max_recommendations` | `8` | Cuántos productos muestra una lista | Sí: en la página del producto y en un shortcode que no indica `limit` |
 
 ## Pantalla de administración {#admin-screen}
 

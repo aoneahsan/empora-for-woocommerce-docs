@@ -40,10 +40,10 @@ format: md
 | `min_payout_amount` | `50.0` | 支払い申請が受け付けられるために必要な残高。 |
 | `exclude_coupon_orders` | `false` | オンにすると、クーポンを使った注文には報酬が発生しません。 |
 | `two_tier_enabled` | `false` | オンにすると、紹介したアフィリエイトの親にも、子の報酬の半分が付与されます。 |
-| `commission_on_refund` | `deduct` | 返金された注文について保存されている方針。 |
+| `commission_on_refund` | `deduct` | 注文が返金されたときの報酬の扱い。 |
 | `click_retention_days` | `180` | クリックの行をクリーンアップジョブが削除するまでの日数。 |
 
-2つの設定は REST の経路に反映されません。`AffiliatesController` は `AffiliateService` と `PayoutService` を引数なしで独自に生成します。そのため、`POST /affiliates/register` は常に `require_approval` が `true` であるかのように動作し、`POST /affiliates/request-payout` は常にサービス自身の既定の最低額50を適用します。`commission_on_refund` は報酬のサービスに読み込まれ、`commissionOnRefundPolicy()` で公開されていますが、返金のフックは登録されておらず、`markRefunded()` を呼び出すコードもありません。そのため、現時点ではこの設定を変えても何も変わりません。
+`require_approval` と `min_payout_amount` は、登録と支払いのルートにも適用されます。注文が返金されると、`commission_on_refund` が `keep` でない限り、その報酬も返金済みになります。
 
 ## 管理画面 {#admin-screen}
 
@@ -85,6 +85,7 @@ format: md
 | DELETE | `/affiliates/admin/materials/{id}` | 素材のレコードを削除します。 | – |
 | GET | `/affiliates/admin/payouts` | 支払い申請の一覧を取得します。 | – |
 | PUT / PATCH / POST | `/affiliates/admin/payouts/{id}` | 支払いの状態を変更します。`note` を指定できます。 | `status` |
+| GET / PATCH / PUT / POST | `/affiliates/settings` | モジュールの設定を読み書きします。 | – |
 
 ## WooCommerce との連携 {#woocommerce-integration}
 

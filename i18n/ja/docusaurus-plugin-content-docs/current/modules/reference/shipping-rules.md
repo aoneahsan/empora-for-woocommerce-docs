@@ -95,6 +95,7 @@ format: md
 | POST | `/shipping/rules` | ルールを作成します。 | `name` |
 | PATCH / PUT / POST | `/shipping/rules/{id}` | ルールを更新します。3つのメソッドすべてが登録されています。 | `id` |
 | DELETE | `/shipping/rules/{id}` | ルールを削除します。 | `id` |
+| GET / PATCH / PUT / POST | `/shipping/rules/settings` | モジュールの設定を読み書きします。 | – |
 | GET | `/shipping/zones` | すべての独自の地域。 | – |
 | POST | `/shipping/zones` | 独自の地域を作成します。 | `name` |
 | PATCH / PUT / POST | `/shipping/zones/{id}` | 独自の地域を更新します。 | `id` |

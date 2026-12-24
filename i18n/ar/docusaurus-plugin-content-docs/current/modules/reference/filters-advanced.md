@@ -86,6 +86,7 @@ format: md
 | PATCH | ⁦`/filters/sets/{id}`⁩ | تحديث مجموعة. | `manage_woocommerce` | – |
 | DELETE | ⁦`/filters/sets/{id}`⁩ | حذف مجموعة. | `manage_woocommerce` | `id` |
 | GET | ⁦`/filters/analytics`⁩ | ما صفّى به العملاء وما بحثوا عنه. | `manage_woocommerce` | – |
+| GET / PATCH / PUT / POST | ⁦`/filters/settings`⁩ | قراءة إعدادات الوحدة وكتابتها. | `manage_woocommerce` | – |
 | GET | ⁦`/products/filter`⁩ | المنتجات المطابقة لتركيبة من الفلاتر. | عام، بحد لعدد الطلبات | – |
 
 ويُلاحظ أن ⁦`/filters/sets`⁩ و⁦`/filters/sets/all`⁩ مساران مختلفان بصلاحيتين مختلفتين: فالعام لا يُرجع إلا المجموعات النشطة، والخاص بالمسؤول يُرجع كل شيء.

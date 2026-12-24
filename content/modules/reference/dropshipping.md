@@ -97,6 +97,10 @@ All routes are on `aiowc/v1`, answer with the `{ success, data, message }` envel
 | POST              | `/dropshipping/orders/{wc_order_id}/forward`      | Forward an order to its suppliers.           | `wc_order_id`                   |
 | POST / PUT        | `/dropshipping/orders/{id}/tracking`              | Record tracking against a dropship order.    | `id`, `tracking_number`         |
 | GET               | `/dropshipping/orders/{wc_order_id}/profit`       | The profit on an order.                      | `wc_order_id`                   |
+| GET | `/dropshipping/stats` | Totals for the admin overview. | – |
+| POST | `/dropshipping/sync-inventory` | Run the stock sync now. | – |
+| GET / PATCH / PUT / DELETE | `/dropshipping/suppliers/{id}` | Manage one supplier. | `id` |
+| GET / POST | `/dropshipping/suppliers` | List and add suppliers. | `name` |
 | GET               | `/dropshipping/products/{product_id}/mapping`     | A product's supplier mapping.                | `product_id`                    |
 | POST / PUT        | `/dropshipping/products/{product_id}/mapping`     | Map a product to a supplier.                 | `product_id`, `supplier_id`     |
 | DELETE            | `/dropshipping/products/{product_id}/mapping`     | Remove the mapping.                          | `product_id`                    |

@@ -36,7 +36,7 @@ Al activar el módulo se crean las cuatro tablas de abajo y se programan las tre
 
 ## Ajustes {#settings}
 
-Este módulo no declara ninguna constante `DEFAULTS`. Sus ajustes se leen y se escriben mediante `GET`/`PUT /rewards/settings` en lugar de declararse en la clase del módulo, así que la pantalla de administración es el lugar donde se definen.
+Los valores predeterminados están declarados en `Service/RewardsSettings.php`: un punto por unidad de moneda y puntos que vencen a los 365 días, entre otros. La pantalla de administración los lee y los escribe mediante `GET`/`PUT /rewards/settings`.
 
 ## Ganar puntos {#earning}
 
@@ -93,6 +93,7 @@ Todas las rutas están en `aiowc/v1` y responden con la estructura `{ success, d
 | GET | `/rewards/customers` | Los clientes y sus saldos. |
 | GET | `/rewards/customers/{id}` | Un cliente. |
 | GET | `/rewards/customers/{id}/transactions` | El libro de movimientos de ese cliente. |
+| POST | `/rewards/customers/{id}/recalculate` | Recalcular ahora el saldo de un cliente. |
 | POST | `/rewards/customers/{id}/adjust` | Sumar o quitar puntos (`points`). |
 | GET | `/rewards/top-earners` | Los saldos más altos. |
 | GET | `/rewards/activity` | Los movimientos recientes de todos los clientes. |
@@ -102,6 +103,8 @@ Todas las rutas están en `aiowc/v1` y responden con la estructura `{ success, d
 | GET / PATCH / PUT / POST / DELETE | `/rewards/tiers/{id}` | Gestionar un nivel. |
 | GET | `/rewards/tiers/distribution` | Cómo se reparten los clientes entre los niveles. |
 | GET | `/rewards/diagnostics` | El detalle de estado del propio módulo. |
+| POST | `/rewards/diagnostics/recalculate` | Recalcular ahora todos los saldos. |
+| POST | `/rewards/diagnostics/expire` | Hacer vencer los puntos que vencen ahora. |
 | GET / PATCH / PUT / POST | `/rewards/settings` | Leer y escribir los ajustes. |
 
 ### Rutas para clientes {#customer-routes}
@@ -176,8 +179,7 @@ El módulo emite una advertencia cuando faltan sus tablas o WooCommerce está in
 
 ## Limitaciones conocidas {#known-gaps}
 
-- **El saldo por cliente es un total en caché que se concilia cada semana.** Entre una conciliación y otra, es lo que ven el carrito y el cliente, así que un saldo que se desvía queda mal hasta una semana, salvo que el recálculo se dispare antes. No hay ningún control de administración para ejecutarlo a pedido.
+- **El saldo por cliente es un total en caché que se concilia cada semana.** Entre una conciliación y otra, es lo que ven el carrito y el cliente. Un administrador puede recalcular el saldo de un cliente, o el de todos, en cualquier momento.
 - **Se dispara un evento de bonificación por recomendación, pero el módulo no tiene un mecanismo de referidos propio**: `aiowc_rp_referral_bonus_awarded` existe para que lo llame otra parte, así que los puntos por recomendación dependen de otro módulo o de código personalizado que aporte el referido.
-- Los ajustes no están declarados como valores predeterminados en el módulo, así que no hay un único lugar en el código que diga cuáles son y qué valor tienen de forma predeterminada.
 - El nivel asignado se guarda en la fila de saldo, así que se actualiza con la misma frecuencia que el saldo y no en el instante en que se cruza un umbral.
 - Los puntos son un descuento en el carrito; no hay forma de gastarlos en un producto concreto ni de convertirlos en saldo de tienda.
