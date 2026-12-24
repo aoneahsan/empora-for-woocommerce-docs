@@ -6,7 +6,7 @@
   "docs-build": {
    "verdict": "GATE SEO: NOT FINISHED (0 open, 0 waived, 6 not run, 10 waiting on consoles)",
    "pages": 500,
-   "of": 1593,
+   "of": 1770,
    "results": [
     {
      "id": "SEO-01",
@@ -337,7 +337,7 @@
   "docs-live": {
    "verdict": "GATE SEO: PASS (0 open, 0 waived, 0 not run, 10 waiting on consoles)",
    "pages": 500,
-   "of": 1593,
+   "of": 1770,
    "results": [
     {
      "id": "SEO-01",

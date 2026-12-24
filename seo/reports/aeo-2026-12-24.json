@@ -6,7 +6,7 @@
   "docs-build": {
    "verdict": "GATE AEO: PASS (0 open, 0 waived, 0 not run, 3 waiting on consoles)",
    "pages": 500,
-   "of": 1593,
+   "of": 1770,
    "results": [
     {
      "id": "AEO-01",
@@ -103,7 +103,7 @@
   "docs-live": {
    "verdict": "GATE AEO: PASS (0 open, 0 waived, 0 not run, 3 waiting on consoles)",
    "pages": 500,
-   "of": 1593,
+   "of": 1770,
    "results": [
     {
      "id": "AEO-01",
