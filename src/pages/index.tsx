@@ -37,6 +37,16 @@ function HomepageHeader(): ReactNode {
     i18n: { currentLocale, defaultLocale },
   } = useDocusaurusContext();
   const english = currentLocale === defaultLocale;
+  // Chinese and Japanese put no space between sentences.
+  const definition = translate(
+    {
+      id: 'home.definition',
+      message:
+        'Empora for WooCommerce is a WordPress plugin that puts {count} store modules in one place, {free} of them free, so a WooCommerce shop switches on the modules it needs instead of installing twenty plugins.',
+      description: 'The product in one sentence, the same words as its JSON-LD and llms.txt; {count} and {free} are numbers of modules',
+    },
+    { count: MODULE_COUNT, free: FREE_COUNT },
+  );
   return (
     <header className={clsx('hero', styles.heroBanner)}>
       <div className="container">
@@ -44,15 +54,8 @@ function HomepageHeader(): ReactNode {
           {translate({ id: 'home.heading', message: 'Empora for WooCommerce Docs' })}
         </h1>
         <p className={styles.heroTagline}>
-          {translate(
-            {
-              id: 'home.definition',
-              message:
-                'Empora for WooCommerce is a WordPress plugin that puts {count} store modules in one place, {free} of them free, so a WooCommerce shop switches on the modules it needs instead of installing twenty plugins.',
-              description: 'The product in one sentence, the same words as its JSON-LD and llms.txt; {count} and {free} are numbers of modules',
-            },
-            { count: MODULE_COUNT, free: FREE_COUNT },
-          )}{' '}
+          {definition}
+          {/[。！？]$/.test(definition) ? '' : ' '}
           {translate({
             id: 'home.lead',
             message: 'These pages show how to install it, choose your modules and get each one working on your shop.',

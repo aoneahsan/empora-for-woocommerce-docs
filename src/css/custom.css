@@ -253,3 +253,8 @@ main li > a:not(.button):not([class*='card']) {
   text-decoration: underline;
   text-underline-offset: 0.15em;
 }
+
+/* Japanese headings break between phrases, never inside a word (browsers without it keep their usual breaks). */
+html[lang='ja'] :is(h1, h2, h3) {
+  word-break: auto-phrase;
+}
