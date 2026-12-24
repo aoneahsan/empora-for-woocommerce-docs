@@ -1,6 +1,7 @@
 ---
 id: wallet
-title: "钱包"
+title: "钱包：客户自己充值的余额"
+sidebar_label: "钱包"
 description: "顾客自己存入的钱：通过订单充值、结账时使用、可以设置有效期的余额，账本会记下每次变动后的余额。"
 keywords:
   - woocommerce wallet

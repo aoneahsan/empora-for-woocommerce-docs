@@ -1,6 +1,7 @@
 ---
 id: wallet
-title: "Carteira"
+title: "Carteira: saldo que os clientes recarregam"
+sidebar_label: "Carteira"
 description: "Dinheiro que o cliente deposita: um saldo recarregado por um pedido, gasto no checkout e que pode vencer, com um extrato que guarda o saldo depois de cada movimento."
 keywords:
   - woocommerce wallet

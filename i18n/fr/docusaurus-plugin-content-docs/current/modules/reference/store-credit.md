@@ -1,6 +1,7 @@
 ---
 id: store-credit
-title: "Avoir boutique"
+title: "Avoir boutique : un solde accordé par la boutique"
+sidebar_label: "Avoir boutique"
 description: "Un solde offert par la boutique, geste commercial ou avoir de retour, tenu dans son propre registre et dépensé au paiement avant l’argent que le client a lui-même versé."
 keywords:
   - woocommerce store credit

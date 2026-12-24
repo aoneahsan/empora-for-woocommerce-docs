@@ -1,7 +1,7 @@
 ---
 id: social-advanced
 title: "Social Media Integration (Advanced)"
-description: "Share buttons with counts, moderated shopper photos, and a catalogue push to Facebook, Instagram and Pinterest."
+description: "Share buttons with counts, shopper photos you approve before they show, and your product catalogue sent to Facebook, Instagram and Pinterest."
 keywords:
   - woocommerce social sharing
   - user generated content

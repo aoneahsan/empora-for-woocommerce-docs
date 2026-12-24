@@ -1,6 +1,7 @@
 ---
 id: store-credit
-title: "ストアクレジット"
+title: "ストアクレジット：ストアが付与する残高"
+sidebar_label: "ストアクレジット"
 description: "お詫びや返品の返金など、ストアが付与する残高です。専用の台帳で管理し、購入手続きでは、お客様がチャージしたお金より先に使われます。"
 keywords:
   - woocommerce store credit

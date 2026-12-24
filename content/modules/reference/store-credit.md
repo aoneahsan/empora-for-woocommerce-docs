@@ -1,6 +1,7 @@
 ---
 id: store-credit
-title: "Store Credit"
+title: "Store Credit: a balance the store gives"
+sidebar_label: "Store Credit"
 description: "A balance the store gives, such as goodwill or a returns credit, kept in its own ledger and spent at checkout before any money the customer topped up."
 keywords:
   - woocommerce store credit

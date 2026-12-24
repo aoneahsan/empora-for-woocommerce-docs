@@ -1,6 +1,7 @@
 ---
 id: store-credit
-title: "رصيد المتجر"
+title: "رصيد المتجر: رصيد يمنحه المتجر"
+sidebar_label: "رصيد المتجر"
 description: "رصيد يمنحه المتجر، مثل تعويض أو رصيد مرتجع، له سجله الخاص، ويُنفق عند إتمام الطلب قبل أي مال شحنه العميل بنفسه."
 keywords:
   - woocommerce store credit

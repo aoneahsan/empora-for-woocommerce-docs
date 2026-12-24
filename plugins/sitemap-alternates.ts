@@ -8,7 +8,7 @@ import type { LoadContext, Plugin } from '@docusaurus/types';
  * `<link rel="alternate" hreflang>` tags already name. Every route exists in every language (an untranslated page
  * is served in English under the language's prefix), so the alternates follow from the address alone.
  *
- * The source-language build also adds every other built language's sitemap to robots.txt.
+ * `sitemap-merge.ts` then gathers all languages into `/sitemap.xml`, the only one robots.txt names.
  *
  * The sitemap plugin writes the file in its own postBuild, and Docusaurus runs every postBuild at once, so this
  * waits for the closing `</urlset>`. The build clears its folder first, so no older sitemap can answer the wait.
@@ -57,16 +57,6 @@ export default function sitemapAlternatesPlugin(context: LoadContext): Plugin {
       });
       if (count === 0) throw new Error('sitemap-alternates: the sitemap lists no pages.');
       await writeFile(file, withAlternates, 'utf8');
-
-      // robots.txt (copied from static/) names the root sitemap; the source-language build adds one line per other
-      // language it builds, so the file never names a sitemap that is not there.
-      if (context.i18n.currentLocale !== defaultLocale) return;
-      const robotsFile = path.join(outDir, 'robots.txt');
-      const robots = await readFile(robotsFile, 'utf8');
-      const rootLine = `Sitemap: ${site}/sitemap.xml`;
-      if (!robots.includes(rootLine)) throw new Error('sitemap-alternates: robots.txt no longer names the root sitemap.');
-      const lines = locales.filter((locale) => locale !== defaultLocale).map((locale) => `Sitemap: ${site}/${locale}/sitemap.xml`);
-      if (lines.length > 0) await writeFile(robotsFile, robots.replace(rootLine, [rootLine, ...lines].join('\n')), 'utf8');
     },
   };
 }

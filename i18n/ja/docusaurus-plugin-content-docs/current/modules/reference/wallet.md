@@ -1,6 +1,7 @@
 ---
 id: wallet
-title: "ウォレット"
+title: "ウォレット：お客様がチャージする残高"
+sidebar_label: "ウォレット"
 description: "お客様が入金するお金です。注文を通じてチャージし、購入手続きで使える、有効期限付きの残高で、増減のたびの残高が台帳に残ります。"
 keywords:
   - woocommerce wallet

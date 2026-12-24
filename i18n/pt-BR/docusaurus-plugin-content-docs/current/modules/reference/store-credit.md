@@ -1,6 +1,7 @@
 ---
 id: store-credit
-title: "Crédito na loja"
+title: "Crédito na loja: saldo concedido pela loja"
+sidebar_label: "Crédito na loja"
 description: "Um saldo que a loja dá, por cortesia ou por uma devolução, com um extrato próprio, gasto no checkout antes do dinheiro que o cliente tenha depositado."
 keywords:
   - woocommerce store credit

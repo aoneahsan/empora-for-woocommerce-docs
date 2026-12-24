@@ -1,6 +1,7 @@
 ---
 id: wallet
-title: "Porte-monnaie"
+title: "Porte-monnaie : un solde rechargé par les clients"
+sidebar_label: "Porte-monnaie"
 description: "L’argent versé par le client : un solde rechargé par une commande, dépensé au paiement et qui peut expirer, avec un registre qui garde le solde après chaque mouvement."
 keywords:
   - woocommerce wallet

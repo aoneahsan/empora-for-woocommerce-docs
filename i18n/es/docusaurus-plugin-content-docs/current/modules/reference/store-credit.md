@@ -1,6 +1,7 @@
 ---
 id: store-credit
-title: "Saldo de tienda"
+title: "Saldo de tienda: el saldo que otorga la tienda"
+sidebar_label: "Saldo de tienda"
 description: "Un saldo que da la tienda, por cortesía o por una devolución, con su propio libro de movimientos, y que en el pago se gasta antes que el dinero que haya recargado el cliente."
 keywords:
   - woocommerce store credit

@@ -1,6 +1,7 @@
 ---
 id: store-credit
-title: "抵用金"
+title: "抵用金：商店发放的余额"
+sidebar_label: "抵用金"
 description: "由商店给予的余额，例如补偿或退货抵用金，有自己的账本，结账时先于顾客自己充值的钱使用。"
 keywords:
   - woocommerce store credit

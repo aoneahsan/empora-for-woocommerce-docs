@@ -1,6 +1,7 @@
 ---
 id: wallet
-title: "Wallet"
+title: "Wallet: money customers top up"
+sidebar_label: "Wallet"
 description: "Money the customer pays in: a balance topped up through an order, spent at checkout and set to expire, with a ledger that keeps the balance after each movement."
 keywords:
   - woocommerce wallet

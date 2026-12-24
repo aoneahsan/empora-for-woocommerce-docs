@@ -1,6 +1,7 @@
 ---
 id: wallet
-title: "Monedero"
+title: "Monedero: saldo que recargan los clientes"
+sidebar_label: "Monedero"
 description: "Dinero que ingresa el cliente: un saldo que se recarga con un pedido, se gasta en el pago y puede vencer, con un libro que guarda el saldo después de cada movimiento."
 keywords:
   - woocommerce wallet
