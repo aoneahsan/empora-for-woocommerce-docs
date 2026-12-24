@@ -10,7 +10,7 @@ keywords:
 
 منشئ مسارات مبيعات لـ WooCommerce، تضم خطته العليا إلى جانبه إضافة للسلات المتروكة والسلة والقسائم.
 
-**آخر تحقق في 2026-12-22.** <a href="https://cartflows.com/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/cartflows).
+**آخر تحقق في 2026-12-22.** <a href="https://cartflows.com/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://emporacommerce.com/compare/cartflows).
 
 ## التكلفة لديهم {#what-it-costs-there}
 

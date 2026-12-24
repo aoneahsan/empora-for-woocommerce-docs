@@ -17,7 +17,7 @@ last_update:
 
 # 面向开发者的 Empora
 
-**您自己连接的工具可以访问您的 Empora 账户**：使用访问密钥的脚本或电子表格、Claude 或 ChatGPT 等助手，或者通过 Webhook 获知每次变更的自有服务器。这三种方式都在账户的**设置** → [**其他应用**](https://empora.aoneahsan.com/dashboard/settings?tab=apps)中配置，所有套餐都可以使用，Free 套餐也不例外。
+**您自己连接的工具可以访问您的 Empora 账户**：使用访问密钥的脚本或电子表格、Claude 或 ChatGPT 等助手，或者通过 Webhook 获知每次变更的自有服务器。这三种方式都在账户的**设置** → [**其他应用**](https://emporacommerce.com/dashboard/settings?tab=apps)中配置，所有套餐都可以使用，Free 套餐也不例外。
 
 每一种方式都只能访问您勾选的部分，而且只能访问您自己的账户。它们都接触不到您的商店本身：您的顾客、订单和商品都留在您自己的 WordPress 数据库中，这里的任何设置都不会改变这一点。
 
@@ -60,10 +60,10 @@ last_update:
 
 | 内容 | 地址 |
 |---|---|
-| API | `https://empora-api.aoneahsan.com/api/v1` |
-| API 的 OpenAPI 描述 | [`/api/v1/openapi.json`](https://empora-api.aoneahsan.com/api/v1/openapi.json)，也提供 [Markdown](https://empora-api.aoneahsan.com/api/v1/openapi.md) 版本 |
-| 供助手使用的地址（MCP） | `https://empora-api.aoneahsan.com/mcp` |
-| 在哪里完成设置 | [设置 → 其他应用](https://empora.aoneahsan.com/dashboard/settings?tab=apps)和[设置 → 安全](https://empora.aoneahsan.com/dashboard/settings?tab=security) |
+| API | `https://api.emporacommerce.com/api/v1` |
+| API 的 OpenAPI 描述 | [`/api/v1/openapi.json`](https://api.emporacommerce.com/api/v1/openapi.json)，也提供 [Markdown](https://api.emporacommerce.com/api/v1/openapi.md) 版本 |
+| 供助手使用的地址（MCP） | `https://api.emporacommerce.com/mcp` |
+| 在哪里完成设置 | [设置 → 其他应用](https://emporacommerce.com/dashboard/settings?tab=apps)和[设置 → 安全](https://emporacommerce.com/dashboard/settings?tab=security) |
 
 OpenAPI 文件与服务器注册路由时使用的是同一份清单，因此两者不可能不一致。读取它不需要密钥。
 
@@ -85,7 +85,7 @@ OpenAPI 文件与服务器注册路由时使用的是同一份清单，因此两
 
 ## 这不是插件的 REST API {#not-the-plugin-api}
 
-本节的所有内容都与您位于 `empora-api.aoneahsan.com` 的 **Empora 账户**通信。您商店上的 WordPress 插件有自己的内部路由，位于 `/wp-json/aiowc/v1` 下，它们为插件的管理界面服务，不供外部使用。这些路由在 [REST API](../reference/rest-api.md) 中有说明。
+本节的所有内容都与您位于 `api.emporacommerce.com` 的 **Empora 账户**通信。您商店上的 WordPress 插件有自己的内部路由，位于 `/wp-json/aiowc/v1` 下，它们为插件的管理界面服务，不供外部使用。这些路由在 [REST API](../reference/rest-api.md) 中有说明。
 
 ## 本节内容 {#in-this-section}
 

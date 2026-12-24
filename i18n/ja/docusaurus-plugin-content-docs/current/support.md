@@ -27,8 +27,8 @@ import compatibility from '@site/src/data/compatibility.json';
 
 | ご用件 | 連絡先 |
 |---|---|
-| 不具合、ご質問、モジュールの設定についての相談 | [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support) |
-| 有料プランの申し込み | [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support)（[プラン](/pricing) も参照） |
+| 不具合、ご質問、モジュールの設定についての相談 | [emporacommerce.com/support](https://emporacommerce.com/support) |
+| 有料プランの申し込み | [emporacommerce.com/support](https://emporacommerce.com/support)（[プラン](/pricing) も参照） |
 | 作者のほかの仕事について | [aoneahsan.com](https://aoneahsan.com) |
 
 Empora はまだ WordPress.org に掲載されていないため、WordPress.org のサポートフォーラムはありません。上のお問い合わせフォームが窓口です。

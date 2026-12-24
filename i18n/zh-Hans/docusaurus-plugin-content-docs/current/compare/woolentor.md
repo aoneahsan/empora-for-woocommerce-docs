@@ -10,7 +10,7 @@ keywords:
 
 一款 WooCommerce 模块与页面构建插件，有免费版，Pro 版按网站数量销售。
 
-**最后核对：2026-12-22**。<a href="https://woolentor.com/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://empora.aoneahsan.com/compare/woolentor)。
+**最后核对：2026-12-22**。<a href="https://woolentor.com/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://emporacommerce.com/compare/woolentor)。
 
 ## WooLentor (ShopLentor) 的价格 {#what-it-costs-there}
 

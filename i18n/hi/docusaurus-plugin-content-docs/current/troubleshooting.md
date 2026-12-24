@@ -29,9 +29,9 @@ import compatibility from '@site/src/data/compatibility.json';
 
 | संदेश | वजह | समाधान |
 |---|---|---|
-| अमान्य लाइसेंस कुंजी | टाइपिंग की गलती या गलत खाता | [अपने डैशबोर्ड](https://empora.aoneahsan.com/dashboard/license) से फिर से कॉपी करें। |
+| अमान्य लाइसेंस कुंजी | टाइपिंग की गलती या गलत खाता | [अपने डैशबोर्ड](https://emporacommerce.com/dashboard/license) से फिर से कॉपी करें। |
 | लाइसेंस की सीमा पूरी हो गई | साइटों की सारी जगहें भर चुकी हैं | इस्तेमाल न हो रही कोई साइट बंद करें या प्लान अपग्रेड करें। |
-| अनुरोध विफल / टाइमआउट | सर्वर लाइसेंस API तक नहीं पहुंच पा रहा | `empora-api.aoneahsan.com` पर बाहर जाने वाले HTTPS की अनुमति दें। |
+| अनुरोध विफल / टाइमआउट | सर्वर लाइसेंस API तक नहीं पहुंच पा रहा | `api.emporacommerce.com` पर बाहर जाने वाले HTTPS की अनुमति दें। |
 
 [अपना लाइसेंस चालू करना](/getting-started/activating-your-license) देखें।
 
@@ -59,4 +59,4 @@ import compatibility from '@site/src/data/compatibility.json';
 ## अब भी हल नहीं हुआ? {#still-stuck}
 
 - हर प्लान के लिए सपोर्ट, फ़्री समेत: [सपोर्ट और संपर्क](/support)।
-- प्रीमियम सपोर्ट + संपर्क: [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support)।
+- प्रीमियम सपोर्ट + संपर्क: [emporacommerce.com/support](https://emporacommerce.com/support)।

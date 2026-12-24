@@ -5,7 +5,7 @@ description: A linha que oferece o tour agora aparece uma vez para a sua conta, 
 slug: tour-hints-follow-your-account-2026-10-28
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-10-28
 ---
@@ -23,7 +23,7 @@ mapa no cabeçalho continua começando o tour quando você quiser.
 ## Como o Empora funciona, na página inicial {#how-empora-works-from-the-home-page}
 
 A página inicial agora tem um terceiro botão, **Ver como o Empora funciona**, depois de **Começar** e **Ver os
-recursos**. Ele abre [Como o Empora funciona](https://empora.aoneahsan.com/how-empora-works), seis telas da conta, um
+recursos**. Ele abre [Como o Empora funciona](https://emporacommerce.com/how-empora-works), seis telas da conta, um
 passo de cada vez, antes de você entrar.
 
 Detalhes: [Sua conta do Empora e os tours das páginas](/getting-started/your-empora-account).

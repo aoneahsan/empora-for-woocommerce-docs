@@ -11,7 +11,7 @@ keywords:
 
 Большой каталог плагинов WooCommerce, каждый под одну задачу и с лицензией на год; набор YITH Club, по собственному объявлению разработчика, закрыт для новых клиентов.
 
-**Проверено 2026-12-22.** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/yith-plugins).
+**Проверено 2026-12-22.** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://emporacommerce.com/compare/yith-plugins).
 
 ## Сколько это стоит у них {#what-it-costs-there}
 

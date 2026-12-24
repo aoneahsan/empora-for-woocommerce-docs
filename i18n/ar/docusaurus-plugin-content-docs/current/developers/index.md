@@ -17,7 +17,7 @@ last_update:
 
 # Empora للمطورين
 
-**حسابك في Empora متاح للأدوات التي تُربط به بقرار منك:** نص برمجي أو جدول بيانات بمفتاح وصول، أو مساعد مثل Claude أو ChatGPT، أو خادم خاص بك يعلم بكل تغيير عبر Webhook. ويجري إعداد الثلاثة كلها في حسابك، من **الإعدادات، ثم [التطبيقات الأخرى](https://empora.aoneahsan.com/dashboard/settings?tab=apps)**، في كل الخطط، ومنها Free.
+**حسابك في Empora متاح للأدوات التي تُربط به بقرار منك:** نص برمجي أو جدول بيانات بمفتاح وصول، أو مساعد مثل Claude أو ChatGPT، أو خادم خاص بك يعلم بكل تغيير عبر Webhook. ويجري إعداد الثلاثة كلها في حسابك، من **الإعدادات، ثم [التطبيقات الأخرى](https://emporacommerce.com/dashboard/settings?tab=apps)**، في كل الخطط، ومنها Free.
 
 ولا يصل كلٌّ منها إلا إلى الأجزاء المحددة له، ومن حسابك وحده. ولا يصل أيٌّ منها إلى متجرك نفسه: فمتسوقوك وطلباتك ومنتجاتك تبقى في قاعدة بيانات WordPress الخاصة بك، ولا شيء هنا يغيّر ذلك.
 
@@ -60,10 +60,10 @@ last_update:
 
 | البند | العنوان |
 |---|---|
-| واجهة API | `https://empora-api.aoneahsan.com/api/v1` |
-| وصفها بمواصفة OpenAPI | [⁦`/api/v1/openapi.json`⁩](https://empora-api.aoneahsan.com/api/v1/openapi.json)، وأيضًا بصيغة [Markdown](https://empora-api.aoneahsan.com/api/v1/openapi.md) |
-| عنوان المساعدين (MCP) | `https://empora-api.aoneahsan.com/mcp` |
-| مكان إعداد كل ذلك | [الإعدادات، التطبيقات الأخرى](https://empora.aoneahsan.com/dashboard/settings?tab=apps) و[الإعدادات، الأمان](https://empora.aoneahsan.com/dashboard/settings?tab=security) |
+| واجهة API | `https://api.emporacommerce.com/api/v1` |
+| وصفها بمواصفة OpenAPI | [⁦`/api/v1/openapi.json`⁩](https://api.emporacommerce.com/api/v1/openapi.json)، وأيضًا بصيغة [Markdown](https://api.emporacommerce.com/api/v1/openapi.md) |
+| عنوان المساعدين (MCP) | `https://api.emporacommerce.com/mcp` |
+| مكان إعداد كل ذلك | [الإعدادات، التطبيقات الأخرى](https://emporacommerce.com/dashboard/settings?tab=apps) و[الإعدادات، الأمان](https://emporacommerce.com/dashboard/settings?tab=security) |
 
 ويُبنى ملف OpenAPI من القائمة نفسها التي يسجّل منها الخادم مساراته، فلا يمكن أن يختلفا. ولا يحتاج إلى مفتاح.
 
@@ -85,7 +85,7 @@ last_update:
 
 ## هذه ليست واجهة REST الخاصة بالإضافة {#not-the-plugin-api}
 
-كل ما في هذا القسم يتعامل مع **حسابك في Empora** على `empora-api.aoneahsan.com`. أما إضافة WordPress في متجرك فلها مساراتها الداخلية الخاصة تحت ⁦`/wp-json/aiowc/v1`⁩، وهي تخدم شاشات الإدارة فيها، وليست مخصصة للاستخدام من الخارج. وهي موصوفة في [واجهة REST API](../reference/rest-api.md).
+كل ما في هذا القسم يتعامل مع **حسابك في Empora** على `api.emporacommerce.com`. أما إضافة WordPress في متجرك فلها مساراتها الداخلية الخاصة تحت ⁦`/wp-json/aiowc/v1`⁩، وهي تخدم شاشات الإدارة فيها، وليست مخصصة للاستخدام من الخارج. وهي موصوفة في [واجهة REST API](../reference/rest-api.md).
 
 ## في هذا القسم {#in-this-section}
 

@@ -2,8 +2,8 @@
 
 Public documentation site for **Empora for WooCommerce** (formerly All-In-One WooCommerce), a comprehensive WooCommerce toolkit (free core + premium modules). Built with [Docusaurus 3](https://docusaurus.io/).
 
-- **Live docs:** https://empora-docs.aoneahsan.com
-- **Product site:** https://empora.aoneahsan.com
+- **Live docs:** https://docs.emporacommerce.com
+- **Product site:** https://emporacommerce.com
 - **Free plugin:** not published on WordPress.org yet — version 1.0 is installed by uploading the plugin ZIP.
 
 ## Local development
@@ -40,7 +40,7 @@ sidebars.ts           Sidebar layout
 
 **GitHub Pages, and nothing else.** Build locally, verify the output, then publish `build/` to the
 `gh-pages` branch. GitHub Pages serves that branch's root; a push to `main` alone does not deploy.
-`static/CNAME` pins `empora-docs.aoneahsan.com`.
+`static/CNAME` pins `docs.emporacommerce.com`.
 
 One-time repository settings, and the DNS record behind the custom domain, are the maintainer's to set:
 **Settings → Pages → Deploy from a branch → `gh-pages` / root**, then the CNAME record in DNS.
@@ -56,7 +56,7 @@ Documentation © Ahsan Mahmood. Built with Docusaurus (MIT).
 ## 🌐 More from Zaions
 
 Empora is one of the products Ahsan Mahmood builds at Zaions. The others, each written up from the side of
-someone who runs or builds a shop, are at [empora-docs.aoneahsan.com/ecosystem](https://empora-docs.aoneahsan.com/ecosystem/);
-who builds Empora is at [empora-docs.aoneahsan.com/about-developer](https://empora-docs.aoneahsan.com/about-developer/).
+someone who runs or builds a shop, are at [docs.emporacommerce.com/ecosystem](https://docs.emporacommerce.com/ecosystem/);
+who builds Empora is at [docs.emporacommerce.com/about-developer](https://docs.emporacommerce.com/about-developer/).
 
 Empora — developed with love by [the Zaions team](https://zaions.com).

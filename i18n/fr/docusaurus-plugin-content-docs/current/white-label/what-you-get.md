@@ -32,4 +32,4 @@ L’application Android est construite mais n’a pas été publiée : aucune 
 
 Votre domaine, vos comptes sur les boutiques d’applications et les services payants que vous choisissez de connecter sont à votre charge.
 
-Consultez les parties et leurs prix sur la [page des tarifs](https://empora.aoneahsan.com/white-label/pricing).
+Consultez les parties et leurs prix sur la [page des tarifs](https://emporacommerce.com/white-label/pricing).

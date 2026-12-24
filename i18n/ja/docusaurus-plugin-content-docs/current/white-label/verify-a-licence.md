@@ -14,7 +14,7 @@ keywords:
 
 # ライセンスの確認
 
-ホワイトラベルのデプロイは、誰でも [確認ページ](https://empora.aoneahsan.com/verify-license) で確認できます。確認は当社のライセンスサービスが行います。
+ホワイトラベルのデプロイは、誰でも [確認ページ](https://emporacommerce.com/verify-license) で確認できます。確認は当社のライセンスサービスが行います。
 
 ## キーで確認 {#by-key}
 

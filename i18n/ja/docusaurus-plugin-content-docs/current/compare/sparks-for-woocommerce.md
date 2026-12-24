@@ -11,7 +11,7 @@ keywords:
 
 Themeisle による店頭機能のプラグインです。ほしい物リスト、比較表、クイックビュー、スウォッチ、商品タブ、お知らせバーを、年間プランで販売しています。
 
-**最終確認：2026-12-22。** <a href="https://themeisle.com/plugins/sparks-for-woocommerce/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://empora.aoneahsan.com/compare/sparks-for-woocommerce) にあります。
+**最終確認：2026-12-22。** <a href="https://themeisle.com/plugins/sparks-for-woocommerce/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://emporacommerce.com/compare/sparks-for-woocommerce) にあります。
 
 ## 相手側の価格 {#what-it-costs-there}
 

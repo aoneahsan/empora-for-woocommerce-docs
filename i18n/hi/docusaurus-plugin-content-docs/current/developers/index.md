@@ -17,7 +17,7 @@ last_update:
 
 # डेवलपर के लिए Empora
 
-**आपके Empora खाते तक वे टूल पहुंच सकते हैं जिन्हें आप खुद जोड़ें:** एक्सेस कुंजी वाली कोई स्क्रिप्ट या स्प्रेडशीट, Claude या ChatGPT जैसा कोई असिस्टेंट, या आपका कोई सर्वर, जिसे वेबहुक से हर बदलाव की खबर मिलती है। ये तीनों आपके खाते में **सेटिंग्स, [दूसरे ऐप](https://empora.aoneahsan.com/dashboard/settings?tab=apps)** में सेट होते हैं, हर प्लान पर, Free पर भी।
+**आपके Empora खाते तक वे टूल पहुंच सकते हैं जिन्हें आप खुद जोड़ें:** एक्सेस कुंजी वाली कोई स्क्रिप्ट या स्प्रेडशीट, Claude या ChatGPT जैसा कोई असिस्टेंट, या आपका कोई सर्वर, जिसे वेबहुक से हर बदलाव की खबर मिलती है। ये तीनों आपके खाते में **सेटिंग्स, [दूसरे ऐप](https://emporacommerce.com/dashboard/settings?tab=apps)** में सेट होते हैं, हर प्लान पर, Free पर भी।
 
 हर एक सिर्फ़ उन्हीं हिस्सों तक पहुंचता है जिन पर आप टिक करें, और सिर्फ़ आपके अपने खाते तक। इनमें से कोई भी आपके स्टोर तक नहीं पहुंचता: आपके खरीदार, ऑर्डर और प्रोडक्ट आपके अपने WordPress डेटाबेस में रहते हैं, और यहां की कोई भी बात इसे नहीं बदलती।
 
@@ -60,10 +60,10 @@ last_update:
 
 | क्या | पता |
 |---|---|
-| API | `https://empora-api.aoneahsan.com/api/v1` |
-| उसका OpenAPI विवरण | [`/api/v1/openapi.json`](https://empora-api.aoneahsan.com/api/v1/openapi.json), [Markdown](https://empora-api.aoneahsan.com/api/v1/openapi.md) में भी |
-| असिस्टेंट के लिए पता (MCP) | `https://empora-api.aoneahsan.com/mcp` |
-| यह सब कहां सेट होता है | [सेटिंग्स, दूसरे ऐप](https://empora.aoneahsan.com/dashboard/settings?tab=apps) और [सेटिंग्स, सुरक्षा](https://empora.aoneahsan.com/dashboard/settings?tab=security) |
+| API | `https://api.emporacommerce.com/api/v1` |
+| उसका OpenAPI विवरण | [`/api/v1/openapi.json`](https://api.emporacommerce.com/api/v1/openapi.json), [Markdown](https://api.emporacommerce.com/api/v1/openapi.md) में भी |
+| असिस्टेंट के लिए पता (MCP) | `https://api.emporacommerce.com/mcp` |
+| यह सब कहां सेट होता है | [सेटिंग्स, दूसरे ऐप](https://emporacommerce.com/dashboard/settings?tab=apps) और [सेटिंग्स, सुरक्षा](https://emporacommerce.com/dashboard/settings?tab=security) |
 
 OpenAPI फ़ाइल उसी सूची से बनती है जिससे सर्वर अपने रूट रजिस्टर करता है, इसलिए दोनों में फ़र्क नहीं हो सकता। इसके लिए किसी कुंजी की ज़रूरत नहीं।
 
@@ -85,7 +85,7 @@ Empora कोई एक्सेस कुंजी या वेबहुक �
 
 ## यह प्लगइन का REST API नहीं है {#not-the-plugin-api}
 
-इस हिस्से में बताई हर चीज़ `empora-api.aoneahsan.com` पर आपके **Empora खाते** से बात करती है। आपके स्टोर पर लगे WordPress प्लगइन के अपने अंदरूनी रूट `/wp-json/aiowc/v1` के तहत हैं, जो उसकी एडमिन स्क्रीन के काम आते हैं और बाहर से इस्तेमाल के लिए नहीं बने। उनका ब्योरा [REST API](../reference/rest-api.md) में है।
+इस हिस्से में बताई हर चीज़ `api.emporacommerce.com` पर आपके **Empora खाते** से बात करती है। आपके स्टोर पर लगे WordPress प्लगइन के अपने अंदरूनी रूट `/wp-json/aiowc/v1` के तहत हैं, जो उसकी एडमिन स्क्रीन के काम आते हैं और बाहर से इस्तेमाल के लिए नहीं बने। उनका ब्योरा [REST API](../reference/rest-api.md) में है।
 
 ## इस हिस्से में {#in-this-section}
 

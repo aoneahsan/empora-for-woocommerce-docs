@@ -21,7 +21,7 @@ cuenta.** Una licencia se renueva, un sitio se desactiva, un pago no se completa
 propios sistemas se enteran sin tener que preguntar. Cada envío lleva la licencia, el sitio, el plan o la conexión tal
 como los devuelve la [API](./api.md), y nunca una clave de licencia, una credencial de tienda ni nada sobre sus compradores.
 
-Las direcciones se configuran en su cuenta, en **Ajustes, [Otras aplicaciones](https://empora.aoneahsan.com/dashboard/settings?tab=apps), Webhooks**.
+Las direcciones se configuran en su cuenta, en **Ajustes, [Otras aplicaciones](https://emporacommerce.com/dashboard/settings?tab=apps), Webhooks**.
 
 ## Agregar una dirección {#adding-an-address}
 

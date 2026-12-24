@@ -21,8 +21,8 @@ sidebar_position: 99
 
 ## Продукт {#the-product}
 
-- Продукт и панель: [empora.aoneahsan.com](https://empora.aoneahsan.com)
-- Документация: [empora-docs.aoneahsan.com](https://empora-docs.aoneahsan.com)
+- Продукт и панель: [emporacommerce.com](https://emporacommerce.com)
+- Документация: [docs.emporacommerce.com](https://docs.emporacommerce.com)
 - Исходники этой документации: [github.com/aoneahsan/empora-for-woocommerce-docs](https://github.com/aoneahsan/empora-for-woocommerce-docs)
 
 ## Поддержать работу {#support-the-work}

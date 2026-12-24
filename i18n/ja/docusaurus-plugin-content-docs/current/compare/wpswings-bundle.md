@@ -10,7 +10,7 @@ keywords:
 
 サブスクリプション、ギフトカード、ポイント、ウォレット、返品管理（RMA）、アップセルファネルを別々の Pro プラグインとして販売し、それらを特典バンドルにまとめているプラグインベンダーです。
 
-**最終確認：2026-12-22。** <a href="https://wpswings.com/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://empora.aoneahsan.com/compare/wpswings-bundle) にあります。
+**最終確認：2026-12-22。** <a href="https://wpswings.com/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://emporacommerce.com/compare/wpswings-bundle) にあります。
 
 ## 相手側の価格 {#what-it-costs-there}
 

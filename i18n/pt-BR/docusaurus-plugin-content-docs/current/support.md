@@ -30,8 +30,8 @@ A maioria dos problemas se resolve mais rápido se você conferir três coisas a
 
 | O que você precisa | Onde |
 |---|---|
-| Um bug, uma dúvida ou ajuda para configurar um módulo | [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support) |
-| Contratar um plano pago | [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support) — veja [Planos](/pricing) |
+| Um bug, uma dúvida ou ajuda para configurar um módulo | [emporacommerce.com/support](https://emporacommerce.com/support) |
+| Contratar um plano pago | [emporacommerce.com/support](https://emporacommerce.com/support) — veja [Planos](/pricing) |
 | Qualquer assunto sobre os outros trabalhos do autor | [aoneahsan.com](https://aoneahsan.com) |
 
 O Empora ainda não está publicado no WordPress.org, então não existe um fórum de suporte dele no WordPress.org. O canal

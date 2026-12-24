@@ -29,10 +29,10 @@ import { DEFAULT_LOCALE, LOCALES, localeOf } from './src/data/locales';
 // ---------------------------------------------------------------------------
 // Empora for WooCommerce — Documentation site config
 // Author: Ahsan Mahmood (https://aoneahsan.com)
-// Product: https://empora.aoneahsan.com  ·  Docs: https://empora-docs.aoneahsan.com
+// Product: https://emporacommerce.com  ·  Docs: https://docs.emporacommerce.com
 // ---------------------------------------------------------------------------
 
-const SITE_URL = 'https://empora-docs.aoneahsan.com';
+const SITE_URL = 'https://docs.emporacommerce.com';
 const FREE_MODULE_COUNT = modulesData.modules.filter((module) => module.tier === 'free').length;
 
 /**
@@ -157,7 +157,7 @@ const REDIRECTS: { from: string | string[]; to: string }[] = [
 ];
 
 /** The product, under the `@id` its own site gives it. */
-const PRODUCT_ID = 'https://empora.aoneahsan.com/#app';
+const PRODUCT_ID = 'https://emporacommerce.com/#app';
 /** One offer for each plan on sale, from the plan catalogue. Every paid plan is a monthly price. */
 const PLAN_OFFERS = plansData.plans.map((plan) => {
   const price = String(plan.priceCents / 100);
@@ -167,7 +167,7 @@ const PLAN_OFFERS = plansData.plans.map((plan) => {
     price,
     priceCurrency: plan.currency,
     availability: 'https://schema.org/InStock',
-    url: 'https://empora.aoneahsan.com/pricing',
+    url: 'https://emporacommerce.com/pricing',
     ...(plan.priceCents === 0
       ? { description: TEXT.offerDescription }
       : {
@@ -255,8 +255,8 @@ const config: Config = {
         applicationCategory: 'BusinessApplication',
         operatingSystem: 'WordPress, WooCommerce',
         offers: PLAN_OFFERS,
-        url: 'https://empora.aoneahsan.com',
-        sameAs: ['https://empora.aoneahsan.com'],
+        url: 'https://emporacommerce.com',
+        sameAs: ['https://emporacommerce.com'],
         author: { '@id': PERSON_ID },
         creator: { '@id': PERSON_ID },
         publisher: { '@id': ZAIONS_ID },
@@ -272,9 +272,9 @@ const config: Config = {
         '@context': 'https://schema.org',
         '@type': 'Organization',
         name: 'The Empora team',
-        url: 'https://empora.aoneahsan.com',
+        url: 'https://emporacommerce.com',
         email: 'hi@aoneahsan.com',
-        sameAs: ['https://empora.aoneahsan.com', 'https://github.com/aoneahsan/empora-for-woocommerce-docs'],
+        sameAs: ['https://emporacommerce.com', 'https://github.com/aoneahsan/empora-for-woocommerce-docs'],
       }),
     },
   ],
@@ -573,7 +573,7 @@ const config: Config = {
             { label: 'About the developer', to: '/about-developer' },
             { label: 'The Empora project page', href: OWNER.emporaProjectUrl },
             { label: 'Email the team', href: 'mailto:hi@aoneahsan.com' },
-            { label: 'empora.aoneahsan.com', href: 'https://empora.aoneahsan.com' },
+            { label: 'emporacommerce.com', href: 'https://emporacommerce.com' },
             { label: 'GitHub', href: 'https://github.com/aoneahsan/empora-for-woocommerce-docs' },
           ],
         },

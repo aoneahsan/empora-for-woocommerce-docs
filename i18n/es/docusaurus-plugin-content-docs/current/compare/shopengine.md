@@ -10,7 +10,7 @@ keywords:
 
 Un constructor y plugin de módulos para WooCommerce en Elementor, de Wpmet, con un nivel gratuito y licencias anuales o de por vida.
 
-**Última comprobación: 2026-12-22.** <a href="https://wpmet.com/plugin/shopengine/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en el sitio de Wpmet</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://empora.aoneahsan.com/compare/shopengine).
+**Última comprobación: 2026-12-22.** <a href="https://wpmet.com/plugin/shopengine/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en el sitio de Wpmet</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://emporacommerce.com/compare/shopengine).
 
 ## Cuánto cuesta ShopEngine (Wpmet) {#what-it-costs-there}
 

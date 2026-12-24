@@ -70,7 +70,7 @@ const TROUBLESHOOTING: GuideSection = {
       body: translate({
         id: 'home.map.licence.body',
         message:
-          'The message says which of three things it is. Invalid licence key: a typo, or a key from another account, so copy it again from your account. Licence limit reached: every site on the plan is in use, so release one or move up a plan. Request failed or a timeout: your server cannot reach empora-api.aoneahsan.com over HTTPS, which your host can allow.',
+          'The message says which of three things it is. Invalid licence key: a typo, or a key from another account, so copy it again from your account. Licence limit reached: every site on the plan is in use, so release one or move up a plan. Request failed or a timeout: your server cannot reach api.emporacommerce.com over HTTPS, which your host can allow.',
       }),
       more: {
         to: '/troubleshooting#license-wont-activate',

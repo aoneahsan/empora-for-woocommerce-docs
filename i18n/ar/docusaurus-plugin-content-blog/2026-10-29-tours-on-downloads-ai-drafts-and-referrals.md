@@ -5,7 +5,7 @@ description: أصبحت لصفحات التنزيلات ومسودات الذك�
 slug: tours-on-downloads-ai-drafts-and-referrals-2026-10-29
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-10-29
 ---

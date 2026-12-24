@@ -11,7 +11,7 @@ keywords:
 
 A storefront-feature plugin from Themeisle: wishlist, comparison tables, quick view, swatches, product tabs and announcement bars, sold yearly.
 
-**Last checked 2026-12-22.** <a href="https://themeisle.com/plugins/sparks-for-woocommerce/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/sparks-for-woocommerce).
+**Last checked 2026-12-22.** <a href="https://themeisle.com/plugins/sparks-for-woocommerce/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://emporacommerce.com/compare/sparks-for-woocommerce).
 
 ## What it costs there {#what-it-costs-there}
 

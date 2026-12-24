@@ -29,9 +29,9 @@ import compatibility from '@site/src/data/compatibility.json';
 
 | Сообщение | Причина | Что делать |
 |---|---|---|
-| Неверный лицензионный ключ | Опечатка или ключ от другого аккаунта | Скопируйте ключ ещё раз из [панели](https://empora.aoneahsan.com/dashboard/license). |
+| Неверный лицензионный ключ | Опечатка или ключ от другого аккаунта | Скопируйте ключ ещё раз из [панели](https://emporacommerce.com/dashboard/license). |
 | Достигнут лимит сайтов | Все места для сайтов заняты | Деактивируйте неиспользуемый сайт или перейдите на тариф выше. |
-| Ошибка запроса или тайм-аут | Сервер не может связаться с API лицензий | Разрешите исходящие HTTPS-соединения к `empora-api.aoneahsan.com`. |
+| Ошибка запроса или тайм-аут | Сервер не может связаться с API лицензий | Разрешите исходящие HTTPS-соединения к `api.emporacommerce.com`. |
 
 См. [Активация лицензии](/getting-started/activating-your-license).
 
@@ -59,4 +59,4 @@ import compatibility from '@site/src/data/compatibility.json';
 ## Всё ещё не получается? {#still-stuck}
 
 - Поддержка на всех тарифах, включая бесплатный: [Поддержка и контакты](/support).
-- Премиум-поддержка и связь: [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support).
+- Премиум-поддержка и связь: [emporacommerce.com/support](https://emporacommerce.com/support).

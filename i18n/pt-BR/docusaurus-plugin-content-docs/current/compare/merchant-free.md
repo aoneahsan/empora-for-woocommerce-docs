@@ -11,7 +11,7 @@ keywords:
 
 A opção gratuita desta tabela: o Merchant da aThemes com 16 módulos sem custo, publicado no WordPress.org.
 
-**Última conferência em 2026-12-22.** <a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">Confira o site deles você mesmo</a>. A tabela lado a lado está no [site do Empora](https://empora.aoneahsan.com/compare/merchant-free).
+**Última conferência em 2026-12-22.** <a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">Confira o site deles você mesmo</a>. A tabela lado a lado está no [site do Empora](https://emporacommerce.com/compare/merchant-free).
 
 ## Quanto custa lá {#what-it-costs-there}
 

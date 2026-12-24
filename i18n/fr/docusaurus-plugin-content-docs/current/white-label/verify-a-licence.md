@@ -14,7 +14,7 @@ keywords:
 
 # Vérifier une licence
 
-Chacun peut vérifier un déploiement en marque blanche sur la [page de vérification](https://empora.aoneahsan.com/verify-license). La vérification est effectuée par notre service de licences.
+Chacun peut vérifier un déploiement en marque blanche sur la [page de vérification](https://emporacommerce.com/verify-license). La vérification est effectuée par notre service de licences.
 
 ## Par clé {#by-key}
 

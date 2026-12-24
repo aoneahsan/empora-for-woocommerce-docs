@@ -20,6 +20,6 @@ Rien ici ne vous demande de faire tourner un serveur. Nous nous chargeons de la 
 2. **Votre marque.** Nous vous écrivons pour recueillir le nom de votre produit, votre logo, vos couleurs et le domaine sur lequel tournera le tableau de bord.
 3. **Votre domaine.** Vous faites pointer le domaine vers l’adresse que nous vous donnons. Le DNS reste entre vos mains ; nous ne pouvons pas le modifier à votre place.
 4. **Le build.** Nous construisons le tableau de bord et l’extension à votre marque, et nous déployons le tableau de bord sur votre domaine.
-5. **Le fichier de licence.** Le déploiement sert `/.well-known/empora-white-label-license.json`, qui désigne votre licence. À partir de là, la clé apparaît comme active sur la [page de vérification](https://empora.aoneahsan.com/verify-license).
+5. **Le fichier de licence.** Le déploiement sert `/.well-known/empora-white-label-license.json`, qui désigne votre licence. À partir de là, la clé apparaît comme active sur la [page de vérification](https://emporacommerce.com/verify-license).
 
 Un déploiement vérifie sa propre licence au démarrage et chaque fois qu’un visiteur revient sur l’onglet. Si notre service de licences est injoignable, il continue de fonctionner et vérifie de nouveau la fois suivante ; il n’est jamais coupé faute de connexion.

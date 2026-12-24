@@ -10,7 +10,7 @@ keywords:
 
 A WooCommerce builder and module plugin for Elementor from Wpmet, with a free tier and yearly or lifetime licences.
 
-**Last checked 2026-12-22.** <a href="https://wpmet.com/plugin/shopengine/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/shopengine).
+**Last checked 2026-12-22.** <a href="https://wpmet.com/plugin/shopengine/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://emporacommerce.com/compare/shopengine).
 
 ## What it costs there {#what-it-costs-there}
 

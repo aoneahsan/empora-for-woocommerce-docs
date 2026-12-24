@@ -27,7 +27,7 @@ No. Eight core modules are free and work indefinitely without a licence. A paid 
 
 ## What licence plans are available? {#what-license-plans-are-available}
 
-The [pricing page](https://empora.aoneahsan.com/pricing) shows the current plans, prices, modules and site limits.
+The [pricing page](https://emporacommerce.com/pricing) shows the current plans, prices, modules and site limits.
 
 <PlanTable />
 

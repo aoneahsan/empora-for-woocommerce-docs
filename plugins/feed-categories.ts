@@ -20,6 +20,13 @@ export function postCategories(frontMatter: Readonly<Record<string, unknown>>): 
   return value.filter((category): category is string => typeof category === 'string' && category.trim() !== '');
 }
 
+/**
+ * The site's address until 2026-12-24. Feed readers know the posts of that time by an id on it, so those ids stay: under a
+ * new id every one of them would arrive again as new.
+ */
+const FIRST_DOCS_ROOT = 'https://empora-docs.aoneahsan.com';
+const LAST_DAY_ON_FIRST_ROOT = '2026-12-24';
+
 /** The theme's own feed items, each with its post's categories. */
 export const createFeedItems: CreateFeedItemsFn = async ({ blogPosts, defaultCreateFeedItems, ...rest }) => {
   const items = await defaultCreateFeedItems({ blogPosts, ...rest });
@@ -29,6 +36,9 @@ export const createFeedItems: CreateFeedItemsFn = async ({ blogPosts, defaultCre
   }
   return items.map((item, index) => ({
     ...item,
+    ...(item.date.toISOString().slice(0, 10) <= LAST_DAY_ON_FIRST_ROOT && item.link
+      ? { id: item.link.replace(/^https:\/\/[^/]+/, FIRST_DOCS_ROOT) }
+      : {}),
     // Atom needs `term`; RSS reads `name`.
     category: postCategories(blogPosts[index].metadata.frontMatter).map((name) => ({ name, term: name })),
   }));

@@ -4,7 +4,7 @@ description: ツアーを案内する一文が、どのデバイスでもアカ�
 slug: tour-hints-follow-your-account-2026-10-28
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-10-28
 ---
@@ -19,6 +19,6 @@ date: 2026-10-28
 
 ## ホームページから「Empora の使い方」へ {#how-empora-works-from-the-home-page}
 
-ホームページの **はじめる** と **機能を見る** の次に、3つ目のボタン **Empora の使い方を見る** を追加しました。このボタンで [Empora の使い方](https://empora.aoneahsan.com/how-empora-works) が開き、ログインする前に、アカウントの6つの画面を1ステップずつ見られます。
+ホームページの **はじめる** と **機能を見る** の次に、3つ目のボタン **Empora の使い方を見る** を追加しました。このボタンで [Empora の使い方](https://emporacommerce.com/how-empora-works) が開き、ログインする前に、アカウントの6つの画面を1ステップずつ見られます。
 
 詳しくは [Empora アカウントとページツアー](/getting-started/your-empora-account) をご覧ください。

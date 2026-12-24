@@ -17,7 +17,7 @@ last_update:
 
 **A verificação em duas etapas acrescenta um código do seu celular a cada login na sua conta do Empora.** O Google prova
 quem você é; o código prova que é você entrando agora. Ela fica desativada até você ativar, e está na sua conta em
-**Configurações, [Segurança](https://empora.aoneahsan.com/dashboard/settings?tab=security)**.
+**Configurações, [Segurança](https://emporacommerce.com/dashboard/settings?tab=security)**.
 
 Depois de ativada, o Empora também pede um código antes de mostrar de novo uma [chave de acesso](./access-keys.md) ou
 um [segredo de assinatura](./webhooks.md#adding-an-address), e a página para conectar um

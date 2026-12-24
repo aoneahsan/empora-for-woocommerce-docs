@@ -11,7 +11,7 @@ keywords:
 
 ایک کام والے WooCommerce پلگ انز کا بڑا کیٹلاگ، ہر ایک کا ایک سال کا لائسنس؛ وینڈر کے اپنے اعلان کے مطابق YITH Club بنڈل نئے گاہکوں کے لیے بند ہے۔
 
-**آخری جانچ ⁦2026-12-22⁩۔** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">ان کی سائٹ خود دیکھیں</a>۔ ساتھ ساتھ موازنے کا ٹیبل [Empora کی سائٹ](https://empora.aoneahsan.com/compare/yith-plugins) پر ہے۔
+**آخری جانچ ⁦2026-12-22⁩۔** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">ان کی سائٹ خود دیکھیں</a>۔ ساتھ ساتھ موازنے کا ٹیبل [Empora کی سائٹ](https://emporacommerce.com/compare/yith-plugins) پر ہے۔
 
 ## وہاں قیمت کتنی ہے {#what-it-costs-there}
 

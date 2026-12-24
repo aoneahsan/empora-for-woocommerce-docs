@@ -23,7 +23,7 @@ flowchart LR
     Plugin["Extension Empora\n(noyau gratuit + modules premium)\nAdministration React"]
   end
   subgraph Cloud["Hébergé par Empora"]
-    Web["Site et tableau de bord\nempora.aoneahsan.com"]
+    Web["Site et tableau de bord\nemporacommerce.com"]
     API["API backend\nLaravel + Nova\nlicences + facturation"]
   end
   Plugin -- "activation / validation de licence (HTTPS)" --> API
@@ -52,7 +52,7 @@ L’interface d’administration est une application **React** (construite avec 
 
 ## 2. L’application web vitrine et tableau de bord {#2-the-marketing--dashboard-web-app}
 
-Une application **React 19 + Vite + TanStack Router** (`empora.aoneahsan.com`) qui sert :
+Une application **React 19 + Vite + TanStack Router** (`emporacommerce.com`) qui sert :
 
 - les pages vitrine (accueil, fonctionnalités, tarifs, journal des modifications) ;
 - la documentation et les pages légales ;

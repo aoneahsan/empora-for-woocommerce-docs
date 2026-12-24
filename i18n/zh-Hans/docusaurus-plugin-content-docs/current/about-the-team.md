@@ -20,8 +20,8 @@ sidebar_position: 99
 
 ## 产品 {#the-product}
 
-- 产品与控制面板：[empora.aoneahsan.com](https://empora.aoneahsan.com)
-- 文档：[empora-docs.aoneahsan.com](https://empora-docs.aoneahsan.com)
+- 产品与控制面板：[emporacommerce.com](https://emporacommerce.com)
+- 文档：[docs.emporacommerce.com](https://docs.emporacommerce.com)
 - 这些文档的源代码：[github.com/aoneahsan/empora-for-woocommerce-docs](https://github.com/aoneahsan/empora-for-woocommerce-docs)
 
 ## 支持我们的工作 {#support-the-work}

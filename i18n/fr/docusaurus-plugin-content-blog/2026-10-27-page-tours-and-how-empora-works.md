@@ -5,7 +5,7 @@ description: "Vue d’ensemble, Licence, Boutiques, Facturation et Paramètres o
 slug: page-tours-and-how-empora-works-2026-10-27
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-10-27
 ---
@@ -20,6 +20,6 @@ Vue d’ensemble, Licence, Boutiques, Facturation et Paramètres ont chacune un 
 
 ## Comment fonctionne Empora {#how-empora-works}
 
-[Comment fonctionne Empora](https://empora.aoneahsan.com/how-empora-works) montre six écrans du compte, une étape à la fois, avant même que vous vous connectiez. La présentation se termine sur **Ouvrir votre tableau de bord**.
+[Comment fonctionne Empora](https://emporacommerce.com/how-empora-works) montre six écrans du compte, une étape à la fois, avant même que vous vous connectiez. La présentation se termine sur **Ouvrir votre tableau de bord**.
 
 Détails : [Votre compte Empora et les visites guidées](/getting-started/your-empora-account).

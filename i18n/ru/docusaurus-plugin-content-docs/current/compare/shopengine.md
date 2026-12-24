@@ -10,7 +10,7 @@ keywords:
 
 Конструктор WooCommerce и модульный плагин для Elementor от Wpmet, с бесплатным уровнем и годовыми или бессрочными лицензиями.
 
-**Проверено 2026-12-22.** <a href="https://wpmet.com/plugin/shopengine/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/shopengine).
+**Проверено 2026-12-22.** <a href="https://wpmet.com/plugin/shopengine/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://emporacommerce.com/compare/shopengine).
 
 ## Сколько это стоит у них {#what-it-costs-there}
 

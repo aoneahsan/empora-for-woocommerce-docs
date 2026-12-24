@@ -5,7 +5,7 @@ description: Três módulos estavam documentados como indisponíveis na 1.0 depo
 slug: documentation-corrections-2026-09-12
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [documentation]
 date: 2026-09-12
 ---

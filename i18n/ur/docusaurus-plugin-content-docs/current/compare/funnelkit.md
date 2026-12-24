@@ -10,7 +10,7 @@ keywords:
 
 WooCommerce کے لیے چیک آؤٹ، فنل اور مارکیٹنگ آٹومیشن کا سوئٹ، جو سائٹس کی تعداد کے حساب سے سالانہ پلانز میں بکتا ہے۔
 
-**آخری جانچ ⁦2026-12-22⁩۔** <a href="https://funnelkit.com/" rel="noopener noreferrer nofollow" target="_blank">ان کی سائٹ خود دیکھیں</a>۔ ساتھ ساتھ موازنے کا ٹیبل [Empora کی سائٹ](https://empora.aoneahsan.com/compare/funnelkit) پر ہے۔
+**آخری جانچ ⁦2026-12-22⁩۔** <a href="https://funnelkit.com/" rel="noopener noreferrer nofollow" target="_blank">ان کی سائٹ خود دیکھیں</a>۔ ساتھ ساتھ موازنے کا ٹیبل [Empora کی سائٹ](https://emporacommerce.com/compare/funnelkit) پر ہے۔
 
 ## وہاں قیمت کتنی ہے {#what-it-costs-there}
 

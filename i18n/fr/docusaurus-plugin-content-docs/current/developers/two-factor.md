@@ -18,7 +18,7 @@ last_update:
 **La double authentification ajoute un code de votre téléphone à chaque connexion à votre compte Empora.** Google
 prouve qui vous êtes ; le code prouve que c’est bien vous qui vous connectez maintenant. Elle reste désactivée tant que
 vous ne l’activez pas, et se trouve dans votre compte sous
-**Paramètres, [Sécurité](https://empora.aoneahsan.com/dashboard/settings?tab=security)**.
+**Paramètres, [Sécurité](https://emporacommerce.com/dashboard/settings?tab=security)**.
 
 Une fois qu’elle est activée, Empora demande aussi un code avant de réafficher une [clé d’accès](./access-keys.md) ou un
 [secret de signature](./webhooks.md#adding-an-address), et la page d’autorisation d’un [assistant](./assistants.md) ne s’ouvre qu’une fois que votre connexion a passé la double authentification. Elle protège votre compte Empora, pas votre administration WordPress : la connexion propre à l’extension ne change pas.

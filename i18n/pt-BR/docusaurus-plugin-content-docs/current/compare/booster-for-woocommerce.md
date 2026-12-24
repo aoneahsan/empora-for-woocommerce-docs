@@ -10,7 +10,7 @@ keywords:
 
 Um plugin tudo-em-um de longa data, com um núcleo gratuito no WordPress.org e um nível Elite que o fornecedor diz ter 140 módulos ou mais.
 
-**Última conferência em 2026-12-22.** <a href="https://booster.io/" rel="noopener noreferrer nofollow" target="_blank">Confira o site deles você mesmo</a>. A tabela lado a lado está no [site do Empora](https://empora.aoneahsan.com/compare/booster-for-woocommerce).
+**Última conferência em 2026-12-22.** <a href="https://booster.io/" rel="noopener noreferrer nofollow" target="_blank">Confira o site deles você mesmo</a>. A tabela lado a lado está no [site do Empora](https://emporacommerce.com/compare/booster-for-woocommerce).
 
 ## Quanto custa lá {#what-it-costs-there}
 

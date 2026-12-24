@@ -19,7 +19,7 @@ last_update:
 
 **С вашим аккаунтом Empora могут работать инструменты, которые вы подключаете сами:** скрипт или таблица с ключом доступа,
 ассистент вроде Claude или ChatGPT или ваш сервер, который узнаёт о каждом изменении через вебхук. Все три настраиваются
-в аккаунте, в разделе **Настройки → [Другие приложения](https://empora.aoneahsan.com/dashboard/settings?tab=apps)**,
+в аккаунте, в разделе **Настройки → [Другие приложения](https://emporacommerce.com/dashboard/settings?tab=apps)**,
 на любом тарифе, включая Free.
 
 Каждый получает только то, что вы отметите, и только из вашего собственного аккаунта. До самого магазина не добирается
@@ -69,10 +69,10 @@ last_update:
 
 | Что | Адрес |
 |---|---|
-| API | `https://empora-api.aoneahsan.com/api/v1` |
-| Его описание в OpenAPI | [`/api/v1/openapi.json`](https://empora-api.aoneahsan.com/api/v1/openapi.json), а также в виде [Markdown](https://empora-api.aoneahsan.com/api/v1/openapi.md) |
-| Адрес для ассистентов (MCP) | `https://empora-api.aoneahsan.com/mcp` |
-| Где всё это настраивается | [Настройки → Другие приложения](https://empora.aoneahsan.com/dashboard/settings?tab=apps) и [Настройки → Безопасность](https://empora.aoneahsan.com/dashboard/settings?tab=security) |
+| API | `https://api.emporacommerce.com/api/v1` |
+| Его описание в OpenAPI | [`/api/v1/openapi.json`](https://api.emporacommerce.com/api/v1/openapi.json), а также в виде [Markdown](https://api.emporacommerce.com/api/v1/openapi.md) |
+| Адрес для ассистентов (MCP) | `https://api.emporacommerce.com/mcp` |
+| Где всё это настраивается | [Настройки → Другие приложения](https://emporacommerce.com/dashboard/settings?tab=apps) и [Настройки → Безопасность](https://emporacommerce.com/dashboard/settings?tab=security) |
 
 Файл OpenAPI строится из того же списка, по которому сервер регистрирует свои маршруты, поэтому они не могут разойтись.
 Ключ для него не нужен.
@@ -99,7 +99,7 @@ Empora создаёт или показывает ключ доступа или
 
 ## Это не REST API плагина {#not-the-plugin-api}
 
-Всё в этом разделе обращается к вашему **аккаунту Empora** по адресу `empora-api.aoneahsan.com`. У плагина для WordPress
+Всё в этом разделе обращается к вашему **аккаунту Empora** по адресу `api.emporacommerce.com`. У плагина для WordPress
 в вашем магазине свои внутренние маршруты под `/wp-json/aiowc/v1`: они обслуживают его экраны в админке и не предназначены
 для внешнего использования. Они описаны на странице [REST API](../reference/rest-api.md).
 

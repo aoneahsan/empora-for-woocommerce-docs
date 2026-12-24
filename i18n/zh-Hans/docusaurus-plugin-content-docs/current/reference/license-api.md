@@ -16,7 +16,7 @@ sidebar_position: 4
 
 插件会替您调用这些端点。本页记录这份约定，是为了保持透明，也供自行托管或进行审计的人参考。
 
-基础 URL：`https://empora-api.aoneahsan.com/api`。这些面向插件的端点有速率限制，通过许可证密钥 + 网站 URL 识别（而不是用户令牌）。
+基础 URL：`https://api.emporacommerce.com/api`。这些面向插件的端点有速率限制，通过许可证密钥 + 网站 URL 识别（而不是用户令牌）。
 
 ## 端点 {#endpoints}
 

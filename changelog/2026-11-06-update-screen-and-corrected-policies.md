@@ -5,7 +5,7 @@ description: "Empora can now ask you to update when a fix matters. The Privacy a
 slug: update-screen-and-corrected-policies-2026-11-06
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-11-06
 last_update:

@@ -10,7 +10,7 @@ keywords:
 
 تبيع StoreApps 29 إضافة لـ WooCommerce، معظمها منفردة؛ وSmart Coupons هي الإضافة التي يشتريها المتجر لبطاقات الهدايا ورصيد المتجر وعروض «اشترِ واحدًا واحصل على آخر».
 
-**آخر تحقق في 2026-12-22.** <a href="https://www.storeapps.org/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/storeapps-smart-coupons).
+**آخر تحقق في 2026-12-22.** <a href="https://www.storeapps.org/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://emporacommerce.com/compare/storeapps-smart-coupons).
 
 ## التكلفة لديهم {#what-it-costs-there}
 

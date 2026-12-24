@@ -19,14 +19,14 @@ last_update:
 **Claude, ChatGPT, Claude Code और Cursor आपके लिए आपके Empora लाइसेंस और स्टोर कनेक्शन संभाल सकते हैं।** असिस्टेंट पहले Empora से अनुमति मांगता है, साइन इन करके आप तय करें कि वह किन चीज़ों तक पहुंचे, और फिर वह एक ही पते से काम करता है:
 
 ```text
-https://empora-api.aoneahsan.com/mcp
+https://api.emporacommerce.com/mcp
 ```
 
 यह एक MCP सर्वर है, वह मानक तरीका जिससे ये असिस्टेंट बाहर की सेवाओं तक पहुंचते हैं। यह आपके खाते के उन्हीं चार हिस्सों तक पहुंचता है जिन तक [एक्सेस कुंजी](./access-keys.md) पहुंचती है, और आपके स्टोर पर किसी चीज़ तक नहीं।
 
 ## जोड़ना {#connecting}
 
-यही चरण, कॉपी करने के लिए ऊपर वाले पते के साथ, आपके खाते में **सेटिंग्स, [दूसरे ऐप](https://empora.aoneahsan.com/dashboard/settings?tab=apps), जुड़े हुए असिस्टेंट** में हैं।
+यही चरण, कॉपी करने के लिए ऊपर वाले पते के साथ, आपके खाते में **सेटिंग्स, [दूसरे ऐप](https://emporacommerce.com/dashboard/settings?tab=apps), जुड़े हुए असिस्टेंट** में हैं।
 
 ### Claude {#claude}
 
@@ -45,7 +45,7 @@ https://empora-api.aoneahsan.com/mcp
 1. इसे अपने टर्मिनल में चलाएं:
 
    ```bash
-   claude mcp add --transport http empora https://empora-api.aoneahsan.com/mcp
+   claude mcp add --transport http empora https://api.emporacommerce.com/mcp
    ```
 
 2. Claude Code शुरू करें, `/mcp` टाइप करें और साइन इन के लिए **empora** चुनें।
@@ -56,7 +56,7 @@ https://empora-api.aoneahsan.com/mcp
 1. Cursor में **Settings**, फिर **MCP** खोलें, और एक नया सर्वर जोड़ें। जो फ़ाइल खुले, उसमें यह पेस्ट करें:
 
    ```json
-   { "mcpServers": { "empora": { "url": "https://empora-api.aoneahsan.com/mcp" } } }
+   { "mcpServers": { "empora": { "url": "https://api.emporacommerce.com/mcp" } } }
    ```
 
 2. फ़ाइल सहेजें। Cursor में Empora साइन इन के बटन के साथ दिखेगा।
@@ -96,7 +96,7 @@ https://empora-api.aoneahsan.com/mcp
 
 ## स्टोर डिस्कनेक्ट करना आपकी हां का इंतज़ार करता है {#disconnecting-waits-for-your-yes}
 
-जब किसी असिस्टेंट से कोई स्टोर डिस्कनेक्ट करने को कहा जाए, तो वह सिर्फ़ Empora से अनुरोध कर सकता है। Empora `https://empora.aoneahsan.com/dashboard/confirm/…` का एक लिंक लौटाता है, जिसे असिस्टेंट आप तक पहुंचाता है। साइन इन रहते हुए इसे खोलें, पढ़ें कि क्या जाएगा और क्या रहेगा, और **डिस्कनेक्ट करें** या **जुड़ा रहने दें** चुनें। असिस्टेंट आपकी जगह इनमें से कोई भी बटन नहीं दबा सकता।
+जब किसी असिस्टेंट से कोई स्टोर डिस्कनेक्ट करने को कहा जाए, तो वह सिर्फ़ Empora से अनुरोध कर सकता है। Empora `https://emporacommerce.com/dashboard/confirm/…` का एक लिंक लौटाता है, जिसे असिस्टेंट आप तक पहुंचाता है। साइन इन रहते हुए इसे खोलें, पढ़ें कि क्या जाएगा और क्या रहेगा, और **डिस्कनेक्ट करें** या **जुड़ा रहने दें** चुनें। असिस्टेंट आपकी जगह इनमें से कोई भी बटन नहीं दबा सकता।
 
 अनुरोध 10 मिनट तक चलता है, फिर बिना कुछ बदले उसकी समय सीमा खत्म हो जाती है। इंतज़ार कर रहा अनुरोध दूसरे ऐप में सबसे ऊपर भी दिखता है, *“एक अनुरोध आपकी हां का इंतज़ार कर रहा है”* के रूप में। क्या जाता है और क्या रहता है, इसकी पूरी सूची [हटाने के अनुरोध आपका इंतज़ार करते हैं](./api.md#removals-wait-for-you) में है।
 
@@ -128,9 +128,9 @@ Free पर 3 असिस्टेंट कनेक्शन की अनु
 | ऑथराइज़ेशन | `/oauth/authorize` पर OAuth 2.1 ऑथराइज़ेशन कोड, सिर्फ़ PKCE `S256`, पब्लिक क्लाइंट |
 | टोकन | `/oauth/token`: `authorization_code` और `refresh_token` ग्रांट। एक्सेस टोकन 10 मिनट चलते हैं |
 | क्लाइंट रजिस्ट्रेशन | `/oauth/register` पर डायनैमिक रजिस्ट्रेशन (RFC 7591)। रजिस्टर होने से कोई अनुमति नहीं मिलती |
-| रिसोर्स | `resource` का `https://empora-api.aoneahsan.com/mcp` होना ज़रूरी है |
+| रिसोर्स | `resource` का `https://api.emporacommerce.com/mcp` होना ज़रूरी है |
 | स्कोप | [एक्सेस कुंजियां](./access-keys.md#what-each-tick-reaches) में दिए सात स्कोप, और जुड़े रहने के लिए `offline_access` |
 | ब्राउज़र ओरिजिन | `Origin` हेडर वाला अनुरोध `https://claude.ai`, `https://chatgpt.com` या `https://chat.openai.com` से ही आना चाहिए। सर्वर से सर्वर वाली कॉल यह हेडर नहीं भेजतीं |
 | साइज़ | अनुरोध की बॉडी 64 KB तक; टूल का नतीजा 32 KB तक |
 
-ऊपर का हर पाथ `https://empora-api.aoneahsan.com` पर है। ऑथराइज़ेशन के जवाब में `iss` (RFC 9207) होता है।
+ऊपर का हर पाथ `https://api.emporacommerce.com` पर है। ऑथराइज़ेशन के जवाब में `iss` (RFC 9207) होता है।

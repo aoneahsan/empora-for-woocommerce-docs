@@ -30,8 +30,8 @@ import compatibility from '@site/src/data/compatibility.json';
 
 | کیا چاہیے | کہاں |
 |---|---|
-| کوئی بگ، سوال، یا کسی ماڈیول کی کنفیگریشن میں مدد | [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support) |
-| پیڈ پلان کا انتظام | [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support) — [پلانز](/pricing) دیکھیں |
+| کوئی بگ، سوال، یا کسی ماڈیول کی کنفیگریشن میں مدد | [emporacommerce.com/support](https://emporacommerce.com/support) |
+| پیڈ پلان کا انتظام | [emporacommerce.com/support](https://emporacommerce.com/support) — [پلانز](/pricing) دیکھیں |
 | ڈویلپر کے دوسرے کاموں کے بارے میں کچھ بھی | [aoneahsan.com](https://aoneahsan.com) |
 
 Empora ابھی WordPress.org پر درج نہیں، اس لیے اس کا کوئی WordPress.org سپورٹ فورم نہیں۔ رابطے کا ذریعہ اوپر والا

@@ -11,7 +11,7 @@ keywords:
 
 La vía oficial: cada tarea es una extensión de pago aparte del marketplace de WooCommerce, cada una con su propia licencia anual.
 
-**Última comprobación: 2026-12-22.** <a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en WooCommerce.com</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://empora.aoneahsan.com/compare/woocommerce-marketplace-extensions).
+**Última comprobación: 2026-12-22.** <a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en WooCommerce.com</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://emporacommerce.com/compare/woocommerce-marketplace-extensions).
 
 ## Cuánto cuestan las extensiones de WooCommerce.com (compradas una por una) {#what-it-costs-there}
 

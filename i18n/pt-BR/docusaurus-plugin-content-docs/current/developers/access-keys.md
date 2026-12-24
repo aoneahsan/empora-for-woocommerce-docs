@@ -16,10 +16,10 @@ last_update:
 # Chaves de acesso
 
 **Uma chave de acesso permite que um script seu chame a [API do Empora](./api.md) em seu nome, só para as partes que você marcar.**
-Ela começa com `em_pat_`, só funciona com a API em `https://empora-api.aoneahsan.com/api/v1` e não é a sua chave de
+Ela começa com `em_pat_`, só funciona com a API em `https://api.emporacommerce.com/api/v1` e não é a sua chave de
 licença: a chave de licença vai no plugin da sua loja, e uma chave de acesso nunca vai.
 
-Você gerencia as chaves na sua conta, em **Configurações, [Outros aplicativos](https://empora.aoneahsan.com/dashboard/settings?tab=apps), Chaves de acesso**.
+Você gerencia as chaves na sua conta, em **Configurações, [Outros aplicativos](https://emporacommerce.com/dashboard/settings?tab=apps), Chaves de acesso**.
 
 ## Criar uma chave {#making-a-key}
 
@@ -90,7 +90,7 @@ chave não muda mais nada na sua conta.
 plano. Qualquer chave pode chamar essa rota, seja qual for o acesso que recebeu.
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/account \
+curl -s https://api.emporacommerce.com/api/v1/account \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 

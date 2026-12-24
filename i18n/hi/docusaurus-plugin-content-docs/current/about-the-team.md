@@ -20,8 +20,8 @@ sidebar_position: 99
 
 ## प्रोडक्ट {#the-product}
 
-- प्रोडक्ट और डैशबोर्ड: [empora.aoneahsan.com](https://empora.aoneahsan.com)
-- दस्तावेज़: [empora-docs.aoneahsan.com](https://empora-docs.aoneahsan.com)
+- प्रोडक्ट और डैशबोर्ड: [emporacommerce.com](https://emporacommerce.com)
+- दस्तावेज़: [docs.emporacommerce.com](https://docs.emporacommerce.com)
 - ये दस्तावेज़ (सोर्स): [github.com/aoneahsan/empora-for-woocommerce-docs](https://github.com/aoneahsan/empora-for-woocommerce-docs)
 
 ## इस काम में सहयोग दें {#support-the-work}

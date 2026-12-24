@@ -27,7 +27,7 @@ import PlanTable from '@site/src/components/PlanTable';
 
 ## 有哪些许可证套餐？ {#what-license-plans-are-available}
 
-[价格页面](https://empora.aoneahsan.com/pricing)列出了当前的套餐、价格、模块和网站数量上限。
+[价格页面](https://emporacommerce.com/pricing)列出了当前的套餐、价格、模块和网站数量上限。
 
 <PlanTable />
 

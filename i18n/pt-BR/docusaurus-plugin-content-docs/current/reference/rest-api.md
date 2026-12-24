@@ -21,7 +21,7 @@ Estas são notas de referência para desenvolvedores e integradores. O dia a dia
 
 ## API de conta do backend (Laravel) {#backend-account-api-laravel}
 
-URL base: `https://empora-api.aoneahsan.com/api`. Todas as rotas são versionadas em `v1`.
+URL base: `https://api.emporacommerce.com/api`. Todas as rotas são versionadas em `v1`.
 
 :::tip Para os seus próprios scripts, use a API pública
 As rotas desta seção atendem o painel do Empora e precisam do login do próprio painel. Para ler as suas

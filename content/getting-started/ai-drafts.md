@@ -13,7 +13,7 @@ sidebar_position: 5
 # AI Drafts in Your Empora Account
 
 **AI drafts** is a page in your Empora account at
-[empora.aoneahsan.com/dashboard/ai](https://empora.aoneahsan.com/dashboard/ai), after Stores. Draft a product
+[emporacommerce.com/dashboard/ai](https://emporacommerce.com/dashboard/ai), after Stores. Draft a product
 description, or ask how a module's settings work. You read every word before it goes anywhere.
 
 ## What you can ask for {#what-you-can-ask-for}
@@ -41,7 +41,7 @@ Safari. You can type instead.
 **This month** shows how many drafts are left on your plan and when they start again. The level beside it says
 how the drafts are written: **Spark** (fast and efficient), **Pulse** (sharper reasoning) or **Surge** (deepest
 thinking). When this month's drafts are used, or AI drafts are not part of your plan, the page links to the
-[pricing page](https://empora.aoneahsan.com/pricing), which shows how many drafts each plan gives you a month.
+[pricing page](https://emporacommerce.com/pricing), which shows how many drafts each plan gives you a month.
 
 ## Your text {#your-text}
 

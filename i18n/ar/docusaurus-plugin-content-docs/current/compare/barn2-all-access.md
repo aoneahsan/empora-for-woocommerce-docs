@@ -10,7 +10,7 @@ keywords:
 
 تصريح سنوي واحد لكل إضافات Barn2، وهي 19 إضافة مذكورة، ومنها جداول المنتجات والفلاتر والعرض السريع والخصومات وطلبات المطاعم.
 
-**آخر تحقق في 2026-12-22.** <a href="https://barn2.com/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/barn2-all-access).
+**آخر تحقق في 2026-12-22.** <a href="https://barn2.com/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://emporacommerce.com/compare/barn2-all-access).
 
 ## التكلفة لديهم {#what-it-costs-there}
 

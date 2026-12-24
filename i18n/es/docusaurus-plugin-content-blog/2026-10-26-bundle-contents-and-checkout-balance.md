@@ -5,7 +5,7 @@ description: El editor de paquetes ahora arma el contenido de un paquete y dónd
 slug: bundle-contents-and-checkout-balance-2026-10-26
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [modules, release]
 date: 2026-10-26
 ---

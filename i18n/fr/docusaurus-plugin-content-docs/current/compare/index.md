@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Chaque page ci-dessous indique ce que coûte l’autre produit, où retrouver chaque tâche dans Empora, les étapes pour passer à Empora, et à qui l’autre produit convient mieux.
 
-**Dernière vérification le 2026-12-22.** Les prix et les fonctionnalités viennent des propres pages de chaque éditeur, et chacun renvoie à l’endroit où nous l’avons lu. La comparaison complète se trouve sur le [site d’Empora](https://empora.aoneahsan.com/compare).
+**Dernière vérification le 2026-12-22.** Les prix et les fonctionnalités viennent des propres pages de chaque éditeur, et chacun renvoie à l’endroit où nous l’avons lu. La comparaison complète se trouve sur le [site d’Empora](https://emporacommerce.com/compare).
 
 - [Booster for WooCommerce](/compare/booster-for-woocommerce) : une extension tout-en-un présente depuis longtemps, avec un noyau gratuit sur WordPress.org et un niveau Elite que l’éditeur chiffre à 140 modules ou plus.
 - [Extensions WooCommerce.com (achetées une par une)](/compare/woocommerce-marketplace-extensions) : la voie officielle, où chaque tâche est une extension payante distincte de la place de marché WooCommerce, chacune avec sa propre licence annuelle.

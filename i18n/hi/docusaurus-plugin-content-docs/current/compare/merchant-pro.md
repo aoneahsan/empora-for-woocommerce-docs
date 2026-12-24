@@ -10,7 +10,7 @@ keywords:
 
 aThemes का कन्वर्ज़न पर केंद्रित मॉड्यूल प्लगइन, जिसे उसकी साइट एक प्लगइन में 45 या ज़्यादा WooCommerce टूल बताती है।
 
-**आखिरी जांच 2026-12-22।** <a href="https://athemes.com/merchant/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://empora.aoneahsan.com/compare/merchant-pro) पर है।
+**आखिरी जांच 2026-12-22।** <a href="https://athemes.com/merchant/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://emporacommerce.com/compare/merchant-pro) पर है।
 
 ## वहां कितना खर्च आता है {#what-it-costs-there}
 

@@ -10,7 +10,7 @@ keywords:
 
 Один годовой пропуск ко всем плагинам Barn2 (в списке 19), включая таблицы товаров, фильтры, быстрый просмотр, скидки и заказы для ресторанов.
 
-**Проверено 2026-12-22.** <a href="https://barn2.com/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/barn2-all-access).
+**Проверено 2026-12-22.** <a href="https://barn2.com/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://emporacommerce.com/compare/barn2-all-access).
 
 ## Сколько это стоит у них {#what-it-costs-there}
 

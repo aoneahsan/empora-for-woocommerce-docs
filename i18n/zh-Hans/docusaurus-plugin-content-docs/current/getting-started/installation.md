@@ -34,7 +34,7 @@ Empora 尚未在 WordPress.org 插件目录上架，所以在**插件 → 安装
 
 ## 安装插件 {#install-the-plugin}
 
-1. 下载插件 ZIP。免费版可以从 [empora.aoneahsan.com](https://empora.aoneahsan.com) 获取；高级版是您开通套餐后收到的那个版本（见[套餐与价格](/pricing)）。
+1. 下载插件 ZIP。免费版可以从 [emporacommerce.com](https://emporacommerce.com) 获取；高级版是您开通套餐后收到的那个版本（见[套餐与价格](/pricing)）。
 2. 在 WordPress 管理后台打开**插件 → 安装插件 → 上传插件**。
 3. 选择 `empora-for-woocommerce-*.zip` 文件，然后点击**立即安装**。
 4. 点击**启用**。
@@ -69,7 +69,7 @@ Empora 启用时会：
 - **高级版**：内置的更新程序会检查许可证服务器，并就地提供更新，和其他插件的更新一样显示在**仪表盘 → 更新**中。需要有效的许可证才能看到这些更新。
 - **免费版**：在 WordPress.org 上架之前，更新的方法是把较新的 ZIP 上传覆盖已安装的副本。您的设置和数据都会保留，WordPress 只替换插件文件。
 
-新版本会在[更新日志](/changelog)中公布，更新日志也提供 [RSS 订阅源](https://empora-docs.aoneahsan.com/changelog/rss.xml)。
+新版本会在[更新日志](/changelog)中公布，更新日志也提供 [RSS 订阅源](https://docs.emporacommerce.com/changelog/rss.xml)。
 
 ## 卸载 {#uninstalling}
 

@@ -12,7 +12,7 @@ sidebar_position: 5
 
 # 隐私与数据处理
 
-本页与插件自身的隐私政策披露内容一致（权威版本随插件的 `readme.txt` 一起提供，也发布在 [empora.aoneahsan.com/privacy](https://empora.aoneahsan.com/privacy)）。原则是：**您的商店数据留在您的网站上**，除非您主动启用了会把数据发送到别处的集成。
+本页与插件自身的隐私政策披露内容一致（权威版本随插件的 `readme.txt` 一起提供，也发布在 [emporacommerce.com/privacy](https://emporacommerce.com/privacy)）。原则是：**您的商店数据留在您的网站上**，除非您主动启用了会把数据发送到别处的集成。
 
 这些政策已于2026年11月6日与代码逐一核对并更正。版本说明列出了[插件会发送什么，以及从未发送过什么](/changelog/update-screen-and-corrected-policies-2026-11-06)。
 
@@ -22,7 +22,7 @@ sidebar_position: 5
 
 ## 1. 许可证激活与验证（仅限高级版） {#1-license-activation--validation-premium-only}
 
-- **端点**：`https://empora-api.aoneahsan.com`
+- **端点**：`https://api.emporacommerce.com`
 - **时间**：仅在管理员于 **Empora → 套餐**中激活许可证时，以及按计划重新验证时。
 - **发送的数据**：许可证密钥、网站 URL、网站名称、WordPress 版本、WooCommerce 版本、PHP 版本和插件版本。
 - **原因**：验证许可证，并确定此网站可以启用哪些高级模块。
@@ -34,7 +34,7 @@ sidebar_position: 5
 
 ### 网站的白标页面和验证页面 {#the-websites-white-label-and-verify-pages}
 
-这里说的是网站，不是插件。[白标页面](https://empora.aoneahsan.com/white-label)和[验证页面](https://empora.aoneahsan.com/verify-license)会在您的浏览器中向我们的许可服务获取价格、报价和许可证核验结果，因此您的 IP 地址和这些请求会到达该服务；开始结账会打开我们的付款页面，上面有转账信息，您通过 Wise 银行转账付款。网站的《[隐私政策](https://empora.aoneahsan.com/privacy)》（第 2.6 节）列出了白标买家的订单会保留哪些信息。
+这里说的是网站，不是插件。[白标页面](https://emporacommerce.com/white-label)和[验证页面](https://emporacommerce.com/verify-license)会在您的浏览器中向我们的许可服务获取价格、报价和许可证核验结果，因此您的 IP 地址和这些请求会到达该服务；开始结账会打开我们的付款页面，上面有转账信息，您通过 Wise 银行转账付款。网站的《[隐私政策](https://emporacommerce.com/privacy)》（第 2.6 节）列出了白标买家的订单会保留哪些信息。
 
 ## 3. 各模块的第三方集成（默认关闭） {#3-per-module-third-party-integrations-off-by-default}
 
@@ -66,7 +66,7 @@ sidebar_position: 5
 
 ## 权威来源 {#canonical-sources}
 
-- 插件隐私政策：随 `readme.txt` 一起提供，也发布在 [empora.aoneahsan.com/privacy](https://empora.aoneahsan.com/privacy)。
+- 插件隐私政策：随 `readme.txt` 一起提供，也发布在 [emporacommerce.com/privacy](https://emporacommerce.com/privacy)。
 - 作者的隐私政策：[zaions.com/privacy](https://zaions.com/privacy)。
 
 ## 相关页面 {#related}

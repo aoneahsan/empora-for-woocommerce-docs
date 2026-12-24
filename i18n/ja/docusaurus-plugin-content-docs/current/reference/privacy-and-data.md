@@ -12,7 +12,7 @@ sidebar_position: 5
 
 # プライバシーとデータの扱い
 
-このページは、プラグイン自体のプライバシーポリシーでの開示内容を写したものです（正式な版は、プラグインの `readme.txt` に同梱されているほか、[empora.aoneahsan.com/privacy](https://empora.aoneahsan.com/privacy) にあります）。原則として、データをどこかへ送信する連携をご自身で有効にしない限り、**ストアのデータはサイトの中に残ります**。
+このページは、プラグイン自体のプライバシーポリシーでの開示内容を写したものです（正式な版は、プラグインの `readme.txt` に同梱されているほか、[emporacommerce.com/privacy](https://emporacommerce.com/privacy) にあります）。原則として、データをどこかへ送信する連携をご自身で有効にしない限り、**ストアのデータはサイトの中に残ります**。
 
 2026年11月6日に、ポリシーをコードと照らし合わせて訂正しました。[プラグインが送るものと、一度も送っていなかったもの](/changelog/update-screen-and-corrected-policies-2026-11-06) は、リリースノートに記載しています。
 
@@ -22,7 +22,7 @@ sidebar_position: 5
 
 ## 1. ライセンスの有効化と検証（プレミアムのみ） {#1-license-activation--validation-premium-only}
 
-- **エンドポイント：** `https://empora-api.aoneahsan.com`
+- **エンドポイント：** `https://api.emporacommerce.com`
 - **タイミング：** 管理者が **Empora → プラン** でライセンスを有効化したときと、定期的な再検証のときだけです。
 - **送信するデータ：** ライセンスキー、サイトの URL、サイト名、WordPress のバージョン、WooCommerce のバージョン、PHP のバージョン、プラグインのバージョン。
 - **目的：** ライセンスを確認し、このサイトがどのプレミアムモジュールを有効にできるかを判断するためです。
@@ -34,7 +34,7 @@ sidebar_position: 5
 
 ### Web サイトのホワイトラベルのページと確認ページ {#the-websites-white-label-and-verify-pages}
 
-これはプラグインではなく、Web サイトについての説明です。[ホワイトラベルのページ](https://empora.aoneahsan.com/white-label) と [確認ページ](https://empora.aoneahsan.com/verify-license) は、お使いのブラウザーから当社のライセンスサービスに接続し、価格、見積もり、ライセンスの確認結果を取得します。そのため、IP アドレスとそれらのリクエストがライセンスサービスに届きます。お支払いを始めると、振込先の詳細を記載した当社の決済ページが開き、Wise の銀行振込でお支払いいただきます。ホワイトラベルの購入者の注文で保管される内容は、Web サイトの [プライバシーポリシー](https://empora.aoneahsan.com/privacy)（2.6項）に記載しています。
+これはプラグインではなく、Web サイトについての説明です。[ホワイトラベルのページ](https://emporacommerce.com/white-label) と [確認ページ](https://emporacommerce.com/verify-license) は、お使いのブラウザーから当社のライセンスサービスに接続し、価格、見積もり、ライセンスの確認結果を取得します。そのため、IP アドレスとそれらのリクエストがライセンスサービスに届きます。お支払いを始めると、振込先の詳細を記載した当社の決済ページが開き、Wise の銀行振込でお支払いいただきます。ホワイトラベルの購入者の注文で保管される内容は、Web サイトの [プライバシーポリシー](https://emporacommerce.com/privacy)（2.6項）に記載しています。
 
 ## 3. モジュールごとの第三者連携（初期設定ではオフ） {#3-per-module-third-party-integrations-off-by-default}
 
@@ -66,7 +66,7 @@ sidebar_position: 5
 
 ## 正式な情報源 {#canonical-sources}
 
-- プラグインのプライバシーポリシー：`readme.txt` に同梱されているほか、[empora.aoneahsan.com/privacy](https://empora.aoneahsan.com/privacy) にあります。
+- プラグインのプライバシーポリシー：`readme.txt` に同梱されているほか、[emporacommerce.com/privacy](https://emporacommerce.com/privacy) にあります。
 - 作者のプライバシーポリシー：[zaions.com/privacy](https://zaions.com/privacy)。
 
 ## 関連ページ {#related}

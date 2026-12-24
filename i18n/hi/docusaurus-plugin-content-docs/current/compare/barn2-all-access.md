@@ -10,7 +10,7 @@ keywords:
 
 Barn2 के हर प्लगइन (19 लिस्ट हैं) का एक सालाना पास, जिसमें प्रोडक्ट टेबल, फ़िल्टर, क्विक व्यू, डिस्काउंट और रेस्टोरेंट ऑर्डरिंग शामिल हैं।
 
-**आखिरी जांच 2026-12-22।** <a href="https://barn2.com/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://empora.aoneahsan.com/compare/barn2-all-access) पर है।
+**आखिरी जांच 2026-12-22।** <a href="https://barn2.com/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://emporacommerce.com/compare/barn2-all-access) पर है।
 
 ## वहां कितना खर्च आता है {#what-it-costs-there}
 

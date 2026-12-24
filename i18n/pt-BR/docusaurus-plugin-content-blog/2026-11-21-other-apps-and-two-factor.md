@@ -5,7 +5,7 @@ description: A sua conta do Empora agora pode ser acessada por chaves de acesso,
 slug: other-apps-and-two-factor-2026-11-21
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-11-21
 ---

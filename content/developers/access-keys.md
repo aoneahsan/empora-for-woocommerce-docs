@@ -16,10 +16,10 @@ last_update:
 # Access keys
 
 **An access key lets a script of yours call the [Empora API](./api.md) as you, for only the parts you tick.**
-It starts `em_pat_`, works only with the API at `https://empora-api.aoneahsan.com/api/v1`, and is not your
+It starts `em_pat_`, works only with the API at `https://api.emporacommerce.com/api/v1`, and is not your
 licence key: the licence key goes into the plugin on your store, and an access key never does.
 
-You manage keys in your account, under **Settings, [Other apps](https://empora.aoneahsan.com/dashboard/settings?tab=apps), Access keys**.
+You manage keys in your account, under **Settings, [Other apps](https://emporacommerce.com/dashboard/settings?tab=apps), Access keys**.
 
 ## Making a key {#making-a-key}
 
@@ -87,7 +87,7 @@ key changes nothing else on your account.
 limits. Any key may call it, whatever it was given.
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/account \
+curl -s https://api.emporacommerce.com/api/v1/account \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 

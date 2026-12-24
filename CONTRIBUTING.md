@@ -1,6 +1,6 @@
 # Contributing to Empora for WooCommerce Docs
 
-Thanks for helping improve the documentation at [empora-docs.aoneahsan.com](https://empora-docs.aoneahsan.com).
+Thanks for helping improve the documentation at [docs.emporacommerce.com](https://docs.emporacommerce.com).
 
 ## Governance
 
@@ -34,4 +34,4 @@ Open a [GitHub issue](https://github.com/aoneahsan/empora-for-woocommerce-docs/i
 
 ## Support
 
-If this project helps you, you can support the developer at [aoneahsan.com/payment](https://aoneahsan.com/payment?project-id=empora-for-woocommerce-docs&project-identifier=empora-docs.aoneahsan.com).
+If this project helps you, you can support the developer at [aoneahsan.com/payment](https://aoneahsan.com/payment?project-id=empora-for-woocommerce-docs&project-identifier=docs.emporacommerce.com).

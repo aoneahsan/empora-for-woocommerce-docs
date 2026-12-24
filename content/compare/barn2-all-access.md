@@ -10,7 +10,7 @@ keywords:
 
 One yearly pass to every Barn2 plugin (19 listed), including product tables, filters, quick view, discounts and restaurant ordering.
 
-**Last checked 2026-12-22.** <a href="https://barn2.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/barn2-all-access).
+**Last checked 2026-12-22.** <a href="https://barn2.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://emporacommerce.com/compare/barn2-all-access).
 
 ## What it costs there {#what-it-costs-there}
 

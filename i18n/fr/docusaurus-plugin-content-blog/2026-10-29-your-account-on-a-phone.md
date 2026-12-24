@@ -5,7 +5,7 @@ description: "Le compte Empora a une nouvelle apparence sur chaque page, et sur 
 slug: your-account-on-a-phone-2026-10-29
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-10-29
 ---

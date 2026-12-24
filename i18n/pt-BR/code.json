@@ -1426,7 +1426,7 @@
     "message": "Sua conta, no navegador"
   },
   "home.fits.account.body": {
-    "message": "É na sua conta em empora.aoneahsan.com que você entra, baixa o ZIP, escolhe ou troca de plano, copia chaves de licença, libera um site e conecta lojas à Visão geral. A conta é a mesma no computador e no celular."
+    "message": "É na sua conta em emporacommerce.com que você entra, baixa o ZIP, escolhe ou troca de plano, copia chaves de licença, libera um site e conecta lojas à Visão geral. A conta é a mesma no computador e no celular."
   },
   "home.fits.account.more": {
     "message": "Sua conta do Empora"
@@ -1612,7 +1612,7 @@
     "message": "A chave de licença não conecta"
   },
   "home.map.licence.body": {
-    "message": "A mensagem diz qual de três coisas é. Chave de licença inválida: erro de digitação ou chave de outra conta; copie de novo da sua. Limite da licença atingido: todos os sites do plano estão em uso; libere um ou mude para um plano maior. Falha na requisição ou tempo esgotado: seu servidor não consegue acessar empora-api.aoneahsan.com por HTTPS, o que a hospedagem pode liberar."
+    "message": "A mensagem diz qual de três coisas é. Chave de licença inválida: erro de digitação ou chave de outra conta; copie de novo da sua. Limite da licença atingido: todos os sites do plano estão em uso; libere um ou mude para um plano maior. Falha na requisição ou tempo esgotado: seu servidor não consegue acessar api.emporacommerce.com por HTTPS, o que a hospedagem pode liberar."
   },
   "home.map.licence.more": {
     "message": "Mensagens de licença e soluções"

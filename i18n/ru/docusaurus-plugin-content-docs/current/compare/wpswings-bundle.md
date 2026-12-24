@@ -10,7 +10,7 @@ keywords:
 
 Разработчик плагинов, который продаёт подписки, подарочные карты, баллы, кошельки, RMA и воронки допродаж как отдельные плагины Pro и объединяет их в наборы-предложения.
 
-**Проверено 2026-12-22.** <a href="https://wpswings.com/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/wpswings-bundle).
+**Проверено 2026-12-22.** <a href="https://wpswings.com/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://emporacommerce.com/compare/wpswings-bundle).
 
 ## Сколько это стоит у них {#what-it-costs-there}
 

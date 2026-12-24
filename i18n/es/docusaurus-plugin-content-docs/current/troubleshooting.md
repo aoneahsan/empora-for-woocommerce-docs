@@ -29,9 +29,9 @@ import compatibility from '@site/src/data/compatibility.json';
 
 | Mensaje | Causa | Solución |
 |---|---|---|
-| Clave de licencia no válida | Un error al escribirla o la cuenta equivocada | Vuelva a copiarla desde [su panel](https://empora.aoneahsan.com/dashboard/license). |
+| Clave de licencia no válida | Un error al escribirla o la cuenta equivocada | Vuelva a copiarla desde [su panel](https://emporacommerce.com/dashboard/license). |
 | Se alcanzó el límite de la licencia | Todos los lugares para sitios están en uso | Desactive un sitio que no use o suba de plan. |
-| La solicitud falló o se agotó el tiempo de espera | El servidor no puede comunicarse con la API de licencias | Permita las conexiones HTTPS salientes a `empora-api.aoneahsan.com`. |
+| La solicitud falló o se agotó el tiempo de espera | El servidor no puede comunicarse con la API de licencias | Permita las conexiones HTTPS salientes a `api.emporacommerce.com`. |
 
 Vea [Activar su licencia](/getting-started/activating-your-license).
 
@@ -59,4 +59,4 @@ El verificador de configuración del Panel señala la configuración obligatoria
 ## ¿Sigue con el problema? {#still-stuck}
 
 - Soporte para todos los planes, incluido el gratuito: [Soporte y contacto](/support).
-- Soporte premium y contacto: [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support).
+- Soporte premium y contacto: [emporacommerce.com/support](https://emporacommerce.com/support).

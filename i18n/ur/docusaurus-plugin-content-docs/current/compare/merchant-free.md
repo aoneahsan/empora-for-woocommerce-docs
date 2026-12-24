@@ -11,7 +11,7 @@ keywords:
 
 اس ٹیبل کا مفت آپشن: aThemes کا Merchant، 16 ماڈیولز کے ساتھ بغیر قیمت کے، WordPress.org پر شائع۔
 
-**آخری جانچ ⁦2026-12-22⁩۔** <a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">ان کی سائٹ خود دیکھیں</a>۔ ساتھ ساتھ موازنے کا ٹیبل [Empora کی سائٹ](https://empora.aoneahsan.com/compare/merchant-free) پر ہے۔
+**آخری جانچ ⁦2026-12-22⁩۔** <a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">ان کی سائٹ خود دیکھیں</a>۔ ساتھ ساتھ موازنے کا ٹیبل [Empora کی سائٹ](https://emporacommerce.com/compare/merchant-free) پر ہے۔
 
 ## وہاں قیمت کتنی ہے {#what-it-costs-there}
 

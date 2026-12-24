@@ -21,8 +21,8 @@ propia instalación de WordPress y se vende a través de un panel donde usted ad
 
 ## El producto {#the-product}
 
-- Producto y panel: [empora.aoneahsan.com](https://empora.aoneahsan.com)
-- Documentación: [empora-docs.aoneahsan.com](https://empora-docs.aoneahsan.com)
+- Producto y panel: [emporacommerce.com](https://emporacommerce.com)
+- Documentación: [docs.emporacommerce.com](https://docs.emporacommerce.com)
 - Esta documentación (código fuente): [github.com/aoneahsan/empora-for-woocommerce-docs](https://github.com/aoneahsan/empora-for-woocommerce-docs)
 
 ## Apoyar el trabajo {#support-the-work}

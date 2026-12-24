@@ -38,4 +38,4 @@ third part; an iOS build would then need an Apple developer account that you pro
 
 Your domain, store accounts and any paid services you choose to connect are yours to pay for.
 
-See the parts and their prices on the [pricing page](https://empora.aoneahsan.com/white-label/pricing).
+See the parts and their prices on the [pricing page](https://emporacommerce.com/white-label/pricing).

@@ -14,7 +14,7 @@ keywords:
 
 # Проверка лицензии
 
-Любой может проверить развёртывание white-label на [странице проверки](https://empora.aoneahsan.com/verify-license).
+Любой может проверить развёртывание white-label на [странице проверки](https://emporacommerce.com/verify-license).
 Проверку выполняет наш сервис лицензий.
 
 ## По ключу {#by-key}

@@ -40,7 +40,7 @@ import compatibility from '@site/src/data/compatibility.json';
 ## تثبيت الإضافة {#install-the-plugin}
 
 1. تنزيل ملف ZIP الخاص بالإضافة. النسخة المجانية متاحة على
-   [empora.aoneahsan.com](https://empora.aoneahsan.com)، أما النسخة المميزة فهي التي تصلك بعد
+   [emporacommerce.com](https://emporacommerce.com)، أما النسخة المميزة فهي التي تصلك بعد
    ترتيب خطة (يُرجى الرجوع إلى [الخطط والأسعار](/pricing)).
 2. في لوحة إدارة WordPress، الانتقال إلى **الإضافات ← أضف جديد ← رفع إضافة**.
 3. اختيار الملف `empora-for-woocommerce-*.zip`، ثم الضغط على **التنصيب الآن**.
@@ -85,7 +85,7 @@ import compatibility from '@site/src/data/compatibility.json';
   المثبّتة. وتبقى إعداداتك وبياناتك، إذ لا يستبدل WordPress إلا ملفات الإضافة.
 
 يُعلَن عن الإصدارات الجديدة في [سجل التغييرات](/changelog)، الذي ينشر
-[موجز RSS](https://empora-docs.aoneahsan.com/changelog/rss.xml).
+[موجز RSS](https://docs.emporacommerce.com/changelog/rss.xml).
 
 ## إلغاء التثبيت {#uninstalling}
 

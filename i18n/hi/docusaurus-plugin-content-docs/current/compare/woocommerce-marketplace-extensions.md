@@ -11,7 +11,7 @@ keywords:
 
 आधिकारिक रास्ता: हर काम WooCommerce मार्केटप्लेस का एक अलग पेड एक्सटेंशन है, हर एक का अपना सालाना लाइसेंस।
 
-**आखिरी जांच 2026-12-22।** <a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://empora.aoneahsan.com/compare/woocommerce-marketplace-extensions) पर है।
+**आखिरी जांच 2026-12-22।** <a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://emporacommerce.com/compare/woocommerce-marketplace-extensions) पर है।
 
 ## वहां कितना खर्च आता है {#what-it-costs-there}
 

@@ -5,7 +5,7 @@ description: Empora ahora puede pedirle que actualice cuando una corrección es 
 slug: update-screen-and-corrected-policies-2026-11-06
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-11-06
 ---

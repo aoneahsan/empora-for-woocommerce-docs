@@ -10,7 +10,7 @@ keywords:
 
 Конструктор воронок для WooCommerce, в старшем тарифе которого вместе с ним идёт плагин для брошенных корзин, корзины и купонов.
 
-**Проверено 2026-12-22.** <a href="https://cartflows.com/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/cartflows).
+**Проверено 2026-12-22.** <a href="https://cartflows.com/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://emporacommerce.com/compare/cartflows).
 
 ## Сколько это стоит у них {#what-it-costs-there}
 

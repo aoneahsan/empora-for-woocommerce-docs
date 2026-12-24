@@ -11,7 +11,7 @@ keywords:
 
 Um grande catálogo de plugins de WooCommerce de uma tarefa só, cada um licenciado por um ano; o pacote YITH Club está fechado para novos clientes, segundo o próprio anúncio do fornecedor.
 
-**Última conferência em 2026-12-22.** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">Confira o site deles você mesmo</a>. A tabela lado a lado está no [site do Empora](https://empora.aoneahsan.com/compare/yith-plugins).
+**Última conferência em 2026-12-22.** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">Confira o site deles você mesmo</a>. A tabela lado a lado está no [site do Empora](https://emporacommerce.com/compare/yith-plugins).
 
 ## Quanto custa lá {#what-it-costs-there}
 

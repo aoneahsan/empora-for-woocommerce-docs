@@ -27,7 +27,7 @@ import PlanTable from '@site/src/components/PlanTable';
 
 ## Какие есть тарифы? {#what-license-plans-are-available}
 
-На [странице цен](https://empora.aoneahsan.com/pricing) — актуальные тарифы, цены, модули и лимиты сайтов.
+На [странице цен](https://emporacommerce.com/pricing) — актуальные тарифы, цены, модули и лимиты сайтов.
 
 <PlanTable />
 

@@ -10,7 +10,7 @@ keywords:
 
 StoreApps 销售 29 款 WooCommerce 插件，大多单独销售；商店购买 Smart Coupons 是为了礼品卡、抵用金和买一送一优惠。
 
-**最后核对：2026-12-22**。<a href="https://www.storeapps.org/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://empora.aoneahsan.com/compare/storeapps-smart-coupons)。
+**最后核对：2026-12-22**。<a href="https://www.storeapps.org/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://emporacommerce.com/compare/storeapps-smart-coupons)。
 
 ## StoreApps Smart Coupons 的价格 {#what-it-costs-there}
 

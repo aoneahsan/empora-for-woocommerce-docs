@@ -10,7 +10,7 @@ keywords:
 
 Wpmet による Elementor 向けの WooCommerce ビルダー兼モジュール型プラグインで、無料版と、年間または買い切りのライセンスがあります。
 
-**最終確認：2026-12-22。** <a href="https://wpmet.com/plugin/shopengine/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://empora.aoneahsan.com/compare/shopengine) にあります。
+**最終確認：2026-12-22。** <a href="https://wpmet.com/plugin/shopengine/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://emporacommerce.com/compare/shopengine) にあります。
 
 ## 相手側の価格 {#what-it-costs-there}
 

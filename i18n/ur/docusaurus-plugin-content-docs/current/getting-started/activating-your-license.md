@@ -18,7 +18,7 @@ import PlanTable from '@site/src/components/PlanTable';
 
 ## لائسنس کہاں سے آتے ہیں {#where-licenses-come-from}
 
-پروڈکٹ کی ویب سائٹ سے پلان خریدیں: [empora.aoneahsan.com/pricing](https://empora.aoneahsan.com/pricing)۔ قیمتوں کا صفحہ موجودہ پلانز اور ہر ایک میں شامل چیزیں دکھاتا ہے۔ خریداری کے بعد آپ کی لائسنس کلید [آپ کے اکاؤنٹ](https://empora.aoneahsan.com/dashboard/license) میں نظر آتی ہے۔
+پروڈکٹ کی ویب سائٹ سے پلان خریدیں: [emporacommerce.com/pricing](https://emporacommerce.com/pricing)۔ قیمتوں کا صفحہ موجودہ پلانز اور ہر ایک میں شامل چیزیں دکھاتا ہے۔ خریداری کے بعد آپ کی لائسنس کلید [آپ کے اکاؤنٹ](https://emporacommerce.com/dashboard/license) میں نظر آتی ہے۔
 
 <PlanTable />
 
@@ -55,7 +55,7 @@ import PlanTable from '@site/src/components/PlanTable';
 ایک لائسنس پلان کی حد تک کئی سائٹس سے جوڑا جا سکتا ہے۔ جگہ خالی کرنے کے لیے:
 
 - **WordPress سے:** جس سائٹ کو آزاد کرنا ہو، اس پر **⁦Empora⁩ ← پلان ← لائسنس کا کنکشن ختم کریں**۔
-- **اپنے اکاؤنٹ سے:** [empora.aoneahsan.com/dashboard/license](https://empora.aoneahsan.com/dashboard/license) ← جڑی ہوئی سائٹس کی فہرست سے کوئی سائٹ غیر فعال کریں۔
+- **اپنے اکاؤنٹ سے:** [emporacommerce.com/dashboard/license](https://emporacommerce.com/dashboard/license) ← جڑی ہوئی سائٹس کی فہرست سے کوئی سائٹ غیر فعال کریں۔
 
 ## فعال کرنے کے مسائل کا حل {#troubleshooting-activation}
 

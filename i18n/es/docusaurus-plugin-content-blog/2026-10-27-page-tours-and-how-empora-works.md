@@ -5,7 +5,7 @@ description: Resumen, Licencia, Tiendas, Facturación y Ajustes ahora tienen un 
 slug: page-tours-and-how-empora-works-2026-10-27
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-10-27
 ---
@@ -22,7 +22,7 @@ iniciar cuando quiera. En un teléfono, los pasos se abren en un panel en la par
 
 ## Cómo funciona Empora {#how-empora-works}
 
-[Cómo funciona Empora](https://empora.aoneahsan.com/how-empora-works) muestra seis pantallas de la cuenta, un paso
+[Cómo funciona Empora](https://emporacommerce.com/how-empora-works) muestra seis pantallas de la cuenta, un paso
 a la vez, antes de iniciar sesión. Termina en **Abrir su panel**.
 
 Detalles: [Su cuenta de Empora y los recorridos por las páginas](/getting-started/your-empora-account).

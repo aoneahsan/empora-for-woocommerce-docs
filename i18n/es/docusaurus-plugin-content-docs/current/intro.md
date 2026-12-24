@@ -41,14 +41,14 @@ Empora es un pequeño ecosistema, no solo un plugin:
 | Parte | Qué es |
 |---|---|
 | **Plugin de WordPress** | La extensión de la tienda en sí. Se instala en cualquier sitio WooCommerce. Contiene el núcleo gratuito y todos los módulos premium. |
-| **Sitio de marketing y panel** | [empora.aoneahsan.com](https://empora.aoneahsan.com), donde administra su licencia y sus tiendas conectadas. |
+| **Sitio de marketing y panel** | [emporacommerce.com](https://emporacommerce.com), donde administra su licencia y sus tiendas conectadas. |
 | **API del backend** | El servicio de licencias con el que se comunican el plugin y el panel: activación, validación y derechos de cada plan. |
 
 Lo único que usted instala es el **plugin**. El sitio y la API son servicios alojados que el plugin y su cuenta usan en segundo plano.
 
 ## Comprar un plan {#buying-a-plan}
 
-En [el sitio del producto](https://empora.aoneahsan.com/pricing), inicie sesión con Google, abra Facturación, elija un plan
+En [el sitio del producto](https://emporacommerce.com/pricing), inicie sesión con Google, abra Facturación, elija un plan
 de pago y complete el pago seguro en Polar. Su licencia se actualiza cuando se confirma el pago. Los planes son reales y
 el software aplica sus límites. Los 82 módulos se registran y se pueden activar en la versión 1.0; cuáles desbloquea su
 licencia lo decide su plan, y todos aparecen en la [referencia de módulos](/modules/reference).

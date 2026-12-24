@@ -5,7 +5,7 @@ description: तीन मॉड्यूल को 1.0 में उपलब�
 slug: documentation-corrections-2026-09-12
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [documentation]
 date: 2026-09-12
 last_update:

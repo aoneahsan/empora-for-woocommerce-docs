@@ -21,7 +21,7 @@ account.** A licence renews, a site is deactivated, a payment does not go throug
 systems hear about it without asking. Each delivery carries the licence, site, plan or connection as the
 [API](./api.md) returns it, and never a licence key, a store credential or anything about your shoppers.
 
-You set addresses up in your account, under **Settings, [Other apps](https://empora.aoneahsan.com/dashboard/settings?tab=apps), Webhooks**.
+You set addresses up in your account, under **Settings, [Other apps](https://emporacommerce.com/dashboard/settings?tab=apps), Webhooks**.
 
 ## Adding an address {#adding-an-address}
 

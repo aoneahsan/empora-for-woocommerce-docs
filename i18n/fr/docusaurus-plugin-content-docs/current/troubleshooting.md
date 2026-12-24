@@ -29,9 +29,9 @@ import compatibility from '@site/src/data/compatibility.json';
 
 | Message | Cause | Solution |
 |---|---|---|
-| Clé de licence non valide | Faute de frappe ou mauvais compte | Recopiez la clé depuis [votre tableau de bord](https://empora.aoneahsan.com/dashboard/license). |
+| Clé de licence non valide | Faute de frappe ou mauvais compte | Recopiez la clé depuis [votre tableau de bord](https://emporacommerce.com/dashboard/license). |
 | Limite de la licence atteinte | Toutes les places de sites sont utilisées | Désactivez un site inutilisé ou passez à une formule supérieure. |
-| Échec de la requête / délai dépassé | Le serveur n’arrive pas à joindre l’API de licence | Autorisez le HTTPS sortant vers `empora-api.aoneahsan.com`. |
+| Échec de la requête / délai dépassé | Le serveur n’arrive pas à joindre l’API de licence | Autorisez le HTTPS sortant vers `api.emporacommerce.com`. |
 
 Voir [Activer votre licence](/getting-started/activating-your-license).
 
@@ -59,4 +59,4 @@ Le vérificateur de configuration du tableau de bord signale les étapes de conf
 ## Le problème persiste ? {#still-stuck}
 
 - Assistance pour toutes les formules, gratuite comprise : [Assistance et contact](/support).
-- Assistance premium et contact : [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support).
+- Assistance premium et contact : [emporacommerce.com/support](https://emporacommerce.com/support).

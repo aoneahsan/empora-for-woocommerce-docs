@@ -11,7 +11,7 @@ keywords:
 
 इस तालिका का फ़्री विकल्प: aThemes का Merchant, 16 मॉड्यूल बिना किसी कीमत के, WordPress.org पर प्रकाशित।
 
-**आखिरी जांच 2026-12-22।** <a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://empora.aoneahsan.com/compare/merchant-free) पर है।
+**आखिरी जांच 2026-12-22।** <a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://emporacommerce.com/compare/merchant-free) पर है।
 
 ## वहां कितना खर्च आता है {#what-it-costs-there}
 

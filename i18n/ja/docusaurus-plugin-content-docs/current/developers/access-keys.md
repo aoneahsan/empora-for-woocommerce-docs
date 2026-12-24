@@ -15,9 +15,9 @@ last_update:
 
 # アクセスキー
 
-**アクセスキーを使うと、ご自身のスクリプトが、チェックを入れた項目に限って、ご本人として [Empora API](./api.md) を呼び出せます。** キーは `em_pat_` で始まり、`https://empora-api.aoneahsan.com/api/v1` の API でのみ使えます。ライセンスキーではありません。ライセンスキーはストアのプラグインに入力するもので、アクセスキーをプラグインに入力することはありません。
+**アクセスキーを使うと、ご自身のスクリプトが、チェックを入れた項目に限って、ご本人として [Empora API](./api.md) を呼び出せます。** キーは `em_pat_` で始まり、`https://api.emporacommerce.com/api/v1` の API でのみ使えます。ライセンスキーではありません。ライセンスキーはストアのプラグインに入力するもので、アクセスキーをプラグインに入力することはありません。
 
-キーは、アカウントの **設定 → [ほかのアプリ](https://empora.aoneahsan.com/dashboard/settings?tab=apps) → アクセスキー** で管理します。
+キーは、アカウントの **設定 → [ほかのアプリ](https://emporacommerce.com/dashboard/settings?tab=apps) → アクセスキー** で管理します。
 
 ## キーを作成する {#making-a-key}
 
@@ -68,7 +68,7 @@ last_update:
 `GET /account` は、お名前、プラン、キーが持つスコープ、プランの上限に対する本日の利用状況を返します。キーに何が与えられていても、どのキーからでも呼び出せます。
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/account \
+curl -s https://api.emporacommerce.com/api/v1/account \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 

@@ -39,4 +39,4 @@ ou pague.
 
 O seu domínio, as suas contas nas lojas de aplicativos e os serviços pagos que você escolher conectar ficam por sua conta.
 
-Veja as partes e os preços delas na [página de preços](https://empora.aoneahsan.com/white-label/pricing).
+Veja as partes e os preços delas na [página de preços](https://emporacommerce.com/white-label/pricing).

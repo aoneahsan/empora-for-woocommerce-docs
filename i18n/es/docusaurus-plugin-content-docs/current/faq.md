@@ -27,7 +27,7 @@ No. Ocho módulos del núcleo son gratuitos y funcionan sin licencia y sin lími
 
 ## ¿Qué planes de licencia hay? {#what-license-plans-are-available}
 
-La [página de precios](https://empora.aoneahsan.com/pricing) muestra los planes, los precios, los módulos y los límites de sitios actuales.
+La [página de precios](https://emporacommerce.com/pricing) muestra los planes, los precios, los módulos y los límites de sitios actuales.
 
 <PlanTable />
 

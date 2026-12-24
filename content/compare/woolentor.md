@@ -10,7 +10,7 @@ keywords:
 
 A WooCommerce module and page-builder plugin with a free tier and a Pro tier sold by site count.
 
-**Last checked 2026-12-22.** <a href="https://woolentor.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/woolentor).
+**Last checked 2026-12-22.** <a href="https://woolentor.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://emporacommerce.com/compare/woolentor).
 
 ## What it costs there {#what-it-costs-there}
 

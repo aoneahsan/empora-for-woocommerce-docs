@@ -21,14 +21,14 @@ and makes two changes: deactivating a site and renaming a connection.** Disconne
 and then waits for your yes on Empora. It lives at:
 
 ```text
-https://empora-api.aoneahsan.com/api/v1
+https://api.emporacommerce.com/api/v1
 ```
 
 Every route below answers JSON and reaches only the account the key belongs to. A row on anyone else's account
 answers `404`, never `403`, so a key cannot even learn that it exists.
 
-The machine-readable description is [`/api/v1/openapi.json`](https://empora-api.aoneahsan.com/api/v1/openapi.json)
-(OpenAPI 3.1, also as [Markdown](https://empora-api.aoneahsan.com/api/v1/openapi.md)). It needs no key, and it is
+The machine-readable description is [`/api/v1/openapi.json`](https://api.emporacommerce.com/api/v1/openapi.json)
+(OpenAPI 3.1, also as [Markdown](https://api.emporacommerce.com/api/v1/openapi.md)). It needs no key, and it is
 built from the same list the routes are, so a route on this page that is missing there is a mistake on this page.
 
 ## Signing requests {#signing-requests}
@@ -38,7 +38,7 @@ Send an [access key](./access-keys.md) as a bearer token:
 ```bash
 export EMPORA_KEY='em_pat_…'
 
-curl -s https://empora-api.aoneahsan.com/api/v1/licences \
+curl -s https://api.emporacommerce.com/api/v1/licences \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -107,7 +107,7 @@ Lists come newest first, 20 to a page. Ask for up to 50 with `limit`. When `meta
 back as `cursor` for the next page; when it is `null`, you have the last page.
 
 ```bash
-curl -s "https://empora-api.aoneahsan.com/api/v1/sites?limit=50&cursor=$NEXT" \
+curl -s "https://api.emporacommerce.com/api/v1/sites?limit=50&cursor=$NEXT" \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -144,7 +144,7 @@ Needs **Licences, Read** (`licences:read`).
 Your licences, newest first.
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/licences \
+curl -s https://api.emporacommerce.com/api/v1/licences \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -182,7 +182,7 @@ Reading needs **Sites, Read** (`sites:read`).
 Where your licences are activated, newest first. Add `licence_id` for one licence's sites only.
 
 ```bash
-curl -s "https://empora-api.aoneahsan.com/api/v1/sites?licence_id=4182" \
+curl -s "https://api.emporacommerce.com/api/v1/sites?licence_id=4182" \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -216,7 +216,7 @@ Needs **Sites, Deactivate a site** (`sites:write`). Frees the site's place on it
 activated again. The store's own data is not touched.
 
 ```bash
-curl -s -X POST https://empora-api.aoneahsan.com/api/v1/sites/9031/deactivate \
+curl -s -X POST https://api.emporacommerce.com/api/v1/sites/9031/deactivate \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -230,7 +230,7 @@ answers the same.
 Needs **Plan and billing, Read** (`plan:read`).
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/plan \
+curl -s https://api.emporacommerce.com/api/v1/plan \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -259,7 +259,7 @@ Reading needs **Store connections, Read** (`stores:read`).
 The stores connected to your dashboard, newest first.
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/stores \
+curl -s https://api.emporacommerce.com/api/v1/stores \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -297,7 +297,7 @@ Needs **Store connections, Rename a connection** (`stores:write`). Only the name
 itself is not touched.
 
 ```bash
-curl -s -X PATCH https://empora-api.aoneahsan.com/api/v1/stores/311 \
+curl -s -X PATCH https://api.emporacommerce.com/api/v1/stores/311 \
   -H "Authorization: Bearer $EMPORA_KEY" \
   -H "Content-Type: application/json" \
   -d '{"name": "Harbour Tea, wholesale"}'
@@ -311,7 +311,7 @@ Needs **Store connections, Disconnect a store** (`stores:delete`). This does not
 answers `202` with a link for you:
 
 ```bash
-curl -s -X DELETE https://empora-api.aoneahsan.com/api/v1/stores/311 \
+curl -s -X DELETE https://api.emporacommerce.com/api/v1/stores/311 \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -328,7 +328,7 @@ curl -s -X DELETE https://empora-api.aoneahsan.com/api/v1/stores/311 \
       "url": "https://shop.example.com",
       "connected_at": "2026-03-14T16:41:09+00:00"
     },
-    "confirm_url": "https://empora.aoneahsan.com/dashboard/confirm/rq_4hx9t2mk7qv3bn8wz6pc1jfd",
+    "confirm_url": "https://emporacommerce.com/dashboard/confirm/rq_4hx9t2mk7qv3bn8wz6pc1jfd",
     "expires_at": "2026-11-21T09:24:03+00:00",
     "note": "Nothing happens unless you say yes here."
   }

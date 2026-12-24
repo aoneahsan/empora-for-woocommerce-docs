@@ -11,7 +11,7 @@ keywords:
 
 Бесплатный вариант в этой таблице: Merchant от aThemes с 16 модулями без оплаты, опубликованный на WordPress.org.
 
-**Проверено 2026-12-22.** <a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/merchant-free).
+**Проверено 2026-12-22.** <a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://emporacommerce.com/compare/merchant-free).
 
 ## Сколько это стоит у них {#what-it-costs-there}
 

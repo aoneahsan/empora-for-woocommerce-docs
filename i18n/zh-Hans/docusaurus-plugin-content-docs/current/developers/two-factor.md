@@ -15,7 +15,7 @@ last_update:
 
 # 双重验证登录
 
-**双重验证会在您每次登录 Empora 账户时，额外要求输入手机上的验证码**。Google 证明您是谁，验证码证明现在登录的就是您本人。除非您开启，否则它保持关闭；它位于您账户的**设置** → [**安全**](https://empora.aoneahsan.com/dashboard/settings?tab=security)中。
+**双重验证会在您每次登录 Empora 账户时，额外要求输入手机上的验证码**。Google 证明您是谁，验证码证明现在登录的就是您本人。除非您开启，否则它保持关闭；它位于您账户的**设置** → [**安全**](https://emporacommerce.com/dashboard/settings?tab=security)中。
 
 开启后，Empora 在再次显示[访问密钥](./access-keys.md)或[签名密钥](./webhooks.md#adding-an-address)之前也会要求输入验证码，而且只有在您的登录通过双重验证后，连接[助手](./assistants.md)的页面才会打开。它保护的是您的 Empora 账户，而不是您的 WordPress 后台：插件自身的登录方式保持不变。
 

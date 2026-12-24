@@ -41,8 +41,8 @@ keywords:
 
 ## 别人怎么知道某个部署持有许可证？ {#how-does-anyone-know-a-deployment-holds-a-licence}
 
-每个部署都会提供一个小的许可证文件，并带有自己的密钥。任何人都可以在[验证页面](https://empora.aoneahsan.com/verify-license)上核验其中任意一个。
+每个部署都会提供一个小的许可证文件，并带有自己的密钥。任何人都可以在[验证页面](https://emporacommerce.com/verify-license)上核验其中任意一个。
 
 ## 完整条款在哪里？ {#where-are-the-full-terms}
 
-通俗版本见[许可条款页面](https://empora.aoneahsan.com/white-label/license-terms)；包括付款在内的完整文本，见《[服务条款](https://empora.aoneahsan.com/terms#white-label-licences-and-buyouts)》第 15 节。
+通俗版本见[许可条款页面](https://emporacommerce.com/white-label/license-terms)；包括付款在内的完整文本，见《[服务条款](https://emporacommerce.com/terms#white-label-licences-and-buyouts)》第 15 节。

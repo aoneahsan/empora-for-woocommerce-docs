@@ -15,9 +15,9 @@ last_update:
 
 # 访问密钥
 
-**访问密钥让您的脚本以您的身份调用 [Empora API](./api.md)，并且只能访问您勾选的部分**。它以 `em_pat_` 开头，只能用于 `https://empora-api.aoneahsan.com/api/v1` 上的 API，也不是您的许可证密钥：许可证密钥要填入您商店上的插件，访问密钥则永远不会。
+**访问密钥让您的脚本以您的身份调用 [Empora API](./api.md)，并且只能访问您勾选的部分**。它以 `em_pat_` 开头，只能用于 `https://api.emporacommerce.com/api/v1` 上的 API，也不是您的许可证密钥：许可证密钥要填入您商店上的插件，访问密钥则永远不会。
 
-您可以在账户的**设置** → [**其他应用**](https://empora.aoneahsan.com/dashboard/settings?tab=apps) → **访问密钥**中管理密钥。
+您可以在账户的**设置** → [**其他应用**](https://emporacommerce.com/dashboard/settings?tab=apps) → **访问密钥**中管理密钥。
 
 ## 创建密钥 {#making-a-key}
 
@@ -68,7 +68,7 @@ last_update:
 `GET /account` 会返回您的姓名、您的套餐、该密钥拥有的权限范围，以及您的套餐各项限额今天的用量。任何密钥都可以调用它，无论它被授予了什么。
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/account \
+curl -s https://api.emporacommerce.com/api/v1/account \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 

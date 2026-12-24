@@ -12,7 +12,7 @@ sidebar_position: 5
 
 # Confidentialité et traitement des données
 
-Cette page reprend la déclaration de confidentialité de l’extension elle-même (la version de référence est livrée dans le `readme.txt` de l’extension et publiée sur [empora.aoneahsan.com/privacy](https://empora.aoneahsan.com/privacy)). Le principe : **les données de votre boutique restent sur votre site**, sauf si vous activez vous-même une intégration qui les envoie ailleurs.
+Cette page reprend la déclaration de confidentialité de l’extension elle-même (la version de référence est livrée dans le `readme.txt` de l’extension et publiée sur [emporacommerce.com/privacy](https://emporacommerce.com/privacy)). Le principe : **les données de votre boutique restent sur votre site**, sauf si vous activez vous-même une intégration qui les envoie ailleurs.
 
 Les politiques ont été comparées au code le 6 novembre 2026 et corrigées. La note de version liste [ce que l’extension envoie et ce qu’elle n’a jamais envoyé](/changelog/update-screen-and-corrected-policies-2026-11-06).
 
@@ -22,7 +22,7 @@ Les données personnelles des clients, le détail des commandes, votre catalogue
 
 ## 1. Activation et validation de la licence (premium uniquement) {#1-license-activation--validation-premium-only}
 
-- **Point de terminaison :** `https://empora-api.aoneahsan.com`
+- **Point de terminaison :** `https://api.emporacommerce.com`
 - **Quand :** uniquement quand un administrateur active une licence dans **Empora → Formule**, et lors des revalidations programmées.
 - **Données envoyées :** clé de licence, URL du site, nom du site, version de WordPress, version de WooCommerce, version de PHP, version de l’extension.
 - **Pourquoi :** pour vérifier la licence et déterminer les modules premium que ce site peut activer.
@@ -34,7 +34,7 @@ Les factures que crée l’extension et les fichiers que les acheteurs joignent 
 
 ### Les pages marque blanche et de vérification du site web {#the-websites-white-label-and-verify-pages}
 
-Il s’agit ici du site web, pas de l’extension. Les [pages marque blanche](https://empora.aoneahsan.com/white-label) et la [page de vérification](https://empora.aoneahsan.com/verify-license) récupèrent, depuis votre navigateur, les prix, les devis et les vérifications de licence auprès de notre service de licences : votre adresse IP et ces requêtes parviennent donc à ce service. Lancer un paiement ouvre notre page de paiement, avec les coordonnées du virement, et vous payez par virement bancaire Wise. La [Politique de confidentialité](https://empora.aoneahsan.com/privacy) du site web (section 2.6) indique ce que conserve la commande d’un acheteur en marque blanche.
+Il s’agit ici du site web, pas de l’extension. Les [pages marque blanche](https://emporacommerce.com/white-label) et la [page de vérification](https://emporacommerce.com/verify-license) récupèrent, depuis votre navigateur, les prix, les devis et les vérifications de licence auprès de notre service de licences : votre adresse IP et ces requêtes parviennent donc à ce service. Lancer un paiement ouvre notre page de paiement, avec les coordonnées du virement, et vous payez par virement bancaire Wise. La [Politique de confidentialité](https://emporacommerce.com/privacy) du site web (section 2.6) indique ce que conserve la commande d’un acheteur en marque blanche.
 
 ## 3. Intégrations tierces propres à chaque module (désactivées par défaut) {#3-per-module-third-party-integrations-off-by-default}
 
@@ -66,7 +66,7 @@ Il s’agit ici de votre compte Empora, pas de l’extension. Une [clé d’acc�
 
 ## Sources de référence {#canonical-sources}
 
-- Politique de confidentialité de l’extension : incluse dans `readme.txt` et publiée sur [empora.aoneahsan.com/privacy](https://empora.aoneahsan.com/privacy).
+- Politique de confidentialité de l’extension : incluse dans `readme.txt` et publiée sur [emporacommerce.com/privacy](https://emporacommerce.com/privacy).
 - Politique de confidentialité de l’auteur : [zaions.com/privacy](https://zaions.com/privacy).
 
 ## Voir aussi {#related}

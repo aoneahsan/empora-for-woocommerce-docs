@@ -19,12 +19,12 @@ last_update:
 **تقرأ واجهة Empora البرمجية تراخيصك أنت، والمواقع المفعّلة عليها، وخطتك، واتصالات متاجرك، وتُجري تغييرين: إلغاء تفعيل موقع، وإعادة تسمية اتصال.** ويمكن طلب فصل متجر، فينتظر الطلب حينها موافقتك في Empora. وعنوانها:
 
 ```text
-https://empora-api.aoneahsan.com/api/v1
+https://api.emporacommerce.com/api/v1
 ```
 
 كل مسار أدناه يرد بصيغة JSON، ولا يصل إلا إلى الحساب الذي يتبعه المفتاح. وأي سجل في حساب شخص آخر يُرد عليه بـ `404`، لا بـ `403` أبدًا، فلا يستطيع المفتاح حتى أن يعرف بوجوده.
 
-والوصف المقروء آليًا هو [⁦`/api/v1/openapi.json`⁩](https://empora-api.aoneahsan.com/api/v1/openapi.json) (بمواصفة OpenAPI 3.1، وأيضًا بصيغة [Markdown](https://empora-api.aoneahsan.com/api/v1/openapi.md)). ولا يحتاج إلى مفتاح، ويُبنى من القائمة نفسها التي تُبنى منها المسارات، فإن ورد في هذه الصفحة مسار غير موجود هناك، فالخطأ في هذه الصفحة.
+والوصف المقروء آليًا هو [⁦`/api/v1/openapi.json`⁩](https://api.emporacommerce.com/api/v1/openapi.json) (بمواصفة OpenAPI 3.1، وأيضًا بصيغة [Markdown](https://api.emporacommerce.com/api/v1/openapi.md)). ولا يحتاج إلى مفتاح، ويُبنى من القائمة نفسها التي تُبنى منها المسارات، فإن ورد في هذه الصفحة مسار غير موجود هناك، فالخطأ في هذه الصفحة.
 
 ## مصادقة الطلبات {#signing-requests}
 
@@ -33,7 +33,7 @@ https://empora-api.aoneahsan.com/api/v1
 ```bash
 export EMPORA_KEY='em_pat_…'
 
-curl -s https://empora-api.aoneahsan.com/api/v1/licences \
+curl -s https://api.emporacommerce.com/api/v1/licences \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -99,7 +99,7 @@ curl -s https://empora-api.aoneahsan.com/api/v1/licences \
 تأتي القوائم الأحدث أولًا، 20 عنصرًا في الصفحة. ويمكن طلب ما يصل إلى 50 عبر `limit`. وعندما يكون `meta.next_cursor` نصًا، يُعاد إرساله في `cursor` للحصول على الصفحة التالية؛ وعندما يكون `null`، فهذه هي الصفحة الأخيرة.
 
 ```bash
-curl -s "https://empora-api.aoneahsan.com/api/v1/sites?limit=50&cursor=$NEXT" \
+curl -s "https://api.emporacommerce.com/api/v1/sites?limit=50&cursor=$NEXT" \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -132,7 +132,7 @@ curl -s "https://empora-api.aoneahsan.com/api/v1/sites?limit=50&cursor=$NEXT" \
 تراخيصك، الأحدث أولًا.
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/licences \
+curl -s https://api.emporacommerce.com/api/v1/licences \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -169,7 +169,7 @@ curl -s https://empora-api.aoneahsan.com/api/v1/licences \
 أين فُعّلت تراخيصك، الأحدث أولًا. وتُضاف `licence_id` لعرض مواقع ترخيص واحد فقط.
 
 ```bash
-curl -s "https://empora-api.aoneahsan.com/api/v1/sites?licence_id=4182" \
+curl -s "https://api.emporacommerce.com/api/v1/sites?licence_id=4182" \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -201,7 +201,7 @@ curl -s "https://empora-api.aoneahsan.com/api/v1/sites?licence_id=4182" \
 يتطلب **المواقع، إلغاء تفعيل موقع** (`sites:write`). يحرّر مكان الموقع في ترخيصه، تمامًا مثل **إلغاء التفعيل** في لوحة التحكم. وتتوقف الإضافة على ذلك الموقع عن التحقق مقابل هذا الترخيص حتى يُفعَّل مرة أخرى. ولا تُمسّ بيانات المتجر نفسه.
 
 ```bash
-curl -s -X POST https://empora-api.aoneahsan.com/api/v1/sites/9031/deactivate \
+curl -s -X POST https://api.emporacommerce.com/api/v1/sites/9031/deactivate \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -214,7 +214,7 @@ curl -s -X POST https://empora-api.aoneahsan.com/api/v1/sites/9031/deactivate \
 يتطلب **الخطة والفوترة، القراءة** (`plan:read`).
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/plan \
+curl -s https://api.emporacommerce.com/api/v1/plan \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -242,7 +242,7 @@ curl -s https://empora-api.aoneahsan.com/api/v1/plan \
 المتاجر المرتبطة بلوحة التحكم، الأحدث أولًا.
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/stores \
+curl -s https://api.emporacommerce.com/api/v1/stores \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -276,7 +276,7 @@ curl -s https://empora-api.aoneahsan.com/api/v1/stores \
 يتطلب **اتصالات المتاجر، إعادة تسمية اتصال** (`stores:write`). لا يتغيّر إلا الاسم في Empora؛ ولا يُمسّ المتجر نفسه.
 
 ```bash
-curl -s -X PATCH https://empora-api.aoneahsan.com/api/v1/stores/311 \
+curl -s -X PATCH https://api.emporacommerce.com/api/v1/stores/311 \
   -H "Authorization: Bearer $EMPORA_KEY" \
   -H "Content-Type: application/json" \
   -d '{"name": "Harbour Tea, wholesale"}'
@@ -289,7 +289,7 @@ curl -s -X PATCH https://empora-api.aoneahsan.com/api/v1/stores/311 \
 يتطلب **اتصالات المتاجر، فصل متجر** (`stores:delete`). وهذا لا يفصل شيئًا، بل يطلب الفصل، ويرد بـ `202` مع رابط موجّه إليك:
 
 ```bash
-curl -s -X DELETE https://empora-api.aoneahsan.com/api/v1/stores/311 \
+curl -s -X DELETE https://api.emporacommerce.com/api/v1/stores/311 \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -306,7 +306,7 @@ curl -s -X DELETE https://empora-api.aoneahsan.com/api/v1/stores/311 \
       "url": "https://shop.example.com",
       "connected_at": "2026-03-14T16:41:09+00:00"
     },
-    "confirm_url": "https://empora.aoneahsan.com/dashboard/confirm/rq_4hx9t2mk7qv3bn8wz6pc1jfd",
+    "confirm_url": "https://emporacommerce.com/dashboard/confirm/rq_4hx9t2mk7qv3bn8wz6pc1jfd",
     "expires_at": "2026-11-21T09:24:03+00:00",
     "note": "Nothing happens unless you say yes here."
   }

@@ -11,7 +11,7 @@ keywords:
 
 الطريق الرسمي: كل مهمة إضافة مدفوعة منفصلة من سوق WooCommerce، ولكلٍّ منها ترخيص سنوي خاص بها.
 
-**آخر تحقق في 2026-12-22.** <a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/woocommerce-marketplace-extensions).
+**آخر تحقق في 2026-12-22.** <a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://emporacommerce.com/compare/woocommerce-marketplace-extensions).
 
 ## التكلفة لديهم {#what-it-costs-there}
 

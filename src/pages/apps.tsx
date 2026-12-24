@@ -42,7 +42,7 @@ function appsLd(surfaces: readonly {platform: Platform; copy: PlatformCopy}[]) {
         applicationCategory: platform.category,
         operatingSystem: 'All',
         ...(platform.id === 'web' ? {browserRequirements: 'Requires JavaScript.'} : {}),
-        publisher: {'@type': 'Organization', name: 'The Empora team', url: 'https://empora.aoneahsan.com'},
+        publisher: {'@type': 'Organization', name: 'The Empora team', url: 'https://emporacommerce.com'},
       },
     })),
   };

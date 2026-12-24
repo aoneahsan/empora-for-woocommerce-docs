@@ -11,7 +11,7 @@ keywords:
 
 一个庞大的单一功能 WooCommerce 插件目录，每款插件按年授权；按开发商自己的公告，YITH Club 套装已不再接受新客户。
 
-**最后核对：2026-12-22**。<a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://empora.aoneahsan.com/compare/yith-plugins)。
+**最后核对：2026-12-22**。<a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://emporacommerce.com/compare/yith-plugins)。
 
 ## YITH 插件（逐个购买）的价格 {#what-it-costs-there}
 

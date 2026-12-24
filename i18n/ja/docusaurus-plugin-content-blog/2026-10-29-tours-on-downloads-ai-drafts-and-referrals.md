@@ -4,7 +4,7 @@ description: ダウンロード、AI 下書き、紹介の各ページに専用�
 slug: tours-on-downloads-ai-drafts-and-referrals-2026-10-29
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-10-29
 ---

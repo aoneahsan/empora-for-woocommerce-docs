@@ -5,7 +5,7 @@ description: "Overview, Licence, Stores, Billing and Settings each get a page to
 slug: page-tours-and-how-empora-works-2026-10-27
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-10-27
 last_update:
@@ -24,7 +24,7 @@ starts it again whenever you like. On a phone the steps open in a sheet at the b
 
 ## How Empora works {#how-empora-works}
 
-[How Empora works](https://empora.aoneahsan.com/how-empora-works) shows six screens of the account, one step
+[How Empora works](https://emporacommerce.com/how-empora-works) shows six screens of the account, one step
 at a time, before you sign in. It ends on **Open your dashboard**.
 
 Details: [Your Empora Account and Page Tours](/getting-started/your-empora-account).

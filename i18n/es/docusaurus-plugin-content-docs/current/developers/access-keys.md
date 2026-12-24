@@ -16,10 +16,10 @@ last_update:
 # Claves de acceso
 
 **Una clave de acceso permite que un script suyo llame a la [API de Empora](./api.md) en su nombre, solo para las partes que usted marque.**
-Empieza con `em_pat_`, funciona solo con la API en `https://empora-api.aoneahsan.com/api/v1` y no es su clave de
+Empieza con `em_pat_`, funciona solo con la API en `https://api.emporacommerce.com/api/v1` y no es su clave de
 licencia: la clave de licencia va en el plugin de su tienda, y una clave de acceso nunca va ahí.
 
-Las claves se administran en su cuenta, en **Ajustes, [Otras aplicaciones](https://empora.aoneahsan.com/dashboard/settings?tab=apps), Claves de acceso**.
+Las claves se administran en su cuenta, en **Ajustes, [Otras aplicaciones](https://emporacommerce.com/dashboard/settings?tab=apps), Claves de acceso**.
 
 ## Crear una clave {#making-a-key}
 
@@ -90,7 +90,7 @@ llamada. Quitar una clave no cambia nada más en su cuenta.
 plan. Cualquier clave puede llamar a esta ruta, sin importar lo que se le haya dado.
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/account \
+curl -s https://api.emporacommerce.com/api/v1/account \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 

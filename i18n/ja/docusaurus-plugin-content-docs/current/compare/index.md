@@ -8,7 +8,7 @@ sidebar_position: 1
 
 以下の各ページでは、相手の製品の価格、各機能に対応する Empora のモジュール、移行の手順、そして相手の製品のほうが向いている場合を説明しています。
 
-**最終確認：2026-12-22。** 価格と機能は各ベンダー自身のページから読み取ったもので、どれにも読み取った場所へのリンクがあります。比較の全体は [Empora のサイト](https://empora.aoneahsan.com/compare) にあります。
+**最終確認：2026-12-22。** 価格と機能は各ベンダー自身のページから読み取ったもので、どれにも読み取った場所へのリンクがあります。比較の全体は [Empora のサイト](https://emporacommerce.com/compare) にあります。
 
 - [Booster for WooCommerce](/compare/booster-for-woocommerce)：WordPress.org に無料のコア版があり、ベンダーが140以上のモジュールを数える Elite 版もある、長く続くオールインワンプラグインです。
 - [WooCommerce.com の拡張機能（個別購入）](/compare/woocommerce-marketplace-extensions)：公式の方法です。機能ごとに WooCommerce マーケットプレイスの有料拡張機能を1つずつ購入し、それぞれに年間ライセンスがあります。

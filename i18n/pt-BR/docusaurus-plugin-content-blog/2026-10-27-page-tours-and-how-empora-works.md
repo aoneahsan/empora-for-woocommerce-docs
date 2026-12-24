@@ -5,7 +5,7 @@ description: Visão geral, Licença, Lojas, Cobrança e Configurações agora t�
 slug: page-tours-and-how-empora-works-2026-10-27
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-10-27
 ---
@@ -22,7 +22,7 @@ botão começa o tour de novo quando você quiser. No celular, os passos abrem e
 
 ## Como o Empora funciona {#how-empora-works}
 
-[Como o Empora funciona](https://empora.aoneahsan.com/how-empora-works) mostra seis telas da conta, um passo de cada vez,
+[Como o Empora funciona](https://emporacommerce.com/how-empora-works) mostra seis telas da conta, um passo de cada vez,
 antes de você entrar. A apresentação termina em **Abrir seu painel**.
 
 Detalhes: [Sua conta do Empora e os tours das páginas](/getting-started/your-empora-account).

@@ -10,7 +10,7 @@ keywords:
 
 Набор для оформления заказа, воронок и автоматизации маркетинга в WooCommerce, который продаётся годовыми тарифами по числу сайтов.
 
-**Проверено 2026-12-22.** <a href="https://funnelkit.com/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/funnelkit).
+**Проверено 2026-12-22.** <a href="https://funnelkit.com/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://emporacommerce.com/compare/funnelkit).
 
 ## Сколько это стоит у них {#what-it-costs-there}
 

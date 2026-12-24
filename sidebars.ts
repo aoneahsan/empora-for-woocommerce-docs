@@ -68,6 +68,7 @@ const sidebars: SidebarsConfig = {
         'developers/assistants',
         'developers/webhooks',
         'developers/two-factor',
+        'developers/move-to-the-new-api-address',
         'developers/changelog',
       ],
     },

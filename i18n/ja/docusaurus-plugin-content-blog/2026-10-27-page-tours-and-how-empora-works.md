@@ -4,7 +4,7 @@ description: 概要、ライセンス、ストア、お支払い、設定の各�
 slug: page-tours-and-how-empora-works-2026-10-27
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-10-27
 ---
@@ -19,6 +19,6 @@ Empora アカウントが、各ページの使い方を案内するようにな�
 
 ## Empora の使い方 {#how-empora-works}
 
-[Empora の使い方](https://empora.aoneahsan.com/how-empora-works) では、ログインする前に、アカウントの6つの画面を1ステップずつ紹介します。最後は **ダッシュボードを開く** で終わります。
+[Empora の使い方](https://emporacommerce.com/how-empora-works) では、ログインする前に、アカウントの6つの画面を1ステップずつ紹介します。最後は **ダッシュボードを開く** で終わります。
 
 詳しくは [Empora アカウントとページツアー](/getting-started/your-empora-account) をご覧ください。

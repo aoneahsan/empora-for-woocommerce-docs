@@ -21,7 +21,7 @@ assistente pede permissão ao Empora primeiro, você entra e escolhe o que ele p
 por um único endereço:
 
 ```text
-https://empora-api.aoneahsan.com/mcp
+https://api.emporacommerce.com/mcp
 ```
 
 Esse é um servidor MCP, o jeito padrão de esses assistentes acessarem serviços externos. Ele acessa as mesmas quatro
@@ -30,7 +30,7 @@ partes da sua conta que uma [chave de acesso](./access-keys.md), e nada na sua l
 ## Conectar {#connecting}
 
 Os mesmos passos, com o endereço acima pronto para copiar, estão na sua conta em **Configurações,
-[Outros aplicativos](https://empora.aoneahsan.com/dashboard/settings?tab=apps), Assistentes conectados**.
+[Outros aplicativos](https://emporacommerce.com/dashboard/settings?tab=apps), Assistentes conectados**.
 
 ### Claude {#claude}
 
@@ -49,7 +49,7 @@ Os mesmos passos, com o endereço acima pronto para copiar, estão na sua conta 
 1. Rode isto no seu terminal:
 
    ```bash
-   claude mcp add --transport http empora https://empora-api.aoneahsan.com/mcp
+   claude mcp add --transport http empora https://api.emporacommerce.com/mcp
    ```
 
 2. Inicie o Claude Code, digite `/mcp` e escolha **empora** para entrar.
@@ -60,7 +60,7 @@ Os mesmos passos, com o endereço acima pronto para copiar, estão na sua conta 
 1. No Cursor, abra **Configurações**, depois **MCP**, e adicione um novo servidor. Cole isto no arquivo que abrir:
 
    ```json
-   { "mcpServers": { "empora": { "url": "https://empora-api.aoneahsan.com/mcp" } } }
+   { "mcpServers": { "empora": { "url": "https://api.emporacommerce.com/mcp" } } }
    ```
 
 2. Salve o arquivo. O Cursor mostra o Empora com um botão para entrar.
@@ -113,7 +113,7 @@ chamada de ferramenta conta nas requisições por dia do seu plano, a mesma cont
 ## Desconectar uma loja espera o seu sim {#disconnecting-waits-for-your-yes}
 
 Quando você pede a um assistente que desconecte uma loja, ele só pode pedir ao Empora. O Empora responde com um link para
-`https://empora.aoneahsan.com/dashboard/confirm/…`, que o assistente repassa a você. Abra o link com o login feito, leia o
+`https://emporacommerce.com/dashboard/confirm/…`, que o assistente repassa a você. Abra o link com o login feito, leia o
 que sai e o que fica, e escolha **Desconectar** ou **Manter conectada**. O assistente não consegue apertar nenhum dos dois
 por você.
 
@@ -157,9 +157,9 @@ assim, um assistente pode entender errado o que vê, então leia o que ele prop�
 | Autorização | Código de autorização OAuth 2.1 em `/oauth/authorize`, só PKCE `S256`, clientes públicos |
 | Token | `/oauth/token`: concessões `authorization_code` e `refresh_token`. Os tokens de acesso duram 10 minutos |
 | Registro de clientes | Registro dinâmico em `/oauth/register` (RFC 7591). Registrar-se não concede nada |
-| Recurso | `resource` precisa ser `https://empora-api.aoneahsan.com/mcp` |
+| Recurso | `resource` precisa ser `https://api.emporacommerce.com/mcp` |
 | Escopos | Os sete escopos de [Chaves de acesso](./access-keys.md#what-each-tick-reaches), mais `offline_access` para continuar conectado |
 | Origens do navegador | Uma requisição com o cabeçalho `Origin` precisa vir de `https://claude.ai`, `https://chatgpt.com` ou `https://chat.openai.com`. Chamadas de servidor para servidor não enviam nenhum |
 | Tamanhos | Corpo da requisição de até 64 KB; resultado de ferramenta de até 32 KB |
 
-Todos os caminhos acima ficam em `https://empora-api.aoneahsan.com`. A resposta de autorização traz `iss` (RFC 9207).
+Todos os caminhos acima ficam em `https://api.emporacommerce.com`. A resposta de autorização traz `iss` (RFC 9207).

@@ -10,7 +10,7 @@ keywords:
 
 A long-running all-in-one plugin with a free core on WordPress.org and an Elite tier that the vendor counts at 140 or more modules.
 
-**Last checked 2026-12-22.** <a href="https://booster.io/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/booster-for-woocommerce).
+**Last checked 2026-12-22.** <a href="https://booster.io/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://emporacommerce.com/compare/booster-for-woocommerce).
 
 ## What it costs there {#what-it-costs-there}
 

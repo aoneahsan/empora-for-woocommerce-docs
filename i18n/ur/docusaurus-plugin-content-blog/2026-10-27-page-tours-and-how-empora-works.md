@@ -5,7 +5,7 @@ description: جائزہ، لائسنس، اسٹورز، بلنگ اور ترتی
 slug: page-tours-and-how-empora-works-2026-10-27
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-10-27
 ---
@@ -22,7 +22,7 @@ date: 2026-10-27
 
 ## Empora کیسے کام کرتی ہے {#how-empora-works}
 
-[Empora کیسے کام کرتی ہے](https://empora.aoneahsan.com/how-empora-works) سائن اِن سے پہلے اکاؤنٹ کی چھ اسکرینیں، ایک
+[Empora کیسے کام کرتی ہے](https://emporacommerce.com/how-empora-works) سائن اِن سے پہلے اکاؤنٹ کی چھ اسکرینیں، ایک
 ایک قدم کر کے دکھاتا ہے۔ یہ **اپنا ڈیش بورڈ کھولیں** پر ختم ہوتا ہے۔
 
 تفصیل: [آپ کا Empora اکاؤنٹ اور صفحات کے ٹورز](/getting-started/your-empora-account)۔

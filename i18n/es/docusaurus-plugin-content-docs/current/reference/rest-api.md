@@ -21,7 +21,7 @@ Estas son notas de referencia para desarrolladores e integradores. La gestión d
 
 ## API de cuenta del backend (Laravel) {#backend-account-api-laravel}
 
-URL base: `https://empora-api.aoneahsan.com/api`. Todas las rutas están versionadas bajo `v1`.
+URL base: `https://api.emporacommerce.com/api`. Todas las rutas están versionadas bajo `v1`.
 
 :::tip Para sus propios scripts, use la API pública
 Las rutas de esta sección sirven al panel de Empora y necesitan el propio inicio de sesión del panel. Para leer sus

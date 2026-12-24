@@ -19,14 +19,14 @@ last_update:
 **Claude、ChatGPT、Claude Code、Cursor に、Empora のライセンスとストアの接続の管理を任せられます。** アシスタントはまず Empora に許可を求めます。ご自身がログインしてアクセスできる範囲を選ぶと、その後アシスタントは次の1つのアドレスを通じて動作します。
 
 ```text
-https://empora-api.aoneahsan.com/mcp
+https://api.emporacommerce.com/mcp
 ```
 
 これは MCP サーバーです。MCP は、これらのアシスタントが外部のサービスにアクセスするための標準的な方法です。アクセスできるのは [アクセスキー](./access-keys.md) と同じアカウントの4つの項目で、ストアにあるものには一切アクセスしません。
 
 ## 接続する {#connecting}
 
-同じ手順は、コピーできる上のアドレスとともに、アカウントの **設定 → [ほかのアプリ](https://empora.aoneahsan.com/dashboard/settings?tab=apps) → 接続したアシスタント** にもあります。
+同じ手順は、コピーできる上のアドレスとともに、アカウントの **設定 → [ほかのアプリ](https://emporacommerce.com/dashboard/settings?tab=apps) → 接続したアシスタント** にもあります。
 
 ### Claude {#claude}
 
@@ -45,7 +45,7 @@ https://empora-api.aoneahsan.com/mcp
 1. ターミナルで次を実行します。
 
    ```bash
-   claude mcp add --transport http empora https://empora-api.aoneahsan.com/mcp
+   claude mcp add --transport http empora https://api.emporacommerce.com/mcp
    ```
 
 2. Claude Code を起動し、`/mcp` と入力して **empora** を選び、ログインします。
@@ -56,7 +56,7 @@ https://empora-api.aoneahsan.com/mcp
 1. Cursor で **設定**、**MCP** の順に開き、新しいサーバーを追加します。開いたファイルに次を貼り付けます。
 
    ```json
-   { "mcpServers": { "empora": { "url": "https://empora-api.aoneahsan.com/mcp" } } }
+   { "mcpServers": { "empora": { "url": "https://api.emporacommerce.com/mcp" } } }
    ```
 
 2. ファイルを保存します。Cursor にログインボタン付きで Empora が表示されます。
@@ -96,7 +96,7 @@ https://empora-api.aoneahsan.com/mcp
 
 ## ストアの接続解除はご自身の承認を待ちます {#disconnecting-waits-for-your-yes}
 
-アシスタントにストアの接続解除を頼んでも、アシスタントにできるのは Empora への依頼だけです。Empora は `https://empora.aoneahsan.com/dashboard/confirm/…` へのリンクを返し、アシスタントがそれをご自身に渡します。ログインした状態でリンクを開き、なくなるものと残るものを読んでから、**接続を解除** または **接続を維持** を選びます。アシスタントが代わりにどちらかを押すことはできません。
+アシスタントにストアの接続解除を頼んでも、アシスタントにできるのは Empora への依頼だけです。Empora は `https://emporacommerce.com/dashboard/confirm/…` へのリンクを返し、アシスタントがそれをご自身に渡します。ログインした状態でリンクを開き、なくなるものと残るものを読んでから、**接続を解除** または **接続を維持** を選びます。アシスタントが代わりにどちらかを押すことはできません。
 
 リクエストの有効期間は10分で、それを過ぎると何も変更されないまま期限切れになります。承認待ちのリクエストは、ほかのアプリの上部にも「1件のリクエストが承認を待っています」と表示されます。なくなるものと残るものの一覧は、[削除はご自身の承認を待ちます](./api.md#removals-wait-for-you) にあります。
 
@@ -128,9 +128,9 @@ https://empora-api.aoneahsan.com/mcp
 | 認可 | `/oauth/authorize` での OAuth 2.1 認可コード。PKCE は `S256` のみ。パブリッククライアント |
 | トークン | `/oauth/token`：`authorization_code` と `refresh_token` のグラント。アクセストークンの有効期間は10分 |
 | クライアント登録 | `/oauth/register` での動的登録（RFC 7591）。登録だけでは何も許可されません |
-| リソース | `resource` は `https://empora-api.aoneahsan.com/mcp` である必要があります |
+| リソース | `resource` は `https://api.emporacommerce.com/mcp` である必要があります |
 | スコープ | [アクセスキー](./access-keys.md#what-each-tick-reaches) にある7つのスコープと、接続を維持するための `offline_access` |
 | ブラウザーのオリジン | `Origin` ヘッダーを含むリクエストは、`https://claude.ai`、`https://chatgpt.com`、`https://chat.openai.com` のいずれかから送られる必要があります。サーバー間の呼び出しでは、このヘッダーは送られません |
 | サイズ | リクエスト本文は最大 64 KB、ツールの結果は最大 32 KB |
 
-上のパスは、すべて `https://empora-api.aoneahsan.com` 上にあります。認可の応答には `iss` が含まれます（RFC 9207）。
+上のパスは、すべて `https://api.emporacommerce.com` 上にあります。認可の応答には `iss` が含まれます（RFC 9207）。

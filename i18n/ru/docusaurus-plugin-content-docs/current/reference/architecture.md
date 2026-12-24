@@ -23,7 +23,7 @@ flowchart LR
     Plugin["Плагин Empora\n(бесплатное ядро + премиум-модули)\nадминка на React"]
   end
   subgraph Cloud["Размещено у Empora"]
-    Web["Сайт и панель\nempora.aoneahsan.com"]
+    Web["Сайт и панель\nemporacommerce.com"]
     API["API бэкенда\nLaravel + Nova\nлицензии + оплата"]
   end
   Plugin -- "активация и проверка лицензии (HTTPS)" --> API
@@ -52,7 +52,7 @@ flowchart LR
 
 ## 2. Веб-приложение: сайт и панель {#2-the-marketing--dashboard-web-app}
 
-Приложение на **React 19 + Vite + TanStack Router** (`empora.aoneahsan.com`), на котором работают:
+Приложение на **React 19 + Vite + TanStack Router** (`emporacommerce.com`), на котором работают:
 
 - Маркетинговые страницы (главная, возможности, цены, список изменений).
 - Документация и юридические страницы.

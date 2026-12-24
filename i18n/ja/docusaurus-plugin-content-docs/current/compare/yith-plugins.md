@@ -11,7 +11,7 @@ keywords:
 
 1つの機能に特化した WooCommerce プラグインの大きなカタログで、それぞれ1年間のライセンスです。YITH Club のバンドルは、ベンダー自身の告知により新規顧客の受け付けを終了しています。
 
-**最終確認：2026-12-22。** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://empora.aoneahsan.com/compare/yith-plugins) にあります。
+**最終確認：2026-12-22。** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://emporacommerce.com/compare/yith-plugins) にあります。
 
 ## 相手側の価格 {#what-it-costs-there}
 

@@ -4,7 +4,7 @@ description: 现在可以通过访问密钥、Claude 和 ChatGPT 以及 Webhook 
 slug: other-apps-and-two-factor-2026-11-21
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-11-21
 ---

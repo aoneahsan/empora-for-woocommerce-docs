@@ -17,7 +17,7 @@ last_update:
 
 **Two-factor adds a code from your phone to every sign-in to your Empora account.** Google proves who you are; the
 code proves it is you signing in now. It is off unless you turn it on, and it is in your account under
-**Settings, [Security](https://empora.aoneahsan.com/dashboard/settings?tab=security)**.
+**Settings, [Security](https://emporacommerce.com/dashboard/settings?tab=security)**.
 
 Once it is on, Empora also asks for a code before it shows an [access key](./access-keys.md) or a
 [signing secret](./webhooks.md#adding-an-address) again, and the page for connecting an

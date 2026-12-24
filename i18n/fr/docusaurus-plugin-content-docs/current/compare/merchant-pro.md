@@ -10,7 +10,7 @@ keywords:
 
 Une extension de modules d’aThemes centrée sur la conversion, que son site décrit comme 45 outils WooCommerce ou plus dans une seule extension.
 
-**Dernière vérification le 2026-12-22.** <a href="https://athemes.com/merchant/" rel="noopener noreferrer nofollow" target="_blank">Vérifiez vous-même sur leur site</a>. Le tableau côte à côte se trouve sur le [site d’Empora](https://empora.aoneahsan.com/compare/merchant-pro).
+**Dernière vérification le 2026-12-22.** <a href="https://athemes.com/merchant/" rel="noopener noreferrer nofollow" target="_blank">Vérifiez vous-même sur leur site</a>. Le tableau côte à côte se trouve sur le [site d’Empora](https://emporacommerce.com/compare/merchant-pro).
 
 ## Ce que cela coûte chez eux {#what-it-costs-there}
 

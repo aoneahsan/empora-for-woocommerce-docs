@@ -19,14 +19,14 @@ last_update:
 **يمكن لـ Claude وChatGPT وClaude Code وCursor متابعة تراخيصك في Empora واتصالات متاجرك نيابةً عنك.** يطلب المساعد الإذن من Empora أولًا، وبعد تسجيل دخولك واختيار ما يمكنه الوصول إليه، يعمل عبر عنوان واحد:
 
 ```text
-https://empora-api.aoneahsan.com/mcp
+https://api.emporacommerce.com/mcp
 ```
 
 وهو خادم MCP، الطريقة المعيارية التي يصل بها هؤلاء المساعدون إلى الخدمات الخارجية. ويصل إلى الأجزاء الأربعة نفسها من حسابك التي يصل إليها [مفتاح الوصول](./access-keys.md)، ولا يصل إلى أي شيء في متجرك.
 
 ## الربط {#connecting}
 
-والخطوات نفسها، مع العنوان أعلاه جاهزًا للنسخ، موجودة في حسابك تحت **الإعدادات، ثم [التطبيقات الأخرى](https://empora.aoneahsan.com/dashboard/settings?tab=apps)، ثم المساعدون المتصلون**.
+والخطوات نفسها، مع العنوان أعلاه جاهزًا للنسخ، موجودة في حسابك تحت **الإعدادات، ثم [التطبيقات الأخرى](https://emporacommerce.com/dashboard/settings?tab=apps)، ثم المساعدون المتصلون**.
 
 ### Claude {#claude}
 
@@ -45,7 +45,7 @@ https://empora-api.aoneahsan.com/mcp
 1. يُشغَّل هذا في الطرفية:
 
    ```bash
-   claude mcp add --transport http empora https://empora-api.aoneahsan.com/mcp
+   claude mcp add --transport http empora https://api.emporacommerce.com/mcp
    ```
 
 2. يُشغَّل Claude Code، ويُكتب ⁦`/mcp`⁩، ويُختار **empora** لتسجيل الدخول.
@@ -56,7 +56,7 @@ https://empora-api.aoneahsan.com/mcp
 1. في Cursor، تُفتح **الإعدادات**، ثم **MCP**، ويُضاف خادم جديد. ويُلصق هذا في الملف الذي يفتحه:
 
    ```json
-   { "mcpServers": { "empora": { "url": "https://empora-api.aoneahsan.com/mcp" } } }
+   { "mcpServers": { "empora": { "url": "https://api.emporacommerce.com/mcp" } } }
    ```
 
 2. يُحفظ الملف، فيعرض Cursor منصة Empora مع زر لتسجيل الدخول.
@@ -96,7 +96,7 @@ https://empora-api.aoneahsan.com/mcp
 
 ## فصل المتجر ينتظر موافقتك {#disconnecting-waits-for-your-yes}
 
-حين يُطلب من مساعد فصل متجر، لا يملك إلا أن يطلب ذلك من Empora. فترد Empora برابط إلى ⁦`https://empora.aoneahsan.com/dashboard/confirm/…`⁩ يمرّره المساعد إليك. يُفتح الرابط مع تسجيل الدخول، وتُقرأ تفاصيل ما يُحذف وما يبقى، ثم يكون الاختيار بين **فصل** و**الإبقاء عليه متصلًا**. ولا يستطيع المساعد الضغط على أيٍّ منهما نيابةً عنك.
+حين يُطلب من مساعد فصل متجر، لا يملك إلا أن يطلب ذلك من Empora. فترد Empora برابط إلى ⁦`https://emporacommerce.com/dashboard/confirm/…`⁩ يمرّره المساعد إليك. يُفتح الرابط مع تسجيل الدخول، وتُقرأ تفاصيل ما يُحذف وما يبقى، ثم يكون الاختيار بين **فصل** و**الإبقاء عليه متصلًا**. ولا يستطيع المساعد الضغط على أيٍّ منهما نيابةً عنك.
 
 يدوم الطلب 10 دقائق، ثم تنتهي صلاحيته دون أن يتغيّر شيء. ويظهر الطلب المنتظر أيضًا أعلى صفحة التطبيقات الأخرى بعبارة «طلب واحد ينتظر موافقتك». والقائمة الكاملة لما يُحذف وما يبقى في [الإزالة تنتظر موافقتك](./api.md#removals-wait-for-you).
 
@@ -128,9 +128,9 @@ https://empora-api.aoneahsan.com/mcp
 | التفويض | رمز التفويض في OAuth 2.1 على ⁦`/oauth/authorize`⁩، وPKCE بـ `S256` فقط، والعملاء عامّون |
 | الرمز | ⁦`/oauth/token`⁩: منحتا `authorization_code` و`refresh_token`. وتدوم رموز الوصول 10 دقائق |
 | تسجيل العميل | التسجيل الديناميكي على ⁦`/oauth/register`⁩ (RFC 7591). والتسجيل لا يمنح شيئًا |
-| المورد | يجب أن تكون قيمة `resource` هي `https://empora-api.aoneahsan.com/mcp` |
+| المورد | يجب أن تكون قيمة `resource` هي `https://api.emporacommerce.com/mcp` |
 | النطاقات | النطاقات السبعة في [مفاتيح الوصول](./access-keys.md#what-each-tick-reaches)، إضافةً إلى `offline_access` للبقاء متصلًا |
 | أصول المتصفح | الطلب الذي يحمل ترويسة `Origin` يجب أن يأتي من `https://claude.ai` أو `https://chatgpt.com` أو `https://chat.openai.com`. أما الاستدعاءات بين الخوادم فلا ترسل هذه الترويسة |
 | الأحجام | محتوى طلب حتى 64 KB؛ ونتيجة أداة حتى 32 KB |
 
-كل المسارات أعلاه على `https://empora-api.aoneahsan.com`. ويحمل رد التفويض ⁦`iss`⁩ (RFC 9207).
+كل المسارات أعلاه على `https://api.emporacommerce.com`. ويحمل رد التفويض ⁦`iss`⁩ (RFC 9207).

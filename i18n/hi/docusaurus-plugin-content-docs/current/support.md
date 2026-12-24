@@ -27,8 +27,8 @@ import compatibility from '@site/src/data/compatibility.json';
 
 | आपको क्या चाहिए | कहां |
 |---|---|
-| कोई बग, सवाल, या किसी मॉड्यूल को कॉन्फ़िगर करने में मदद | [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support) |
-| पेड प्लान का इंतज़ाम | [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support) — [प्लान](/pricing) देखें |
+| कोई बग, सवाल, या किसी मॉड्यूल को कॉन्फ़िगर करने में मदद | [emporacommerce.com/support](https://emporacommerce.com/support) |
+| पेड प्लान का इंतज़ाम | [emporacommerce.com/support](https://emporacommerce.com/support) — [प्लान](/pricing) देखें |
 | डेवलपर के दूसरे काम से जुड़ी कोई भी बात | [aoneahsan.com](https://aoneahsan.com) |
 
 Empora अभी WordPress.org पर लिस्ट नहीं है, इसलिए वहां इसका कोई सपोर्ट फ़ोरम नहीं है। ऊपर दिया संपर्क फ़ॉर्म ही रास्ता है।

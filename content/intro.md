@@ -41,14 +41,14 @@ Empora is a small ecosystem, not just a plugin:
 | Surface | What it is |
 |---|---|
 | **WordPress plugin** | The store extension itself. Installs on any WooCommerce site. Contains the free core and all premium modules. |
-| **Marketing + dashboard site** | [empora.aoneahsan.com](https://empora.aoneahsan.com) — manage your licence and connected stores. |
+| **Marketing + dashboard site** | [emporacommerce.com](https://emporacommerce.com) — manage your licence and connected stores. |
 | **Backend API** | The licence service the plugin and dashboard talk to — activation, validation and entitlements. |
 
 You only ever install the **plugin**. The site and API are hosted services that the plugin and your account use behind the scenes.
 
 ## Buying a plan {#buying-a-plan}
 
-On [the product website](https://empora.aoneahsan.com/pricing), sign in with Google, open Billing, choose a paid
+On [the product website](https://emporacommerce.com/pricing), sign in with Google, open Billing, choose a paid
 plan and complete the secure Polar checkout. Your licence updates after payment is confirmed. The plans are real and
 the software enforces their limits. All 82 modules register and can be switched on in 1.0; which of them your
 licence unlocks is decided by your plan, and every one is listed in the [module reference](/modules/reference).

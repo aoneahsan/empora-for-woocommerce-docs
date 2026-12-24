@@ -19,7 +19,7 @@ import styles from './index.module.css';
 
 const MODULE_COUNT = moduleData.moduleCount;
 const FREE_COUNT = moduleData.modules.filter((module) => module.tier === 'free').length;
-const PRODUCT_URL = 'https://empora.aoneahsan.com';
+const PRODUCT_URL = 'https://emporacommerce.com';
 
 /** The questions on the page, word for word, as FAQPage data. */
 const FAQ_DATA = {

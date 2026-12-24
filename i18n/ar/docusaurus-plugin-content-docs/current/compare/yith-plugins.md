@@ -11,7 +11,7 @@ keywords:
 
 كتالوج كبير من إضافات WooCommerce أحادية المهمة، لكلٍّ منها ترخيص سنوي؛ وحزمة YITH Club مغلقة أمام العملاء الجدد بإعلان المزوّد نفسه.
 
-**آخر تحقق في 2026-12-22.** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/yith-plugins).
+**آخر تحقق في 2026-12-22.** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://emporacommerce.com/compare/yith-plugins).
 
 ## التكلفة لديهم {#what-it-costs-there}
 

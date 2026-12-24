@@ -30,8 +30,8 @@ Most reports are resolved faster if you check three things first. They take abou
 
 | What you need | Where |
 |---|---|
-| A bug, a question, or help configuring a module | [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support) |
-| Arranging a paid plan | [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support) — see [Plans](/pricing) |
+| A bug, a question, or help configuring a module | [emporacommerce.com/support](https://emporacommerce.com/support) |
+| Arranging a paid plan | [emporacommerce.com/support](https://emporacommerce.com/support) — see [Plans](/pricing) |
 | Anything about the author's other work | [aoneahsan.com](https://aoneahsan.com) |
 
 Empora is not yet listed on WordPress.org, so there is no WordPress.org support forum for it. The contact form

@@ -15,7 +15,7 @@ import { productPath, type ProductCard } from '@site/src/data/ecosystem';
 import styles from './sitemap.module.css';
 
 /** The root files every language shares (llms.txt and robots.txt describe the whole site, in English). */
-const SITE_URL = 'https://empora-docs.aoneahsan.com';
+const SITE_URL = 'https://docs.emporacommerce.com';
 
 /**
  * The human-readable sitemap: every public page on this site, grouped, searchable,

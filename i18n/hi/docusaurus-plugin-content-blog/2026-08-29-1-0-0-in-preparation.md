@@ -4,7 +4,7 @@ description: "Empora for WooCommerce 1.0.0 अभी रिलीज़ नह�
 slug: 1-0-0-in-preparation
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-08-29
 ---
@@ -35,4 +35,4 @@ WordPress 6.6 या उससे नया, WooCommerce 8.0 या उससे
 
 ## सब्सक्राइब करना {#subscribing}
 
-यह बदलाव सूची एक [RSS फ़ीड](https://empora-docs.aoneahsan.com/changelog/rss.xml) प्रकाशित करती है। बार-बार लौटकर देखे बिना रिलीज़ नोट्स चाहिए, तो उसे सब्सक्राइब करें।
+यह बदलाव सूची एक [RSS फ़ीड](https://docs.emporacommerce.com/changelog/rss.xml) प्रकाशित करती है। बार-बार लौटकर देखे बिना रिलीज़ नोट्स चाहिए, तो उसे सब्सक्राइब करें।

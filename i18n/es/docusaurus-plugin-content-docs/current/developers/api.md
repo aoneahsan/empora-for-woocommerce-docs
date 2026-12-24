@@ -21,14 +21,14 @@ tiendas, y hace dos cambios: desactivar un sitio y cambiar el nombre de una cone
 pedir, y luego espera su confirmación en Empora. Su dirección es:
 
 ```text
-https://empora-api.aoneahsan.com/api/v1
+https://api.emporacommerce.com/api/v1
 ```
 
 Cada ruta de abajo responde en JSON y solo accede a la cuenta a la que pertenece la clave. Un registro de la cuenta de
 otra persona responde `404`, nunca `403`, así que una clave ni siquiera puede saber que existe.
 
-La descripción legible por máquina es [`/api/v1/openapi.json`](https://empora-api.aoneahsan.com/api/v1/openapi.json)
-(OpenAPI 3.1, también en [Markdown](https://empora-api.aoneahsan.com/api/v1/openapi.md)). No necesita clave, y se genera
+La descripción legible por máquina es [`/api/v1/openapi.json`](https://api.emporacommerce.com/api/v1/openapi.json)
+(OpenAPI 3.1, también en [Markdown](https://api.emporacommerce.com/api/v1/openapi.md)). No necesita clave, y se genera
 a partir de la misma lista que las rutas, así que una ruta de esta página que no aparezca ahí es un error de esta página.
 
 ## Cómo autenticar las solicitudes {#signing-requests}
@@ -38,7 +38,7 @@ Envíe una [clave de acceso](./access-keys.md) como token bearer:
 ```bash
 export EMPORA_KEY='em_pat_…'
 
-curl -s https://empora-api.aoneahsan.com/api/v1/licences \
+curl -s https://api.emporacommerce.com/api/v1/licences \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -108,7 +108,7 @@ Las listas muestran primero lo más reciente, 20 por página. Pida hasta 50 con 
 la última página.
 
 ```bash
-curl -s "https://empora-api.aoneahsan.com/api/v1/sites?limit=50&cursor=$NEXT" \
+curl -s "https://api.emporacommerce.com/api/v1/sites?limit=50&cursor=$NEXT" \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -145,7 +145,7 @@ Requiere **Licencias, Leer** (`licences:read`).
 Sus licencias, de la más reciente a la más antigua.
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/licences \
+curl -s https://api.emporacommerce.com/api/v1/licences \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -184,7 +184,7 @@ Dónde están activadas sus licencias, del sitio más reciente al más antiguo. 
 sitios de una licencia.
 
 ```bash
-curl -s "https://empora-api.aoneahsan.com/api/v1/sites?licence_id=4182" \
+curl -s "https://api.emporacommerce.com/api/v1/sites?licence_id=4182" \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -219,7 +219,7 @@ Requiere **Sitios, Desactivar un sitio** (`sites:write`). Libera el lugar del si
 Los datos propios de la tienda no se tocan.
 
 ```bash
-curl -s -X POST https://empora-api.aoneahsan.com/api/v1/sites/9031/deactivate \
+curl -s -X POST https://api.emporacommerce.com/api/v1/sites/9031/deactivate \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -233,7 +233,7 @@ misma respuesta.
 Requiere **Plan y facturación, Leer** (`plan:read`).
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/plan \
+curl -s https://api.emporacommerce.com/api/v1/plan \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -262,7 +262,7 @@ Para leer se necesita **Conexiones de tiendas, Leer** (`stores:read`).
 Las tiendas conectadas a su panel, de la más reciente a la más antigua.
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/stores \
+curl -s https://api.emporacommerce.com/api/v1/stores \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -300,7 +300,7 @@ Requiere **Conexiones de tiendas, Cambiar el nombre de una conexión** (`stores:
 Empora; la tienda en sí no se toca.
 
 ```bash
-curl -s -X PATCH https://empora-api.aoneahsan.com/api/v1/stores/311 \
+curl -s -X PATCH https://api.emporacommerce.com/api/v1/stores/311 \
   -H "Authorization: Bearer $EMPORA_KEY" \
   -H "Content-Type: application/json" \
   -d '{"name": "Harbour Tea, wholesale"}'
@@ -314,7 +314,7 @@ Requiere **Conexiones de tiendas, Desconectar una tienda** (`stores:delete`). Es
 responde `202` con un enlace para usted:
 
 ```bash
-curl -s -X DELETE https://empora-api.aoneahsan.com/api/v1/stores/311 \
+curl -s -X DELETE https://api.emporacommerce.com/api/v1/stores/311 \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -331,7 +331,7 @@ curl -s -X DELETE https://empora-api.aoneahsan.com/api/v1/stores/311 \
       "url": "https://shop.example.com",
       "connected_at": "2026-03-14T16:41:09+00:00"
     },
-    "confirm_url": "https://empora.aoneahsan.com/dashboard/confirm/rq_4hx9t2mk7qv3bn8wz6pc1jfd",
+    "confirm_url": "https://emporacommerce.com/dashboard/confirm/rq_4hx9t2mk7qv3bn8wz6pc1jfd",
     "expires_at": "2026-11-21T09:24:03+00:00",
     "note": "Nothing happens unless you say yes here."
   }

@@ -10,7 +10,7 @@ keywords:
 
 Una suite de pago, embudos y automatización de marketing para WooCommerce, vendida en planes anuales según la cantidad de sitios.
 
-**Última comprobación: 2026-12-22.** <a href="https://funnelkit.com/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en el sitio de FunnelKit</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://empora.aoneahsan.com/compare/funnelkit).
+**Última comprobación: 2026-12-22.** <a href="https://funnelkit.com/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en el sitio de FunnelKit</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://emporacommerce.com/compare/funnelkit).
 
 ## Cuánto cuesta FunnelKit {#what-it-costs-there}
 

@@ -5,7 +5,7 @@ description: ایک سطر والی ٹور کی پیشکش اب ہر ڈیوائ�
 slug: tour-hints-follow-your-account-2026-10-28
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-10-28
 ---
@@ -23,7 +23,7 @@ date: 2026-10-28
 ## Empora کیسے کام کرتی ہے، ہوم پیج سے {#how-empora-works-from-the-home-page}
 
 ہوم پیج پر اب **شروع کریں** اور **خصوصیات دیکھیں** کے بعد ایک تیسرا بٹن ہے: **دیکھیں Empora کیسے کام کرتی ہے**۔ یہ
-[Empora کیسے کام کرتی ہے](https://empora.aoneahsan.com/how-empora-works) کھولتا ہے، یعنی سائن اِن سے پہلے اکاؤنٹ کی
+[Empora کیسے کام کرتی ہے](https://emporacommerce.com/how-empora-works) کھولتا ہے، یعنی سائن اِن سے پہلے اکاؤنٹ کی
 چھ اسکرینیں، ایک ایک قدم کر کے۔
 
 تفصیل: [آپ کا Empora اکاؤنٹ اور صفحات کے ٹورز](/getting-started/your-empora-account)۔

@@ -11,7 +11,7 @@ keywords:
 
 O caminho oficial: cada tarefa é uma extensão paga separada do marketplace do WooCommerce, cada uma com a própria licença anual.
 
-**Última conferência em 2026-12-22.** <a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">Confira o site deles você mesmo</a>. A tabela lado a lado está no [site do Empora](https://empora.aoneahsan.com/compare/woocommerce-marketplace-extensions).
+**Última conferência em 2026-12-22.** <a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">Confira o site deles você mesmo</a>. A tabela lado a lado está no [site do Empora](https://emporacommerce.com/compare/woocommerce-marketplace-extensions).
 
 ## Quanto custa lá {#what-it-costs-there}
 

@@ -48,10 +48,10 @@ updates again.
 ## How does anyone know a deployment holds a licence? {#how-does-anyone-know-a-deployment-holds-a-licence}
 
 Each deployment serves a small licence file and carries its key. Anyone can check either on the
-[verify page](https://empora.aoneahsan.com/verify-license).
+[verify page](https://emporacommerce.com/verify-license).
 
 ## Where are the full terms? {#where-are-the-full-terms}
 
-The plain-words version is the [licence terms page](https://empora.aoneahsan.com/white-label/license-terms); the
+The plain-words version is the [licence terms page](https://emporacommerce.com/white-label/license-terms); the
 full text, payments included, is section 15 of the
-[Terms of Service](https://empora.aoneahsan.com/terms#white-label-licences-and-buyouts).
+[Terms of Service](https://emporacommerce.com/terms#white-label-licences-and-buyouts).

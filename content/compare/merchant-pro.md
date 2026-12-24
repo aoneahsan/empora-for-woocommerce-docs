@@ -10,7 +10,7 @@ keywords:
 
 A conversion-focused module plugin from aThemes, described on its site as 45 or more WooCommerce tools in one plugin.
 
-**Last checked 2026-12-22.** <a href="https://athemes.com/merchant/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/merchant-pro).
+**Last checked 2026-12-22.** <a href="https://athemes.com/merchant/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://emporacommerce.com/compare/merchant-pro).
 
 ## What it costs there {#what-it-costs-there}
 

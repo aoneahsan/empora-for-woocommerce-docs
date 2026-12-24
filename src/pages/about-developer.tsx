@@ -306,7 +306,7 @@ export default function AboutDeveloper(): ReactNode {
                   </Link>
                 ),
                 contact: (
-                  <Link href="https://empora.aoneahsan.com/contact">
+                  <Link href="https://emporacommerce.com/contact">
                     {translate({ id: 'aboutDeveloper.contact.contact', message: 'contact page' })}
                     <NewTab />
                   </Link>

@@ -13,7 +13,7 @@ sidebar_position: 5
 # Borradores con IA en su cuenta de Empora
 
 **Borradores con IA** es una página de su cuenta de Empora, en
-[empora.aoneahsan.com/dashboard/ai](https://empora.aoneahsan.com/dashboard/ai), justo después de Tiendas. Redacte la
+[emporacommerce.com/dashboard/ai](https://emporacommerce.com/dashboard/ai), justo después de Tiendas. Redacte la
 descripción de un producto o pregunte cómo funcionan los ajustes de un módulo. Usted lee cada palabra antes de que vaya
 a cualquier parte.
 
@@ -42,7 +42,7 @@ Edge o Safari. También puede escribir.
 **Este mes** muestra cuántos borradores le quedan en su plan y cuándo vuelven a empezar. El nivel que aparece al lado
 indica cómo se escriben los borradores: **Spark** (rápido y eficiente), **Pulse** (razonamiento más preciso) o
 **Surge** (el análisis más profundo). Cuando se agotan los borradores de este mes, o si los borradores con IA no forman
-parte de su plan, la página enlaza a la [página de precios](https://empora.aoneahsan.com/pricing), que muestra cuántos
+parte de su plan, la página enlaza a la [página de precios](https://emporacommerce.com/pricing), que muestra cuántos
 borradores al mes ofrece cada plan.
 
 ## Su texto {#your-text}

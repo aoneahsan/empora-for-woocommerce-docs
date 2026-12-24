@@ -20,8 +20,8 @@ sidebar_position: 99
 
 ## Le produit {#the-product}
 
-- Produit et tableau de bord : [empora.aoneahsan.com](https://empora.aoneahsan.com)
-- Documentation : [empora-docs.aoneahsan.com](https://empora-docs.aoneahsan.com)
+- Produit et tableau de bord : [emporacommerce.com](https://emporacommerce.com)
+- Documentation : [docs.emporacommerce.com](https://docs.emporacommerce.com)
 - Cette documentation (code source) : [github.com/aoneahsan/empora-for-woocommerce-docs](https://github.com/aoneahsan/empora-for-woocommerce-docs)
 
 ## Soutenir le projet {#support-the-work}

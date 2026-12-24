@@ -29,9 +29,9 @@ import compatibility from '@site/src/data/compatibility.json';
 
 | 消息 | 原因 | 解决方法 |
 |---|---|---|
-| 许可证密钥无效 | 输入有误或账户不对 | 从[您的控制面板](https://empora.aoneahsan.com/dashboard/license)重新复制。 |
+| 许可证密钥无效 | 输入有误或账户不对 | 从[您的控制面板](https://emporacommerce.com/dashboard/license)重新复制。 |
 | 已达到许可证上限 | 所有网站名额都已用完 | 停用一个不用的网站，或升级套餐。 |
-| 请求失败/超时 | 服务器无法连接到许可证 API | 允许向 `empora-api.aoneahsan.com` 发出 HTTPS 请求。 |
+| 请求失败/超时 | 服务器无法连接到许可证 API | 允许向 `api.emporacommerce.com` 发出 HTTPS 请求。 |
 
 另见[激活许可证](/getting-started/activating-your-license)。
 
@@ -59,4 +59,4 @@ import compatibility from '@site/src/data/compatibility.json';
 ## 还是没解决？ {#still-stuck}
 
 - 所有套餐（包括免费套餐）的支持：[支持与联系](/support)。
-- 高级版支持与联系：[empora.aoneahsan.com/support](https://empora.aoneahsan.com/support)。
+- 高级版支持与联系：[emporacommerce.com/support](https://emporacommerce.com/support)。

@@ -29,9 +29,9 @@ import compatibility from '@site/src/data/compatibility.json';
 
 | الرسالة | السبب | الحل |
 |---|---|---|
-| مفتاح ترخيص غير صالح | خطأ في الكتابة، أو حساب آخر | إعادة نسخه من [لوحة التحكم](https://empora.aoneahsan.com/dashboard/license). |
+| مفتاح ترخيص غير صالح | خطأ في الكتابة، أو حساب آخر | إعادة نسخه من [لوحة التحكم](https://emporacommerce.com/dashboard/license). |
 | بلغ الترخيص حد المواقع | كل أماكن المواقع مستخدمة | إلغاء تفعيل موقع غير مستخدم، أو ترقية الخطة. |
-| فشل الطلب / انتهت المهلة | الخادم لا يصل إلى واجهة API للتراخيص | السماح باتصالات HTTPS الصادرة إلى `empora-api.aoneahsan.com`. |
+| فشل الطلب / انتهت المهلة | الخادم لا يصل إلى واجهة API للتراخيص | السماح باتصالات HTTPS الصادرة إلى `api.emporacommerce.com`. |
 
 يُرجى الرجوع إلى [تفعيل ترخيصك](/getting-started/activating-your-license).
 
@@ -59,4 +59,4 @@ import compatibility from '@site/src/data/compatibility.json';
 ## ما زالت المشكلة قائمة؟ {#still-stuck}
 
 - الدعم لكل الخطط، والمجانية منها: [الدعم والتواصل](/support).
-- الدعم المميز والتواصل: [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support).
+- الدعم المميز والتواصل: [emporacommerce.com/support](https://emporacommerce.com/support).

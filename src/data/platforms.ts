@@ -22,8 +22,8 @@ export interface Platform {
 }
 
 export const PLATFORMS: readonly Platform[] = [
-  {id: 'web', name: 'Empora dashboard', href: 'https://empora.aoneahsan.com', primary: true, verified: '2026-11-20', entity: 'Empora dashboard', category: 'BusinessApplication'},
-  {id: 'docs', name: 'Documentation', href: 'https://empora-docs.aoneahsan.com', verified: '2026-11-20', entity: 'Empora documentation', category: 'ReferenceApplication'},
+  {id: 'web', name: 'Empora dashboard', href: 'https://emporacommerce.com', primary: true, verified: '2026-11-20', entity: 'Empora dashboard', category: 'BusinessApplication'},
+  {id: 'docs', name: 'Documentation', href: 'https://docs.emporacommerce.com', verified: '2026-11-20', entity: 'Empora documentation', category: 'ReferenceApplication'},
 ];
 
 /** This site is the docs surface. */

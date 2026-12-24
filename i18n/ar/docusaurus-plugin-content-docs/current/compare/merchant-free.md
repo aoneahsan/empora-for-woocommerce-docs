@@ -11,7 +11,7 @@ keywords:
 
 الخيار المجاني في هذا الجدول: Merchant من aThemes، فيها 16 وحدة دون تكلفة، ومنشورة على WordPress.org.
 
-**آخر تحقق في 2026-12-22.** <a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/merchant-free).
+**آخر تحقق في 2026-12-22.** <a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://emporacommerce.com/compare/merchant-free).
 
 ## التكلفة لديهم {#what-it-costs-there}
 

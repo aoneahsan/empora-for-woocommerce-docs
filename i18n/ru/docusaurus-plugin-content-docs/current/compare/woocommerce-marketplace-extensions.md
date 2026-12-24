@@ -11,7 +11,7 @@ keywords:
 
 Официальный путь: каждая задача — отдельное платное расширение из маркетплейса WooCommerce, у каждого своя годовая лицензия.
 
-**Проверено 2026-12-22.** <a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/woocommerce-marketplace-extensions).
+**Проверено 2026-12-22.** <a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://emporacommerce.com/compare/woocommerce-marketplace-extensions).
 
 ## Сколько это стоит у них {#what-it-costs-there}
 

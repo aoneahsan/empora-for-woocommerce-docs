@@ -19,14 +19,14 @@ last_update:
 **Claude、ChatGPT、Claude Code 和 Cursor 可以替您打理 Empora 许可证和商店连接**。助手会先向 Empora 请求授权，您登录后选择它可以访问的内容，之后它就通过一个地址工作：
 
 ```text
-https://empora-api.aoneahsan.com/mcp
+https://api.emporacommerce.com/mcp
 ```
 
 这是一个 MCP 服务器，也就是这些助手访问外部服务的标准方式。它能访问的账户部分与[访问密钥](./access-keys.md)相同，都是那四个部分，而且接触不到您商店上的任何内容。
 
 ## 连接 {#connecting}
 
-同样的步骤，连同可供复制的上述地址，也在您账户的**设置** → [**其他应用**](https://empora.aoneahsan.com/dashboard/settings?tab=apps) → **已连接的助手**中。
+同样的步骤，连同可供复制的上述地址，也在您账户的**设置** → [**其他应用**](https://emporacommerce.com/dashboard/settings?tab=apps) → **已连接的助手**中。
 
 ### Claude {#claude}
 
@@ -45,7 +45,7 @@ https://empora-api.aoneahsan.com/mcp
 1. 在终端中运行：
 
    ```bash
-   claude mcp add --transport http empora https://empora-api.aoneahsan.com/mcp
+   claude mcp add --transport http empora https://api.emporacommerce.com/mcp
    ```
 
 2. 启动 Claude Code，输入 `/mcp` 并选择 **empora** 进行登录。
@@ -56,7 +56,7 @@ https://empora-api.aoneahsan.com/mcp
 1. 在 Cursor 中打开**设置**，然后打开 **MCP**，添加新的服务器。把下面的内容粘贴到它打开的文件中：
 
    ```json
-   { "mcpServers": { "empora": { "url": "https://empora-api.aoneahsan.com/mcp" } } }
+   { "mcpServers": { "empora": { "url": "https://api.emporacommerce.com/mcp" } } }
    ```
 
 2. 保存文件。Cursor 会显示 Empora 和一个登录按钮。
@@ -96,7 +96,7 @@ https://empora-api.aoneahsan.com/mcp
 
 ## 断开商店连接要等您同意 {#disconnecting-waits-for-your-yes}
 
-当您让助手断开某个商店的连接时，它只能向 Empora 提出申请。Empora 会回复一个指向 `https://empora.aoneahsan.com/dashboard/confirm/…` 的链接，由助手转交给您。请在登录状态下打开它，查看哪些内容会被移除、哪些会保留，然后选择**断开连接**或**保持连接**。助手无法替您点击其中任何一个按钮。
+当您让助手断开某个商店的连接时，它只能向 Empora 提出申请。Empora 会回复一个指向 `https://emporacommerce.com/dashboard/confirm/…` 的链接，由助手转交给您。请在登录状态下打开它，查看哪些内容会被移除、哪些会保留，然后选择**断开连接**或**保持连接**。助手无法替您点击其中任何一个按钮。
 
 请求的有效期为 10 分钟，过期后不会有任何变化。等待中的请求也会显示在“其他应用”的顶部，显示为“有一个请求在等待您同意”。哪些内容会被移除、哪些会保留的完整列表，见[删除操作要等您同意](./api.md#removals-wait-for-you)。
 
@@ -128,9 +128,9 @@ Free 套餐允许 3 个助手连接，Starter、Professional 和 Business 套餐
 | 授权 | 在 `/oauth/authorize` 使用 OAuth 2.1 授权码流程，仅支持 PKCE `S256`，面向公共客户端 |
 | 令牌 | `/oauth/token`：支持 `authorization_code` 和 `refresh_token` 授权类型。访问令牌的有效期为 10 分钟 |
 | 客户端注册 | 在 `/oauth/register` 动态注册（RFC 7591）。注册本身不授予任何权限 |
-| 资源 | `resource` 必须为 `https://empora-api.aoneahsan.com/mcp` |
+| 资源 | `resource` 必须为 `https://api.emporacommerce.com/mcp` |
 | 权限范围 | [访问密钥](./access-keys.md#what-each-tick-reaches)中的七个权限范围，另加用于保持连接的 `offline_access` |
 | 浏览器来源 | 带有 `Origin` 请求头的请求必须来自 `https://claude.ai`、`https://chatgpt.com` 或 `https://chat.openai.com`。服务器之间的调用不发送该请求头 |
 | 大小 | 请求正文最大 64 KB；工具结果最大 32 KB |
 
-以上所有路径都位于 `https://empora-api.aoneahsan.com`。授权响应带有 `iss`（RFC 9207）。
+以上所有路径都位于 `https://api.emporacommerce.com`。授权响应带有 `iss`（RFC 9207）。

@@ -10,7 +10,7 @@ keywords:
 
 A plugin vendor that sells subscriptions, gift cards, points, wallets, RMA and upsell funnels as separate Pro plugins and groups them into offer bundles.
 
-**Last checked 2026-12-22.** <a href="https://wpswings.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/wpswings-bundle).
+**Last checked 2026-12-22.** <a href="https://wpswings.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://emporacommerce.com/compare/wpswings-bundle).
 
 ## What it costs there {#what-it-costs-there}
 

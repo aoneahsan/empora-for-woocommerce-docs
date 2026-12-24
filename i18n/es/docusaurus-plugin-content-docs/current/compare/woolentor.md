@@ -10,7 +10,7 @@ keywords:
 
 Un plugin de módulos y constructor de páginas para WooCommerce con un nivel gratuito y un nivel Pro vendido según la cantidad de sitios.
 
-**Última comprobación: 2026-12-22.** <a href="https://woolentor.com/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en el sitio de WooLentor</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://empora.aoneahsan.com/compare/woolentor).
+**Última comprobación: 2026-12-22.** <a href="https://woolentor.com/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en el sitio de WooLentor</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://emporacommerce.com/compare/woolentor).
 
 ## Cuánto cuesta WooLentor (ShopLentor) {#what-it-costs-there}
 

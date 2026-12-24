@@ -23,7 +23,7 @@ flowchart LR
     Plugin["Empora plugin\n(free core + premium modules)\nReact admin"]
   end
   subgraph Cloud["Hosted by Empora"]
-    Web["Marketing + dashboard\nempora.aoneahsan.com"]
+    Web["Marketing + dashboard\nemporacommerce.com"]
     API["Backend API\nLaravel + Nova\nlicense + billing"]
   end
   Plugin -- "license activate / validate (HTTPS)" --> API
@@ -52,7 +52,7 @@ The admin UI is a **React** application (built with Vite) embedded in the WordPr
 
 ## 2. The marketing + dashboard web app {#2-the-marketing--dashboard-web-app}
 
-A **React 19 + Vite + TanStack Router** application (`empora.aoneahsan.com`) that serves:
+A **React 19 + Vite + TanStack Router** application (`emporacommerce.com`) that serves:
 
 - Marketing pages (home, features, pricing, changelog).
 - Documentation and legal pages.

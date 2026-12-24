@@ -16,10 +16,10 @@ last_update:
 # Clés d’accès
 
 **Une clé d’accès permet à l’un de vos scripts d’appeler l’[API Empora](./api.md) en votre nom, uniquement pour les parties que vous cochez.**
-Elle commence par `em_pat_`, ne fonctionne qu’avec l’API à l’adresse `https://empora-api.aoneahsan.com/api/v1`, et ce
+Elle commence par `em_pat_`, ne fonctionne qu’avec l’API à l’adresse `https://api.emporacommerce.com/api/v1`, et ce
 n’est pas votre clé de licence : la clé de licence va dans l’extension de votre boutique, une clé d’accès jamais.
 
-Vous gérez les clés dans votre compte, sous **Paramètres, [Autres applications](https://empora.aoneahsan.com/dashboard/settings?tab=apps), Clés d’accès**.
+Vous gérez les clés dans votre compte, sous **Paramètres, [Autres applications](https://emporacommerce.com/dashboard/settings?tab=apps), Clés d’accès**.
 
 ## Créer une clé {#making-a-key}
 
@@ -93,7 +93,7 @@ suivant. Supprimer une clé ne change rien d’autre sur votre compte.
 rapport aux limites de votre formule. N’importe quelle clé peut l’appeler, quoi qu’on lui ait donné.
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/account \
+curl -s https://api.emporacommerce.com/api/v1/account \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 

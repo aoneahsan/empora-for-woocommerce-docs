@@ -11,7 +11,7 @@ keywords:
 
 Themeisle 出品的店面功能插件，提供心愿单、比较表、快速查看、色板、商品标签页和公告栏，按年销售。
 
-**最后核对：2026-12-22**。<a href="https://themeisle.com/plugins/sparks-for-woocommerce/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://empora.aoneahsan.com/compare/sparks-for-woocommerce)。
+**最后核对：2026-12-22**。<a href="https://themeisle.com/plugins/sparks-for-woocommerce/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://emporacommerce.com/compare/sparks-for-woocommerce)。
 
 ## Sparks for WooCommerce (Themeisle) 的价格 {#what-it-costs-there}
 

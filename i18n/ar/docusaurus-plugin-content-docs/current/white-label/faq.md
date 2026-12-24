@@ -46,10 +46,10 @@ keywords:
 ## كيف يعرف أي شخص أن النسخة المنشورة تحمل ترخيصًا؟ {#how-does-anyone-know-a-deployment-holds-a-licence}
 
 كل نسخة منشورة تقدّم ملف ترخيص صغيرًا وتحمل مفتاحها، ويمكن لأي شخص التحقق من أيٍّ منهما في
-[صفحة التحقق](https://empora.aoneahsan.com/verify-license).
+[صفحة التحقق](https://emporacommerce.com/verify-license).
 
 ## أين الشروط الكاملة؟ {#where-are-the-full-terms}
 
-النسخة المكتوبة بكلمات واضحة هي [صفحة شروط الترخيص](https://empora.aoneahsan.com/white-label/license-terms)، والنص
+النسخة المكتوبة بكلمات واضحة هي [صفحة شروط الترخيص](https://emporacommerce.com/white-label/license-terms)، والنص
 الكامل، بما فيه المدفوعات، هو القسم 15 من
-[شروط الخدمة](https://empora.aoneahsan.com/terms#white-label-licences-and-buyouts).
+[شروط الخدمة](https://emporacommerce.com/terms#white-label-licences-and-buyouts).

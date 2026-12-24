@@ -4,7 +4,7 @@ description: "Reach your Empora account from access keys, Claude, ChatGPT and we
 slug: other-apps-and-two-factor-2026-11-21
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-11-21
 ---

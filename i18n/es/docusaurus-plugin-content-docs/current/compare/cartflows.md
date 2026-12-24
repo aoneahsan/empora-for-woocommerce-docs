@@ -10,7 +10,7 @@ keywords:
 
 Un creador de embudos para WooCommerce cuyo plan superior agrega un plugin de carritos abandonados, carrito y cupones.
 
-**Última comprobación: 2026-12-22.** <a href="https://cartflows.com/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en el sitio de CartFlows</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://empora.aoneahsan.com/compare/cartflows).
+**Última comprobación: 2026-12-22.** <a href="https://cartflows.com/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en el sitio de CartFlows</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://emporacommerce.com/compare/cartflows).
 
 ## Cuánto cuesta CartFlows {#what-it-costs-there}
 

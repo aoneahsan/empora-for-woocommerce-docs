@@ -10,7 +10,7 @@ keywords:
 
 A checkout, funnel and marketing-automation suite for WooCommerce, sold as yearly plans by site count.
 
-**Last checked 2026-12-22.** <a href="https://funnelkit.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/funnelkit).
+**Last checked 2026-12-22.** <a href="https://funnelkit.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://emporacommerce.com/compare/funnelkit).
 
 ## What it costs there {#what-it-costs-there}
 

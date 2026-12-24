@@ -5,7 +5,7 @@ description: "ओवरव्यू, लाइसेंस, स्टोर, ब
 slug: page-tours-and-how-empora-works-2026-10-27
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-10-27
 last_update:
@@ -22,6 +22,6 @@ last_update:
 
 ## Empora कैसे काम करता है {#how-empora-works}
 
-[Empora कैसे काम करता है](https://empora.aoneahsan.com/how-empora-works) साइन इन से पहले ही खाते की छह स्क्रीन, एक-एक चरण में दिखाता है। यह **अपना डैशबोर्ड खोलें** पर खत्म होता है।
+[Empora कैसे काम करता है](https://emporacommerce.com/how-empora-works) साइन इन से पहले ही खाते की छह स्क्रीन, एक-एक चरण में दिखाता है। यह **अपना डैशबोर्ड खोलें** पर खत्म होता है।
 
 ब्योरा: [आपका Empora खाता और पेज टूर](/getting-started/your-empora-account)।

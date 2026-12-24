@@ -48,10 +48,10 @@ keywords:
 ## Как узнать, что у развёртывания есть лицензия? {#how-does-anyone-know-a-deployment-holds-a-licence}
 
 Каждое развёртывание отдаёт небольшой файл лицензии и содержит её ключ. Любой может проверить то или другое на
-[странице проверки](https://empora.aoneahsan.com/verify-license).
+[странице проверки](https://emporacommerce.com/verify-license).
 
 ## Где полные условия? {#where-are-the-full-terms}
 
-Версия простыми словами — на [странице условий лицензии](https://empora.aoneahsan.com/white-label/license-terms); полный
+Версия простыми словами — на [странице условий лицензии](https://emporacommerce.com/white-label/license-terms); полный
 текст, включая порядок оплаты, — в разделе 15
-[Условий использования](https://empora.aoneahsan.com/terms#white-label-licences-and-buyouts).
+[Условий использования](https://emporacommerce.com/terms#white-label-licences-and-buyouts).

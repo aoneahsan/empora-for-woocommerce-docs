@@ -31,8 +31,8 @@ minuto:
 
 | Lo que necesita | Dónde |
 |---|---|
-| Un error, una pregunta o ayuda para configurar un módulo | [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support) |
-| Contratar un plan de pago | [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support); vea [Planes](/pricing) |
+| Un error, una pregunta o ayuda para configurar un módulo | [emporacommerce.com/support](https://emporacommerce.com/support) |
+| Contratar un plan de pago | [emporacommerce.com/support](https://emporacommerce.com/support); vea [Planes](/pricing) |
 | Cualquier cosa sobre el resto del trabajo del autor | [aoneahsan.com](https://aoneahsan.com) |
 
 Empora todavía no aparece en WordPress.org, así que no tiene un foro de soporte en WordPress.org. El formulario de

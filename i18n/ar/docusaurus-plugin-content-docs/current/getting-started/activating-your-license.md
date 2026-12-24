@@ -18,7 +18,7 @@ import PlanTable from '@site/src/components/PlanTable';
 
 ## من أين تأتي التراخيص {#where-licenses-come-from}
 
-تُشترى الخطة من موقع المنتج: [empora.aoneahsan.com/pricing](https://empora.aoneahsan.com/pricing). تعرض صفحة الأسعار الخطط الحالية وما تتضمنه كل خطة. وبعد الشراء، يظهر مفتاح ترخيصك في [حسابك](https://empora.aoneahsan.com/dashboard/license).
+تُشترى الخطة من موقع المنتج: [emporacommerce.com/pricing](https://emporacommerce.com/pricing). تعرض صفحة الأسعار الخطط الحالية وما تتضمنه كل خطة. وبعد الشراء، يظهر مفتاح ترخيصك في [حسابك](https://emporacommerce.com/dashboard/license).
 
 <PlanTable />
 
@@ -55,7 +55,7 @@ import PlanTable from '@site/src/components/PlanTable';
 يمكنك ربط ترخيص بعدة مواقع حتى حد الخطة. ولتحرير مكان:
 
 - **من WordPress:** **Empora، ثم الخطة، ثم إلغاء تفعيل الترخيص** على الموقع المراد تحريره.
-- **من حسابك:** في [empora.aoneahsan.com/dashboard/license](https://empora.aoneahsan.com/dashboard/license)، إلغاء تفعيل الموقع من قائمة المواقع المرتبطة.
+- **من حسابك:** في [emporacommerce.com/dashboard/license](https://emporacommerce.com/dashboard/license)، إلغاء تفعيل الموقع من قائمة المواقع المرتبطة.
 
 ## حل مشكلات التفعيل {#troubleshooting-activation}
 

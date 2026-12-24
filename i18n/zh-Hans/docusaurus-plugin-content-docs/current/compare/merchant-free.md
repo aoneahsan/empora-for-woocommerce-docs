@@ -11,7 +11,7 @@ keywords:
 
 本表中的免费选项，即 aThemes 的 Merchant，免费提供 16 个模块，已在 WordPress.org 上架。
 
-**最后核对：2026-12-22**。<a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://empora.aoneahsan.com/compare/merchant-free)。
+**最后核对：2026-12-22**。<a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://emporacommerce.com/compare/merchant-free)。
 
 ## Merchant（免费，WordPress.org）的价格 {#what-it-costs-there}
 

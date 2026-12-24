@@ -38,4 +38,4 @@ Empora for WooCommerce, собранный под вашим именем. Ва�
 
 Домен, аккаунты в магазинах приложений и любые платные сервисы, которые вы решите подключить, оплачиваете вы.
 
-Части и их цены — на [странице цен](https://empora.aoneahsan.com/white-label/pricing).
+Части и их цены — на [странице цен](https://emporacommerce.com/white-label/pricing).

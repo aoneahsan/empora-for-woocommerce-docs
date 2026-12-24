@@ -21,14 +21,14 @@ last_update:
 پھر Empora پر آپ کی ہاں کا انتظار کرتی ہے۔ یہ اس پتے پر ہے:
 
 ```text
-https://empora-api.aoneahsan.com/api/v1
+https://api.emporacommerce.com/api/v1
 ```
 
 نیچے کا ہر روٹ JSON میں جواب دیتا ہے اور صرف اسی اکاؤنٹ تک پہنچتا ہے جس کی کلید ہو۔ کسی اور کے اکاؤنٹ کی قطار پر جواب
 `404` آتا ہے، کبھی `403` نہیں، تاکہ کلید کو یہ تک پتا نہ چلے کہ وہ قطار موجود ہے۔
 
-مشین کے پڑھنے کے قابل تفصیل ⁦[`/api/v1/openapi.json`](https://empora-api.aoneahsan.com/api/v1/openapi.json)⁩ ہے
-(OpenAPI 3.1، اور [Markdown](https://empora-api.aoneahsan.com/api/v1/openapi.md) میں بھی)۔ اس کے لیے کسی کلید کی ضرورت
+مشین کے پڑھنے کے قابل تفصیل ⁦[`/api/v1/openapi.json`](https://api.emporacommerce.com/api/v1/openapi.json)⁩ ہے
+(OpenAPI 3.1، اور [Markdown](https://api.emporacommerce.com/api/v1/openapi.md) میں بھی)۔ اس کے لیے کسی کلید کی ضرورت
 نہیں، اور یہ اسی فہرست سے بنتی ہے جس سے روٹس بنتے ہیں، اس لیے اس صفحے کا جو روٹ وہاں نہ ہو، وہ اس صفحے کی غلطی ہے۔
 
 ## درخواستوں کے ساتھ کلید بھیجنا {#signing-requests}
@@ -38,7 +38,7 @@ https://empora-api.aoneahsan.com/api/v1
 ```bash
 export EMPORA_KEY='em_pat_…'
 
-curl -s https://empora-api.aoneahsan.com/api/v1/licences \
+curl -s https://api.emporacommerce.com/api/v1/licences \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -106,7 +106,7 @@ API صرف کلیدیں قبول کرتی ہے۔ ڈیش بورڈ میں آپ ک�
 ایک اسٹرنگ ہو تو اگلے صفحے کے لیے اسے `cursor` کے طور پر واپس بھیجیں؛ جب یہ `null` ہو تو آپ کے پاس آخری صفحہ ہے۔
 
 ```bash
-curl -s "https://empora-api.aoneahsan.com/api/v1/sites?limit=50&cursor=$NEXT" \
+curl -s "https://api.emporacommerce.com/api/v1/sites?limit=50&cursor=$NEXT" \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -144,7 +144,7 @@ curl -s "https://empora-api.aoneahsan.com/api/v1/sites?limit=50&cursor=$NEXT" \
 آپ کے لائسنس، نئے سے پرانے کی ترتیب میں۔
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/licences \
+curl -s https://api.emporacommerce.com/api/v1/licences \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -183,7 +183,7 @@ curl -s https://empora-api.aoneahsan.com/api/v1/licences \
 آپ کے لائسنس کہاں فعال ہیں، نئے سے پرانے کی ترتیب میں۔ صرف ایک لائسنس کی سائٹس کے لیے `licence_id` شامل کریں۔
 
 ```bash
-curl -s "https://empora-api.aoneahsan.com/api/v1/sites?licence_id=4182" \
+curl -s "https://api.emporacommerce.com/api/v1/sites?licence_id=4182" \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -217,7 +217,7 @@ curl -s "https://empora-api.aoneahsan.com/api/v1/sites?licence_id=4182" \
 نہ کیا جائے۔ اسٹور کے اپنے ڈیٹا کو ہاتھ نہیں لگایا جاتا۔
 
 ```bash
-curl -s -X POST https://empora-api.aoneahsan.com/api/v1/sites/9031/deactivate \
+curl -s -X POST https://api.emporacommerce.com/api/v1/sites/9031/deactivate \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -231,7 +231,7 @@ curl -s -X POST https://empora-api.aoneahsan.com/api/v1/sites/9031/deactivate \
 اس کے لیے **پلان اور بلنگ، پڑھنا** (`plan:read`) چاہیے۔
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/plan \
+curl -s https://api.emporacommerce.com/api/v1/plan \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -261,7 +261,7 @@ curl -s https://empora-api.aoneahsan.com/api/v1/plan \
 آپ کے ڈیش بورڈ سے جڑے اسٹورز، نئے سے پرانے کی ترتیب میں۔
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/stores \
+curl -s https://api.emporacommerce.com/api/v1/stores \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -299,7 +299,7 @@ curl -s https://empora-api.aoneahsan.com/api/v1/stores \
 نہیں لگایا جاتا۔
 
 ```bash
-curl -s -X PATCH https://empora-api.aoneahsan.com/api/v1/stores/311 \
+curl -s -X PATCH https://api.emporacommerce.com/api/v1/stores/311 \
   -H "Authorization: Bearer $EMPORA_KEY" \
   -H "Content-Type: application/json" \
   -d '{"name": "Harbour Tea, wholesale"}'
@@ -313,7 +313,7 @@ curl -s -X PATCH https://empora-api.aoneahsan.com/api/v1/stores/311 \
 جواب میں `202` کے ساتھ آپ کے لیے ایک لنک دیتا ہے:
 
 ```bash
-curl -s -X DELETE https://empora-api.aoneahsan.com/api/v1/stores/311 \
+curl -s -X DELETE https://api.emporacommerce.com/api/v1/stores/311 \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -330,7 +330,7 @@ curl -s -X DELETE https://empora-api.aoneahsan.com/api/v1/stores/311 \
       "url": "https://shop.example.com",
       "connected_at": "2026-03-14T16:41:09+00:00"
     },
-    "confirm_url": "https://empora.aoneahsan.com/dashboard/confirm/rq_4hx9t2mk7qv3bn8wz6pc1jfd",
+    "confirm_url": "https://emporacommerce.com/dashboard/confirm/rq_4hx9t2mk7qv3bn8wz6pc1jfd",
     "expires_at": "2026-11-21T09:24:03+00:00",
     "note": "Nothing happens unless you say yes here."
   }

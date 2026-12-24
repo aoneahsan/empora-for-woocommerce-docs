@@ -12,7 +12,7 @@ sidebar_position: 5
 
 # Privacy & Data Handling
 
-This page mirrors the plugin's own Privacy Policy disclosure (the canonical version ships inside the plugin `readme.txt` and at [empora.aoneahsan.com/privacy](https://empora.aoneahsan.com/privacy)). The principle: **your store data stays on your site** unless you actively enable an integration that sends it somewhere.
+This page mirrors the plugin's own Privacy Policy disclosure (the canonical version ships inside the plugin `readme.txt` and at [emporacommerce.com/privacy](https://emporacommerce.com/privacy)). The principle: **your store data stays on your site** unless you actively enable an integration that sends it somewhere.
 
 The policies were read against the code on 6 November 2026 and corrected. The release note lists
 [what the plugin sends and what it never did](/changelog/update-screen-and-corrected-policies-2026-11-06).
@@ -23,7 +23,7 @@ Customer personal data, order details, your product catalogue, and store setting
 
 ## 1. Licence activation & validation (premium only) {#1-license-activation--validation-premium-only}
 
-- **Endpoint:** `https://empora-api.aoneahsan.com`
+- **Endpoint:** `https://api.emporacommerce.com`
 - **When:** only when an admin activates a licence under **Empora → Plan** and on scheduled re-validations.
 - **Data sent:** licence key, site URL, site name, WordPress version, WooCommerce version, PHP version, plugin version.
 - **Why:** to verify the licence and determine which premium modules this site may enable.
@@ -36,10 +36,10 @@ plugin sends no file to us or to a storage service.
 
 ### The website's white-label and verify pages {#the-websites-white-label-and-verify-pages}
 
-This is the website, not the plugin. The [white-label pages](https://empora.aoneahsan.com/white-label) and the
-[verify page](https://empora.aoneahsan.com/verify-license) fetch prices, quotes and licence checks from our licence
+This is the website, not the plugin. The [white-label pages](https://emporacommerce.com/white-label) and the
+[verify page](https://emporacommerce.com/verify-license) fetch prices, quotes and licence checks from our licence
 service in your browser, so your IP address and those requests reach that service; starting a checkout opens our
-payment page with the transfer details, and you pay by Wise bank transfer. The website's [Privacy Policy](https://empora.aoneahsan.com/privacy) (section 2.6) lists what
+payment page with the transfer details, and you pay by Wise bank transfer. The website's [Privacy Policy](https://emporacommerce.com/privacy) (section 2.6) lists what
 a white-label buyer's order keeps.
 
 ## 3. Per-module third-party integrations (off by default) {#3-per-module-third-party-integrations-off-by-default}
@@ -78,7 +78,7 @@ None exists until you add it, and removing it stops it at once.
 
 ## Canonical sources {#canonical-sources}
 
-- Plugin Privacy Policy: bundled in `readme.txt` and at [empora.aoneahsan.com/privacy](https://empora.aoneahsan.com/privacy).
+- Plugin Privacy Policy: bundled in `readme.txt` and at [emporacommerce.com/privacy](https://emporacommerce.com/privacy).
 - Author privacy policy: [zaions.com/privacy](https://zaions.com/privacy).
 
 ## Related {#related}

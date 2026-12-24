@@ -19,7 +19,7 @@ last_update:
 
 **Las herramientas que usted conecte pueden acceder a su cuenta de Empora:** un script o una hoja de cálculo con una clave
 de acceso, un asistente como Claude o ChatGPT, o un servidor suyo que se entera de cada cambio mediante un webhook. Las
-tres se configuran desde su cuenta, en **Ajustes, [Otras aplicaciones](https://empora.aoneahsan.com/dashboard/settings?tab=apps)**,
+tres se configuran desde su cuenta, en **Ajustes, [Otras aplicaciones](https://emporacommerce.com/dashboard/settings?tab=apps)**,
 y están en todos los planes, Free incluido.
 
 Cada una accede solo a las partes que usted marque, y solo a su propia cuenta. Ninguna accede a su tienda en sí: sus
@@ -68,10 +68,10 @@ a una tabla no le llega a nadie hasta que alguien la incluya a propósito en esa
 
 | Qué | Dirección |
 |---|---|
-| La API | `https://empora-api.aoneahsan.com/api/v1` |
-| Su descripción OpenAPI | [`/api/v1/openapi.json`](https://empora-api.aoneahsan.com/api/v1/openapi.json), también en [Markdown](https://empora-api.aoneahsan.com/api/v1/openapi.md) |
-| La dirección para asistentes (MCP) | `https://empora-api.aoneahsan.com/mcp` |
-| Dónde se configura todo | [Ajustes, Otras aplicaciones](https://empora.aoneahsan.com/dashboard/settings?tab=apps) y [Ajustes, Seguridad](https://empora.aoneahsan.com/dashboard/settings?tab=security) |
+| La API | `https://api.emporacommerce.com/api/v1` |
+| Su descripción OpenAPI | [`/api/v1/openapi.json`](https://api.emporacommerce.com/api/v1/openapi.json), también en [Markdown](https://api.emporacommerce.com/api/v1/openapi.md) |
+| La dirección para asistentes (MCP) | `https://api.emporacommerce.com/mcp` |
+| Dónde se configura todo | [Ajustes, Otras aplicaciones](https://emporacommerce.com/dashboard/settings?tab=apps) y [Ajustes, Seguridad](https://emporacommerce.com/dashboard/settings?tab=security) |
 
 El archivo OpenAPI se genera a partir de la misma lista con la que el servidor registra sus rutas, así que los dos no
 pueden contradecirse. No necesita clave.
@@ -100,7 +100,7 @@ cualquiera de los dos, Empora le pide que confirme antes de continuar.
 
 ## Esta no es la API REST del plugin {#not-the-plugin-api}
 
-Todo lo de esta sección se comunica con su **cuenta de Empora** en `empora-api.aoneahsan.com`. El plugin de WordPress de
+Todo lo de esta sección se comunica con su **cuenta de Empora** en `api.emporacommerce.com`. El plugin de WordPress de
 su tienda tiene sus propias rutas internas en `/wp-json/aiowc/v1`, que sirven a sus pantallas de administración y no
 están pensadas para uso externo. Se describen en [API REST](../reference/rest-api.md).
 

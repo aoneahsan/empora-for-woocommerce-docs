@@ -17,7 +17,7 @@ last_update:
 
 **La verificación en dos pasos agrega un código de su teléfono a cada inicio de sesión en su cuenta de Empora.** Google
 demuestra quién es usted; el código demuestra que es usted quien inicia sesión ahora. Está desactivada salvo que usted la
-active, y se encuentra en su cuenta, en **Ajustes, [Seguridad](https://empora.aoneahsan.com/dashboard/settings?tab=security)**.
+active, y se encuentra en su cuenta, en **Ajustes, [Seguridad](https://emporacommerce.com/dashboard/settings?tab=security)**.
 
 Una vez activada, Empora también pide un código antes de volver a mostrar una [clave de acceso](./access-keys.md) o un
 [secreto de firma](./webhooks.md#adding-an-address), y la página para conectar un

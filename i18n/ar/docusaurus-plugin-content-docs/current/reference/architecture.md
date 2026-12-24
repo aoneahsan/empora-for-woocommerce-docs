@@ -23,7 +23,7 @@ flowchart LR
     Plugin["إضافة Empora\n(النواة المجانية + الوحدات المميزة)\nلوحة إدارة بـReact"]
   end
   subgraph Cloud["مستضاف لدى Empora"]
-    Web["الموقع ولوحة التحكم\nempora.aoneahsan.com"]
+    Web["الموقع ولوحة التحكم\nemporacommerce.com"]
     API["واجهة API الخلفية\nLaravel + Nova\nالتراخيص + الفوترة"]
   end
   Plugin -- "تفعيل الترخيص / التحقق منه (HTTPS)" --> API
@@ -52,7 +52,7 @@ flowchart LR
 
 ## 2. تطبيق الويب للموقع التعريفي ولوحة التحكم {#2-the-marketing--dashboard-web-app}
 
-تطبيق **React 19 + Vite + TanStack Router** (`empora.aoneahsan.com`) يقدّم:
+تطبيق **React 19 + Vite + TanStack Router** (`emporacommerce.com`) يقدّم:
 
 - الصفحات التعريفية (الرئيسية، والميزات، والأسعار، وسجل التغييرات).
 - صفحات الوثائق والصفحات القانونية.

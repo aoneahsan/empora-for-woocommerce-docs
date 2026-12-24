@@ -11,7 +11,7 @@ keywords:
 
 公式の方法です。機能ごとに WooCommerce マーケットプレイスの有料拡張機能を1つずつ購入し、それぞれに年間ライセンスがあります。
 
-**最終確認：2026-12-22。** <a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://empora.aoneahsan.com/compare/woocommerce-marketplace-extensions) にあります。
+**最終確認：2026-12-22。** <a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://emporacommerce.com/compare/woocommerce-marketplace-extensions) にあります。
 
 ## 相手側の価格 {#what-it-costs-there}
 

@@ -16,7 +16,7 @@ keywords:
 
 A white-label licence means we run Empora for you with your name, logo and colours on it. You offer it to your
 own merchants; we host it, deploy it and keep it updated. This section explains what that covers. Prices are not
-repeated here: the [pricing page](https://empora.aoneahsan.com/white-label/pricing) reads them from our licence
+repeated here: the [pricing page](https://emporacommerce.com/white-label/pricing) reads them from our licence
 service, and it is the figure you pay. Payment is by Wise bank transfer; we confirm the transfer and email
 your licence key.
 
@@ -26,7 +26,7 @@ your licence key.
   brand, and two parts together cost less than the two apart.
 - **The buyout.** Exclusive. You receive the private source code of the dashboard and its backend, and we stop
   selling Empora to anyone else. You then pay us a 7% royalty on the gross revenue Empora earns, for as long as
-  it earns. Details: [the buyout](https://empora.aoneahsan.com/white-label/buyout).
+  it earns. Details: [the buyout](https://emporacommerce.com/white-label/buyout).
 
 ## What stays GPL {#what-stays-gpl}
 
@@ -44,4 +44,4 @@ logo. A buyout does not sell the plugin a second time; you receive it with the r
 - [Questions buyers ask](./faq.md)
 
 Changes made only for you are custom work, quoted on their own:
-[ask about custom work](https://empora.aoneahsan.com/white-label/custom-work).
+[ask about custom work](https://emporacommerce.com/white-label/custom-work).

@@ -10,7 +10,7 @@ keywords:
 
 Давний плагин «всё в одном» с бесплатным ядром на WordPress.org и тарифом Elite, в котором, по словам разработчика, 140 модулей и больше.
 
-**Проверено 2026-12-22.** <a href="https://booster.io/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/booster-for-woocommerce).
+**Проверено 2026-12-22.** <a href="https://booster.io/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://emporacommerce.com/compare/booster-for-woocommerce).
 
 ## Сколько это стоит у них {#what-it-costs-there}
 

@@ -4,7 +4,7 @@ description: Las cuentas gratuitas pueden descargar el plugin desde el panel, la
 slug: plugin-download-and-corrected-pages-2026-11-07
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-11-07
 ---

@@ -10,7 +10,7 @@ keywords:
 
 लंबे समय से चल रहा ऑल-इन-वन प्लगइन, जिसका फ़्री कोर WordPress.org पर है और एक Elite टियर है जिसमें विक्रेता 140 या ज़्यादा मॉड्यूल गिनता है।
 
-**आखिरी जांच 2026-12-22।** <a href="https://booster.io/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://empora.aoneahsan.com/compare/booster-for-woocommerce) पर है।
+**आखिरी जांच 2026-12-22।** <a href="https://booster.io/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://emporacommerce.com/compare/booster-for-woocommerce) पर है।
 
 ## वहां कितना खर्च आता है {#what-it-costs-there}
 

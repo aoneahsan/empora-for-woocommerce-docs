@@ -21,14 +21,14 @@ loja, e faz duas alterações: desativar um site e renomear uma conexão.** Desc
 espera o seu sim no Empora. Ela fica em:
 
 ```text
-https://empora-api.aoneahsan.com/api/v1
+https://api.emporacommerce.com/api/v1
 ```
 
 Todas as rotas abaixo respondem em JSON e só acessam a conta a que a chave pertence. Um registro na conta de outra
 pessoa responde `404`, nunca `403`, então uma chave não consegue nem descobrir que ele existe.
 
-A descrição legível por máquina é [`/api/v1/openapi.json`](https://empora-api.aoneahsan.com/api/v1/openapi.json)
-(OpenAPI 3.1, também em [Markdown](https://empora-api.aoneahsan.com/api/v1/openapi.md)). Ela não precisa de chave e é
+A descrição legível por máquina é [`/api/v1/openapi.json`](https://api.emporacommerce.com/api/v1/openapi.json)
+(OpenAPI 3.1, também em [Markdown](https://api.emporacommerce.com/api/v1/openapi.md)). Ela não precisa de chave e é
 gerada a partir da mesma lista que as rotas, então uma rota desta página que não esteja lá é um erro desta página.
 
 ## Autenticar as requisições {#signing-requests}
@@ -38,7 +38,7 @@ Envie uma [chave de acesso](./access-keys.md) como token bearer:
 ```bash
 export EMPORA_KEY='em_pat_…'
 
-curl -s https://empora-api.aoneahsan.com/api/v1/licences \
+curl -s https://api.emporacommerce.com/api/v1/licences \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -107,7 +107,7 @@ As listas vêm das mais recentes para as mais antigas, 20 por página. Peça at�
 for uma string, envie-o de volta como `cursor` para a próxima página; quando for `null`, você está na última página.
 
 ```bash
-curl -s "https://empora-api.aoneahsan.com/api/v1/sites?limit=50&cursor=$NEXT" \
+curl -s "https://api.emporacommerce.com/api/v1/sites?limit=50&cursor=$NEXT" \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -144,7 +144,7 @@ Precisa de **Licenças, Leitura** (`licences:read`).
 As suas licenças, das mais recentes para as mais antigas.
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/licences \
+curl -s https://api.emporacommerce.com/api/v1/licences \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -183,7 +183,7 @@ Onde as suas licenças estão ativadas, das mais recentes para as mais antigas. 
 sites de uma licença.
 
 ```bash
-curl -s "https://empora-api.aoneahsan.com/api/v1/sites?licence_id=4182" \
+curl -s "https://api.emporacommerce.com/api/v1/sites?licence_id=4182" \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -218,7 +218,7 @@ painel. O plugin nesse site para de validar com esta licença até ser ativado d
 estão.
 
 ```bash
-curl -s -X POST https://empora-api.aoneahsan.com/api/v1/sites/9031/deactivate \
+curl -s -X POST https://api.emporacommerce.com/api/v1/sites/9031/deactivate \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -232,7 +232,7 @@ resposta.
 Precisa de **Plano e cobrança, Leitura** (`plan:read`).
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/plan \
+curl -s https://api.emporacommerce.com/api/v1/plan \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -261,7 +261,7 @@ A leitura precisa de **Conexões de loja, Leitura** (`stores:read`).
 As lojas conectadas ao seu painel, das mais recentes para as mais antigas.
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/stores \
+curl -s https://api.emporacommerce.com/api/v1/stores \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -299,7 +299,7 @@ Precisa de **Conexões de loja, Renomear uma conexão** (`stores:write`). Só o 
 em si.
 
 ```bash
-curl -s -X PATCH https://empora-api.aoneahsan.com/api/v1/stores/311 \
+curl -s -X PATCH https://api.emporacommerce.com/api/v1/stores/311 \
   -H "Authorization: Bearer $EMPORA_KEY" \
   -H "Content-Type: application/json" \
   -d '{"name": "Harbour Tea, wholesale"}'
@@ -313,7 +313,7 @@ Precisa de **Conexões de loja, Desconectar uma loja** (`stores:delete`). Isto n
 pedido e responde `202` com um link para você:
 
 ```bash
-curl -s -X DELETE https://empora-api.aoneahsan.com/api/v1/stores/311 \
+curl -s -X DELETE https://api.emporacommerce.com/api/v1/stores/311 \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -330,7 +330,7 @@ curl -s -X DELETE https://empora-api.aoneahsan.com/api/v1/stores/311 \
       "url": "https://shop.example.com",
       "connected_at": "2026-03-14T16:41:09+00:00"
     },
-    "confirm_url": "https://empora.aoneahsan.com/dashboard/confirm/rq_4hx9t2mk7qv3bn8wz6pc1jfd",
+    "confirm_url": "https://emporacommerce.com/dashboard/confirm/rq_4hx9t2mk7qv3bn8wz6pc1jfd",
     "expires_at": "2026-11-21T09:24:03+00:00",
     "note": "Nothing happens unless you say yes here."
   }

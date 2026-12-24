@@ -1,7 +1,7 @@
 ---
 id: your-empora-account
 title: Your Empora Account and Page Tours
-description: What each page of your Empora account at empora.aoneahsan.com does, and how the page tours and the How Empora works walkthrough show you around.
+description: What each page of your Empora account at emporacommerce.com does, and how the page tours and the How Empora works walkthrough show you around.
 keywords:
   - empora account
   - empora dashboard
@@ -12,13 +12,13 @@ sidebar_position: 4
 
 # Your Empora Account and Page Tours
 
-Your Empora account at [empora.aoneahsan.com](https://empora.aoneahsan.com/dashboard) holds your licences,
+Your Empora account at [emporacommerce.com](https://emporacommerce.com/dashboard) holds your licences,
 downloads, connected stores, billing and settings. You sign in with Google.
 
 ## See it before you sign in {#see-it-before-you-sign-in}
 
 On the home page, **See how Empora works** sits beside **Get started** and **Explore features**.
-[How Empora works](https://empora.aoneahsan.com/how-empora-works) shows six screens of the account, one step
+[How Empora works](https://emporacommerce.com/how-empora-works) shows six screens of the account, one step
 at a time. Use the numbered dots, **Previous** and **Next**, the arrow keys, or swipe on a phone. Each step has
 its own address (`?step=3`), so you can share a single step.
 

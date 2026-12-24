@@ -10,7 +10,7 @@ keywords:
 
 Uma suíte de pagamento, funis e automação de marketing para WooCommerce, vendida em planos anuais por quantidade de sites.
 
-**Última conferência em 2026-12-22.** <a href="https://funnelkit.com/" rel="noopener noreferrer nofollow" target="_blank">Confira o site deles você mesmo</a>. A tabela lado a lado está no [site do Empora](https://empora.aoneahsan.com/compare/funnelkit).
+**Última conferência em 2026-12-22.** <a href="https://funnelkit.com/" rel="noopener noreferrer nofollow" target="_blank">Confira o site deles você mesmo</a>. A tabela lado a lado está no [site do Empora](https://emporacommerce.com/compare/funnelkit).
 
 ## Quanto custa lá {#what-it-costs-there}
 

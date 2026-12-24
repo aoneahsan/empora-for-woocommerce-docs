@@ -1426,7 +1426,7 @@
     "message": "Votre compte, dans le navigateur"
   },
   "home.fits.account.body": {
-    "message": "C’est dans votre compte, sur empora.aoneahsan.com, que vous vous connectez, téléchargez le ZIP, choisissez ou changez de formule, copiez les clés de licence, libérez un site et reliez des boutiques à la Vue d’ensemble. C’est le même compte sur un ordinateur et sur un téléphone."
+    "message": "C’est dans votre compte, sur emporacommerce.com, que vous vous connectez, téléchargez le ZIP, choisissez ou changez de formule, copiez les clés de licence, libérez un site et reliez des boutiques à la Vue d’ensemble. C’est le même compte sur un ordinateur et sur un téléphone."
   },
   "home.fits.account.more": {
     "message": "Votre compte Empora"
@@ -1612,7 +1612,7 @@
     "message": "La clé de licence ne se connecte pas"
   },
   "home.map.licence.body": {
-    "message": "Le message dit laquelle de ces trois choses est en cause. Clé de licence non valide : une faute de frappe ou la clé d’un autre compte ; recopiez-la depuis le vôtre. Limite de la licence atteinte : tous les sites de la formule sont pris ; libérez-en un ou passez à une formule supérieure. Échec de la requête ou délai dépassé : votre serveur n’arrive pas à joindre empora-api.aoneahsan.com en HTTPS, ce que votre hébergeur peut autoriser."
+    "message": "Le message dit laquelle de ces trois choses est en cause. Clé de licence non valide : une faute de frappe ou la clé d’un autre compte ; recopiez-la depuis le vôtre. Limite de la licence atteinte : tous les sites de la formule sont pris ; libérez-en un ou passez à une formule supérieure. Échec de la requête ou délai dépassé : votre serveur n’arrive pas à joindre api.emporacommerce.com en HTTPS, ce que votre hébergeur peut autoriser."
   },
   "home.map.licence.more": {
     "message": "Les messages de licence et leurs solutions"

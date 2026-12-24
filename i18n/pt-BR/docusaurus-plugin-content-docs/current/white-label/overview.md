@@ -16,7 +16,7 @@ keywords:
 
 Uma licença white-label significa que nós rodamos o Empora para você, com o seu nome, o seu logo e as suas cores. Você o
 oferece aos seus próprios lojistas; nós hospedamos, implantamos e mantemos tudo atualizado. Esta seção explica o que isso
-cobre. Os preços não se repetem aqui: a [página de preços](https://empora.aoneahsan.com/white-label/pricing) lê os valores
+cobre. Os preços não se repetem aqui: a [página de preços](https://emporacommerce.com/white-label/pricing) lê os valores
 do nosso serviço de licenças, e é esse o valor que você paga. O pagamento é feito por transferência bancária pela Wise;
 nós confirmamos a transferência e mandamos a sua chave de licença por e-mail.
 
@@ -25,7 +25,7 @@ nós confirmamos a transferência e mandamos a sua chave de licença por e-mail.
 - **Uma licença.** Não exclusiva: podemos licenciar o Empora para outras pessoas também. Você escolhe as partes que quer com a sua marca, e duas partes juntas custam menos do que as duas separadas.
 - **A compra total.** Exclusiva. Você recebe o código-fonte privado do painel e do backend dele, e nós paramos de vender o
   Empora para qualquer outra pessoa. A partir daí, você nos paga royalties de 7% sobre a receita bruta que o Empora gerar,
-  enquanto ele gerar receita. Detalhes: [a compra total](https://empora.aoneahsan.com/white-label/buyout).
+  enquanto ele gerar receita. Detalhes: [a compra total](https://emporacommerce.com/white-label/buyout).
 
 ## O que continua GPL {#what-stays-gpl}
 
@@ -43,4 +43,4 @@ total não vende o plugin uma segunda vez; você o recebe junto com o resto, sob
 - [Perguntas que os compradores fazem](./faq.md)
 
 As mudanças feitas só para você são trabalho sob medida, com orçamento à parte:
-[pedir trabalho sob medida](https://empora.aoneahsan.com/white-label/custom-work).
+[pedir trabalho sob medida](https://emporacommerce.com/white-label/custom-work).

@@ -27,7 +27,7 @@ import PlanTable from '@site/src/components/PlanTable';
 
 ## どのようなライセンスプランがありますか？ {#what-license-plans-are-available}
 
-現在のプラン、価格、モジュール、サイト数の上限は [料金ページ](https://empora.aoneahsan.com/pricing) に載っています。
+現在のプラン、価格、モジュール、サイト数の上限は [料金ページ](https://emporacommerce.com/pricing) に載っています。
 
 <PlanTable />
 

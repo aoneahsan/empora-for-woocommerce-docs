@@ -21,8 +21,8 @@ sidebar_position: 99
 
 ## پروڈکٹ {#the-product}
 
-- پروڈکٹ اور ڈیش بورڈ: [empora.aoneahsan.com](https://empora.aoneahsan.com)
-- دستاویزات: [empora-docs.aoneahsan.com](https://empora-docs.aoneahsan.com)
+- پروڈکٹ اور ڈیش بورڈ: [emporacommerce.com](https://emporacommerce.com)
+- دستاویزات: [docs.emporacommerce.com](https://docs.emporacommerce.com)
 - یہ دستاویزات (سورس): [github.com/aoneahsan/empora-for-woocommerce-docs](https://github.com/aoneahsan/empora-for-woocommerce-docs)
 
 ## کام میں ساتھ دیں {#support-the-work}

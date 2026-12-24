@@ -10,7 +10,7 @@ keywords:
 
 aThemes 出品、以提升转化为目标的模块化插件，其网站称一款插件包含 45 个以上的 WooCommerce 工具。
 
-**最后核对：2026-12-22**。<a href="https://athemes.com/merchant/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://empora.aoneahsan.com/compare/merchant-pro)。
+**最后核对：2026-12-22**。<a href="https://athemes.com/merchant/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://emporacommerce.com/compare/merchant-pro)。
 
 ## Merchant Pro (aThemes) 的价格 {#what-it-costs-there}
 

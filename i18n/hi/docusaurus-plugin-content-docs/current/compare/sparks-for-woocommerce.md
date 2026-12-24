@@ -11,7 +11,7 @@ keywords:
 
 Themeisle का स्टोरफ़्रंट फ़ीचर वाला प्लगइन: विशलिस्ट, तुलना तालिका, क्विक व्यू, स्वॉच, प्रोडक्ट टैब और घोषणा बार, सालाना बिकता है।
 
-**आखिरी जांच 2026-12-22।** <a href="https://themeisle.com/plugins/sparks-for-woocommerce/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://empora.aoneahsan.com/compare/sparks-for-woocommerce) पर है।
+**आखिरी जांच 2026-12-22।** <a href="https://themeisle.com/plugins/sparks-for-woocommerce/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://emporacommerce.com/compare/sparks-for-woocommerce) पर है।
 
 ## वहां कितना खर्च आता है {#what-it-costs-there}
 

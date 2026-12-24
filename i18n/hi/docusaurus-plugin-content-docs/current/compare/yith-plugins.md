@@ -11,7 +11,7 @@ keywords:
 
 एक-एक काम वाले WooCommerce प्लगइन का बड़ा कैटलॉग, हर एक का एक साल का लाइसेंस; विक्रेता की अपनी घोषणा के अनुसार YITH Club बंडल नए ग्राहकों के लिए बंद है।
 
-**आखिरी जांच 2026-12-22।** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://empora.aoneahsan.com/compare/yith-plugins) पर है।
+**आखिरी जांच 2026-12-22।** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://emporacommerce.com/compare/yith-plugins) पर है।
 
 ## वहां कितना खर्च आता है {#what-it-costs-there}
 

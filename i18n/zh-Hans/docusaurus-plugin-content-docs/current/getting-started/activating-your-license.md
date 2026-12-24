@@ -18,7 +18,7 @@ import PlanTable from '@site/src/components/PlanTable';
 
 ## 许可证从哪里来 {#where-licenses-come-from}
 
-在产品网站上购买套餐：[empora.aoneahsan.com/pricing](https://empora.aoneahsan.com/pricing)。价格页面列出了当前的套餐以及每个套餐包含的内容。购买之后，您的许可证密钥会显示在[您的账户](https://empora.aoneahsan.com/dashboard/license)中。
+在产品网站上购买套餐：[emporacommerce.com/pricing](https://emporacommerce.com/pricing)。价格页面列出了当前的套餐以及每个套餐包含的内容。购买之后，您的许可证密钥会显示在[您的账户](https://emporacommerce.com/dashboard/license)中。
 
 <PlanTable />
 
@@ -55,7 +55,7 @@ import PlanTable from '@site/src/components/PlanTable';
 一个许可证可以连接多个网站，最多不超过套餐的上限。要空出一个名额：
 
 - **在 WordPress 中**：在您要释放的网站上，点击 **Empora → 套餐 → 断开许可证**。
-- **在您的账户中**：[empora.aoneahsan.com/dashboard/license](https://empora.aoneahsan.com/dashboard/license) → 在已连接网站列表中停用一个网站。
+- **在您的账户中**：[emporacommerce.com/dashboard/license](https://emporacommerce.com/dashboard/license) → 在已连接网站列表中停用一个网站。
 
 ## 激活问题排查 {#troubleshooting-activation}
 

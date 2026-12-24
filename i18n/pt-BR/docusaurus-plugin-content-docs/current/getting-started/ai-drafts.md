@@ -13,7 +13,7 @@ sidebar_position: 5
 # Rascunhos com IA na sua conta do Empora
 
 **Rascunhos com IA** é uma página da sua conta do Empora, em
-[empora.aoneahsan.com/dashboard/ai](https://empora.aoneahsan.com/dashboard/ai), logo depois de Lojas. Escreva o rascunho
+[emporacommerce.com/dashboard/ai](https://emporacommerce.com/dashboard/ai), logo depois de Lojas. Escreva o rascunho
 da descrição de um produto, ou pergunte como funcionam as configurações de um módulo. Você lê cada palavra antes de ela
 ir para qualquer lugar.
 
@@ -42,7 +42,7 @@ Chrome, Edge ou Safari. Você também pode digitar.
 **Este mês** mostra quantos rascunhos ainda restam no seu plano e quando eles recomeçam. O nível ao lado diz como os
 rascunhos são escritos: **Spark** (rápido e eficiente), **Pulse** (raciocínio mais afiado) ou **Surge** (o pensamento
 mais profundo). Quando os rascunhos deste mês acabam, ou os rascunhos com IA não fazem parte do seu plano, a página leva
-à [página de preços](https://empora.aoneahsan.com/pricing), que mostra quantos rascunhos cada plano oferece por mês.
+à [página de preços](https://emporacommerce.com/pricing), que mostra quantos rascunhos cada plano oferece por mês.
 
 ## O seu texto {#your-text}
 

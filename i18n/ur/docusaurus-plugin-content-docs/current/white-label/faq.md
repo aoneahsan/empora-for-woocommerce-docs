@@ -46,11 +46,11 @@ Wise بینک ٹرانسفر سے۔ ادائیگی کا بٹن ہمارا ادا
 
 ## کسی کو کیسے پتا چلے کہ ڈیپلائمنٹ کے پاس لائسنس ہے؟ {#how-does-anyone-know-a-deployment-holds-a-licence}
 
-ہر ڈیپلائمنٹ ایک چھوٹی لائسنس فائل پیش کرتی ہے اور اپنی کلید رکھتی ہے۔ [تصدیق کے صفحے](https://empora.aoneahsan.com/verify-license)
+ہر ڈیپلائمنٹ ایک چھوٹی لائسنس فائل پیش کرتی ہے اور اپنی کلید رکھتی ہے۔ [تصدیق کے صفحے](https://emporacommerce.com/verify-license)
 پر ان میں سے کسی کی بھی جانچ ہر کسی کے لیے کھلی ہے۔
 
 ## پوری شرائط کہاں ہیں؟ {#where-are-the-full-terms}
 
-سادہ الفاظ والا ورژن [لائسنس کی شرائط کا صفحہ](https://empora.aoneahsan.com/white-label/license-terms) ہے؛
-پورا متن، ادائیگیوں سمیت، [سروس کی شرائط](https://empora.aoneahsan.com/terms#white-label-licences-and-buyouts)
+سادہ الفاظ والا ورژن [لائسنس کی شرائط کا صفحہ](https://emporacommerce.com/white-label/license-terms) ہے؛
+پورا متن، ادائیگیوں سمیت، [سروس کی شرائط](https://emporacommerce.com/terms#white-label-licences-and-buyouts)
 کا سیکشن 15 ہے۔

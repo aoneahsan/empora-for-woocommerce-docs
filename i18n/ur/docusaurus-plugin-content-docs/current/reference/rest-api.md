@@ -21,7 +21,7 @@ Empora کی دو REST سطحیں ہیں: **بیک اینڈ اکاؤنٹ/بلنگ
 
 ## بیک اینڈ اکاؤنٹ API (Laravel) {#backend-account-api-laravel}
 
-بیس URL: `https://empora-api.aoneahsan.com/api`۔ تمام روٹس `v1` کے ورژن کے تحت ہیں۔
+بیس URL: `https://api.emporacommerce.com/api`۔ تمام روٹس `v1` کے ورژن کے تحت ہیں۔
 
 :::tip اپنی اسکرپٹس کے لیے پبلک API استعمال کریں
 اس حصے کے روٹس Empora ڈیش بورڈ کے لیے ہیں اور ان کے لیے ڈیش بورڈ کا اپنا سائن اِن چاہیے۔ کسی اسکرپٹ، اسسٹنٹ یا اپنے سرور

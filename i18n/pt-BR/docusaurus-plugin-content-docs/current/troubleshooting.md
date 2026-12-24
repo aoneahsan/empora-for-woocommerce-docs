@@ -29,9 +29,9 @@ import compatibility from '@site/src/data/compatibility.json';
 
 | Mensagem | Causa | Solução |
 |---|---|---|
-| Chave de licença inválida | Erro de digitação ou conta errada | Copie de novo no [seu painel](https://empora.aoneahsan.com/dashboard/license). |
+| Chave de licença inválida | Erro de digitação ou conta errada | Copie de novo no [seu painel](https://emporacommerce.com/dashboard/license). |
 | Limite da licença atingido | Todas as vagas de site em uso | Desative um site que você não usa ou mude para um plano maior. |
-| Falha na requisição / tempo esgotado | O servidor não consegue acessar a API de licenças | Libere o HTTPS de saída para `empora-api.aoneahsan.com`. |
+| Falha na requisição / tempo esgotado | O servidor não consegue acessar a API de licenças | Libere o HTTPS de saída para `api.emporacommerce.com`. |
 
 Veja [Ativar sua licença](/getting-started/activating-your-license).
 
@@ -59,4 +59,4 @@ O verificador de configuração do Painel sinaliza a configuração obrigatória
 ## Ainda com problema? {#still-stuck}
 
 - Suporte para todos os planos, inclusive o gratuito: [Suporte e contato](/support).
-- Suporte premium e contato: [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support).
+- Suporte premium e contato: [emporacommerce.com/support](https://emporacommerce.com/support).

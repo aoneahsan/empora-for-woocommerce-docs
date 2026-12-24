@@ -29,9 +29,9 @@ import compatibility from '@site/src/data/compatibility.json';
 
 | メッセージ | 原因 | 対処 |
 |---|---|---|
-| ライセンスキーが無効です | 入力ミス、または別のアカウントのキー | [ダッシュボード](https://empora.aoneahsan.com/dashboard/license) からコピーし直します。 |
+| ライセンスキーが無効です | 入力ミス、または別のアカウントのキー | [ダッシュボード](https://emporacommerce.com/dashboard/license) からコピーし直します。 |
 | ライセンスの上限に達しました | サイトの枠をすべて使っている | 使っていないサイトを無効化するか、プランをアップグレードします。 |
-| リクエストの失敗／タイムアウト | サーバーからライセンス API に接続できない | `empora-api.aoneahsan.com` への外部 HTTPS 通信を許可します。 |
+| リクエストの失敗／タイムアウト | サーバーからライセンス API に接続できない | `api.emporacommerce.com` への外部 HTTPS 通信を許可します。 |
 
 [ライセンスの有効化](/getting-started/activating-your-license) もご覧ください。
 
@@ -59,4 +59,4 @@ import compatibility from '@site/src/data/compatibility.json';
 ## それでも解決しない場合 {#still-stuck}
 
 - 無料プランを含むすべてのプランのサポート：[サポートとお問い合わせ](/support)。
-- プレミアムのサポートとお問い合わせ：[empora.aoneahsan.com/support](https://empora.aoneahsan.com/support)。
+- プレミアムのサポートとお問い合わせ：[emporacommerce.com/support](https://emporacommerce.com/support)。

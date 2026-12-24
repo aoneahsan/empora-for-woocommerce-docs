@@ -29,9 +29,9 @@ import compatibility from '@site/src/data/compatibility.json';
 
 | پیغام | وجہ | حل |
 |---|---|---|
-| لائسنس کلید درست نہیں | ٹائپنگ کی غلطی یا غلط اکاؤنٹ | [اپنے ڈیش بورڈ](https://empora.aoneahsan.com/dashboard/license) سے دوبارہ کاپی کریں۔ |
+| لائسنس کلید درست نہیں | ٹائپنگ کی غلطی یا غلط اکاؤنٹ | [اپنے ڈیش بورڈ](https://emporacommerce.com/dashboard/license) سے دوبارہ کاپی کریں۔ |
 | لائسنس کی حد پوری ہو گئی | سائٹس کی تمام جگہیں استعمال ہو چکی ہیں | کوئی غیر استعمال شدہ سائٹ غیر فعال کریں یا پلان اپ گریڈ کریں۔ |
-| درخواست ناکام / ٹائم آؤٹ | سرور لائسنس API تک نہیں پہنچ پاتا | `empora-api.aoneahsan.com` کی طرف باہر جانے والے HTTPS کی اجازت دیں۔ |
+| درخواست ناکام / ٹائم آؤٹ | سرور لائسنس API تک نہیں پہنچ پاتا | `api.emporacommerce.com` کی طرف باہر جانے والے HTTPS کی اجازت دیں۔ |
 
 [اپنا لائسنس فعال کرنا](/getting-started/activating-your-license) دیکھیں۔
 
@@ -59,4 +59,4 @@ import compatibility from '@site/src/data/compatibility.json';
 ## اب بھی مسئلہ حل نہیں ہوا؟ {#still-stuck}
 
 - ہر پلان کے لیے سپورٹ، مفت سمیت: [سپورٹ اور رابطہ](/support)۔
-- پریمیم سپورٹ + رابطہ: [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support)۔
+- پریمیم سپورٹ + رابطہ: [emporacommerce.com/support](https://emporacommerce.com/support)۔

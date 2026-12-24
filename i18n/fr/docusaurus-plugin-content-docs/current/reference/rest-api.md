@@ -21,7 +21,7 @@ Ces notes de référence s’adressent aux développeurs et aux intégrateurs. L
 
 ## API de compte du backend (Laravel) {#backend-account-api-laravel}
 
-URL de base : `https://empora-api.aoneahsan.com/api`. Toutes les routes sont versionnées sous `v1`.
+URL de base : `https://api.emporacommerce.com/api`. Toutes les routes sont versionnées sous `v1`.
 
 :::tip Pour vos propres scripts, utilisez l’API publique
 Les routes de cette section servent le tableau de bord d’Empora et demandent la connexion propre au tableau de bord. Pour lire vos licences, vos sites, votre formule et vos connexions de boutique depuis un script, un assistant ou votre propre serveur, utilisez l’[API publique](../developers/api.md) avec une [clé d’accès](../developers/access-keys.md). Elle est documentée route par route, décrite en OpenAPI, et n’atteint que ce que la clé autorise.

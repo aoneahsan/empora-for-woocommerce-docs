@@ -29,9 +29,9 @@ import compatibility from '@site/src/data/compatibility.json';
 
 | Message | Cause | Fix |
 |---|---|---|
-| Invalid licence key | Typo or wrong account | Re-copy from [your dashboard](https://empora.aoneahsan.com/dashboard/license). |
+| Invalid licence key | Typo or wrong account | Re-copy from [your dashboard](https://emporacommerce.com/dashboard/license). |
 | Licence limit reached | All site slots used | Deactivate an unused site or upgrade the plan. |
-| Request failed / timeout | Server can't reach the licence API | Allow outbound HTTPS to `empora-api.aoneahsan.com`. |
+| Request failed / timeout | Server can't reach the licence API | Allow outbound HTTPS to `api.emporacommerce.com`. |
 
 See [Activating your licence](/getting-started/activating-your-license).
 
@@ -59,4 +59,4 @@ The Dashboard config checker flags required setup. Open the flagged item — it 
 ## Still stuck? {#still-stuck}
 
 - Support for every plan, free included: [Support & contact](/support).
-- Premium support + contact: [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support).
+- Premium support + contact: [emporacommerce.com/support](https://emporacommerce.com/support).

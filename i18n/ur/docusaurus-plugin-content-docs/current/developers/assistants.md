@@ -21,7 +21,7 @@ last_update:
 کام کرتا ہے:
 
 ```text
-https://empora-api.aoneahsan.com/mcp
+https://api.emporacommerce.com/mcp
 ```
 
 یہ ایک MCP سرور ہے، وہ معیاری طریقہ جس سے یہ اسسٹنٹس باہر کی سروسز تک پہنچتے ہیں۔ یہ آپ کے اکاؤنٹ کے انہی چار حصوں تک
@@ -30,7 +30,7 @@ https://empora-api.aoneahsan.com/mcp
 ## جوڑنا {#connecting}
 
 یہی مراحل، کاپی کرنے کے لیے اوپر والے پتے کے ساتھ، آپ کے اکاؤنٹ میں **ترتیبات،
-[دوسری ایپس](https://empora.aoneahsan.com/dashboard/settings?tab=apps)، جڑے ہوئے اسسٹنٹس** کے تحت ہیں۔
+[دوسری ایپس](https://emporacommerce.com/dashboard/settings?tab=apps)، جڑے ہوئے اسسٹنٹس** کے تحت ہیں۔
 
 ### Claude {#claude}
 
@@ -49,7 +49,7 @@ https://empora-api.aoneahsan.com/mcp
 1. یہ اپنے ٹرمینل میں چلائیں:
 
    ```bash
-   claude mcp add --transport http empora https://empora-api.aoneahsan.com/mcp
+   claude mcp add --transport http empora https://api.emporacommerce.com/mcp
    ```
 
 2. Claude Code شروع کریں، ⁦`/mcp`⁩ ٹائپ کریں اور سائن اِن کے لیے **empora** چنیں۔
@@ -60,7 +60,7 @@ https://empora-api.aoneahsan.com/mcp
 1. Cursor میں **Settings** کھولیں، پھر **MCP**، اور نیا سرور شامل کریں۔ جو فائل کھلے، اس میں یہ پیسٹ کریں:
 
    ```json
-   { "mcpServers": { "empora": { "url": "https://empora-api.aoneahsan.com/mcp" } } }
+   { "mcpServers": { "empora": { "url": "https://api.emporacommerce.com/mcp" } } }
    ```
 
 2. فائل محفوظ کریں۔ Cursor میں Empora سائن اِن کے بٹن کے ساتھ نظر آتی ہے۔
@@ -110,7 +110,7 @@ WooCommerce کی کلیدیں، آپ کے خریدار اور آرڈرز، کا�
 ## اسٹور منقطع کرنا آپ کی ہاں کا انتظار کرتا ہے {#disconnecting-waits-for-your-yes}
 
 جب کسی اسسٹنٹ سے اسٹور منقطع کرنے کو کہا جائے، تو وہ صرف Empora سے درخواست کر سکتا ہے۔ Empora جواب میں
-⁦`https://empora.aoneahsan.com/dashboard/confirm/…`⁩ کا لنک دیتی ہے، جو اسسٹنٹ آپ تک پہنچاتا ہے۔ اسے سائن اِن ہو کر
+⁦`https://emporacommerce.com/dashboard/confirm/…`⁩ کا لنک دیتی ہے، جو اسسٹنٹ آپ تک پہنچاتا ہے۔ اسے سائن اِن ہو کر
 کھولیں، پڑھیں کہ کیا جائے گا اور کیا رہے گا، اور **منقطع کریں** یا **جڑا رہنے دیں** چنیں۔ اسسٹنٹ آپ کی طرف سے ان میں سے
 کوئی بٹن نہیں دبا سکتا۔
 
@@ -152,9 +152,9 @@ Free پر 3 اسسٹنٹ کنکشنز، Starter، Professional اور Business �
 | آتھرائزیشن | ⁦`/oauth/authorize`⁩ پر OAuth 2.1 آتھرائزیشن کوڈ، صرف PKCE `S256`، پبلک کلائنٹس |
 | ٹوکن | ⁦`/oauth/token`⁩: `authorization_code` اور `refresh_token` گرانٹس۔ رسائی ٹوکن 10 منٹ چلتے ہیں |
 | کلائنٹ رجسٹریشن | ⁦`/oauth/register`⁩ پر ڈائنامک رجسٹریشن (RFC 7591)۔ رجسٹر ہونے سے کوئی اجازت نہیں ملتی |
-| ریسورس | `resource` کی قدر `https://empora-api.aoneahsan.com/mcp` ہونی چاہیے |
+| ریسورس | `resource` کی قدر `https://api.emporacommerce.com/mcp` ہونی چاہیے |
 | اسکوپس | [رسائی کلیدیں](./access-keys.md#what-each-tick-reaches) والے سات اسکوپس، اور جڑے رہنے کے لیے `offline_access` |
 | براؤزر اوریجنز | جس درخواست میں `Origin` ہیڈر ہو، اسے `https://claude.ai`، `https://chatgpt.com` یا `https://chat.openai.com` سے آنا چاہیے۔ سرور سے سرور کی کالز یہ ہیڈر نہیں بھیجتیں |
 | سائز | درخواست کی باڈی ⁦64 KB⁩ تک؛ ٹول کا نتیجہ ⁦32 KB⁩ تک |
 
-اوپر کا ہر پاتھ `https://empora-api.aoneahsan.com` پر ہے۔ آتھرائزیشن کے جواب میں `iss` ہوتا ہے (RFC 9207)۔
+اوپر کا ہر پاتھ `https://api.emporacommerce.com` پر ہے۔ آتھرائزیشن کے جواب میں `iss` ہوتا ہے (RFC 9207)۔

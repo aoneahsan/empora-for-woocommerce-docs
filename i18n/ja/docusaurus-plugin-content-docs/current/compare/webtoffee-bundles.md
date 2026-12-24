@@ -10,7 +10,7 @@ keywords:
 
 請求書、クーポン、ギフトカード、インポート・エクスポートのプラグインを割引価格でまとめたバンドルを販売するプラグインベンダーです。各プラグインのライセンスは1サイト用のままです。
 
-**最終確認：2026-12-22。** <a href="https://www.webtoffee.com/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://empora.aoneahsan.com/compare/webtoffee-bundles) にあります。
+**最終確認：2026-12-22。** <a href="https://www.webtoffee.com/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://emporacommerce.com/compare/webtoffee-bundles) にあります。
 
 ## 相手側の価格 {#what-it-costs-there}
 

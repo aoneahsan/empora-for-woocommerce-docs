@@ -16,7 +16,7 @@ La **API de licencias** es el contrato entre el plugin de Empora en una tienda y
 
 El plugin llama a estos endpoints por usted; esta página documenta el contrato por transparencia y para quien aloje su propio servidor o haga una auditoría.
 
-URL base: `https://empora-api.aoneahsan.com/api`. Estos endpoints, que usa el plugin, tienen un límite de solicitudes y se identifican con la clave de licencia y la URL del sitio (no con un token de usuario).
+URL base: `https://api.emporacommerce.com/api`. Estos endpoints, que usa el plugin, tienen un límite de solicitudes y se identifican con la clave de licencia y la URL del sitio (no con un token de usuario).
 
 ## Endpoints {#endpoints}
 

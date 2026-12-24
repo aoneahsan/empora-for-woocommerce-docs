@@ -41,11 +41,11 @@ Also fixed while the pages were open:
 ### Retest
 
 ```
-curl -s https://empora-docs.aoneahsan.com/ | grep -oi '<time datetime="\?2026-12-20'
-curl -s https://empora-docs.aoneahsan.com/faq/ | grep -c FAQPage
-curl -s https://empora-docs.aoneahsan.com/white-label/faq/ | grep -c FAQPage
-curl -s https://empora-docs.aoneahsan.com/modules/reference/quotes/ | grep -o '/modules/reference/wholesale/' | head -1
-curl -s https://empora-docs.aoneahsan.com/sitemap.xml | grep -o '<loc>https://empora-docs.aoneahsan.com/</loc><lastmod>[^<]*'
+curl -s https://docs.emporacommerce.com/ | grep -oi '<time datetime="\?2026-12-20'
+curl -s https://docs.emporacommerce.com/faq/ | grep -c FAQPage
+curl -s https://docs.emporacommerce.com/white-label/faq/ | grep -c FAQPage
+curl -s https://docs.emporacommerce.com/modules/reference/quotes/ | grep -o '/modules/reference/wholesale/' | head -1
+curl -s https://docs.emporacommerce.com/sitemap.xml | grep -o '<loc>https://docs.emporacommerce.com/</loc><lastmod>[^<]*'
 ```
 
 ### 2026-12-21 · seo-submit · docs

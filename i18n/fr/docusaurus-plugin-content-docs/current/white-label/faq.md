@@ -41,8 +41,8 @@ Votre déploiement continue de tourner sur la dernière version que nous avons l
 
 ## Comment sait-on qu’un déploiement détient une licence ? {#how-does-anyone-know-a-deployment-holds-a-licence}
 
-Chaque déploiement sert un petit fichier de licence et porte sa clé. Chacun peut vérifier l’un ou l’autre sur la [page de vérification](https://empora.aoneahsan.com/verify-license).
+Chaque déploiement sert un petit fichier de licence et porte sa clé. Chacun peut vérifier l’un ou l’autre sur la [page de vérification](https://emporacommerce.com/verify-license).
 
 ## Où se trouvent les conditions complètes ? {#where-are-the-full-terms}
 
-La version en termes simples se trouve sur la [page des conditions de licence](https://empora.aoneahsan.com/white-label/license-terms) ; le texte intégral, paiements compris, constitue la section 15 des [Conditions d’utilisation](https://empora.aoneahsan.com/terms#white-label-licences-and-buyouts).
+La version en termes simples se trouve sur la [page des conditions de licence](https://emporacommerce.com/white-label/license-terms) ; le texte intégral, paiements compris, constitue la section 15 des [Conditions d’utilisation](https://emporacommerce.com/terms#white-label-licences-and-buyouts).

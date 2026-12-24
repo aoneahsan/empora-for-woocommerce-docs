@@ -4,7 +4,7 @@ description: 概览、许可证、商店、账单和设置页面现在都有页�
 slug: page-tours-and-how-empora-works-2026-10-27
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-10-27
 ---
@@ -19,6 +19,6 @@ date: 2026-10-27
 
 ## Empora 如何运作 {#how-empora-works}
 
-[Empora 如何运作](https://empora.aoneahsan.com/how-empora-works)让您在登录之前，就能一步一步看到账户的六个界面。最后一步是**打开控制面板**。
+[Empora 如何运作](https://emporacommerce.com/how-empora-works)让您在登录之前，就能一步一步看到账户的六个界面。最后一步是**打开控制面板**。
 
 详细说明见[您的 Empora 账户与页面导览](/getting-started/your-empora-account)。

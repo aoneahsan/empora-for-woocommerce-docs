@@ -12,7 +12,7 @@ sidebar_position: 5
 
 # رازداری اور ڈیٹا کا انتظام
 
-یہ صفحہ پلگ اِن کی اپنی رازداری کی پالیسی میں دی گئی معلومات کا عکس ہے (اصل ورژن پلگ اِن کی `readme.txt` کے اندر اور [empora.aoneahsan.com/privacy](https://empora.aoneahsan.com/privacy) پر موجود ہے)۔ بنیادی اصول: **آپ کے اسٹور کا ڈیٹا آپ کی سائٹ پر رہتا ہے**، جب تک آپ خود کوئی ایسا انٹیگریشن آن نہ کریں جو اسے کہیں بھیجتا ہو۔
+یہ صفحہ پلگ اِن کی اپنی رازداری کی پالیسی میں دی گئی معلومات کا عکس ہے (اصل ورژن پلگ اِن کی `readme.txt` کے اندر اور [emporacommerce.com/privacy](https://emporacommerce.com/privacy) پر موجود ہے)۔ بنیادی اصول: **آپ کے اسٹور کا ڈیٹا آپ کی سائٹ پر رہتا ہے**، جب تک آپ خود کوئی ایسا انٹیگریشن آن نہ کریں جو اسے کہیں بھیجتا ہو۔
 
 پالیسیوں کو 6 نومبر 2026 کو کوڈ سے ملا کر پڑھا اور درست کیا گیا۔ ریلیز نوٹ میں درج ہے کہ [پلگ اِن کیا بھیجتا ہے اور کیا اس نے کبھی نہیں بھیجا](/changelog/update-screen-and-corrected-policies-2026-11-06)۔
 
@@ -22,7 +22,7 @@ sidebar_position: 5
 
 ## 1. لائسنس فعال کرنا اور جانچ (صرف پریمیم) {#1-license-activation--validation-premium-only}
 
-- **اینڈ پوائنٹ:** `https://empora-api.aoneahsan.com`
+- **اینڈ پوائنٹ:** `https://api.emporacommerce.com`
 - **کب:** صرف اس وقت جب کوئی ایڈمن **⁦Empora⁩ ← پلان** میں لائسنس فعال کرے، اور شیڈول کے مطابق دوبارہ جانچ کے وقت۔
 - **بھیجا جانے والا ڈیٹا:** لائسنس کلید، سائٹ URL، سائٹ کا نام، WordPress ورژن، WooCommerce ورژن، PHP ورژن، پلگ اِن ورژن۔
 - **کیوں:** لائسنس کی تصدیق کے لیے، اور یہ طے کرنے کے لیے کہ یہ سائٹ کون سے پریمیم ماڈیولز آن کر سکتی ہے۔
@@ -34,10 +34,10 @@ sidebar_position: 5
 
 ### ویب سائٹ کے وائٹ لیبل اور تصدیق کے صفحات {#the-websites-white-label-and-verify-pages}
 
-یہ بات ویب سائٹ کی ہے، پلگ اِن کی نہیں۔ [وائٹ لیبل صفحات](https://empora.aoneahsan.com/white-label) اور
-[تصدیق کا صفحہ](https://empora.aoneahsan.com/verify-license) آپ کے براؤزر میں ہماری لائسنس سروس سے قیمتیں، کوٹیشنز
+یہ بات ویب سائٹ کی ہے، پلگ اِن کی نہیں۔ [وائٹ لیبل صفحات](https://emporacommerce.com/white-label) اور
+[تصدیق کا صفحہ](https://emporacommerce.com/verify-license) آپ کے براؤزر میں ہماری لائسنس سروس سے قیمتیں، کوٹیشنز
 اور لائسنس کی جانچ لاتے ہیں، اس لیے آپ کا IP ایڈریس اور یہ درخواستیں اس سروس تک پہنچتی ہیں؛ چیک آؤٹ شروع کرنے پر ہمارا
-ادائیگی کا صفحہ ٹرانسفر کی تفصیلات کے ساتھ کھلتا ہے، اور ادائیگی Wise بینک ٹرانسفر سے ہوتی ہے۔ ویب سائٹ کی [رازداری کی پالیسی](https://empora.aoneahsan.com/privacy) (سیکشن 2.6) میں درج ہے کہ
+ادائیگی کا صفحہ ٹرانسفر کی تفصیلات کے ساتھ کھلتا ہے، اور ادائیگی Wise بینک ٹرانسفر سے ہوتی ہے۔ ویب سائٹ کی [رازداری کی پالیسی](https://emporacommerce.com/privacy) (سیکشن 2.6) میں درج ہے کہ
 وائٹ لیبل خریدار کے آرڈر کا کیا ریکارڈ رکھا جاتا ہے۔
 
 ## 3. ہر ماڈیول کے تھرڈ پارٹی انٹیگریشنز (طے شدہ طور پر آف) {#3-per-module-third-party-integrations-off-by-default}
@@ -76,7 +76,7 @@ sidebar_position: 5
 
 ## اصل ماخذ {#canonical-sources}
 
-- پلگ اِن کی رازداری کی پالیسی: `readme.txt` میں شامل، اور [empora.aoneahsan.com/privacy](https://empora.aoneahsan.com/privacy) پر۔
+- پلگ اِن کی رازداری کی پالیسی: `readme.txt` میں شامل، اور [emporacommerce.com/privacy](https://emporacommerce.com/privacy) پر۔
 - ڈویلپر کی رازداری کی پالیسی: [zaions.com/privacy](https://zaions.com/privacy)۔
 
 ## متعلقہ {#related}

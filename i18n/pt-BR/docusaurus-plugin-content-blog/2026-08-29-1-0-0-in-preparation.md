@@ -4,7 +4,7 @@ description: O Empora for WooCommerce 1.0.0 ainda não foi lançado. O que a pri
 slug: 1-0-0-in-preparation
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-08-29
 ---
@@ -47,5 +47,5 @@ sobre hospedagem estão em [Requisitos e compatibilidade](/reference/requirement
 
 ## Como assinar {#subscribing}
 
-Este registro de mudanças publica um [feed RSS](https://empora-docs.aoneahsan.com/changelog/rss.xml). Assine o feed se
+Este registro de mudanças publica um [feed RSS](https://docs.emporacommerce.com/changelog/rss.xml). Assine o feed se
 quiser receber as notas de versão sem precisar voltar aqui para conferir.

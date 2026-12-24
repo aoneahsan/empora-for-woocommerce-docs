@@ -25,7 +25,7 @@ Nada aqui exige que você rode um servidor. Nós fazemos a configuração; você
    não podemos fazê-la por você.
 4. **O build.** Fazemos o build do painel e do plugin com a sua marca e implantamos o painel no seu domínio.
 5. **O arquivo de licença.** A implantação serve `/.well-known/empora-white-label-license.json`, que identifica a sua
-   licença. A partir daí, a chave aparece como ativa na [página de verificação](https://empora.aoneahsan.com/verify-license).
+   licença. A partir daí, a chave aparece como ativa na [página de verificação](https://emporacommerce.com/verify-license).
 
 Uma implantação confere a própria licença quando inicia e quando um visitante volta para a aba. Se o nosso serviço de
 licenças estiver fora de alcance, ela continua funcionando e confere de novo na próxima vez; ela nunca é desligada por

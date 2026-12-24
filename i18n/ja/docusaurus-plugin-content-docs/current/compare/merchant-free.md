@@ -11,7 +11,7 @@ keywords:
 
 この表の無料の選択肢です。aThemes の Merchant は16のモジュールを無料で提供しており、WordPress.org で公開されています。
 
-**最終確認：2026-12-22。** <a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://empora.aoneahsan.com/compare/merchant-free) にあります。
+**最終確認：2026-12-22。** <a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://emporacommerce.com/compare/merchant-free) にあります。
 
 ## 相手側の価格 {#what-it-costs-there}
 

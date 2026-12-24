@@ -21,7 +21,7 @@ Empora は2つの REST の窓口を公開しています。**バックエンド�
 
 ## バックエンドのアカウント API（Laravel） {#backend-account-api-laravel}
 
-ベース URL：`https://empora-api.aoneahsan.com/api`。すべてのルートは `v1` でバージョン管理されています。
+ベース URL：`https://api.emporacommerce.com/api`。すべてのルートは `v1` でバージョン管理されています。
 
 :::tip ご自身のスクリプトには公開 API を使ってください
 このセクションのルートは Empora のダッシュボードのためのもので、ダッシュボード専用のログインが必要です。スクリプト、アシスタント、ご自身のサーバーからライセンス、サイト、プラン、ストアの接続を読み取るには、[アクセスキー](../developers/access-keys.md) を使って [公開 API](../developers/api.md) を利用してください。公開 API はルートごとにドキュメントがあり、OpenAPI で記述されていて、キーに許可した範囲にだけアクセスできます。

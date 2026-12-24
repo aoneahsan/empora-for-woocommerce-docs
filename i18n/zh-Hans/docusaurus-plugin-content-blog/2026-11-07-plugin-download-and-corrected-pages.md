@@ -4,7 +4,7 @@ description: 免费账户可以从控制面板下载插件，工具迁移到了 
 slug: plugin-download-and-corrected-pages-2026-11-07
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-11-07
 ---

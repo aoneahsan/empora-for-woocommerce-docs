@@ -30,8 +30,8 @@ import compatibility from '@site/src/data/compatibility.json';
 
 | المطلوب | الجهة |
 |---|---|
-| خلل، أو سؤال، أو مساعدة في إعداد وحدة | [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support) |
-| ترتيب خطة مدفوعة | [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support) — يُرجى الرجوع إلى [الخطط](/pricing) |
+| خلل، أو سؤال، أو مساعدة في إعداد وحدة | [emporacommerce.com/support](https://emporacommerce.com/support) |
+| ترتيب خطة مدفوعة | [emporacommerce.com/support](https://emporacommerce.com/support) — يُرجى الرجوع إلى [الخطط](/pricing) |
 | أي شيء عن أعمال المطوّر الأخرى | [aoneahsan.com](https://aoneahsan.com) |
 
 لم تُدرج Empora على WordPress.org بعد، لذا لا يوجد لها منتدى دعم هناك. ونموذج التواصل

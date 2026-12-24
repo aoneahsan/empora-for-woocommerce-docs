@@ -21,7 +21,7 @@ assistant asks Empora for permission first, you sign in and choose what it can r
 one address:
 
 ```text
-https://empora-api.aoneahsan.com/mcp
+https://api.emporacommerce.com/mcp
 ```
 
 That is an MCP server, the standard way these assistants reach outside services. It reaches the same four parts
@@ -30,7 +30,7 @@ of your account as an [access key](./access-keys.md), and nothing on your store.
 ## Connecting {#connecting}
 
 The same steps, with the address above to copy, are in your account under **Settings,
-[Other apps](https://empora.aoneahsan.com/dashboard/settings?tab=apps), Connected assistants**.
+[Other apps](https://emporacommerce.com/dashboard/settings?tab=apps), Connected assistants**.
 
 ### Claude {#claude}
 
@@ -49,7 +49,7 @@ The same steps, with the address above to copy, are in your account under **Sett
 1. Run this in your terminal:
 
    ```bash
-   claude mcp add --transport http empora https://empora-api.aoneahsan.com/mcp
+   claude mcp add --transport http empora https://api.emporacommerce.com/mcp
    ```
 
 2. Start Claude Code, type `/mcp` and choose **empora** to sign in.
@@ -60,7 +60,7 @@ The same steps, with the address above to copy, are in your account under **Sett
 1. In Cursor, open **Settings**, then **MCP**, and add a new server. Paste this into the file it opens:
 
    ```json
-   { "mcpServers": { "empora": { "url": "https://empora-api.aoneahsan.com/mcp" } } }
+   { "mcpServers": { "empora": { "url": "https://api.emporacommerce.com/mcp" } } }
    ```
 
 2. Save the file. Cursor shows Empora with a button to sign in.
@@ -111,7 +111,7 @@ counts against your plan's requests a day, the same count your access keys use.
 ## Disconnecting a store waits for your yes {#disconnecting-waits-for-your-yes}
 
 When you ask an assistant to disconnect a store, it can only ask Empora. Empora answers with a link to
-`https://empora.aoneahsan.com/dashboard/confirm/…`, which the assistant passes to you. Open it signed in, read what goes
+`https://emporacommerce.com/dashboard/confirm/…`, which the assistant passes to you. Open it signed in, read what goes
 and what stays, and choose **Disconnect** or **Keep it connected**. The assistant cannot press either for you.
 
 The request lasts 10 minutes, then expires with nothing changed. A waiting request also appears at the top of Other
@@ -153,9 +153,9 @@ still misread what it is shown, so read what it proposes before you say yes to a
 | Authorisation | OAuth 2.1 authorisation code at `/oauth/authorize`, PKCE `S256` only, public clients |
 | Token | `/oauth/token`: `authorization_code` and `refresh_token` grants. Access tokens last 10 minutes |
 | Client registration | Dynamic registration at `/oauth/register` (RFC 7591). Registering grants nothing |
-| Resource | `resource` must be `https://empora-api.aoneahsan.com/mcp` |
+| Resource | `resource` must be `https://api.emporacommerce.com/mcp` |
 | Scopes | The seven scopes in [Access keys](./access-keys.md#what-each-tick-reaches), plus `offline_access` to stay connected |
 | Browser origins | A request carrying an `Origin` header must come from `https://claude.ai`, `https://chatgpt.com` or `https://chat.openai.com`. Server-to-server calls send none |
 | Sizes | A request body up to 64 KB; a tool result up to 32 KB |
 
-Every path above is on `https://empora-api.aoneahsan.com`. The authorisation answer carries `iss` (RFC 9207).
+Every path above is on `https://api.emporacommerce.com`. The authorisation answer carries `iss` (RFC 9207).

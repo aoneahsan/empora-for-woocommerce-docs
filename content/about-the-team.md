@@ -21,8 +21,8 @@ own WordPress install, sold through a dashboard where you manage licences and pl
 
 ## The product {#the-product}
 
-- Product and dashboard: [empora.aoneahsan.com](https://empora.aoneahsan.com)
-- Documentation: [empora-docs.aoneahsan.com](https://empora-docs.aoneahsan.com)
+- Product and dashboard: [emporacommerce.com](https://emporacommerce.com)
+- Documentation: [docs.emporacommerce.com](https://docs.emporacommerce.com)
 - These docs (source): [github.com/aoneahsan/empora-for-woocommerce-docs](https://github.com/aoneahsan/empora-for-woocommerce-docs)
 
 ## Support the work {#support-the-work}

@@ -1,7 +1,7 @@
 ---
 id: your-empora-account
 title: Аккаунт Empora и экскурсии по страницам
-description: "Что делает каждая страница вашего аккаунта Empora на empora.aoneahsan.com и как вас знакомят с ним экскурсии по страницам и обзор «Как работает Empora»."
+description: "Что делает каждая страница вашего аккаунта Empora на emporacommerce.com и как вас знакомят с ним экскурсии по страницам и обзор «Как работает Empora»."
 keywords:
   - empora account
   - empora dashboard
@@ -12,13 +12,13 @@ sidebar_position: 4
 
 # Аккаунт Empora и экскурсии по страницам
 
-В вашем аккаунте Empora на [empora.aoneahsan.com](https://empora.aoneahsan.com/dashboard) собраны лицензии,
+В вашем аккаунте Empora на [emporacommerce.com](https://emporacommerce.com/dashboard) собраны лицензии,
 загрузки, подключённые магазины, оплата и настройки. Вход — через Google.
 
 ## Посмотрите до входа {#see-it-before-you-sign-in}
 
 На главной странице кнопка **Как работает Empora** стоит рядом с **Начать** и **Посмотреть возможности**.
-Обзор [«Как работает Empora»](https://empora.aoneahsan.com/how-empora-works) показывает шесть экранов аккаунта, по шагу
+Обзор [«Как работает Empora»](https://emporacommerce.com/how-empora-works) показывает шесть экранов аккаунта, по шагу
 за раз. Переключайтесь нумерованными точками, кнопками **Назад** и **Далее**, клавишами со стрелками или свайпом на телефоне. У каждого шага
 свой адрес (`?step=3`), так что можно поделиться отдельным шагом.
 

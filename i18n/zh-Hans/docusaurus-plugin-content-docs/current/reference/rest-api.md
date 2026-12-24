@@ -21,7 +21,7 @@ Empora 提供两套 REST 接口：**后端账户/账单 API**（Laravel）和**�
 
 ## 后端账户 API（Laravel） {#backend-account-api-laravel}
 
-基础 URL：`https://empora-api.aoneahsan.com/api`。所有路由都位于 `v1` 版本下。
+基础 URL：`https://api.emporacommerce.com/api`。所有路由都位于 `v1` 版本下。
 
 :::tip 在您自己的脚本中，请使用公开 API
 本节的路由为 Empora 控制面板服务，需要控制面板自身的登录。如果要通过脚本、助手或您自己的服务器读取您的许可证、网站、套餐和商店连接，请使用[公开 API](../developers/api.md)，并配合[访问密钥](../developers/access-keys.md)。公开 API 的每个路由都有文档，并以 OpenAPI 描述，只能访问密钥被授予的内容。

@@ -34,7 +34,7 @@ Empora はまだ WordPress.org のプラグインディレクトリに掲載さ�
 
 ## プラグインをインストールする {#install-the-plugin}
 
-1. プラグインの ZIP をダウンロードします。無料版は [empora.aoneahsan.com](https://empora.aoneahsan.com) から入手できます。プレミアム版は、プランを申し込んだ後に受け取るものです（[プランと料金](/pricing) を参照）。
+1. プラグインの ZIP をダウンロードします。無料版は [emporacommerce.com](https://emporacommerce.com) から入手できます。プレミアム版は、プランを申し込んだ後に受け取るものです（[プランと料金](/pricing) を参照）。
 2. WordPress の管理画面で **プラグイン → 新規プラグインを追加 → プラグインのアップロード** を開きます。
 3. `empora-for-woocommerce-*.zip` ファイルを選び、**今すぐインストール** をクリックします。
 4. **有効化** をクリックします。
@@ -69,7 +69,7 @@ Empora は有効化されると、次のことを行います。
 - **プレミアム版**：同梱の更新機能がライセンスサーバーを確認し、その場でアップデートを提示します。ほかのプラグインのアップデートが **ダッシュボード → 更新** に表示されるのと同じ仕組みです。アップデートを受け取るには、有効なライセンスが必要です。
 - **無料版**：WordPress.org に掲載されるまでは、新しい ZIP をインストール済みのプラグインに上書きでアップロードして更新します。設定とデータはそのまま残り、WordPress が置き換えるのはプラグインのファイルだけです。
 
-新しいバージョンは [更新履歴](/changelog) でお知らせします。更新履歴は [RSS フィード](https://empora-docs.aoneahsan.com/changelog/rss.xml) でも配信しています。
+新しいバージョンは [更新履歴](/changelog) でお知らせします。更新履歴は [RSS フィード](https://docs.emporacommerce.com/changelog/rss.xml) でも配信しています。
 
 ## アンインストール {#uninstalling}
 

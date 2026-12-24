@@ -4,11 +4,19 @@
  * every raw `<a>` in MDX, so no page author has to type `rel`, and none can forget it. The theme's Link spreads these
  * props after its own defaults, so they reach the HTML as written.
  *
- * Ours: aoneahsan.com, zaions.com and trizlink.com with every subdomain (the product roster's own domains), and the
+ * Ours: aoneahsan.com, zaions.com and each product's own domain, with every subdomain (the product roster), and the
  * owner's GitHub and LinkedIn profiles.
  */
 
-const OWN_DOMAINS: readonly string[] = ['aoneahsan.com', 'zaions.com', 'trizlink.com'];
+const OWN_DOMAINS: readonly string[] = [
+  'aoneahsan.com',
+  'zaions.com',
+  'trizlink.com',
+  'lifewellapp.com',
+  'nativeupdate.com',
+  'emporacommerce.com',
+  'playrentparty.com',
+];
 
 const OWN_PROFILES: readonly { host: string; path: string }[] = [
   { host: 'github.com', path: '/aoneahsan' },

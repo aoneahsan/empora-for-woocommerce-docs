@@ -10,7 +10,7 @@ keywords:
 
 Barn2 کے ہر پلگ اِن (19 درج) کا ایک سالانہ پاس، جس میں پروڈکٹ ٹیبلز، فلٹرز، کوئک ویو، رعایتیں اور ریسٹورنٹ آرڈرنگ شامل ہیں۔
 
-**آخری جانچ ⁦2026-12-22⁩۔** <a href="https://barn2.com/" rel="noopener noreferrer nofollow" target="_blank">ان کی سائٹ خود دیکھیں</a>۔ ساتھ ساتھ موازنے کا ٹیبل [Empora کی سائٹ](https://empora.aoneahsan.com/compare/barn2-all-access) پر ہے۔
+**آخری جانچ ⁦2026-12-22⁩۔** <a href="https://barn2.com/" rel="noopener noreferrer nofollow" target="_blank">ان کی سائٹ خود دیکھیں</a>۔ ساتھ ساتھ موازنے کا ٹیبل [Empora کی سائٹ](https://emporacommerce.com/compare/barn2-all-access) پر ہے۔
 
 ## وہاں قیمت کتنی ہے {#what-it-costs-there}
 

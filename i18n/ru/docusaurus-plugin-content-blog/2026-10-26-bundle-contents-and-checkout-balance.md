@@ -5,7 +5,7 @@ description: "Редактор комплектов собирает соста�
 slug: bundle-contents-and-checkout-balance-2026-10-26
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [modules, release]
 date: 2026-10-26
 last_update:

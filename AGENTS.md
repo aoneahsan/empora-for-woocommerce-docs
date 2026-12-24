@@ -17,9 +17,9 @@ Public Docusaurus 3 documentation site for **Empora for WooCommerce**. This repo
 - `src/data/*.json` is generated from the product repo's module manifest, plan catalog and plugin header; the module
   reference and pricing tables render from it. Never hand-edit those files or type a module or price into
   a page — regenerate instead, or the docs and the software drift.
-- Live domain: `empora-docs.aoneahsan.com`. Product: `empora.aoneahsan.com`. The plugin is not published on
+- Live domain: `docs.emporacommerce.com`. Product: `emporacommerce.com`. The plugin is not published on
   WordPress.org yet — do not link a listing that does not exist.
-- 🔴 **Hosting is GitHub Pages, and only GitHub Pages.** A locally verified build is published by hand; there are no Actions (owner, 2026-10-31). `static/CNAME` = `empora-docs.aoneahsan.com` pins the domain. There is no
+- 🔴 **Hosting is GitHub Pages, and only GitHub Pages.** A locally verified build is published by hand; there are no Actions (owner, 2026-10-31). `static/CNAME` = `docs.emporacommerce.com` pins the domain. There is no
   Firebase project, no `firebase.json` and no `.firebaserc` — a docs site never gets one. Do not add a second
   host.
 
@@ -52,7 +52,7 @@ Public Docusaurus 3 documentation site for **Empora for WooCommerce**. This repo
 
 The changelog is the preset's blog instance (`/changelog`, the release feed). Posts are a second instance, `id: 'posts'`, in
 `blog/`: one `.md` each (front matter: `slug`, `title`, `description`, `image`, `date`, `categories` and the team as an
-inline author, `name: The Empora team` with `url: https://empora.aoneahsan.com`; `<!-- truncate -->` after the opening
+inline author, `name: The Empora team` with `url: https://emporacommerce.com`; `<!-- truncate -->` after the opening
 line), each image in `static/img/social/`. Empty, that instance is not loaded; the first post turns on
 `/blog`, its RSS and Atom feeds (`/blog/rss.xml`), its search index, its dated sitemap entries (`/blog` and `/feed` by the
 newest post), Posts on `/feed`, a Blog group on `/sitemap` and the Blog links. The words live in `src/data/blog.ts` (2026-11-22).

@@ -146,7 +146,7 @@ const HOW_IT_FITS: GuideSection = {
       body: translate({
         id: 'home.fits.account.body',
         message:
-          'Your account at empora.aoneahsan.com is where you sign in, download the ZIP, choose or change a plan, copy licence keys, release a site and connect stores to the Overview. It is the same account on a laptop and on a phone.',
+          'Your account at emporacommerce.com is where you sign in, download the ZIP, choose or change a plan, copy licence keys, release a site and connect stores to the Overview. It is the same account on a laptop and on a phone.',
       }),
       more: {
         to: '/getting-started/your-empora-account',

@@ -16,10 +16,10 @@ last_update:
 # Ключи доступа
 
 **Ключ доступа позволяет вашему скрипту обращаться к [API Empora](./api.md) от вашего имени, но только к тем частям, которые вы отметили.**
-Он начинается с `em_pat_` и работает только с API по адресу `https://empora-api.aoneahsan.com/api/v1`. Это не лицензионный
+Он начинается с `em_pat_` и работает только с API по адресу `https://api.emporacommerce.com/api/v1`. Это не лицензионный
 ключ: лицензионный ключ вставляется в плагин в вашем магазине, а ключ доступа туда не попадает никогда.
 
-Ключами вы управляете в аккаунте, в разделе **Настройки → [Другие приложения](https://empora.aoneahsan.com/dashboard/settings?tab=apps) → Ключи доступа**.
+Ключами вы управляете в аккаунте, в разделе **Настройки → [Другие приложения](https://emporacommerce.com/dashboard/settings?tab=apps) → Ключи доступа**.
 
 ## Как создать ключ {#making-a-key}
 
@@ -87,7 +87,7 @@ Google, а при включённом двухфакторном входе —
 Вызвать его может любой ключ, что бы ему ни было разрешено.
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/account \
+curl -s https://api.emporacommerce.com/api/v1/account \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 

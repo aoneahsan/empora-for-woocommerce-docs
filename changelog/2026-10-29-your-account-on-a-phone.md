@@ -4,7 +4,7 @@ description: The Empora account has a new look on every page, and on a phone it 
 slug: your-account-on-a-phone-2026-10-29
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-10-29
 ---

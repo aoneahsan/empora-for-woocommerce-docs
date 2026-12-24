@@ -10,7 +10,7 @@ keywords:
 
 面向 WooCommerce 的结账、销售漏斗和营销自动化套件，按网站数量以年度套餐销售。
 
-**最后核对：2026-12-22**。<a href="https://funnelkit.com/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://empora.aoneahsan.com/compare/funnelkit)。
+**最后核对：2026-12-22**。<a href="https://funnelkit.com/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://emporacommerce.com/compare/funnelkit)。
 
 ## FunnelKit 的价格 {#what-it-costs-there}
 

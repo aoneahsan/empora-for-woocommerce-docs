@@ -10,7 +10,7 @@ keywords:
 
 Модульный плагин от aThemes, нацеленный на конверсию; на его сайте он описан как 45 и больше инструментов WooCommerce в одном плагине.
 
-**Проверено 2026-12-22.** <a href="https://athemes.com/merchant/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/merchant-pro).
+**Проверено 2026-12-22.** <a href="https://athemes.com/merchant/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://emporacommerce.com/compare/merchant-pro).
 
 ## Сколько это стоит у них {#what-it-costs-there}
 

@@ -5,7 +5,7 @@ description: The one-line tour offer now shows once for your account on every de
 slug: tour-hints-follow-your-account-2026-10-28
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-10-28
 last_update:
@@ -25,7 +25,7 @@ starts the tour whenever you like.
 ## How Empora works, from the home page {#how-empora-works-from-the-home-page}
 
 The home page now has a third button, **See how Empora works**, after **Get started** and **Explore
-features**. It opens [How Empora works](https://empora.aoneahsan.com/how-empora-works), six screens of the
+features**. It opens [How Empora works](https://emporacommerce.com/how-empora-works), six screens of the
 account, one step at a time, before you sign in.
 
 Details: [Your Empora Account and Page Tours](/getting-started/your-empora-account).

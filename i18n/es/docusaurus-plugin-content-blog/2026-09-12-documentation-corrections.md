@@ -5,7 +5,7 @@ description: La documentación decía que tres módulos no estaban disponibles e
 slug: documentation-corrections-2026-09-12
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [documentation]
 date: 2026-09-12
 ---

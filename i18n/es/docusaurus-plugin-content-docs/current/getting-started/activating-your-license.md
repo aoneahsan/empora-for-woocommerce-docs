@@ -18,7 +18,7 @@ La licencia **solo** se necesita para activar los módulos premium. El núcleo g
 
 ## De dónde salen las licencias {#where-licenses-come-from}
 
-Compre un plan en el sitio del producto: [empora.aoneahsan.com/pricing](https://empora.aoneahsan.com/pricing). La página de precios muestra los planes actuales y lo que incluye cada uno. Después de la compra, su clave de licencia aparece en [su cuenta](https://empora.aoneahsan.com/dashboard/license).
+Compre un plan en el sitio del producto: [emporacommerce.com/pricing](https://emporacommerce.com/pricing). La página de precios muestra los planes actuales y lo que incluye cada uno. Después de la compra, su clave de licencia aparece en [su cuenta](https://emporacommerce.com/dashboard/license).
 
 <PlanTable />
 
@@ -55,7 +55,7 @@ Vea la [referencia de la API de licencias](/reference/license-api) para el contr
 Puede conectar una licencia a varios sitios, hasta el límite del plan. Para liberar un lugar:
 
 - **Desde WordPress:** **Empora → Plan → Desconectar licencia** en el sitio que quiere liberar.
-- **Desde su cuenta:** [empora.aoneahsan.com/dashboard/license](https://empora.aoneahsan.com/dashboard/license) → desactive un sitio de la lista de sitios conectados.
+- **Desde su cuenta:** [emporacommerce.com/dashboard/license](https://emporacommerce.com/dashboard/license) → desactive un sitio de la lista de sitios conectados.
 
 ## Problemas al activar {#troubleshooting-activation}
 

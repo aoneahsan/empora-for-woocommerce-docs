@@ -10,7 +10,7 @@ keywords:
 
 一款历史悠久的一体化插件，在 WordPress.org 上有免费核心版，另有 Elite 版，开发商称其包含 140 个以上的模块。
 
-**最后核对：2026-12-22**。<a href="https://booster.io/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://empora.aoneahsan.com/compare/booster-for-woocommerce)。
+**最后核对：2026-12-22**。<a href="https://booster.io/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://emporacommerce.com/compare/booster-for-woocommerce)。
 
 ## Booster for WooCommerce 的价格 {#what-it-costs-there}
 

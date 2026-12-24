@@ -20,8 +20,8 @@ sidebar_position: 99
 
 ## 製品 {#the-product}
 
-- 製品とダッシュボード：[empora.aoneahsan.com](https://empora.aoneahsan.com)
-- ドキュメント：[empora-docs.aoneahsan.com](https://empora-docs.aoneahsan.com)
+- 製品とダッシュボード：[emporacommerce.com](https://emporacommerce.com)
+- ドキュメント：[docs.emporacommerce.com](https://docs.emporacommerce.com)
 - このドキュメントのソース：[github.com/aoneahsan/empora-for-woocommerce-docs](https://github.com/aoneahsan/empora-for-woocommerce-docs)
 
 ## 開発の支援 {#support-the-work}

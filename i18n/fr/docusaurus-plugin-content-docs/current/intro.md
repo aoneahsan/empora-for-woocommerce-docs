@@ -41,14 +41,14 @@ Empora est un petit écosystème, pas seulement une extension :
 | Élément | Ce que c’est |
 |---|---|
 | **Extension WordPress** | L’extension de boutique elle-même. Elle s’installe sur n’importe quel site WooCommerce et contient le noyau gratuit et tous les modules premium. |
-| **Site vitrine et tableau de bord** | [empora.aoneahsan.com](https://empora.aoneahsan.com) : gérez votre licence et vos boutiques connectées. |
+| **Site vitrine et tableau de bord** | [emporacommerce.com](https://emporacommerce.com) : gérez votre licence et vos boutiques connectées. |
 | **API backend** | Le service de licences avec lequel l’extension et le tableau de bord communiquent : activation, validation et droits. |
 
 Vous n’installez jamais que l’**extension**. Le site et l’API sont des services hébergés que l’extension et votre compte utilisent en arrière-plan.
 
 ## Acheter une formule {#buying-a-plan}
 
-Sur [le site du produit](https://empora.aoneahsan.com/pricing), connectez-vous avec Google, ouvrez Facturation, choisissez une formule payante et réglez sur la page de paiement sécurisée de Polar. Votre licence se met à jour une fois le paiement confirmé. Les formules sont bien réelles, et le logiciel en applique les limites. Les 82 modules s’enregistrent tous et peuvent tous être activés dans la version 1.0 ; c’est votre formule qui décide lesquels votre licence débloque, et chacun figure dans la [référence des modules](/modules/reference).
+Sur [le site du produit](https://emporacommerce.com/pricing), connectez-vous avec Google, ouvrez Facturation, choisissez une formule payante et réglez sur la page de paiement sécurisée de Polar. Votre licence se met à jour une fois le paiement confirmé. Les formules sont bien réelles, et le logiciel en applique les limites. Les 82 modules s’enregistrent tous et peuvent tous être activés dans la version 1.0 ; c’est votre formule qui décide lesquels votre licence débloque, et chacun figure dans la [référence des modules](/modules/reference).
 
 Rien de tout cela ne concerne le noyau gratuit : huit modules, sans licence, sans compte, sans paiement.
 

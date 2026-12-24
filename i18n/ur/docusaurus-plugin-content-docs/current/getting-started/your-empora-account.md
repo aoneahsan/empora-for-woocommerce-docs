@@ -1,7 +1,7 @@
 ---
 id: your-empora-account
 title: آپ کا Empora اکاؤنٹ اور صفحات کے ٹورز
-description: empora.aoneahsan.com پر آپ کے Empora اکاؤنٹ کا ہر صفحہ کیا کرتا ہے، اور صفحات کے ٹورز اور «Empora کیسے کام کرتی ہے» واک تھرو آپ کو کیسے راستہ دکھاتے ہیں۔
+description: emporacommerce.com پر آپ کے Empora اکاؤنٹ کا ہر صفحہ کیا کرتا ہے، اور صفحات کے ٹورز اور «Empora کیسے کام کرتی ہے» واک تھرو آپ کو کیسے راستہ دکھاتے ہیں۔
 keywords:
   - empora account
   - empora dashboard
@@ -12,13 +12,13 @@ sidebar_position: 4
 
 # آپ کا Empora اکاؤنٹ اور صفحات کے ٹورز
 
-[empora.aoneahsan.com](https://empora.aoneahsan.com/dashboard) پر آپ کے Empora اکاؤنٹ میں آپ کے لائسنس،
+[emporacommerce.com](https://emporacommerce.com/dashboard) پر آپ کے Empora اکاؤنٹ میں آپ کے لائسنس،
 ڈاؤن لوڈز، جڑے ہوئے اسٹورز، بلنگ اور ترتیبات ہیں۔ سائن اِن Google سے ہوتا ہے۔
 
 ## سائن اِن سے پہلے دیکھیں {#see-it-before-you-sign-in}
 
 ہوم پیج پر **دیکھیں Empora کیسے کام کرتی ہے** کا بٹن **شروع کریں** اور **خصوصیات دیکھیں** کے ساتھ موجود ہے۔
-[Empora کیسے کام کرتی ہے](https://empora.aoneahsan.com/how-empora-works) کا صفحہ اکاؤنٹ کی چھ اسکرینیں، ایک ایک قدم
+[Empora کیسے کام کرتی ہے](https://emporacommerce.com/how-empora-works) کا صفحہ اکاؤنٹ کی چھ اسکرینیں، ایک ایک قدم
 کر کے دکھاتا ہے۔ نمبر والے نقطے، **پچھلا** اور **اگلا**، ایرو کیز استعمال کریں، یا فون پر سوائپ کریں۔ ہر مرحلے کا
 اپنا پتا ہے (⁦`?step=3`⁩)، اس لیے کوئی ایک مرحلہ الگ سے بھی شیئر کیا جا سکتا ہے۔
 

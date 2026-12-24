@@ -10,7 +10,7 @@ keywords:
 
 إضافة بناء ووحدات لـ WooCommerce على Elementor من Wpmet، بفئة مجانية وتراخيص سنوية أو مدى الحياة.
 
-**آخر تحقق في 2026-12-22.** <a href="https://wpmet.com/plugin/shopengine/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/shopengine).
+**آخر تحقق في 2026-12-22.** <a href="https://wpmet.com/plugin/shopengine/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://emporacommerce.com/compare/shopengine).
 
 ## التكلفة لديهم {#what-it-costs-there}
 

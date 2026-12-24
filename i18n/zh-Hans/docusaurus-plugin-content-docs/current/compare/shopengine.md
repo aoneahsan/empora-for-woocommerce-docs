@@ -10,7 +10,7 @@ keywords:
 
 Wpmet 出品、面向 Elementor 的 WooCommerce 构建器和模块化插件，提供免费版以及年度或终身许可证。
 
-**最后核对：2026-12-22**。<a href="https://wpmet.com/plugin/shopengine/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://empora.aoneahsan.com/compare/shopengine)。
+**最后核对：2026-12-22**。<a href="https://wpmet.com/plugin/shopengine/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://emporacommerce.com/compare/shopengine)。
 
 ## ShopEngine (Wpmet) 的价格 {#what-it-costs-there}
 

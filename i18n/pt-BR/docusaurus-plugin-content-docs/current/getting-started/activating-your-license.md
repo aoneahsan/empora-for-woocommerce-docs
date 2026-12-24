@@ -18,7 +18,7 @@ A licença é necessária **apenas** para ativar módulos premium. O núcleo gra
 
 ## De onde vêm as licenças {#where-licenses-come-from}
 
-Compre um plano no site do produto: [empora.aoneahsan.com/pricing](https://empora.aoneahsan.com/pricing). A página de preços mostra os planos atuais e o que cada um inclui. Depois da compra, a sua chave de licença aparece na [sua conta](https://empora.aoneahsan.com/dashboard/license).
+Compre um plano no site do produto: [emporacommerce.com/pricing](https://emporacommerce.com/pricing). A página de preços mostra os planos atuais e o que cada um inclui. Depois da compra, a sua chave de licença aparece na [sua conta](https://emporacommerce.com/dashboard/license).
 
 <PlanTable />
 
@@ -55,7 +55,7 @@ Veja a [referência da API de licenças](/reference/license-api) para o contrato
 Você pode conectar uma licença a vários sites, até o limite do plano. Para liberar uma vaga:
 
 - **Pelo WordPress:** **Empora → Plano → Desconectar licença** no site que você quer liberar.
-- **Pela sua conta:** [empora.aoneahsan.com/dashboard/license](https://empora.aoneahsan.com/dashboard/license) → desative um site na lista de sites conectados.
+- **Pela sua conta:** [emporacommerce.com/dashboard/license](https://emporacommerce.com/dashboard/license) → desative um site na lista de sites conectados.
 
 ## Problemas na ativação {#troubleshooting-activation}
 

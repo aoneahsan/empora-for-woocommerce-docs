@@ -10,7 +10,7 @@ keywords:
 
 A plugin vendor whose bundle packs group its invoicing, coupon, gift-card and import-export plugins at a discount; each plugin keeps a single-site licence.
 
-**Last checked 2026-12-22.** <a href="https://www.webtoffee.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/webtoffee-bundles).
+**Last checked 2026-12-22.** <a href="https://www.webtoffee.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://emporacommerce.com/compare/webtoffee-bundles).
 
 ## What it costs there {#what-it-costs-there}
 

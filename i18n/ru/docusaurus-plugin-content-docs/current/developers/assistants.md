@@ -21,7 +21,7 @@ last_update:
 через один адрес:
 
 ```text
-https://empora-api.aoneahsan.com/mcp
+https://api.emporacommerce.com/mcp
 ```
 
 Это MCP-сервер — стандартный способ, которым такие ассистенты подключаются к внешним сервисам. Он видит те же четыре части
@@ -30,7 +30,7 @@ https://empora-api.aoneahsan.com/mcp
 ## Подключение {#connecting}
 
 Те же шаги и адрес для копирования есть в вашем аккаунте, в разделе **Настройки →
-[Другие приложения](https://empora.aoneahsan.com/dashboard/settings?tab=apps) → Подключённые ассистенты**.
+[Другие приложения](https://emporacommerce.com/dashboard/settings?tab=apps) → Подключённые ассистенты**.
 
 ### Claude {#claude}
 
@@ -49,7 +49,7 @@ https://empora-api.aoneahsan.com/mcp
 1. Выполните это в терминале:
 
    ```bash
-   claude mcp add --transport http empora https://empora-api.aoneahsan.com/mcp
+   claude mcp add --transport http empora https://api.emporacommerce.com/mcp
    ```
 
 2. Запустите Claude Code, введите `/mcp` и выберите **empora**, чтобы войти.
@@ -60,7 +60,7 @@ https://empora-api.aoneahsan.com/mcp
 1. В Cursor откройте **Настройки**, затем **MCP** и добавьте новый сервер. Вставьте это в открывшийся файл:
 
    ```json
-   { "mcpServers": { "empora": { "url": "https://empora-api.aoneahsan.com/mcp" } } }
+   { "mcpServers": { "empora": { "url": "https://api.emporacommerce.com/mcp" } } }
    ```
 
 2. Сохраните файл. Cursor покажет Empora с кнопкой входа.
@@ -111,7 +111,7 @@ https://empora-api.aoneahsan.com/mcp
 ## Отключение магазина ждёт вашего «да» {#disconnecting-waits-for-your-yes}
 
 Когда вы просите ассистента отключить магазин, он может только попросить об этом Empora. Empora отвечает ссылкой на
-`https://empora.aoneahsan.com/dashboard/confirm/…`, и ассистент передаёт её вам. Откройте её, войдя в аккаунт, прочитайте,
+`https://emporacommerce.com/dashboard/confirm/…`, и ассистент передаёт её вам. Откройте её, войдя в аккаунт, прочитайте,
 что уйдёт и что останется, и нажмите **Отключить** или **Оставить подключённым**. Ассистент не может нажать ни одну из
 кнопок за вас.
 
@@ -155,9 +155,9 @@ https://empora-api.aoneahsan.com/mcp
 | Авторизация | Код авторизации OAuth 2.1 через `/oauth/authorize`, только PKCE `S256`, публичные клиенты |
 | Токен | `/oauth/token`: гранты `authorization_code` и `refresh_token`. Токены доступа действуют 10 минут |
 | Регистрация клиента | Динамическая регистрация через `/oauth/register` (RFC 7591). Сама регистрация никаких прав не даёт |
-| Ресурс | `resource` должен быть `https://empora-api.aoneahsan.com/mcp` |
+| Ресурс | `resource` должен быть `https://api.emporacommerce.com/mcp` |
 | Области доступа | Семь областей из раздела [Ключи доступа](./access-keys.md#what-each-tick-reaches) и `offline_access`, чтобы оставаться подключённым |
 | Источники в браузере | Запрос с заголовком `Origin` должен приходить с `https://claude.ai`, `https://chatgpt.com` или `https://chat.openai.com`. Вызовы с сервера на сервер этот заголовок не отправляют |
 | Размеры | Тело запроса до 64 КБ; результат инструмента до 32 КБ |
 
-Все пути выше — на `https://empora-api.aoneahsan.com`. Ответ авторизации содержит `iss` (RFC 9207).
+Все пути выше — на `https://api.emporacommerce.com`. Ответ авторизации содержит `iss` (RFC 9207).

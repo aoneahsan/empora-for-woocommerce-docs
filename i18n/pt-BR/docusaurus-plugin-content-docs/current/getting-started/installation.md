@@ -41,7 +41,7 @@ dizer isso, e o [registro de mudanças](/changelog) vai trazer o anúncio.
 ## Instalar o plugin {#install-the-plugin}
 
 1. Baixe o ZIP do plugin. A versão gratuita está disponível em
-   [empora.aoneahsan.com](https://empora.aoneahsan.com); a versão premium é a que você recebe depois de
+   [emporacommerce.com](https://emporacommerce.com); a versão premium é a que você recebe depois de
    contratar um plano (veja [Planos e preços](/pricing)).
 2. No painel do WordPress, vá em **Plugins → Adicionar novo plugin → Enviar plugin**.
 3. Escolha o arquivo `empora-for-woocommerce-*.zip` e clique em **Instalar agora**.
@@ -87,7 +87,7 @@ Todo o resto está em [Solução de problemas](/troubleshooting).
   cima da cópia instalada. As suas configurações e os seus dados são mantidos; o WordPress troca só os arquivos do plugin.
 
 As novas versões são anunciadas no [registro de mudanças](/changelog), que publica um
-[feed RSS](https://empora-docs.aoneahsan.com/changelog/rss.xml).
+[feed RSS](https://docs.emporacommerce.com/changelog/rss.xml).
 
 ## Desinstalação {#uninstalling}
 

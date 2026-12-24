@@ -32,4 +32,4 @@ Android 应用已经开发完成，但尚未发布，所以目前没有任何许
 
 您的域名、应用商店账户以及您选择连接的任何付费服务，费用由您承担。
 
-各个部分及其价格见[价格页面](https://empora.aoneahsan.com/white-label/pricing)。
+各个部分及其价格见[价格页面](https://emporacommerce.com/white-label/pricing)。

@@ -10,7 +10,7 @@ keywords:
 
 Um criador de funis para WooCommerce cujo plano mais alto traz junto um plugin de carrinho abandonado, carrinho e cupons.
 
-**Última conferência em 2026-12-22.** <a href="https://cartflows.com/" rel="noopener noreferrer nofollow" target="_blank">Confira o site deles você mesmo</a>. A tabela lado a lado está no [site do Empora](https://empora.aoneahsan.com/compare/cartflows).
+**Última conferência em 2026-12-22.** <a href="https://cartflows.com/" rel="noopener noreferrer nofollow" target="_blank">Confira o site deles você mesmo</a>. A tabela lado a lado está no [site do Empora](https://emporacommerce.com/compare/cartflows).
 
 ## Quanto custa lá {#what-it-costs-there}
 

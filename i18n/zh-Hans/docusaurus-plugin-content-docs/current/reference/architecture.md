@@ -23,7 +23,7 @@ flowchart LR
     Plugin["Empora 插件\n（免费核心版 + 高级模块）\nReact 管理界面"]
   end
   subgraph Cloud["由 Empora 托管"]
-    Web["官网与控制面板\nempora.aoneahsan.com"]
+    Web["官网与控制面板\nemporacommerce.com"]
     API["后端 API\nLaravel + Nova\n许可证 + 账单"]
   end
   Plugin -- "许可证激活/验证（HTTPS）" --> API
@@ -52,7 +52,7 @@ flowchart LR
 
 ## 2. 官网与控制面板网页应用 {#2-the-marketing--dashboard-web-app}
 
-一个 **React 19 + Vite + TanStack Router** 应用（`empora.aoneahsan.com`），提供：
+一个 **React 19 + Vite + TanStack Router** 应用（`emporacommerce.com`），提供：
 
 - 营销页面（首页、功能、价格、更新日志）。
 - 文档和法律页面。

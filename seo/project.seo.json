@@ -177,7 +177,7 @@
     {
       "label": "Requirements",
       "value": "WordPress 6.6+, WooCommerce 8.0+, PHP 8.1+",
-      "source": "https://empora-docs.aoneahsan.com/getting-started/installation/",
+      "source": "https://docs.emporacommerce.com/getting-started/installation/",
       "checkedOn": "2026-12-21"
     }
   ],
@@ -211,12 +211,12 @@
   "socials": [],
   "sites": {
     "product": {
-      "origin": "https://empora.aoneahsan.com",
+      "origin": "https://emporacommerce.com",
       "indexNowKey": "e16074069d64acd8aa27ad9e62c448d2",
       "touchIcon": "/apple-touch-icon.png"
     },
     "docs": {
-      "origin": "https://empora-docs.aoneahsan.com",
+      "origin": "https://docs.emporacommerce.com",
       "indexNowKey": "e16074069d64acd8aa27ad9e62c448d2",
       "touchIcon": "/img/apple-touch-icon.png",
       "ecosystem": "/ecosystem/",

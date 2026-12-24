@@ -5,7 +5,7 @@ description: أصبحت لصفحات نظرة عامة والترخيص والم
 slug: page-tours-and-how-empora-works-2026-10-27
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-10-27
 ---
@@ -22,7 +22,7 @@ date: 2026-10-27
 
 ## كيف تعمل Empora {#how-empora-works}
 
-تعرض صفحة [كيف تعمل Empora](https://empora.aoneahsan.com/how-empora-works) ست شاشات من الحساب، خطوة بخطوة،
+تعرض صفحة [كيف تعمل Empora](https://emporacommerce.com/how-empora-works) ست شاشات من الحساب، خطوة بخطوة،
 قبل تسجيل الدخول. وتنتهي بزر **فتح لوحة التحكم**.
 
 التفاصيل في [حسابك على Empora وجولات الصفحات](/getting-started/your-empora-account).

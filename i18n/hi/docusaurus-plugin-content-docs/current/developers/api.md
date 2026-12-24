@@ -19,12 +19,12 @@ last_update:
 **Empora API आपके अपने लाइसेंस, वे साइटें जिन पर वे चालू हैं, आपका प्लान और आपके स्टोर कनेक्शन पढ़ता है, और दो बदलाव करता है: किसी साइट को बंद करना और किसी कनेक्शन का नाम बदलना।** स्टोर डिस्कनेक्ट करने का अनुरोध किया जा सकता है, जो फिर Empora पर आपकी हां का इंतज़ार करता है। इसका पता है:
 
 ```text
-https://empora-api.aoneahsan.com/api/v1
+https://api.emporacommerce.com/api/v1
 ```
 
 नीचे का हर रूट JSON में जवाब देता है और सिर्फ़ उसी खाते तक पहुंचता है जिसकी वह कुंजी है। किसी और के खाते की किसी पंक्ति पर जवाब `404` आता है, कभी `403` नहीं, ताकि कुंजी को यह तक पता न चल सके कि वह पंक्ति मौजूद है।
 
-मशीन से पढ़ा जा सकने वाला विवरण [`/api/v1/openapi.json`](https://empora-api.aoneahsan.com/api/v1/openapi.json) है (OpenAPI 3.1, [Markdown](https://empora-api.aoneahsan.com/api/v1/openapi.md) में भी)। इसके लिए किसी कुंजी की ज़रूरत नहीं, और यह उसी सूची से बनता है जिससे रूट बनते हैं, इसलिए अगर इस पेज का कोई रूट वहां नहीं है, तो गलती इस पेज की है।
+मशीन से पढ़ा जा सकने वाला विवरण [`/api/v1/openapi.json`](https://api.emporacommerce.com/api/v1/openapi.json) है (OpenAPI 3.1, [Markdown](https://api.emporacommerce.com/api/v1/openapi.md) में भी)। इसके लिए किसी कुंजी की ज़रूरत नहीं, और यह उसी सूची से बनता है जिससे रूट बनते हैं, इसलिए अगर इस पेज का कोई रूट वहां नहीं है, तो गलती इस पेज की है।
 
 ## अनुरोधों के साथ कुंजी भेजना {#signing-requests}
 
@@ -33,7 +33,7 @@ https://empora-api.aoneahsan.com/api/v1
 ```bash
 export EMPORA_KEY='em_pat_…'
 
-curl -s https://empora-api.aoneahsan.com/api/v1/licences \
+curl -s https://api.emporacommerce.com/api/v1/licences \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -99,7 +99,7 @@ API सिर्फ़ कुंजियां स्वीकार करत�
 सूचियां सबसे नई चीज़ से शुरू होती हैं, एक पेज में 20। `limit` से 50 तक मांगें। जब `meta.next_cursor` कोई स्ट्रिंग हो, तो अगले पेज के लिए उसे `cursor` के रूप में वापस भेजें; जब वह `null` हो, तो आपके पास आखिरी पेज है।
 
 ```bash
-curl -s "https://empora-api.aoneahsan.com/api/v1/sites?limit=50&cursor=$NEXT" \
+curl -s "https://api.emporacommerce.com/api/v1/sites?limit=50&cursor=$NEXT" \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -132,7 +132,7 @@ curl -s "https://empora-api.aoneahsan.com/api/v1/sites?limit=50&cursor=$NEXT" \
 आपके लाइसेंस, सबसे नया पहले।
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/licences \
+curl -s https://api.emporacommerce.com/api/v1/licences \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -169,7 +169,7 @@ curl -s https://empora-api.aoneahsan.com/api/v1/licences \
 आपके लाइसेंस कहां-कहां चालू हैं, सबसे नया पहले। सिर्फ़ एक लाइसेंस की साइटों के लिए `licence_id` जोड़ें।
 
 ```bash
-curl -s "https://empora-api.aoneahsan.com/api/v1/sites?licence_id=4182" \
+curl -s "https://api.emporacommerce.com/api/v1/sites?licence_id=4182" \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -201,7 +201,7 @@ curl -s "https://empora-api.aoneahsan.com/api/v1/sites?licence_id=4182" \
 **साइटें, किसी साइट को बंद करना** (`sites:write`) चाहिए। यह लाइसेंस पर उस साइट की जगह खाली करता है, ठीक वैसे ही जैसे आपके डैशबोर्ड में **बंद करें**। उस साइट का प्लगइन इस लाइसेंस से जांच करना तब तक बंद कर देता है, जब तक उसे फिर से चालू न किया जाए। स्टोर के अपने डेटा को छुआ नहीं जाता।
 
 ```bash
-curl -s -X POST https://empora-api.aoneahsan.com/api/v1/sites/9031/deactivate \
+curl -s -X POST https://api.emporacommerce.com/api/v1/sites/9031/deactivate \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -214,7 +214,7 @@ curl -s -X POST https://empora-api.aoneahsan.com/api/v1/sites/9031/deactivate \
 **प्लान और बिलिंग, पढ़ना** (`plan:read`) चाहिए।
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/plan \
+curl -s https://api.emporacommerce.com/api/v1/plan \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -242,7 +242,7 @@ curl -s https://empora-api.aoneahsan.com/api/v1/plan \
 आपके डैशबोर्ड से जुड़े स्टोर, सबसे नया पहले।
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/stores \
+curl -s https://api.emporacommerce.com/api/v1/stores \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -276,7 +276,7 @@ curl -s https://empora-api.aoneahsan.com/api/v1/stores \
 **स्टोर कनेक्शन, किसी कनेक्शन का नाम बदलना** (`stores:write`) चाहिए। सिर्फ़ Empora पर दिखने वाला नाम बदलता है; स्टोर को खुद छुआ नहीं जाता।
 
 ```bash
-curl -s -X PATCH https://empora-api.aoneahsan.com/api/v1/stores/311 \
+curl -s -X PATCH https://api.emporacommerce.com/api/v1/stores/311 \
   -H "Authorization: Bearer $EMPORA_KEY" \
   -H "Content-Type: application/json" \
   -d '{"name": "Harbour Tea, wholesale"}'
@@ -289,7 +289,7 @@ curl -s -X PATCH https://empora-api.aoneahsan.com/api/v1/stores/311 \
 **स्टोर कनेक्शन, किसी स्टोर को डिस्कनेक्ट करना** (`stores:delete`) चाहिए। यह कुछ भी डिस्कनेक्ट नहीं करता। यह अनुरोध करता है, और आपके लिए एक लिंक के साथ `202` जवाब देता है:
 
 ```bash
-curl -s -X DELETE https://empora-api.aoneahsan.com/api/v1/stores/311 \
+curl -s -X DELETE https://api.emporacommerce.com/api/v1/stores/311 \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -306,7 +306,7 @@ curl -s -X DELETE https://empora-api.aoneahsan.com/api/v1/stores/311 \
       "url": "https://shop.example.com",
       "connected_at": "2026-03-14T16:41:09+00:00"
     },
-    "confirm_url": "https://empora.aoneahsan.com/dashboard/confirm/rq_4hx9t2mk7qv3bn8wz6pc1jfd",
+    "confirm_url": "https://emporacommerce.com/dashboard/confirm/rq_4hx9t2mk7qv3bn8wz6pc1jfd",
     "expires_at": "2026-11-21T09:24:03+00:00",
     "note": "Nothing happens unless you say yes here."
   }

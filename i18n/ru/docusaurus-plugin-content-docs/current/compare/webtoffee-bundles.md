@@ -10,7 +10,7 @@ keywords:
 
 Разработчик плагинов, чьи наборы со скидкой объединяют его плагины для счетов, купонов, подарочных карт и импорта-экспорта; у каждого плагина остаётся лицензия на один сайт.
 
-**Проверено 2026-12-22.** <a href="https://www.webtoffee.com/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/webtoffee-bundles).
+**Проверено 2026-12-22.** <a href="https://www.webtoffee.com/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://emporacommerce.com/compare/webtoffee-bundles).
 
 ## Сколько это стоит у них {#what-it-costs-there}
 

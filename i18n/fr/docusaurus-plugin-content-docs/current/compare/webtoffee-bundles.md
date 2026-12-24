@@ -10,7 +10,7 @@ keywords:
 
 Un éditeur d’extensions dont les lots regroupent à prix réduit ses extensions de facturation, de coupons, de cartes cadeaux et d’import-export ; chaque extension garde une licence pour un seul site.
 
-**Dernière vérification le 2026-12-22.** <a href="https://www.webtoffee.com/" rel="noopener noreferrer nofollow" target="_blank">Vérifiez vous-même sur leur site</a>. Le tableau côte à côte se trouve sur le [site d’Empora](https://empora.aoneahsan.com/compare/webtoffee-bundles).
+**Dernière vérification le 2026-12-22.** <a href="https://www.webtoffee.com/" rel="noopener noreferrer nofollow" target="_blank">Vérifiez vous-même sur leur site</a>. Le tableau côte à côte se trouve sur le [site d’Empora](https://emporacommerce.com/compare/webtoffee-bundles).
 
 ## Ce que cela coûte chez eux {#what-it-costs-there}
 

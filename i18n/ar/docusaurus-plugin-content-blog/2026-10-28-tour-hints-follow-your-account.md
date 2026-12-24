@@ -5,7 +5,7 @@ description: أصبح عرض الجولة في سطر واحد يظهر مرة �
 slug: tour-hints-follow-your-account-2026-10-28
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-10-28
 ---
@@ -23,7 +23,7 @@ date: 2026-10-28
 ## «كيف تعمل Empora» من الصفحة الرئيسية {#how-empora-works-from-the-home-page}
 
 في الصفحة الرئيسية الآن زر ثالث، **كيف تعمل Empora**، بعد **البدء الآن** و**استكشاف الميزات**.
-ويفتح [كيف تعمل Empora](https://empora.aoneahsan.com/how-empora-works)، ست شاشات من الحساب، خطوة بخطوة، قبل
+ويفتح [كيف تعمل Empora](https://emporacommerce.com/how-empora-works)، ست شاشات من الحساب، خطوة بخطوة، قبل
 تسجيل الدخول.
 
 التفاصيل في [حسابك على Empora وجولات الصفحات](/getting-started/your-empora-account).

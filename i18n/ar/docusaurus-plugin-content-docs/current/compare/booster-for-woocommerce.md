@@ -10,7 +10,7 @@ keywords:
 
 إضافة شاملة موجودة منذ سنوات طويلة، نواتها المجانية على WordPress.org، ولها فئة Elite يعدّ فيها المزوّد 140 وحدة أو أكثر.
 
-**آخر تحقق في 2026-12-22.** <a href="https://booster.io/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/booster-for-woocommerce).
+**آخر تحقق في 2026-12-22.** <a href="https://booster.io/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://emporacommerce.com/compare/booster-for-woocommerce).
 
 ## التكلفة لديهم {#what-it-costs-there}
 

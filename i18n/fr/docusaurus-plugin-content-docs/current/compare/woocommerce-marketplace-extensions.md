@@ -11,7 +11,7 @@ keywords:
 
 La voie officielle : chaque tâche est une extension payante distincte de la place de marché WooCommerce, chacune avec sa propre licence annuelle.
 
-**Dernière vérification le 2026-12-22.** <a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">Vérifiez vous-même sur leur site</a>. Le tableau côte à côte se trouve sur le [site d’Empora](https://empora.aoneahsan.com/compare/woocommerce-marketplace-extensions).
+**Dernière vérification le 2026-12-22.** <a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">Vérifiez vous-même sur leur site</a>. Le tableau côte à côte se trouve sur le [site d’Empora](https://emporacommerce.com/compare/woocommerce-marketplace-extensions).
 
 ## Ce que cela coûte chez eux {#what-it-costs-there}
 

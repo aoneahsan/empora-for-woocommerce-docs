@@ -18,7 +18,7 @@ import PlanTable from '@site/src/components/PlanTable';
 
 ## Откуда берутся лицензии {#where-licenses-come-from}
 
-Купите тариф на сайте продукта: [empora.aoneahsan.com/pricing](https://empora.aoneahsan.com/pricing). На странице цен — актуальные тарифы и состав каждого. После покупки лицензионный ключ появится в [вашем аккаунте](https://empora.aoneahsan.com/dashboard/license).
+Купите тариф на сайте продукта: [emporacommerce.com/pricing](https://emporacommerce.com/pricing). На странице цен — актуальные тарифы и состав каждого. После покупки лицензионный ключ появится в [вашем аккаунте](https://emporacommerce.com/dashboard/license).
 
 <PlanTable />
 
@@ -55,7 +55,7 @@ import PlanTable from '@site/src/components/PlanTable';
 Одну лицензию можно подключить к нескольким сайтам в пределах лимита тарифа. Чтобы освободить место:
 
 - **В WordPress:** **Empora → Тариф → Отключить лицензию** на сайте, который нужно освободить.
-- **В аккаунте:** [empora.aoneahsan.com/dashboard/license](https://empora.aoneahsan.com/dashboard/license) → деактивируйте сайт в списке подключённых сайтов.
+- **В аккаунте:** [emporacommerce.com/dashboard/license](https://emporacommerce.com/dashboard/license) → деактивируйте сайт в списке подключённых сайтов.
 
 ## Если активация не проходит {#troubleshooting-activation}
 

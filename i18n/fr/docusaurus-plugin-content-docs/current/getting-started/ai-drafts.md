@@ -12,7 +12,7 @@ sidebar_position: 5
 
 # Les brouillons IA de votre compte Empora
 
-**Brouillons IA** est une page de votre compte Empora, sur [empora.aoneahsan.com/dashboard/ai](https://empora.aoneahsan.com/dashboard/ai), juste après Boutiques. Rédigez une description de produit, ou demandez comment fonctionnent les réglages d’un module. Vous lisez chaque mot avant qu’il n’aille où que ce soit.
+**Brouillons IA** est une page de votre compte Empora, sur [emporacommerce.com/dashboard/ai](https://emporacommerce.com/dashboard/ai), juste après Boutiques. Rédigez une description de produit, ou demandez comment fonctionnent les réglages d’un module. Vous lisez chaque mot avant qu’il n’aille où que ce soit.
 
 ## Ce que vous pouvez demander {#what-you-can-ask-for}
 
@@ -31,7 +31,7 @@ Relisez une description de produit avant de l’utiliser : vérifiez chaque ta
 
 ## Votre quota et votre niveau {#your-allowance-and-level}
 
-**Ce mois-ci** indique combien de brouillons il vous reste avec votre formule et quand le compteur repart. Le niveau affiché à côté indique comment les brouillons sont rédigés : **Spark** (rapide et efficace), **Pulse** (raisonnement plus fin) ou **Surge** (réflexion la plus poussée). Quand les brouillons du mois sont épuisés, ou si les brouillons IA ne font pas partie de votre formule, la page renvoie vers la [page des tarifs](https://empora.aoneahsan.com/pricing), qui indique combien de brouillons chaque formule donne par mois.
+**Ce mois-ci** indique combien de brouillons il vous reste avec votre formule et quand le compteur repart. Le niveau affiché à côté indique comment les brouillons sont rédigés : **Spark** (rapide et efficace), **Pulse** (raisonnement plus fin) ou **Surge** (réflexion la plus poussée). Quand les brouillons du mois sont épuisés, ou si les brouillons IA ne font pas partie de votre formule, la page renvoie vers la [page des tarifs](https://emporacommerce.com/pricing), qui indique combien de brouillons chaque formule donne par mois.
 
 ## Votre texte {#your-text}
 

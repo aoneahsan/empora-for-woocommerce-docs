@@ -14,7 +14,7 @@ keywords:
 
 # 核验许可证
 
-任何人都可以在[验证页面](https://empora.aoneahsan.com/verify-license)上核验白标部署。验证由我们的许可服务执行。
+任何人都可以在[验证页面](https://emporacommerce.com/verify-license)上核验白标部署。验证由我们的许可服务执行。
 
 ## 按密钥 {#by-key}
 

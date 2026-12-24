@@ -16,7 +16,7 @@ keywords:
 
 Una licencia de marca blanca significa que operamos Empora por usted, con su nombre, su logotipo y sus colores. Usted
 lo ofrece a sus propios comerciantes; nosotros lo alojamos, lo implementamos y lo mantenemos actualizado. Esta sección
-explica lo que eso cubre. Los precios no se repiten aquí: la [página de precios](https://empora.aoneahsan.com/white-label/pricing)
+explica lo que eso cubre. Los precios no se repiten aquí: la [página de precios](https://emporacommerce.com/white-label/pricing)
 los obtiene de nuestro servicio de licencias, y esa es la cifra que usted paga. El pago se hace por transferencia
 bancaria de Wise; confirmamos la transferencia y le enviamos su clave de licencia por correo.
 
@@ -25,7 +25,7 @@ bancaria de Wise; confirmamos la transferencia y le enviamos su clave de licenci
 - **Una licencia.** No exclusiva: podemos licenciar Empora también a otros. Usted elige las partes que quiere con su marca, y dos partes juntas cuestan menos que por separado.
 - **La compra total.** Exclusiva. Usted recibe el código fuente privado del panel y de su backend, y dejamos de vender
   Empora a cualquier otra persona. Después nos paga una regalía del 7% sobre los ingresos brutos que genere Empora,
-  mientras genere ingresos. Detalles: [la compra total](https://empora.aoneahsan.com/white-label/buyout).
+  mientras genere ingresos. Detalles: [la compra total](https://emporacommerce.com/white-label/buyout).
 
 ## Lo que sigue siendo GPL {#what-stays-gpl}
 
@@ -44,4 +44,4 @@ licencia.
 - [Preguntas que hacen los compradores](./faq.md)
 
 Los cambios hechos solo para usted son trabajo a medida y se cotizan aparte:
-[consulte sobre trabajo a medida](https://empora.aoneahsan.com/white-label/custom-work).
+[consulte sobre trabajo a medida](https://emporacommerce.com/white-label/custom-work).

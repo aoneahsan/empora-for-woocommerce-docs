@@ -10,7 +10,7 @@ keywords:
 
 Un pass annuel pour toutes les extensions de Barn2 (19 listées), dont les tableaux de produits, les filtres, l’aperçu rapide, les remises et la commande pour restaurants.
 
-**Dernière vérification le 2026-12-22.** <a href="https://barn2.com/" rel="noopener noreferrer nofollow" target="_blank">Vérifiez vous-même sur leur site</a>. Le tableau côte à côte se trouve sur le [site d’Empora](https://empora.aoneahsan.com/compare/barn2-all-access).
+**Dernière vérification le 2026-12-22.** <a href="https://barn2.com/" rel="noopener noreferrer nofollow" target="_blank">Vérifiez vous-même sur leur site</a>. Le tableau côte à côte se trouve sur le [site d’Empora](https://emporacommerce.com/compare/barn2-all-access).
 
 ## Ce que cela coûte chez eux {#what-it-costs-there}
 

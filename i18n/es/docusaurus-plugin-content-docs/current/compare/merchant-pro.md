@@ -10,7 +10,7 @@ keywords:
 
 Un plugin de módulos de aThemes centrado en la conversión, que su sitio describe como 45 herramientas de WooCommerce o más en un solo plugin.
 
-**Última comprobación: 2026-12-22.** <a href="https://athemes.com/merchant/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en el sitio de aThemes</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://empora.aoneahsan.com/compare/merchant-pro).
+**Última comprobación: 2026-12-22.** <a href="https://athemes.com/merchant/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en el sitio de aThemes</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://emporacommerce.com/compare/merchant-pro).
 
 ## Cuánto cuesta Merchant Pro (aThemes) {#what-it-costs-there}
 

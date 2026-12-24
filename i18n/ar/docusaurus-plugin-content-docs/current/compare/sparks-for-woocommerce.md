@@ -11,7 +11,7 @@ keywords:
 
 إضافة لميزات واجهة المتجر من Themeisle: قائمة الأمنيات، وجداول المقارنة، والعرض السريع، والعينات اللونية، وعلامات تبويب المنتج، وأشرطة الإعلانات، تُباع سنويًا.
 
-**آخر تحقق في 2026-12-22.** <a href="https://themeisle.com/plugins/sparks-for-woocommerce/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/sparks-for-woocommerce).
+**آخر تحقق في 2026-12-22.** <a href="https://themeisle.com/plugins/sparks-for-woocommerce/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://emporacommerce.com/compare/sparks-for-woocommerce).
 
 ## التكلفة لديهم {#what-it-costs-there}
 

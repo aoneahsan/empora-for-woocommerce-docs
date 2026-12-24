@@ -11,7 +11,7 @@ keywords:
 
 Un plugin de Themeisle con funciones para la vitrina: lista de deseos, tablas comparativas, vista rápida, muestras de variantes, pestañas de producto y barras de anuncios, vendido por año.
 
-**Última comprobación: 2026-12-22.** <a href="https://themeisle.com/plugins/sparks-for-woocommerce/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en el sitio de Themeisle</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://empora.aoneahsan.com/compare/sparks-for-woocommerce).
+**Última comprobación: 2026-12-22.** <a href="https://themeisle.com/plugins/sparks-for-woocommerce/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en el sitio de Themeisle</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://emporacommerce.com/compare/sparks-for-woocommerce).
 
 ## Cuánto cuesta Sparks for WooCommerce (Themeisle) {#what-it-costs-there}
 

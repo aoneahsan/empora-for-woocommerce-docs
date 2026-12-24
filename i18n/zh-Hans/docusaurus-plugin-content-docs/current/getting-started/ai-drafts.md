@@ -12,7 +12,7 @@ sidebar_position: 5
 
 # Empora 账户中的 AI 草稿
 
-**AI 草稿**是您 Empora 账户中的一个页面，地址为 [empora.aoneahsan.com/dashboard/ai](https://empora.aoneahsan.com/dashboard/ai)，位于“商店”之后。您可以起草商品描述，或询问某个模块的设置怎么用。每个字都要经过您过目，才会用到任何地方。
+**AI 草稿**是您 Empora 账户中的一个页面，地址为 [emporacommerce.com/dashboard/ai](https://emporacommerce.com/dashboard/ai)，位于“商店”之后。您可以起草商品描述，或询问某个模块的设置怎么用。每个字都要经过您过目，才会用到任何地方。
 
 ## 可以请求什么 {#what-you-can-ask-for}
 
@@ -31,7 +31,7 @@ sidebar_position: 5
 
 ## 额度与级别 {#your-allowance-and-level}
 
-**本月**显示您的套餐还剩多少份草稿，以及额度何时重新开始。旁边的级别说明草稿以哪种方式撰写：**Spark**（快速高效）、**Pulse**（推理更敏锐）或 **Surge**（思考最深入）。当本月的草稿用完，或您的套餐不包含 AI 草稿时，页面会链接到[价格页面](https://empora.aoneahsan.com/pricing)，那里列出了每个套餐每月提供多少份草稿。
+**本月**显示您的套餐还剩多少份草稿，以及额度何时重新开始。旁边的级别说明草稿以哪种方式撰写：**Spark**（快速高效）、**Pulse**（推理更敏锐）或 **Surge**（思考最深入）。当本月的草稿用完，或您的套餐不包含 AI 草稿时，页面会链接到[价格页面](https://emporacommerce.com/pricing)，那里列出了每个套餐每月提供多少份草稿。
 
 ## 您的文字 {#your-text}
 

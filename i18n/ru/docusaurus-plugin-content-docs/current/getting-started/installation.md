@@ -41,7 +41,7 @@ Empora ещё нет в каталоге плагинов WordPress.org, поэ�
 ## Установка плагина {#install-the-plugin}
 
 1. Скачайте ZIP-архив плагина. Бесплатная сборка доступна на
-   [empora.aoneahsan.com](https://empora.aoneahsan.com); премиум-сборку вы получаете после оформления
+   [emporacommerce.com](https://emporacommerce.com); премиум-сборку вы получаете после оформления
    тарифа (см. [Тарифы и цены](/pricing)).
 2. В админке WordPress откройте **Плагины → Добавить новый плагин → Загрузить плагин**.
 3. Выберите файл `empora-for-woocommerce-*.zip` и нажмите **Установить**.
@@ -86,7 +86,7 @@ Empora ещё нет в каталоге плагинов WordPress.org, поэ�
   поверх установленной копии. Настройки и данные сохранятся: WordPress заменяет только файлы плагина.
 
 О новых версиях сообщает [список изменений](/changelog), у которого есть
-[RSS-лента](https://empora-docs.aoneahsan.com/changelog/rss.xml).
+[RSS-лента](https://docs.emporacommerce.com/changelog/rss.xml).
 
 ## Удаление {#uninstalling}
 

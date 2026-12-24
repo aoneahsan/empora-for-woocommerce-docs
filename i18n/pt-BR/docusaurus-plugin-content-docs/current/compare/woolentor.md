@@ -10,7 +10,7 @@ keywords:
 
 Um plugin de módulos e construtor de páginas para WooCommerce com um nível gratuito e um nível Pro vendido por quantidade de sites.
 
-**Última conferência em 2026-12-22.** <a href="https://woolentor.com/" rel="noopener noreferrer nofollow" target="_blank">Confira o site deles você mesmo</a>. A tabela lado a lado está no [site do Empora](https://empora.aoneahsan.com/compare/woolentor).
+**Última conferência em 2026-12-22.** <a href="https://woolentor.com/" rel="noopener noreferrer nofollow" target="_blank">Confira o site deles você mesmo</a>. A tabela lado a lado está no [site do Empora](https://emporacommerce.com/compare/woolentor).
 
 ## Quanto custa lá {#what-it-costs-there}
 

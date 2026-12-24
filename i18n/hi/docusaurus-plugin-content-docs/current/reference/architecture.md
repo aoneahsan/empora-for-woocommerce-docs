@@ -23,7 +23,7 @@ flowchart LR
     Plugin["Empora प्लगइन\n(फ़्री कोर + प्रीमियम मॉड्यूल)\nReact एडमिन"]
   end
   subgraph Cloud["Empora की होस्टिंग पर"]
-    Web["मार्केटिंग + डैशबोर्ड\nempora.aoneahsan.com"]
+    Web["मार्केटिंग + डैशबोर्ड\nemporacommerce.com"]
     API["बैकएंड API\nLaravel + Nova\nलाइसेंस + बिलिंग"]
   end
   Plugin -- "लाइसेंस चालू करना / जांच (HTTPS)" --> API
@@ -52,7 +52,7 @@ flowchart LR
 
 ## 2. मार्केटिंग + डैशबोर्ड वेब ऐप {#2-the-marketing--dashboard-web-app}
 
-एक **React 19 + Vite + TanStack Router** ऐप्लिकेशन (`empora.aoneahsan.com`), जिसमें ये हैं:
+एक **React 19 + Vite + TanStack Router** ऐप्लिकेशन (`emporacommerce.com`), जिसमें ये हैं:
 
 - मार्केटिंग पेज (होम, फ़ीचर, प्राइसिंग, बदलाव सूची)।
 - दस्तावेज़ और कानूनी पेज।

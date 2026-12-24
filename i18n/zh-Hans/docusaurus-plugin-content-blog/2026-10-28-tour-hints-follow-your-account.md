@@ -4,7 +4,7 @@ description: 一行导览提示现在对您的账户只显示一次，在所有�
 slug: tour-hints-follow-your-account-2026-10-28
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-10-28
 ---
@@ -19,6 +19,6 @@ date: 2026-10-28
 
 ## 从首页打开“Empora 如何运作” {#how-empora-works-from-the-home-page}
 
-首页现在有第三个按钮：**看看 Empora 如何运作**，位于**开始使用**和**了解功能**之后。它会打开 [Empora 如何运作](https://empora.aoneahsan.com/how-empora-works)，让您在登录之前一步一步看到账户的六个界面。
+首页现在有第三个按钮：**看看 Empora 如何运作**，位于**开始使用**和**了解功能**之后。它会打开 [Empora 如何运作](https://emporacommerce.com/how-empora-works)，让您在登录之前一步一步看到账户的六个界面。
 
 详细说明见[您的 Empora 账户与页面导览](/getting-started/your-empora-account)。

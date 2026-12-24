@@ -19,7 +19,7 @@ last_update:
 
 **آپ کے Empora اکاؤنٹ تک وہ ٹولز پہنچ سکتے ہیں جنہیں آپ خود جوڑیں:** رسائی کلید والی کوئی اسکرپٹ یا اسپریڈشیٹ، Claude یا
 ChatGPT جیسا کوئی اسسٹنٹ، یا آپ کا کوئی سرور جسے ہر تبدیلی کی خبر ویب ہُک سے ملتی ہے۔ یہ تینوں آپ کے اکاؤنٹ میں
-**ترتیبات، [دوسری ایپس](https://empora.aoneahsan.com/dashboard/settings?tab=apps)** کے تحت سیٹ کیے جاتے ہیں، ہر پلان پر، Free سمیت۔
+**ترتیبات، [دوسری ایپس](https://emporacommerce.com/dashboard/settings?tab=apps)** کے تحت سیٹ کیے جاتے ہیں، ہر پلان پر، Free سمیت۔
 
 ہر ایک صرف انہی حصوں تک پہنچتا ہے جن پر آپ نشان لگائیں، اور صرف آپ کے اپنے اکاؤنٹ تک۔ ان میں سے کوئی بھی آپ کے اسٹور تک
 نہیں پہنچتا: آپ کے خریدار، آرڈرز اور پروڈکٹس آپ کے اپنے WordPress ڈیٹا بیس میں رہتے ہیں، اور یہاں کی کوئی چیز اسے نہیں بدلتی۔
@@ -67,10 +67,10 @@ ChatGPT جیسا کوئی اسسٹنٹ، یا آپ کا کوئی سرور جسے
 
 | کیا | پتا |
 |---|---|
-| API | `https://empora-api.aoneahsan.com/api/v1` |
-| اس کی OpenAPI تفصیل | ⁦[`/api/v1/openapi.json`](https://empora-api.aoneahsan.com/api/v1/openapi.json)⁩، اور [Markdown](https://empora-api.aoneahsan.com/api/v1/openapi.md) میں بھی |
-| اسسٹنٹس کے لیے پتا (MCP) | `https://empora-api.aoneahsan.com/mcp` |
-| یہ سب کہاں سیٹ ہوتا ہے | [ترتیبات، دوسری ایپس](https://empora.aoneahsan.com/dashboard/settings?tab=apps) اور [ترتیبات، سیکیورٹی](https://empora.aoneahsan.com/dashboard/settings?tab=security) |
+| API | `https://api.emporacommerce.com/api/v1` |
+| اس کی OpenAPI تفصیل | ⁦[`/api/v1/openapi.json`](https://api.emporacommerce.com/api/v1/openapi.json)⁩، اور [Markdown](https://api.emporacommerce.com/api/v1/openapi.md) میں بھی |
+| اسسٹنٹس کے لیے پتا (MCP) | `https://api.emporacommerce.com/mcp` |
+| یہ سب کہاں سیٹ ہوتا ہے | [ترتیبات، دوسری ایپس](https://emporacommerce.com/dashboard/settings?tab=apps) اور [ترتیبات، سیکیورٹی](https://emporacommerce.com/dashboard/settings?tab=security) |
 
 OpenAPI فائل اسی فہرست سے بنتی ہے جس سے سرور اپنے روٹس رجسٹر کرتا ہے، اس لیے دونوں میں فرق نہیں ہو سکتا۔ اس کے لیے
 کسی کلید کی ضرورت نہیں۔
@@ -97,7 +97,7 @@ Empora رسائی کلید یا ویب ہُک کا سائننگ سیکرٹ صر�
 
 ## یہ پلگ اِن کی REST API نہیں {#not-the-plugin-api}
 
-اس حصے کی ہر چیز `empora-api.aoneahsan.com` پر آپ کے **Empora اکاؤنٹ** سے بات کرتی ہے۔ آپ کے اسٹور پر لگے WordPress
+اس حصے کی ہر چیز `api.emporacommerce.com` پر آپ کے **Empora اکاؤنٹ** سے بات کرتی ہے۔ آپ کے اسٹور پر لگے WordPress
 پلگ اِن کے اپنے اندرونی روٹس ⁦`/wp-json/aiowc/v1`⁩ کے تحت ہیں، جو اس کی ایڈمن اسکرینوں کے لیے ہیں اور باہر سے استعمال
 کے لیے نہیں بنے۔ ان کی تفصیل [REST API](../reference/rest-api.md) میں ہے۔
 

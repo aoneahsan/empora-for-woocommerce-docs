@@ -4,7 +4,7 @@ description: Empora for WooCommerce 1.0.0 尚未发布。本文介绍首个版�
 slug: 1-0-0-in-preparation
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-08-29
 ---
@@ -35,4 +35,4 @@ WordPress 6.6 或更高版本、WooCommerce 8.0 或更高版本、PHP 8.1 或更
 
 ## 订阅 {#subscribing}
 
-这份更新日志提供 [RSS 订阅源](https://empora-docs.aoneahsan.com/changelog/rss.xml)。如果您想收到版本说明，而不必反复回来查看，可以订阅它。
+这份更新日志提供 [RSS 订阅源](https://docs.emporacommerce.com/changelog/rss.xml)。如果您想收到版本说明，而不必反复回来查看，可以订阅它。

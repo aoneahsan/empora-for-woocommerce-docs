@@ -39,4 +39,4 @@ de Apple que usted aporte o pague.
 
 Su dominio, las cuentas de sus tiendas y cualquier servicio de pago que decida conectar corren por su cuenta.
 
-Vea las partes y sus precios en la [página de precios](https://empora.aoneahsan.com/white-label/pricing).
+Vea las partes y sus precios en la [página de precios](https://emporacommerce.com/white-label/pricing).

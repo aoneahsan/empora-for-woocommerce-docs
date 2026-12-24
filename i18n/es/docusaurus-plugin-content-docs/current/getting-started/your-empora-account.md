@@ -1,7 +1,7 @@
 ---
 id: your-empora-account
 title: Su cuenta de Empora y los recorridos por las páginas
-description: Qué hace cada página de su cuenta de Empora en empora.aoneahsan.com y cómo se la presentan los recorridos de cada página y el recorrido Cómo funciona Empora.
+description: Qué hace cada página de su cuenta de Empora en emporacommerce.com y cómo se la presentan los recorridos de cada página y el recorrido Cómo funciona Empora.
 keywords:
   - empora account
   - empora dashboard
@@ -12,13 +12,13 @@ sidebar_position: 4
 
 # Su cuenta de Empora y los recorridos por las páginas
 
-Su cuenta de Empora en [empora.aoneahsan.com](https://empora.aoneahsan.com/dashboard) reúne sus licencias, descargas,
+Su cuenta de Empora en [emporacommerce.com](https://emporacommerce.com/dashboard) reúne sus licencias, descargas,
 tiendas conectadas, facturación y ajustes. Inicia sesión con Google.
 
 ## Véala antes de iniciar sesión {#see-it-before-you-sign-in}
 
 En la página de inicio, **Ver cómo funciona Empora** está junto a **Comenzar** y **Explorar las funciones**.
-[Cómo funciona Empora](https://empora.aoneahsan.com/how-empora-works) muestra seis pantallas de la cuenta, un paso a
+[Cómo funciona Empora](https://emporacommerce.com/how-empora-works) muestra seis pantallas de la cuenta, un paso a
 la vez. Use los puntos numerados, **Anterior** y **Siguiente**, las teclas de flecha o deslice el dedo en un teléfono.
 Cada paso tiene su propia dirección (`?step=3`), así que puede compartir un solo paso.
 

@@ -18,7 +18,7 @@ Una actualización es una versión nueva del plugin o del panel: correcciones, p
 agregamos a Empora. Construimos cada una con su marca y la enviamos a su implementación.
 
 - Cada licencia y la compra total incluyen una cantidad de meses de actualizaciones, contados desde el día en que paga.
-  La [página de actualizaciones](https://empora.aoneahsan.com/white-label/updates) muestra cuántos son y los planes de
+  La [página de actualizaciones](https://emporacommerce.com/white-label/updates) muestra cuántos son y los planes de
   renovación.
 - Cuando se agotan los meses, su implementación sigue funcionando con la última versión que enviamos. No se desactiva nada.
 - Una renovación se cuenta desde la fecha posterior entre hoy y el día en que terminan sus actualizaciones actuales,

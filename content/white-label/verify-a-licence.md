@@ -14,7 +14,7 @@ keywords:
 
 # Verifying a licence
 
-Anyone can check a white-label deployment on the [verify page](https://empora.aoneahsan.com/verify-license).
+Anyone can check a white-label deployment on the [verify page](https://emporacommerce.com/verify-license).
 Verification is run by our licence service.
 
 ## By key {#by-key}

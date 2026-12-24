@@ -21,7 +21,7 @@ sidebar_position: 3
 
 ## API аккаунта на бэкенде (Laravel) {#backend-account-api-laravel}
 
-Базовый URL: `https://empora-api.aoneahsan.com/api`. Все маршруты версионированы под `v1`.
+Базовый URL: `https://api.emporacommerce.com/api`. Все маршруты версионированы под `v1`.
 
 :::tip Для своих скриптов используйте публичный API
 Маршруты этого раздела обслуживают панель Empora, и для них нужен вход в саму панель. Чтобы читать свои

@@ -5,7 +5,7 @@ description: La oferta de recorrido de una línea ahora aparece una sola vez por
 slug: tour-hints-follow-your-account-2026-10-28
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-10-28
 ---
@@ -23,7 +23,7 @@ del encabezado sigue iniciando el recorrido cuando quiera.
 ## Cómo funciona Empora, desde la página de inicio {#how-empora-works-from-the-home-page}
 
 La página de inicio ahora tiene un tercer botón, **Ver cómo funciona Empora**, después de **Comenzar** y **Explorar
-las funciones**. Abre [Cómo funciona Empora](https://empora.aoneahsan.com/how-empora-works), seis pantallas de la
+las funciones**. Abre [Cómo funciona Empora](https://emporacommerce.com/how-empora-works), seis pantallas de la
 cuenta, un paso a la vez, antes de iniciar sesión.
 
 Detalles: [Su cuenta de Empora y los recorridos por las páginas](/getting-started/your-empora-account).

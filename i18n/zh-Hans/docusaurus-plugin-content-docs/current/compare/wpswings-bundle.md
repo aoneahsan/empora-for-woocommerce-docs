@@ -10,7 +10,7 @@ keywords:
 
 一家插件开发商，把订阅、礼品卡、积分、钱包、退货管理（RMA）和追加销售漏斗作为独立的 Pro 插件销售，并组合成优惠套装。
 
-**最后核对：2026-12-22**。<a href="https://wpswings.com/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://empora.aoneahsan.com/compare/wpswings-bundle)。
+**最后核对：2026-12-22**。<a href="https://wpswings.com/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://emporacommerce.com/compare/wpswings-bundle)。
 
 ## WPSwings 套装的价格 {#what-it-costs-there}
 

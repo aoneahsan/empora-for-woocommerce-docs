@@ -18,7 +18,7 @@ An update is a new version of the plugin or the dashboard: fixes, security patch
 Empora. We build each one under your brand and ship it to your deployment.
 
 - Every licence and the buyout come with a number of months of updates, counted from the day you pay. The
-  [updates page](https://empora.aoneahsan.com/white-label/updates) shows how many, and the renewal plans.
+  [updates page](https://emporacommerce.com/white-label/updates) shows how many, and the renewal plans.
 - When the months run out, your deployment keeps running on the last version we shipped. Nothing is switched off.
 - A renewal is counted from the later of today and the day your current updates end, so renewing early loses
   nothing.

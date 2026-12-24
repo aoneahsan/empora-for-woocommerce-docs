@@ -10,7 +10,7 @@ keywords:
 
 Un plugin todo en uno con muchos años en el mercado, con un núcleo gratuito en WordPress.org y un nivel Elite que el proveedor cifra en 140 módulos o más.
 
-**Última comprobación: 2026-12-22.** <a href="https://booster.io/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en el sitio de Booster</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://empora.aoneahsan.com/compare/booster-for-woocommerce).
+**Última comprobación: 2026-12-22.** <a href="https://booster.io/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en el sitio de Booster</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://emporacommerce.com/compare/booster-for-woocommerce).
 
 ## Cuánto cuesta Booster for WooCommerce {#what-it-costs-there}
 

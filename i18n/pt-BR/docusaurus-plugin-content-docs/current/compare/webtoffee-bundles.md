@@ -10,7 +10,7 @@ keywords:
 
 Um fornecedor de plugins cujos pacotes juntam com desconto os plugins de faturamento, cupons, vales-presente e importação e exportação; cada plugin mantém uma licença para um site.
 
-**Última conferência em 2026-12-22.** <a href="https://www.webtoffee.com/" rel="noopener noreferrer nofollow" target="_blank">Confira o site deles você mesmo</a>. A tabela lado a lado está no [site do Empora](https://empora.aoneahsan.com/compare/webtoffee-bundles).
+**Última conferência em 2026-12-22.** <a href="https://www.webtoffee.com/" rel="noopener noreferrer nofollow" target="_blank">Confira o site deles você mesmo</a>. A tabela lado a lado está no [site do Empora](https://emporacommerce.com/compare/webtoffee-bundles).
 
 ## Quanto custa lá {#what-it-costs-there}
 

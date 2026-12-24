@@ -12,7 +12,7 @@ sidebar_position: 5
 
 # Privacidade e tratamento de dados
 
-Esta página reproduz a declaração de privacidade do próprio plugin (a versão oficial vem dentro do `readme.txt` do plugin e está em [empora.aoneahsan.com/privacy](https://empora.aoneahsan.com/privacy)). O princípio: **os dados da sua loja ficam no seu site**, a menos que você ative de propósito uma integração que os envie para outro lugar.
+Esta página reproduz a declaração de privacidade do próprio plugin (a versão oficial vem dentro do `readme.txt` do plugin e está em [emporacommerce.com/privacy](https://emporacommerce.com/privacy)). O princípio: **os dados da sua loja ficam no seu site**, a menos que você ative de propósito uma integração que os envie para outro lugar.
 
 As políticas foram conferidas com o código em 6 de novembro de 2026 e corrigidas. A nota da versão lista [o que o plugin envia e o que ele nunca enviou](/changelog/update-screen-and-corrected-policies-2026-11-06).
 
@@ -22,7 +22,7 @@ Os dados pessoais dos clientes, os detalhes dos pedidos, o seu catálogo de prod
 
 ## 1. Ativação e validação da licença (só premium) {#1-license-activation--validation-premium-only}
 
-- **Endpoint:** `https://empora-api.aoneahsan.com`
+- **Endpoint:** `https://api.emporacommerce.com`
 - **Quando:** só quando um administrador ativa uma licença em **Empora → Plano** e nas revalidações agendadas.
 - **Dados enviados:** chave de licença, URL do site, nome do site, versão do WordPress, versão do WooCommerce, versão do PHP, versão do plugin.
 - **Por quê:** para verificar a licença e determinar quais módulos premium este site pode ativar.
@@ -34,10 +34,10 @@ As faturas que o plugin gera e os arquivos que os compradores anexam a um produt
 
 ### As páginas de white-label e de verificação do site {#the-websites-white-label-and-verify-pages}
 
-Isto se refere ao site, não ao plugin. As [páginas de white-label](https://empora.aoneahsan.com/white-label) e a
-[página de verificação](https://empora.aoneahsan.com/verify-license) buscam preços, orçamentos e verificações de licença
+Isto se refere ao site, não ao plugin. As [páginas de white-label](https://emporacommerce.com/white-label) e a
+[página de verificação](https://emporacommerce.com/verify-license) buscam preços, orçamentos e verificações de licença
 no nosso serviço de licenças pelo seu navegador, então o seu endereço IP e essas requisições chegam a esse serviço; iniciar
-um pagamento abre a nossa página de pagamento com os dados da transferência, e você paga por transferência bancária pela Wise. A [Política de Privacidade](https://empora.aoneahsan.com/privacy) do
+um pagamento abre a nossa página de pagamento com os dados da transferência, e você paga por transferência bancária pela Wise. A [Política de Privacidade](https://emporacommerce.com/privacy) do
 site (seção 2.6) lista o que o pedido de um comprador de white-label guarda.
 
 ## 3. Integrações de terceiros por módulo (desligadas por padrão) {#3-per-module-third-party-integrations-off-by-default}
@@ -76,7 +76,7 @@ que faz o assistente, ou o seu próprio servidor. Nenhum deles existe até você
 
 ## Fontes oficiais {#canonical-sources}
 
-- Política de Privacidade do plugin: incluída no `readme.txt` e em [empora.aoneahsan.com/privacy](https://empora.aoneahsan.com/privacy).
+- Política de Privacidade do plugin: incluída no `readme.txt` e em [emporacommerce.com/privacy](https://emporacommerce.com/privacy).
 - Política de privacidade do autor: [zaions.com/privacy](https://zaions.com/privacy).
 
 ## Veja também {#related}

@@ -11,7 +11,7 @@ keywords:
 
 The free option on this table: aThemes' Merchant with 16 modules at no cost, published on WordPress.org.
 
-**Last checked 2026-12-22.** <a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/merchant-free).
+**Last checked 2026-12-22.** <a href="https://wordpress.org/plugins/merchant/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://emporacommerce.com/compare/merchant-free).
 
 ## What it costs there {#what-it-costs-there}
 

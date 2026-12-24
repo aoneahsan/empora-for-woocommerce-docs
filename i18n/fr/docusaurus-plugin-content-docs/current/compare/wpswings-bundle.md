@@ -10,7 +10,7 @@ keywords:
 
 Un éditeur d’extensions qui vend les abonnements, les cartes cadeaux, les points, les porte-monnaie, la gestion des retours (RMA) et les tunnels de ventes additionnelles en extensions Pro distinctes, et les regroupe en lots promotionnels.
 
-**Dernière vérification le 2026-12-22.** <a href="https://wpswings.com/" rel="noopener noreferrer nofollow" target="_blank">Vérifiez vous-même sur leur site</a>. Le tableau côte à côte se trouve sur le [site d’Empora](https://empora.aoneahsan.com/compare/wpswings-bundle).
+**Dernière vérification le 2026-12-22.** <a href="https://wpswings.com/" rel="noopener noreferrer nofollow" target="_blank">Vérifiez vous-même sur leur site</a>. Le tableau côte à côte se trouve sur le [site d’Empora](https://emporacommerce.com/compare/wpswings-bundle).
 
 ## Ce que cela coûte chez eux {#what-it-costs-there}
 

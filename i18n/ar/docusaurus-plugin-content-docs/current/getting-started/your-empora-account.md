@@ -1,7 +1,7 @@
 ---
 id: your-empora-account
 title: حسابك على Empora وجولات الصفحات
-description: ما تفعله كل صفحة في حسابك على Empora في empora.aoneahsan.com، وكيف ترشدك جولات الصفحات وجولة «كيف تعمل Empora» التعريفية.
+description: ما تفعله كل صفحة في حسابك على Empora في emporacommerce.com، وكيف ترشدك جولات الصفحات وجولة «كيف تعمل Empora» التعريفية.
 keywords:
   - empora account
   - empora dashboard
@@ -12,13 +12,13 @@ sidebar_position: 4
 
 # حسابك على Empora وجولات الصفحات
 
-يضم حسابك على Empora في [empora.aoneahsan.com](https://empora.aoneahsan.com/dashboard) تراخيصك وتنزيلاتك ومتاجرك
+يضم حسابك على Empora في [emporacommerce.com](https://emporacommerce.com/dashboard) تراخيصك وتنزيلاتك ومتاجرك
 المرتبطة والفوترة والإعدادات. ويكون تسجيل الدخول عبر Google.
 
 ## الاطلاع عليه قبل تسجيل الدخول {#see-it-before-you-sign-in}
 
 في الصفحة الرئيسية، يقع زر **كيف تعمل Empora** بجانب **البدء الآن** و**استكشاف الميزات**.
-وتعرض صفحة [كيف تعمل Empora](https://empora.aoneahsan.com/how-empora-works) ست شاشات من الحساب، خطوة بخطوة.
+وتعرض صفحة [كيف تعمل Empora](https://emporacommerce.com/how-empora-works) ست شاشات من الحساب، خطوة بخطوة.
 وللتنقل بينها: النقاط المرقّمة، أو **السابق** و**التالي**، أو مفاتيح الأسهم، أو السحب على الهاتف. ولكل خطوة عنوانها
 الخاص (⁦`?step=3`⁩)، فيمكن مشاركة خطوة واحدة بعينها.
 

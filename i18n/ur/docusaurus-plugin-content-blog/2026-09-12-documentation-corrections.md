@@ -5,7 +5,7 @@ description: تین ماڈیولز کو 1.0 میں غیر دستیاب لکھا 
 slug: documentation-corrections-2026-09-12
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [documentation]
 date: 2026-09-12
 ---

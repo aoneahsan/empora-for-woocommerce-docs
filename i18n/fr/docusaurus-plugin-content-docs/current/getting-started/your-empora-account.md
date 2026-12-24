@@ -1,7 +1,7 @@
 ---
 id: your-empora-account
 title: "Votre compte Empora et les visites guidées"
-description: "Ce que fait chaque page de votre compte Empora sur empora.aoneahsan.com, et comment les visites guidées et la présentation Comment fonctionne Empora vous font faire le tour."
+description: "Ce que fait chaque page de votre compte Empora sur emporacommerce.com, et comment les visites guidées et la présentation Comment fonctionne Empora vous font faire le tour."
 keywords:
   - empora account
   - empora dashboard
@@ -12,11 +12,11 @@ sidebar_position: 4
 
 # Votre compte Empora et les visites guidées
 
-Votre compte Empora sur [empora.aoneahsan.com](https://empora.aoneahsan.com/dashboard) réunit vos licences, vos téléchargements, vos boutiques connectées, votre facturation et vos paramètres. Vous vous connectez avec Google.
+Votre compte Empora sur [emporacommerce.com](https://emporacommerce.com/dashboard) réunit vos licences, vos téléchargements, vos boutiques connectées, votre facturation et vos paramètres. Vous vous connectez avec Google.
 
 ## Le découvrir avant de vous connecter {#see-it-before-you-sign-in}
 
-Sur la page d’accueil, **Voir comment fonctionne Empora** se trouve à côté de **Commencer** et **Découvrir les fonctionnalités**. [Comment fonctionne Empora](https://empora.aoneahsan.com/how-empora-works) montre six écrans du compte, une étape à la fois. Utilisez les points numérotés, **Précédent** et **Suivant**, les touches fléchées, ou balayez l’écran sur un téléphone. Chaque étape a sa propre adresse (`?step=3`) : vous pouvez donc partager une seule étape.
+Sur la page d’accueil, **Voir comment fonctionne Empora** se trouve à côté de **Commencer** et **Découvrir les fonctionnalités**. [Comment fonctionne Empora](https://emporacommerce.com/how-empora-works) montre six écrans du compte, une étape à la fois. Utilisez les points numérotés, **Précédent** et **Suivant**, les touches fléchées, ou balayez l’écran sur un téléphone. Chaque étape a sa propre adresse (`?step=3`) : vous pouvez donc partager une seule étape.
 
 ## Sur un téléphone {#on-a-phone}
 

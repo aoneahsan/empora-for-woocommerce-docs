@@ -16,10 +16,10 @@ last_update:
 # رسائی کلیدیں
 
 **رسائی کلید آپ کی کسی اسکرپٹ کو آپ کی طرف سے [Empora API](./api.md) کال کرنے دیتی ہے، صرف ان حصوں کے لیے جن پر آپ نشان لگائیں۔**
-یہ ⁦`em_pat_`⁩ سے شروع ہوتی ہے، صرف `https://empora-api.aoneahsan.com/api/v1` پر API کے ساتھ چلتی ہے، اور یہ آپ کی
+یہ ⁦`em_pat_`⁩ سے شروع ہوتی ہے، صرف `https://api.emporacommerce.com/api/v1` پر API کے ساتھ چلتی ہے، اور یہ آپ کی
 لائسنس کلید نہیں: لائسنس کلید آپ کے اسٹور پر پلگ اِن میں ڈالی جاتی ہے، اور رسائی کلید کبھی نہیں۔
 
-کلیدیں آپ کے اکاؤنٹ میں **ترتیبات، [دوسری ایپس](https://empora.aoneahsan.com/dashboard/settings?tab=apps)، رسائی کلیدیں** کے تحت سنبھالی جاتی ہیں۔
+کلیدیں آپ کے اکاؤنٹ میں **ترتیبات، [دوسری ایپس](https://emporacommerce.com/dashboard/settings?tab=apps)، رسائی کلیدیں** کے تحت سنبھالی جاتی ہیں۔
 
 ## کلید بنانا {#making-a-key}
 
@@ -88,7 +88,7 @@ Empora کلید اور صرف ویسی دکھنے والی کسی چیز میں 
 دیتا ہے۔ کوئی بھی کلید اسے کال کر سکتی ہے، چاہے اسے کچھ بھی دیا گیا ہو۔
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/account \
+curl -s https://api.emporacommerce.com/api/v1/account \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 

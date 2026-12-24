@@ -27,7 +27,7 @@ import PlanTable from '@site/src/components/PlanTable';
 
 ## ما خطط الترخيص المتاحة؟ {#what-license-plans-are-available}
 
-تعرض [صفحة الأسعار](https://empora.aoneahsan.com/pricing) الخطط الحالية وأسعارها ووحداتها وحدود المواقع في كلٍّ منها.
+تعرض [صفحة الأسعار](https://emporacommerce.com/pricing) الخطط الحالية وأسعارها ووحداتها وحدود المواقع في كلٍّ منها.
 
 <PlanTable />
 

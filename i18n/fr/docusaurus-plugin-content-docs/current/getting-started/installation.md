@@ -34,7 +34,7 @@ Empora n’est pas encore répertorié dans le répertoire des extensions de Wor
 
 ## Installer l’extension {#install-the-plugin}
 
-1. Téléchargez le ZIP de l’extension. La version gratuite est disponible sur [empora.aoneahsan.com](https://empora.aoneahsan.com) ; la version premium est celle que vous recevez après avoir souscrit une formule (voir [Formules et tarifs](/pricing)).
+1. Téléchargez le ZIP de l’extension. La version gratuite est disponible sur [emporacommerce.com](https://emporacommerce.com) ; la version premium est celle que vous recevez après avoir souscrit une formule (voir [Formules et tarifs](/pricing)).
 2. Dans l’administration de WordPress, allez dans **Extensions → Ajouter une extension → Téléverser une extension**.
 3. Choisissez le fichier `empora-for-woocommerce-*.zip` et cliquez sur **Installer maintenant**.
 4. Cliquez sur **Activer**.
@@ -69,7 +69,7 @@ Tout le reste se trouve dans [Dépannage](/troubleshooting).
 - **Version premium** : le système de mise à jour intégré interroge le serveur de licences et propose les mises à jour sur place, comme n’importe quelle autre mise à jour d’extension dans **Tableau de bord → Mises à jour**. Il lui faut une licence active pour les voir.
 - **Version gratuite** : tant que la fiche WordPress.org n’existe pas, mettre à jour signifie téléverser le ZIP plus récent par-dessus la copie installée. Vos réglages et vos données sont conservés ; WordPress ne remplace que les fichiers de l’extension.
 
-Les nouvelles versions sont annoncées dans le [journal des modifications](/changelog), qui publie un [flux RSS](https://empora-docs.aoneahsan.com/changelog/rss.xml).
+Les nouvelles versions sont annoncées dans le [journal des modifications](/changelog), qui publie un [flux RSS](https://docs.emporacommerce.com/changelog/rss.xml).
 
 ## Désinstaller {#uninstalling}
 

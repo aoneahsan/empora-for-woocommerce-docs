@@ -19,12 +19,12 @@ last_update:
 **Empora API 可以读取您自己的许可证、许可证激活的网站、您的套餐和商店连接，并能做两项修改：停用网站和重命名连接**。断开商店连接可以申请，但要等您在 Empora 上同意。API 的地址是：
 
 ```text
-https://empora-api.aoneahsan.com/api/v1
+https://api.emporacommerce.com/api/v1
 ```
 
 下面的每个路由都返回 JSON，并且只能访问密钥所属的账户。属于其他任何人账户的记录会返回 `404`，绝不会返回 `403`，因此密钥甚至无法得知它的存在。
 
-机器可读的描述是 [`/api/v1/openapi.json`](https://empora-api.aoneahsan.com/api/v1/openapi.json)（OpenAPI 3.1，也提供 [Markdown](https://empora-api.aoneahsan.com/api/v1/openapi.md) 版本）。读取它不需要密钥，而且它与路由出自同一份清单，所以如果本页的某个路由在那里找不到，就是本页写错了。
+机器可读的描述是 [`/api/v1/openapi.json`](https://api.emporacommerce.com/api/v1/openapi.json)（OpenAPI 3.1，也提供 [Markdown](https://api.emporacommerce.com/api/v1/openapi.md) 版本）。读取它不需要密钥，而且它与路由出自同一份清单，所以如果本页的某个路由在那里找不到，就是本页写错了。
 
 ## 请求的身份验证 {#signing-requests}
 
@@ -33,7 +33,7 @@ https://empora-api.aoneahsan.com/api/v1
 ```bash
 export EMPORA_KEY='em_pat_…'
 
-curl -s https://empora-api.aoneahsan.com/api/v1/licences \
+curl -s https://api.emporacommerce.com/api/v1/licences \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -99,7 +99,7 @@ API 只接受访问密钥。您在浏览器中登录控制面板的会话在这�
 列表按从新到旧排列，每页 20 条。用 `limit` 最多可以请求 50 条。当 `meta.next_cursor` 是字符串时，把它作为 `cursor` 传回即可获取下一页；当它为 `null` 时，说明这已是最后一页。
 
 ```bash
-curl -s "https://empora-api.aoneahsan.com/api/v1/sites?limit=50&cursor=$NEXT" \
+curl -s "https://api.emporacommerce.com/api/v1/sites?limit=50&cursor=$NEXT" \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -132,7 +132,7 @@ curl -s "https://empora-api.aoneahsan.com/api/v1/sites?limit=50&cursor=$NEXT" \
 您的许可证，按从新到旧排列。
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/licences \
+curl -s https://api.emporacommerce.com/api/v1/licences \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -169,7 +169,7 @@ curl -s https://empora-api.aoneahsan.com/api/v1/licences \
 您的许可证在哪些网站上激活，按从新到旧排列。加上 `licence_id` 可以只获取某一个许可证的网站。
 
 ```bash
-curl -s "https://empora-api.aoneahsan.com/api/v1/sites?licence_id=4182" \
+curl -s "https://api.emporacommerce.com/api/v1/sites?licence_id=4182" \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -201,7 +201,7 @@ curl -s "https://empora-api.aoneahsan.com/api/v1/sites?licence_id=4182" \
 需要**网站 · 停用网站**（`sites:write`）。释放该网站在其许可证上的名额，效果与控制面板中的**停用**相同。在重新激活之前，该网站上的插件不再通过此许可证进行验证。商店自身的数据不受影响。
 
 ```bash
-curl -s -X POST https://empora-api.aoneahsan.com/api/v1/sites/9031/deactivate \
+curl -s -X POST https://api.emporacommerce.com/api/v1/sites/9031/deactivate \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -214,7 +214,7 @@ curl -s -X POST https://empora-api.aoneahsan.com/api/v1/sites/9031/deactivate \
 需要**套餐与账单 · 读取**（`plan:read`）。
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/plan \
+curl -s https://api.emporacommerce.com/api/v1/plan \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -242,7 +242,7 @@ curl -s https://empora-api.aoneahsan.com/api/v1/plan \
 连接到您控制面板的商店，按从新到旧排列。
 
 ```bash
-curl -s https://empora-api.aoneahsan.com/api/v1/stores \
+curl -s https://api.emporacommerce.com/api/v1/stores \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -276,7 +276,7 @@ curl -s https://empora-api.aoneahsan.com/api/v1/stores \
 需要**商店连接 · 重命名连接**（`stores:write`）。只会更改 Empora 上的名称，商店本身不受影响。
 
 ```bash
-curl -s -X PATCH https://empora-api.aoneahsan.com/api/v1/stores/311 \
+curl -s -X PATCH https://api.emporacommerce.com/api/v1/stores/311 \
   -H "Authorization: Bearer $EMPORA_KEY" \
   -H "Content-Type: application/json" \
   -d '{"name": "Harbour Tea, wholesale"}'
@@ -289,7 +289,7 @@ curl -s -X PATCH https://empora-api.aoneahsan.com/api/v1/stores/311 \
 需要**商店连接 · 断开商店连接**（`stores:delete`）。这个调用不会断开任何连接。它只会提出申请，并返回 `202` 以及一个给您的链接：
 
 ```bash
-curl -s -X DELETE https://empora-api.aoneahsan.com/api/v1/stores/311 \
+curl -s -X DELETE https://api.emporacommerce.com/api/v1/stores/311 \
   -H "Authorization: Bearer $EMPORA_KEY"
 ```
 
@@ -306,7 +306,7 @@ curl -s -X DELETE https://empora-api.aoneahsan.com/api/v1/stores/311 \
       "url": "https://shop.example.com",
       "connected_at": "2026-03-14T16:41:09+00:00"
     },
-    "confirm_url": "https://empora.aoneahsan.com/dashboard/confirm/rq_4hx9t2mk7qv3bn8wz6pc1jfd",
+    "confirm_url": "https://emporacommerce.com/dashboard/confirm/rq_4hx9t2mk7qv3bn8wz6pc1jfd",
     "expires_at": "2026-11-21T09:24:03+00:00",
     "note": "Nothing happens unless you say yes here."
   }

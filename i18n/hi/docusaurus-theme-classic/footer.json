@@ -21,7 +21,7 @@
   },
   "link.item.label.Empora dashboard": {
     "message": "Empora डैशबोर्ड",
-    "description": "The label of footer link with label=Empora dashboard linking to https://empora.aoneahsan.com"
+    "description": "The label of footer link with label=Empora dashboard linking to https://emporacommerce.com"
   },
   "link.item.label.All places": {
     "message": "सभी जगहें",
@@ -69,7 +69,7 @@
   },
   "link.item.label.sitemap.xml": {
     "message": "sitemap.xml",
-    "description": "The label of footer link with label=sitemap.xml linking to https://empora-docs.aoneahsan.com/sitemap.xml"
+    "description": "The label of footer link with label=sitemap.xml linking to https://docs.emporacommerce.com/sitemap.xml"
   },
   "link.item.label.Feed": {
     "message": "फ़ीड",
@@ -77,11 +77,11 @@
   },
   "link.item.label.feed.xml": {
     "message": "feed.xml",
-    "description": "The label of footer link with label=feed.xml linking to https://empora-docs.aoneahsan.com/feed.xml"
+    "description": "The label of footer link with label=feed.xml linking to https://docs.emporacommerce.com/feed.xml"
   },
   "link.item.label.llms.txt": {
     "message": "llms.txt",
-    "description": "The label of footer link with label=llms.txt linking to https://empora-docs.aoneahsan.com/llms.txt"
+    "description": "The label of footer link with label=llms.txt linking to https://docs.emporacommerce.com/llms.txt"
   },
   "link.item.label.About the team": {
     "message": "टीम का परिचय",
@@ -103,9 +103,9 @@
     "message": "टीम को ईमेल करें",
     "description": "The label of footer link with label=Email the team linking to mailto:hi@aoneahsan.com"
   },
-  "link.item.label.empora.aoneahsan.com": {
-    "message": "empora.aoneahsan.com",
-    "description": "The label of footer link with label=empora.aoneahsan.com linking to https://empora.aoneahsan.com"
+  "link.item.label.emporacommerce.com": {
+    "message": "emporacommerce.com",
+    "description": "The label of footer link with label=emporacommerce.com linking to https://emporacommerce.com"
   },
   "copyright": {
     "message": "© 2026 Empora for WooCommerce। Empora — <a href=\"https://zaions.com\" target=\"_blank\" rel=\"noopener\">Zaions टीम<span class=\"sr-only\"> (नए टैब में खुलता है)</span></a> ने प्यार से बनाया। फ़्री कोर GPLv2 के तहत है; प्रीमियम मॉड्यूल के लिए लाइसेंस ज़रूरी है।",

@@ -10,7 +10,7 @@ keywords:
 
 إضافة وحدات ومنشئ صفحات لـ WooCommerce، بفئة مجانية وفئة Pro تُباع حسب عدد المواقع.
 
-**آخر تحقق في 2026-12-22.** <a href="https://woolentor.com/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/woolentor).
+**آخر تحقق في 2026-12-22.** <a href="https://woolentor.com/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://emporacommerce.com/compare/woolentor).
 
 ## التكلفة لديهم {#what-it-costs-there}
 

@@ -5,7 +5,7 @@ description: A conta do Empora tem um visual novo em todas as páginas e, no cel
 slug: your-account-on-a-phone-2026-10-29
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-10-29
 ---

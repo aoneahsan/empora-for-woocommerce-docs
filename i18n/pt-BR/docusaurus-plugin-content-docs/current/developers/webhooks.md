@@ -22,7 +22,7 @@ seus próprios sistemas ficam sabendo sem precisar perguntar. Cada entrega traz 
 como a [API](./api.md) os devolve, e nunca uma chave de licença, uma credencial de loja ou qualquer coisa sobre os seus
 compradores.
 
-Você configura os endereços na sua conta, em **Configurações, [Outros aplicativos](https://empora.aoneahsan.com/dashboard/settings?tab=apps), Webhooks**.
+Você configura os endereços na sua conta, em **Configurações, [Outros aplicativos](https://emporacommerce.com/dashboard/settings?tab=apps), Webhooks**.
 
 ## Adicionar um endereço {#adding-an-address}
 

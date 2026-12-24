@@ -27,7 +27,7 @@ Non. Huit modules du noyau sont gratuits et fonctionnent sans licence, sans limi
 
 ## Quelles formules de licence existe-t-il ? {#what-license-plans-are-available}
 
-La [page des tarifs](https://empora.aoneahsan.com/pricing) présente les formules actuelles, leurs prix, leurs modules et leurs limites de sites.
+La [page des tarifs](https://emporacommerce.com/pricing) présente les formules actuelles, leurs prix, leurs modules et leurs limites de sites.
 
 <PlanTable />
 

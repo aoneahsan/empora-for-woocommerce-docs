@@ -10,7 +10,7 @@ keywords:
 
 Un pase anual a todos los plugins de Barn2 (19 en la lista), entre ellos tablas de productos, filtros, vista rápida, descuentos y pedidos para restaurantes.
 
-**Última comprobación: 2026-12-22.** <a href="https://barn2.com/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en el sitio de Barn2</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://empora.aoneahsan.com/compare/barn2-all-access).
+**Última comprobación: 2026-12-22.** <a href="https://barn2.com/" rel="noopener noreferrer nofollow" target="_blank">Compruébelo por su cuenta en el sitio de Barn2</a>. La tabla que los compara lado a lado está en el [sitio de Empora](https://emporacommerce.com/compare/barn2-all-access).
 
 ## Cuánto cuesta Barn2 All Access Pass {#what-it-costs-there}
 

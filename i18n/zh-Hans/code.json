@@ -1426,7 +1426,7 @@
     "message": "您的账户，在浏览器中"
   },
   "home.fits.account.body": {
-    "message": "在 empora.aoneahsan.com 的账户中，您可以登录、下载 ZIP、选择或更换套餐、复制许可证密钥、释放网站，并把商店连接到概览。电脑和手机上使用的是同一个账户。"
+    "message": "在 emporacommerce.com 的账户中，您可以登录、下载 ZIP、选择或更换套餐、复制许可证密钥、释放网站，并把商店连接到概览。电脑和手机上使用的是同一个账户。"
   },
   "home.fits.account.more": {
     "message": "您的 Empora 账户"
@@ -1612,7 +1612,7 @@
     "message": "许可证密钥无法连接"
   },
   "home.map.licence.body": {
-    "message": "提示会说明是三种情况中的哪一种。许可证密钥无效：输入有误，或密钥属于其他账户，请从您的账户重新复制。已达到许可证上限：套餐的所有网站名额都已用完，请释放一个或升级套餐。请求失败或超时：您的服务器无法通过 HTTPS 访问 empora-api.aoneahsan.com，可以请主机商放行。"
+    "message": "提示会说明是三种情况中的哪一种。许可证密钥无效：输入有误，或密钥属于其他账户，请从您的账户重新复制。已达到许可证上限：套餐的所有网站名额都已用完，请释放一个或升级套餐。请求失败或超时：您的服务器无法通过 HTTPS 访问 api.emporacommerce.com，可以请主机商放行。"
   },
   "home.map.licence.more": {
     "message": "许可证提示及其解决方法"

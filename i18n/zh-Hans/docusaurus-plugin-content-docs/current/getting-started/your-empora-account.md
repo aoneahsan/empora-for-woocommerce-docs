@@ -1,7 +1,7 @@
 ---
 id: your-empora-account
 title: 您的 Empora 账户与页面导览
-description: 介绍 empora.aoneahsan.com 上 Empora 账户的每个页面有什么用，以及页面导览和“Empora 如何运作”分步介绍如何带您熟悉账户。
+description: 介绍 emporacommerce.com 上 Empora 账户的每个页面有什么用，以及页面导览和“Empora 如何运作”分步介绍如何带您熟悉账户。
 keywords:
   - empora account
   - empora dashboard
@@ -12,11 +12,11 @@ sidebar_position: 4
 
 # 您的 Empora 账户与页面导览
 
-您在 [empora.aoneahsan.com](https://empora.aoneahsan.com/dashboard) 上的 Empora 账户包含您的许可证、下载、已连接的商店、账单和设置。您使用 Google 登录。
+您在 [emporacommerce.com](https://emporacommerce.com/dashboard) 上的 Empora 账户包含您的许可证、下载、已连接的商店、账单和设置。您使用 Google 登录。
 
 ## 登录之前先看看 {#see-it-before-you-sign-in}
 
-首页上，**看看 Empora 如何运作**位于**开始使用**和**了解功能**旁边。[Empora 如何运作](https://empora.aoneahsan.com/how-empora-works)一步一步展示账户的六个界面。您可以使用带编号的圆点、**上一步**和**下一步**、方向键，或在手机上滑动。每一步都有自己的地址（`?step=3`），因此可以单独分享某一步。
+首页上，**看看 Empora 如何运作**位于**开始使用**和**了解功能**旁边。[Empora 如何运作](https://emporacommerce.com/how-empora-works)一步一步展示账户的六个界面。您可以使用带编号的圆点、**上一步**和**下一步**、方向键，或在手机上滑动。每一步都有自己的地址（`?step=3`），因此可以单独分享某一步。
 
 ## 在手机上 {#on-a-phone}
 

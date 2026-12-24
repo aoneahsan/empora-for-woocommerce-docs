@@ -25,7 +25,7 @@ Nada de esto requiere que usted administre un servidor. Nosotros hacemos la conf
    nosotros no podemos hacerlos por usted.
 4. **La compilación.** Construimos el panel y el plugin con su marca e implementamos el panel en su dominio.
 5. **El archivo de licencia.** La implementación sirve `/.well-known/empora-white-label-license.json`, que identifica
-   su licencia. A partir de ese momento, la clave aparece como activa en la [página de verificación](https://empora.aoneahsan.com/verify-license).
+   su licencia. A partir de ese momento, la clave aparece como activa en la [página de verificación](https://emporacommerce.com/verify-license).
 
 Una implementación comprueba su propia licencia cuando se inicia y cuando un visitante vuelve a la pestaña. Si no puede
 comunicarse con nuestro servicio de licencias, sigue funcionando y vuelve a comprobarla la próxima vez; nunca se apaga

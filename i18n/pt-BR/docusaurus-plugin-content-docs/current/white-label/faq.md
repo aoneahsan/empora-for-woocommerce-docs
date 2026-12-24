@@ -48,10 +48,10 @@ voltarem.
 ## Como alguém sabe que uma implantação tem licença? {#how-does-anyone-know-a-deployment-holds-a-licence}
 
 Cada implantação serve um pequeno arquivo de licença e traz a própria chave. Qualquer pessoa pode conferir um ou outro na
-[página de verificação](https://empora.aoneahsan.com/verify-license).
+[página de verificação](https://emporacommerce.com/verify-license).
 
 ## Onde estão os termos completos? {#where-are-the-full-terms}
 
-A versão em linguagem simples está na [página de termos da licença](https://empora.aoneahsan.com/white-label/license-terms);
+A versão em linguagem simples está na [página de termos da licença](https://emporacommerce.com/white-label/license-terms);
 o texto completo, incluindo os pagamentos, é a seção 15 dos
-[Termos de Serviço](https://empora.aoneahsan.com/terms#white-label-licences-and-buyouts).
+[Termos de Serviço](https://emporacommerce.com/terms#white-label-licences-and-buyouts).

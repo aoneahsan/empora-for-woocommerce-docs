@@ -41,8 +41,8 @@ Wise の銀行振込でお支払いいただきます。お支払いのボタン
 
 ## デプロイがライセンスを保有していることは、どうやってわかりますか？ {#how-does-anyone-know-a-deployment-holds-a-licence}
 
-各デプロイは小さなライセンスファイルを公開し、ライセンスキーを持っています。誰でも [確認ページ](https://empora.aoneahsan.com/verify-license) で、どちらかを使って確認できます。
+各デプロイは小さなライセンスファイルを公開し、ライセンスキーを持っています。誰でも [確認ページ](https://emporacommerce.com/verify-license) で、どちらかを使って確認できます。
 
 ## 条件の全文はどこにありますか？ {#where-are-the-full-terms}
 
-わかりやすくまとめた版は、[ライセンス条件のページ](https://empora.aoneahsan.com/white-label/license-terms) にあります。お支払いを含む全文は、[利用規約](https://empora.aoneahsan.com/terms#white-label-licences-and-buyouts) の第15項です。
+わかりやすくまとめた版は、[ライセンス条件のページ](https://emporacommerce.com/white-label/license-terms) にあります。お支払いを含む全文は、[利用規約](https://emporacommerce.com/terms#white-label-licences-and-buyouts) の第15項です。

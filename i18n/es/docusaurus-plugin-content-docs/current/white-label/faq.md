@@ -48,10 +48,10 @@ las actualizaciones.
 ## ¿Cómo sabe cualquiera que una implementación tiene licencia? {#how-does-anyone-know-a-deployment-holds-a-licence}
 
 Cada implementación sirve un pequeño archivo de licencia y lleva su clave. Cualquiera puede verificar uno u otra en la
-[página de verificación](https://empora.aoneahsan.com/verify-license).
+[página de verificación](https://emporacommerce.com/verify-license).
 
 ## ¿Dónde están las condiciones completas? {#where-are-the-full-terms}
 
-La versión en palabras sencillas es la [página de condiciones de la licencia](https://empora.aoneahsan.com/white-label/license-terms); el
+La versión en palabras sencillas es la [página de condiciones de la licencia](https://emporacommerce.com/white-label/license-terms); el
 texto completo, pagos incluidos, es la sección 15 de los
-[Términos del servicio](https://empora.aoneahsan.com/terms#white-label-licences-and-buyouts).
+[Términos del servicio](https://emporacommerce.com/terms#white-label-licences-and-buyouts).

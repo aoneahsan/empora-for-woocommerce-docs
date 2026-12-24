@@ -22,7 +22,7 @@ cesse de se synchroniser : vos propres systèmes en sont informés sans rien d
 licence, le site, la formule ou la connexion tels que l’[API](./api.md) les renvoie, et jamais une clé de licence, un
 identifiant de boutique ou quoi que ce soit sur vos clients.
 
-Vous configurez les adresses dans votre compte, sous **Paramètres, [Autres applications](https://empora.aoneahsan.com/dashboard/settings?tab=apps), Webhooks**.
+Vous configurez les adresses dans votre compte, sous **Paramètres, [Autres applications](https://emporacommerce.com/dashboard/settings?tab=apps), Webhooks**.
 
 ## Ajouter une adresse {#adding-an-address}
 

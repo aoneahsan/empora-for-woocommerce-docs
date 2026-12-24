@@ -10,7 +10,7 @@ keywords:
 
 حزمة لإتمام الطلب ومسارات المبيعات وأتمتة التسويق في WooCommerce، تُباع بخطط سنوية حسب عدد المواقع.
 
-**آخر تحقق في 2026-12-22.** <a href="https://funnelkit.com/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://empora.aoneahsan.com/compare/funnelkit).
+**آخر تحقق في 2026-12-22.** <a href="https://funnelkit.com/" rel="noopener noreferrer nofollow" target="_blank">يمكنك التحقق من موقعهم بنفسك</a>. وجدول المقارنة جنبًا إلى جنب على [موقع Empora](https://emporacommerce.com/compare/funnelkit).
 
 ## التكلفة لديهم {#what-it-costs-there}
 

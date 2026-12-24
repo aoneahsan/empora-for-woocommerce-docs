@@ -11,7 +11,7 @@ keywords:
 
 官方途径，每项功能都是 WooCommerce 市场中一个单独付费的扩展，各有年度许可证。
 
-**最后核对：2026-12-22**。<a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://empora.aoneahsan.com/compare/woocommerce-marketplace-extensions)。
+**最后核对：2026-12-22**。<a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://emporacommerce.com/compare/woocommerce-marketplace-extensions)。
 
 ## WooCommerce.com 扩展（逐个购买）的价格 {#what-it-costs-there}
 

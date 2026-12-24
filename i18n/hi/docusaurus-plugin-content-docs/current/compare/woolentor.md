@@ -10,7 +10,7 @@ keywords:
 
 WooCommerce का मॉड्यूल और पेज बिल्डर प्लगइन, फ़्री टियर और साइटों की संख्या के हिसाब से बिकने वाले Pro टियर के साथ।
 
-**आखिरी जांच 2026-12-22।** <a href="https://woolentor.com/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://empora.aoneahsan.com/compare/woolentor) पर है।
+**आखिरी जांच 2026-12-22।** <a href="https://woolentor.com/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://emporacommerce.com/compare/woolentor) पर है।
 
 ## वहां कितना खर्च आता है {#what-it-costs-there}
 

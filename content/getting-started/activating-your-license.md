@@ -18,7 +18,7 @@ A licence is **only** required to enable premium modules. The free core never ne
 
 ## Where licences come from {#where-licenses-come-from}
 
-Buy a plan on the product website: [empora.aoneahsan.com/pricing](https://empora.aoneahsan.com/pricing). The pricing page shows the current plans and what each one includes. After purchase, your licence key appears in [your account](https://empora.aoneahsan.com/dashboard/license).
+Buy a plan on the product website: [emporacommerce.com/pricing](https://emporacommerce.com/pricing). The pricing page shows the current plans and what each one includes. After purchase, your licence key appears in [your account](https://emporacommerce.com/dashboard/license).
 
 <PlanTable />
 
@@ -55,7 +55,7 @@ See the [Licence API reference](/reference/license-api) for the full contract.
 You can connect a licence to multiple sites up to the plan limit. To free a slot:
 
 - **From WordPress:** **Empora → Plan → Disconnect License** on the site you want to release.
-- **From your account:** [empora.aoneahsan.com/dashboard/license](https://empora.aoneahsan.com/dashboard/license) → deactivate a site from the connected-sites list.
+- **From your account:** [emporacommerce.com/dashboard/license](https://emporacommerce.com/dashboard/license) → deactivate a site from the connected-sites list.
 
 ## Troubleshooting activation {#troubleshooting-activation}
 

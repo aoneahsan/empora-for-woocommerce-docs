@@ -32,4 +32,4 @@ Android アプリは開発済みですが、まだリリースされていない
 
 ドメイン、アプリストアのアカウント、貴社が選んで接続する有料サービスの費用は、貴社のご負担となります。
 
-パーツとその価格は、[料金ページ](https://empora.aoneahsan.com/white-label/pricing) でご確認いただけます。
+パーツとその価格は、[料金ページ](https://emporacommerce.com/white-label/pricing) でご確認いただけます。

@@ -18,7 +18,7 @@ import PlanTable from '@site/src/components/PlanTable';
 
 ## लाइसेंस कहां से मिलता है {#where-licenses-come-from}
 
-प्रोडक्ट की वेबसाइट पर प्लान खरीदें: [empora.aoneahsan.com/pricing](https://empora.aoneahsan.com/pricing)। प्राइसिंग पेज पर मौजूदा प्लान और हर प्लान में शामिल चीज़ें दिखती हैं। खरीद के बाद आपकी लाइसेंस कुंजी [आपके खाते](https://empora.aoneahsan.com/dashboard/license) में दिखने लगती है।
+प्रोडक्ट की वेबसाइट पर प्लान खरीदें: [emporacommerce.com/pricing](https://emporacommerce.com/pricing)। प्राइसिंग पेज पर मौजूदा प्लान और हर प्लान में शामिल चीज़ें दिखती हैं। खरीद के बाद आपकी लाइसेंस कुंजी [आपके खाते](https://emporacommerce.com/dashboard/license) में दिखने लगती है।
 
 <PlanTable />
 
@@ -55,7 +55,7 @@ import PlanTable from '@site/src/components/PlanTable';
 एक लाइसेंस प्लान की सीमा तक कई साइटों से जोड़ा जा सकता है। जगह खाली करने के लिए:
 
 - **WordPress से:** जिस साइट की जगह खाली करनी है, उस पर **Empora → प्लान → लाइसेंस डिस्कनेक्ट करें**।
-- **अपने खाते से:** [empora.aoneahsan.com/dashboard/license](https://empora.aoneahsan.com/dashboard/license) → जुड़ी हुई साइटों की सूची से कोई साइट बंद करें।
+- **अपने खाते से:** [emporacommerce.com/dashboard/license](https://emporacommerce.com/dashboard/license) → जुड़ी हुई साइटों की सूची से कोई साइट बंद करें।
 
 ## चालू करने में दिक्कत {#troubleshooting-activation}
 

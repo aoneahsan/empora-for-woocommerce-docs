@@ -14,7 +14,7 @@ keywords:
 
 # Verificar uma licença
 
-Qualquer pessoa pode conferir uma implantação white-label na [página de verificação](https://empora.aoneahsan.com/verify-license).
+Qualquer pessoa pode conferir uma implantação white-label na [página de verificação](https://emporacommerce.com/verify-license).
 A verificação é feita pelo nosso serviço de licenças.
 
 ## Pela chave {#by-key}

@@ -10,7 +10,7 @@ keywords:
 
 StoreApps は29の WooCommerce プラグインを、その多くを個別に販売しています。Smart Coupons は、ギフトカード、ストアクレジット、1つ買うと1つもらえる特典のためにストアが購入するプラグインです。
 
-**最終確認：2026-12-22。** <a href="https://www.storeapps.org/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://empora.aoneahsan.com/compare/storeapps-smart-coupons) にあります。
+**最終確認：2026-12-22。** <a href="https://www.storeapps.org/" rel="noopener noreferrer nofollow" target="_blank">相手のサイトでご自身でも確認できます</a>。両者を並べた比較表は [Empora のサイト](https://emporacommerce.com/compare/storeapps-smart-coupons) にあります。
 
 ## 相手側の価格 {#what-it-costs-there}
 

@@ -10,7 +10,7 @@ keywords:
 
 面向 WooCommerce 的销售漏斗构建器，其最高套餐还捆绑了一款弃购、购物车和优惠券插件。
 
-**最后核对：2026-12-22**。<a href="https://cartflows.com/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://empora.aoneahsan.com/compare/cartflows)。
+**最后核对：2026-12-22**。<a href="https://cartflows.com/" rel="noopener noreferrer nofollow" target="_blank">亲自查看他们的网站</a>。并排对比表见 [Empora 网站](https://emporacommerce.com/compare/cartflows)。
 
 ## CartFlows 的价格 {#what-it-costs-there}
 

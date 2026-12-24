@@ -18,7 +18,7 @@ last_update:
 
 **Webhook 是您服务器上的一个地址，您的账户发生变化时，Empora 会向它发送一条带签名的消息**。许可证续订、网站停用、付款未成功、商店停止同步：您自己的系统无需询问就能得知。每次投递都附带与 [API](./api.md) 返回内容相同的许可证、网站、套餐或连接，绝不会包含许可证密钥、商店凭据或任何关于您顾客的信息。
 
-您可以在账户的**设置** → [**其他应用**](https://empora.aoneahsan.com/dashboard/settings?tab=apps) → **Webhook** 中配置地址。
+您可以在账户的**设置** → [**其他应用**](https://emporacommerce.com/dashboard/settings?tab=apps) → **Webhook** 中配置地址。
 
 ## 添加地址 {#adding-an-address}
 

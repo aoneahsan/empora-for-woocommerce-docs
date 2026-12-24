@@ -10,7 +10,7 @@ keywords:
 
 StoreApps продаёт 29 плагинов для WooCommerce, в основном по одному; Smart Coupons магазины покупают ради подарочных карт, бонусного баланса и предложений «купи один — получи второй».
 
-**Проверено 2026-12-22.** <a href="https://www.storeapps.org/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/storeapps-smart-coupons).
+**Проверено 2026-12-22.** <a href="https://www.storeapps.org/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://emporacommerce.com/compare/storeapps-smart-coupons).
 
 ## Сколько это стоит у них {#what-it-costs-there}
 

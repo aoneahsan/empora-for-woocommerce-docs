@@ -41,8 +41,8 @@ Wise बैंक ट्रांसफ़र से। भुगतान क�
 
 ## कोई कैसे जाने कि किसी डिप्लॉयमेंट के पास लाइसेंस है? {#how-does-anyone-know-a-deployment-holds-a-licence}
 
-हर डिप्लॉयमेंट एक छोटी लाइसेंस फ़ाइल दिखाता है और उसकी कुंजी रखता है। कोई भी इनमें से किसी को [जांच पेज](https://empora.aoneahsan.com/verify-license) पर जांच सकता है।
+हर डिप्लॉयमेंट एक छोटी लाइसेंस फ़ाइल दिखाता है और उसकी कुंजी रखता है। कोई भी इनमें से किसी को [जांच पेज](https://emporacommerce.com/verify-license) पर जांच सकता है।
 
 ## पूरी शर्तें कहां हैं? {#where-are-the-full-terms}
 
-सीधे शब्दों वाला संस्करण [लाइसेंस की शर्तों वाला पेज](https://empora.aoneahsan.com/white-label/license-terms) है; पूरा पाठ, भुगतान समेत, [सेवा की शर्तों](https://empora.aoneahsan.com/terms#white-label-licences-and-buyouts) का खंड 15 है।
+सीधे शब्दों वाला संस्करण [लाइसेंस की शर्तों वाला पेज](https://emporacommerce.com/white-label/license-terms) है; पूरा पाठ, भुगतान समेत, [सेवा की शर्तों](https://emporacommerce.com/terms#white-label-licences-and-buyouts) का खंड 15 है।

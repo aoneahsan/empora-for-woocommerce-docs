@@ -11,7 +11,7 @@ keywords:
 
 Un vaste catalogue d’extensions WooCommerce à tâche unique, chacune sous licence pour un an ; le lot YITH Club est fermé aux nouveaux clients, selon l’annonce de l’éditeur lui-même.
 
-**Dernière vérification le 2026-12-22.** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">Vérifiez vous-même sur leur site</a>. Le tableau côte à côte se trouve sur le [site d’Empora](https://empora.aoneahsan.com/compare/yith-plugins).
+**Dernière vérification le 2026-12-22.** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">Vérifiez vous-même sur leur site</a>. Le tableau côte à côte se trouve sur le [site d’Empora](https://emporacommerce.com/compare/yith-plugins).
 
 ## Ce que cela coûte chez eux {#what-it-costs-there}
 

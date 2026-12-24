@@ -18,7 +18,7 @@ last_update:
 
 **Webhook は、アカウントで何かが変わったときに Empora が署名付きのメッセージを送る、ご自身のサーバー上のアドレスです。** ライセンスが更新された、サイトが無効化された、支払いが完了しなかった、ストアの同期が止まった、といった変化を、ご自身のシステムは問い合わせなくても知ることができます。各配信には、[API](./api.md) が返すのと同じ形でライセンス、サイト、プラン、接続が含まれます。ライセンスキー、ストアの認証情報、買い物客に関する情報が含まれることはありません。
 
-アドレスは、アカウントの **設定 → [ほかのアプリ](https://empora.aoneahsan.com/dashboard/settings?tab=apps) → Webhook** で設定します。
+アドレスは、アカウントの **設定 → [ほかのアプリ](https://emporacommerce.com/dashboard/settings?tab=apps) → Webhook** で設定します。
 
 ## アドレスを追加する {#adding-an-address}
 

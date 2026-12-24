@@ -19,7 +19,7 @@ last_update:
 
 **Your Empora account can be reached by tools you connect yourself:** a script or a spreadsheet with an access
 key, an assistant such as Claude or ChatGPT, or a server of yours that hears about each change through a
-webhook. You set all three up in your account, under **Settings, [Other apps](https://empora.aoneahsan.com/dashboard/settings?tab=apps)**,
+webhook. You set all three up in your account, under **Settings, [Other apps](https://emporacommerce.com/dashboard/settings?tab=apps)**,
 on every plan, Free included.
 
 Each one reaches only the parts you tick, and only your own account. None of them reaches your store itself:
@@ -68,10 +68,10 @@ later does not reach anyone until it is added to that list on purpose.
 
 | What | Address |
 |---|---|
-| The API | `https://empora-api.aoneahsan.com/api/v1` |
-| Its OpenAPI description | [`/api/v1/openapi.json`](https://empora-api.aoneahsan.com/api/v1/openapi.json), also as [Markdown](https://empora-api.aoneahsan.com/api/v1/openapi.md) |
-| The address for assistants (MCP) | `https://empora-api.aoneahsan.com/mcp` |
-| Where you set it all up | [Settings, Other apps](https://empora.aoneahsan.com/dashboard/settings?tab=apps) and [Settings, Security](https://empora.aoneahsan.com/dashboard/settings?tab=security) |
+| The API | `https://api.emporacommerce.com/api/v1` |
+| Its OpenAPI description | [`/api/v1/openapi.json`](https://api.emporacommerce.com/api/v1/openapi.json), also as [Markdown](https://api.emporacommerce.com/api/v1/openapi.md) |
+| The address for assistants (MCP) | `https://api.emporacommerce.com/mcp` |
+| Where you set it all up | [Settings, Other apps](https://emporacommerce.com/dashboard/settings?tab=apps) and [Settings, Security](https://emporacommerce.com/dashboard/settings?tab=security) |
 
 The OpenAPI file is built from the same list the server registers its routes from, so the two cannot disagree.
 It needs no key.
@@ -99,7 +99,7 @@ confirm before it goes on.
 
 ## This is not the plugin's REST API {#not-the-plugin-api}
 
-Everything in this section talks to your **Empora account** at `empora-api.aoneahsan.com`. The WordPress plugin
+Everything in this section talks to your **Empora account** at `api.emporacommerce.com`. The WordPress plugin
 on your store has its own internal routes under `/wp-json/aiowc/v1`, which serve its admin screens and are not
 meant for outside use. Those are described in [REST API](../reference/rest-api.md).
 

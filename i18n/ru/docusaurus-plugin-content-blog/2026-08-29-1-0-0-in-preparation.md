@@ -4,7 +4,7 @@ description: "Empora for WooCommerce 1.0.0 ещё не выпущен. Что в
 slug: 1-0-0-in-preparation
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-08-29
 ---
@@ -47,5 +47,5 @@ WordPress 6.6 или новее, WooCommerce 8.0 или новее, PHP 8.1 ил
 
 ## Подписка {#subscribing}
 
-У этого списка изменений есть [RSS-лента](https://empora-docs.aoneahsan.com/changelog/rss.xml). Подпишитесь, если хотите
+У этого списка изменений есть [RSS-лента](https://docs.emporacommerce.com/changelog/rss.xml). Подпишитесь, если хотите
 получать примечания к выпускам, не заглядывая сюда.

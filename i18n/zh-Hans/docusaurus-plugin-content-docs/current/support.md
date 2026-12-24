@@ -27,8 +27,8 @@ import compatibility from '@site/src/data/compatibility.json';
 
 | 您需要什么 | 联系哪里 |
 |---|---|
-| 报告问题、提出疑问，或需要配置模块的帮助 | [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support) |
-| 开通付费套餐 | [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support)，另见[套餐](/pricing) |
+| 报告问题、提出疑问，或需要配置模块的帮助 | [emporacommerce.com/support](https://emporacommerce.com/support) |
+| 开通付费套餐 | [emporacommerce.com/support](https://emporacommerce.com/support)，另见[套餐](/pricing) |
 | 关于作者其他作品的任何事情 | [aoneahsan.com](https://aoneahsan.com) |
 
 Empora 尚未在 WordPress.org 上架，所以 WordPress.org 上没有它的支持论坛。请使用上面的联系表单。

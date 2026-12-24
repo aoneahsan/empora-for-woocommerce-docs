@@ -15,8 +15,8 @@
 
 | # | Task | Resolution | Date |
 |---|------|-----------|------|
-| 1 | **Add DNS.** `CNAME` record `empora-docs` → `aoneahsan.github.io` on `aoneahsan.com`. | Done — `https://empora-docs.aoneahsan.com` resolves and answers HTTP 200. | 2026-08-29 (verified) |
+| 1 | **Add DNS.** `CNAME` record `empora-docs` → `aoneahsan.github.io` on `aoneahsan.com`. | Done — `https://docs.emporacommerce.com` resolves and answers HTTP 200. | 2026-08-29 (verified) |
 | 2 | **Configure GitHub Pages** — source = GitHub Actions, custom domain, Enforce HTTPS. | Done — the custom domain serves over HTTPS. | 2026-08-29 (verified) |
 
-`static/CNAME` ships `empora-docs.aoneahsan.com` inside `build/`, and `.github/workflows/deploy-pages.yml`
+`static/CNAME` ships `docs.emporacommerce.com` inside `build/`, and `.github/workflows/deploy-pages.yml`
 builds and publishes on every push to `main`.

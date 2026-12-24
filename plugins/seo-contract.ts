@@ -14,8 +14,8 @@ import { OWNER } from '../src/data/owner.ts';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const BUILD = path.join(ROOT, 'build');
-const SITE = 'https://empora-docs.aoneahsan.com';
-const APP = 'https://empora.aoneahsan.com';
+const SITE = 'https://docs.emporacommerce.com';
+const APP = 'https://emporacommerce.com';
 const TITLE_MAX = 70;
 const HOME_MIN_WORDS = 500;
 /** Other pages whose own text must link to a page, beside the menus. */
@@ -119,7 +119,7 @@ const PRODUCT_URLS: ReadonlySet<string> = new Set(PRODUCTS.map((product) => prod
 function isOurs(href: string): boolean {
   if (PRODUCT_URLS.has(href) || OWNER.sameAs.some((own) => own === href)) return true;
   const url = new URL(href);
-  if (/(^|\.)(aoneahsan|zaions|trizlink)\.com$/.test(url.hostname)) return true;
+  if (/(^|\.)(aoneahsan|zaions|trizlink|lifewellapp|nativeupdate|emporacommerce|playrentparty)\.com$/.test(url.hostname)) return true;
   return url.hostname === 'github.com' && /^\/aoneahsan(\/|$)/.test(url.pathname);
 }
 

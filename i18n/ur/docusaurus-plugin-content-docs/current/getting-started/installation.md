@@ -40,7 +40,7 @@ Empora ابھی WordPress.org کی پلگ اِن ڈائریکٹری میں در�
 
 ## پلگ اِن انسٹال کریں {#install-the-plugin}
 
-1. پلگ اِن کی ZIP ڈاؤن لوڈ کریں۔ مفت بِلڈ [empora.aoneahsan.com](https://empora.aoneahsan.com) سے ملتا ہے؛
+1. پلگ اِن کی ZIP ڈاؤن لوڈ کریں۔ مفت بِلڈ [emporacommerce.com](https://emporacommerce.com) سے ملتا ہے؛
    پریمیم بِلڈ وہ ہے جو پلان کا انتظام ہونے کے بعد آپ کو ملتا ہے ([پلانز اور قیمتیں](/pricing) دیکھیں)۔
 2. WordPress ایڈمن میں **پلگ انز ← نیا شامل کریں ← پلگ ان اپلوڈ کریں** پر جائیں۔
 3. `empora-for-woocommerce-*.zip` فائل چنیں اور **ابھی انسٹال کریں** پر کلک کریں۔
@@ -85,7 +85,7 @@ Empora ابھی WordPress.org کی پلگ اِن ڈائریکٹری میں در�
   کی ترتیبات اور ڈیٹا محفوظ رہتے ہیں؛ WordPress صرف پلگ اِن کی فائلیں بدلتا ہے۔
 
 نئے ورژنز کا اعلان [تبدیلیوں کی فہرست](/changelog) میں ہوتا ہے، جس کی ایک
-[RSS فیڈ](https://empora-docs.aoneahsan.com/changelog/rss.xml) بھی ہے۔
+[RSS فیڈ](https://docs.emporacommerce.com/changelog/rss.xml) بھی ہے۔
 
 ## ان انسٹال کرنا {#uninstalling}
 

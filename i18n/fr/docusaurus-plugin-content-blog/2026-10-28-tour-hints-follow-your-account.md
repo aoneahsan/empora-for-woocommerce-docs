@@ -5,7 +5,7 @@ description: "La proposition de visite tenant sur une ligne ne s’affiche plus 
 slug: tour-hints-follow-your-account-2026-10-28
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-10-28
 ---
@@ -20,6 +20,6 @@ La première fois que vous ouvrez Vue d’ensemble, Licence, Boutiques, Facturat
 
 ## Comment fonctionne Empora, depuis la page d’accueil {#how-empora-works-from-the-home-page}
 
-La page d’accueil a désormais un troisième bouton, **Voir comment fonctionne Empora**, après **Commencer** et **Découvrir les fonctionnalités**. Il ouvre [Comment fonctionne Empora](https://empora.aoneahsan.com/how-empora-works) : six écrans du compte, une étape à la fois, avant même que vous vous connectiez.
+La page d’accueil a désormais un troisième bouton, **Voir comment fonctionne Empora**, après **Commencer** et **Découvrir les fonctionnalités**. Il ouvre [Comment fonctionne Empora](https://emporacommerce.com/how-empora-works) : six écrans du compte, une étape à la fois, avant même que vous vous connectiez.
 
 Détails : [Votre compte Empora et les visites guidées](/getting-started/your-empora-account).

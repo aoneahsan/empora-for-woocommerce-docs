@@ -17,7 +17,7 @@ last_update:
 
 **دو مرحلہ تصدیق آپ کے Empora اکاؤنٹ میں ہر سائن اِن کے ساتھ آپ کے فون کا ایک کوڈ جوڑ دیتی ہے۔** Google ثابت کرتا ہے
 کہ آپ کون ہیں؛ کوڈ ثابت کرتا ہے کہ اس وقت کا سائن اِن آپ ہی کا ہے۔ جب تک اسے آن نہ کیا جائے، یہ آف رہتی ہے، اور یہ آپ
-کے اکاؤنٹ میں **ترتیبات، [سیکیورٹی](https://empora.aoneahsan.com/dashboard/settings?tab=security)** کے تحت ہے۔
+کے اکاؤنٹ میں **ترتیبات، [سیکیورٹی](https://emporacommerce.com/dashboard/settings?tab=security)** کے تحت ہے۔
 
 آن ہونے کے بعد Empora کوئی [رسائی کلید](./access-keys.md) یا
 [سائننگ سیکرٹ](./webhooks.md#adding-an-address) دوبارہ دکھانے سے پہلے بھی کوڈ مانگتی ہے، اور کسی

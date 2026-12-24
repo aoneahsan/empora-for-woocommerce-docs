@@ -5,7 +5,7 @@ description: "На «Обзоре», «Лицензиях», «Магазина�
 slug: page-tours-and-how-empora-works-2026-10-27
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-10-27
 last_update:
@@ -24,7 +24,7 @@ last_update:
 
 ## Как работает Empora {#how-empora-works}
 
-[«Как работает Empora»](https://empora.aoneahsan.com/how-empora-works) показывает шесть экранов аккаунта по шагу
+[«Как работает Empora»](https://emporacommerce.com/how-empora-works) показывает шесть экранов аккаунта по шагу
 за раз, ещё до входа. В конце — кнопка **Открыть панель**.
 
 Подробнее: [Аккаунт Empora и экскурсии по страницам](/getting-started/your-empora-account).

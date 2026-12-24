@@ -11,7 +11,7 @@ keywords:
 
 Une extension de fonctionnalités de vitrine de Themeisle : liste de souhaits, tableaux comparatifs, aperçu rapide, nuanciers, onglets de produit et barres d’annonce, vendue à l’année.
 
-**Dernière vérification le 2026-12-22.** <a href="https://themeisle.com/plugins/sparks-for-woocommerce/" rel="noopener noreferrer nofollow" target="_blank">Vérifiez vous-même sur leur site</a>. Le tableau côte à côte se trouve sur le [site d’Empora](https://empora.aoneahsan.com/compare/sparks-for-woocommerce).
+**Dernière vérification le 2026-12-22.** <a href="https://themeisle.com/plugins/sparks-for-woocommerce/" rel="noopener noreferrer nofollow" target="_blank">Vérifiez vous-même sur leur site</a>. Le tableau côte à côte se trouve sur le [site d’Empora](https://emporacommerce.com/compare/sparks-for-woocommerce).
 
 ## Ce que cela coûte chez eux {#what-it-costs-there}
 

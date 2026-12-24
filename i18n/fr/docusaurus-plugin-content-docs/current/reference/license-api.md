@@ -16,7 +16,7 @@ L’**API de licence** est le contrat entre l’extension Empora installée sur 
 
 L’extension appelle ces points de terminaison pour vous : cette page documente le contrat par souci de transparence, et pour quiconque héberge lui-même le serveur de licences ou l’audite.
 
-URL de base : `https://empora-api.aoneahsan.com/api`. Ces points de terminaison destinés à l’extension sont soumis à une limite de débit et s’identifient par la clé de licence et l’URL du site (et non par un jeton utilisateur).
+URL de base : `https://api.emporacommerce.com/api`. Ces points de terminaison destinés à l’extension sont soumis à une limite de débit et s’identifient par la clé de licence et l’URL du site (et non par un jeton utilisateur).
 
 ## Points de terminaison {#endpoints}
 

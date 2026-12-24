@@ -12,7 +12,7 @@ sidebar_position: 5
 
 # الخصوصية والتعامل مع البيانات
 
-تعكس هذه الصفحة إفصاح سياسة الخصوصية الخاص بالإضافة (النسخة المرجعية مضمّنة في ملف `readme.txt` داخل الإضافة، ومنشورة على [empora.aoneahsan.com/privacy](https://empora.aoneahsan.com/privacy)). والمبدأ: **بيانات متجرك تبقى على موقعك**، ما لم يُفعَّل عمدًا تكامل يرسلها إلى مكان آخر.
+تعكس هذه الصفحة إفصاح سياسة الخصوصية الخاص بالإضافة (النسخة المرجعية مضمّنة في ملف `readme.txt` داخل الإضافة، ومنشورة على [emporacommerce.com/privacy](https://emporacommerce.com/privacy)). والمبدأ: **بيانات متجرك تبقى على موقعك**، ما لم يُفعَّل عمدًا تكامل يرسلها إلى مكان آخر.
 
 قورنت السياسات بالشيفرة في 6 نوفمبر 2026 وصُححت. وتسرد ملاحظة الإصدار [ما ترسله الإضافة وما لم ترسله قط](/changelog/update-screen-and-corrected-policies-2026-11-06).
 
@@ -22,7 +22,7 @@ sidebar_position: 5
 
 ## 1. تفعيل الترخيص والتحقق منه (للنسخة المميزة فقط) {#1-license-activation--validation-premium-only}
 
-- **العنوان:** `https://empora-api.aoneahsan.com`
+- **العنوان:** `https://api.emporacommerce.com`
 - **متى:** فقط عندما يفعّل مسؤول ترخيصًا في **Empora، ثم الخطة**، وعند عمليات إعادة التحقق المجدولة.
 - **البيانات المرسلة:** مفتاح الترخيص، وعنوان URL للموقع، واسم الموقع، وإصدار WordPress، وإصدار WooCommerce، وإصدار PHP، وإصدار الإضافة.
 - **السبب:** التحقق من الترخيص، وتحديد الوحدات المميزة التي يمكن لهذا الموقع تفعيلها.
@@ -34,10 +34,10 @@ sidebar_position: 5
 
 ### صفحات العلامة البيضاء والتحقق في الموقع {#the-websites-white-label-and-verify-pages}
 
-هذا القسم عن الموقع، لا عن الإضافة. تجلب [صفحات العلامة البيضاء](https://empora.aoneahsan.com/white-label)
-و[صفحة التحقق](https://empora.aoneahsan.com/verify-license) الأسعار وعروض الأسعار وعمليات التحقق من التراخيص من خدمة
+هذا القسم عن الموقع، لا عن الإضافة. تجلب [صفحات العلامة البيضاء](https://emporacommerce.com/white-label)
+و[صفحة التحقق](https://emporacommerce.com/verify-license) الأسعار وعروض الأسعار وعمليات التحقق من التراخيص من خدمة
 التراخيص لدينا داخل متصفحك، فيصل عنوان IP الخاص بك وتلك الطلبات إلى تلك الخدمة؛ وبدء عملية دفع يفتح صفحة الدفع لدينا وفيها بيانات التحويل،
-ويكون الدفع بتحويل مصرفي عبر Wise. وتسرد [سياسة الخصوصية](https://empora.aoneahsan.com/privacy) الخاصة بالموقع (القسم 2.6) ما يُحتفظ به من طلب
+ويكون الدفع بتحويل مصرفي عبر Wise. وتسرد [سياسة الخصوصية](https://emporacommerce.com/privacy) الخاصة بالموقع (القسم 2.6) ما يُحتفظ به من طلب
 مشتري العلامة البيضاء.
 
 ## 3. تكاملات الوحدات مع أطراف ثالثة (متوقفة افتراضيًا) {#3-per-module-third-party-integrations-off-by-default}
@@ -76,7 +76,7 @@ WooCommerce التي يقوم عليها اتصال المتجر، ولا بيا
 
 ## المصادر المرجعية {#canonical-sources}
 
-- سياسة الخصوصية الخاصة بالإضافة: مضمّنة في `readme.txt`، ومنشورة على [empora.aoneahsan.com/privacy](https://empora.aoneahsan.com/privacy).
+- سياسة الخصوصية الخاصة بالإضافة: مضمّنة في `readme.txt`، ومنشورة على [emporacommerce.com/privacy](https://emporacommerce.com/privacy).
 - سياسة الخصوصية الخاصة بالمطوّر: [zaions.com/privacy](https://zaions.com/privacy).
 
 ## ذات صلة {#related}

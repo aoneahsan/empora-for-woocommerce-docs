@@ -27,7 +27,7 @@ import PlanTable from '@site/src/components/PlanTable';
 
 ## कौन-कौन से लाइसेंस प्लान हैं? {#what-license-plans-are-available}
 
-[प्राइसिंग पेज](https://empora.aoneahsan.com/pricing) पर मौजूदा प्लान, कीमतें, मॉड्यूल और साइट सीमाएं दिखती हैं।
+[प्राइसिंग पेज](https://emporacommerce.com/pricing) पर मौजूदा प्लान, कीमतें, मॉड्यूल और साइट सीमाएं दिखती हैं।
 
 <PlanTable />
 

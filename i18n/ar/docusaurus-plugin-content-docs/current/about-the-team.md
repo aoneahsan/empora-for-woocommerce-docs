@@ -21,8 +21,8 @@ sidebar_position: 99
 
 ## المنتج {#the-product}
 
-- المنتج ولوحة التحكم: [empora.aoneahsan.com](https://empora.aoneahsan.com)
-- الوثائق: [empora-docs.aoneahsan.com](https://empora-docs.aoneahsan.com)
+- المنتج ولوحة التحكم: [emporacommerce.com](https://emporacommerce.com)
+- الوثائق: [docs.emporacommerce.com](https://docs.emporacommerce.com)
 - مصدر هذه الوثائق: [github.com/aoneahsan/empora-for-woocommerce-docs](https://github.com/aoneahsan/empora-for-woocommerce-docs)
 
 ## دعم العمل {#support-the-work}

@@ -17,7 +17,7 @@ last_update:
 
 # 開発者向けの Empora
 
-**Empora アカウントには、ご自身で接続したツールからアクセスできます。** アクセスキーを使うスクリプトやスプレッドシート、Claude や ChatGPT などのアシスタント、そして変更のたびに Webhook で知らせを受け取るご自身のサーバーです。3つとも、アカウントの **設定 → [ほかのアプリ](https://empora.aoneahsan.com/dashboard/settings?tab=apps)** で設定でき、Free を含むすべてのプランで使えます。
+**Empora アカウントには、ご自身で接続したツールからアクセスできます。** アクセスキーを使うスクリプトやスプレッドシート、Claude や ChatGPT などのアシスタント、そして変更のたびに Webhook で知らせを受け取るご自身のサーバーです。3つとも、アカウントの **設定 → [ほかのアプリ](https://emporacommerce.com/dashboard/settings?tab=apps)** で設定でき、Free を含むすべてのプランで使えます。
 
 どれも、チェックを入れた項目にだけ、ご自身のアカウントの範囲でアクセスします。ストアそのものには、どれもアクセスできません。買い物客、注文、商品はご自身の WordPress データベースに残り、ここで説明する仕組みがそれを変えることはありません。
 
@@ -60,10 +60,10 @@ last_update:
 
 | 内容 | アドレス |
 |---|---|
-| API | `https://empora-api.aoneahsan.com/api/v1` |
-| その OpenAPI 記述 | [`/api/v1/openapi.json`](https://empora-api.aoneahsan.com/api/v1/openapi.json)（[Markdown](https://empora-api.aoneahsan.com/api/v1/openapi.md) 版もあり） |
-| アシスタント用のアドレス（MCP） | `https://empora-api.aoneahsan.com/mcp` |
-| すべてを設定する場所 | [設定 → ほかのアプリ](https://empora.aoneahsan.com/dashboard/settings?tab=apps) と [設定 → セキュリティ](https://empora.aoneahsan.com/dashboard/settings?tab=security) |
+| API | `https://api.emporacommerce.com/api/v1` |
+| その OpenAPI 記述 | [`/api/v1/openapi.json`](https://api.emporacommerce.com/api/v1/openapi.json)（[Markdown](https://api.emporacommerce.com/api/v1/openapi.md) 版もあり） |
+| アシスタント用のアドレス（MCP） | `https://api.emporacommerce.com/mcp` |
+| すべてを設定する場所 | [設定 → ほかのアプリ](https://emporacommerce.com/dashboard/settings?tab=apps) と [設定 → セキュリティ](https://emporacommerce.com/dashboard/settings?tab=security) |
 
 OpenAPI ファイルは、サーバーがルートを登録するときと同じ一覧から作られるため、両者が食い違うことはありません。キーは不要です。
 
@@ -85,7 +85,7 @@ Empora がアクセスキーや Webhook の署名シークレットを作成・�
 
 ## プラグインの REST API とは別のものです {#not-the-plugin-api}
 
-このセクションで説明する内容は、すべて `empora-api.aoneahsan.com` にある **Empora アカウント** とやり取りします。ストアの WordPress プラグインには `/wp-json/aiowc/v1` の下に独自の内部ルートがあり、これはプラグインの管理画面のためのもので、外部から使うことは想定していません。これらは [REST API](../reference/rest-api.md) で説明しています。
+このセクションで説明する内容は、すべて `api.emporacommerce.com` にある **Empora アカウント** とやり取りします。ストアの WordPress プラグインには `/wp-json/aiowc/v1` の下に独自の内部ルートがあり、これはプラグインの管理画面のためのもので、外部から使うことは想定していません。これらは [REST API](../reference/rest-api.md) で説明しています。
 
 ## このセクションのページ {#in-this-section}
 

@@ -5,7 +5,7 @@ description: "Предложение экскурсии в одну строку
 slug: tour-hints-follow-your-account-2026-10-28
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-10-28
 last_update:
@@ -25,7 +25,7 @@ last_update:
 ## «Как работает Empora» — с главной страницы {#how-empora-works-from-the-home-page}
 
 На главной странице появилась третья кнопка — **Как работает Empora**, после **Начать** и **Посмотреть
-возможности**. Она открывает [«Как работает Empora»](https://empora.aoneahsan.com/how-empora-works): шесть экранов
+возможности**. Она открывает [«Как работает Empora»](https://emporacommerce.com/how-empora-works): шесть экранов
 аккаунта по шагу за раз, ещё до входа.
 
 Подробнее: [Аккаунт Empora и экскурсии по страницам](/getting-started/your-empora-account).

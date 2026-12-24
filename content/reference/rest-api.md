@@ -21,7 +21,7 @@ These are reference notes for developers and integrators. Day-to-day store manag
 
 ## Backend account API (Laravel) {#backend-account-api-laravel}
 
-Base URL: `https://empora-api.aoneahsan.com/api`. All routes are versioned under `v1`.
+Base URL: `https://api.emporacommerce.com/api`. All routes are versioned under `v1`.
 
 :::tip For your own scripts, use the public API
 The routes in this section serve the Empora dashboard and need the dashboard's own sign-in. To read your

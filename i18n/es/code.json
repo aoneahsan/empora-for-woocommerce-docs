@@ -1426,7 +1426,7 @@
     "message": "Su cuenta, en el navegador"
   },
   "home.fits.account.body": {
-    "message": "En su cuenta de empora.aoneahsan.com inicia sesión, descarga el ZIP, elige o cambia de plan, copia claves de licencia, libera un sitio y conecta tiendas al Resumen. Es la misma cuenta en una computadora y en un teléfono."
+    "message": "En su cuenta de emporacommerce.com inicia sesión, descarga el ZIP, elige o cambia de plan, copia claves de licencia, libera un sitio y conecta tiendas al Resumen. Es la misma cuenta en una computadora y en un teléfono."
   },
   "home.fits.account.more": {
     "message": "Su cuenta de Empora"
@@ -1612,7 +1612,7 @@
     "message": "La clave de licencia no se conecta"
   },
   "home.map.licence.body": {
-    "message": "El mensaje dice cuál de tres cosas es. Clave de licencia no válida: un error al escribirla o una clave de otra cuenta, así que cópiela de nuevo desde la suya. Se alcanzó el límite de la licencia: todos los sitios del plan están en uso, así que libere uno o suba de plan. La solicitud falló o se agotó el tiempo: su servidor no puede comunicarse con empora-api.aoneahsan.com por HTTPS, algo que su hosting puede permitir."
+    "message": "El mensaje dice cuál de tres cosas es. Clave de licencia no válida: un error al escribirla o una clave de otra cuenta, así que cópiela de nuevo desde la suya. Se alcanzó el límite de la licencia: todos los sitios del plan están en uso, así que libere uno o suba de plan. La solicitud falló o se agotó el tiempo: su servidor no puede comunicarse con api.emporacommerce.com por HTTPS, algo que su hosting puede permitir."
   },
   "home.map.licence.more": {
     "message": "Mensajes de licencia y sus soluciones"

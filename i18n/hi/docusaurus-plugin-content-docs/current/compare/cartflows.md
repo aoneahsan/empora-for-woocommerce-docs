@@ -10,7 +10,7 @@ keywords:
 
 WooCommerce के लिए फ़नल बिल्डर, जिसके सबसे ऊपर वाले प्लान में साथ में कार्ट-अबैंडनमेंट, कार्ट और कूपन वाला प्लगइन भी आता है।
 
-**आखिरी जांच 2026-12-22।** <a href="https://cartflows.com/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://empora.aoneahsan.com/compare/cartflows) पर है।
+**आखिरी जांच 2026-12-22।** <a href="https://cartflows.com/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://emporacommerce.com/compare/cartflows) पर है।
 
 ## वहां कितना खर्च आता है {#what-it-costs-there}
 

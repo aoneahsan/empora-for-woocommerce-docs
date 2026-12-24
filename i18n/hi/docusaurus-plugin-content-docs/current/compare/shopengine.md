@@ -10,7 +10,7 @@ keywords:
 
 Wpmet का Elementor के लिए WooCommerce बिल्डर और मॉड्यूल प्लगइन, फ़्री टियर और सालाना या लाइफ़टाइम लाइसेंस के साथ।
 
-**आखिरी जांच 2026-12-22।** <a href="https://wpmet.com/plugin/shopengine/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://empora.aoneahsan.com/compare/shopengine) पर है।
+**आखिरी जांच 2026-12-22।** <a href="https://wpmet.com/plugin/shopengine/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://emporacommerce.com/compare/shopengine) पर है।
 
 ## वहां कितना खर्च आता है {#what-it-costs-there}
 

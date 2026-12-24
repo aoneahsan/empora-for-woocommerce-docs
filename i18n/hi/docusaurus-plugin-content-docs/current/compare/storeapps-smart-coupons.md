@@ -10,7 +10,7 @@ keywords:
 
 StoreApps, WooCommerce के 29 प्लगइन बेचता है, ज़्यादातर एक-एक करके; Smart Coupons वह प्लगइन है जिसे स्टोर गिफ़्ट कार्ड, स्टोर क्रेडिट और एक-के-साथ-एक-मुफ़्त ऑफ़र के लिए खरीदता है।
 
-**आखिरी जांच 2026-12-22।** <a href="https://www.storeapps.org/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://empora.aoneahsan.com/compare/storeapps-smart-coupons) पर है।
+**आखिरी जांच 2026-12-22।** <a href="https://www.storeapps.org/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://emporacommerce.com/compare/storeapps-smart-coupons) पर है।
 
 ## वहां कितना खर्च आता है {#what-it-costs-there}
 

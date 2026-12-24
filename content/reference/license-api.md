@@ -16,7 +16,7 @@ The **License API** is the contract between the Empora plugin on a store and the
 
 The plugin calls these endpoints for you — this page documents the contract for transparency and for anyone self-hosting or auditing.
 
-Base URL: `https://empora-api.aoneahsan.com/api`. These plugin-facing endpoints are rate-limited and identified by licence key + site URL (not by a user token).
+Base URL: `https://api.emporacommerce.com/api`. These plugin-facing endpoints are rate-limited and identified by licence key + site URL (not by a user token).
 
 ## Endpoints {#endpoints}
 

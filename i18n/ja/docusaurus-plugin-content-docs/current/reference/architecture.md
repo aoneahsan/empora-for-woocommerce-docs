@@ -23,7 +23,7 @@ flowchart LR
     Plugin["Empora プラグイン\n（無料コアとプレミアムモジュール）\nReact の管理画面"]
   end
   subgraph Cloud["Empora がホスティング"]
-    Web["製品サイトとダッシュボード\nempora.aoneahsan.com"]
+    Web["製品サイトとダッシュボード\nemporacommerce.com"]
     API["バックエンド API\nLaravel + Nova\nライセンスとお支払い"]
   end
   Plugin -- "ライセンスの有効化・検証（HTTPS）" --> API
@@ -52,7 +52,7 @@ flowchart LR
 
 ## 2. 製品サイトとダッシュボードの Web アプリ {#2-the-marketing--dashboard-web-app}
 
-**React 19 + Vite + TanStack Router** で作られたアプリケーション（`empora.aoneahsan.com`）で、次のものを提供します。
+**React 19 + Vite + TanStack Router** で作られたアプリケーション（`emporacommerce.com`）で、次のものを提供します。
 
 - 製品紹介のページ（ホーム、機能、料金、更新履歴）。
 - ドキュメントと、規約・ポリシーのページ。

@@ -11,7 +11,7 @@ keywords:
 
 Плагин функций витрины от Themeisle: список желаний, таблицы сравнения, быстрый просмотр, образцы вариантов, вкладки товара и строки объявлений, с оплатой за год.
 
-**Проверено 2026-12-22.** <a href="https://themeisle.com/plugins/sparks-for-woocommerce/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://empora.aoneahsan.com/compare/sparks-for-woocommerce).
+**Проверено 2026-12-22.** <a href="https://themeisle.com/plugins/sparks-for-woocommerce/" rel="noopener noreferrer nofollow" target="_blank">Проверьте их сайт сами</a>. Сравнительная таблица — на [сайте Empora](https://emporacommerce.com/compare/sparks-for-woocommerce).
 
 ## Сколько это стоит у них {#what-it-costs-there}
 

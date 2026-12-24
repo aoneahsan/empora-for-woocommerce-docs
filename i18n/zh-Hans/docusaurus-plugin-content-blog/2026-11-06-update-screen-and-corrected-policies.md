@@ -4,7 +4,7 @@ description: 当某个修复很重要时，Empora 现在可以提示您更新。
 slug: update-screen-and-corrected-policies-2026-11-06
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-11-06
 ---

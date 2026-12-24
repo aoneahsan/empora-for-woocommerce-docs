@@ -14,7 +14,7 @@ keywords:
 
 # Verificar una licencia
 
-Cualquiera puede verificar una implementación de marca blanca en la [página de verificación](https://empora.aoneahsan.com/verify-license).
+Cualquiera puede verificar una implementación de marca blanca en la [página de verificación](https://emporacommerce.com/verify-license).
 La verificación la realiza nuestro servicio de licencias.
 
 ## Por clave {#by-key}

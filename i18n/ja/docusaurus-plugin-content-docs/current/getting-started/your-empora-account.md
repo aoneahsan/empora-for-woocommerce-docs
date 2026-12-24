@@ -1,7 +1,7 @@
 ---
 id: your-empora-account
 title: Empora アカウントとページツアー
-description: empora.aoneahsan.com の Empora アカウントで各ページが何をするのか、そしてページツアーとウォークスルー「Empora の使い方」がどのように案内するのかを説明します。
+description: emporacommerce.com の Empora アカウントで各ページが何をするのか、そしてページツアーとウォークスルー「Empora の使い方」がどのように案内するのかを説明します。
 keywords:
   - empora account
   - empora dashboard
@@ -12,11 +12,11 @@ sidebar_position: 4
 
 # Empora アカウントとページツアー
 
-[empora.aoneahsan.com](https://empora.aoneahsan.com/dashboard) の Empora アカウントには、ライセンス、ダウンロード、接続したストア、お支払い、設定がまとまっています。ログインには Google を使います。
+[emporacommerce.com](https://emporacommerce.com/dashboard) の Empora アカウントには、ライセンス、ダウンロード、接続したストア、お支払い、設定がまとまっています。ログインには Google を使います。
 
 ## ログインする前に見てみる {#see-it-before-you-sign-in}
 
-ホームページでは、**はじめる** と **機能を見る** の横に **Empora の使い方を見る** があります。[Empora の使い方](https://empora.aoneahsan.com/how-empora-works) では、アカウントの6つの画面を1ステップずつ紹介します。番号付きの点、**前へ** と **次へ**、矢印キーで移動でき、スマートフォンではスワイプでも移動できます。ステップごとに専用のアドレス（`?step=3`）があるので、1つのステップだけを共有することもできます。
+ホームページでは、**はじめる** と **機能を見る** の横に **Empora の使い方を見る** があります。[Empora の使い方](https://emporacommerce.com/how-empora-works) では、アカウントの6つの画面を1ステップずつ紹介します。番号付きの点、**前へ** と **次へ**、矢印キーで移動でき、スマートフォンではスワイプでも移動できます。ステップごとに専用のアドレス（`?step=3`）があるので、1つのステップだけを共有することもできます。
 
 ## スマートフォンでは {#on-a-phone}
 

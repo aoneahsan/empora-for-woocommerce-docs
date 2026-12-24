@@ -10,7 +10,7 @@ keywords:
 
 प्लगइन विक्रेता जिसके बंडल पैक उसके इनवॉइसिंग, कूपन, गिफ़्ट कार्ड और इंपोर्ट-एक्सपोर्ट प्लगइन को छूट पर एक साथ देते हैं; हर प्लगइन का अपना सिंगल-साइट लाइसेंस रहता है।
 
-**आखिरी जांच 2026-12-22।** <a href="https://www.webtoffee.com/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://empora.aoneahsan.com/compare/webtoffee-bundles) पर है।
+**आखिरी जांच 2026-12-22।** <a href="https://www.webtoffee.com/" rel="noopener noreferrer nofollow" target="_blank">उनकी साइट खुद जांचें</a>। साथ-साथ तुलना वाली तालिका [Empora की साइट](https://emporacommerce.com/compare/webtoffee-bundles) पर है।
 
 ## वहां कितना खर्च आता है {#what-it-costs-there}
 

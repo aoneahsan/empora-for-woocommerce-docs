@@ -11,7 +11,7 @@ keywords:
 
 باضابطہ راستہ: ہر کام WooCommerce مارکیٹ پلیس کی ایک الگ پیڈ ایکسٹینشن ہے، اور ہر ایک کا اپنا سالانہ لائسنس۔
 
-**آخری جانچ ⁦2026-12-22⁩۔** <a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">ان کی سائٹ خود دیکھیں</a>۔ ساتھ ساتھ موازنے کا ٹیبل [Empora کی سائٹ](https://empora.aoneahsan.com/compare/woocommerce-marketplace-extensions) پر ہے۔
+**آخری جانچ ⁦2026-12-22⁩۔** <a href="https://woocommerce.com/products/" rel="noopener noreferrer nofollow" target="_blank">ان کی سائٹ خود دیکھیں</a>۔ ساتھ ساتھ موازنے کا ٹیبل [Empora کی سائٹ](https://emporacommerce.com/compare/woocommerce-marketplace-extensions) پر ہے۔
 
 ## وہاں قیمت کتنی ہے {#what-it-costs-there}
 

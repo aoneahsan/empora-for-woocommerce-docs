@@ -18,7 +18,7 @@ import PlanTable from '@site/src/components/PlanTable';
 
 ## ライセンスの入手方法 {#where-licenses-come-from}
 
-プランは製品サイト [empora.aoneahsan.com/pricing](https://empora.aoneahsan.com/pricing) で購入できます。料金ページには、現在のプランとそれぞれに含まれる内容が載っています。購入すると、ライセンスキーが [アカウント](https://empora.aoneahsan.com/dashboard/license) に表示されます。
+プランは製品サイト [emporacommerce.com/pricing](https://emporacommerce.com/pricing) で購入できます。料金ページには、現在のプランとそれぞれに含まれる内容が載っています。購入すると、ライセンスキーが [アカウント](https://emporacommerce.com/dashboard/license) に表示されます。
 
 <PlanTable />
 
@@ -55,7 +55,7 @@ import PlanTable from '@site/src/components/PlanTable';
 1つのライセンスは、プランの上限まで複数のサイトに接続できます。枠を空けるには、次のどちらかを行います。
 
 - **WordPress から：** 解放したいサイトで **Empora → プラン → ライセンスを切断** を実行します。
-- **アカウントから：** [empora.aoneahsan.com/dashboard/license](https://empora.aoneahsan.com/dashboard/license) → 接続済みのサイトの一覧から、サイトを無効化します。
+- **アカウントから：** [emporacommerce.com/dashboard/license](https://emporacommerce.com/dashboard/license) → 接続済みのサイトの一覧から、サイトを無効化します。
 
 ## 有効化のトラブルシューティング {#troubleshooting-activation}
 

@@ -23,7 +23,7 @@ flowchart LR
     Plugin["Empora پلگ اِن\n(مفت بنیادی حصہ + پریمیم ماڈیولز)\nReact ایڈمن"]
   end
   subgraph Cloud["Empora کی ہوسٹنگ پر"]
-    Web["مارکیٹنگ + ڈیش بورڈ\nempora.aoneahsan.com"]
+    Web["مارکیٹنگ + ڈیش بورڈ\nemporacommerce.com"]
     API["بیک اینڈ API\nLaravel + Nova\nلائسنس + بلنگ"]
   end
   Plugin -- "لائسنس فعال کرنا / جانچ (HTTPS)" --> API
@@ -52,7 +52,7 @@ flowchart LR
 
 ## 2. مارکیٹنگ + ڈیش بورڈ ویب ایپ {#2-the-marketing--dashboard-web-app}
 
-ایک **React 19 + Vite + TanStack Router** ایپلیکیشن (`empora.aoneahsan.com`) جو یہ سب پیش کرتی ہے:
+ایک **React 19 + Vite + TanStack Router** ایپلیکیشن (`emporacommerce.com`) جو یہ سب پیش کرتی ہے:
 
 - مارکیٹنگ کے صفحات (ہوم، خصوصیات، قیمتیں، تبدیلیوں کی فہرست)۔
 - دستاویزات اور قانونی صفحات۔

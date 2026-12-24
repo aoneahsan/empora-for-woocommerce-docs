@@ -5,7 +5,7 @@ description: एक पंक्ति वाला टूर का सुझ�
 slug: tour-hints-follow-your-account-2026-10-28
 authors:
   - name: The Empora team
-    url: https://empora.aoneahsan.com
+    url: https://emporacommerce.com
 categories: [release]
 date: 2026-10-28
 last_update:
@@ -22,6 +22,6 @@ last_update:
 
 ## होम पेज से “Empora कैसे काम करता है” {#how-empora-works-from-the-home-page}
 
-होम पेज पर अब **शुरू करें** और **फ़ीचर देखें** के बाद एक तीसरा बटन है, **देखें Empora कैसे काम करता है**। यह [Empora कैसे काम करता है](https://empora.aoneahsan.com/how-empora-works) खोलता है: साइन इन से पहले ही खाते की छह स्क्रीन, एक-एक चरण में।
+होम पेज पर अब **शुरू करें** और **फ़ीचर देखें** के बाद एक तीसरा बटन है, **देखें Empora कैसे काम करता है**। यह [Empora कैसे काम करता है](https://emporacommerce.com/how-empora-works) खोलता है: साइन इन से पहले ही खाते की छह स्क्रीन, एक-एक चरण में।
 
 ब्योरा: [आपका Empora खाता और पेज टूर](/getting-started/your-empora-account)।

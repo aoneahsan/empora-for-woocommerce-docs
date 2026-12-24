@@ -11,7 +11,7 @@ keywords:
 
 A large catalogue of single-job WooCommerce plugins, each licensed for a year; the YITH Club bundle is closed to new customers by the vendor's own announcement.
 
-**Last checked 2026-12-22.** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://empora.aoneahsan.com/compare/yith-plugins).
+**Last checked 2026-12-22.** <a href="https://yithemes.com/" rel="noopener noreferrer nofollow" target="_blank">Check their site yourself</a>. The side-by-side table is on the [Empora site](https://emporacommerce.com/compare/yith-plugins).
 
 ## What it costs there {#what-it-costs-there}
 

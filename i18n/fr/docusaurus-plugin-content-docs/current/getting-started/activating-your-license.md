@@ -18,7 +18,7 @@ Une licence n’est nécessaire **que** pour activer les modules premium. Le noy
 
 ## D’où viennent les licences {#where-licenses-come-from}
 
-Achetez une formule sur le site du produit : [empora.aoneahsan.com/pricing](https://empora.aoneahsan.com/pricing). La page des tarifs présente les formules actuelles et ce que chacune comprend. Après l’achat, votre clé de licence apparaît dans [votre compte](https://empora.aoneahsan.com/dashboard/license).
+Achetez une formule sur le site du produit : [emporacommerce.com/pricing](https://emporacommerce.com/pricing). La page des tarifs présente les formules actuelles et ce que chacune comprend. Après l’achat, votre clé de licence apparaît dans [votre compte](https://emporacommerce.com/dashboard/license).
 
 <PlanTable />
 
@@ -55,7 +55,7 @@ Consultez la [référence de l’API de licence](/reference/license-api) pour le
 Vous pouvez associer une licence à plusieurs sites, dans la limite de votre formule. Pour libérer une place :
 
 - **Depuis WordPress :** **Empora → Formule → Déconnecter la licence** sur le site à libérer.
-- **Depuis votre compte :** [empora.aoneahsan.com/dashboard/license](https://empora.aoneahsan.com/dashboard/license) → désactivez un site dans la liste des sites connectés.
+- **Depuis votre compte :** [emporacommerce.com/dashboard/license](https://emporacommerce.com/dashboard/license) → désactivez un site dans la liste des sites connectés.
 
 ## Résoudre les problèmes d’activation {#troubleshooting-activation}
 

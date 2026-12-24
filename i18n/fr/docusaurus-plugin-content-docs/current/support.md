@@ -27,8 +27,8 @@ La plupart des signalements se règlent plus vite si vous vérifiez d’abord tr
 
 | Votre besoin | Où écrire |
 |---|---|
-| Un bug, une question ou de l’aide pour configurer un module | [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support) |
-| Souscrire une formule payante | [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support) : voir [Formules](/pricing) |
+| Un bug, une question ou de l’aide pour configurer un module | [emporacommerce.com/support](https://emporacommerce.com/support) |
+| Souscrire une formule payante | [emporacommerce.com/support](https://emporacommerce.com/support) : voir [Formules](/pricing) |
 | Tout ce qui concerne les autres travaux de l’auteur | [aoneahsan.com](https://aoneahsan.com) |
 
 Empora n’est pas encore répertorié sur WordPress.org : il n’a donc pas de forum d’assistance sur WordPress.org. Le canal, c’est le formulaire de contact ci-dessus.

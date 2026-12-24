@@ -30,8 +30,8 @@ import compatibility from '@site/src/data/compatibility.json';
 
 | Что нужно | Куда |
 |---|---|
-| Ошибка, вопрос или помощь с настройкой модуля | [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support) |
-| Оформить платный тариф | [empora.aoneahsan.com/support](https://empora.aoneahsan.com/support) — см. [Тарифы](/pricing) |
+| Ошибка, вопрос или помощь с настройкой модуля | [emporacommerce.com/support](https://emporacommerce.com/support) |
+| Оформить платный тариф | [emporacommerce.com/support](https://emporacommerce.com/support) — см. [Тарифы](/pricing) |
 | Всё о других работах автора | [aoneahsan.com](https://aoneahsan.com) |
 
 Empora пока нет на WordPress.org, поэтому форума поддержки на WordPress.org у него нет. Канал связи — форма
