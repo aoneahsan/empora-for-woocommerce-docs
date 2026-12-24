@@ -1,7 +1,8 @@
 ---
 id: architecture
-title: آرکیٹیکچر
-description: Empora for WooCommerce کیسے بنی ہے — ماڈیول رجسٹری اور React ایڈمن والا WordPress پلگ اِن، مارکیٹنگ/ڈیش بورڈ ویب ایپ، اور Laravel پر لائسنس + بلنگ کا بیک اینڈ۔
+title: "Empora کیسے بنی ہے: پلگ اِن، ایپ، بیک اینڈ"
+sidebar_label: "آرکیٹیکچر"
+description: "Empora کے حصے آپس میں کیسے جڑتے ہیں: ماڈیول رجسٹری اور React ایڈمن والا WordPress پلگ اِن، ڈیش بورڈ ویب ایپ، اور لائسنس اور بلوں کے لیے Laravel بیک اینڈ۔"
 keywords:
   - empora architecture
   - woocommerce plugin architecture
@@ -59,6 +60,8 @@ flowchart LR
 - ٹولز کا ایک صفحہ جو ZTools پر موجود مفت ٹولز کے لنک دیتا ہے۔
 
 ایک **Capacitor** ریپر اسی ویب بِلڈ کو Android ایپ میں ڈھالتا ہے (Android پروجیکٹ ریپوزیٹری میں موجود ہے؛ ایپ، ویب والے تجربے کے اوپر بس ایک ہلکا سا ریپر ہے)۔
+
+اس میں ہمارے اپنے دو پیکیج چلتے ہیں: [Strata Storage](/ecosystem/strata-storage) وہ سب رکھتا ہے جو ایپ براؤزر اور فون میں محفوظ کرتی ہے، اور [Capacitor Auth Manager](/ecosystem/capacitor-auth-manager) ویب اور Android ایپ دونوں میں Google سائن اِن کے بٹن کو ایک ہی کال کے پیچھے رکھتا ہے۔
 
 ## 3. بیک اینڈ API {#3-the-backend-api}
 

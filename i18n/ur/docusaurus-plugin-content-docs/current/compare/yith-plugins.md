@@ -1,6 +1,7 @@
 ---
 id: yith-plugins
-title: "YITH پلگ انز (ایک ایک کر کے خریدے گئے) سے Empora پر منتقل ہونا"
+title: "YITH پلگ انز سے Empora پر منتقل ہونا"
+sidebar_label: "YITH پلگ انز (ایک ایک کر کے خریدے گئے) سے Empora پر منتقل ہونا"
 description: "YITH پلگ انز (ایک ایک کر کے خریدے گئے) اور Empora میں کیا فرق ہے، ⁦2026-12-22⁩ کو ان کے صفحات سے پڑھی گئی قیمتوں کے ساتھ، اور WooCommerce اسٹور کو منتقل کرنے کے مراحل۔"
 sidebar_position: 14
 keywords:

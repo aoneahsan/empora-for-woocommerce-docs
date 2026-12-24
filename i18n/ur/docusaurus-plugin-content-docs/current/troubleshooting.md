@@ -1,7 +1,8 @@
 ---
 id: troubleshooting
-title: مسائل کا حل
-description: Empora for WooCommerce کے عام مسائل کے حل — فعال کرنا، لائسنس، نظر نہ آنے والے ماڈیولز، اسٹور فرنٹ پر ڈسپلے، اور کیشنگ۔
+title: "Empora for WooCommerce: مسائل کا حل"
+sidebar_label: "مسائل کا حل"
+description: "Empora کے عام مسائل کے حل: Empora مینو نظر نہ آنا، دھندلا پریمیم ماڈیول، لائسنس کا فعال نہ ہونا، فیچرز کا ظاہر نہ ہونا، اور کیشنگ۔"
 keywords:
   - empora troubleshooting
   - woocommerce plugin not working
@@ -22,7 +23,7 @@ import compatibility from '@site/src/data/compatibility.json';
 ## کوئی پریمیم ماڈیول دھندلا ہے / نظر نہیں آتا {#a-premium-module-is-greyed-out--missing}
 
 - یہ آپ کے پلان میں شامل نہیں۔ **⁦Empora⁩ ← پلان** کھولیں اور حقوق کی فہرست پڑھیں — صرف فہرست میں موجود ماڈیولز کھلے ہوتے ہیں۔
-- اگر ابھی اپ گریڈ کیا ہے تو لائسنس کی اگلی جانچ کا انتظار کریں، یا حقوق تازہ کرنے کے لیے لائسنس کا صفحہ دوبارہ لوڈ کریں۔
+- اگر ابھی پلان اپ گریڈ کیا ہے تو لائسنس کی اگلی جانچ کا انتظار کریں، یا حقوق تازہ کرنے کے لیے **⁦Empora⁩ ← پلان** دوبارہ لوڈ کریں۔
 
 ## لائسنس فعال نہیں ہوتا {#license-wont-activate}
 

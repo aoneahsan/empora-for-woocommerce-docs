@@ -1,7 +1,7 @@
 ---
 id: verify-a-licence
 title: "Empora لائسنس کی تصدیق"
-description: "Empora وائٹ لیبل لائسنس کو اس کی کلید سے یا اس ڈومین سے جانچیں جس پر وہ چلتا ہے، اور جانیں کہ ہر جواب کا کیا مطلب ہے۔"
+description: "تصدیق کے صفحے پر Empora کا وائٹ لیبل لائسنس اس کے سرٹیفکیٹ کی کلید یا اس ڈومین سے جانچیں جس پر وہ چلتا ہے، اور ہر ممکن جواب کا مطلب پڑھیں۔"
 slug: /white-label/verify-a-licence
 sidebar_position: 5
 last_update:

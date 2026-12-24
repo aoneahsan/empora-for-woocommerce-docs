@@ -63,7 +63,7 @@ add_filter('woocommerce_structured_data_breadcrumblist', '__return_empty_array')
 
 ### スコア {#score}
 
-`Service/ScoreService.php` は、オブジェクトを100点満点で評価し、文字の評価を返します。確認するのは、メタタイトルの長さ（30～60文字）、メタディスクリプションの長さ（120～160文字）、フォーカスキーワードの有無、キーワードがタイトル、説明、本文に含まれるか、本文の長さ、SNS で共有するためのアイキャッチ画像、Open Graph タグ、内部リンクの有無です。
+`Service/ScoreService.php` は、オブジェクトを100点満点で評価し、文字の評価を返します。確認するのは、メタタイトルの長さ（30～60文字）、メタディスクリプションの長さ（120～160文字）、重点キーワードの有無、キーワードがタイトル、説明、本文に含まれるか、本文の長さ、SNS で共有するためのアイキャッチ画像、Open Graph タグ、内部リンクの有無です。
 
 ## 設定 {#settings}
 
@@ -91,7 +91,7 @@ add_filter('woocommerce_structured_data_breadcrumblist', '__return_empty_array')
 
 | テーブル | 保存する内容 |
 | --- | --- |
-| `{prefix}aiowc_seo_meta` | オブジェクトごとのメタタイトル、説明、フォーカスキーワード、スコア |
+| `{prefix}aiowc_seo_meta` | オブジェクトごとのメタタイトル、説明、重点キーワード、スコア |
 | `{prefix}aiowc_seo_redirects` | 元の URL、移動先の URL、リダイレクトの種類 |
 
 ## REST エンドポイント {#rest-endpoints}

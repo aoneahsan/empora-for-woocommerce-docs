@@ -1,7 +1,7 @@
 ---
 id: requirements
 title: ضروریات اور ہم آہنگی
-description: Empora for WooCommerce کی سسٹم ضروریات — WordPress، WooCommerce اور PHP کے ورژن — اور ساتھ HPOS کے ساتھ ہم آہنگی اور ہوسٹنگ کے نوٹس۔
+description: "Empora کو درکار ورژنز: WordPress 6.6، WooCommerce 8.0 اور PHP 8.1 یا نیا، ساتھ HPOS سے ہم آہنگی، ملٹی سائٹ، براؤزر سپورٹ اور ہوسٹنگ کے نوٹس۔"
 keywords:
   - empora requirements
   - woocommerce hpos compatible

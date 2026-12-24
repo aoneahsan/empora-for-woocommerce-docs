@@ -1,7 +1,8 @@
 ---
 id: quick-start
-title: فوری آغاز
-description: Empora for WooCommerce کو تقریباً پانچ منٹ میں چلائیں — انسٹال کریں، پہلے ماڈیولز آن کریں، اور ایک ہی ایڈمن سے انہیں کنفیگر کریں۔
+title: "فوری آغاز: Empora پانچ منٹ میں"
+sidebar_label: "فوری آغاز"
+description: "Empora for WooCommerce کو تقریباً پانچ منٹ میں چلائیں: پلگ اِن انسٹال کریں، پہلے ماڈیولز آن کریں، اور Empora کی ایک ہی ایڈمن اسکرین سے انہیں سیٹ کریں۔"
 keywords:
   - empora quick start
   - woocommerce toolkit setup
@@ -54,3 +55,4 @@ WordPress ایڈمن کی سائیڈ بار میں **Empora** پر کلک کری
 - [تمام ماڈیولز](/modules/overview) — پورا کیٹلاگ۔
 - [ماڈیولز کنفیگر کرنا](/modules/configuring-modules) — آن/آف کرنا اور ہر ماڈیول کی ترتیبات کیسے کام کرتی ہیں۔
 - [پروڈکٹ فلٹرز کی گائیڈ](/guides/product-filters) — زیادہ تفصیلی رہنمائی۔
+- [ٹیم سے مدد لیں](/support) — کہاں لکھنا ہے اور پیغام میں کیا شامل کرنا ہے۔

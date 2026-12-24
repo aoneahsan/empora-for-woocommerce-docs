@@ -1,7 +1,8 @@
 ---
 id: api
-title: Empora API
-description: Empora API کا ہر روٹ، curl کی مثالوں اور اصل جوابات کے ساتھ، اپنے لائسنس، سائٹس، پلان اور اسٹور کنکشنز پڑھنے، کسی سائٹ کو غیر فعال کرنے اور کنکشن کا نام بدلنے کے لیے۔
+title: "Empora API: روٹس اور مثالیں"
+sidebar_label: "Empora API"
+description: "Empora API کا ہر روٹ، curl کی مثالوں اور اصل جوابات کے ساتھ: لائسنس، سائٹس، پلان اور اسٹور کنکشنز پڑھنا، سائٹ غیر فعال کرنا، کنکشن کا نام بدلنا۔"
 sidebar_position: 3
 keywords:
   - empora api

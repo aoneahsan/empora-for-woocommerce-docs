@@ -37,7 +37,7 @@ export const LOCALES: readonly DocsLocale[] = [
   { code: 'fr', name: 'Français', dir: 'ltr', format: 'fr-FR', og: 'fr_FR', search: ['en', 'fr'], ready: true },
   { code: 'pt-BR', name: 'Português (Brasil)', dir: 'ltr', format: 'pt-BR', og: 'pt_BR', search: ['en', 'pt'], ready: true },
   { code: 'ru', name: 'Русский', dir: 'ltr', format: 'ru-RU', og: 'ru_RU', search: ['en', 'ru'], ready: true },
-  { code: 'ja', name: '日本語', dir: 'ltr', format: 'ja-JP', og: 'ja_JP', search: ['en', 'ja'], ready: false },
+  { code: 'ja', name: '日本語', dir: 'ltr', format: 'ja-JP', og: 'ja_JP', search: ['en', 'ja'], ready: true },
   // lunr has no Urdu pipeline. Urdu is written in the Perso-Arabic script and the Persian pipeline's word characters
   // take in every Urdu letter (ٹ ڈ ڑ ں ھ ہ ی ے); the Arabic one's stop at U+065B, so it would cut Urdu words apart.
   { code: 'ur', name: 'اردو', dir: 'rtl', format: 'ur-PK', og: 'ur_PK', search: ['en', 'fa'], ready: false },

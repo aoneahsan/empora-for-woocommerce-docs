@@ -1,6 +1,7 @@
 ---
 id: merchant-free
-title: "Merchant (مفت، WordPress.org) سے Empora پر منتقل ہونا"
+title: "مفت Merchant سے Empora پر منتقل ہونا"
+sidebar_label: "Merchant (مفت، WordPress.org) سے Empora پر منتقل ہونا"
 description: "Merchant (مفت، WordPress.org) اور Empora میں کیا فرق ہے، ⁦2026-12-22⁩ کو ان کے صفحات سے پڑھی گئی قیمتوں کے ساتھ، اور WooCommerce اسٹور کو منتقل کرنے کے مراحل۔"
 sidebar_position: 15
 keywords:
@@ -26,7 +27,7 @@ Merchant (مفت، WordPress.org) کے جو صفحات ہم نے پڑھے، ان
 
 Empora میں Merchant (مفت، WordPress.org) کی ترتیبات امپورٹ کرنے کا کوئی ٹول نہیں۔ انہیں ایک ایک ماڈیول کر کے دوبارہ درج کرنا ہوتا ہے، اس لیے منتقلی آپ کے اسٹور کی اسٹیجنگ کاپی پر سب سے محفوظ رہتی ہے۔
 
-1. Merchant (مفت، WordPress.org) میں جو کچھ استعمال ہو رہا ہے، اس کی فہرست بنائیں: اوپر والا ٹیبل شروعات کے لیے ہے، اور پوری فہرست آپ کی اپنی ترتیبات کی اسکرینوں پر ہے۔
+1. Merchant (مفت، WordPress.org) میں جو کچھ استعمال ہو رہا ہے، اس کی فہرست بنائیں: [ماڈیولز کا حوالہ](/modules/reference) شروعات کے لیے ہے، اور پوری فہرست آپ کی اپنی ترتیبات کی اسکرینوں پر ہے۔
 2. اسٹیجنگ کاپی پر [Empora انسٹال کریں](/getting-started/installation)۔
 3. اگر کسی کام کے لیے پیڈ ماڈیول چاہیے تو [اپنا لائسنس فعال کریں](/getting-started/activating-your-license)۔
 4. ان کاموں کے ماڈیولز [آن اور کنفیگر کریں](/modules/configuring-modules)، اور ساتھ ساتھ اپنی ترتیبات درج کرتے جائیں۔

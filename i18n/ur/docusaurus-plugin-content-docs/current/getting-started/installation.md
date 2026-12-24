@@ -1,6 +1,7 @@
 ---
 id: installation
-title: انسٹالیشن
+title: "Empora کا WordPress پلگ اِن انسٹال کرنا"
+sidebar_label: "انسٹالیشن"
 description: پلگ اِن کی ZIP فائل WordPress پر اپلوڈ کر کے Empora for WooCommerce انسٹال کریں۔ ضروریات، فعال کرنا، پلگ اِن کیا بناتا ہے، اپڈیٹ کرنا اور ان انسٹال کرنا۔
 keywords:
   - install empora

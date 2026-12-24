@@ -1,7 +1,8 @@
 ---
 id: rest-api
-title: REST API
-description: Empora ڈیش بورڈ کے اپنے اکاؤنٹ روٹس اور WordPress پلگ اِن کی اندرونی aiowc/v1 REST نیم اسپیس کا حوالہ، اور اپنی اسکرپٹس کے لیے پبلک API کی طرف اشارہ۔
+title: "اندرونی REST روٹس: ڈیش بورڈ اور پلگ اِن"
+sidebar_label: "REST API"
+description: "Empora ڈیش بورڈ کے اپنے اکاؤنٹ روٹس اور پلگ اِن کی اندرونی aiowc/v1 REST نیم اسپیس کا حوالہ، اور یہ کہ آپ کی اسکرپٹس کے لیے پبلک API کہاں ہے۔"
 keywords:
   - empora rest api
   - woocommerce plugin rest

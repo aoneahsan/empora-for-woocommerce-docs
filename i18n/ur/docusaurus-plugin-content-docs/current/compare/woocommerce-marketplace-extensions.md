@@ -1,6 +1,7 @@
 ---
 id: woocommerce-marketplace-extensions
-title: "WooCommerce.com ایکسٹینشنز (ایک ایک کر کے خریدی گئیں) سے Empora پر منتقل ہونا"
+title: "WooCommerce.com کی ایکسٹینشنز سے منتقل ہونا"
+sidebar_label: "WooCommerce.com ایکسٹینشنز (ایک ایک کر کے خریدی گئیں) سے Empora پر منتقل ہونا"
 description: "WooCommerce.com ایکسٹینشنز (ایک ایک کر کے خریدی گئیں) اور Empora میں کیا فرق ہے، ⁦2026-12-22⁩ کو ان کے صفحات سے پڑھی گئی قیمتوں کے ساتھ، اور WooCommerce اسٹور کو منتقل کرنے کے مراحل۔"
 sidebar_position: 3
 keywords:

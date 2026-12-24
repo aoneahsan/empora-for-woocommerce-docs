@@ -1,7 +1,7 @@
 ---
 id: activating-your-license
 title: اپنا لائسنس فعال کرنا
-description: پریمیم ماڈیولز کھولنے کے لیے Empora کا پریمیم لائسنس درج اور فعال کریں، جڑی ہوئی سائٹس سنبھالیں، اور سمجھیں کہ پلان سے کون سے حقوق ملتے ہیں۔
+description: "اپنی WordPress سائٹ پر Empora کی لائسنس کلید درج اور فعال کریں تاکہ پلان کے پریمیم ماڈیولز کھل جائیں، پھر وہ سائٹس سنبھالیں جن پر یہ کلید فعال ہے۔"
 keywords:
   - empora license
   - activate woocommerce license

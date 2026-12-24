@@ -2,7 +2,7 @@
 id: index
 title: ڈویلپرز کے لیے Empora
 sidebar_label: جائزہ
-description: اپنے Empora لائسنس، ان کی فعال سائٹس، پلان اور اسٹور کنکشنز تک کسی اسکرپٹ، Claude یا ChatGPT، یا اپنے کسی سرور سے رسائی حاصل کریں، جبکہ اکاؤنٹ کی حفاظت دو مرحلہ تصدیق سے سائن اِن کرتا ہے۔
+description: "اپنے Empora لائسنس، فعال سائٹس، پلان اور اسٹور کنکشنز تک اسکرپٹ، Claude یا ChatGPT، یا اپنے سرور سے رسائی، اور اس کے اوپر دو مرحلہ تصدیق سے سائن اِن۔"
 slug: /developers
 sidebar_position: 1
 keywords:

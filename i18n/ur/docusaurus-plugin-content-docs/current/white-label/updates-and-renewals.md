@@ -1,7 +1,7 @@
 ---
 id: updates-and-renewals
 title: "وائٹ لیبل اپڈیٹس اور تجدید"
-description: "وائٹ لیبل Empora کی اپڈیٹ کسے کہتے ہیں، خریداری کے بعد اپڈیٹس کتنی دیر ملتی ہیں، اور تجدید انہیں کیسے بڑھاتی ہے۔"
+description: "وائٹ لیبل Empora کی اپڈیٹ کسے کہتے ہیں، لائسنس یا مکمل خریداری کے ساتھ کتنے مہینوں کی اپڈیٹس ملتی ہیں، اور اس کے بعد تجدید کا پلان کیا اضافہ کرتا ہے۔"
 slug: /white-label/updates-and-renewals
 sidebar_position: 4
 last_update:

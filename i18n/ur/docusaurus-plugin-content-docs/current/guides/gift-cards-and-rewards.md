@@ -1,7 +1,7 @@
 ---
 id: gift-cards-and-rewards
 title: گفٹ کارڈز اور انعامات
-description: وفاداری اور بار بار خریداری بڑھانے کے لیے WooCommerce میں Empora کے پریمیم گفٹ کارڈز، انعامات اور پوائنٹس، اور والٹ ماڈیولز سیٹ کریں۔
+description: "پریمیم گفٹ کارڈز، انعامات اور پوائنٹس، اور والٹ ماڈیولز ساتھ ساتھ سیٹ کریں، اور دیکھیں کہ گاہک ان تینوں میں قدر کیسے کماتا، رکھتا اور خرچ کرتا ہے۔"
 keywords:
   - woocommerce gift cards
   - woocommerce rewards points
