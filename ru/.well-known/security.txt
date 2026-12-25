@@ -1,5 +1,5 @@
 Contact: mailto:aoneahsan@gmail.com
 Preferred-Languages: en
-Canonical: https://empora-docs.aoneahsan.com/.well-known/security.txt
-Policy: https://empora.aoneahsan.com/terms
+Canonical: https://docs.emporacommerce.com/.well-known/security.txt
+Policy: https://emporacommerce.com/terms
 Expires: 2027-12-21T00:00:00.000Z

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
     <channel>
-        <atom:link href="https://empora-docs.aoneahsan.com/pt-BR/feed.xml" rel="self" type="application/rss+xml"/>
+        <atom:link href="https://docs.emporacommerce.com/pt-BR/feed.xml" rel="self" type="application/rss+xml"/>
         <title>Empora for WooCommerce — versões</title>
-        <link>https://empora-docs.aoneahsan.com/pt-BR/changelog/</link>
+        <link>https://docs.emporacommerce.com/pt-BR/changelog/</link>
         <description>Notas de versão do Empora for WooCommerce, o plugin tudo-em-um para WooCommerce.</description>
         <lastBuildDate>Sat, 21 Nov 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
@@ -12,7 +12,7 @@
         <copyright>© 2026 Ahsan Mahmood</copyright>
         <item>
             <title><![CDATA[Outros aplicativos e login com verificação em duas etapas]]></title>
-            <link>https://empora-docs.aoneahsan.com/pt-BR/changelog/other-apps-and-two-factor-2026-11-21/</link>
+            <link>https://docs.emporacommerce.com/pt-BR/changelog/other-apps-and-two-factor-2026-11-21/</link>
             <guid isPermaLink="true">https://empora-docs.aoneahsan.com/pt-BR/changelog/other-apps-and-two-factor-2026-11-21/</guid>
             <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[A sua conta do Empora agora pode ser acessada por chaves de acesso, pelo Claude e pelo ChatGPT, e por webhooks, cada um só para o que você marcar, e pode pedir um código do seu celular no login.]]></description>
@@ -29,12 +29,12 @@ Empora, seja qual for o aplicativo que pedir.</li>
 <p><strong>Segurança</strong> ativa o login com verificação em duas etapas: um código do seu celular depois do Google, com dez códigos de
 recuperação para o caso de você perder o celular. Ele fica desativado, a menos que você o ative.</p>
 <p>Todos os planos incluem tudo isso, o Free também, com limites em cada plano. Detalhes:
-<a class="" href="https://empora-docs.aoneahsan.com/pt-BR/developers/">O Empora para desenvolvedores</a>.</p>]]></content:encoded>
+<a class="" href="https://docs.emporacommerce.com/pt-BR/developers/">O Empora para desenvolvedores</a>.</p>]]></content:encoded>
             <category>release</category>
         </item>
         <item>
             <title><![CDATA[Download gratuito no seu painel e páginas corrigidas]]></title>
-            <link>https://empora-docs.aoneahsan.com/pt-BR/changelog/plugin-download-and-corrected-pages-2026-11-07/</link>
+            <link>https://docs.emporacommerce.com/pt-BR/changelog/plugin-download-and-corrected-pages-2026-11-07/</link>
             <guid isPermaLink="true">https://empora-docs.aoneahsan.com/pt-BR/changelog/plugin-download-and-corrected-pages-2026-11-07/</guid>
             <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[As contas gratuitas podem baixar o plugin no painel, as ferramentas foram para o ZTools, e as páginas inicial e de preços agora correspondem ao que o plugin faz.]]></description>
@@ -48,7 +48,7 @@ recuperação para o caso de você perder o celular. Ele fica desativado, a meno
         </item>
         <item>
             <title><![CDATA[Uma tela de atualização e políticas que correspondem ao que o Empora faz]]></title>
-            <link>https://empora-docs.aoneahsan.com/pt-BR/changelog/update-screen-and-corrected-policies-2026-11-06/</link>
+            <link>https://docs.emporacommerce.com/pt-BR/changelog/update-screen-and-corrected-policies-2026-11-06/</link>
             <guid isPermaLink="true">https://empora-docs.aoneahsan.com/pt-BR/changelog/update-screen-and-corrected-policies-2026-11-06/</guid>
             <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[O Empora agora pode pedir que você atualize quando uma correção é importante. A Política de Privacidade e a Política de Cookies foram corrigidas com base no código, e a contagem de uso agora é informada uma vez, no rodapé da sua primeira visita.]]></description>
@@ -60,12 +60,12 @@ recuperação para o caso de você perder o celular. Ele fica desativado, a meno
         </item>
         <item>
             <title><![CDATA[Tours das páginas em Downloads, Rascunhos com IA e Indicações]]></title>
-            <link>https://empora-docs.aoneahsan.com/pt-BR/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/</link>
+            <link>https://docs.emporacommerce.com/pt-BR/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/</link>
             <guid isPermaLink="true">https://empora-docs.aoneahsan.com/pt-BR/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/</guid>
             <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[Downloads, Rascunhos com IA e Indicações agora têm o próprio tour da página, então todas as páginas da sua conta do Empora têm um.]]></description>
             <content:encoded><![CDATA[<p>Todas as páginas da sua conta do Empora agora têm um tour.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="three-new-tours">Três tours novos<a href="https://empora-docs.aoneahsan.com/pt-BR/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/#three-new-tours" class="hash-link" aria-label="Link direto para Três tours novos" title="Link direto para Três tours novos" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="three-new-tours">Três tours novos<a href="https://docs.emporacommerce.com/pt-BR/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/#three-new-tours" class="hash-link" aria-label="Link direto para Três tours novos" title="Link direto para Três tours novos" translate="no">​</a></h2>
 <ul>
 <li class=""><strong>Downloads</strong> mostra a edição gratuita, o download premium de cada licença, como instalar e o que o Empora guarda.</li>
 <li class=""><strong>Rascunhos com IA</strong> mostra quantos rascunhos o seu plano ainda deixa para você neste mês, onde pedir um rascunho e o
@@ -73,34 +73,34 @@ botão Gerar rascunho.</li>
 <li class=""><strong>Indicações</strong> mostra o seu link de indicação, quanto falta para o próximo mês grátis de plano e os seus cadastros.</li>
 </ul>
 <p>Comece um tour pelo botão de mapa no cabeçalho, com o rótulo <strong>Fazer um tour por esta página</strong>.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="smaller-changes">Mudanças menores<a href="https://empora-docs.aoneahsan.com/pt-BR/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/#smaller-changes" class="hash-link" aria-label="Link direto para Mudanças menores" title="Link direto para Mudanças menores" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="smaller-changes">Mudanças menores<a href="https://docs.emporacommerce.com/pt-BR/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/#smaller-changes" class="hash-link" aria-label="Link direto para Mudanças menores" title="Link direto para Mudanças menores" translate="no">​</a></h2>
 <ul>
 <li class="">Uma licença vencida agora traz a etiqueta <strong>Expirada</strong> em Cobrança → Licenças.</li>
 </ul>
-<p>Detalhes: <a class="" href="https://empora-docs.aoneahsan.com/pt-BR/getting-started/your-empora-account/">Sua conta do Empora e os tours das páginas</a>.</p>]]></content:encoded>
+<p>Detalhes: <a class="" href="https://docs.emporacommerce.com/pt-BR/getting-started/your-empora-account/">Sua conta do Empora e os tours das páginas</a>.</p>]]></content:encoded>
             <category>release</category>
         </item>
         <item>
             <title><![CDATA[A sua conta do Empora, redesenhada e feita para o celular]]></title>
-            <link>https://empora-docs.aoneahsan.com/pt-BR/changelog/your-account-on-a-phone-2026-10-29/</link>
+            <link>https://docs.emporacommerce.com/pt-BR/changelog/your-account-on-a-phone-2026-10-29/</link>
             <guid isPermaLink="true">https://empora-docs.aoneahsan.com/pt-BR/changelog/your-account-on-a-phone-2026-10-29/</guid>
             <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[A conta do Empora tem um visual novo em todas as páginas e, no celular, agora funciona como um aplicativo, com uma barra inferior para Visão geral, Licenças, Lojas, Rascunhos com IA e Mais.]]></description>
             <content:encoded><![CDATA[<p>Todas as páginas da sua conta do Empora têm um visual novo e, no celular, a conta agora funciona como um aplicativo.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="a-bar-for-the-pages-you-use-most">Uma barra para as páginas que você mais usa<a href="https://empora-docs.aoneahsan.com/pt-BR/changelog/your-account-on-a-phone-2026-10-29/#a-bar-for-the-pages-you-use-most" class="hash-link" aria-label="Link direto para Uma barra para as páginas que você mais usa" title="Link direto para Uma barra para as páginas que você mais usa" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="a-bar-for-the-pages-you-use-most">Uma barra para as páginas que você mais usa<a href="https://docs.emporacommerce.com/pt-BR/changelog/your-account-on-a-phone-2026-10-29/#a-bar-for-the-pages-you-use-most" class="hash-link" aria-label="Link direto para Uma barra para as páginas que você mais usa" title="Link direto para Uma barra para as páginas que você mais usa" translate="no">​</a></h2>
 <p>No celular, uma barra na parte de baixo da tela traz <strong>Visão geral</strong>, <strong>Licenças</strong>, <strong>Lojas</strong>, <strong>Rascunhos com IA</strong> e
 <strong>Mais</strong>. <strong>Mais</strong> reúne Downloads, Cobrança, Indicações e Configurações, além de Como o Empora funciona, notificações,
 configurações de aparência e a opção de sair.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="actions-within-reach">Ações ao alcance da mão<a href="https://empora-docs.aoneahsan.com/pt-BR/changelog/your-account-on-a-phone-2026-10-29/#actions-within-reach" class="hash-link" aria-label="Link direto para Ações ao alcance da mão" title="Link direto para Ações ao alcance da mão" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="actions-within-reach">Ações ao alcance da mão<a href="https://docs.emporacommerce.com/pt-BR/changelog/your-account-on-a-phone-2026-10-29/#actions-within-reach" class="hash-link" aria-label="Link direto para Ações ao alcance da mão" title="Link direto para Ações ao alcance da mão" translate="no">​</a></h2>
 <p>A ação principal de cada página, como <strong>Sincronizar todas as lojas</strong> ou <strong>Gerar rascunho</strong>, fica logo acima da barra. As
 janelas de diálogo abrem como painéis que sobem da parte de baixo da tela, e os tours das páginas também funcionam no
 layout do celular.</p>
-<p>Detalhes: <a class="" href="https://empora-docs.aoneahsan.com/pt-BR/getting-started/your-empora-account/">Sua conta do Empora e os tours das páginas</a>.</p>]]></content:encoded>
+<p>Detalhes: <a class="" href="https://docs.emporacommerce.com/pt-BR/getting-started/your-empora-account/">Sua conta do Empora e os tours das páginas</a>.</p>]]></content:encoded>
             <category>release</category>
         </item>
         <item>
             <title><![CDATA[Rascunhos com IA na sua conta do Empora]]></title>
-            <link>https://empora-docs.aoneahsan.com/pt-BR/changelog/ai-drafts-2026-10-28/</link>
+            <link>https://docs.emporacommerce.com/pt-BR/changelog/ai-drafts-2026-10-28/</link>
             <guid isPermaLink="true">https://empora-docs.aoneahsan.com/pt-BR/changelog/ai-drafts-2026-10-28/</guid>
             <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[Uma página nova, Rascunhos com IA, escreve a descrição de um produto a partir das suas anotações ou responde como funcionam as configurações de um módulo, com Falar para entrada por voz.]]></description>
@@ -113,77 +113,77 @@ palavra antes de ela ir para qualquer lugar.</p>
 <li class=""><strong>Falar</strong> preenche a caixa a partir da sua voz, pelo reconhecimento de fala do próprio navegador.</li>
 </ul>
 <p>Cada plano inclui um número de rascunhos por mês, mostrado no topo da página. Detalhes:
-<a class="" href="https://empora-docs.aoneahsan.com/pt-BR/getting-started/ai-drafts/">Rascunhos com IA na sua conta do Empora</a>.</p>]]></content:encoded>
+<a class="" href="https://docs.emporacommerce.com/pt-BR/getting-started/ai-drafts/">Rascunhos com IA na sua conta do Empora</a>.</p>]]></content:encoded>
             <category>release</category>
         </item>
         <item>
             <title><![CDATA[Os convites para os tours seguem a sua conta, e Como o Empora funciona na página inicial]]></title>
-            <link>https://empora-docs.aoneahsan.com/pt-BR/changelog/tour-hints-follow-your-account-2026-10-28/</link>
+            <link>https://docs.emporacommerce.com/pt-BR/changelog/tour-hints-follow-your-account-2026-10-28/</link>
             <guid isPermaLink="true">https://empora-docs.aoneahsan.com/pt-BR/changelog/tour-hints-follow-your-account-2026-10-28/</guid>
             <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[A linha que oferece o tour agora aparece uma vez para a sua conta, em todos os dispositivos, e a página inicial leva direto à apresentação Como o Empora funciona.]]></description>
             <content:encoded><![CDATA[<p>Os tours das páginas agora lembram de você, não só do dispositivo que você usou.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="one-offer-per-page-on-every-device">Um convite por página, em todos os dispositivos<a href="https://empora-docs.aoneahsan.com/pt-BR/changelog/tour-hints-follow-your-account-2026-10-28/#one-offer-per-page-on-every-device" class="hash-link" aria-label="Link direto para Um convite por página, em todos os dispositivos" title="Link direto para Um convite por página, em todos os dispositivos" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="one-offer-per-page-on-every-device">Um convite por página, em todos os dispositivos<a href="https://docs.emporacommerce.com/pt-BR/changelog/tour-hints-follow-your-account-2026-10-28/#one-offer-per-page-on-every-device" class="hash-link" aria-label="Link direto para Um convite por página, em todos os dispositivos" title="Link direto para Um convite por página, em todos os dispositivos" translate="no">​</a></h2>
 <p>Na primeira vez que você abre Visão geral, Licença, Lojas, Cobrança ou Configurações, uma linha oferece o tour daquela
 página. Depois que a sua conta viu essa linha, ela conta como vista em todos os dispositivos em que você entra. O botão de
 mapa no cabeçalho continua começando o tour quando você quiser.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-empora-works-from-the-home-page">Como o Empora funciona, na página inicial<a href="https://empora-docs.aoneahsan.com/pt-BR/changelog/tour-hints-follow-your-account-2026-10-28/#how-empora-works-from-the-home-page" class="hash-link" aria-label="Link direto para Como o Empora funciona, na página inicial" title="Link direto para Como o Empora funciona, na página inicial" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-empora-works-from-the-home-page">Como o Empora funciona, na página inicial<a href="https://docs.emporacommerce.com/pt-BR/changelog/tour-hints-follow-your-account-2026-10-28/#how-empora-works-from-the-home-page" class="hash-link" aria-label="Link direto para Como o Empora funciona, na página inicial" title="Link direto para Como o Empora funciona, na página inicial" translate="no">​</a></h2>
 <p>A página inicial agora tem um terceiro botão, <strong>Ver como o Empora funciona</strong>, depois de <strong>Começar</strong> e <strong>Ver os
-recursos</strong>. Ele abre <a href="https://empora.aoneahsan.com/how-empora-works" target="_blank" rel="noopener noreferrer" class="">Como o Empora funciona</a>, seis telas da conta, um
+recursos</strong>. Ele abre <a href="https://emporacommerce.com/how-empora-works" target="_blank" rel="noopener noreferrer" class="">Como o Empora funciona</a>, seis telas da conta, um
 passo de cada vez, antes de você entrar.</p>
-<p>Detalhes: <a class="" href="https://empora-docs.aoneahsan.com/pt-BR/getting-started/your-empora-account/">Sua conta do Empora e os tours das páginas</a>.</p>]]></content:encoded>
+<p>Detalhes: <a class="" href="https://docs.emporacommerce.com/pt-BR/getting-started/your-empora-account/">Sua conta do Empora e os tours das páginas</a>.</p>]]></content:encoded>
             <category>release</category>
         </item>
         <item>
             <title><![CDATA[Tours das páginas na sua conta e a apresentação Como o Empora funciona]]></title>
-            <link>https://empora-docs.aoneahsan.com/pt-BR/changelog/page-tours-and-how-empora-works-2026-10-27/</link>
+            <link>https://docs.emporacommerce.com/pt-BR/changelog/page-tours-and-how-empora-works-2026-10-27/</link>
             <guid isPermaLink="true">https://empora-docs.aoneahsan.com/pt-BR/changelog/page-tours-and-how-empora-works-2026-10-27/</guid>
             <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[Visão geral, Licença, Lojas, Cobrança e Configurações agora têm um tour da página no botão de mapa do cabeçalho, e Como o Empora funciona mostra seis telas da conta, um passo de cada vez.]]></description>
             <content:encoded><![CDATA[<p>A sua conta do Empora agora guia você por ela mesma.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="a-tour-on-every-page">Um tour em cada página<a href="https://empora-docs.aoneahsan.com/pt-BR/changelog/page-tours-and-how-empora-works-2026-10-27/#a-tour-on-every-page" class="hash-link" aria-label="Link direto para Um tour em cada página" title="Link direto para Um tour em cada página" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="a-tour-on-every-page">Um tour em cada página<a href="https://docs.emporacommerce.com/pt-BR/changelog/page-tours-and-how-empora-works-2026-10-27/#a-tour-on-every-page" class="hash-link" aria-label="Link direto para Um tour em cada página" title="Link direto para Um tour em cada página" translate="no">​</a></h2>
 <p>Visão geral, Licença, Lojas, Cobrança e Configurações têm, cada uma, um botão de mapa no cabeçalho. Ele guia você pela
 página em que você está, uma área destacada de cada vez. Você pode pular o tour, fechá-lo ou ir para qualquer passo, e o
 botão começa o tour de novo quando você quiser. No celular, os passos abrem em um painel na parte de baixo da tela.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-empora-works">Como o Empora funciona<a href="https://empora-docs.aoneahsan.com/pt-BR/changelog/page-tours-and-how-empora-works-2026-10-27/#how-empora-works" class="hash-link" aria-label="Link direto para Como o Empora funciona" title="Link direto para Como o Empora funciona" translate="no">​</a></h2>
-<p><a href="https://empora.aoneahsan.com/how-empora-works" target="_blank" rel="noopener noreferrer" class="">Como o Empora funciona</a> mostra seis telas da conta, um passo de cada vez,
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-empora-works">Como o Empora funciona<a href="https://docs.emporacommerce.com/pt-BR/changelog/page-tours-and-how-empora-works-2026-10-27/#how-empora-works" class="hash-link" aria-label="Link direto para Como o Empora funciona" title="Link direto para Como o Empora funciona" translate="no">​</a></h2>
+<p><a href="https://emporacommerce.com/how-empora-works" target="_blank" rel="noopener noreferrer" class="">Como o Empora funciona</a> mostra seis telas da conta, um passo de cada vez,
 antes de você entrar. A apresentação termina em <strong>Abrir seu painel</strong>.</p>
-<p>Detalhes: <a class="" href="https://empora-docs.aoneahsan.com/pt-BR/getting-started/your-empora-account/">Sua conta do Empora e os tours das páginas</a>.</p>]]></content:encoded>
+<p>Detalhes: <a class="" href="https://docs.emporacommerce.com/pt-BR/getting-started/your-empora-account/">Sua conta do Empora e os tours das páginas</a>.</p>]]></content:encoded>
             <category>release</category>
         </item>
         <item>
             <title><![CDATA[Conteúdo dos kits, pagamento com saldo no bloco Finalizar compra e pedidos pagos a mais]]></title>
-            <link>https://empora-docs.aoneahsan.com/pt-BR/changelog/bundle-contents-and-checkout-balance-2026-10-26/</link>
+            <link>https://docs.emporacommerce.com/pt-BR/changelog/bundle-contents-and-checkout-balance-2026-10-26/</link>
             <guid isPermaLink="true">https://empora-docs.aoneahsan.com/pt-BR/changelog/bundle-contents-and-checkout-balance-2026-10-26/</guid>
             <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[O editor de Kits agora monta o conteúdo de um kit e define onde ele aparece, os clientes podem pagar com crédito na loja e carteira no bloco Finalizar compra, e um pedido editado para cobrar menos pode devolver a diferença.]]></description>
             <content:encoded><![CDATA[<p>Três coisas mudaram no plugin desde a última atualização aqui, e as páginas de referência agora descrevem cada uma delas.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="bundle-contents-in-the-bundles-editor">Conteúdo do kit no editor de Kits<a href="https://empora-docs.aoneahsan.com/pt-BR/changelog/bundle-contents-and-checkout-balance-2026-10-26/#bundle-contents-in-the-bundles-editor" class="hash-link" aria-label="Link direto para Conteúdo do kit no editor de Kits" title="Link direto para Conteúdo do kit no editor de Kits" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="bundle-contents-in-the-bundles-editor">Conteúdo do kit no editor de Kits<a href="https://docs.emporacommerce.com/pt-BR/changelog/bundle-contents-and-checkout-balance-2026-10-26/#bundle-contents-in-the-bundles-editor" class="hash-link" aria-label="Link direto para Conteúdo do kit no editor de Kits" title="Link direto para Conteúdo do kit no editor de Kits" translate="no">​</a></h2>
 <p>A janela do kit monta o kit inteiro: até 50 itens, cada um com o seu produto, a variação quando o produto é variável, as
 quantidades padrão, mínima e máxima, um desconto opcional no item e a chave <strong>opcional</strong>. Você também escolhe as páginas de
 produto que mostram a oferta. Ao salvar, tudo é conferido de uma vez, e cada problema é apontado. Veja
-<a class="" href="https://empora-docs.aoneahsan.com/pt-BR/modules/reference/bundles/#bundle-contents">Kits de produtos</a>.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="paying-from-a-balance-on-the-checkout-block">Pagamento com saldo no bloco Finalizar compra<a href="https://empora-docs.aoneahsan.com/pt-BR/changelog/bundle-contents-and-checkout-balance-2026-10-26/#paying-from-a-balance-on-the-checkout-block" class="hash-link" aria-label="Link direto para Pagamento com saldo no bloco Finalizar compra" title="Link direto para Pagamento com saldo no bloco Finalizar compra" translate="no">​</a></h2>
+<a class="" href="https://docs.emporacommerce.com/pt-BR/modules/reference/bundles/#bundle-contents">Kits de produtos</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="paying-from-a-balance-on-the-checkout-block">Pagamento com saldo no bloco Finalizar compra<a href="https://docs.emporacommerce.com/pt-BR/changelog/bundle-contents-and-checkout-balance-2026-10-26/#paying-from-a-balance-on-the-checkout-block" class="hash-link" aria-label="Link direto para Pagamento com saldo no bloco Finalizar compra" title="Link direto para Pagamento com saldo no bloco Finalizar compra" translate="no">​</a></h2>
 <p>O crédito na loja e o dinheiro da carteira agora podem pagar parte de um pedido, ou o pedido inteiro, no bloco Finalizar
 compra, além da finalização de compra clássica. O crédito na loja é usado primeiro, depois a carteira, e quando o saldo
 cobre o pedido nenhuma forma de pagamento é necessária. Veja
-<a class="" href="https://empora-docs.aoneahsan.com/pt-BR/modules/reference/wallet/#spending-at-checkout">Carteira → Gastar o saldo ao finalizar a compra</a>.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="overpaid-orders">Pedidos pagos a mais<a href="https://empora-docs.aoneahsan.com/pt-BR/changelog/bundle-contents-and-checkout-balance-2026-10-26/#overpaid-orders" class="hash-link" aria-label="Link direto para Pedidos pagos a mais" title="Link direto para Pedidos pagos a mais" translate="no">​</a></h2>
+<a class="" href="https://docs.emporacommerce.com/pt-BR/modules/reference/wallet/#spending-at-checkout">Carteira → Gastar o saldo ao finalizar a compra</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="overpaid-orders">Pedidos pagos a mais<a href="https://docs.emporacommerce.com/pt-BR/changelog/bundle-contents-and-checkout-balance-2026-10-26/#overpaid-orders" class="hash-link" aria-label="Link direto para Pedidos pagos a mais" title="Link direto para Pedidos pagos a mais" translate="no">​</a></h2>
 <p>Quando um pedido pago em parte com saldo é editado para cobrar menos, a tela do pedido mostra o valor pago a mais e o
 devolve ao saldo do cliente em um só passo. Veja
-<a class="" href="https://empora-docs.aoneahsan.com/pt-BR/modules/reference/wallet/#overpaid-orders">Carteira → Pedidos pagos a mais</a>.</p>]]></content:encoded>
+<a class="" href="https://docs.emporacommerce.com/pt-BR/modules/reference/wallet/#overpaid-orders">Carteira → Pedidos pagos a mais</a>.</p>]]></content:encoded>
             <category>modules</category>
             <category>release</category>
         </item>
         <item>
             <title><![CDATA[Correções na documentação — os 78 módulos e os novos limites dos planos]]></title>
-            <link>https://empora-docs.aoneahsan.com/pt-BR/changelog/documentation-corrections-2026-09-12/</link>
+            <link>https://docs.emporacommerce.com/pt-BR/changelog/documentation-corrections-2026-09-12/</link>
             <guid isPermaLink="true">https://empora-docs.aoneahsan.com/pt-BR/changelog/documentation-corrections-2026-09-12/</guid>
             <pubDate>Sat, 12 Sep 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[Três módulos estavam documentados como indisponíveis na 1.0 depois de já terem sido liberados. Isso foi corrigido em todo o site, junto com os limites de registros dos planos gratuito, Starter e Professional.]]></description>
             <content:encoded><![CDATA[<p>Este site dizia que três módulos não podiam ser ativados na versão 1.0. Isso deixou de ser verdade quando eles foram
 registrados, e as páginas não foram atualizadas junto. Corrigido hoje, junto com os limites dos planos.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="all-78-modules-register">Os 78 módulos se registram<a href="https://empora-docs.aoneahsan.com/pt-BR/changelog/documentation-corrections-2026-09-12/#all-78-modules-register" class="hash-link" aria-label="Link direto para Os 78 módulos se registram" title="Link direto para Os 78 módulos se registram" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="all-78-modules-register">Os 78 módulos se registram<a href="https://docs.emporacommerce.com/pt-BR/changelog/documentation-corrections-2026-09-12/#all-78-modules-register" class="hash-link" aria-label="Link direto para Os 78 módulos se registram" title="Link direto para Os 78 módulos se registram" translate="no">​</a></h2>
 <p><code>inventory</code> (Gestão de estoque avançada), <code>livechat</code> (Chat ao vivo e atendimento) e <code>store_credit</code>
 (Crédito na loja) eram descritos em todo este site como parte do catálogo, mas impossíveis de ligar. Eles
 foram registrados em 2 de setembro, e a documentação continuou dizendo o contrário.</p>
@@ -192,32 +192,32 @@ um módulo é se o seu plano o inclui.</p>
 <p>As páginas de referência dos três módulos foram reescritas a partir do código que eles de fato executam, em vez de
 descritas como trabalho ainda não lançado:</p>
 <ul>
-<li class=""><a class="" href="https://empora-docs.aoneahsan.com/pt-BR/modules/reference/inventory/">Gestão de estoque avançada</a> — estoque por local, transferências com o próprio ciclo de
+<li class=""><a class="" href="https://docs.emporacommerce.com/pt-BR/modules/reference/inventory/">Gestão de estoque avançada</a> — estoque por local, transferências com o próprio ciclo de
 vida, um registro de auditoria e o alerta diário de estoque baixo.</li>
-<li class=""><a class="" href="https://empora-docs.aoneahsan.com/pt-BR/modules/reference/livechat/">Chat ao vivo e atendimento</a> — o widget na loja, a lista de atendentes, a atribuição e a
+<li class=""><a class="" href="https://docs.emporacommerce.com/pt-BR/modules/reference/livechat/">Chat ao vivo e atendimento</a> — o widget na loja, a lista de atendentes, a atribuição e a
 transferência de sessões, e a consulta periódica de mensagens.</li>
-<li class=""><a class="" href="https://empora-docs.aoneahsan.com/pt-BR/modules/reference/store-credit/">Crédito na loja</a> — o registro do crédito emitido, e como ele fica ao lado
+<li class=""><a class="" href="https://docs.emporacommerce.com/pt-BR/modules/reference/store-credit/">Crédito na loja</a> — o registro do crédito emitido, e como ele fica ao lado
 da Carteira.</li>
 </ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="wallet-and-store-credit-are-two-ledgers-not-two-versions-of-one-feature">Carteira e Crédito na loja são dois registros, não duas versões de um mesmo recurso<a href="https://empora-docs.aoneahsan.com/pt-BR/changelog/documentation-corrections-2026-09-12/#wallet-and-store-credit-are-two-ledgers-not-two-versions-of-one-feature" class="hash-link" aria-label="Link direto para Carteira e Crédito na loja são dois registros, não duas versões de um mesmo recurso" title="Link direto para Carteira e Crédito na loja são dois registros, não duas versões de um mesmo recurso" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="wallet-and-store-credit-are-two-ledgers-not-two-versions-of-one-feature">Carteira e Crédito na loja são dois registros, não duas versões de um mesmo recurso<a href="https://docs.emporacommerce.com/pt-BR/changelog/documentation-corrections-2026-09-12/#wallet-and-store-credit-are-two-ledgers-not-two-versions-of-one-feature" class="hash-link" aria-label="Link direto para Carteira e Crédito na loja são dois registros, não duas versões de um mesmo recurso" title="Link direto para Carteira e Crédito na loja são dois registros, não duas versões de um mesmo recurso" translate="no">​</a></h2>
 <p>A documentação que tratava o Crédito na loja como uma duplicata descartada da Carteira estava errada sobre a finalidade
 dos dois módulos. A <strong>Carteira</strong> guarda o dinheiro que o cliente colocou; o <strong>Crédito na loja</strong> guarda o valor que a loja
 emitiu: uma cortesia, uma compensação, o valor de uma devolução. Eles mantêm registros separados porque não são o mesmo
 dinheiro. Ao finalizar a compra, o cliente vê um único saldo combinado, e o crédito emitido é gasto primeiro, porque é um
 passivo da própria loja e pode expirar.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="free-starter-and-professional-no-longer-cap-records">Free, Starter e Professional não limitam mais os registros<a href="https://empora-docs.aoneahsan.com/pt-BR/changelog/documentation-corrections-2026-09-12/#free-starter-and-professional-no-longer-cap-records" class="hash-link" aria-label="Link direto para Free, Starter e Professional não limitam mais os registros" title="Link direto para Free, Starter e Professional não limitam mais os registros" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="free-starter-and-professional-no-longer-cap-records">Free, Starter e Professional não limitam mais os registros<a href="https://docs.emporacommerce.com/pt-BR/changelog/documentation-corrections-2026-09-12/#free-starter-and-professional-no-longer-cap-records" class="hash-link" aria-label="Link direto para Free, Starter e Professional não limitam mais os registros" title="Link direto para Free, Starter e Professional não limitam mais os registros" translate="no">​</a></h2>
 <p>Os limites de quantos produtos, pedidos e clientes os módulos do Empora processam foram removidos dos planos Free, Starter
 e Professional. Agora os cinco planos são ilimitados nessas três contagens.</p>
 <p>Os preços, o número de sites e o número de módulos não mudaram: Free $&nbsp;0 (1 site, 7 módulos), Starter $&nbsp;19 (27 módulos),
 Professional $&nbsp;49 (48 módulos), Business $&nbsp;99 (3 sites, 68 módulos), Enterprise $&nbsp;299 (sites ilimitados, todos os 78).
 Os limites de importação e exportação também não mudaram: eles continuam sendo a diferença prática entre os planos. Veja
-<a class="" href="https://empora-docs.aoneahsan.com/pt-BR/pricing/">Planos e preços</a>.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="also-corrected">Também corrigido<a href="https://empora-docs.aoneahsan.com/pt-BR/changelog/documentation-corrections-2026-09-12/#also-corrected" class="hash-link" aria-label="Link direto para Também corrigido" title="Link direto para Também corrigido" translate="no">​</a></h2>
+<a class="" href="https://docs.emporacommerce.com/pt-BR/pricing/">Planos e preços</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="also-corrected">Também corrigido<a href="https://docs.emporacommerce.com/pt-BR/changelog/documentation-corrections-2026-09-12/#also-corrected" class="hash-link" aria-label="Link direto para Também corrigido" title="Link direto para Também corrigido" translate="no">​</a></h2>
 <ul>
-<li class="">A <a class="" href="https://empora-docs.aoneahsan.com/pt-BR/modules/overview/">visão geral dos módulos</a> listava nomes de módulos que não existem mais ao lado dos que os
+<li class="">A <a class="" href="https://docs.emporacommerce.com/pt-BR/modules/overview/">visão geral dos módulos</a> listava nomes de módulos que não existem mais ao lado dos que os
 substituíram, e afirmava que o plugin trazia “90+ diretórios de módulos”. Agora ela lista os 78 módulos reais por
 área, com a chave que cada um usa.</li>
-<li class="">A página do <a class="" href="https://empora-docs.aoneahsan.com/pt-BR/modules/reference/referral-program/">programa de indicação</a> dizia que nenhum dos dois tipos de recompensa
+<li class="">A página do <a class="" href="https://docs.emporacommerce.com/pt-BR/modules/reference/referral-program/">programa de indicação</a> dizia que nenhum dos dois tipos de recompensa
 tinha um listener, então nenhum pagamento era entregue. Agora os dois tipos têm um listener, e uma indicação
 só é marcada como paga depois que a entrega é confirmada. Uma recompensa em crédito na loja é creditada na carteira do
 cliente, então ela precisa do módulo Carteira ativado.</li>
@@ -228,35 +228,35 @@ antigos dos planos.</li>
         </item>
         <item>
             <title><![CDATA[1.0.0 — em preparação]]></title>
-            <link>https://empora-docs.aoneahsan.com/pt-BR/changelog/1-0-0-in-preparation/</link>
+            <link>https://docs.emporacommerce.com/pt-BR/changelog/1-0-0-in-preparation/</link>
             <guid isPermaLink="true">https://empora-docs.aoneahsan.com/pt-BR/changelog/1-0-0-in-preparation/</guid>
             <pubDate>Sat, 29 Aug 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[O Empora for WooCommerce 1.0.0 ainda não foi lançado. O que a primeira versão contém e o que este registro de mudanças vai trazer quando ela sair.]]></description>
             <content:encoded><![CDATA[<p><strong>O Empora for WooCommerce 1.0.0 ainda não foi lançado.</strong> Nenhuma versão foi publicada no WordPress.org, no CodeCanyon
 ou na Play Store. Esta página é o registro de mudanças em que esses lançamentos vão aparecer, e esta primeira entrada
 registra o que a 1.0.0 contém, para que a documentação e o software descrevam a mesma coisa quando ela sair.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-100-contains">O que a 1.0.0 contém<a href="https://empora-docs.aoneahsan.com/pt-BR/changelog/1-0-0-in-preparation/#what-100-contains" class="hash-link" aria-label="Link direto para O que a 1.0.0 contém" title="Link direto para O que a 1.0.0 contém" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-100-contains">O que a 1.0.0 contém<a href="https://docs.emporacommerce.com/pt-BR/changelog/1-0-0-in-preparation/#what-100-contains" class="hash-link" aria-label="Link direto para O que a 1.0.0 contém" title="Link direto para O que a 1.0.0 contém" translate="no">​</a></h2>
 <p><strong>78 módulos</strong>, cada um ligado e desligado de forma independente, e todos se registram e podem ser usados nesta versão.
 Sete deles formam o núcleo gratuito e não precisam de licença: Filtros de produto, Avaliações aprimoradas, Lista de
 desejos, Comparador de produtos, Integração com redes sociais, SEO e marcação de schema e Preços dinâmicos. Os demais são
 liberados por um plano. A lista completa, com o plano a que cada módulo pertence, está na
-<a class="" href="https://empora-docs.aoneahsan.com/pt-BR/modules/reference/">referência de módulos</a>.</p>
+<a class="" href="https://docs.emporacommerce.com/pt-BR/modules/reference/">referência de módulos</a>.</p>
 <p><strong>Uma só área de administração.</strong> Um único menu <strong>Empora</strong> no painel do WordPress, com a grade de Módulos, as
 Configurações em um só lugar, um Painel com o estado da licença e dos módulos, e os Relatórios.</p>
 <p><strong>Compatibilidade com o HPOS.</strong> O Empora declara compatibilidade com o armazenamento de pedidos de alto desempenho do
 WooCommerce e lê os pedidos pelas APIs de pedidos do WooCommerce, em vez de consultar diretamente as tabelas de posts,
 então ele roda nas lojas que já fizeram a mudança.</p>
 <p><strong>Planos que o software aplica.</strong> Cinco níveis (Free, Starter, Professional, Business e Enterprise), com conjuntos de
-módulos, número de sites e limites de registros por plano. Veja <a class="" href="https://empora-docs.aoneahsan.com/pt-BR/pricing/">Planos e preços</a>.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="marketplace-status">Situação nos marketplaces<a href="https://empora-docs.aoneahsan.com/pt-BR/changelog/1-0-0-in-preparation/#marketplace-status" class="hash-link" aria-label="Link direto para Situação nos marketplaces" title="Link direto para Situação nos marketplaces" translate="no">​</a></h2>
-<p><strong>Atualizado em 6 de dezembro de 2026:</strong> os planos pagos já podem ser comprados no <a class="" href="https://empora-docs.aoneahsan.com/pt-BR/pricing/">site do Empora</a>, pelo
+módulos, número de sites e limites de registros por plano. Veja <a class="" href="https://docs.emporacommerce.com/pt-BR/pricing/">Planos e preços</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="marketplace-status">Situação nos marketplaces<a href="https://docs.emporacommerce.com/pt-BR/changelog/1-0-0-in-preparation/#marketplace-status" class="hash-link" aria-label="Link direto para Situação nos marketplaces" title="Link direto para Situação nos marketplaces" translate="no">​</a></h2>
+<p><strong>Atualizado em 6 de dezembro de 2026:</strong> os planos pagos já podem ser comprados no <a class="" href="https://docs.emporacommerce.com/pt-BR/pricing/">site do Empora</a>, pelo
 pagamento hospedado da Polar. A página no WordPress.org ainda está pendente.</p>
-<p>Até essa página entrar no ar, instale enviando o ZIP do plugin; veja <a class="" href="https://empora-docs.aoneahsan.com/pt-BR/getting-started/installation/">Instalação</a>.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="requirements">Requisitos<a href="https://empora-docs.aoneahsan.com/pt-BR/changelog/1-0-0-in-preparation/#requirements" class="hash-link" aria-label="Link direto para Requisitos" title="Link direto para Requisitos" translate="no">​</a></h2>
+<p>Até essa página entrar no ar, instale enviando o ZIP do plugin; veja <a class="" href="https://docs.emporacommerce.com/pt-BR/getting-started/installation/">Instalação</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="requirements">Requisitos<a href="https://docs.emporacommerce.com/pt-BR/changelog/1-0-0-in-preparation/#requirements" class="hash-link" aria-label="Link direto para Requisitos" title="Link direto para Requisitos" translate="no">​</a></h2>
 <p>WordPress 6.6 ou mais recente, WooCommerce 8.0 ou mais recente, PHP 8.1 ou mais recente. Os detalhes e as observações
-sobre hospedagem estão em <a class="" href="https://empora-docs.aoneahsan.com/pt-BR/reference/requirements/">Requisitos e compatibilidade</a>.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="subscribing">Como assinar<a href="https://empora-docs.aoneahsan.com/pt-BR/changelog/1-0-0-in-preparation/#subscribing" class="hash-link" aria-label="Link direto para Como assinar" title="Link direto para Como assinar" translate="no">​</a></h2>
-<p>Este registro de mudanças publica um <a href="https://empora-docs.aoneahsan.com/changelog/rss.xml" target="_blank" rel="noopener noreferrer" class="">feed RSS</a>. Assine o feed se
+sobre hospedagem estão em <a class="" href="https://docs.emporacommerce.com/pt-BR/reference/requirements/">Requisitos e compatibilidade</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="subscribing">Como assinar<a href="https://docs.emporacommerce.com/pt-BR/changelog/1-0-0-in-preparation/#subscribing" class="hash-link" aria-label="Link direto para Como assinar" title="Link direto para Como assinar" translate="no">​</a></h2>
+<p>Este registro de mudanças publica um <a href="https://docs.emporacommerce.com/changelog/rss.xml" target="_blank" rel="noopener noreferrer" class="">feed RSS</a>. Assine o feed se
 quiser receber as notas de versão sem precisar voltar aqui para conferir.</p>]]></content:encoded>
             <category>release</category>
         </item>

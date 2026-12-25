@@ -1,12 +1,12 @@
 /* TEAM */
 The Empora team
-Site: https://empora.aoneahsan.com
+Site: https://emporacommerce.com
 
 /* PRODUCT */
 Name: Empora for WooCommerce
-Site: https://empora.aoneahsan.com
-Docs: https://empora-docs.aoneahsan.com
-Product: https://empora.aoneahsan.com
+Site: https://emporacommerce.com
+Docs: https://docs.emporacommerce.com
+Product: https://emporacommerce.com
 
 /* SITE */
 Built with: Docusaurus 3, React, TypeScript

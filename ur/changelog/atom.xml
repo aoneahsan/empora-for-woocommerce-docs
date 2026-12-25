@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>https://empora-docs.aoneahsan.com/ur/changelog/</id>
+    <id>https://docs.emporacommerce.com/ur/changelog/</id>
     <title>Empora for WooCommerce: ریلیزز</title>
     <updated>2026-11-21T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
-    <link rel="alternate" href="https://empora-docs.aoneahsan.com/ur/changelog/"/>
+    <link rel="alternate" href="https://docs.emporacommerce.com/ur/changelog/"/>
     <subtitle>Empora for WooCommerce کے ریلیز نوٹس۔ یہ WooCommerce کے لیے آل اِن ون پلگ اِن ہے۔</subtitle>
-    <icon>https://empora-docs.aoneahsan.com/ur/img/favicon.svg</icon>
+    <icon>https://docs.emporacommerce.com/ur/img/favicon.svg</icon>
     <rights>© 2026 Ahsan Mahmood</rights>
     <entry>
         <title type="html"><![CDATA[دوسری ایپس اور دو مرحلہ تصدیق سے سائن اِن]]></title>
         <id>https://empora-docs.aoneahsan.com/ur/changelog/other-apps-and-two-factor-2026-11-21/</id>
-        <link href="https://empora-docs.aoneahsan.com/ur/changelog/other-apps-and-two-factor-2026-11-21/"/>
+        <link href="https://docs.emporacommerce.com/ur/changelog/other-apps-and-two-factor-2026-11-21/"/>
         <updated>2026-11-21T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[آپ کے Empora اکاؤنٹ تک اب رسائی کلیدوں، Claude اور ChatGPT، اور ویب ہُکس کے ذریعے پہنچا جا سکتا ہے، ہر ایک صرف انہی چیزوں تک جن پر آپ نشان لگائیں، اور سائن اِن پر آپ کے فون سے ایک کوڈ مانگا جا سکتا ہے۔]]></summary>
         <content type="html"><![CDATA[<p>آپ کے Empora اکاؤنٹ کی ترتیبات میں ایک نیا ٹیب ہے، <strong>دوسری ایپس</strong>، اور <strong>سیکیورٹی</strong> میں اب دو مرحلہ تصدیق سے سائن اِن ہے۔</p>
@@ -27,17 +27,17 @@
 <p><strong>سیکیورٹی</strong> میں دو مرحلہ تصدیق سے سائن اِن آن کیا جاتا ہے: Google کے بعد آپ کے فون سے ایک کوڈ، اور فون کھو جانے کی صورت
 کے لیے دس بحالی کوڈز۔ جب تک آپ خود آن نہ کریں، یہ آف رہتا ہے۔</p>
 <p>یہ سب ہر پلان میں شامل ہے، Free میں بھی، ہر پلان کی اپنی حدوں کے ساتھ۔ تفصیل:
-<a class="" href="https://empora-docs.aoneahsan.com/ur/developers/">ڈویلپرز کے لیے Empora</a>۔</p>]]></content>
+<a class="" href="https://docs.emporacommerce.com/ur/developers/">ڈویلپرز کے لیے Empora</a>۔</p>]]></content>
         <author>
             <name>The Empora team</name>
-            <uri>https://empora.aoneahsan.com</uri>
+            <uri>https://emporacommerce.com</uri>
         </author>
         <category label="release" term="release"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[آپ کے ڈیش بورڈ سے مفت ڈاؤن لوڈ، اور درست کیے گئے صفحات]]></title>
         <id>https://empora-docs.aoneahsan.com/ur/changelog/plugin-download-and-corrected-pages-2026-11-07/</id>
-        <link href="https://empora-docs.aoneahsan.com/ur/changelog/plugin-download-and-corrected-pages-2026-11-07/"/>
+        <link href="https://docs.emporacommerce.com/ur/changelog/plugin-download-and-corrected-pages-2026-11-07/"/>
         <updated>2026-11-07T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[مفت اکاؤنٹس ڈیش بورڈ سے پلگ اِن ڈاؤن لوڈ کر سکتے ہیں، ٹولز ZTools پر منتقل ہو گئے، اور ہوم اور قیمتوں کے صفحات اب وہی بتاتے ہیں جو پلگ اِن واقعی کرتا ہے۔]]></summary>
         <content type="html"><![CDATA[<p>مفت اکاؤنٹس اب ڈیش بورڈ پر <strong>ڈاؤن لوڈز</strong> سے Empora for WooCommerce ڈاؤن لوڈ کر سکتے ہیں، جب تک پلگ اِن WordPress.org پر درج نہیں ہو جاتا۔</p>
@@ -48,14 +48,14 @@
 </ul>]]></content>
         <author>
             <name>The Empora team</name>
-            <uri>https://empora.aoneahsan.com</uri>
+            <uri>https://emporacommerce.com</uri>
         </author>
         <category label="release" term="release"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[اپڈیٹ اسکرین، اور پالیسیاں جو Empora کے اصل کام کے مطابق ہیں]]></title>
         <id>https://empora-docs.aoneahsan.com/ur/changelog/update-screen-and-corrected-policies-2026-11-06/</id>
-        <link href="https://empora-docs.aoneahsan.com/ur/changelog/update-screen-and-corrected-policies-2026-11-06/"/>
+        <link href="https://docs.emporacommerce.com/ur/changelog/update-screen-and-corrected-policies-2026-11-06/"/>
         <updated>2026-11-06T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[کوئی درستگی اہم ہو تو Empora اب آپ سے اپڈیٹ کرنے کو کہہ سکتی ہے۔ رازداری اور کوکی کی پالیسیاں کوڈ سے ملا کر درست کی گئیں، اور استعمال کی گنتی کے بارے میں اب پہلی آمد پر صفحے کے نیچے ایک بار بتا دیا جاتا ہے۔]]></summary>
         <content type="html"><![CDATA[<p>جب کوئی درستگی اہم ہو تو Empora اب آگے بڑھنے سے پہلے آپ سے اپڈیٹ کرنے کو کہہ سکتی ہے، اور وجہ بھی بتاتی ہے۔</p>
@@ -64,18 +64,18 @@
 <p>Empora اب طے شدہ طور پر گنتی ہے کہ اسے کیسے استعمال کیا جاتا ہے، اور یہ بات ایک بار، آپ کی پہلی آمد پر صفحے کے نیچے کی پٹی میں بتا دیتی ہے۔ سیشن ریکارڈنگ صرف سائن آؤٹ وزیٹرز کے لیے عوامی صفحات پر چلتی ہے، اور اس میں متن اور خانوں میں لکھی چیزیں چھپی رہتی ہیں۔ آپ کے اکاؤنٹ کے صفحات کبھی ریکارڈ نہیں ہوتے، اور رازداری کی ترجیحات کا پینل ہٹا دیا گیا ہے۔</p>]]></content>
         <author>
             <name>The Empora team</name>
-            <uri>https://empora.aoneahsan.com</uri>
+            <uri>https://emporacommerce.com</uri>
         </author>
         <category label="release" term="release"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[ڈاؤن لوڈز، AI مسودوں اور ریفرلز پر صفحات کے ٹورز]]></title>
         <id>https://empora-docs.aoneahsan.com/ur/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/</id>
-        <link href="https://empora-docs.aoneahsan.com/ur/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/"/>
+        <link href="https://docs.emporacommerce.com/ur/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/"/>
         <updated>2026-10-29T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[ڈاؤن لوڈز، AI مسودوں اور ریفرلز کا اب اپنا صفحے کا ٹور ہے، یوں آپ کے Empora اکاؤنٹ کے ہر صفحے پر ایک ٹور ہے۔]]></summary>
         <content type="html"><![CDATA[<p>آپ کے Empora اکاؤنٹ کے ہر صفحے پر اب ایک ٹور ہے۔</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="three-new-tours">تین نئے ٹورز<a href="https://empora-docs.aoneahsan.com/ur/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/#three-new-tours" class="hash-link" aria-label="تین نئے ٹورز کا براہ راست لنک" title="تین نئے ٹورز کا براہ راست لنک" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="three-new-tours">تین نئے ٹورز<a href="https://docs.emporacommerce.com/ur/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/#three-new-tours" class="hash-link" aria-label="تین نئے ٹورز کا براہ راست لنک" title="تین نئے ٹورز کا براہ راست لنک" translate="no">​</a></h2>
 <ul>
 <li class=""><strong>ڈاؤن لوڈز</strong> دکھاتا ہے مفت ایڈیشن، ہر لائسنس کا پریمیم ڈاؤن لوڈ، اسے انسٹال کرنے کا طریقہ، اور یہ کہ Empora کے پاس
 کیا ہے۔</li>
@@ -84,42 +84,42 @@
 <li class=""><strong>ریفرلز</strong> دکھاتا ہے آپ کا ریفرل لنک، اگلے مفت پلان مہینے سے آپ کتنا قریب ہیں، اور آپ کے لنک سے ہونے والے سائن اپ۔</li>
 </ul>
 <p>ٹور ہیڈر میں نقشے کے بٹن سے شروع کریں، جس پر <strong>اس صفحے کا ٹور کریں</strong> لکھا ہے۔</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="smaller-changes">چھوٹی تبدیلیاں<a href="https://empora-docs.aoneahsan.com/ur/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/#smaller-changes" class="hash-link" aria-label="چھوٹی تبدیلیاں کا براہ راست لنک" title="چھوٹی تبدیلیاں کا براہ راست لنک" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="smaller-changes">چھوٹی تبدیلیاں<a href="https://docs.emporacommerce.com/ur/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/#smaller-changes" class="hash-link" aria-label="چھوٹی تبدیلیاں کا براہ راست لنک" title="چھوٹی تبدیلیاں کا براہ راست لنک" translate="no">​</a></h2>
 <ul>
 <li class="">میعاد ختم ہو جانے والے لائسنس پر اب بلنگ ← لائسنس میں <strong>میعاد ختم</strong> کا ٹیگ لگا ہوتا ہے۔</li>
 </ul>
-<p>تفصیل: <a class="" href="https://empora-docs.aoneahsan.com/ur/getting-started/your-empora-account/">آپ کا Empora اکاؤنٹ اور صفحات کے ٹورز</a>۔</p>]]></content>
+<p>تفصیل: <a class="" href="https://docs.emporacommerce.com/ur/getting-started/your-empora-account/">آپ کا Empora اکاؤنٹ اور صفحات کے ٹورز</a>۔</p>]]></content>
         <author>
             <name>The Empora team</name>
-            <uri>https://empora.aoneahsan.com</uri>
+            <uri>https://emporacommerce.com</uri>
         </author>
         <category label="release" term="release"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[آپ کا Empora اکاؤنٹ، نئے ڈیزائن کے ساتھ اور آپ کے فون کے لیے بنا ہوا]]></title>
         <id>https://empora-docs.aoneahsan.com/ur/changelog/your-account-on-a-phone-2026-10-29/</id>
-        <link href="https://empora-docs.aoneahsan.com/ur/changelog/your-account-on-a-phone-2026-10-29/"/>
+        <link href="https://docs.emporacommerce.com/ur/changelog/your-account-on-a-phone-2026-10-29/"/>
         <updated>2026-10-29T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[Empora اکاؤنٹ کے ہر صفحے کی نئی شکل ہے، اور فون پر یہ اب ایک ایپ کی طرح کام کرتا ہے، جس میں جائزہ، لائسنس، اسٹورز، AI مسودے اور مزید کے لیے نیچے ایک پٹی ہے۔]]></summary>
         <content type="html"><![CDATA[<p>آپ کے Empora اکاؤنٹ کے ہر صفحے کی شکل نئی ہے، اور فون پر اکاؤنٹ اب ایک ایپ کی طرح کام کرتا ہے۔</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="a-bar-for-the-pages-you-use-most">سب سے زیادہ استعمال ہونے والے صفحات کے لیے ایک پٹی<a href="https://empora-docs.aoneahsan.com/ur/changelog/your-account-on-a-phone-2026-10-29/#a-bar-for-the-pages-you-use-most" class="hash-link" aria-label="سب سے زیادہ استعمال ہونے والے صفحات کے لیے ایک پٹی کا براہ راست لنک" title="سب سے زیادہ استعمال ہونے والے صفحات کے لیے ایک پٹی کا براہ راست لنک" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="a-bar-for-the-pages-you-use-most">سب سے زیادہ استعمال ہونے والے صفحات کے لیے ایک پٹی<a href="https://docs.emporacommerce.com/ur/changelog/your-account-on-a-phone-2026-10-29/#a-bar-for-the-pages-you-use-most" class="hash-link" aria-label="سب سے زیادہ استعمال ہونے والے صفحات کے لیے ایک پٹی کا براہ راست لنک" title="سب سے زیادہ استعمال ہونے والے صفحات کے لیے ایک پٹی کا براہ راست لنک" translate="no">​</a></h2>
 <p>فون پر اسکرین کے نیچے ایک پٹی میں <strong>جائزہ</strong>، <strong>لائسنس</strong>، <strong>اسٹورز</strong>، <strong>AI مسودے</strong> اور <strong>مزید</strong> ہوتے ہیں۔
 <strong>مزید</strong> میں ڈاؤن لوڈز، بلنگ، ریفرلز اور ترتیبات ہیں، اور ساتھ ہی «Empora کیسے کام کرتی ہے»، اطلاعات، ظاہری انداز کی
 ترتیبات اور سائن آؤٹ بھی۔</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="actions-within-reach">کام کے بٹن پہنچ میں<a href="https://empora-docs.aoneahsan.com/ur/changelog/your-account-on-a-phone-2026-10-29/#actions-within-reach" class="hash-link" aria-label="کام کے بٹن پہنچ میں کا براہ راست لنک" title="کام کے بٹن پہنچ میں کا براہ راست لنک" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="actions-within-reach">کام کے بٹن پہنچ میں<a href="https://docs.emporacommerce.com/ur/changelog/your-account-on-a-phone-2026-10-29/#actions-within-reach" class="hash-link" aria-label="کام کے بٹن پہنچ میں کا براہ راست لنک" title="کام کے بٹن پہنچ میں کا براہ راست لنک" translate="no">​</a></h2>
 <p>ہر صفحے کا مرکزی کام، جیسے <strong>ہر اسٹور سنک کریں</strong> یا <strong>مسودہ بنائیں</strong>، پٹی کے ذرا اوپر ہوتا ہے۔ ڈائیلاگ اسکرین کے
 نیچے سے شیٹ کی صورت میں کھلتے ہیں، اور صفحات کے ٹورز فون کے لے آؤٹ پر بھی چلتے ہیں۔</p>
-<p>تفصیل: <a class="" href="https://empora-docs.aoneahsan.com/ur/getting-started/your-empora-account/">آپ کا Empora اکاؤنٹ اور صفحات کے ٹورز</a>۔</p>]]></content>
+<p>تفصیل: <a class="" href="https://docs.emporacommerce.com/ur/getting-started/your-empora-account/">آپ کا Empora اکاؤنٹ اور صفحات کے ٹورز</a>۔</p>]]></content>
         <author>
             <name>The Empora team</name>
-            <uri>https://empora.aoneahsan.com</uri>
+            <uri>https://emporacommerce.com</uri>
         </author>
         <category label="release" term="release"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[آپ کے Empora اکاؤنٹ میں AI مسودے]]></title>
         <id>https://empora-docs.aoneahsan.com/ur/changelog/ai-drafts-2026-10-28/</id>
-        <link href="https://empora-docs.aoneahsan.com/ur/changelog/ai-drafts-2026-10-28/"/>
+        <link href="https://docs.emporacommerce.com/ur/changelog/ai-drafts-2026-10-28/"/>
         <updated>2026-10-28T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[AI مسودوں کا نیا صفحہ آپ کے نوٹس سے پروڈکٹ کی تفصیل لکھتا ہے یا بتاتا ہے کہ کسی ماڈیول کی ترتیبات کیسے کام کرتی ہیں، اور آواز سے لکھنے کے لیے «بولیں» بھی ہے۔]]></summary>
         <content type="html"><![CDATA[<p>آپ کے Empora اکاؤنٹ میں اسٹورز کے بعد ایک نیا صفحہ ہے: <strong>AI مسودے</strong>۔</p>
@@ -130,79 +130,79 @@
 <li class=""><strong>بولیں</strong> آپ کے براؤزر کی اپنی اسپیچ ریکگنیشن کے ذریعے آپ کی آواز سے خانہ بھرتا ہے۔</li>
 </ul>
 <p>ہر پلان میں مہینے کے کچھ مسودے شامل ہیں، جن کی تعداد صفحے کے اوپر نظر آتی ہے۔ تفصیل:
-<a class="" href="https://empora-docs.aoneahsan.com/ur/getting-started/ai-drafts/">آپ کے Empora اکاؤنٹ میں AI مسودے</a>۔</p>]]></content>
+<a class="" href="https://docs.emporacommerce.com/ur/getting-started/ai-drafts/">آپ کے Empora اکاؤنٹ میں AI مسودے</a>۔</p>]]></content>
         <author>
             <name>The Empora team</name>
-            <uri>https://empora.aoneahsan.com</uri>
+            <uri>https://emporacommerce.com</uri>
         </author>
         <category label="release" term="release"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[ٹور کی پیشکش اب آپ کے اکاؤنٹ کے ساتھ، اور ہوم پیج سے «Empora کیسے کام کرتی ہے»]]></title>
         <id>https://empora-docs.aoneahsan.com/ur/changelog/tour-hints-follow-your-account-2026-10-28/</id>
-        <link href="https://empora-docs.aoneahsan.com/ur/changelog/tour-hints-follow-your-account-2026-10-28/"/>
+        <link href="https://docs.emporacommerce.com/ur/changelog/tour-hints-follow-your-account-2026-10-28/"/>
         <updated>2026-10-28T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[ایک سطر والی ٹور کی پیشکش اب ہر ڈیوائس پر آپ کے اکاؤنٹ کے لیے ایک ہی بار آتی ہے، اور ہوم پیج سے «Empora کیسے کام کرتی ہے» واک تھرو کا سیدھا لنک ہے۔]]></summary>
         <content type="html"><![CDATA[<p>صفحات کے ٹورز اب آپ کو یاد رکھتے ہیں، صرف اس ڈیوائس کو نہیں جو استعمال ہوئی۔</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="one-offer-per-page-on-every-device">ہر صفحے پر ایک پیشکش، ہر ڈیوائس پر<a href="https://empora-docs.aoneahsan.com/ur/changelog/tour-hints-follow-your-account-2026-10-28/#one-offer-per-page-on-every-device" class="hash-link" aria-label="ہر صفحے پر ایک پیشکش، ہر ڈیوائس پر کا براہ راست لنک" title="ہر صفحے پر ایک پیشکش، ہر ڈیوائس پر کا براہ راست لنک" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="one-offer-per-page-on-every-device">ہر صفحے پر ایک پیشکش، ہر ڈیوائس پر<a href="https://docs.emporacommerce.com/ur/changelog/tour-hints-follow-your-account-2026-10-28/#one-offer-per-page-on-every-device" class="hash-link" aria-label="ہر صفحے پر ایک پیشکش، ہر ڈیوائس پر کا براہ راست لنک" title="ہر صفحے پر ایک پیشکش، ہر ڈیوائس پر کا براہ راست لنک" translate="no">​</a></h2>
 <p>جائزہ، لائسنس، اسٹورز، بلنگ یا ترتیبات پہلی بار کھولنے پر ایک سطر اس صفحے کے ٹور کی پیشکش کرتی ہے۔ آپ کے اکاؤنٹ پر
 ایک بار دیکھ لیے جانے کے بعد یہ ہر اس ڈیوائس پر دیکھی ہوئی شمار ہوتی ہے جس پر آپ سائن اِن کریں۔ ہیڈر میں نقشے کا بٹن
 اب بھی جب چاہیں ٹور شروع کر دیتا ہے۔</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-empora-works-from-the-home-page">Empora کیسے کام کرتی ہے، ہوم پیج سے<a href="https://empora-docs.aoneahsan.com/ur/changelog/tour-hints-follow-your-account-2026-10-28/#how-empora-works-from-the-home-page" class="hash-link" aria-label="Empora کیسے کام کرتی ہے، ہوم پیج سے کا براہ راست لنک" title="Empora کیسے کام کرتی ہے، ہوم پیج سے کا براہ راست لنک" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-empora-works-from-the-home-page">Empora کیسے کام کرتی ہے، ہوم پیج سے<a href="https://docs.emporacommerce.com/ur/changelog/tour-hints-follow-your-account-2026-10-28/#how-empora-works-from-the-home-page" class="hash-link" aria-label="Empora کیسے کام کرتی ہے، ہوم پیج سے کا براہ راست لنک" title="Empora کیسے کام کرتی ہے، ہوم پیج سے کا براہ راست لنک" translate="no">​</a></h2>
 <p>ہوم پیج پر اب <strong>شروع کریں</strong> اور <strong>خصوصیات دیکھیں</strong> کے بعد ایک تیسرا بٹن ہے: <strong>دیکھیں Empora کیسے کام کرتی ہے</strong>۔ یہ
-<a href="https://empora.aoneahsan.com/how-empora-works" target="_blank" rel="noopener noreferrer" class="">Empora کیسے کام کرتی ہے</a> کھولتا ہے، یعنی سائن اِن سے پہلے اکاؤنٹ کی
+<a href="https://emporacommerce.com/how-empora-works" target="_blank" rel="noopener noreferrer" class="">Empora کیسے کام کرتی ہے</a> کھولتا ہے، یعنی سائن اِن سے پہلے اکاؤنٹ کی
 چھ اسکرینیں، ایک ایک قدم کر کے۔</p>
-<p>تفصیل: <a class="" href="https://empora-docs.aoneahsan.com/ur/getting-started/your-empora-account/">آپ کا Empora اکاؤنٹ اور صفحات کے ٹورز</a>۔</p>]]></content>
+<p>تفصیل: <a class="" href="https://docs.emporacommerce.com/ur/getting-started/your-empora-account/">آپ کا Empora اکاؤنٹ اور صفحات کے ٹورز</a>۔</p>]]></content>
         <author>
             <name>The Empora team</name>
-            <uri>https://empora.aoneahsan.com</uri>
+            <uri>https://emporacommerce.com</uri>
         </author>
         <category label="release" term="release"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[آپ کے اکاؤنٹ میں صفحات کے ٹورز، اور «Empora کیسے کام کرتی ہے» واک تھرو]]></title>
         <id>https://empora-docs.aoneahsan.com/ur/changelog/page-tours-and-how-empora-works-2026-10-27/</id>
-        <link href="https://empora-docs.aoneahsan.com/ur/changelog/page-tours-and-how-empora-works-2026-10-27/"/>
+        <link href="https://docs.emporacommerce.com/ur/changelog/page-tours-and-how-empora-works-2026-10-27/"/>
         <updated>2026-10-27T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[جائزہ، لائسنس، اسٹورز، بلنگ اور ترتیبات پر اب ہیڈر کے نقشے والے بٹن کے پیچھے صفحے کا ٹور ہے، اور «Empora کیسے کام کرتی ہے» اکاؤنٹ کی چھ اسکرینیں ایک ایک قدم کر کے دکھاتا ہے۔]]></summary>
         <content type="html"><![CDATA[<p>آپ کا Empora اکاؤنٹ اب خود آپ کو اپنی سیر کراتا ہے۔</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="a-tour-on-every-page">ہر صفحے پر ایک ٹور<a href="https://empora-docs.aoneahsan.com/ur/changelog/page-tours-and-how-empora-works-2026-10-27/#a-tour-on-every-page" class="hash-link" aria-label="ہر صفحے پر ایک ٹور کا براہ راست لنک" title="ہر صفحے پر ایک ٹور کا براہ راست لنک" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="a-tour-on-every-page">ہر صفحے پر ایک ٹور<a href="https://docs.emporacommerce.com/ur/changelog/page-tours-and-how-empora-works-2026-10-27/#a-tour-on-every-page" class="hash-link" aria-label="ہر صفحے پر ایک ٹور کا براہ راست لنک" title="ہر صفحے پر ایک ٹور کا براہ راست لنک" translate="no">​</a></h2>
 <p>جائزہ، لائسنس، اسٹورز، بلنگ اور ترتیبات، ہر ایک کے ہیڈر میں نقشے کا ایک بٹن ہے۔ یہ آپ کو اسی صفحے کی سیر کراتا ہے جس پر
 آپ ہیں، ایک وقت میں ایک نمایاں حصہ۔ ٹور چھوڑا یا بند کیا جا سکتا ہے، یا کسی بھی مرحلے پر جایا جا سکتا ہے، اور جب چاہیں
 بٹن اسے دوبارہ شروع کر دیتا ہے۔ فون پر مراحل اسکرین کے نیچے ایک شیٹ میں کھلتے ہیں۔</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-empora-works">Empora کیسے کام کرتی ہے<a href="https://empora-docs.aoneahsan.com/ur/changelog/page-tours-and-how-empora-works-2026-10-27/#how-empora-works" class="hash-link" aria-label="Empora کیسے کام کرتی ہے کا براہ راست لنک" title="Empora کیسے کام کرتی ہے کا براہ راست لنک" translate="no">​</a></h2>
-<p><a href="https://empora.aoneahsan.com/how-empora-works" target="_blank" rel="noopener noreferrer" class="">Empora کیسے کام کرتی ہے</a> سائن اِن سے پہلے اکاؤنٹ کی چھ اسکرینیں، ایک
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-empora-works">Empora کیسے کام کرتی ہے<a href="https://docs.emporacommerce.com/ur/changelog/page-tours-and-how-empora-works-2026-10-27/#how-empora-works" class="hash-link" aria-label="Empora کیسے کام کرتی ہے کا براہ راست لنک" title="Empora کیسے کام کرتی ہے کا براہ راست لنک" translate="no">​</a></h2>
+<p><a href="https://emporacommerce.com/how-empora-works" target="_blank" rel="noopener noreferrer" class="">Empora کیسے کام کرتی ہے</a> سائن اِن سے پہلے اکاؤنٹ کی چھ اسکرینیں، ایک
 ایک قدم کر کے دکھاتا ہے۔ یہ <strong>اپنا ڈیش بورڈ کھولیں</strong> پر ختم ہوتا ہے۔</p>
-<p>تفصیل: <a class="" href="https://empora-docs.aoneahsan.com/ur/getting-started/your-empora-account/">آپ کا Empora اکاؤنٹ اور صفحات کے ٹورز</a>۔</p>]]></content>
+<p>تفصیل: <a class="" href="https://docs.emporacommerce.com/ur/getting-started/your-empora-account/">آپ کا Empora اکاؤنٹ اور صفحات کے ٹورز</a>۔</p>]]></content>
         <author>
             <name>The Empora team</name>
-            <uri>https://empora.aoneahsan.com</uri>
+            <uri>https://emporacommerce.com</uri>
         </author>
         <category label="release" term="release"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[بنڈل کے اجزا، چیک آؤٹ بلاک پر بیلنس سے ادائیگی، اور زائد ادائیگی والے آرڈرز]]></title>
         <id>https://empora-docs.aoneahsan.com/ur/changelog/bundle-contents-and-checkout-balance-2026-10-26/</id>
-        <link href="https://empora-docs.aoneahsan.com/ur/changelog/bundle-contents-and-checkout-balance-2026-10-26/"/>
+        <link href="https://docs.emporacommerce.com/ur/changelog/bundle-contents-and-checkout-balance-2026-10-26/"/>
         <updated>2026-10-26T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[بنڈلز ایڈیٹر اب بنڈل کے اجزا اور اسے دکھانے کی جگہیں طے کرتا ہے، گاہک چیک آؤٹ بلاک پر اسٹور کریڈٹ اور والٹ سے ادائیگی کر سکتے ہیں، اور کم رقم کے لیے ترمیم کیا گیا آرڈر فرق واپس کر سکتا ہے۔]]></summary>
         <content type="html"><![CDATA[<p>یہاں کی پچھلی اپڈیٹ کے بعد پلگ اِن میں تین چیزیں بدلیں، اور حوالہ جاتی صفحات اب انہیں بیان کرتے ہیں۔</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="bundle-contents-in-the-bundles-editor">بنڈلز ایڈیٹر میں بنڈل کے اجزا<a href="https://empora-docs.aoneahsan.com/ur/changelog/bundle-contents-and-checkout-balance-2026-10-26/#bundle-contents-in-the-bundles-editor" class="hash-link" aria-label="بنڈلز ایڈیٹر میں بنڈل کے اجزا کا براہ راست لنک" title="بنڈلز ایڈیٹر میں بنڈل کے اجزا کا براہ راست لنک" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="bundle-contents-in-the-bundles-editor">بنڈلز ایڈیٹر میں بنڈل کے اجزا<a href="https://docs.emporacommerce.com/ur/changelog/bundle-contents-and-checkout-balance-2026-10-26/#bundle-contents-in-the-bundles-editor" class="hash-link" aria-label="بنڈلز ایڈیٹر میں بنڈل کے اجزا کا براہ راست لنک" title="بنڈلز ایڈیٹر میں بنڈل کے اجزا کا براہ راست لنک" translate="no">​</a></h2>
 <p>بنڈل کا ڈائیلاگ پورا بنڈل بناتا ہے: 50 آئٹمز تک، ہر ایک کے ساتھ اس کی پروڈکٹ، ویری ایبل پروڈکٹ ہو تو اس کی ویری ایشن،
 طے شدہ، کم از کم اور زیادہ سے زیادہ تعداد، آئٹم پر ایک اختیاری رعایت، اور ایک <strong>اختیاری</strong> سوئچ۔ آفر دکھانے والے پروڈکٹ
 صفحات بھی یہیں چنے جاتے ہیں۔ محفوظ کرنے پر ہر چیز ایک ساتھ جانچی جاتی ہے اور ہر مسئلے کی نشاندہی ہوتی ہے۔
-<a class="" href="https://empora-docs.aoneahsan.com/ur/modules/reference/bundles/#bundle-contents">پروڈکٹ بنڈلز</a> دیکھیں۔</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="paying-from-a-balance-on-the-checkout-block">چیک آؤٹ بلاک پر بیلنس سے ادائیگی<a href="https://empora-docs.aoneahsan.com/ur/changelog/bundle-contents-and-checkout-balance-2026-10-26/#paying-from-a-balance-on-the-checkout-block" class="hash-link" aria-label="چیک آؤٹ بلاک پر بیلنس سے ادائیگی کا براہ راست لنک" title="چیک آؤٹ بلاک پر بیلنس سے ادائیگی کا براہ راست لنک" translate="no">​</a></h2>
+<a class="" href="https://docs.emporacommerce.com/ur/modules/reference/bundles/#bundle-contents">پروڈکٹ بنڈلز</a> دیکھیں۔</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="paying-from-a-balance-on-the-checkout-block">چیک آؤٹ بلاک پر بیلنس سے ادائیگی<a href="https://docs.emporacommerce.com/ur/changelog/bundle-contents-and-checkout-balance-2026-10-26/#paying-from-a-balance-on-the-checkout-block" class="hash-link" aria-label="چیک آؤٹ بلاک پر بیلنس سے ادائیگی کا براہ راست لنک" title="چیک آؤٹ بلاک پر بیلنس سے ادائیگی کا براہ راست لنک" translate="no">​</a></h2>
 <p>اسٹور کریڈٹ اور والٹ کی رقم سے اب کلاسک چیک آؤٹ کے ساتھ ساتھ چیک آؤٹ بلاک پر بھی آرڈر کی کچھ یا پوری ادائیگی کی جا
 سکتی ہے۔ پہلے اسٹور کریڈٹ استعمال ہوتا ہے، پھر والٹ، اور جب بیلنس پورے آرڈر کے لیے کافی ہو تو ادائیگی کا کوئی طریقہ
-درکار نہیں ہوتا۔ <a class="" href="https://empora-docs.aoneahsan.com/ur/modules/reference/wallet/#spending-at-checkout">والٹ ← چیک آؤٹ پر خرچ کرنا</a> دیکھیں۔</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="overpaid-orders">زائد ادائیگی والے آرڈرز<a href="https://empora-docs.aoneahsan.com/ur/changelog/bundle-contents-and-checkout-balance-2026-10-26/#overpaid-orders" class="hash-link" aria-label="زائد ادائیگی والے آرڈرز کا براہ راست لنک" title="زائد ادائیگی والے آرڈرز کا براہ راست لنک" translate="no">​</a></h2>
+درکار نہیں ہوتا۔ <a class="" href="https://docs.emporacommerce.com/ur/modules/reference/wallet/#spending-at-checkout">والٹ ← چیک آؤٹ پر خرچ کرنا</a> دیکھیں۔</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="overpaid-orders">زائد ادائیگی والے آرڈرز<a href="https://docs.emporacommerce.com/ur/changelog/bundle-contents-and-checkout-balance-2026-10-26/#overpaid-orders" class="hash-link" aria-label="زائد ادائیگی والے آرڈرز کا براہ راست لنک" title="زائد ادائیگی والے آرڈرز کا براہ راست لنک" translate="no">​</a></h2>
 <p>جب کسی ایسے آرڈر میں، جس کی کچھ ادائیگی بیلنس سے ہوئی ہو، کم رقم لینے کے لیے ترمیم کی جائے، تو آرڈر کی اسکرین زائد
 ادا شدہ رقم دکھاتی ہے اور اسے ایک ہی قدم میں گاہک کے بیلنس میں واپس کر دیتی ہے۔
-<a class="" href="https://empora-docs.aoneahsan.com/ur/modules/reference/wallet/#overpaid-orders">والٹ ← زائد ادائیگی والے آرڈرز</a> دیکھیں۔</p>]]></content>
+<a class="" href="https://docs.emporacommerce.com/ur/modules/reference/wallet/#overpaid-orders">والٹ ← زائد ادائیگی والے آرڈرز</a> دیکھیں۔</p>]]></content>
         <author>
             <name>The Empora team</name>
-            <uri>https://empora.aoneahsan.com</uri>
+            <uri>https://emporacommerce.com</uri>
         </author>
         <category label="modules" term="modules"/>
         <category label="release" term="release"/>
@@ -210,12 +210,12 @@
     <entry>
         <title type="html"><![CDATA[دستاویزات کی درستگیاں — تمام 78 ماڈیولز، اور پلانز کی نئی حدیں]]></title>
         <id>https://empora-docs.aoneahsan.com/ur/changelog/documentation-corrections-2026-09-12/</id>
-        <link href="https://empora-docs.aoneahsan.com/ur/changelog/documentation-corrections-2026-09-12/"/>
+        <link href="https://docs.emporacommerce.com/ur/changelog/documentation-corrections-2026-09-12/"/>
         <updated>2026-09-12T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[تین ماڈیولز کو 1.0 میں غیر دستیاب لکھا گیا، حالانکہ وہ پہلے ہی فعال کیے جا چکے تھے۔ یہ پوری سائٹ پر درست کر دیا گیا ہے، اور ساتھ Free، Starter اور Professional کی ریکارڈز کی حدیں بھی۔]]></summary>
         <content type="html"><![CDATA[<p>اس سائٹ پر لکھا تھا کہ ورژن 1.0 میں تین ماڈیولز آن نہیں کیے جا سکتے۔ رجسٹر ہوتے ہی یہ بات درست نہیں رہی، مگر صفحات
 ان کے ساتھ اپڈیٹ نہیں ہوئے۔ آج پلانز کی حدوں سمیت یہ درست کر دیا گیا۔</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="all-78-modules-register">تمام 78 ماڈیولز رجسٹر ہوتے ہیں<a href="https://empora-docs.aoneahsan.com/ur/changelog/documentation-corrections-2026-09-12/#all-78-modules-register" class="hash-link" aria-label="تمام 78 ماڈیولز رجسٹر ہوتے ہیں کا براہ راست لنک" title="تمام 78 ماڈیولز رجسٹر ہوتے ہیں کا براہ راست لنک" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="all-78-modules-register">تمام 78 ماڈیولز رجسٹر ہوتے ہیں<a href="https://docs.emporacommerce.com/ur/changelog/documentation-corrections-2026-09-12/#all-78-modules-register" class="hash-link" aria-label="تمام 78 ماڈیولز رجسٹر ہوتے ہیں کا براہ راست لنک" title="تمام 78 ماڈیولز رجسٹر ہوتے ہیں کا براہ راست لنک" translate="no">​</a></h2>
 <p><code>inventory</code> (انوینٹری کا جدید انتظام)، <code>livechat</code> (لائیو چیٹ اور کسٹمر سپورٹ) اور <code>store_credit</code>
 (اسٹور کریڈٹ) کے بارے میں اس پوری سائٹ پر لکھا تھا کہ یہ کیٹلاگ میں تو ہیں مگر انہیں آن نہیں کیا جا سکتا۔ یہ
 2 ستمبر کو رجسٹر ہو گئے تھے، اور دستاویزات اس کے برعکس کہتی رہیں۔</p>
@@ -224,32 +224,32 @@
 <p>تینوں ماڈیولز کے حوالہ جاتی صفحات، انہیں غیر جاری شدہ کام بتانے کے بجائے، اس کوڈ کی بنیاد پر دوبارہ لکھے گئے جو وہ
 واقعی چلاتے ہیں:</p>
 <ul>
-<li class=""><a class="" href="https://empora-docs.aoneahsan.com/ur/modules/reference/inventory/">انوینٹری کا جدید انتظام</a> — ہر مقام کا الگ اسٹاک، اپنے پورے مراحل والے ٹرانسفرز،
+<li class=""><a class="" href="https://docs.emporacommerce.com/ur/modules/reference/inventory/">انوینٹری کا جدید انتظام</a> — ہر مقام کا الگ اسٹاک، اپنے پورے مراحل والے ٹرانسفرز،
 آڈٹ لاگ، اور اسٹاک کم ہونے کا روزانہ الرٹ۔</li>
-<li class=""><a class="" href="https://empora-docs.aoneahsan.com/ur/modules/reference/livechat/">لائیو چیٹ اور کسٹمر سپورٹ</a> — اسٹور فرنٹ کا ویجٹ، ایجنٹس کی فہرست، سیشن کی
+<li class=""><a class="" href="https://docs.emporacommerce.com/ur/modules/reference/livechat/">لائیو چیٹ اور کسٹمر سپورٹ</a> — اسٹور فرنٹ کا ویجٹ، ایجنٹس کی فہرست، سیشن کی
 تفویض اور منتقلی، اور پیغامات کی پولنگ۔</li>
-<li class=""><a class="" href="https://empora-docs.aoneahsan.com/ur/modules/reference/store-credit/">اسٹور کریڈٹ</a> — جاری کیے گئے کریڈٹ کا کھاتہ، اور یہ والٹ کے
+<li class=""><a class="" href="https://docs.emporacommerce.com/ur/modules/reference/store-credit/">اسٹور کریڈٹ</a> — جاری کیے گئے کریڈٹ کا کھاتہ، اور یہ والٹ کے
 ساتھ کیسے رہتا ہے۔</li>
 </ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="wallet-and-store-credit-are-two-ledgers-not-two-versions-of-one-feature">والٹ اور اسٹور کریڈٹ دو الگ کھاتے ہیں، ایک فیچر کے دو ورژن نہیں<a href="https://empora-docs.aoneahsan.com/ur/changelog/documentation-corrections-2026-09-12/#wallet-and-store-credit-are-two-ledgers-not-two-versions-of-one-feature" class="hash-link" aria-label="والٹ اور اسٹور کریڈٹ دو الگ کھاتے ہیں، ایک فیچر کے دو ورژن نہیں کا براہ راست لنک" title="والٹ اور اسٹور کریڈٹ دو الگ کھاتے ہیں، ایک فیچر کے دو ورژن نہیں کا براہ راست لنک" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="wallet-and-store-credit-are-two-ledgers-not-two-versions-of-one-feature">والٹ اور اسٹور کریڈٹ دو الگ کھاتے ہیں، ایک فیچر کے دو ورژن نہیں<a href="https://docs.emporacommerce.com/ur/changelog/documentation-corrections-2026-09-12/#wallet-and-store-credit-are-two-ledgers-not-two-versions-of-one-feature" class="hash-link" aria-label="والٹ اور اسٹور کریڈٹ دو الگ کھاتے ہیں، ایک فیچر کے دو ورژن نہیں کا براہ راست لنک" title="والٹ اور اسٹور کریڈٹ دو الگ کھاتے ہیں، ایک فیچر کے دو ورژن نہیں کا براہ راست لنک" translate="no">​</a></h2>
 <p>جن دستاویزات نے اسٹور کریڈٹ کو والٹ کی ایک ترک کی گئی نقل سمجھا، وہ یہ سمجھنے میں غلط تھیں کہ یہ دونوں ماڈیولز کس
 لیے ہیں۔ <strong>والٹ</strong> میں وہ رقم ہوتی ہے جو گاہک نے خود جمع کرائی؛ <strong>اسٹور کریڈٹ</strong> میں وہ قدر ہوتی ہے جو اسٹور نے جاری کی —
 خیر سگالی، ہرجانہ، کسی واپسی کی مالیت۔ دونوں کے کھاتے الگ ہیں کیونکہ یہ ایک جیسی رقم نہیں۔ چیک آؤٹ پر گاہک کو ایک مشترکہ
 بیلنس نظر آتا ہے، اور جاری کیا گیا کریڈٹ پہلے خرچ ہوتا ہے، کیونکہ یہ اسٹور کی اپنی ذمہ داری ہے اور اس کی میعاد ختم ہو
 سکتی ہے۔</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="free-starter-and-professional-no-longer-cap-records">Free، Starter اور Professional اب ریکارڈز پر حد نہیں لگاتے<a href="https://empora-docs.aoneahsan.com/ur/changelog/documentation-corrections-2026-09-12/#free-starter-and-professional-no-longer-cap-records" class="hash-link" aria-label="Free، Starter اور Professional اب ریکارڈز پر حد نہیں لگاتے کا براہ راست لنک" title="Free، Starter اور Professional اب ریکارڈز پر حد نہیں لگاتے کا براہ راست لنک" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="free-starter-and-professional-no-longer-cap-records">Free، Starter اور Professional اب ریکارڈز پر حد نہیں لگاتے<a href="https://docs.emporacommerce.com/ur/changelog/documentation-corrections-2026-09-12/#free-starter-and-professional-no-longer-cap-records" class="hash-link" aria-label="Free، Starter اور Professional اب ریکارڈز پر حد نہیں لگاتے کا براہ راست لنک" title="Free، Starter اور Professional اب ریکارڈز پر حد نہیں لگاتے کا براہ راست لنک" translate="no">​</a></h2>
 <p>Empora کے ماڈیولز کتنی پروڈکٹس، آرڈرز اور گاہکوں پر کام کریں گے، اس کی حدیں Free، Starter اور Professional پلانز
 سے ہٹا دی گئی ہیں۔ اب پانچوں درجے ان تینوں تعدادوں میں لامحدود ہیں۔</p>
 <p>قیمتیں، سائٹس کی تعداد اور ماڈیولز کی تعداد وہی ہیں: ⁦Free $0⁩ (1 سائٹ، 7 ماڈیولز)، ⁦Starter $19⁩ (27 ماڈیولز)،
 ⁦Professional $49⁩ (48 ماڈیولز)، ⁦Business $99⁩ (3 سائٹس، 68 ماڈیولز)، ⁦Enterprise $299⁩ (لامحدود سائٹس، تمام 78)۔
 امپورٹ اور ایکسپورٹ کی حدیں بھی وہی ہیں — درجوں میں عملی فرق انہی سے پڑتا ہے۔
-<a class="" href="https://empora-docs.aoneahsan.com/ur/pricing/">پلانز اور قیمتیں</a> دیکھیں۔</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="also-corrected">یہ بھی درست کیا گیا<a href="https://empora-docs.aoneahsan.com/ur/changelog/documentation-corrections-2026-09-12/#also-corrected" class="hash-link" aria-label="یہ بھی درست کیا گیا کا براہ راست لنک" title="یہ بھی درست کیا گیا کا براہ راست لنک" translate="no">​</a></h2>
+<a class="" href="https://docs.emporacommerce.com/ur/pricing/">پلانز اور قیمتیں</a> دیکھیں۔</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="also-corrected">یہ بھی درست کیا گیا<a href="https://docs.emporacommerce.com/ur/changelog/documentation-corrections-2026-09-12/#also-corrected" class="hash-link" aria-label="یہ بھی درست کیا گیا کا براہ راست لنک" title="یہ بھی درست کیا گیا کا براہ راست لنک" translate="no">​</a></h2>
 <ul>
-<li class=""><a class="" href="https://empora-docs.aoneahsan.com/ur/modules/overview/">ماڈیولز کے جائزے</a> میں ایسے ماڈیولز کے نام بھی ان کی جگہ لینے والوں کے ساتھ درج تھے جو اب موجود
+<li class=""><a class="" href="https://docs.emporacommerce.com/ur/modules/overview/">ماڈیولز کے جائزے</a> میں ایسے ماڈیولز کے نام بھی ان کی جگہ لینے والوں کے ساتھ درج تھے جو اب موجود
 نہیں، اور دعویٰ کیا گیا تھا کہ پلگ اِن میں «90 سے زیادہ ماڈیول ڈائریکٹریز» ہیں۔ اب یہ 78 حقیقی ماڈیولز کو شعبے کے لحاظ
 سے، ہر ایک کی کلید کے ساتھ، درج کرتا ہے۔</li>
-<li class=""><a class="" href="https://empora-docs.aoneahsan.com/ur/modules/reference/referral-program/">ریفرل پروگرام</a> کے صفحے پر لکھا تھا کہ انعام کی کسی بھی قسم کے لیے کوئی لسنر
+<li class=""><a class="" href="https://docs.emporacommerce.com/ur/modules/reference/referral-program/">ریفرل پروگرام</a> کے صفحے پر لکھا تھا کہ انعام کی کسی بھی قسم کے لیے کوئی لسنر
 موجود نہیں، اس لیے کبھی کوئی ادائیگی پہنچی ہی نہیں۔ اب دونوں اقسام کا لسنر موجود ہے، اور ریفرل کو ادا شدہ تبھی نشان زد
 کیا جاتا ہے جب ترسیل کی تصدیق ہو جائے۔ اسٹور کریڈٹ والا انعام گاہک کے والٹ میں جمع ہوتا ہے، اس لیے اس کے لیے والٹ
 ماڈیول کا آن ہونا ضروری ہے۔</li>
@@ -257,44 +257,44 @@
 </ul>]]></content>
         <author>
             <name>The Empora team</name>
-            <uri>https://empora.aoneahsan.com</uri>
+            <uri>https://emporacommerce.com</uri>
         </author>
         <category label="documentation" term="documentation"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[1.0.0 — تیاری میں]]></title>
         <id>https://empora-docs.aoneahsan.com/ur/changelog/1-0-0-in-preparation/</id>
-        <link href="https://empora-docs.aoneahsan.com/ur/changelog/1-0-0-in-preparation/"/>
+        <link href="https://docs.emporacommerce.com/ur/changelog/1-0-0-in-preparation/"/>
         <updated>2026-08-29T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[Empora for WooCommerce 1.0.0 ابھی جاری نہیں ہوئی۔ پہلی ریلیز میں کیا ہے، اور اس کے جاری ہونے کے بعد تبدیلیوں کی یہ فہرست کیا کچھ بتائے گی۔]]></summary>
         <content type="html"><![CDATA[<p><strong>Empora for WooCommerce 1.0.0 ابھی جاری نہیں ہوئی۔</strong> کوئی ورژن نہ WordPress.org پر شائع ہوا ہے، نہ CodeCanyon پر،
 نہ Play Store پر۔ یہ صفحہ تبدیلیوں کی وہ فہرست ہے جس میں یہ ریلیزز آئیں گی، اور یہ پہلا اندراج درج کرتا ہے کہ 1.0.0
 میں کیا ہے، تاکہ جاری ہونے پر دستاویزات اور سافٹ ویئر ایک ہی چیز بیان کریں۔</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-100-contains">1.0.0 میں کیا ہے<a href="https://empora-docs.aoneahsan.com/ur/changelog/1-0-0-in-preparation/#what-100-contains" class="hash-link" aria-label="1.0.0 میں کیا ہے کا براہ راست لنک" title="1.0.0 میں کیا ہے کا براہ راست لنک" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-100-contains">1.0.0 میں کیا ہے<a href="https://docs.emporacommerce.com/ur/changelog/1-0-0-in-preparation/#what-100-contains" class="hash-link" aria-label="1.0.0 میں کیا ہے کا براہ راست لنک" title="1.0.0 میں کیا ہے کا براہ راست لنک" translate="no">​</a></h2>
 <p><strong>78 ماڈیولز</strong>، ہر ایک الگ سے آن یا آف ہونے والا، اور سب اس ورژن میں رجسٹر ہوتے اور استعمال کیے جا سکتے ہیں۔ ان
 میں سے سات مفت بنیادی حصہ ہیں اور انہیں لائسنس نہیں چاہیے: پروڈکٹ فلٹرز، بہتر جائزے، وِش لسٹ، پروڈکٹ کا موازنہ،
 سوشل میڈیا انٹیگریشن، SEO اور اسکیما مارک اپ، اور متحرک قیمتیں۔ باقی پلان سے کھلتے ہیں۔ پوری فہرست، ہر ماڈیول کے پلان
-کے ساتھ، <a class="" href="https://empora-docs.aoneahsan.com/ur/modules/reference/">ماڈیولز کا حوالہ</a> ہے۔</p>
+کے ساتھ، <a class="" href="https://docs.emporacommerce.com/ur/modules/reference/">ماڈیولز کا حوالہ</a> ہے۔</p>
 <p><strong>ایک ہی ایڈمن۔</strong> WordPress ایڈمن میں <strong>Empora</strong> کا ایک ہی مینو، جس میں ماڈیولز کا گرڈ، تمام ترتیبات کی ایک جگہ،
 لائسنس اور ماڈیولز کی حالت بتانے والا ڈیش بورڈ، اور رپورٹس ہیں۔</p>
 <p><strong>HPOS کے ساتھ ہم آہنگی۔</strong> Empora، WooCommerce کی ہائی پرفارمنس آرڈر اسٹوریج کے ساتھ ہم آہنگی کا اعلان کرتی ہے
 اور پوسٹ ٹیبلز سے براہِ راست کوئری کرنے کے بجائے آرڈرز WooCommerce کی آرڈر APIs سے پڑھتی ہے، اس لیے یہ ان اسٹورز
 پر بھی چلتی ہے جو یہ تبدیلی کر چکے ہیں۔</p>
 <p><strong>ایسے پلانز جنہیں سافٹ ویئر نافذ کرتا ہے۔</strong> پانچ درجے — Free، Starter، Professional، Business اور Enterprise —
-ہر پلان کے اپنے ماڈیولز، سائٹس کی تعداد اور ریکارڈز کی حدوں کے ساتھ۔ <a class="" href="https://empora-docs.aoneahsan.com/ur/pricing/">پلانز اور قیمتیں</a> دیکھیں۔</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="marketplace-status">مارکیٹ پلیسز پر حالت<a href="https://empora-docs.aoneahsan.com/ur/changelog/1-0-0-in-preparation/#marketplace-status" class="hash-link" aria-label="مارکیٹ پلیسز پر حالت کا براہ راست لنک" title="مارکیٹ پلیسز پر حالت کا براہ راست لنک" translate="no">​</a></h2>
-<p><strong>اپڈیٹ، 6 دسمبر 2026:</strong> پیڈ پلانز اب <a class="" href="https://empora-docs.aoneahsan.com/ur/pricing/">Empora کی ویب سائٹ</a> پر Polar کے ہوسٹ کیے گئے
+ہر پلان کے اپنے ماڈیولز، سائٹس کی تعداد اور ریکارڈز کی حدوں کے ساتھ۔ <a class="" href="https://docs.emporacommerce.com/ur/pricing/">پلانز اور قیمتیں</a> دیکھیں۔</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="marketplace-status">مارکیٹ پلیسز پر حالت<a href="https://docs.emporacommerce.com/ur/changelog/1-0-0-in-preparation/#marketplace-status" class="hash-link" aria-label="مارکیٹ پلیسز پر حالت کا براہ راست لنک" title="مارکیٹ پلیسز پر حالت کا براہ راست لنک" translate="no">​</a></h2>
+<p><strong>اپڈیٹ، 6 دسمبر 2026:</strong> پیڈ پلانز اب <a class="" href="https://docs.emporacommerce.com/ur/pricing/">Empora کی ویب سائٹ</a> پر Polar کے ہوسٹ کیے گئے
 چیک آؤٹ سے خریدے جا سکتے ہیں۔ WordPress.org کی لسٹنگ ابھی باقی ہے۔</p>
-<p>جب تک وہ لسٹنگ لائیو نہیں ہوتی، پلگ اِن کی ZIP اپلوڈ کر کے انسٹال کریں — <a class="" href="https://empora-docs.aoneahsan.com/ur/getting-started/installation/">انسٹالیشن</a> دیکھیں۔</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="requirements">ضروریات<a href="https://empora-docs.aoneahsan.com/ur/changelog/1-0-0-in-preparation/#requirements" class="hash-link" aria-label="ضروریات کا براہ راست لنک" title="ضروریات کا براہ راست لنک" translate="no">​</a></h2>
+<p>جب تک وہ لسٹنگ لائیو نہیں ہوتی، پلگ اِن کی ZIP اپلوڈ کر کے انسٹال کریں — <a class="" href="https://docs.emporacommerce.com/ur/getting-started/installation/">انسٹالیشن</a> دیکھیں۔</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="requirements">ضروریات<a href="https://docs.emporacommerce.com/ur/changelog/1-0-0-in-preparation/#requirements" class="hash-link" aria-label="ضروریات کا براہ راست لنک" title="ضروریات کا براہ راست لنک" translate="no">​</a></h2>
 <p>WordPress 6.6 یا نیا، WooCommerce 8.0 یا نیا، PHP 8.1 یا نیا۔ تفصیل اور ہوسٹنگ کے نوٹس
-<a class="" href="https://empora-docs.aoneahsan.com/ur/reference/requirements/">ضروریات اور ہم آہنگی</a> میں ہیں۔</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="subscribing">سبسکرائب کرنا<a href="https://empora-docs.aoneahsan.com/ur/changelog/1-0-0-in-preparation/#subscribing" class="hash-link" aria-label="سبسکرائب کرنا کا براہ راست لنک" title="سبسکرائب کرنا کا براہ راست لنک" translate="no">​</a></h2>
-<p>تبدیلیوں کی یہ فہرست ایک <a href="https://empora-docs.aoneahsan.com/changelog/rss.xml" target="_blank" rel="noopener noreferrer" class="">RSS فیڈ</a> شائع کرتی ہے۔ اگر بار بار آ
+<a class="" href="https://docs.emporacommerce.com/ur/reference/requirements/">ضروریات اور ہم آہنگی</a> میں ہیں۔</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="subscribing">سبسکرائب کرنا<a href="https://docs.emporacommerce.com/ur/changelog/1-0-0-in-preparation/#subscribing" class="hash-link" aria-label="سبسکرائب کرنا کا براہ راست لنک" title="سبسکرائب کرنا کا براہ راست لنک" translate="no">​</a></h2>
+<p>تبدیلیوں کی یہ فہرست ایک <a href="https://docs.emporacommerce.com/changelog/rss.xml" target="_blank" rel="noopener noreferrer" class="">RSS فیڈ</a> شائع کرتی ہے۔ اگر بار بار آ
 کر دیکھے بغیر ریلیز نوٹس چاہئیں تو اسے سبسکرائب کریں۔</p>]]></content>
         <author>
             <name>The Empora team</name>
-            <uri>https://empora.aoneahsan.com</uri>
+            <uri>https://emporacommerce.com</uri>
         </author>
         <category label="release" term="release"/>
     </entry>

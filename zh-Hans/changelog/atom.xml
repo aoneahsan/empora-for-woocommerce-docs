@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>https://empora-docs.aoneahsan.com/zh-Hans/changelog/</id>
+    <id>https://docs.emporacommerce.com/zh-Hans/changelog/</id>
     <title>Empora for WooCommerce 版本发布</title>
     <updated>2026-11-21T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
-    <link rel="alternate" href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/"/>
+    <link rel="alternate" href="https://docs.emporacommerce.com/zh-Hans/changelog/"/>
     <subtitle>Empora for WooCommerce 的版本说明。Empora 是一款一体化 WooCommerce 插件。</subtitle>
-    <icon>https://empora-docs.aoneahsan.com/zh-Hans/img/favicon.svg</icon>
+    <icon>https://docs.emporacommerce.com/zh-Hans/img/favicon.svg</icon>
     <rights>© 2026 Ahsan Mahmood</rights>
     <entry>
         <title type="html"><![CDATA[其他应用与双重验证登录]]></title>
         <id>https://empora-docs.aoneahsan.com/zh-Hans/changelog/other-apps-and-two-factor-2026-11-21/</id>
-        <link href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/other-apps-and-two-factor-2026-11-21/"/>
+        <link href="https://docs.emporacommerce.com/zh-Hans/changelog/other-apps-and-two-factor-2026-11-21/"/>
         <updated>2026-11-21T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[现在可以通过访问密钥、Claude 和 ChatGPT 以及 Webhook 访问您的 Empora 账户，每一项都只能访问您勾选的内容；登录时，账户也可以要求输入手机上的验证码。]]></summary>
         <content type="html"><![CDATA[<p>您 Empora 账户的“设置”中新增了一个标签页：<strong>其他应用</strong>；<strong>安全</strong>中现在可以设置双重验证登录。</p>
@@ -22,17 +22,17 @@
 <li class=""><strong>Webhook</strong>：当许可证、网站、套餐或连接发生变化时，向您的某个地址发送一条带签名的消息。</li>
 </ul>
 <p>在<strong>安全</strong>中可以开启双重验证登录：通过 Google 之后，还需要输入手机上的验证码；另有十个恢复码，以防手机丢失。除非您开启，否则它保持关闭。</p>
-<p>每个套餐都包含以上全部功能，Free 套餐也不例外，各套餐有不同的限制。详细说明见<a class="" href="https://empora-docs.aoneahsan.com/zh-Hans/developers/">面向开发者的 Empora</a>。</p>]]></content>
+<p>每个套餐都包含以上全部功能，Free 套餐也不例外，各套餐有不同的限制。详细说明见<a class="" href="https://docs.emporacommerce.com/zh-Hans/developers/">面向开发者的 Empora</a>。</p>]]></content>
         <author>
             <name>The Empora team</name>
-            <uri>https://empora.aoneahsan.com</uri>
+            <uri>https://emporacommerce.com</uri>
         </author>
         <category label="release" term="release"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[从控制面板免费下载插件，以及页面更正]]></title>
         <id>https://empora-docs.aoneahsan.com/zh-Hans/changelog/plugin-download-and-corrected-pages-2026-11-07/</id>
-        <link href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/plugin-download-and-corrected-pages-2026-11-07/"/>
+        <link href="https://docs.emporacommerce.com/zh-Hans/changelog/plugin-download-and-corrected-pages-2026-11-07/"/>
         <updated>2026-11-07T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[免费账户可以从控制面板下载插件，工具迁移到了 ZTools，首页和价格页面现在与插件的实际功能一致。]]></summary>
         <content type="html"><![CDATA[<p>在插件上架 WordPress.org 之前，免费账户现在可以从控制面板的<strong>下载</strong>页面下载 Empora for WooCommerce。</p>
@@ -43,14 +43,14 @@
 </ul>]]></content>
         <author>
             <name>The Empora team</name>
-            <uri>https://empora.aoneahsan.com</uri>
+            <uri>https://emporacommerce.com</uri>
         </author>
         <category label="release" term="release"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[更新提示页面，以及与 Empora 实际行为一致的政策]]></title>
         <id>https://empora-docs.aoneahsan.com/zh-Hans/changelog/update-screen-and-corrected-policies-2026-11-06/</id>
-        <link href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/update-screen-and-corrected-policies-2026-11-06/"/>
+        <link href="https://docs.emporacommerce.com/zh-Hans/changelog/update-screen-and-corrected-policies-2026-11-06/"/>
         <updated>2026-11-06T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[当某个修复很重要时，Empora 现在可以提示您更新。《隐私政策》和《Cookie 政策》已对照代码更正；使用情况统计现在会在您首次访问时，通过页面底部的提示条告知一次。]]></summary>
         <content type="html"><![CDATA[<p>当某个修复很重要时，Empora 现在可以请您先更新再继续使用，并告诉您原因。</p>
@@ -59,57 +59,57 @@
 <p>Empora 现在默认统计使用情况，并在您首次访问时，通过页面底部的提示条告知一次。会话录制只在未登录访客浏览公开页面时运行，文字和输入内容都会被遮盖。您的账户页面永远不会被录制，“隐私偏好”面板也已移除。</p>]]></content>
         <author>
             <name>The Empora team</name>
-            <uri>https://empora.aoneahsan.com</uri>
+            <uri>https://emporacommerce.com</uri>
         </author>
         <category label="release" term="release"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[下载、AI 草稿和推荐页面的页面导览]]></title>
         <id>https://empora-docs.aoneahsan.com/zh-Hans/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/</id>
-        <link href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/"/>
+        <link href="https://docs.emporacommerce.com/zh-Hans/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/"/>
         <updated>2026-10-29T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[下载、AI 草稿和推荐页面现在都有了自己的页面导览，您 Empora 账户中的每个页面都有导览了。]]></summary>
         <content type="html"><![CDATA[<p>您 Empora 账户中的每个页面现在都有页面导览。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="three-new-tours">三个新导览<a href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/#three-new-tours" class="hash-link" aria-label="三个新导览的直接链接" title="三个新导览的直接链接" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="three-new-tours">三个新导览<a href="https://docs.emporacommerce.com/zh-Hans/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/#three-new-tours" class="hash-link" aria-label="三个新导览的直接链接" title="三个新导览的直接链接" translate="no">​</a></h2>
 <ul>
 <li class=""><strong>下载</strong>：介绍免费版、每个许可证对应的高级版下载、安装方法，以及 Empora 保存了什么。</li>
 <li class=""><strong>AI 草稿</strong>：介绍您的套餐本月还剩多少份草稿、在哪里请求草稿，以及“生成草稿”按钮。</li>
 <li class=""><strong>推荐</strong>：介绍您的推荐链接、距离下一个免费套餐月还差多少，以及通过您的链接注册的人数。</li>
 </ul>
 <p>点击页眉中标签为<strong>浏览此页面导览</strong>的地图按钮，即可开始导览。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="smaller-changes">其他小改动<a href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/#smaller-changes" class="hash-link" aria-label="其他小改动的直接链接" title="其他小改动的直接链接" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="smaller-changes">其他小改动<a href="https://docs.emporacommerce.com/zh-Hans/changelog/tours-on-downloads-ai-drafts-and-referrals-2026-10-29/#smaller-changes" class="hash-link" aria-label="其他小改动的直接链接" title="其他小改动的直接链接" translate="no">​</a></h2>
 <ul>
 <li class="">已过期的许可证现在会在“账单 → 许可证”中带有<strong>已过期</strong>标签。</li>
 </ul>
-<p>详细说明见<a class="" href="https://empora-docs.aoneahsan.com/zh-Hans/getting-started/your-empora-account/">您的 Empora 账户与页面导览</a>。</p>]]></content>
+<p>详细说明见<a class="" href="https://docs.emporacommerce.com/zh-Hans/getting-started/your-empora-account/">您的 Empora 账户与页面导览</a>。</p>]]></content>
         <author>
             <name>The Empora team</name>
-            <uri>https://empora.aoneahsan.com</uri>
+            <uri>https://emporacommerce.com</uri>
         </author>
         <category label="release" term="release"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[您的 Empora 账户经过重新设计，适合在手机上使用]]></title>
         <id>https://empora-docs.aoneahsan.com/zh-Hans/changelog/your-account-on-a-phone-2026-10-29/</id>
-        <link href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/your-account-on-a-phone-2026-10-29/"/>
+        <link href="https://docs.emporacommerce.com/zh-Hans/changelog/your-account-on-a-phone-2026-10-29/"/>
         <updated>2026-10-29T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[Empora 账户的每个页面都换了新外观；在手机上，它现在用起来就像一个应用，底栏中有概览、许可证、商店、AI 草稿和更多。]]></summary>
         <content type="html"><![CDATA[<p>您 Empora 账户的每个页面都换了新外观；在手机上，账户现在用起来就像一个应用。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="a-bar-for-the-pages-you-use-most">常用页面都在一个栏中<a href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/your-account-on-a-phone-2026-10-29/#a-bar-for-the-pages-you-use-most" class="hash-link" aria-label="常用页面都在一个栏中的直接链接" title="常用页面都在一个栏中的直接链接" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="a-bar-for-the-pages-you-use-most">常用页面都在一个栏中<a href="https://docs.emporacommerce.com/zh-Hans/changelog/your-account-on-a-phone-2026-10-29/#a-bar-for-the-pages-you-use-most" class="hash-link" aria-label="常用页面都在一个栏中的直接链接" title="常用页面都在一个栏中的直接链接" translate="no">​</a></h2>
 <p>在手机上，屏幕底部的栏中有<strong>概览</strong>、<strong>许可证</strong>、<strong>商店</strong>、<strong>AI 草稿</strong>和<strong>更多</strong>。<strong>更多</strong>中包含下载、账单、推荐和设置，还有“Empora 如何运作”、通知、外观设置和退出登录。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="actions-within-reach">操作就在手边<a href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/your-account-on-a-phone-2026-10-29/#actions-within-reach" class="hash-link" aria-label="操作就在手边的直接链接" title="操作就在手边的直接链接" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="actions-within-reach">操作就在手边<a href="https://docs.emporacommerce.com/zh-Hans/changelog/your-account-on-a-phone-2026-10-29/#actions-within-reach" class="hash-link" aria-label="操作就在手边的直接链接" title="操作就在手边的直接链接" translate="no">​</a></h2>
 <p>每个页面的主要操作，例如<strong>同步所有商店</strong>或<strong>生成草稿</strong>，就在底栏上方。对话框会以面板的形式从屏幕底部弹出，页面导览在手机布局上也能使用。</p>
-<p>详细说明见<a class="" href="https://empora-docs.aoneahsan.com/zh-Hans/getting-started/your-empora-account/">您的 Empora 账户与页面导览</a>。</p>]]></content>
+<p>详细说明见<a class="" href="https://docs.emporacommerce.com/zh-Hans/getting-started/your-empora-account/">您的 Empora 账户与页面导览</a>。</p>]]></content>
         <author>
             <name>The Empora team</name>
-            <uri>https://empora.aoneahsan.com</uri>
+            <uri>https://emporacommerce.com</uri>
         </author>
         <category label="release" term="release"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Empora 账户中的 AI 草稿]]></title>
         <id>https://empora-docs.aoneahsan.com/zh-Hans/changelog/ai-drafts-2026-10-28/</id>
-        <link href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/ai-drafts-2026-10-28/"/>
+        <link href="https://docs.emporacommerce.com/zh-Hans/changelog/ai-drafts-2026-10-28/"/>
         <updated>2026-10-28T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[新的“AI 草稿”页面可以根据您的笔记撰写商品描述，或解答某个模块的设置怎么用，还可以用“语音输入”说出内容。]]></summary>
         <content type="html"><![CDATA[<p>您的 Empora 账户新增了一个页面：<strong>AI 草稿</strong>，位于“商店”之后。</p>
@@ -119,65 +119,65 @@
 <li class=""><strong>模块设置帮助</strong>用简短的步骤，解答如何设置 Empora 的某个模块。</li>
 <li class=""><strong>语音输入</strong>通过浏览器自带的语音识别，用您的声音填写输入框。</li>
 </ul>
-<p>每个套餐每月包含一定数量的草稿，显示在页面顶部。详细说明见 <a class="" href="https://empora-docs.aoneahsan.com/zh-Hans/getting-started/ai-drafts/">Empora 账户中的 AI 草稿</a>。</p>]]></content>
+<p>每个套餐每月包含一定数量的草稿，显示在页面顶部。详细说明见 <a class="" href="https://docs.emporacommerce.com/zh-Hans/getting-started/ai-drafts/">Empora 账户中的 AI 草稿</a>。</p>]]></content>
         <author>
             <name>The Empora team</name>
-            <uri>https://empora.aoneahsan.com</uri>
+            <uri>https://emporacommerce.com</uri>
         </author>
         <category label="release" term="release"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[导览提示跟随您的账户，首页也能打开“Empora 如何运作”]]></title>
         <id>https://empora-docs.aoneahsan.com/zh-Hans/changelog/tour-hints-follow-your-account-2026-10-28/</id>
-        <link href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/tour-hints-follow-your-account-2026-10-28/"/>
+        <link href="https://docs.emporacommerce.com/zh-Hans/changelog/tour-hints-follow-your-account-2026-10-28/"/>
         <updated>2026-10-28T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[一行导览提示现在对您的账户只显示一次，在所有设备上都一样；首页也直接链接到“Empora 如何运作”分步介绍。]]></summary>
         <content type="html"><![CDATA[<p>页面导览现在记住的是您，而不只是您用过的设备。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="one-offer-per-page-on-every-device">每个页面只提示一次，所有设备通用<a href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/tour-hints-follow-your-account-2026-10-28/#one-offer-per-page-on-every-device" class="hash-link" aria-label="每个页面只提示一次，所有设备通用的直接链接" title="每个页面只提示一次，所有设备通用的直接链接" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="one-offer-per-page-on-every-device">每个页面只提示一次，所有设备通用<a href="https://docs.emporacommerce.com/zh-Hans/changelog/tour-hints-follow-your-account-2026-10-28/#one-offer-per-page-on-every-device" class="hash-link" aria-label="每个页面只提示一次，所有设备通用的直接链接" title="每个页面只提示一次，所有设备通用的直接链接" translate="no">​</a></h2>
 <p>第一次打开概览、许可证、商店、账单或设置页面时，会有一行提示邀请您浏览该页面的导览。您的账户看过之后，在您登录的每台设备上都算作已看过。页眉中的地图按钮仍然可以随时开始导览。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-empora-works-from-the-home-page">从首页打开“Empora 如何运作”<a href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/tour-hints-follow-your-account-2026-10-28/#how-empora-works-from-the-home-page" class="hash-link" aria-label="从首页打开“Empora 如何运作”的直接链接" title="从首页打开“Empora 如何运作”的直接链接" translate="no">​</a></h2>
-<p>首页现在有第三个按钮：<strong>看看 Empora 如何运作</strong>，位于<strong>开始使用</strong>和<strong>了解功能</strong>之后。它会打开 <a href="https://empora.aoneahsan.com/how-empora-works" target="_blank" rel="noopener noreferrer" class="">Empora 如何运作</a>，让您在登录之前一步一步看到账户的六个界面。</p>
-<p>详细说明见<a class="" href="https://empora-docs.aoneahsan.com/zh-Hans/getting-started/your-empora-account/">您的 Empora 账户与页面导览</a>。</p>]]></content>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-empora-works-from-the-home-page">从首页打开“Empora 如何运作”<a href="https://docs.emporacommerce.com/zh-Hans/changelog/tour-hints-follow-your-account-2026-10-28/#how-empora-works-from-the-home-page" class="hash-link" aria-label="从首页打开“Empora 如何运作”的直接链接" title="从首页打开“Empora 如何运作”的直接链接" translate="no">​</a></h2>
+<p>首页现在有第三个按钮：<strong>看看 Empora 如何运作</strong>，位于<strong>开始使用</strong>和<strong>了解功能</strong>之后。它会打开 <a href="https://emporacommerce.com/how-empora-works" target="_blank" rel="noopener noreferrer" class="">Empora 如何运作</a>，让您在登录之前一步一步看到账户的六个界面。</p>
+<p>详细说明见<a class="" href="https://docs.emporacommerce.com/zh-Hans/getting-started/your-empora-account/">您的 Empora 账户与页面导览</a>。</p>]]></content>
         <author>
             <name>The Empora team</name>
-            <uri>https://empora.aoneahsan.com</uri>
+            <uri>https://emporacommerce.com</uri>
         </author>
         <category label="release" term="release"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[账户中的页面导览，以及“Empora 如何运作”分步介绍]]></title>
         <id>https://empora-docs.aoneahsan.com/zh-Hans/changelog/page-tours-and-how-empora-works-2026-10-27/</id>
-        <link href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/page-tours-and-how-empora-works-2026-10-27/"/>
+        <link href="https://docs.emporacommerce.com/zh-Hans/changelog/page-tours-and-how-empora-works-2026-10-27/"/>
         <updated>2026-10-27T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[概览、许可证、商店、账单和设置页面现在都有页面导览，入口是页眉中的地图按钮；“Empora 如何运作”会一步一步展示账户的六个界面。]]></summary>
         <content type="html"><![CDATA[<p>您的 Empora 账户现在会带您熟悉它的各个页面。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="a-tour-on-every-page">每个页面都有导览<a href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/page-tours-and-how-empora-works-2026-10-27/#a-tour-on-every-page" class="hash-link" aria-label="每个页面都有导览的直接链接" title="每个页面都有导览的直接链接" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="a-tour-on-every-page">每个页面都有导览<a href="https://docs.emporacommerce.com/zh-Hans/changelog/page-tours-and-how-empora-works-2026-10-27/#a-tour-on-every-page" class="hash-link" aria-label="每个页面都有导览的直接链接" title="每个页面都有导览的直接链接" translate="no">​</a></h2>
 <p>概览、许可证、商店、账单和设置页面的页眉中都有一个地图按钮。它会带您逐步了解当前页面，每次高亮一个区域。您可以跳过、关闭或跳到任意一步，随时都可以用这个按钮重新开始。在手机上，步骤会以面板的形式在屏幕底部打开。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-empora-works">Empora 如何运作<a href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/page-tours-and-how-empora-works-2026-10-27/#how-empora-works" class="hash-link" aria-label="Empora 如何运作的直接链接" title="Empora 如何运作的直接链接" translate="no">​</a></h2>
-<p><a href="https://empora.aoneahsan.com/how-empora-works" target="_blank" rel="noopener noreferrer" class="">Empora 如何运作</a>让您在登录之前，就能一步一步看到账户的六个界面。最后一步是<strong>打开控制面板</strong>。</p>
-<p>详细说明见<a class="" href="https://empora-docs.aoneahsan.com/zh-Hans/getting-started/your-empora-account/">您的 Empora 账户与页面导览</a>。</p>]]></content>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-empora-works">Empora 如何运作<a href="https://docs.emporacommerce.com/zh-Hans/changelog/page-tours-and-how-empora-works-2026-10-27/#how-empora-works" class="hash-link" aria-label="Empora 如何运作的直接链接" title="Empora 如何运作的直接链接" translate="no">​</a></h2>
+<p><a href="https://emporacommerce.com/how-empora-works" target="_blank" rel="noopener noreferrer" class="">Empora 如何运作</a>让您在登录之前，就能一步一步看到账户的六个界面。最后一步是<strong>打开控制面板</strong>。</p>
+<p>详细说明见<a class="" href="https://docs.emporacommerce.com/zh-Hans/getting-started/your-empora-account/">您的 Empora 账户与页面导览</a>。</p>]]></content>
         <author>
             <name>The Empora team</name>
-            <uri>https://empora.aoneahsan.com</uri>
+            <uri>https://emporacommerce.com</uri>
         </author>
         <category label="release" term="release"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[商品组合的内容、在结账区块中用余额付款，以及多付款的订单]]></title>
         <id>https://empora-docs.aoneahsan.com/zh-Hans/changelog/bundle-contents-and-checkout-balance-2026-10-26/</id>
-        <link href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/bundle-contents-and-checkout-balance-2026-10-26/"/>
+        <link href="https://docs.emporacommerce.com/zh-Hans/changelog/bundle-contents-and-checkout-balance-2026-10-26/"/>
         <updated>2026-10-26T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[商品组合编辑器现在可以构建组合的内容，并设置在哪里展示；顾客可以在结账区块中用抵用金和钱包付款；订单被修改为少收费后，可以退还差额。]]></summary>
         <content type="html"><![CDATA[<p>自上次在这里更新以来，插件有三处变化，参考页面现在已经写明。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="bundle-contents-in-the-bundles-editor">商品组合编辑器中的组合内容<a href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/bundle-contents-and-checkout-balance-2026-10-26/#bundle-contents-in-the-bundles-editor" class="hash-link" aria-label="商品组合编辑器中的组合内容的直接链接" title="商品组合编辑器中的组合内容的直接链接" translate="no">​</a></h2>
-<p>组合对话框可以构建整个组合：最多 50 个项目，每个项目都可以设置商品（可变商品还要选择变体）、默认数量、最小数量和最大数量、可选的单项折扣，以及一个<strong>可选</strong>开关。您还可以选择在哪些商品页面上展示这个优惠。保存时会一次性检查所有内容，并逐一指出每个问题。见<a class="" href="https://empora-docs.aoneahsan.com/zh-Hans/modules/reference/bundles/#bundle-contents">商品组合</a>。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="paying-from-a-balance-on-the-checkout-block">在结账区块中用余额付款<a href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/bundle-contents-and-checkout-balance-2026-10-26/#paying-from-a-balance-on-the-checkout-block" class="hash-link" aria-label="在结账区块中用余额付款的直接链接" title="在结账区块中用余额付款的直接链接" translate="no">​</a></h2>
-<p>现在，抵用金和钱包里的钱除了可以在经典结账页面使用，也可以在结账区块中支付订单的部分或全部金额。先使用抵用金，再使用钱包；如果余额足以支付整个订单，就不需要选择付款方式。见<a class="" href="https://empora-docs.aoneahsan.com/zh-Hans/modules/reference/wallet/#spending-at-checkout">钱包 → 在结账时使用</a>。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="overpaid-orders">多付款的订单<a href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/bundle-contents-and-checkout-balance-2026-10-26/#overpaid-orders" class="hash-link" aria-label="多付款的订单的直接链接" title="多付款的订单的直接链接" translate="no">​</a></h2>
-<p>如果一个部分用余额支付的订单被修改为少收费，订单页面会显示多付的金额，并可以一步把它退回到顾客的余额中。见<a class="" href="https://empora-docs.aoneahsan.com/zh-Hans/modules/reference/wallet/#overpaid-orders">钱包 → 多付款的订单</a>。</p>]]></content>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="bundle-contents-in-the-bundles-editor">商品组合编辑器中的组合内容<a href="https://docs.emporacommerce.com/zh-Hans/changelog/bundle-contents-and-checkout-balance-2026-10-26/#bundle-contents-in-the-bundles-editor" class="hash-link" aria-label="商品组合编辑器中的组合内容的直接链接" title="商品组合编辑器中的组合内容的直接链接" translate="no">​</a></h2>
+<p>组合对话框可以构建整个组合：最多 50 个项目，每个项目都可以设置商品（可变商品还要选择变体）、默认数量、最小数量和最大数量、可选的单项折扣，以及一个<strong>可选</strong>开关。您还可以选择在哪些商品页面上展示这个优惠。保存时会一次性检查所有内容，并逐一指出每个问题。见<a class="" href="https://docs.emporacommerce.com/zh-Hans/modules/reference/bundles/#bundle-contents">商品组合</a>。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="paying-from-a-balance-on-the-checkout-block">在结账区块中用余额付款<a href="https://docs.emporacommerce.com/zh-Hans/changelog/bundle-contents-and-checkout-balance-2026-10-26/#paying-from-a-balance-on-the-checkout-block" class="hash-link" aria-label="在结账区块中用余额付款的直接链接" title="在结账区块中用余额付款的直接链接" translate="no">​</a></h2>
+<p>现在，抵用金和钱包里的钱除了可以在经典结账页面使用，也可以在结账区块中支付订单的部分或全部金额。先使用抵用金，再使用钱包；如果余额足以支付整个订单，就不需要选择付款方式。见<a class="" href="https://docs.emporacommerce.com/zh-Hans/modules/reference/wallet/#spending-at-checkout">钱包 → 在结账时使用</a>。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="overpaid-orders">多付款的订单<a href="https://docs.emporacommerce.com/zh-Hans/changelog/bundle-contents-and-checkout-balance-2026-10-26/#overpaid-orders" class="hash-link" aria-label="多付款的订单的直接链接" title="多付款的订单的直接链接" translate="no">​</a></h2>
+<p>如果一个部分用余额支付的订单被修改为少收费，订单页面会显示多付的金额，并可以一步把它退回到顾客的余额中。见<a class="" href="https://docs.emporacommerce.com/zh-Hans/modules/reference/wallet/#overpaid-orders">钱包 → 多付款的订单</a>。</p>]]></content>
         <author>
             <name>The Empora team</name>
-            <uri>https://empora.aoneahsan.com</uri>
+            <uri>https://emporacommerce.com</uri>
         </author>
         <category label="modules" term="modules"/>
         <category label="release" term="release"/>
@@ -185,58 +185,58 @@
     <entry>
         <title type="html"><![CDATA[文档更正：全部 78 个模块，以及新的套餐限制]]></title>
         <id>https://empora-docs.aoneahsan.com/zh-Hans/changelog/documentation-corrections-2026-09-12/</id>
-        <link href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/documentation-corrections-2026-09-12/"/>
+        <link href="https://docs.emporacommerce.com/zh-Hans/changelog/documentation-corrections-2026-09-12/"/>
         <updated>2026-09-12T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[有三个模块在已经可以启用之后，文档仍写着它们在 1.0 中不可用。全站已更正这一点，同时更正了 Free、Starter 和 Professional 套餐的记录数量限制。]]></summary>
         <content type="html"><![CDATA[<p>本站曾说有三个模块在 1.0 版中无法启用。这些模块注册之后，这个说法就不再成立了，但页面没有随之更新。今天已经更正，套餐限制也一并更正。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="all-78-modules-register">全部 78 个模块都会注册<a href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/documentation-corrections-2026-09-12/#all-78-modules-register" class="hash-link" aria-label="全部 78 个模块都会注册的直接链接" title="全部 78 个模块都会注册的直接链接" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="all-78-modules-register">全部 78 个模块都会注册<a href="https://docs.emporacommerce.com/zh-Hans/changelog/documentation-corrections-2026-09-12/#all-78-modules-register" class="hash-link" aria-label="全部 78 个模块都会注册的直接链接" title="全部 78 个模块都会注册的直接链接" translate="no">​</a></h2>
 <p><code>inventory</code>（高级库存管理）、<code>livechat</code>（在线客服与顾客支持）和 <code>store_credit</code>（抵用金）在本站各处都被描述为虽在目录中、却无法开启。它们在 9月2日就已注册，文档却一直说相反的话。</p>
 <p>插件清单中的 78 个模块每一个都会注册，并且都可以启用。决定您能否开启某个模块的唯一因素，是您的套餐是否包含它。</p>
 <p>这三个模块的参考页面已根据它们实际运行的代码重写，不再被描述为尚未发布的工作：</p>
 <ul>
-<li class=""><a class="" href="https://empora-docs.aoneahsan.com/zh-Hans/modules/reference/inventory/">高级库存管理</a>：按地点管理库存、有独立生命周期的调拨、审计日志，以及每日低库存提醒。</li>
-<li class=""><a class="" href="https://empora-docs.aoneahsan.com/zh-Hans/modules/reference/livechat/">在线客服与顾客支持</a>：店面聊天组件、客服人员名单、会话分配与转接，以及消息轮询。</li>
-<li class=""><a class="" href="https://empora-docs.aoneahsan.com/zh-Hans/modules/reference/store-credit/">抵用金</a>：商店发放的抵用金账本，以及它与钱包如何并存。</li>
+<li class=""><a class="" href="https://docs.emporacommerce.com/zh-Hans/modules/reference/inventory/">高级库存管理</a>：按地点管理库存、有独立生命周期的调拨、审计日志，以及每日低库存提醒。</li>
+<li class=""><a class="" href="https://docs.emporacommerce.com/zh-Hans/modules/reference/livechat/">在线客服与顾客支持</a>：店面聊天组件、客服人员名单、会话分配与转接，以及消息轮询。</li>
+<li class=""><a class="" href="https://docs.emporacommerce.com/zh-Hans/modules/reference/store-credit/">抵用金</a>：商店发放的抵用金账本，以及它与钱包如何并存。</li>
 </ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="wallet-and-store-credit-are-two-ledgers-not-two-versions-of-one-feature">钱包和抵用金是两本账，而不是同一功能的两个版本<a href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/documentation-corrections-2026-09-12/#wallet-and-store-credit-are-two-ledgers-not-two-versions-of-one-feature" class="hash-link" aria-label="钱包和抵用金是两本账，而不是同一功能的两个版本的直接链接" title="钱包和抵用金是两本账，而不是同一功能的两个版本的直接链接" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="wallet-and-store-credit-are-two-ledgers-not-two-versions-of-one-feature">钱包和抵用金是两本账，而不是同一功能的两个版本<a href="https://docs.emporacommerce.com/zh-Hans/changelog/documentation-corrections-2026-09-12/#wallet-and-store-credit-are-two-ledgers-not-two-versions-of-one-feature" class="hash-link" aria-label="钱包和抵用金是两本账，而不是同一功能的两个版本的直接链接" title="钱包和抵用金是两本账，而不是同一功能的两个版本的直接链接" translate="no">​</a></h2>
 <p>有文档把抵用金当作钱包的一个已被弃用的重复模块，这弄错了两个模块的用途。<strong>钱包</strong>存放顾客自己付进来的钱；<strong>抵用金</strong>存放商店发放的价值，例如善意补偿、赔偿或退货的价值。它们各自记账，因为这不是同一种钱。结账时，顾客看到的是一个合并的余额，并且先使用商店发放的抵用金，因为这是商店自己的负债，而且可能会过期。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="free-starter-and-professional-no-longer-cap-records">Free、Starter 和 Professional 不再限制记录数量<a href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/documentation-corrections-2026-09-12/#free-starter-and-professional-no-longer-cap-records" class="hash-link" aria-label="Free、Starter 和 Professional 不再限制记录数量的直接链接" title="Free、Starter 和 Professional 不再限制记录数量的直接链接" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="free-starter-and-professional-no-longer-cap-records">Free、Starter 和 Professional 不再限制记录数量<a href="https://docs.emporacommerce.com/zh-Hans/changelog/documentation-corrections-2026-09-12/#free-starter-and-professional-no-longer-cap-records" class="hash-link" aria-label="Free、Starter 和 Professional 不再限制记录数量的直接链接" title="Free、Starter 和 Professional 不再限制记录数量的直接链接" translate="no">​</a></h2>
 <p>Free、Starter 和 Professional 套餐中，Empora 的模块可处理的商品、订单和顾客数量限制已经取消。现在五个层级在这三项上都不设上限。</p>
-<p>价格、网站数量和模块数量都没有变化：Free $0（1 个网站，7 个模块）、Starter $19（27 个模块）、Professional $49（48 个模块）、Business $99（3 个网站，68 个模块）、Enterprise $299（网站数量不限，全部 78 个模块）。导入和导出的额度也没有变化，它们仍是各层级之间的实际区别。见<a class="" href="https://empora-docs.aoneahsan.com/zh-Hans/pricing/">套餐与价格</a>。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="also-corrected">其他更正<a href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/documentation-corrections-2026-09-12/#also-corrected" class="hash-link" aria-label="其他更正的直接链接" title="其他更正的直接链接" translate="no">​</a></h2>
+<p>价格、网站数量和模块数量都没有变化：Free $0（1 个网站，7 个模块）、Starter $19（27 个模块）、Professional $49（48 个模块）、Business $99（3 个网站，68 个模块）、Enterprise $299（网站数量不限，全部 78 个模块）。导入和导出的额度也没有变化，它们仍是各层级之间的实际区别。见<a class="" href="https://docs.emporacommerce.com/zh-Hans/pricing/">套餐与价格</a>。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="also-corrected">其他更正<a href="https://docs.emporacommerce.com/zh-Hans/changelog/documentation-corrections-2026-09-12/#also-corrected" class="hash-link" aria-label="其他更正的直接链接" title="其他更正的直接链接" translate="no">​</a></h2>
 <ul>
-<li class=""><a class="" href="https://empora-docs.aoneahsan.com/zh-Hans/modules/overview/">模块概览</a>曾把已不存在的模块名称和取代它们的模块并列，还声称插件包含“90+ 个模块目录”。现在它按领域列出 78 个真实存在的模块，并注明每个模块使用的键名。</li>
-<li class=""><a class="" href="https://empora-docs.aoneahsan.com/zh-Hans/modules/reference/referral-program/">推荐计划</a>页面曾说两种奖励类型都没有监听程序，因此从未发放过任何奖励。现在两种类型都有了监听程序，并且只有在确认送达之后，推荐才会被标记为已支付。抵用金类型的奖励会存入顾客的钱包，因此需要启用钱包模块。</li>
+<li class=""><a class="" href="https://docs.emporacommerce.com/zh-Hans/modules/overview/">模块概览</a>曾把已不存在的模块名称和取代它们的模块并列，还声称插件包含“90+ 个模块目录”。现在它按领域列出 78 个真实存在的模块，并注明每个模块使用的键名。</li>
+<li class=""><a class="" href="https://docs.emporacommerce.com/zh-Hans/modules/reference/referral-program/">推荐计划</a>页面曾说两种奖励类型都没有监听程序，因此从未发放过任何奖励。现在两种类型都有了监听程序，并且只有在确认送达之后，推荐才会被标记为已支付。抵用金类型的奖励会存入顾客的钱包，因此需要启用钱包模块。</li>
 <li class="">AI 助手读取的 <code>llms.txt</code> 也有同样错误的模块说法和旧的套餐限制。</li>
 </ul>]]></content>
         <author>
             <name>The Empora team</name>
-            <uri>https://empora.aoneahsan.com</uri>
+            <uri>https://emporacommerce.com</uri>
         </author>
         <category label="documentation" term="documentation"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[1.0.0：准备中]]></title>
         <id>https://empora-docs.aoneahsan.com/zh-Hans/changelog/1-0-0-in-preparation/</id>
-        <link href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/1-0-0-in-preparation/"/>
+        <link href="https://docs.emporacommerce.com/zh-Hans/changelog/1-0-0-in-preparation/"/>
         <updated>2026-08-29T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[Empora for WooCommerce 1.0.0 尚未发布。本文介绍首个版本包含的内容，以及发布后这份更新日志会记录什么。]]></summary>
         <content type="html"><![CDATA[<p><strong>Empora for WooCommerce 1.0.0 尚未发布</strong>。目前没有任何版本发布到 WordPress.org、CodeCanyon 或 Play 商店。本页就是这些版本将来发布时所在的更新日志。作为第一条记录，它写下 1.0.0 包含的内容，以便发布时文档和软件描述的是同一件事。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-100-contains">1.0.0 包含什么<a href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/1-0-0-in-preparation/#what-100-contains" class="hash-link" aria-label="1.0.0 包含什么的直接链接" title="1.0.0 包含什么的直接链接" translate="no">​</a></h2>
-<p><strong>78 个模块</strong>，每个都可以单独开关，在此版本中全部都会注册并且可以使用。其中七个属于免费核心版，无需许可证：商品筛选、评价增强、心愿单、商品比较、社交媒体集成、SEO 与结构化数据和动态定价。其余模块由套餐解锁。完整列表以及每个模块所属的套餐，见<a class="" href="https://empora-docs.aoneahsan.com/zh-Hans/modules/reference/">模块参考</a>。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-100-contains">1.0.0 包含什么<a href="https://docs.emporacommerce.com/zh-Hans/changelog/1-0-0-in-preparation/#what-100-contains" class="hash-link" aria-label="1.0.0 包含什么的直接链接" title="1.0.0 包含什么的直接链接" translate="no">​</a></h2>
+<p><strong>78 个模块</strong>，每个都可以单独开关，在此版本中全部都会注册并且可以使用。其中七个属于免费核心版，无需许可证：商品筛选、评价增强、心愿单、商品比较、社交媒体集成、SEO 与结构化数据和动态定价。其余模块由套餐解锁。完整列表以及每个模块所属的套餐，见<a class="" href="https://docs.emporacommerce.com/zh-Hans/modules/reference/">模块参考</a>。</p>
 <p><strong>统一的管理界面</strong>。WordPress 管理后台中只有一个 <strong>Empora</strong> 菜单，其中包含“模块”网格、统一的设置存储、报告许可证和模块状态的仪表盘，以及报表。</p>
 <p><strong>HPOS 兼容性</strong>。Empora 声明兼容 WooCommerce 高性能订单存储，并通过 WooCommerce 的订单 API 读取订单，而不是直接查询文章表，因此可以在已经切换到 HPOS 的商店上运行。</p>
-<p><strong>由软件执行的套餐</strong>。共五个层级：Free、Starter、Professional、Business 和 Enterprise，每个套餐都有各自的模块组合、网站数量和记录数量限制。见<a class="" href="https://empora-docs.aoneahsan.com/zh-Hans/pricing/">套餐与价格</a>。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="marketplace-status">上架状态<a href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/1-0-0-in-preparation/#marketplace-status" class="hash-link" aria-label="上架状态的直接链接" title="上架状态的直接链接" translate="no">​</a></h2>
-<p><strong>2026年12月6日更新</strong>：现在可以在 <a class="" href="https://empora-docs.aoneahsan.com/zh-Hans/pricing/">Empora 网站</a>上通过 Polar 托管的结账页面购买付费套餐。WordPress.org 的上架仍在等待中。</p>
-<p>在上架之前，请上传插件 ZIP 来安装，见<a class="" href="https://empora-docs.aoneahsan.com/zh-Hans/getting-started/installation/">安装</a>。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="requirements">系统要求<a href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/1-0-0-in-preparation/#requirements" class="hash-link" aria-label="系统要求的直接链接" title="系统要求的直接链接" translate="no">​</a></h2>
-<p>WordPress 6.6 或更高版本、WooCommerce 8.0 或更高版本、PHP 8.1 或更高版本。详细信息和主机环境说明见<a class="" href="https://empora-docs.aoneahsan.com/zh-Hans/reference/requirements/">系统要求与兼容性</a>。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="subscribing">订阅<a href="https://empora-docs.aoneahsan.com/zh-Hans/changelog/1-0-0-in-preparation/#subscribing" class="hash-link" aria-label="订阅的直接链接" title="订阅的直接链接" translate="no">​</a></h2>
-<p>这份更新日志提供 <a href="https://empora-docs.aoneahsan.com/changelog/rss.xml" target="_blank" rel="noopener noreferrer" class="">RSS 订阅源</a>。如果您想收到版本说明，而不必反复回来查看，可以订阅它。</p>]]></content>
+<p><strong>由软件执行的套餐</strong>。共五个层级：Free、Starter、Professional、Business 和 Enterprise，每个套餐都有各自的模块组合、网站数量和记录数量限制。见<a class="" href="https://docs.emporacommerce.com/zh-Hans/pricing/">套餐与价格</a>。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="marketplace-status">上架状态<a href="https://docs.emporacommerce.com/zh-Hans/changelog/1-0-0-in-preparation/#marketplace-status" class="hash-link" aria-label="上架状态的直接链接" title="上架状态的直接链接" translate="no">​</a></h2>
+<p><strong>2026年12月6日更新</strong>：现在可以在 <a class="" href="https://docs.emporacommerce.com/zh-Hans/pricing/">Empora 网站</a>上通过 Polar 托管的结账页面购买付费套餐。WordPress.org 的上架仍在等待中。</p>
+<p>在上架之前，请上传插件 ZIP 来安装，见<a class="" href="https://docs.emporacommerce.com/zh-Hans/getting-started/installation/">安装</a>。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="requirements">系统要求<a href="https://docs.emporacommerce.com/zh-Hans/changelog/1-0-0-in-preparation/#requirements" class="hash-link" aria-label="系统要求的直接链接" title="系统要求的直接链接" translate="no">​</a></h2>
+<p>WordPress 6.6 或更高版本、WooCommerce 8.0 或更高版本、PHP 8.1 或更高版本。详细信息和主机环境说明见<a class="" href="https://docs.emporacommerce.com/zh-Hans/reference/requirements/">系统要求与兼容性</a>。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="subscribing">订阅<a href="https://docs.emporacommerce.com/zh-Hans/changelog/1-0-0-in-preparation/#subscribing" class="hash-link" aria-label="订阅的直接链接" title="订阅的直接链接" translate="no">​</a></h2>
+<p>这份更新日志提供 <a href="https://docs.emporacommerce.com/changelog/rss.xml" target="_blank" rel="noopener noreferrer" class="">RSS 订阅源</a>。如果您想收到版本说明，而不必反复回来查看，可以订阅它。</p>]]></content>
         <author>
             <name>The Empora team</name>
-            <uri>https://empora.aoneahsan.com</uri>
+            <uri>https://emporacommerce.com</uri>
         </author>
         <category label="release" term="release"/>
     </entry>

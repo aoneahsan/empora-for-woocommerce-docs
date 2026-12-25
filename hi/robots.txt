@@ -1,6 +1,6 @@
 # Empora for WooCommerce Docs — robots.txt
 # Maintained by the Empora team
-# Public crawl policy for https://empora-docs.aoneahsan.com
+# Public crawl policy for https://docs.emporacommerce.com
 #
 # Search engines and reputable AI/answer-engine bots are allowed.
 # Low-value scraper bots are blocked. The Sitemap directive lets crawlers
@@ -109,4 +109,4 @@ Allow: /
 
 # --- Sitemap discovery -------------------------------------------------------
 
-Sitemap: https://empora-docs.aoneahsan.com/sitemap.xml
+Sitemap: https://docs.emporacommerce.com/sitemap.xml
