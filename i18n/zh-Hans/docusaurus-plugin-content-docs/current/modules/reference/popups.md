@@ -75,7 +75,6 @@ format: md
 | --- | --- | --- | --- |
 | GET | `/popups` | 列出弹窗，可按 `status` 和 `popup_type` 筛选，支持分页 | — |
 | POST | `/popups` | 创建一个弹窗 | — |
-| GET | `/popups/{id}` | 读取一个弹窗 | `id` |
 | PUT / PATCH / POST | `/popups/{id}` | 更新一个弹窗 | `id` |
 | DELETE | `/popups/{id}` | 删除一个弹窗 | `id` |
 | POST | `/popups/{id}/ab-test` | 添加一个 A/B 变体 | `id`、`variant_name` |

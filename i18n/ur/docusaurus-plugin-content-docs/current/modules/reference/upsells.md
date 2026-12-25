@@ -39,7 +39,6 @@ format: md
 | `enable_order_bumps` | `true` | چیک آؤٹ کی اضافی پیشکش کا ہینڈلر رجسٹر کریں۔ |
 | `enable_post_purchase` | `true` | شکریے کے صفحے کا ہینڈلر رجسٹر کریں۔ |
 | `enable_fbt` | `true` | اکثر ساتھ خریدی جانے والی چیزوں کا ہینڈلر رجسٹر کریں۔ |
-| `fbt_algorithm` | `manual` | درج ہوتا ہے اور ترتیبات کا روٹ اسے واپس دیتا ہے؛ تجاویز ملتی ہوئی پیشکشوں سے آتی ہیں۔ |
 | `default_discount_type` | `percentage` | نئی پیشکش جس قسم کی رعایت سے شروع ہو۔ |
 | `ab_test_min_sample` | `100` | A/B جانچ کا فیصلہ ہونے سے پہلے ہر ورژن کو کتنی نمائشیں چاہییں۔ |
 
@@ -72,7 +71,6 @@ format: md
 | --- | --- | --- | --- |
 | GET | `/upsells/offers` | صفحہ وار پیشکشیں؛ `type` اور `status` کے فلٹر، اور `page` اور `per_page`۔ | – |
 | POST | `/upsells/offers` | پیشکش بنائیں۔ | – |
-| GET | `/upsells/offers/{id}` | ایک پیشکش پڑھیں۔ | – |
 | PUT / PATCH / POST | `/upsells/offers/{id}` | پیشکش بدلیں۔ | – |
 | DELETE | `/upsells/offers/{id}` | پیشکش حذف کریں۔ | – |
 | GET | `/upsells/ab-tests` | A/B جانچوں کی فہرست۔ | – |

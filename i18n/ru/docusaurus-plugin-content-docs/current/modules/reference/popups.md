@@ -75,7 +75,6 @@ format: md
 | --- | --- | --- | --- |
 | GET | `/popups` | Список окон с фильтром по `status` и `popup_type`, по страницам | — |
 | POST | `/popups` | Создать окно | — |
-| GET | `/popups/{id}` | Прочитать одно окно | `id` |
 | PUT / PATCH / POST | `/popups/{id}` | Обновить окно | `id` |
 | DELETE | `/popups/{id}` | Удалить окно | `id` |
 | POST | `/popups/{id}/ab-test` | Добавить вариант для A/B-теста | `id`, `variant_name` |

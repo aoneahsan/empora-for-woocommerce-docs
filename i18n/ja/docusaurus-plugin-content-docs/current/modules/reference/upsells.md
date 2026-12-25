@@ -39,7 +39,6 @@ format: md
 | `enable_order_bumps` | `true` | 購入手続きでの追加提案のハンドラーを登録します。 |
 | `enable_post_purchase` | `true` | サンキューページのハンドラーを登録します。 |
 | `enable_fbt` | `true` | よく一緒に購入されている商品のハンドラーを登録します。 |
-| `fbt_algorithm` | `manual` | 保存され、設定のルートで返されます。提案そのものは、条件に合うオファーから選ばれます。 |
 | `default_discount_type` | `percentage` | 新しいオファーの最初の割引の種類。 |
 | `ab_test_min_sample` | `100` | A/B テストを確定する前に、各バリアントに必要な表示回数。 |
 
@@ -72,7 +71,6 @@ format: md
 | --- | --- | --- | --- |
 | GET | `/upsells/offers` | オファーの一覧（ページ分け）。`type` と `status` で絞り込めます。`page` と `per_page` も指定できます。 | – |
 | POST | `/upsells/offers` | オファーを作成します。 | – |
-| GET | `/upsells/offers/{id}` | 1つのオファーを読み取ります。 | – |
 | PUT / PATCH / POST | `/upsells/offers/{id}` | オファーを更新します。 | – |
 | DELETE | `/upsells/offers/{id}` | オファーを削除します。 | – |
 | GET | `/upsells/ab-tests` | A/B テストを一覧表示します。 | – |

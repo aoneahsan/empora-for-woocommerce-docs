@@ -75,7 +75,6 @@ format: md
 | --- | --- | --- | --- |
 | GET | `/popups` | ポップアップの一覧を取得します。`status` と `popup_type` で絞り込め、ページ分割されます | — |
 | POST | `/popups` | ポップアップを作成します | — |
-| GET | `/popups/{id}` | 1つのポップアップを取得します | `id` |
 | PUT / PATCH / POST | `/popups/{id}` | ポップアップを更新します | `id` |
 | DELETE | `/popups/{id}` | ポップアップを削除します | `id` |
 | POST | `/popups/{id}/ab-test` | A/B テストのバリエーションを追加します | `id`、`variant_name` |

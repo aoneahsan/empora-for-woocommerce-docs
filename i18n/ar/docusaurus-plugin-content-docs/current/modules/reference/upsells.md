@@ -39,7 +39,6 @@ format: md
 | `enable_order_bumps` | `true` | تسجيل معالج العرض الإضافي عند إتمام الطلب. |
 | `enable_post_purchase` | `true` | تسجيل معالج صفحة الشكر. |
 | `enable_fbt` | `true` | تسجيل معالج «تُشترى معًا عادةً». |
-| `fbt_algorithm` | `manual` | يُسجَّل ويُرجعه مسار الإعدادات؛ أما الاقتراحات فتأتي من العروض المطابقة. |
 | `default_discount_type` | `percentage` | نوع الخصم الذي يبدأ به العرض الجديد. |
 | `ab_test_min_sample` | `100` | عدد مرات الظهور التي تحتاجها كل نسخة قبل أن يجوز حسم اختبار A/B. |
 
@@ -72,7 +71,6 @@ format: md
 | --- | --- | --- | --- |
 | GET | ⁦`/upsells/offers`⁩ | العروض مقسّمة إلى صفحات؛ مع التصفية حسب `type` و`status`، إضافةً إلى `page` و`per_page`. | – |
 | POST | ⁦`/upsells/offers`⁩ | إنشاء عرض. | – |
-| GET | ⁦`/upsells/offers/{id}`⁩ | قراءة عرض واحد. | – |
 | PUT / PATCH / POST | ⁦`/upsells/offers/{id}`⁩ | تحديث عرض. | – |
 | DELETE | ⁦`/upsells/offers/{id}`⁩ | حذف عرض. | – |
 | GET | ⁦`/upsells/ab-tests`⁩ | سرد اختبارات A/B. | – |
