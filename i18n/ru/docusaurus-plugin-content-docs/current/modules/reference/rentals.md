@@ -126,8 +126,6 @@ format: md
 | Метод | Путь | Назначение | Право доступа | Обязательные аргументы |
 | --- | --- | --- | --- | --- |
 | GET | `/rentals` | Все аренды. | `manage_woocommerce` | – |
-| GET | `/rentals/{id}` | Одна аренда. | `manage_woocommerce` | `id` |
-| PATCH / PUT / POST | `/rentals/{id}` | Обновить аренду. | `manage_woocommerce` | `id` |
 | POST | `/rentals/{id}/return` | Записать возврат. | `manage_woocommerce` | `id`, `return_date` |
 | POST | `/rentals/{id}/cancel` | Отменить аренду. | `manage_woocommerce` | `id` |
 | POST | `/rentals/quote` | Рассчитать цену аренды на выбранные даты; открытый маршрут с ограничением частоты. | Открытый, с ограничением частоты | `product_id`, `start`, `end`, `period` |

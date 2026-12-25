@@ -126,8 +126,6 @@ format: md
 | メソッド | パス | 用途 | 権限 | 必須の引数 |
 | --- | --- | --- | --- | --- |
 | GET | `/rentals` | すべてのレンタル。 | `manage_woocommerce` | – |
-| GET | `/rentals/{id}` | 1つのレンタル。 | `manage_woocommerce` | `id` |
-| PATCH / PUT / POST | `/rentals/{id}` | レンタルを更新します。 | `manage_woocommerce` | `id` |
 | POST | `/rentals/{id}/return` | 返却を記録します。 | `manage_woocommerce` | `id`、`return_date` |
 | POST | `/rentals/{id}/cancel` | レンタルをキャンセルします。 | `manage_woocommerce` | `id` |
 | POST | `/rentals/quote` | 選んだ日付のレンタル料金を計算します。公開、レート制限あり。 | 公開、レート制限あり | `product_id`, `start`, `end`, `period` |

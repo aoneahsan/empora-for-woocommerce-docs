@@ -126,8 +126,6 @@ format: md
 | 方法 | 路径 | 用途 | 权限 | 必需参数 |
 | --- | --- | --- | --- | --- |
 | GET | `/rentals` | 所有租赁。 | `manage_woocommerce` | – |
-| GET | `/rentals/{id}` | 单个租赁。 | `manage_woocommerce` | `id` |
-| PATCH / PUT / POST | `/rentals/{id}` | 更新一个租赁。 | `manage_woocommerce` | `id` |
 | POST | `/rentals/{id}/return` | 登记归还。 | `manage_woocommerce` | `id`、`return_date` |
 | POST | `/rentals/{id}/cancel` | 取消一个租赁。 | `manage_woocommerce` | `id` |
 | POST | `/rentals/quote` | 计算所选日期的租赁价格；公开，有频率限制。 | 公开，有频率限制 | `product_id`, `start`, `end`, `period` |

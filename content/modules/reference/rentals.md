@@ -126,8 +126,6 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | Method            | Path                                            | Purpose                                          | Permission           | Required args                             |
 | ----------------- | ----------------------------------------------- | -------------------------------------------------- | -------------------- | ----------------------------------------- |
 | GET               | `/rentals`                                      | Every rental.                                     | `manage_woocommerce` | –                                         |
-| GET               | `/rentals/{id}`                                 | One rental.                                       | `manage_woocommerce` | `id`                                      |
-| PATCH / PUT / POST | `/rentals/{id}`                                 | Update a rental.                                  | `manage_woocommerce` | `id`                                      |
 | POST              | `/rentals/{id}/return`                          | Record the return.                                | `manage_woocommerce` | `id`, `return_date`                       |
 | POST              | `/rentals/{id}/cancel`                          | Cancel a rental.                                  | `manage_woocommerce` | `id`                                      |
 | POST | `/rentals/quote` | Price a rental for the chosen dates; public and rate-limited. | Public, rate-limited | `product_id`, `start`, `end`, `period` |
