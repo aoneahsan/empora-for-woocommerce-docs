@@ -63,12 +63,10 @@ format: md
 | DELETE | `/inventory/locations/{id}` | जगह मिटाना। | `id` |
 | GET | `/inventory/logs` | ऑडिट लॉग; `product_id`, `location_id`, `change_type`, `start_date`, `end_date`, `limit`, `offset` स्वीकार करता है। | – |
 | POST | `/inventory/sync` | स्टॉक सिंक अभी चलाना। | – |
-| GET | `/inventory/low-stock` | किसी सीमा पर या उससे कम वाले प्रोडक्ट; `threshold`, `limit` स्वीकार करता है। | – |
+| GET | `/inventory/low-stock` | किसी सीमा पर या उससे कम वाले प्रोडक्ट; `page`, `per_page` स्वीकार करता है। | – |
 | POST | `/inventory/products/{product_id}/adjust` | स्टॉक घटाना-बढ़ाना; `reason` और `location_id` स्वीकार करता है। | `product_id`, `quantity` |
-| GET | `/inventory/products/{product_id}/history` | एक प्रोडक्ट के स्टॉक का इतिहास; `limit` स्वीकार करता है। | `product_id` |
-| GET | `/inventory/transfers` | ट्रांसफ़र की सूची; `status`, `limit`, `offset` स्वीकार करता है। | – |
+| GET | `/inventory/transfers` | ट्रांसफ़र की सूची; `status`, `page`, `per_page` स्वीकार करता है। | – |
 | POST | `/inventory/transfers` | ट्रांसफ़र बनाना; `notes` स्वीकार करता है। | `from_location_id`, `to_location_id`, `product_id`, `quantity` |
-| GET | `/inventory/transfers/{id}` | एक ट्रांसफ़र पढ़ना। | `id` |
 | POST | `/inventory/transfers/{id}/ship` | ट्रांसफ़र को रास्ते में होने की स्थिति में ले जाना। | `id` |
 | POST | `/inventory/transfers/{id}/complete` | ट्रांसफ़र पूरा करना। | `id` |
 | POST | `/inventory/transfers/{id}/cancel` | ट्रांसफ़र रद्द करना; `reason` स्वीकार करता है। | `id` |

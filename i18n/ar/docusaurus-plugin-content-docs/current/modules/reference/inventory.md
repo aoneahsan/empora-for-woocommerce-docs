@@ -63,12 +63,10 @@ format: md
 | DELETE | ⁦`/inventory/locations/{id}`⁩ | حذف موقع. | `id` |
 | GET | ⁦`/inventory/logs`⁩ | سجل التدقيق؛ ويقبل `product_id` و`location_id` و`change_type` و`start_date` و`end_date` و`limit` و`offset`. | – |
 | POST | ⁦`/inventory/sync`⁩ | تشغيل مزامنة المخزون الآن. | – |
-| GET | ⁦`/inventory/low-stock`⁩ | المنتجات التي بلغت حدًّا معيّنًا أو نزلت دونه؛ ويقبل `threshold` و`limit`. | – |
+| GET | ⁦`/inventory/low-stock`⁩ | المنتجات التي بلغت حدًّا معيّنًا أو نزلت دونه؛ ويقبل `page` و`per_page`. | – |
 | POST | ⁦`/inventory/products/{product_id}/adjust`⁩ | تعديل المخزون؛ ويقبل `reason` و`location_id`. | `product_id` و`quantity` |
-| GET | ⁦`/inventory/products/{product_id}/history`⁩ | سجل مخزون منتج واحد؛ ويقبل `limit`. | `product_id` |
-| GET | ⁦`/inventory/transfers`⁩ | سرد التحويلات؛ ويقبل `status` و`limit` و`offset`. | – |
+| GET | ⁦`/inventory/transfers`⁩ | سرد التحويلات؛ ويقبل `status` و`page` و`per_page`. | – |
 | POST | ⁦`/inventory/transfers`⁩ | إنشاء تحويل؛ ويقبل `notes`. | `from_location_id` و`to_location_id` و`product_id` و`quantity` |
-| GET | ⁦`/inventory/transfers/{id}`⁩ | قراءة تحويل. | `id` |
 | POST | ⁦`/inventory/transfers/{id}/ship`⁩ | نقل التحويل إلى حالة «قيد النقل». | `id` |
 | POST | ⁦`/inventory/transfers/{id}/complete`⁩ | إتمام تحويل. | `id` |
 | POST | ⁦`/inventory/transfers/{id}/cancel`⁩ | إلغاء تحويل؛ ويقبل `reason`. | `id` |

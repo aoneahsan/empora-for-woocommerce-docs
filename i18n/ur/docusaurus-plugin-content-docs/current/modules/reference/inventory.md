@@ -63,12 +63,10 @@ format: md
 | DELETE | `/inventory/locations/{id}` | مقام حذف کریں۔ | `id` |
 | GET | `/inventory/logs` | آڈٹ لاگ؛ `product_id`، `location_id`، `change_type`، `start_date`، `end_date`، `limit`، `offset` قبول کرتا ہے۔ | – |
 | POST | `/inventory/sync` | اسٹاک کی سنک ابھی چلائیں۔ | – |
-| GET | `/inventory/low-stock` | کسی حد پر یا اس سے کم اسٹاک والی پروڈکٹس؛ `threshold`، `limit` قبول کرتا ہے۔ | – |
+| GET | `/inventory/low-stock` | کسی حد پر یا اس سے کم اسٹاک والی پروڈکٹس؛ `page`، `per_page` قبول کرتا ہے۔ | – |
 | POST | `/inventory/products/{product_id}/adjust` | اسٹاک بدلیں؛ `reason` اور `location_id` قبول کرتا ہے۔ | `product_id`, `quantity` |
-| GET | `/inventory/products/{product_id}/history` | ایک پروڈکٹ کے اسٹاک کی تاریخ؛ `limit` قبول کرتا ہے۔ | `product_id` |
-| GET | `/inventory/transfers` | منتقلیوں کی فہرست؛ `status`، `limit`، `offset` قبول کرتا ہے۔ | – |
+| GET | `/inventory/transfers` | منتقلیوں کی فہرست؛ `status`، `page`، `per_page` قبول کرتا ہے۔ | – |
 | POST | `/inventory/transfers` | منتقلی بنائیں؛ `notes` قبول کرتا ہے۔ | `from_location_id`, `to_location_id`, `product_id`, `quantity` |
-| GET | `/inventory/transfers/{id}` | منتقلی پڑھیں۔ | `id` |
 | POST | `/inventory/transfers/{id}/ship` | منتقلی کو راستے میں قرار دیں۔ | `id` |
 | POST | `/inventory/transfers/{id}/complete` | منتقلی مکمل کریں۔ | `id` |
 | POST | `/inventory/transfers/{id}/cancel` | منتقلی منسوخ کریں؛ `reason` قبول کرتا ہے۔ | `id` |
