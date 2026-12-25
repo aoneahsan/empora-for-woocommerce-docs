@@ -35,7 +35,7 @@ Hire with deposits, returns and late fees belongs to [Product Rentals](/modules/
 | REST namespace  | `aiowc/v1`                                                    |
 | Product type    | Bookable product                                              |
 
-Enabling the module creates the tables below and schedules four jobs.
+Enabling the module creates the tables below and schedules its [background jobs](#background-jobs).
 
 `registerHooks()` performs no licence check of its own; the module registry applies the entitlement gate centrally. It registers the product type, the frontend, the jobs, the WooCommerce email classes, the calendar provider and the email-automation triggers.
 
@@ -93,11 +93,11 @@ Status changes go through a state machine rather than being set freely, and ever
 
 ## Calendar sync {#calendar-sync}
 
-The module defines a calendar provider interface with two implementations: a **Google Calendar** provider and a **null provider** that does nothing.
+The **Settings** tab has a **Google Calendar** card. Enter the client ID and secret of an OAuth client from your own Google Cloud project, connect a Google account and choose a calendar. The secret and the tokens are stored encrypted in the option `aiowc_booking_calendar`.
 
-🔴 **The null provider is what runs unless Google Calendar is configured.** That is a deliberate design — the module works without an external calendar, and the sync job simply has nothing to do. A booking's `external_event_id` stays empty and `calendar_synced_at` is never set.
+A paid booking appears in that calendar as soon as it is confirmed, moves when the booking is rescheduled, and goes when it is cancelled or expires. The hourly job repeats whatever failed.
 
-The provider choice and Google credentials are read from the old `aiowc_booking_settings` option, not the settings bundle, and no screen offers them: the Google provider has an auth URL and a callback handler, but nothing in the plugin calls either yet, so a store cannot connect a calendar from the admin.
+With **Block times this calendar is busy** switched on, shoppers cannot book over the other events in that calendar. Busy times are read again every hour. Disconnecting frees those times and leaves the events already in the calendar where they are.
 
 ## Admin screen {#admin-screen}
 
@@ -124,6 +124,9 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET    | `/bookings/export`                  | Export bookings.                             |
 | GET / POST / PUT / PATCH | `/bookings/settings`  | Read the settings bundle; write only the keys sent. |
 | GET    | `/bookings/statistics`              | Counts and totals.                           |
+| GET / PATCH | `/bookings/calendar` | Read or change the calendar connection. |
+| GET | `/bookings/calendar/calendars` | The calendars the connected account can use. |
+| POST | `/bookings/calendar/connect` / `/sync` / `/disconnect` | Connect an account, sync now, or disconnect. |
 | GET / POST | `/bookings/resources`           | List and create resources.                   |
 | GET / PATCH / DELETE | `/bookings/resources/{id}` | Manage one resource.                    |
 | POST   | `/bookings/resources/reorder`       | Change their display order.                  |
@@ -180,8 +183,8 @@ The last two are legacy. **[Product Rentals](/modules/reference/rentals) owns re
 | Hook                            | Interval         | Work                                                       |
 | ------------------------------- | ---------------- | ------------------------------------------------------------ |
 | `aiowc_booking_expiry`          | every 15 minutes | Expires pending bookings that were never paid for.          |
-| `aiowc_booking_reminder`        | hourly           | Sends reminders for upcoming bookings.                      |
-| `aiowc_booking_calendar_sync`   | hourly           | Pushes bookings to the external calendar, where configured.  |
+| `aiowc_booking_reminder`        | every 15 minutes | Sends reminders for upcoming bookings.                      |
+| `aiowc_booking_calendar_sync`   | hourly           | Repeats calendar updates that failed and reads busy times again, while a calendar is connected. |
 | `aiowc_booking_cleanup`         | daily            | Prunes old log rows.                                        |
 
 The 15-minute expiry job is what releases a slot held by an abandoned checkout, which is why it runs far more often than the others.
@@ -204,6 +207,5 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 
 ## Known gaps {#known-gaps}
 
-- **Calendar sync does nothing until Google Calendar is configured** — the null provider is the default, and the sync job runs hourly regardless with nothing to do.
 - A default cancellation window is not a setting; it is expressed per rule, per product or through `aiowc_booking_cancellation_allowed`.
 - Bookings store a customer's name, email and phone directly on the booking row, including for guest bookings, which is customer personal data outside WooCommerce's own order tables and should be accounted for in a retention policy.

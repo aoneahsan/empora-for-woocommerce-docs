@@ -75,16 +75,15 @@ Toutes les routes se trouvent dans l’espace de noms `aiowc/v1`. Ci-dessous, «
 | GET | `/abandoned-carts/stats` | Statistiques de récupération. | – |
 | GET | `/abandoned-carts/settings` | Lit les réglages ci-dessus. | – |
 | PUT / PATCH / POST | `/abandoned-carts/settings` | Met à jour les réglages ci-dessus. | – |
-| GET | `/abandoned-carts/track/open/{email_id}` | Enregistre l’ouverture d’un e-mail. | `email_id` |
-| GET | `/abandoned-carts/track/click/{email_id}` | Enregistre un clic sur un lien. | `email_id` |
+| GET / POST | `/abandoned-carts/unsubscribe` | Arrête les rappels, depuis le lien présent dans chaque e-mail. | `e`, `t` |
 
 Les permissions diffèrent selon la route :
 
 | Groupe de routes | Permission |
 | --- | --- |
-| Tout, sauf la capture et le suivi | Gestion (`manage_woocommerce`). |
+| Tout, sauf la capture et la désinscription | Gestion (`manage_woocommerce`). |
 | `/abandoned-carts/capture` | Ouverte aux visiteurs non connectés, mais exige un nonce REST et reste limitée à 10 requêtes par minute. |
-| Les deux routes `/abandoned-carts/track/...` | Lectures ouvertes, limitées à 120 requêtes par minute et par appelant. |
+| `/abandoned-carts/unsubscribe` | Lectures ouvertes, limitées à 120 requêtes par minute et par appelant. |
 
 ## Intégration à WooCommerce {#woocommerce-integration}
 

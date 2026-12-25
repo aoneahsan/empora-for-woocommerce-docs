@@ -75,16 +75,15 @@ format: md
 | GET | `/abandoned-carts/stats` | रिकवरी के आंकड़े। | – |
 | GET | `/abandoned-carts/settings` | ऊपर की सेटिंग्स पढ़ना। | – |
 | PUT / PATCH / POST | `/abandoned-carts/settings` | ऊपर की सेटिंग्स अपडेट करना। | – |
-| GET | `/abandoned-carts/track/open/{email_id}` | ईमेल खुलना दर्ज करना। | `email_id` |
-| GET | `/abandoned-carts/track/click/{email_id}` | लिंक पर क्लिक दर्ज करना। | `email_id` |
+| GET / POST | `/abandoned-carts/unsubscribe` | हर रिमाइंडर ईमेल में दिए लिंक से रिमाइंडर बंद करना। | `e`, `t` |
 
 अनुमति रूट के हिसाब से बदलती है:
 
 | रूट समूह | अनुमति |
 | --- | --- |
-| दर्ज करने और ट्रैकिंग को छोड़कर सब कुछ | मैनेज (`manage_woocommerce`)। |
+| दर्ज करने और अनसब्सक्राइब को छोड़कर सब कुछ | मैनेज (`manage_woocommerce`)। |
 | `/abandoned-carts/capture` | गेस्ट के लिए खुला, लेकिन REST nonce ज़रूरी है और सीमा 10 अनुरोध प्रति मिनट है। |
-| दोनों `/abandoned-carts/track/...` रूट | पढ़ने के लिए खुले, हर कॉल करने वाले के लिए 120 अनुरोध प्रति मिनट की सीमा के साथ। |
+| `/abandoned-carts/unsubscribe` | पढ़ने के लिए खुले, हर कॉल करने वाले के लिए 120 अनुरोध प्रति मिनट की सीमा के साथ। |
 
 ## WooCommerce से जुड़ाव {#woocommerce-integration}
 

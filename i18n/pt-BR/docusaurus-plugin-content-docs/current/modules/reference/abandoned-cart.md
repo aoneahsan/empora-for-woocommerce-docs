@@ -75,16 +75,15 @@ Todas as rotas ficam no namespace `aiowc/v1`. Abaixo, “Gerenciar” significa 
 | GET | `/abandoned-carts/stats` | Estatísticas de recuperação. | – |
 | GET | `/abandoned-carts/settings` | Lê as configurações acima. | – |
 | PUT / PATCH / POST | `/abandoned-carts/settings` | Atualiza as configurações acima. | – |
-| GET | `/abandoned-carts/track/open/{email_id}` | Registra a abertura de um e-mail. | `email_id` |
-| GET | `/abandoned-carts/track/click/{email_id}` | Registra o clique em um link. | `email_id` |
+| GET / POST | `/abandoned-carts/unsubscribe` | Interrompe os lembretes, pelo link que vai em cada e-mail. | `e`, `t` |
 
 As permissões variam por rota:
 
 | Grupo de rotas | Permissão |
 | --- | --- |
-| Tudo, exceto captura e rastreamento | Gerenciar (`manage_woocommerce`). |
+| Tudo, exceto captura e cancelamento de inscrição | Gerenciar (`manage_woocommerce`). |
 | `/abandoned-carts/capture` | Aberta a visitantes, mas exige um nonce REST e tem limite de 10 requisições por minuto. |
-| As duas rotas `/abandoned-carts/track/...` | Leituras abertas, com limite de 120 requisições por minuto para cada chamador. |
+| `/abandoned-carts/unsubscribe` | Leituras abertas, com limite de 120 requisições por minuto para cada chamador. |
 
 ## Integração com o WooCommerce {#woocommerce-integration}
 

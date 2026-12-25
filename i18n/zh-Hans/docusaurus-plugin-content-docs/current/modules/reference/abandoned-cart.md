@@ -75,16 +75,15 @@ format: md
 | GET | `/abandoned-carts/stats` | 挽回统计数据。 | – |
 | GET | `/abandoned-carts/settings` | 读取上述设置。 | – |
 | PUT / PATCH / POST | `/abandoned-carts/settings` | 更新上述设置。 | – |
-| GET | `/abandoned-carts/track/open/{email_id}` | 记录一次邮件打开。 | `email_id` |
-| GET | `/abandoned-carts/track/click/{email_id}` | 记录一次链接点击。 | `email_id` |
+| GET / POST | `/abandoned-carts/unsubscribe` | 通过每封提醒邮件中的链接停止接收提醒。 | `e`, `t` |
 
 各路由的权限不同：
 
 | 路由组 | 权限 |
 | --- | --- |
-| 除采集和跟踪之外的所有路由 | 管理（`manage_woocommerce`）。 |
+| 除采集和退订之外的所有路由 | 管理（`manage_woocommerce`）。 |
 | `/abandoned-carts/capture` | 对访客开放，但需要 REST nonce，并限制为每分钟 10 次请求。 |
-| 两个 `/abandoned-carts/track/...` 路由 | 公开读取，每个调用方限制为每分钟 120 次请求。 |
+| `/abandoned-carts/unsubscribe` | 公开读取，每个调用方限制为每分钟 120 次请求。 |
 
 ## WooCommerce 集成 {#woocommerce-integration}
 
