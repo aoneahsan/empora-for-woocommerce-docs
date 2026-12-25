@@ -87,7 +87,6 @@ format: md
 | --- | --- | --- | --- |
 | GET | ⁦`/popups`⁩ | سرد النوافذ المنبثقة، مع التصفية بـ `status` و`popup_type`، والتقسيم على صفحات | — |
 | POST | ⁦`/popups`⁩ | إنشاء نافذة منبثقة | — |
-| GET | ⁦`/popups/{id}`⁩ | قراءة نافذة منبثقة واحدة | `id` |
 | PUT / PATCH / POST | ⁦`/popups/{id}`⁩ | تحديث نافذة منبثقة | `id` |
 | DELETE | ⁦`/popups/{id}`⁩ | حذف نافذة منبثقة | `id` |
 | POST | ⁦`/popups/{id}/ab-test`⁩ | إضافة نسخة لاختبار A/B | `id` و`variant_name` |

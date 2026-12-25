@@ -59,7 +59,6 @@ Gravadas na linha de opção `aiowc_ie_settings`.
 | --- | --- | --- |
 | `default_format` | `csv` | O formato oferecido primeiro. |
 | `batch_size` | `50` | Linhas processadas por lote, tanto pela tarefa quanto pela rota de processamento. |
-| `enable_scheduled_imports` | `false` | Indicador gravado. Nenhum caminho de importação agendada o lê nesta versão. |
 | `import_images` | `true` | Se uma importação busca as imagens dos produtos. |
 | `update_existing` | `true` | Se um produto correspondente é atualizado em vez de ignorado. |
 | `export_fields` | `id`, `name`, `sku`, `regular_price`, `sale_price`, `stock_quantity`, `categories` | Os campos que uma exportação inclui por padrão. |

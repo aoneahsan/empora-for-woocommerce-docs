@@ -65,7 +65,6 @@ format: md
 
 | 方法 | 路径 | 用途 | 必需参数 |
 | --- | --- | --- | --- |
-| GET | `/wholesale/roles` | 列出角色。 | – |
 | POST | `/wholesale/roles` | 创建角色；接受 `discount_type`、`discount_value`、`min_order_amount`、`tax_exempt`。 | `role_key`、`name` |
 | PUT / PATCH / POST | `/wholesale/roles/{id}` | 更新角色。 | `id` |
 | DELETE | `/wholesale/roles/{id}` | 删除角色。 | `id` |
@@ -92,7 +91,6 @@ format: md
 | POST | `/wholesale/registrations/{user_id}/approve` | 批准申请，并分配所申请的角色。 | `manage_woocommerce` | `user_id` |
 | POST | `/wholesale/registrations/{user_id}/reject` | 拒绝申请，可附带 `reason`。 | `manage_woocommerce` | `user_id` |
 | GET | `/wholesale/overview` | 供管理员概览使用的统计数量。 | `manage_woocommerce` | – |
-| GET | `/wholesale/settings` | 读取上述设置。 | `manage_woocommerce` | – |
 | PUT / PATCH / POST | `/wholesale/settings` | 更新上述设置。 | `manage_woocommerce` | – |
 
 ## WooCommerce 集成 {#woocommerce-integration}
@@ -142,8 +140,3 @@ format: md
 ## 健康检查 {#health-check}
 
 当模块的数据表缺失或 WooCommerce 未启用时，模块会报告警告；否则报告运行正常。
-
-## 已知不足 {#known-gaps}
-
-- 没有设置商品批发价的界面，因此价格必须直接提交到 `/wholesale/prices`。
-- `rule_type` 在数据表中是自由字符串，创建路由也接受任何值，但价格解析程序只会查找 `category_discount`。其他任何类型的规则都会被保存，但永远不会被用到。

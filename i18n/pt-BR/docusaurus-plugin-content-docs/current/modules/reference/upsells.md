@@ -39,7 +39,6 @@ Gravadas na linha de opção única `aiowc_up_settings`; as opções antigas sep
 | `enable_order_bumps` | `true` | Registra o handler de order bump da finalização da compra. |
 | `enable_post_purchase` | `true` | Registra o handler da página de agradecimento. |
 | `enable_fbt` | `true` | Registra o handler de “comprados juntos com frequência”. |
-| `fbt_algorithm` | `manual` | Gravado e devolvido pela rota de configurações; as sugestões vêm das ofertas correspondentes. |
 | `default_discount_type` | `percentage` | O tipo de desconto com que uma oferta nova começa. |
 | `ab_test_min_sample` | `100` | As impressões de que uma variante precisa antes de um teste A/B poder ser decidido. |
 
@@ -72,7 +71,6 @@ Todas as rotas ficam em `aiowc/v1`, exigem `manage_woocommerce` (mais um nonce R
 | --- | --- | --- | --- |
 | GET | `/upsells/offers` | As ofertas, paginadas; filtros `type` e `status`, mais `page` e `per_page`. | – |
 | POST | `/upsells/offers` | Cria uma oferta. | – |
-| GET | `/upsells/offers/{id}` | Lê uma oferta. | – |
 | PUT / PATCH / POST | `/upsells/offers/{id}` | Atualiza uma oferta. | – |
 | DELETE | `/upsells/offers/{id}` | Exclui uma oferta. | – |
 | GET | `/upsells/ab-tests` | Lista os testes A/B. | – |

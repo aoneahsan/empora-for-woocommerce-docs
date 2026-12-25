@@ -63,12 +63,10 @@ format: md
 | DELETE | `/inventory/locations/{id}` | Удалить место хранения. | `id` |
 | GET | `/inventory/logs` | Журнал аудита; принимает `product_id`, `location_id`, `change_type`, `start_date`, `end_date`, `limit`, `offset`. | – |
 | POST | `/inventory/sync` | Запустить синхронизацию остатков сейчас. | – |
-| GET | `/inventory/low-stock` | Товары с остатком не больше порога; принимает `threshold`, `limit`. | – |
+| GET | `/inventory/low-stock` | Товары с остатком не больше порога; принимает `page`, `per_page`. | – |
 | POST | `/inventory/products/{product_id}/adjust` | Изменить остаток; принимает `reason` и `location_id`. | `product_id`, `quantity` |
-| GET | `/inventory/products/{product_id}/history` | История остатков одного товара; принимает `limit`. | `product_id` |
-| GET | `/inventory/transfers` | Список перемещений; принимает `status`, `limit`, `offset`. | – |
+| GET | `/inventory/transfers` | Список перемещений; принимает `status`, `page`, `per_page`. | – |
 | POST | `/inventory/transfers` | Создать перемещение; принимает `notes`. | `from_location_id`, `to_location_id`, `product_id`, `quantity` |
-| GET | `/inventory/transfers/{id}` | Прочитать перемещение. | `id` |
 | POST | `/inventory/transfers/{id}/ship` | Перевести перемещение в статус «в пути». | `id` |
 | POST | `/inventory/transfers/{id}/complete` | Завершить перемещение. | `id` |
 | POST | `/inventory/transfers/{id}/cancel` | Отменить перемещение; принимает `reason`. | `id` |

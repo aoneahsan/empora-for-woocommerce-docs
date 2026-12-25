@@ -97,7 +97,6 @@ are listed together.
 | ------------------ | ---------------------------- | ---------------------------------------------------------------------------- | -------------------- |
 | GET                | `/memberships`               | List memberships, filterable by status and user, paginated                   | —                    |
 | POST               | `/memberships`               | Create a membership                                                          | `user_id`, `tier_id` |
-| GET                | `/memberships/{id}`          | Read one membership                                                          | —                    |
 | PUT / PATCH / POST | `/memberships/{id}`          | Update a membership                                                          | —                    |
 | DELETE             | `/memberships/{id}`          | Delete a membership                                                          | —                    |
 | POST               | `/memberships/{id}/{action}` | Lifecycle action; `action` is one of `activate`, `pause`, `resume`, `cancel` | —                    |
@@ -111,7 +110,6 @@ Permission: manage.
 | ------------------ | -------------------------------- | ------------------------------------------------------------------ | ------------- |
 | GET                | `/memberships/admin/tiers`       | List all tiers                                                     | —             |
 | POST               | `/memberships/admin/tiers`       | Create a tier                                                      | —             |
-| GET                | `/memberships/admin/tiers/{id}`  | Read a tier                                                        | —             |
 | PUT / PATCH / POST | `/memberships/admin/tiers/{id}`  | Update a tier                                                      | —             |
 | DELETE             | `/memberships/admin/tiers/{id}`  | Delete a tier                                                      | —             |
 | GET                | `/memberships/access-rules`      | List access rules, filterable by content type, content ID and tier | —             |

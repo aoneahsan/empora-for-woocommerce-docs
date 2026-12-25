@@ -87,7 +87,6 @@ format: md
 | --- | --- | --- | --- |
 | GET | `/memberships` | सदस्यताओं की सूची, स्थिति और उपयोगकर्ता से फ़िल्टर हो सकने वाली, पेजों में बंटी | — |
 | POST | `/memberships` | सदस्यता बनाना | `user_id`, `tier_id` |
-| GET | `/memberships/{id}` | एक सदस्यता पढ़ना | — |
 | PUT / PATCH / POST | `/memberships/{id}` | सदस्यता अपडेट करना | — |
 | DELETE | `/memberships/{id}` | सदस्यता मिटाना | — |
 | POST | `/memberships/{id}/{action}` | लाइफ़साइकल का एक्शन; `action` इनमें से एक है: `activate`, `pause`, `resume`, `cancel` | — |
@@ -101,7 +100,6 @@ format: md
 | --- | --- | --- | --- |
 | GET | `/memberships/admin/tiers` | सभी स्तरों की सूची | — |
 | POST | `/memberships/admin/tiers` | स्तर बनाना | — |
-| GET | `/memberships/admin/tiers/{id}` | एक स्तर पढ़ना | — |
 | PUT / PATCH / POST | `/memberships/admin/tiers/{id}` | स्तर अपडेट करना | — |
 | DELETE | `/memberships/admin/tiers/{id}` | स्तर मिटाना | — |
 | GET | `/memberships/access-rules` | पहुंच के नियमों की सूची, कंटेंट के प्रकार, कंटेंट ID और स्तर से फ़िल्टर हो सकने वाली | — |

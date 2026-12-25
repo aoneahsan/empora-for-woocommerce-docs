@@ -69,12 +69,10 @@ Los registra `InventoryRest` en `rest_api_init` y figuran en el archivo de contr
 | DELETE | `/inventory/locations/{id}` | Borrar una ubicación. | `id` |
 | GET | `/inventory/logs` | Registro de auditoría; acepta `product_id`, `location_id`, `change_type`, `start_date`, `end_date`, `limit`, `offset`. | – |
 | POST | `/inventory/sync` | Ejecutar ahora la sincronización de existencias. | – |
-| GET | `/inventory/low-stock` | Productos con stock igual o inferior a un umbral; acepta `threshold`, `limit`. | – |
+| GET | `/inventory/low-stock` | Productos con stock igual o inferior a un umbral; acepta `page`, `per_page`. | – |
 | POST | `/inventory/products/{product_id}/adjust` | Ajustar el stock; acepta `reason` y `location_id`. | `product_id`, `quantity` |
-| GET | `/inventory/products/{product_id}/history` | Historial de stock de un producto; acepta `limit`. | `product_id` |
-| GET | `/inventory/transfers` | Listar las transferencias; acepta `status`, `limit`, `offset`. | – |
+| GET | `/inventory/transfers` | Listar las transferencias; acepta `status`, `page`, `per_page`. | – |
 | POST | `/inventory/transfers` | Crear una transferencia; acepta `notes`. | `from_location_id`, `to_location_id`, `product_id`, `quantity` |
-| GET | `/inventory/transfers/{id}` | Leer una transferencia. | `id` |
 | POST | `/inventory/transfers/{id}/ship` | Pasar una transferencia a en tránsito. | `id` |
 | POST | `/inventory/transfers/{id}/complete` | Completar una transferencia. | `id` |
 | POST | `/inventory/transfers/{id}/cancel` | Cancelar una transferencia; acepta `reason`. | `id` |

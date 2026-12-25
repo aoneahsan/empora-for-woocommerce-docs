@@ -39,7 +39,6 @@ Stockés dans la ligne d’option groupée `aiowc_up_settings` ; les anciennes
 | `enable_order_bumps` | `true` | Enregistre le gestionnaire des offres complémentaires au paiement. |
 | `enable_post_purchase` | `true` | Enregistre le gestionnaire de la page de remerciement. |
 | `enable_fbt` | `true` | Enregistre le gestionnaire « Souvent achetés ensemble ». |
-| `fbt_algorithm` | `manual` | Enregistré et renvoyé par la route des réglages ; les suggestions viennent des offres correspondantes. |
 | `default_discount_type` | `percentage` | Le type de remise avec lequel démarre une nouvelle offre. |
 | `ab_test_min_sample` | `100` | Le nombre d’affichages dont une variante a besoin avant qu’un test A/B puisse être tranché. |
 
@@ -72,7 +71,6 @@ Toutes les routes sont dans `aiowc/v1`, exigent `manage_woocommerce` (plus un no
 | --- | --- | --- | --- |
 | GET | `/upsells/offers` | Les offres, paginées ; filtres `type` et `status`, plus `page` et `per_page`. | – |
 | POST | `/upsells/offers` | Crée une offre. | – |
-| GET | `/upsells/offers/{id}` | Lit une offre. | – |
 | PUT / PATCH / POST | `/upsells/offers/{id}` | Met à jour une offre. | – |
 | DELETE | `/upsells/offers/{id}` | Supprime une offre. | – |
 | GET | `/upsells/ab-tests` | Liste les tests A/B. | – |

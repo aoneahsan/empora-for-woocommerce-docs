@@ -126,8 +126,6 @@ format: md
 | मेथड | पाथ | काम | अनुमति | ज़रूरी आर्गुमेंट |
 | --- | --- | --- | --- | --- |
 | GET | `/rentals` | सभी किराए। | `manage_woocommerce` | – |
-| GET | `/rentals/{id}` | एक किराया। | `manage_woocommerce` | `id` |
-| PATCH / PUT / POST | `/rentals/{id}` | किराया अपडेट करना। | `manage_woocommerce` | `id` |
 | POST | `/rentals/{id}/return` | वापसी दर्ज करना। | `manage_woocommerce` | `id`, `return_date` |
 | POST | `/rentals/{id}/cancel` | किराया रद्द करना। | `manage_woocommerce` | `id` |
 | POST | `/rentals/quote` | चुनी गई तारीखों का किराया निकालना; सार्वजनिक, अनुरोधों की सीमा के साथ। | सार्वजनिक, अनुरोधों की सीमा के साथ | `product_id`, `start`, `end`, `period` |

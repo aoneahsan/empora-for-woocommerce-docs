@@ -87,7 +87,6 @@ format: md
 | --- | --- | --- | --- |
 | GET | `/memberships` | ممبرشپس کی فہرست، حالت اور صارف کے فلٹر کے ساتھ، صفحہ وار | — |
 | POST | `/memberships` | ممبرشپ بنائیں | `user_id`, `tier_id` |
-| GET | `/memberships/{id}` | ایک ممبرشپ پڑھیں | — |
 | PUT / PATCH / POST | `/memberships/{id}` | ممبرشپ بدلیں | — |
 | DELETE | `/memberships/{id}` | ممبرشپ حذف کریں | — |
 | POST | `/memberships/{id}/{action}` | مرحلے کا عمل؛ `action` ان میں سے ایک ہے: `activate`، `pause`، `resume`، `cancel` | — |
@@ -101,7 +100,6 @@ format: md
 | --- | --- | --- | --- |
 | GET | `/memberships/admin/tiers` | تمام درجوں کی فہرست | — |
 | POST | `/memberships/admin/tiers` | درجہ بنائیں | — |
-| GET | `/memberships/admin/tiers/{id}` | درجہ پڑھیں | — |
 | PUT / PATCH / POST | `/memberships/admin/tiers/{id}` | درجہ بدلیں | — |
 | DELETE | `/memberships/admin/tiers/{id}` | درجہ حذف کریں | — |
 | GET | `/memberships/access-rules` | رسائی کے قواعد کی فہرست، مواد کی قسم، مواد کی ID اور درجے کے فلٹر کے ساتھ | — |

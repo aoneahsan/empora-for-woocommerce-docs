@@ -95,7 +95,6 @@ format: md
 | --- | --- | --- | --- |
 | GET | ⁦`/memberships`⁩ | سرد العضويات، مع التصفية بالحالة والمستخدم، والتقسيم على صفحات | — |
 | POST | ⁦`/memberships`⁩ | إنشاء عضوية | `user_id` و`tier_id` |
-| GET | ⁦`/memberships/{id}`⁩ | قراءة عضوية واحدة | — |
 | PUT / PATCH / POST | ⁦`/memberships/{id}`⁩ | تحديث عضوية | — |
 | DELETE | ⁦`/memberships/{id}`⁩ | حذف عضوية | — |
 | POST | ⁦`/memberships/{id}/{action}`⁩ | إجراء من إجراءات دورة الحياة؛ و`action` واحد من `activate` أو `pause` أو `resume` أو `cancel` | — |
@@ -109,7 +108,6 @@ format: md
 | --- | --- | --- | --- |
 | GET | ⁦`/memberships/admin/tiers`⁩ | سرد كل المستويات | — |
 | POST | ⁦`/memberships/admin/tiers`⁩ | إنشاء مستوى | — |
-| GET | ⁦`/memberships/admin/tiers/{id}`⁩ | قراءة مستوى | — |
 | PUT / PATCH / POST | ⁦`/memberships/admin/tiers/{id}`⁩ | تحديث مستوى | — |
 | DELETE | ⁦`/memberships/admin/tiers/{id}`⁩ | حذف مستوى | — |
 | GET | ⁦`/memberships/access-rules`⁩ | سرد قواعد الوصول، مع التصفية بنوع المحتوى ومعرّفه والمستوى | — |

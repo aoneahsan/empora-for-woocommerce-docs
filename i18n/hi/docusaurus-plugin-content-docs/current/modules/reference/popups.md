@@ -75,7 +75,6 @@ format: md
 | --- | --- | --- | --- |
 | GET | `/popups` | पॉपअप की सूची, `status` और `popup_type` से फ़िल्टर हो सकने वाली, पेजों में बंटी | — |
 | POST | `/popups` | पॉपअप बनाना | — |
-| GET | `/popups/{id}` | एक पॉपअप पढ़ना | `id` |
 | PUT / PATCH / POST | `/popups/{id}` | पॉपअप अपडेट करना | `id` |
 | DELETE | `/popups/{id}` | पॉपअप मिटाना | `id` |
 | POST | `/popups/{id}/ab-test` | A/B रूप जोड़ना | `id`, `variant_name` |

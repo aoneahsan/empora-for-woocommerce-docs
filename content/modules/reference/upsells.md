@@ -39,7 +39,6 @@ Stored in the bundled option row `aiowc_up_settings`; legacy per-key options `ai
 | `enable_order_bumps`    | `true`       | Register the checkout order-bump handler.                                           |
 | `enable_post_purchase`  | `true`       | Register the thank-you-page handler.                                                |
 | `enable_fbt`            | `true`       | Register the frequently-bought-together handler.                                    |
-| `fbt_algorithm`         | `manual`     | Recorded and returned by the settings route; suggestions come from matching offers. |
 | `default_discount_type` | `percentage` | The discount type a new offer starts with.                                          |
 | `ab_test_min_sample`    | `100`        | Impressions a variant needs before an A/B test may be settled.                      |
 
@@ -72,7 +71,6 @@ All routes are on `aiowc/v1`, require `manage_woocommerce` — plus a REST nonce
 | ------------------ | ------------------------ | -------------------------------------------------------------------------- | ------------- |
 | GET                | `/upsells/offers`        | Paginated offers; filters `type` and `status`, plus `page` and `per_page`. | –             |
 | POST               | `/upsells/offers`        | Create an offer.                                                           | –             |
-| GET                | `/upsells/offers/{id}`   | Read one offer.                                                            | –             |
 | PUT / PATCH / POST | `/upsells/offers/{id}`   | Update an offer.                                                           | –             |
 | DELETE             | `/upsells/offers/{id}`   | Delete an offer.                                                           | –             |
 | GET                | `/upsells/ab-tests`      | List A/B tests.                                                            | –             |

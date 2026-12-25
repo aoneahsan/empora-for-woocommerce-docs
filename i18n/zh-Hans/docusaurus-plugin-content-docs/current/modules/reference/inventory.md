@@ -63,12 +63,10 @@ format: md
 | DELETE | `/inventory/locations/{id}` | 删除一个地点。 | `id` |
 | GET | `/inventory/logs` | 审计日志；接受 `product_id`、`location_id`、`change_type`、`start_date`、`end_date`、`limit`、`offset`。 | – |
 | POST | `/inventory/sync` | 立即运行库存同步。 | – |
-| GET | `/inventory/low-stock` | 库存等于或低于某个阈值的商品；接受 `threshold`、`limit`。 | – |
+| GET | `/inventory/low-stock` | 库存等于或低于某个阈值的商品；接受 `page`、`per_page`。 | – |
 | POST | `/inventory/products/{product_id}/adjust` | 调整库存；接受 `reason` 和 `location_id`。 | `product_id`、`quantity` |
-| GET | `/inventory/products/{product_id}/history` | 单个商品的库存历史；接受 `limit`。 | `product_id` |
-| GET | `/inventory/transfers` | 列出调拨；接受 `status`、`limit`、`offset`。 | – |
+| GET | `/inventory/transfers` | 列出调拨；接受 `status`、`page`、`per_page`。 | – |
 | POST | `/inventory/transfers` | 创建一笔调拨；接受 `notes`。 | `from_location_id`、`to_location_id`、`product_id`、`quantity` |
-| GET | `/inventory/transfers/{id}` | 读取一笔调拨。 | `id` |
 | POST | `/inventory/transfers/{id}/ship` | 把调拨转为运输中。 | `id` |
 | POST | `/inventory/transfers/{id}/complete` | 完成一笔调拨。 | `id` |
 | POST | `/inventory/transfers/{id}/cancel` | 取消一笔调拨；接受 `reason`。 | `id` |

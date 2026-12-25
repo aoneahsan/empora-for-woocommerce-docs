@@ -89,7 +89,6 @@ Permission: manage.
 | ------------------ | ------------------------ | --------------------------------------------------------------- | -------------------- |
 | GET                | `/popups`                | List popups, filterable by `status` and `popup_type`, paginated | —                    |
 | POST               | `/popups`                | Create a popup                                                  | —                    |
-| GET                | `/popups/{id}`           | Read one popup                                                  | `id`                 |
 | PUT / PATCH / POST | `/popups/{id}`           | Update a popup                                                  | `id`                 |
 | DELETE             | `/popups/{id}`           | Delete a popup                                                  | `id`                 |
 | POST               | `/popups/{id}/ab-test`   | Add an A/B variant                                              | `id`, `variant_name` |

@@ -65,7 +65,6 @@ Todas as rotas ficam em `aiowc/v1` e respondem com o envelope `{ success, data, 
 
 | Método | Caminho | Finalidade | Argumentos obrigatórios |
 | --- | --- | --- | --- |
-| GET | `/wholesale/roles` | Lista as funções. | – |
 | POST | `/wholesale/roles` | Cria uma função; aceita `discount_type`, `discount_value`, `min_order_amount`, `tax_exempt`. | `role_key`, `name` |
 | PUT / PATCH / POST | `/wholesale/roles/{id}` | Atualiza uma função. | `id` |
 | DELETE | `/wholesale/roles/{id}` | Exclui uma função. | `id` |
@@ -92,7 +91,6 @@ Todas as rotas ficam em `aiowc/v1` e respondem com o envelope `{ success, data, 
 | POST | `/wholesale/registrations/{user_id}/approve` | Aprova um pedido de cadastro e atribui a função pedida. | `manage_woocommerce` | `user_id` |
 | POST | `/wholesale/registrations/{user_id}/reject` | Recusa um pedido, com um `reason` opcional. | `manage_woocommerce` | `user_id` |
 | GET | `/wholesale/overview` | As contagens para a visão geral do administrador. | `manage_woocommerce` | – |
-| GET | `/wholesale/settings` | Lê as configurações acima. | `manage_woocommerce` | – |
 | PUT / PATCH / POST | `/wholesale/settings` | Atualiza as configurações acima. | `manage_woocommerce` | – |
 
 ## Integração com o WooCommerce {#woocommerce-integration}
@@ -142,8 +140,3 @@ Os dados do pedido de cadastro, a função pedida, a situação da aprovação e
 ## Verificação de saúde {#health-check}
 
 O módulo informa um aviso quando as tabelas dele estão faltando ou o WooCommerce está inativo. Fora isso, informa que está funcionando normalmente.
-
-## Limitações conhecidas {#known-gaps}
-
-- Não há tela para definir o preço de atacado de um produto, então os preços precisam ser enviados direto para `/wholesale/prices`.
-- `rule_type` é um texto livre na tabela, e a rota de criação aceita qualquer valor, mas o cálculo de preço só procura `category_discount`. Uma regra de qualquer outro tipo é gravada e nunca consultada.

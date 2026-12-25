@@ -88,7 +88,6 @@ Permiso: administrar.
 | --- | --- | --- | --- |
 | GET | `/popups` | Listar las ventanas emergentes, con filtro por `status` y `popup_type`, paginadas | — |
 | POST | `/popups` | Crear una ventana emergente | — |
-| GET | `/popups/{id}` | Leer una ventana emergente | `id` |
 | PUT / PATCH / POST | `/popups/{id}` | Actualizar una ventana emergente | `id` |
 | DELETE | `/popups/{id}` | Borrar una ventana emergente | `id` |
 | POST | `/popups/{id}/ab-test` | Agregar una variante A/B | `id`, `variant_name` |

@@ -126,8 +126,6 @@ format: md
 | میتھڈ | راستہ | مقصد | اجازت | لازمی آرگومنٹس |
 | --- | --- | --- | --- | --- |
 | GET | `/rentals` | تمام کرائے۔ | `manage_woocommerce` | – |
-| GET | `/rentals/{id}` | ایک کرایہ۔ | `manage_woocommerce` | `id` |
-| PATCH / PUT / POST | `/rentals/{id}` | کرایہ بدلیں۔ | `manage_woocommerce` | `id` |
 | POST | `/rentals/{id}/return` | واپسی درج کریں۔ | `manage_woocommerce` | `id`, `return_date` |
 | POST | `/rentals/{id}/cancel` | کرایہ منسوخ کریں۔ | `manage_woocommerce` | `id` |
 | POST | `/rentals/quote` | چنی ہوئی تاریخوں کے لیے کرائے کی قیمت نکالیں؛ عوامی اور ریٹ لمٹ والا۔ | عوامی، ریٹ لمٹ کے ساتھ | `product_id`, `start`, `end`, `period` |

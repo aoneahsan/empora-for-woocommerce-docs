@@ -75,7 +75,6 @@ format: md
 | --- | --- | --- | --- |
 | GET | `/popups` | پاپ اپس کی فہرست، `status` اور `popup_type` کے فلٹر کے ساتھ، صفحہ وار | — |
 | POST | `/popups` | پاپ اپ بنائیں | — |
-| GET | `/popups/{id}` | ایک پاپ اپ پڑھیں | `id` |
 | PUT / PATCH / POST | `/popups/{id}` | پاپ اپ بدلیں | `id` |
 | DELETE | `/popups/{id}` | پاپ اپ حذف کریں | `id` |
 | POST | `/popups/{id}/ab-test` | A/B روپ شامل کریں | `id`, `variant_name` |

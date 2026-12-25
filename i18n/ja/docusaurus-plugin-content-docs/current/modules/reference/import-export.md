@@ -59,7 +59,6 @@ format: md
 | --- | --- | --- |
 | `default_format` | `csv` | 最初に選ばれている形式。 |
 | `batch_size` | `50` | 1回に処理する行数。ジョブと処理ルートの両方で使われます。 |
-| `enable_scheduled_imports` | `false` | 保存されるだけのフラグです。このリリースには、これを読み取る定期取り込みの処理はありません。 |
 | `import_images` | `true` | 取り込み時に商品画像を取得するかどうか。 |
 | `update_existing` | `true` | 一致する商品を、飛ばさずに更新するかどうか。 |
 | `export_fields` | `id`、`name`、`sku`、`regular_price`、`sale_price`、`stock_quantity`、`categories` | 既定で書き出しに含める項目。 |

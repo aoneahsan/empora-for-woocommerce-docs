@@ -59,7 +59,6 @@ format: md
 | --- | --- | --- |
 | `default_format` | `csv` | 首先提供的格式。 |
 | `batch_size` | `50` | 每批处理的行数，任务和处理路由都使用它。 |
-| `enable_scheduled_imports` | `false` | 存储的标记。在这个版本中，没有任何定时导入路径读取它。 |
 | `import_images` | `true` | 导入时是否获取商品图片。 |
 | `update_existing` | `true` | 遇到匹配的商品时是否更新它，而不是跳过。 |
 | `export_fields` | `id`, `name`, `sku`, `regular_price`, `sale_price`, `stock_quantity`, `categories` | 导出时默认包含的字段。 |

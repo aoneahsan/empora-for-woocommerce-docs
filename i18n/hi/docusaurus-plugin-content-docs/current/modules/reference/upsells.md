@@ -39,7 +39,6 @@ format: md
 | `enable_order_bumps` | `true` | चेकआउट के ऑर्डर बंप का हैंडलर रजिस्टर करना। |
 | `enable_post_purchase` | `true` | धन्यवाद पेज का हैंडलर रजिस्टर करना। |
 | `enable_fbt` | `true` | अक्सर साथ खरीदे गए का हैंडलर रजिस्टर करना। |
-| `fbt_algorithm` | `manual` | दर्ज होता है और सेटिंग्स का रूट इसे लौटाता है; सुझाव मेल खाने वाली पेशकश से आते हैं। |
 | `default_discount_type` | `percentage` | नई पेशकश किस छूट प्रकार से शुरू होती है। |
 | `ab_test_min_sample` | `100` | A/B टेस्ट का फ़ैसला होने से पहले हर विकल्प को कितनी बार दिखना चाहिए। |
 
@@ -72,7 +71,6 @@ format: md
 | --- | --- | --- | --- |
 | GET | `/upsells/offers` | पेजों में बंटी पेशकश; फ़िल्टर `type` और `status`, साथ में `page` और `per_page`। | – |
 | POST | `/upsells/offers` | पेशकश बनाना। | – |
-| GET | `/upsells/offers/{id}` | एक पेशकश पढ़ना। | – |
 | PUT / PATCH / POST | `/upsells/offers/{id}` | पेशकश अपडेट करना। | – |
 | DELETE | `/upsells/offers/{id}` | पेशकश मिटाना। | – |
 | GET | `/upsells/ab-tests` | A/B टेस्ट की सूची। | – |

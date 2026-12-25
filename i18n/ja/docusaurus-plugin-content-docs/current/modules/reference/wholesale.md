@@ -65,7 +65,6 @@ format: md
 
 | メソッド | パス | 用途 | 必須の引数 |
 | --- | --- | --- | --- |
-| GET | `/wholesale/roles` | 権限グループを一覧表示します。 | – |
 | POST | `/wholesale/roles` | 権限グループを作成します。`discount_type`、`discount_value`、`min_order_amount`、`tax_exempt` を指定できます。 | `role_key`、`name` |
 | PUT / PATCH / POST | `/wholesale/roles/{id}` | 権限グループを更新します。 | `id` |
 | DELETE | `/wholesale/roles/{id}` | 権限グループを削除します。 | `id` |
@@ -92,7 +91,6 @@ format: md
 | POST | `/wholesale/registrations/{user_id}/approve` | 申請を承認し、希望の権限グループを割り当てます。 | `manage_woocommerce` | `user_id` |
 | POST | `/wholesale/registrations/{user_id}/reject` | 申請を却下します。`reason` は任意です。 | `manage_woocommerce` | `user_id` |
 | GET | `/wholesale/overview` | 管理者用の概要の件数。 | `manage_woocommerce` | – |
-| GET | `/wholesale/settings` | 上記の設定を読み取ります。 | `manage_woocommerce` | – |
 | PUT / PATCH / POST | `/wholesale/settings` | 上記の設定を更新します。 | `manage_woocommerce` | – |
 
 ## WooCommerce との連携 {#woocommerce-integration}
@@ -142,8 +140,3 @@ format: md
 ## ヘルスチェック {#health-check}
 
 テーブルが見つからない場合、または WooCommerce が有効でない場合は警告を報告し、それ以外の場合は正常に動作していると報告します。
-
-## 既知の制限 {#known-gaps}
-
-- 商品の卸売価格を設定する画面はないため、価格は `/wholesale/prices` に直接送信する必要があります。
-- テーブルの `rule_type` は自由な文字列で、作成のルートはどんな値も受け付けますが、価格の計算で使われるのは `category_discount` だけです。それ以外の種類のルールは、保存されても使われません。

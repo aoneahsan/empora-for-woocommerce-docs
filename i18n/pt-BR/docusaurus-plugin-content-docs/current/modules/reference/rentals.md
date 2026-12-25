@@ -126,8 +126,6 @@ Todas as rotas ficam em `aiowc/v1` e respondem com o envelope `{ success, data, 
 | Método | Caminho | Finalidade | Permissão | Argumentos obrigatórios |
 | --- | --- | --- | --- | --- |
 | GET | `/rentals` | Todos os aluguéis. | `manage_woocommerce` | – |
-| GET | `/rentals/{id}` | Um aluguel. | `manage_woocommerce` | `id` |
-| PATCH / PUT / POST | `/rentals/{id}` | Atualiza um aluguel. | `manage_woocommerce` | `id` |
 | POST | `/rentals/{id}/return` | Registra a devolução. | `manage_woocommerce` | `id`, `return_date` |
 | POST | `/rentals/{id}/cancel` | Cancela um aluguel. | `manage_woocommerce` | `id` |
 | POST | `/rentals/quote` | Calcula o preço de um aluguel para as datas escolhidas; pública e com limite de requisições. | Pública, com limite de requisições | `product_id`, `start`, `end`, `period` |

@@ -59,7 +59,6 @@ Se guardan en la fila de opciones `aiowc_ie_settings`.
 | --- | --- | --- |
 | `default_format` | `csv` | El formato que se ofrece primero. |
 | `batch_size` | `50` | Filas procesadas por lote, tanto por la tarea como por la ruta de procesamiento. |
-| `enable_scheduled_imports` | `false` | Indicador guardado. En esta versión, ninguna vía de importación programada lo lee. |
 | `import_images` | `true` | Si una importación descarga las imágenes de los productos. |
 | `update_existing` | `true` | Si un producto que coincide se actualiza en lugar de omitirse. |
 | `export_fields` | `id`, `name`, `sku`, `regular_price`, `sale_price`, `stock_quantity`, `categories` | Los campos que incluye una exportación de forma predeterminada. |

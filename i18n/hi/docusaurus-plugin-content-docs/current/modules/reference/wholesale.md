@@ -65,7 +65,6 @@ format: md
 
 | मेथड | पाथ | काम | ज़रूरी आर्गुमेंट |
 | --- | --- | --- | --- |
-| GET | `/wholesale/roles` | भूमिकाओं की सूची। | – |
 | POST | `/wholesale/roles` | भूमिका बनाना; `discount_type`, `discount_value`, `min_order_amount`, `tax_exempt` स्वीकार करता है। | `role_key`, `name` |
 | PUT / PATCH / POST | `/wholesale/roles/{id}` | भूमिका अपडेट करना। | `id` |
 | DELETE | `/wholesale/roles/{id}` | भूमिका मिटाना। | `id` |
@@ -92,7 +91,6 @@ format: md
 | POST | `/wholesale/registrations/{user_id}/approve` | आवेदन मंज़ूर करना और मांगी गई भूमिका देना। | `manage_woocommerce` | `user_id` |
 | POST | `/wholesale/registrations/{user_id}/reject` | आवेदन नामंज़ूर करना, चाहें तो `reason` के साथ। | `manage_woocommerce` | `user_id` |
 | GET | `/wholesale/overview` | एडमिनिस्ट्रेटर के ओवरव्यू की गिनतियां। | `manage_woocommerce` | – |
-| GET | `/wholesale/settings` | ऊपर की सेटिंग्स पढ़ना। | `manage_woocommerce` | – |
 | PUT / PATCH / POST | `/wholesale/settings` | ऊपर की सेटिंग्स अपडेट करना। | `manage_woocommerce` | – |
 
 ## WooCommerce से जुड़ाव {#woocommerce-integration}
@@ -142,8 +140,3 @@ format: md
 ## हेल्थ जांच {#health-check}
 
 टेबल न मिलने पर या WooCommerce सक्रिय न होने पर मॉड्यूल चेतावनी देता है। नहीं तो वह बताता है कि सामान्य रूप से काम कर रहा है।
-
-## मौजूदा कमियां {#known-gaps}
-
-- किसी प्रोडक्ट की होलसेल कीमत तय करने की कोई स्क्रीन नहीं है, इसलिए कीमतें सीधे `/wholesale/prices` पर भेजनी पड़ती हैं।
-- `rule_type` टेबल में खुला टेक्स्ट है और बनाने वाला रूट कोई भी मान ले लेता है, लेकिन कीमत तय करने वाला हिस्सा सिर्फ़ `category_discount` ढूंढता है। किसी और प्रकार का नियम सहेजा जाता है और कभी देखा नहीं जाता।

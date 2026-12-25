@@ -65,7 +65,6 @@ Todas las rutas están en `aiowc/v1` y responden con la estructura `{ success, d
 
 | Método | Ruta | Propósito | Argumentos obligatorios |
 | --- | --- | --- | --- |
-| GET | `/wholesale/roles` | Listar los roles. | – |
 | POST | `/wholesale/roles` | Crear un rol; acepta `discount_type`, `discount_value`, `min_order_amount`, `tax_exempt`. | `role_key`, `name` |
 | PUT / PATCH / POST | `/wholesale/roles/{id}` | Actualizar un rol. | `id` |
 | DELETE | `/wholesale/roles/{id}` | Borrar un rol. | `id` |
@@ -92,7 +91,6 @@ Todas las rutas están en `aiowc/v1` y responden con la estructura `{ success, d
 | POST | `/wholesale/registrations/{user_id}/approve` | Aprobar una solicitud y asignar el rol solicitado. | `manage_woocommerce` | `user_id` |
 | POST | `/wholesale/registrations/{user_id}/reject` | Rechazar una, con un `reason` opcional. | `manage_woocommerce` | `user_id` |
 | GET | `/wholesale/overview` | Totales para el resumen del administrador. | `manage_woocommerce` | – |
-| GET | `/wholesale/settings` | Leer los ajustes de arriba. | `manage_woocommerce` | – |
 | PUT / PATCH / POST | `/wholesale/settings` | Actualizar los ajustes de arriba. | `manage_woocommerce` | – |
 
 ## Integración con WooCommerce {#woocommerce-integration}
@@ -142,8 +140,3 @@ Los datos de la solicitud, el rol solicitado, el estado de aprobación y el moti
 ## Comprobación de estado {#health-check}
 
 El módulo indica una advertencia cuando faltan sus tablas o WooCommerce está inactivo. En los demás casos, indica que funciona con normalidad.
-
-## Limitaciones conocidas {#known-gaps}
-
-- No hay pantalla para fijar el precio mayorista de un producto, así que los precios se tienen que enviar directamente a `/wholesale/prices`.
-- `rule_type` es una cadena libre en la tabla y la ruta de creación acepta cualquier valor, pero la lógica que resuelve el precio solo busca `category_discount`. Una regla de cualquier otro tipo se guarda y nunca se consulta.

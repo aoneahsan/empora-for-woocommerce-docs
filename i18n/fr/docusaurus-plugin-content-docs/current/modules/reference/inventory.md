@@ -63,12 +63,10 @@ Enregistrées par `InventoryRest` sur `rest_api_init` et répertoriées dans le 
 | DELETE | `/inventory/locations/{id}` | Supprime un emplacement. | `id` |
 | GET | `/inventory/logs` | Le journal d’audit ; accepte `product_id`, `location_id`, `change_type`, `start_date`, `end_date`, `limit`, `offset`. | – |
 | POST | `/inventory/sync` | Lance maintenant la synchronisation du stock. | – |
-| GET | `/inventory/low-stock` | Les produits à un seuil donné ou en dessous ; accepte `threshold`, `limit`. | – |
+| GET | `/inventory/low-stock` | Les produits à un seuil donné ou en dessous ; accepte `page`, `per_page`. | – |
 | POST | `/inventory/products/{product_id}/adjust` | Ajuste le stock ; accepte `reason` et `location_id`. | `product_id`, `quantity` |
-| GET | `/inventory/products/{product_id}/history` | L’historique de stock d’un produit ; accepte `limit`. | `product_id` |
-| GET | `/inventory/transfers` | Liste les transferts ; accepte `status`, `limit`, `offset`. | – |
+| GET | `/inventory/transfers` | Liste les transferts ; accepte `status`, `page`, `per_page`. | – |
 | POST | `/inventory/transfers` | Crée un transfert ; accepte `notes`. | `from_location_id`, `to_location_id`, `product_id`, `quantity` |
-| GET | `/inventory/transfers/{id}` | Lit un transfert. | `id` |
 | POST | `/inventory/transfers/{id}/ship` | Fait passer un transfert en transit. | `id` |
 | POST | `/inventory/transfers/{id}/complete` | Termine un transfert. | `id` |
 | POST | `/inventory/transfers/{id}/cancel` | Annule un transfert ; accepte `reason`. | `id` |

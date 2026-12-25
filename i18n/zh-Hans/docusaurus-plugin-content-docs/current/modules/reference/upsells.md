@@ -39,7 +39,6 @@ format: md
 | `enable_order_bumps` | `true` | 注册结账加购处理程序。 |
 | `enable_post_purchase` | `true` | 注册感谢页面处理程序。 |
 | `enable_fbt` | `true` | 注册“经常一起购买”处理程序。 |
-| `fbt_algorithm` | `manual` | 由设置路由记录并返回；建议的商品来自匹配的推荐。 |
 | `default_discount_type` | `percentage` | 新推荐默认使用的折扣类型。 |
 | `ab_test_min_sample` | `100` | 每个变体至少需要多少次展示，A/B 测试才能判定结果。 |
 
@@ -72,7 +71,6 @@ format: md
 | --- | --- | --- | --- |
 | GET | `/upsells/offers` | 分页列出推荐；可按 `type` 和 `status` 筛选，另可传入 `page` 和 `per_page`。 | – |
 | POST | `/upsells/offers` | 创建推荐。 | – |
-| GET | `/upsells/offers/{id}` | 读取一个推荐。 | – |
 | PUT / PATCH / POST | `/upsells/offers/{id}` | 更新推荐。 | – |
 | DELETE | `/upsells/offers/{id}` | 删除推荐。 | – |
 | GET | `/upsells/ab-tests` | 列出 A/B 测试。 | – |

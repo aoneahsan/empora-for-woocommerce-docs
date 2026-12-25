@@ -65,7 +65,6 @@ format: md
 
 | الطريقة | المسار | الغرض | الوسائط المطلوبة |
 | --- | --- | --- | --- |
-| GET | ⁦`/wholesale/roles`⁩ | سرد الأدوار. | – |
 | POST | ⁦`/wholesale/roles`⁩ | إنشاء دور؛ ويقبل `discount_type` و`discount_value` و`min_order_amount` و`tax_exempt`. | `role_key` و`name` |
 | PUT / PATCH / POST | ⁦`/wholesale/roles/{id}`⁩ | تحديث دور. | `id` |
 | DELETE | ⁦`/wholesale/roles/{id}`⁩ | حذف دور. | `id` |
@@ -92,7 +91,6 @@ format: md
 | POST | ⁦`/wholesale/registrations/{user_id}/approve`⁩ | اعتماد طلب وإسناد الدور المطلوب. | `manage_woocommerce` | `user_id` |
 | POST | ⁦`/wholesale/registrations/{user_id}/reject`⁩ | رفض طلب، مع `reason` اختياري. | `manage_woocommerce` | `user_id` |
 | GET | ⁦`/wholesale/overview`⁩ | أعداد لنظرة عامة يطّلع عليها المسؤول. | `manage_woocommerce` | – |
-| GET | ⁦`/wholesale/settings`⁩ | قراءة الإعدادات أعلاه. | `manage_woocommerce` | – |
 | PUT / PATCH / POST | ⁦`/wholesale/settings`⁩ | تحديث الإعدادات أعلاه. | `manage_woocommerce` | – |
 
 ## التكامل مع WooCommerce {#woocommerce-integration}
@@ -142,8 +140,3 @@ format: md
 ## فحص الحالة {#health-check}
 
 تُبلغ الوحدة بتحذير إذا كانت جداولها مفقودة أو كان WooCommerce غير نشط. وفي غير ذلك تُبلغ بأنها تعمل بشكل طبيعي.
-
-## ثغرات معروفة {#known-gaps}
-
-- لا توجد شاشة لضبط سعر الجملة لمنتج، فيجب إرسال الأسعار إلى ⁦`/wholesale/prices`⁩ مباشرةً.
-- الحقل `rule_type` نص حر في الجدول، ويقبل مسار الإنشاء أي قيمة، لكن أداة تحديد السعر لا تبحث إلا عن `category_discount`. والقاعدة من أي نوع آخر تُحفظ ولا يُرجع إليها أبدًا.

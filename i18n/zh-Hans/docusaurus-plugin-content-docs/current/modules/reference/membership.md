@@ -87,7 +87,6 @@ format: md
 | --- | --- | --- | --- |
 | GET | `/memberships` | 列出会员资格，可按状态和用户筛选，支持分页 | — |
 | POST | `/memberships` | 创建一条会员资格 | `user_id`、`tier_id` |
-| GET | `/memberships/{id}` | 读取一条会员资格 | — |
 | PUT / PATCH / POST | `/memberships/{id}` | 更新一条会员资格 | — |
 | DELETE | `/memberships/{id}` | 删除一条会员资格 | — |
 | POST | `/memberships/{id}/{action}` | 生命周期操作；`action` 为 `activate`、`pause`、`resume`、`cancel` 之一 | — |
@@ -101,7 +100,6 @@ format: md
 | --- | --- | --- | --- |
 | GET | `/memberships/admin/tiers` | 列出所有等级 | — |
 | POST | `/memberships/admin/tiers` | 创建一个等级 | — |
-| GET | `/memberships/admin/tiers/{id}` | 读取一个等级 | — |
 | PUT / PATCH / POST | `/memberships/admin/tiers/{id}` | 更新一个等级 | — |
 | DELETE | `/memberships/admin/tiers/{id}` | 删除一个等级 | — |
 | GET | `/memberships/access-rules` | 列出访问规则，可按内容类型、内容 ID 和等级筛选 | — |

@@ -63,12 +63,10 @@ format: md
 | DELETE | `/inventory/locations/{id}` | 拠点を削除します。 | `id` |
 | GET | `/inventory/logs` | 監査ログ。`product_id`、`location_id`、`change_type`、`start_date`、`end_date`、`limit`、`offset` を指定できます。 | – |
 | POST | `/inventory/sync` | 在庫の同期を今すぐ実行します。 | – |
-| GET | `/inventory/low-stock` | 在庫がしきい値以下の商品。`threshold`、`limit` を指定できます。 | – |
+| GET | `/inventory/low-stock` | 在庫がしきい値以下の商品。`page`、`per_page` を指定できます。 | – |
 | POST | `/inventory/products/{product_id}/adjust` | 在庫を調整します。`reason` と `location_id` を指定できます。 | `product_id`、`quantity` |
-| GET | `/inventory/products/{product_id}/history` | 1つの商品の在庫履歴。`limit` を指定できます。 | `product_id` |
-| GET | `/inventory/transfers` | 在庫移動の一覧を取得します。`status`、`limit`、`offset` を指定できます。 | – |
+| GET | `/inventory/transfers` | 在庫移動の一覧を取得します。`status`、`page`、`per_page` を指定できます。 | – |
 | POST | `/inventory/transfers` | 在庫移動を作成します。`notes` を指定できます。 | `from_location_id`、`to_location_id`、`product_id`、`quantity` |
-| GET | `/inventory/transfers/{id}` | 在庫移動を取得します。 | `id` |
 | POST | `/inventory/transfers/{id}/ship` | 在庫移動を移動中にします。 | `id` |
 | POST | `/inventory/transfers/{id}/complete` | 在庫移動を完了します。 | `id` |
 | POST | `/inventory/transfers/{id}/cancel` | 在庫移動をキャンセルします。`reason` を指定できます。 | `id` |

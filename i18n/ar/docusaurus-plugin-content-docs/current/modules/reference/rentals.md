@@ -126,8 +126,6 @@ format: md
 | الطريقة | المسار | الغرض | الصلاحية | الوسائط المطلوبة |
 | --- | --- | --- | --- | --- |
 | GET | ⁦`/rentals`⁩ | كل الإيجارات. | `manage_woocommerce` | – |
-| GET | ⁦`/rentals/{id}`⁩ | إيجار واحد. | `manage_woocommerce` | `id` |
-| PATCH / PUT / POST | ⁦`/rentals/{id}`⁩ | تحديث إيجار. | `manage_woocommerce` | `id` |
 | POST | ⁦`/rentals/{id}/return`⁩ | تسجيل الإرجاع. | `manage_woocommerce` | `id` و`return_date` |
 | POST | ⁦`/rentals/{id}/cancel`⁩ | إلغاء إيجار. | `manage_woocommerce` | `id` |
 | POST | ⁦`/rentals/quote`⁩ | حساب سعر تأجير للتواريخ المختارة؛ مسار عام محدود المعدل. | عام، محدود المعدل | `product_id`, `start`, `end`, `period` |
