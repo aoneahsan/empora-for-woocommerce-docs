@@ -6,8 +6,8 @@
       "id": "rentparty",
       "name": "Rent Party",
       "main": true,
-      "url": "https://rentparty.aoneahsan.com",
-      "docs": "https://rentparty-docs.aoneahsan.com",
+      "url": "https://playrentparty.com",
+      "docs": "https://docs.playrentparty.com",
       "platforms": [
         "Web",
         "Android"
@@ -49,8 +49,8 @@
       "id": "lifewell",
       "name": "LifeWell",
       "main": true,
-      "url": "https://lifewell.aoneahsan.com",
-      "docs": "https://lifewell-docs.aoneahsan.com",
+      "url": "https://lifewellapp.com",
+      "docs": "https://docs.lifewellapp.com",
       "checked": "2026-12-20",
       "platforms": [
         "Web",
@@ -93,8 +93,8 @@
       "id": "native-update",
       "name": "Native Update",
       "main": true,
-      "url": "https://nativeupdate.aoneahsan.com",
-      "docs": "https://nativeupdate-docs.aoneahsan.com",
+      "url": "https://nativeupdate.com",
+      "docs": "https://docs.nativeupdate.com",
       "platforms": [
         "Paquet npm",
         "Tableau de bord web"
