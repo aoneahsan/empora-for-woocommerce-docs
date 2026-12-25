@@ -59,7 +59,6 @@ format: md
 | --- | --- | --- |
 | `default_format` | `csv` | پہلے پیش کیا جانے والا فارمیٹ۔ |
 | `batch_size` | `50` | ہر گروپ میں کتنی قطاریں، کام اور روٹ دونوں کے لیے۔ |
-| `enable_scheduled_imports` | `false` | محفوظ نشان۔ اس ریلیز میں شیڈول شدہ امپورٹ کا کوئی راستہ اسے نہیں پڑھتا۔ |
 | `import_images` | `true` | امپورٹ پروڈکٹ کی تصاویر لائے یا نہیں۔ |
 | `update_existing` | `true` | ملتی ہوئی پروڈکٹ چھوڑی جائے یا بدلی جائے۔ |
 | `export_fields` | `id`, `name`, `sku`, `regular_price`, `sale_price`, `stock_quantity`, `categories` | وہ خانے جو ایکسپورٹ میں شروع سے شامل ہوں۔ |

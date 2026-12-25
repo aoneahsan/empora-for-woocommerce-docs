@@ -59,7 +59,6 @@ Stored in the option row `aiowc_ie_settings`.
 | -------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
 | `default_format`           | `csv`                                                                              | Format offered first.                                            |
 | `batch_size`               | `50`                                                                               | Rows processed per batch, by both the job and the process route. |
-| `enable_scheduled_imports` | `false`                                                                            | Stored flag. No scheduled-import path reads it in this release.  |
 | `import_images`            | `true`                                                                             | Whether an import fetches product images.                        |
 | `update_existing`          | `true`                                                                             | Whether a matching product is updated rather than skipped.       |
 | `export_fields`            | `id`, `name`, `sku`, `regular_price`, `sale_price`, `stock_quantity`, `categories` | Fields an export includes by default.                            |

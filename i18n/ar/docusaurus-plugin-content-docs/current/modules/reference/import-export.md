@@ -59,7 +59,6 @@ format: md
 | --- | --- | --- |
 | `default_format` | `csv` | الصيغة المعروضة أولًا. |
 | `batch_size` | `50` | عدد الصفوف المعالَجة في كل دفعة، في المهمة وفي مسار المعالجة كليهما. |
-| `enable_scheduled_imports` | `false` | علامة محفوظة. ولا يقرؤها أي مسار للاستيراد المجدول في هذا الإصدار. |
 | `import_images` | `true` | هل يجلب الاستيراد صور المنتجات. |
 | `update_existing` | `true` | هل يُحدَّث المنتج المطابق بدلًا من تخطيه. |
 | `export_fields` | `id`، و`name`، و`sku`، و`regular_price`، و`sale_price`، و`stock_quantity`، و`categories` | الحقول التي يتضمنها التصدير افتراضيًا. |
