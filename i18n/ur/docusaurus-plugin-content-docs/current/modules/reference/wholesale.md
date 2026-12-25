@@ -65,7 +65,6 @@ format: md
 
 | میتھڈ | راستہ | مقصد | لازمی آرگومنٹس |
 | --- | --- | --- | --- |
-| GET | `/wholesale/roles` | کرداروں کی فہرست۔ | – |
 | POST | `/wholesale/roles` | کردار بنائیں؛ `discount_type`، `discount_value`، `min_order_amount`، `tax_exempt` قبول ہیں۔ | `role_key`, `name` |
 | PUT / PATCH / POST | `/wholesale/roles/{id}` | کردار بدلیں۔ | `id` |
 | DELETE | `/wholesale/roles/{id}` | کردار حذف کریں۔ | `id` |
@@ -92,7 +91,6 @@ format: md
 | POST | `/wholesale/registrations/{user_id}/approve` | درخواست منظور کریں اور مانگا گیا کردار دیں۔ | `manage_woocommerce` | `user_id` |
 | POST | `/wholesale/registrations/{user_id}/reject` | ایک کو مسترد کریں، اختیاری `reason` کے ساتھ۔ | `manage_woocommerce` | `user_id` |
 | GET | `/wholesale/overview` | ایڈمن کے جائزے کی گنتیاں۔ | `manage_woocommerce` | – |
-| GET | `/wholesale/settings` | اوپر والی ترتیبات پڑھیں۔ | `manage_woocommerce` | – |
 | PUT / PATCH / POST | `/wholesale/settings` | اوپر والی ترتیبات بدلیں۔ | `manage_woocommerce` | – |
 
 ## WooCommerce کے ساتھ انٹیگریشن {#woocommerce-integration}
@@ -142,8 +140,3 @@ format: md
 ## حالت کی جانچ {#health-check}
 
 ٹیبلز موجود نہ ہوں یا WooCommerce غیر فعال ہو تو ماڈیول انتباہ دیتا ہے۔ ورنہ وہ بتاتا ہے کہ سب معمول کے مطابق کام کر رہا ہے۔
-
-## معلوم کمیاں {#known-gaps}
-
-- پروڈکٹ کی تھوک کی قیمت رکھنے کی اسکرین نہیں، اس لیے قیمتیں سیدھی ⁦`/wholesale/prices`⁩ پر بھیجنی پڑتی ہیں۔
-- `rule_type` ٹیبل میں آزاد متن ہے اور بنانے والا روٹ ہر قدر قبول کرتا ہے، مگر قیمت نکالتے وقت صرف `category_discount` دیکھا جاتا ہے۔ کسی اور قسم کا قاعدہ محفوظ ہوتا ہے مگر کبھی استعمال نہیں ہوتا۔

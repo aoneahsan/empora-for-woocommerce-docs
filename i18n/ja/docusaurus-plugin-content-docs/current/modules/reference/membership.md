@@ -87,7 +87,6 @@ format: md
 | --- | --- | --- | --- |
 | GET | `/memberships` | 会員資格の一覧を取得します。状態とユーザーで絞り込め、ページ分割されます | — |
 | POST | `/memberships` | 会員資格を作成します | `user_id`、`tier_id` |
-| GET | `/memberships/{id}` | 1つの会員資格を取得します | — |
 | PUT / PATCH / POST | `/memberships/{id}` | 会員資格を更新します | — |
 | DELETE | `/memberships/{id}` | 会員資格を削除します | — |
 | POST | `/memberships/{id}/{action}` | ライフサイクルの操作。`action` は `activate`、`pause`、`resume`、`cancel` のいずれかです | — |
@@ -101,7 +100,6 @@ format: md
 | --- | --- | --- | --- |
 | GET | `/memberships/admin/tiers` | すべてのランクの一覧を取得します | — |
 | POST | `/memberships/admin/tiers` | ランクを作成します | — |
-| GET | `/memberships/admin/tiers/{id}` | ランクを取得します | — |
 | PUT / PATCH / POST | `/memberships/admin/tiers/{id}` | ランクを更新します | — |
 | DELETE | `/memberships/admin/tiers/{id}` | ランクを削除します | — |
 | GET | `/memberships/access-rules` | アクセスルールの一覧を取得します。コンテンツの種類、コンテンツ ID、ランクで絞り込めます | — |

@@ -65,7 +65,6 @@ format: md
 
 | Метод | Путь | Назначение | Обязательные аргументы |
 | --- | --- | --- | --- |
-| GET | `/wholesale/roles` | Список ролей. | – |
 | POST | `/wholesale/roles` | Создать роль; принимает `discount_type`, `discount_value`, `min_order_amount`, `tax_exempt`. | `role_key`, `name` |
 | PUT / PATCH / POST | `/wholesale/roles/{id}` | Обновить роль. | `id` |
 | DELETE | `/wholesale/roles/{id}` | Удалить роль. | `id` |
@@ -92,7 +91,6 @@ format: md
 | POST | `/wholesale/registrations/{user_id}/approve` | Одобрить заявку и назначить запрошенную роль. | `manage_woocommerce` | `user_id` |
 | POST | `/wholesale/registrations/{user_id}/reject` | Отклонить заявку; `reason` необязателен. | `manage_woocommerce` | `user_id` |
 | GET | `/wholesale/overview` | Числа для обзора администратора. | `manage_woocommerce` | – |
-| GET | `/wholesale/settings` | Прочитать настройки, описанные выше. | `manage_woocommerce` | – |
 | PUT / PATCH / POST | `/wholesale/settings` | Обновить настройки, описанные выше. | `manage_woocommerce` | – |
 
 ## Интеграция с WooCommerce {#woocommerce-integration}
@@ -142,8 +140,3 @@ format: md
 ## Проверка состояния {#health-check}
 
 Модуль выдаёт предупреждение, когда нет его таблиц или WooCommerce не активен. В остальных случаях он сообщает, что работает нормально.
-
-## Известные ограничения {#known-gaps}
-
-- Экрана, чтобы задать оптовую цену товара, нет, поэтому цены нужно отправлять прямо на `/wholesale/prices`.
-- `rule_type` — произвольная строка в таблице, и маршрут создания принимает любое значение, но расчёт цены ищет только `category_discount`. Правило любого другого типа сохраняется, но никогда не применяется.

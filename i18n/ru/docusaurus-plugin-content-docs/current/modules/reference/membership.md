@@ -87,7 +87,6 @@ format: md
 | --- | --- | --- | --- |
 | GET | `/memberships` | Список членств с фильтром по статусу и пользователю, по страницам | — |
 | POST | `/memberships` | Создать членство | `user_id`, `tier_id` |
-| GET | `/memberships/{id}` | Прочитать одно членство | — |
 | PUT / PATCH / POST | `/memberships/{id}` | Обновить членство | — |
 | DELETE | `/memberships/{id}` | Удалить членство | — |
 | POST | `/memberships/{id}/{action}` | Действие с членством; `action` — одно из `activate`, `pause`, `resume`, `cancel` | — |
@@ -101,7 +100,6 @@ format: md
 | --- | --- | --- | --- |
 | GET | `/memberships/admin/tiers` | Список всех уровней | — |
 | POST | `/memberships/admin/tiers` | Создать уровень | — |
-| GET | `/memberships/admin/tiers/{id}` | Прочитать уровень | — |
 | PUT / PATCH / POST | `/memberships/admin/tiers/{id}` | Обновить уровень | — |
 | DELETE | `/memberships/admin/tiers/{id}` | Удалить уровень | — |
 | GET | `/memberships/access-rules` | Список правил доступа с фильтром по типу материала, идентификатору и уровню | — |

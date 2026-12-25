@@ -98,7 +98,6 @@ callback, aparecen juntos.
 | --- | --- | --- | --- |
 | GET | `/memberships` | Listar las membresías, con filtro por estado y usuario, paginadas | — |
 | POST | `/memberships` | Crear una membresía | `user_id`, `tier_id` |
-| GET | `/memberships/{id}` | Leer una membresía | — |
 | PUT / PATCH / POST | `/memberships/{id}` | Actualizar una membresía | — |
 | DELETE | `/memberships/{id}` | Borrar una membresía | — |
 | POST | `/memberships/{id}/{action}` | Acción del ciclo de vida; `action` es `activate`, `pause`, `resume` o `cancel` | — |
@@ -112,7 +111,6 @@ Permiso: administrar.
 | --- | --- | --- | --- |
 | GET | `/memberships/admin/tiers` | Listar todos los niveles | — |
 | POST | `/memberships/admin/tiers` | Crear un nivel | — |
-| GET | `/memberships/admin/tiers/{id}` | Leer un nivel | — |
 | PUT / PATCH / POST | `/memberships/admin/tiers/{id}` | Actualizar un nivel | — |
 | DELETE | `/memberships/admin/tiers/{id}` | Borrar un nivel | — |
 | GET | `/memberships/access-rules` | Listar las reglas de acceso, con filtro por tipo de contenido, ID de contenido y nivel | — |

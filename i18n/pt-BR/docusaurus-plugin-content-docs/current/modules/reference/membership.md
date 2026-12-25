@@ -96,7 +96,6 @@ um callback, eles aparecem juntos.
 | --- | --- | --- | --- |
 | GET | `/memberships` | Lista as assinaturas, com filtro por situação e por usuário, paginadas | — |
 | POST | `/memberships` | Cria uma assinatura | `user_id`, `tier_id` |
-| GET | `/memberships/{id}` | Lê uma assinatura | — |
 | PUT / PATCH / POST | `/memberships/{id}` | Atualiza uma assinatura | — |
 | DELETE | `/memberships/{id}` | Exclui uma assinatura | — |
 | POST | `/memberships/{id}/{action}` | Ação do ciclo de vida; `action` é `activate`, `pause`, `resume` ou `cancel` | — |
@@ -110,7 +109,6 @@ Permissão: gerenciar.
 | --- | --- | --- | --- |
 | GET | `/memberships/admin/tiers` | Lista todos os níveis | — |
 | POST | `/memberships/admin/tiers` | Cria um nível | — |
-| GET | `/memberships/admin/tiers/{id}` | Lê um nível | — |
 | PUT / PATCH / POST | `/memberships/admin/tiers/{id}` | Atualiza um nível | — |
 | DELETE | `/memberships/admin/tiers/{id}` | Exclui um nível | — |
 | GET | `/memberships/access-rules` | Lista as regras de acesso, com filtro por tipo de conteúdo, ID de conteúdo e nível | — |

@@ -65,7 +65,6 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 | Method             | Path                    | Purpose                                                                                     | Required args      |
 | ------------------ | ----------------------- | ------------------------------------------------------------------------------------------- | ------------------ |
-| GET                | `/wholesale/roles`      | List roles.                                                                                 | –                  |
 | POST               | `/wholesale/roles`      | Create a role; accepts `discount_type`, `discount_value`, `min_order_amount`, `tax_exempt`. | `role_key`, `name` |
 | PUT / PATCH / POST | `/wholesale/roles/{id}` | Update a role.                                                                              | `id`               |
 | DELETE             | `/wholesale/roles/{id}` | Delete a role.                                                                              | `id`               |
@@ -92,7 +91,6 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | POST               | `/wholesale/registrations/{user_id}/approve` | Approve an application and assign the requested role.                         | `manage_woocommerce` | `user_id`     |
 | POST               | `/wholesale/registrations/{user_id}/reject`  | Reject one, with an optional `reason`.                                        | `manage_woocommerce` | `user_id`     |
 | GET                | `/wholesale/overview`                        | Counts for an administrator overview.                                         | `manage_woocommerce` | –             |
-| GET                | `/wholesale/settings`                        | Read the settings above.                                                      | `manage_woocommerce` | –             |
 | PUT / PATCH / POST | `/wholesale/settings`                        | Update the settings above.                                                    | `manage_woocommerce` | –             |
 
 ## WooCommerce integration {#woocommerce-integration}
@@ -142,8 +140,3 @@ Application data, the requested role, the approval status and any rejection reas
 ## Health check {#health-check}
 
 The module reports a warning when its tables are missing or WooCommerce is inactive. Otherwise it reports that it is functioning normally.
-
-## Known gaps {#known-gaps}
-
-- There is no screen for setting a product's wholesale price, so prices must be posted to `/wholesale/prices` directly.
-- `rule_type` is a free string on the table and the create route accepts any value, but the resolver only ever looks up `category_discount`. A rule of any other type is stored and never consulted.

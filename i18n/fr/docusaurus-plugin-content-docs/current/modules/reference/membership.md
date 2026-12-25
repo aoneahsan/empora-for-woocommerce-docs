@@ -87,7 +87,6 @@ Espace de noms `aiowc/v1`. Toutes les réponses utilisent l’enveloppe partagé
 | --- | --- | --- | --- |
 | GET | `/memberships` | Liste les adhésions, avec filtre par état et par utilisateur, et pagination | — |
 | POST | `/memberships` | Crée une adhésion | `user_id`, `tier_id` |
-| GET | `/memberships/{id}` | Lit une adhésion | — |
 | PUT / PATCH / POST | `/memberships/{id}` | Met à jour une adhésion | — |
 | DELETE | `/memberships/{id}` | Supprime une adhésion | — |
 | POST | `/memberships/{id}/{action}` | Action de cycle de vie ; `action` vaut `activate`, `pause`, `resume` ou `cancel` | — |
@@ -101,7 +100,6 @@ Permission : gestion.
 | --- | --- | --- | --- |
 | GET | `/memberships/admin/tiers` | Liste tous les niveaux | — |
 | POST | `/memberships/admin/tiers` | Crée un niveau | — |
-| GET | `/memberships/admin/tiers/{id}` | Lit un niveau | — |
 | PUT / PATCH / POST | `/memberships/admin/tiers/{id}` | Met à jour un niveau | — |
 | DELETE | `/memberships/admin/tiers/{id}` | Supprime un niveau | — |
 | GET | `/memberships/access-rules` | Liste les règles d’accès, avec filtre par type de contenu, identifiant de contenu et niveau | — |
