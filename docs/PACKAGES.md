@@ -1,6 +1,6 @@
 # Packages — empora-for-woocommerce-docs
 
-**Last Updated:** 2026-12-23. Direct packages match the latest stable registry versions. Node is pinned to
+**Last Updated:** 2026-12-31. Direct packages match the latest stable registry versions. Node is pinned to
 26.14.0 and Yarn to 4.19.0. Internal record: published pages live in `content/`, so `docs/` never ships.
 
 | Package | Range | Kind |
@@ -34,6 +34,12 @@ dependencies were refreshed on 2026-12-23 with `yarn up -R '*'`.
 `yarn install --immutable` succeeds with `YN0086` warnings from Docusaurus and Algolia transitive peer declarations
 (including missing peer propagation inside those packages). The site's direct peer requirements are satisfied;
 the warnings have not been suppressed or treated as proof of a runtime failure.
+
+## 2026-12-31: every package at its latest
+
+- Node 26.15.1; indirect packages refreshed inside their ranges.
+- `rtlcss` stays at 4.5: 4.6 silently drops the right-to-left layout in Docusaurus 3.10.
+- This section replaces older notes below that say otherwise.
 
 ## Remaining upstream advisories
 
