@@ -15,8 +15,6 @@ Custom Checkout Fields adds fields to WooCommerce's checkout: a delivery instruc
 
 The values are stored against the order in the module's own table and shown wherever the order is — the admin order screen, the customer's order detail page, and the order emails.
 
-A layout can be saved so the arrangement of the checkout form is itself a stored, switchable thing rather than a set of individual field positions.
-
 It is for stores that need to collect something WooCommerce's checkout does not ask for.
 
 ## Availability {#availability}
@@ -30,19 +28,19 @@ It is for stores that need to collect something WooCommerce's checkout does not 
 | Enabled option  | `aiowc_module_enabled_checkout` (off until turned on)     |
 | REST namespace  | `aiowc/v1`                                                |
 
-Enabling the module creates the three tables below, seeds the defaults and schedules the cleanup job.
+Enabling the module creates the two tables below, seeds the defaults and schedules the cleanup job.
 
 `registerHooks()` performs no licence check of its own; the module registry applies the entitlement gate centrally before calling it.
 
 ## Settings {#settings}
 
-Stored in the bundled option row `aiowc_co_settings`. The defaults are produced by a method rather than declared as a constant, because one of them is JSON-encoded at runtime.
+Stored in the bundled option row `aiowc_co_settings`.
 
-| Stored key                 | Default                            | Meaning                                                        |
-| -------------------------- | ---------------------------------- | ---------------------------------------------------------------- |
-| `field_positions`          | `["billing","shipping","order"]`   | The sections fields may be placed in, stored as a JSON string.  |
-| `enable_field_validation`  | `true`                             | Whether the module's own validation rules are applied.          |
-| `enable_conditional_logic` | `true`                             | Whether conditional rules are evaluated.                        |
+| Label                                                | Stored key                 | Default                          | Meaning                                                                    |
+| ---------------------------------------------------- | -------------------------- | -------------------------------- | -------------------------------------------------------------------------- |
+| Fields may be placed in                              | `field_positions`          | `["billing","shipping","order"]` | The sections that may hold a field. A field for any other one is refused.  |
+| Check answers before the order is placed             | `enable_field_validation`  | `true`                           | Whether the module's own validation rules are applied.                     |
+| Let a field appear only when another has an answer   | `enable_conditional_logic` | `true`                           | Whether conditions are evaluated. Off, every field shows.                  |
 
 ## Fields {#fields}
 
@@ -55,15 +53,40 @@ Stored in the bundled option row `aiowc_co_settings`. The defaults are produced 
 | `required`          | Whether checkout refuses to proceed without it.                                 |
 | `section`           | `billing`, `shipping` or `order`. Defaults to `billing`.                        |
 | `position`          | Where within that section the field sits. Defaults to `after_billing_form`.     |
-| `priority`          | The order fields appear in.                                                     |
+| `priority`          | The place among all fields of the section. A new field goes after the last one. |
 | `options`           | The choices, for a field type that has them. Stored as JSON.                    |
 | `conditional_rules` | When the field is shown. Stored as JSON.                                        |
 | `validation_rules`  | How a submitted value is checked. Stored as JSON.                               |
 | `enabled`           | Whether the field is on the form at all.                                        |
 
-## Layouts {#layouts}
+## Show a field only sometimes {#show-a-field-only-sometimes}
 
-A layout is a named, stored arrangement of the checkout form, with `is_active` deciding which one is in force — and **no layout is active by default**, so a store that has not chosen one gets the field-by-field positions rather than a layout.
+A gift note that appears only for a gift, or a phone number that goes away for local pickup, is a condition on that field.
+
+1. Open the field on the **Fields** tab, or add one, and switch on **Show it only sometimes**.
+2. Under **Then**, choose **Show this field** or **Hide this field**.
+3. Under **When**, choose **Every line below is true** or **One line below is true**.
+4. Add a line for each condition: what to **Look at**, how it is **Compared**, and the **Answer**.
+
+| Look at                                                                                        | It is about                     |
+| ---------------------------------------------------------------------------------------------- | ------------------------------- |
+| Any other extra field, except a heading                                                        | What the shopper filled in      |
+| Cart total, Items in the cart, Delivery method, Payment method, A coupon is used               | The cart as it is now           |
+| Customer is signed in, Customer’s role, Orders before this one, Spent before this order        | The person who is ordering      |
+
+Write the answer as it reads in your shop, such as `Yes` or `Local pickup`. The form offers the answers there are while you type. A delivery method's own name, such as `Flat rate`, means that method in every zone. A date is written like `2027-03-15`.
+
+The form refuses a line that could never be true: an answer that is not in the list, a field that is switched off, more or less than something that is not a number, or two fields that wait for each other. A field that another one depends on cannot be deleted until you change that condition.
+
+The shopper sees the field come and go while they fill in the form. A required field that is hidden does not hold up the order.
+
+:::caution The Checkout block leaves these fields out
+Conditions work on the classic checkout. The Checkout block of WooCommerce does not show a field that has a condition. The list marks such a field **Classic checkout only**.
+:::
+
+## The Checkout block {#the-checkout-block}
+
+The block shows text, choice and checkbox fields from the billing and order sections, as long as they have no condition. Fields from the shipping section, and the kinds that let somebody pick several answers, appear on the classic checkout only.
 
 ## Validation {#validation}
 
@@ -71,7 +94,13 @@ Validation runs on `woocommerce_after_checkout_validation`, so a value that fail
 
 ## Admin screen {#admin-screen}
 
-The **Checkout** tab defines the fields — creating, editing, deleting and reordering them — manages layouts, and edits the module's settings. An overview endpoint backs a summary of what is configured, and each field's collected values can be inspected from the same screen.
+The **Checkout** screen has two tabs.
+
+**Fields** counts the fields, how many are required and how many answers are saved, and lists the extra fields in the order shoppers meet them. **Add field** asks for a label, a kind, a place at the checkout, whether it is required and whether it shows only sometimes. The kinds are Text, Long text, Choice, Checkbox, Email, Phone, Number and Date. The kind and the place are chosen once and cannot be changed later.
+
+Each row has **Move up**, which moves the field one place among the extra fields of its section, and **Answers**, which shows what customers wrote, the newest 50 first. Deleting a field takes it off the checkout. The answers on past orders stay there.
+
+**Settings** holds the three values above.
 
 ## REST API endpoints {#rest-api-endpoints}
 
@@ -81,11 +110,11 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | ----------------- | ------------------------------- | -------------------------------------------------------------- |
 | GET               | `/checkout/fields`              | Every field definition.                                       |
 | POST              | `/checkout/fields`              | Create a field.                                               |
-| GET               | `/checkout/fields/{id}`         | One field.                                                    |
 | PATCH / PUT / POST | `/checkout/fields/{id}`         | Update a field. All three verbs are registered.               |
 | DELETE            | `/checkout/fields/{id}`         | Delete a field.                                               |
 | GET               | `/checkout/fields/{id}/values`  | The values collected for one field.                           |
-| POST              | `/checkout/fields/reorder`      | Reorder the fields.                                           |
+| POST              | `/checkout/fields/{id}/up`      | Move a field one place up in its section.                     |
+| GET               | `/checkout/condition-answers`   | Delivery methods, payment methods and roles by name, for the condition form. |
 | GET               | `/checkout/overview`            | A summary of the configured checkout.                         |
 | GET / PATCH / PUT / POST | `/checkout/settings`     | Read and write the module's settings.                         |
 | POST              | `/checkout/validate`            | Validate a value before submission. Nonce, rate-limited.      |
@@ -97,21 +126,21 @@ These sit under `/checkout/`, while the separate [Multi-Step Checkout](/modules/
 | Hook                                              | What the module does                                               |
 | ------------------------------------------------- | -------------------------------------------------------------------- |
 | `woocommerce_checkout_fields`                     | Adds the configured fields to the checkout form.                    |
-| `woocommerce_billing_fields` / `woocommerce_shipping_fields` | Places fields inside those two sections.                  |
-| `woocommerce_before_checkout_form` / `_after_checkout_form` | Renders fields positioned outside the standard sections.    |
+| `woocommerce_init`                                | Registers the fields the Checkout block can show.                   |
+| `woocommerce_checkout_before_order_review`, `woocommerce_update_order_review_fragments` | Keep the cart facts that conditions look at up to date. |
 | `woocommerce_after_checkout_validation`           | Applies the validation rules alongside WooCommerce's own.           |
 | `woocommerce_checkout_create_order`               | Stores the submitted values against the order.                      |
-| `woocommerce_admin_order_data_after_billing_address` / `_shipping_address` | Shows the values on the admin order screen.  |
+| `woocommerce_store_api_checkout_order_processed`  | Does the same for an order from the Checkout block.                 |
+| `woocommerce_admin_order_data_after_billing_address` / `_shipping_address`, `woocommerce_admin_order_data_after_order_details` | Shows the values on the admin order screen.  |
 | `woocommerce_order_details_after_order_table`     | Shows them on the customer's order page.                            |
 | `woocommerce_email_after_order_table`             | Adds them to the order emails.                                      |
-| `wp_enqueue_scripts`, `wp_footer`                 | Loads the conditional-logic and validation assets.                  |
+| `wp_enqueue_scripts`                              | Loads the conditional-logic and validation assets.                  |
 
 ## Database schema {#database-schema}
 
 | Table                                    | Holds                                                                                                        |
 | ---------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
 | `{prefix}aiowc_checkout_fields`          | The field definitions: key, label, type, placeholder, required flag, section and position, priority, options, conditional and validation rules as JSON, enabled flag. |
-| `{prefix}aiowc_checkout_layouts`         | Named form layouts, one of which may be active, with the arrangement stored as its configuration.             |
 | `{prefix}aiowc_checkout_field_values`    | One row per value collected: the field, the order, and the value.                                             |
 
 The fields table is named `aiowc_checkout_fields`. The separate [Multi-Step Checkout](/modules/reference/multi-step-checkout) module keeps its own field table under an `msc_` prefix, so the two never share a row.
@@ -120,7 +149,7 @@ The fields table is named `aiowc_checkout_fields`. The separate [Multi-Step Chec
 
 | Hook                             | Interval | Work                                                                    |
 | -------------------------------- | -------- | ------------------------------------------------------------------------- |
-| `aiowc_checkout_field_cleanup`   | daily    | Deletes collected values whose **field definition** no longer exists.    |
+| `aiowc_checkout_field_cleanup`   | daily    | Deletes values whose **field definition** no longer exists, and deleted fields that no order has an answer for. |
 
 The job runs on Action Scheduler, in the `aiowc` group.
 
@@ -134,7 +163,7 @@ The module exposes no filter for adding a field type or a validation rule.
 
 ## Entitlement limits {#entitlement-limits}
 
-`checkout` is an on/off grant with no cap on the number of fields, layouts or stored values.
+`checkout` is an on/off grant with no cap on the number of fields or stored values.
 
 ## Health check {#health-check}
 
@@ -143,9 +172,8 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 ## Known gaps {#known-gaps}
 
 - **Two modules filter `woocommerce_checkout_fields`** — this one and [Multi-Step Checkout](/modules/reference/multi-step-checkout). With both enabled they both modify the same field array, and nothing coordinates the result or warns that both are active.
-- No layout is active by default, so the layout feature does nothing until one is explicitly chosen — which is easy to read as the feature not working.
+- **Conditions work on the classic checkout only.** The Checkout block leaves a field with a condition out.
 - There is no filter for field types or validation rules, so anything the module does not already implement requires modifying it.
-- **Deleting a field deletes the values collected under it**, including those belonging to completed orders, so what a past customer entered is lost with the definition. There is no confirmation of that consequence and no export first.
 - Trashing an order does **not** remove its checkout field values; permanently deleting it does. That is
   deliberate — a trashed order can be restored, and these values cannot be recovered once deleted, so
   removing them on trash would destroy data the store still believes it has. Emptying the trash deletes

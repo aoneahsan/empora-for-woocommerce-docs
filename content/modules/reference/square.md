@@ -12,13 +12,13 @@ format: md
 ---
 ## Overview {#overview}
 
-Square Sync connects the store to a Square account over **OAuth** and keeps inventory in step between the two. A shop selling both in person through Square and online through WooCommerce has one stock level in two systems; this module's job is to stop them disagreeing.
+Square Sync connects your store to a Square account over **OAuth** and keeps the stock of linked products in step. A shop that sells in person through Square and online through WooCommerce has one stock level in two systems, and this module matches them.
 
-Sync is **bidirectional** — each run records a direction — and each product carries a mapping to its Square item and variation with a sync hash, so a run only moves what changed.
+You choose the direction: from Square to WooCommerce, from WooCommerce to Square, or both ways. Products with the same SKU are linked by themselves. A pair whose SKUs differ can be linked by hand.
 
-A **webhook** endpoint lets Square push changes as they happen rather than waiting for the next scheduled run, and a **token refresh job** keeps the OAuth connection alive without anyone reconnecting it by hand.
+A **webhook** lets Square report a stock change as it happens instead of waiting for the next sync, and a daily job renews the connection before it expires.
 
-It is for retailers selling in person and online.
+It is for retailers who sell in person and online.
 
 ## Availability {#availability}
 
@@ -31,36 +31,85 @@ It is for retailers selling in person and online.
 | Enabled option  | `aiowc_module_enabled_square` (off until turned on)        |
 | REST namespace  | `aiowc/v1`                                                 |
 
-`registerHooks()` registers only the REST routes and the jobs. **This module hooks nothing in WooCommerce** — it does not add a payment gateway to checkout or change the storefront. Despite the name, what it implements is the **sync** half.
+`registerHooks()` registers only the REST routes and the jobs. **This module hooks nothing in WooCommerce**: it does not add a payment gateway to checkout or change the storefront. Despite the name, what it implements is the **sync** half.
 
 ## Settings {#settings}
 
-Sync settings are read and written through `GET`/`POST /square/sync/settings`, and webhook settings have their own pair. The sync interval is a setting rather than a constant.
+The **Sync Settings** tab opens once Square is connected.
+
+| On the screen                | Default                                | What it does                                                                                     |
+| ---------------------------- | -------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| **Direction**                | **Square to WooCommerce (One-way)**    | Also **WooCommerce to Square (One-way)** and **Bidirectional (Two-way sync)**.                   |
+| **Sync Inventory**           | On                                     | Matches the stock of linked products.                                                            |
+| **Sync Prices**              | Off                                    | Copies the price in Square to the linked product.                                                |
+| **Missing Product Behavior** | **Skip (ignore missing products)**     | What happens to an item your shop does not have. Also **Create as Draft** and **Create as Published**. |
+| **Enable Auto Sync**         | Off                                    | Runs a sync at a regular interval.                                                               |
+| **Sync Interval (hours)**    | 1                                      | How often that is, from 1 to 24 hours.                                                           |
+
+Prices go one way only, from Square to WooCommerce, and only when both use the same currency. With **WooCommerce to Square (One-way)**, no price is copied and no product is created.
 
 ## Connecting {#connecting}
 
-- `POST /square/connect` begins the OAuth flow against Square's authorisation endpoint.
-- `GET /square/oauth/callback` receives the redirect. It is **public and rate-limited**, because Square calls it in the browser.
-- `POST /square/disconnect` ends the connection.
-- `POST /square/locations/select` chooses which Square **location** the store syncs against — a Square account can have several, and stock is per location, so this choice decides which shop's inventory WooCommerce mirrors.
+1. Create an application in the Square Developer Dashboard. The plugin ships without one, and the screen has no field for it: set its id and secret as the constants `AIOWC_SQUARE_CLIENT_ID` and `AIOWC_SQUARE_CLIENT_SECRET` in `wp-config.php`.
+2. Open the **Connection** tab, choose **Connect to Square** and approve the access on Square's page.
+3. Under **Square Location**, select a location and choose **Save Location**. A Square account can have several, and stock is counted for each one, so this decides which shop's stock yours follows. Nothing syncs before a location is saved.
 
-Tokens are held in a dedicated token repository, and a **token refresh job** runs twice daily to renew them before they expire.
+**Disconnect** ends the connection. Syncing stops until you connect again.
+
+The connection is renewed by a job that runs once a day.
+
+## Linked products {#linked-products}
+
+Stock and prices follow each other only for linked products. The list **Linked products** on the **Connection** tab shows each pair: your product, its name in Square, and when the two were last matched.
+
+**By SKU.** At each sync, a Square item and a product with the same SKU are linked. When a Square item has several sizes, each size is linked to the product or variation that has its SKU.
+
+**By hand.** Use this for a pair whose SKUs differ.
+
+1. Choose **Link a product**.
+2. Under **Your product**, search by name or SKU. Products that are already linked are not offered.
+3. Under **In Square**, search by name or SKU. Each size of an item is a choice of its own. A line under the field says what the next sync copies with your settings.
+4. Choose **Link**.
+
+Each search shows up to 20 results. Type more of the name when yours is not among them.
+
+**Unlink** separates a pair. Both products stay, and their price and stock no longer follow each other. A later sync does not link them again, even when their SKUs match. You can link them again by hand.
 
 ## Syncing {#syncing}
 
-Each run writes a log row carrying its type, its **direction**, its status, counts of items processed and failed, timings and an error message.
+A sync runs when you choose **Sync Now**, and at the interval you set once **Enable Auto Sync** is on. It first looks for new pairs and copies prices, then matches the stock. Each step follows its setting.
 
-Mappings tie a WooCommerce product to a Square item id and variation id with a sync hash. Because Square models an item with variations much as WooCommerce does, the mapping holds both levels.
+- **One way:** the stock of the side you chose replaces the stock of the other.
+- **Both ways:** the first time a pair is matched, the stock in Square counts. After that, the changes on both sides since the last sync are added together, so a sale in each place takes two.
+- A product that does not manage stock in WooCommerce starts to when Square has a count for it.
+- An item your shop does not have is skipped, or created with its name, description, price and SKU. An item with several sizes is not created: make it in WooCommerce with the same SKUs, and it is linked at the next sync.
+
+Each run is listed under **Sync Logs** with its type, **direction**, status, the number of items processed and failed, its times and any error. A second sync does not start while one is running.
 
 ## The webhook {#the-webhook}
 
-`POST /square/webhook` is a public, rate-limited route that receives Square's notifications, with its own settings pair for configuring it. That is what turns a scheduled mirror into a near-live one: a sale rung up on a Square terminal can reduce WooCommerce stock without waiting for the next run.
+With the webhook set up, Square reports a stock change as it happens, and your shop does not wait for the next sync.
 
-Incoming notifications are authenticated by an **HMAC-SHA256 signature** in the `x-square-hmacsha256-signature` header, checked against a signature key from the webhook settings. **When no signature key is saved, every notification is refused** and a warning is logged, so save the key as part of setting the webhook up.
+1. Open the **Diagnostics** tab and copy the **Webhook URL** into your application in the Square Developer Dashboard. Subscribe to `inventory.count.updated`.
+2. Copy the signature key Square shows you into **Webhook Signature Key** and choose **Save**.
+
+`POST /square/webhook` is public and rate-limited. Each notice is checked against an **HMAC-SHA256 signature** in the `x-square-hmacsha256-signature` header. **When no signature key is saved, every notice is refused** and a warning is logged.
+
+A stock notice changes your shop only for a linked product at the location you chose, with **Sync Inventory** on and a direction that lets Square change your stock. Notices about the catalogue, payments and refunds are answered and change nothing.
 
 ## Admin screen {#admin-screen}
 
-The **Square** tab manages the connection, lists the Square locations and selects one, browses the Square catalogue, manages product mappings, edits sync and webhook settings, runs a sync now, shows sync status and logs, and runs diagnostics with a repair action.
+The **Square** screen has five tabs.
+
+| Tab               | What it holds                                                                    |
+| ----------------- | -------------------------------------------------------------------------------- |
+| **Overview**      | The connection, the location, the last sync and **Sync Now**.                    |
+| **Connection**    | Connect and disconnect, the location, and the linked products.                   |
+| **Sync Settings** | Direction, stock, prices, missing products and the automatic sync.               |
+| **Sync Logs**     | Past runs.                                                                       |
+| **Diagnostics**   | The state of the connection, the webhook and the tables, with **Repair**.        |
+
+**Sync Settings** and **Sync Logs** open once Square is connected.
 
 ## REST API endpoints {#rest-api-endpoints}
 
@@ -74,9 +123,10 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET        | `/square/connection`            | Whether the store is connected.                   |
 | GET        | `/square/locations`             | The locations in the Square account.              |
 | POST       | `/square/locations/select`      | Choose the location to sync against.              |
-| GET        | `/square/catalog`               | The Square catalogue.                             |
-| GET / POST | `/square/mappings`              | List and create product mappings.                 |
-| DELETE     | `/square/mappings/{id}`         | Remove a mapping.                                 |
+| GET        | `/square/catalog`               | What Square sells and is not linked yet, one row for each size. Search with `q`. |
+| GET        | `/square/products`              | Products of your shop that are not linked yet. Search with `q`. |
+| GET / POST | `/square/mappings`              | List linked products, and link two. Answers 409 when either is linked already. |
+| DELETE     | `/square/mappings/{id}`         | Unlink a pair.                                    |
 | GET / POST | `/square/sync/settings`         | Read and write the sync settings.                 |
 | POST       | `/square/sync/now`              | Run a sync immediately.                           |
 | GET        | `/square/sync/status`           | Whether a sync is running.                        |
@@ -89,32 +139,32 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 
 ## WooCommerce integration {#woocommerce-integration}
 
-None. The module registers `cron_schedules` to add its sync interval and otherwise stays out of the request, reading and writing products when a sync runs.
+None. The module adds nothing to the request of a shopper. It reads and writes products when a sync runs or Square sends a notice.
 
 ## Database schema {#database-schema}
 
 | Table                                       | Holds                                                                                 |
 | ------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| `{prefix}aiowc_square_product_mappings`     | WooCommerce product to Square item and variation, with a sync hash and last sync time. |
+| `{prefix}aiowc_square_product_mappings`     | One row for each pair: the product, the Square item and variation, its name in Square, the last matched stock, the last sync, and when it was unlinked. |
 | `{prefix}aiowc_square_sync_logs`            | Each run: type, direction, status, items processed and failed, timings, error and details. |
 
-OAuth tokens are kept in their own repository rather than in these tables.
+OAuth tokens are not kept in these tables.
 
 ## Background jobs {#background-jobs}
 
 | Hook                            | Interval        | Work                                                 |
 | ------------------------------- | --------------- | ------------------------------------------------------ |
-| `aiowc_square_inventory_sync`   | configurable    | Syncs inventory between WooCommerce and Square.       |
-| `aiowc_square_token_refresh`    | twice daily     | Renews the OAuth tokens before they expire.           |
+| `aiowc_square_inventory_sync`   | configurable    | Runs a full sync. Scheduled only while **Enable Auto Sync** is on. |
+| `aiowc_square_token_refresh`    | daily           | Renews the OAuth tokens before they expire.           |
 | `aiowc_square_sync_cleanup`     | daily           | Prunes old sync logs.                                 |
 
-The token refresh job is the one that keeps this integration from quietly dying after a few weeks — worth confirming it is actually running on a site where WP-Cron is unreliable.
+The connection expires when the token refresh job does not run. Check it on a site where scheduled tasks are unreliable.
 
 ## Action hooks for integrators {#action-hooks-for-integrators}
 
 | Hook                                        | Fired when                                    |
 | ------------------------------------------- | ----------------------------------------------- |
-| `aiowc_square_mapping_created` / `_updated` / `_deleted` | A product mapping changes.        |
+| `aiowc_square_mapping_created` / `_updated` / `_deleted` | A pair is linked, changed or unlinked. |
 | `aiowc_square_sync_log_created` / `_updated` / `_deleted` | A sync run changes state.        |
 | `aiowc_track_event`                         | The module is enabled or disabled.             |
 
@@ -124,11 +174,15 @@ The token refresh job is the one that keeps this integration from quietly dying 
 
 ## Health check {#health-check}
 
-The diagnostics route reports the module's own state — connection, tokens, mappings — and the repair action fixes what it can.
+The module reports a warning when its tables are missing, WooCommerce is inactive, or no Square account is connected. A disabled module reports that it is disabled.
+
+The **Diagnostics** tab also checks the access token, the webhook signature key and the last sync. **Repair** creates missing tables and renews the access token.
 
 ## Known gaps {#known-gaps}
 
-- **This module syncs inventory and catalogue. It does not take payments**, so it registers no WooCommerce payment gateway.
-- **A Square account and an OAuth application are required**, and none ships with the plugin, so the module does nothing until a store completes that setup on Square's side.
-- Only one location is synced at a time, so a chain with several Square locations mirrors one of them into WooCommerce, not the aggregate.
-- Inventory sync depends on the token refresh job running. If WP-Cron does not fire, the token expires and sync stops — reported as a sync failure rather than as an expiry.
+- **This module syncs stock, and prices from Square. It does not take payments**, so it registers no WooCommerce payment gateway.
+- **You need a Square account and your own Square application.** The module does nothing until both are set up.
+- It works with Square's live service only. There is no switch for the Square sandbox.
+- One location is synced at a time. A chain with several Square locations follows one of them, not the total.
+- Square items are not created from WooCommerce products. Make the item in Square, then link it.
+- When scheduled tasks do not run on your site, the connection expires and syncing stops. The run is reported as failed.

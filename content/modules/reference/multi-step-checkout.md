@@ -1,7 +1,7 @@
 ---
 id: multi-step-checkout
 title: "Multi-Step Checkout"
-description: "Split the classic WooCommerce checkout into steps that save as the customer goes, validate each step, restore progress, and offer one product as an order bump."
+description: "Split the classic WooCommerce checkout into steps that are checked one at a time, let customers save and resume with a link, and offer one product as an order bump."
 keywords:
   - woocommerce multi step checkout
   - checkout steps
@@ -11,7 +11,7 @@ format: md
 ---
 ## Overview {#overview}
 
-Multi-Step Checkout breaks WooCommerce's single checkout page into a sequence of steps — by default Cart, Shipping, Payment and Review — with progress saved as the customer moves through them. A customer who leaves and comes back is restored to the step they reached, with what they had already entered.
+Multi-Step Checkout breaks WooCommerce's single checkout page into a sequence of steps — by default Cart, Shipping, Payment and Review — with **Next** and **Back** between them. A customer can save what they entered and get a link that opens the checkout again at the step they reached.
 
 Because each step is validated on its own, a customer is told about a problem at the step that caused it instead of meeting every error at once on submit.
 
@@ -38,20 +38,36 @@ Enabling the module creates the two tables below, seeds the defaults and schedul
 
 Stored in the bundled option row `aiowc_msc_settings`.
 
-| Stored key              | Default                                          | Meaning                                                   |
-| ----------------------- | ------------------------------------------------ | ----------------------------------------------------------- |
-| `enable_multi_step`     | `true`                                           | Whether checkout is split into steps.                      |
-| `step_labels`           | `['Cart','Shipping','Payment','Review']`         | The four step names shown in the progress indicator.       |
-| `show_trust_badges`     | `true`                                           | Whether trust badges are shown.                            |
-| `trust_badges`          | Secure Checkout (lock)                           | The badges themselves: a label and an icon name each. |
-| `order_bump_product_id` | `0`                                              | The product offered as an order bump. `0` means none.      |
-| `session_ttl_days`      | `30`                                             | How long a saved checkout session is kept.                 |
+| Label                                   | Stored key              | Default                                  | Meaning                                                                |
+| --------------------------------------- | ----------------------- | ---------------------------------------- | ---------------------------------------------------------------------- |
+| Split checkout into steps               | `enable_multi_step`     | `true`                                   | Whether checkout is split into steps.                                  |
+| The steps                               | `step_labels`           | `['Cart','Shipping','Payment','Review']` | The names in the progress bar, 1 to 5 of them, 60 characters at most.  |
+| Show trust badges                       | `show_trust_badges`     | `true`                                   | Whether trust badges are shown.                                        |
+| Trust badges                            | `trust_badges`          | Secure Checkout                          | 1 to 6 short texts. The storefront shows no icon for them.             |
+| Order bump product ID                   | `order_bump_product_id` | `0`                                      | The product offered as an order bump. `0` means none.                  |
+| Keep a half-finished checkout for (days) | `session_ttl_days`     | `30`                                     | How long a saved checkout session is kept, 1–365.                      |
+
+## Set up the steps {#set-up-the-steps}
+
+Naming a step draws it in the progress bar. It has no content until a field is on it, and **without any field on the Fields tab the checkout stays one page**.
+
+1. On the **Settings** tab, name your steps.
+2. On the **Fields** tab, choose **New field** and give it a key, a label, an input type and a step.
+3. To move one of WooCommerce's own fields to a step, use its key, such as `billing_phone`. The label, the order and whether it is required then come from here.
+4. Use the step numbers from 1 without a gap. If a step in between has no field, the buttons do not reach the steps in the right order.
+5. Go through the checkout once yourself before you leave it on.
 
 ## Steps and saved progress {#steps-and-saved-progress}
 
-Each step is saved to the module's session table as the customer completes it, keyed by a session id and, for a signed-in customer, their user id. The stored step data and the last step reached are what `GET /checkout/restore` returns, so the progress indicator and the form come back to where the customer left off.
+**Next** checks the fields of the current step. An empty required field and a wrong answer, such as an email address without a domain, are named under the field, and the customer stays on the step.
+
+**Save & Continue Later** stores what was entered so far in the module's session table and shows a link. The link opens the checkout at the saved step with the answers filled in, on another device too. Nothing is saved until the customer presses that button. Anybody who has the link can read those answers, so it should not be shared.
 
 Sessions carry an expiry derived from `session_ttl_days` and are removed by the cleanup job once past it.
+
+### When the order is placed {#when-the-order-is-placed}
+
+All steps are checked again. An empty required field is named once, in WooCommerce's own words. A wrong answer is named by the module. Shipping fields are not asked for when the order goes to the billing address.
 
 ## Step fields {#step-fields}
 
@@ -63,7 +79,7 @@ When `order_bump_product_id` names a product, it is offered on `woocommerce_revi
 
 ## Admin screen {#admin-screen}
 
-The **Multi-Step Checkout** tab edits the step labels, the trust badges, the order bump product and the session lifetime, and manages the per-step fields.
+The **Multi-Step Checkout** screen has two tabs. **Fields** lists the step fields, all of them or those of one step, and is where you add, edit and delete them. **Settings** edits the steps, the trust badges, the order bump product and how long a half-finished checkout is kept.
 
 ## REST API endpoints {#rest-api-endpoints}
 
@@ -88,7 +104,7 @@ These sit under `/checkout/steps/` and the three step verbs, while the separate 
 | ------------------------------------------ | ------------------------------------------------------------------------ |
 | `woocommerce_before_checkout_form`         | Draws the step progress indicator above the form.                       |
 | `woocommerce_checkout_fields`              | Assigns the configured fields to their steps.                           |
-| `woocommerce_checkout_process`             | Validates the submission across the steps.                              |
+| `woocommerce_checkout_process`             | Checks the answers of every step. Empty required fields are left to WooCommerce. |
 | `woocommerce_review_order_before_payment`  | Shows the trust badges and the order bump.                              |
 | `wp_enqueue_scripts`                       | Loads the step navigation and save-progress assets.                     |
 
@@ -126,7 +142,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 ## Known gaps {#known-gaps}
 
 - **Two modules filter `woocommerce_checkout_fields`** — this one and [Custom Checkout Fields](/modules/reference/checkout). With both enabled they both modify the same field array, and nothing coordinates the result or warns that both are active.
-- The step count is fixed at four by the default labels; the setting renames the steps rather than adding or removing one.
+- The names in the progress bar and the steps that hold fields are set in two places. A name without a field, or a field on a step without a name, is not reported.
 - The order bump is a single product id with no targeting — it is offered to every customer regardless of what is in the cart.
 - A saved session stores what the customer has entered until its expiry, which is 30 days by default. That is checkout data at rest, and it is worth accounting for in a store's retention and privacy position.
 
