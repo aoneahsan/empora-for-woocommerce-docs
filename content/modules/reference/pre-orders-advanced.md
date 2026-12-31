@@ -34,13 +34,22 @@ Hooks register only when `aiowc_module_enabled_pre-orders-advanced` is true and 
 - A product marked as a pre-order reports as in stock through `woocommerce_product_is_in_stock`, so it
   stays buyable while out of stock, and shows a badge in the product summary.
 - When an order is processed, every pre-order line item in it becomes a pre-order record holding the
-  product, variation, customer, order, deposit type and amount, product price and availability date.
-- The balance is charged by taking the customer's default stored WooCommerce payment token for the
-  gateway the order used and calling that gateway's own `process_payment`. The plugin ships no payment
-  provider of its own; it drives whichever gateway the store already has.
-- A charge that cannot proceed marks the pre-order `failed` with a reason —
-  `wc_unavailable`, `order_missing`, `no_customer_or_gateway`, `no_token`, `gateway_unavailable`,
-  `gateway_failed` or `exception`.
+  product, variation, customer, order, deposit, balance and availability date.
+- With `require_deposit` on, the cart and both checkouts ask for the deposit of each pre-ordered line today, plus everything
+  else in the cart and the shipping. They show the order total, what is due later, the day, and how it is paid. A fixed
+  deposit counts for each item and is never more than its price.
+- The first order's total is what was paid with it. What is left stays on its lines, so **Recalculate** in the order
+  screen does not ask for it. Turning the setting off later changes nothing for orders that already exist.
+- The rest is a small order of its own, made on the availability date for everything due that day. It has its own
+  receipt and refund, is completed when it is paid, and closes with the first order when that is cancelled or refunded.
+- It comes from a saved card only when `auto_charge_on_release` is on, the customer paid the deposit with that card,
+  and the checkout told them so. Everyone else gets one email with a payment link, and the same button on the order page.
+  A pre-order recorded by hand uses the customer's default saved card.
+- A card that is refused or needs the customer leads to the same link by email. The gateway's answer is not enough:
+  the rest counts as paid when its order is paid.
+- Files of a pre-ordered download wait until the rest is paid.
+- A charge that did not go through marks the pre-order `failed`, with one of these reasons: `order_missing`,
+  `order_closed`, `gateway_unavailable`, `gateway_failed` or `exception`. Two requests at the same moment cannot both charge.
 - Customer notifications logged per pre-order, sent by `wp_mail`. The types are `confirmation`,
   `reminder`, `charge_due`, `charged`, `shipping_soon`, `shipped` and `failed`.
 - A shortcode a customer can use to see the status of their pre-orders.
@@ -53,10 +62,10 @@ Read through `ModuleSettings` with the `aiowc_po_` prefix; defaults are
 | Setting                  | Default      | Meaning                                                               |
 | ------------------------ | ------------ | --------------------------------------------------------------------- |
 | `enable_pre_orders`      | `true`       | Master switch for pre-order behaviour                                 |
-| `require_deposit`        | `false`      | Whether a deposit is taken rather than the full price                 |
+| `require_deposit`        | `false`      | Whether the checkout takes a deposit instead of the full price        |
 | `deposit_type`           | `percentage` | How `deposit_amount` is read                                          |
 | `deposit_amount`         | `50.0`       | Deposit size, as a percentage or a fixed amount depending on the type |
-| `auto_charge_on_release` | `true`       | Whether the daily charge job settles balances automatically           |
+| `auto_charge_on_release` | `true`       | Take the rest from the card the customer paid with, if they saved it  |
 | `notify_before_days`     | `7`          | Days before the availability date that the reminder is sent           |
 
 ## Product fields {#product-fields}
@@ -136,7 +145,7 @@ Both run on the WordPress cron scheduler, daily.
 
 | Hook                      | Purpose                                                                      |
 | ------------------------- | ---------------------------------------------------------------------------- |
-| `aiowc_pre_orders_charge` | Charges balances for released pre-orders when `auto_charge_on_release` is on |
+| `aiowc_pre_orders_charge` | Takes what is due today: from the saved card, or with a payment link by email |
 | `aiowc_pre_orders_notify` | Sends availability reminders `notify_before_days` ahead of the release date  |
 
 ## Entitlement limits {#entitlement-limits}

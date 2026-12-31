@@ -65,6 +65,10 @@ A profile mapping ties a WooCommerce customer to a Klaviyo profile id and record
 
 Separate consent flags matter: consent to email is not consent to SMS, and a module that collapses the two puts the store on the wrong side of that distinction.
 
+### Asking at checkout {#asking-at-checkout}
+
+**Connection → Ask at checkout** adds a box to the classic and the block checkout, under the email address. It is off by default, needs a chosen list, and is never ticked for the shopper; guests see it too. A tick counts when the order is placed: the address joins the list, the order keeps the words the shopper agreed to, and a customer's profile records the email consent. An empty box changes nothing.
+
 ## Catalogue {#catalogue}
 
 Catalogue items map a WooCommerce product to a Klaviyo item id with a sync hash and a status of `pending`, `synced` or `failed`, plus the error where it failed.
@@ -98,7 +102,7 @@ All routes are on `aiowc/v1`, answer with the `{ success, data, message }` envel
 
 ## WooCommerce integration {#woocommerce-integration}
 
-Beyond the event hooks listed above, the module registers `cron_schedules` to add the interval its sync jobs run on. It renders nothing on the storefront and changes no WooCommerce behaviour — it observes and reports.
+Beyond the event hooks listed above, the module registers `cron_schedules` to add the interval its sync jobs run on. On the storefront it adds only the box at checkout, when you switch it on.
 
 ## Database schema {#database-schema}
 
@@ -113,6 +117,7 @@ Beyond the event hooks listed above, the module registers `cron_schedules` to ad
 | Hook                            | Work                                                       |
 | ------------------------------- | ------------------------------------------------------------ |
 | `aiowc_klaviyo_send_event`      | Drains the pending event queue.                             |
+| `aiowc_klaviyo_subscribe`       | Puts one shopper who signed up on the chosen list; four tries. |
 | `aiowc_klaviyo_retry_failed`    | Re-attempts failed events on their retry schedule.          |
 | `aiowc_klaviyo_profile_sync`    | Syncs customer profiles.                                    |
 | `aiowc_klaviyo_catalog_sync`    | Syncs the product catalogue.                                |
@@ -137,6 +142,6 @@ The diagnostics route reports the module's own state, and the repair action fixe
 
 - **A Klaviyo account and API credentials are required**, and none ships with the plugin. Until the store connects one, the module captures no events at all — which is correct behaviour, but means "nothing is happening" is the expected state before connecting.
 - 🔴 **Customer personal data leaves the store.** Events carry the customer's email and a JSON payload; profiles carry email and phone. That is the entire purpose of the integration, but it is a transfer of identifiable customer data to a third party and must appear in the store's privacy notice, with a lawful basis and — where it applies — a processor agreement with Klaviyo.
-- The module records email and SMS consent on the profile, but that consent has to be collected somewhere; nothing in this module asks the customer for it.
+- Email consent comes from the box at checkout or a sign-up popup. Nothing in this module asks for SMS consent.
 - The event payload is stored locally in full, so the event log is itself a store of customer data and is pruned only by the cleanup job.
 - No filter is exposed to alter or suppress an event before it is queued, so excluding a particular event type means disabling the hook in code.
