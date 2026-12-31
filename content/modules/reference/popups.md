@@ -132,10 +132,8 @@ REST API, in `rules`, and are checked on your server:
 | `pages`         | Part of the page address                         |
 | `devices`       | The visitor's device                             |
 | `user_roles`    | The role of the signed-in visitor                |
+| `categories`    | Categories by number. A category also covers the ones inside it |
 | `exclude_paths` | Paths that never show it. These always win       |
-
-A `categories` group is stored as well, but a popup that carries one is not shown on the storefront. Leave it
-out.
 
 ## Database schema {#database-schema}
 

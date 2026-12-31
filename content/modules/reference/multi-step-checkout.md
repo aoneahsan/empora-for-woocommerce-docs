@@ -54,7 +54,7 @@ Naming a step draws it in the progress bar. It has no content until a field is o
 1. On the **Settings** tab, name your steps.
 2. On the **Fields** tab, choose **New field** and give it a key, a label, an input type and a step.
 3. To move one of WooCommerce's own fields to a step, use its key, such as `billing_phone`. The label, the order and whether it is required then come from here.
-4. Use the step numbers from 1 without a gap. If a step in between has no field, the buttons do not reach the steps in the right order.
+4. A step without a field is left out. **Next** and **Back** go to the steps that are there.
 5. Go through the checkout once yourself before you leave it on.
 
 ## Steps and saved progress {#steps-and-saved-progress}

@@ -103,7 +103,7 @@ The screen is called **Affiliate Management** and has four tabs.
 
 ### Pay a partner {#pay-a-partner}
 
-You send the money yourself, then record it here. The module has no connection to PayPal or to a bank. Store credit is a choice too, and choosing it adds no credit by itself: give the credit in [Store Credit](/modules/reference/store-credit) and then mark the payout as paid.
+You send the money yourself, then record it here. The module has no connection to PayPal or to a bank. Store credit is different: mark the payout as paid and the amount is added to the partner's balance, once. The partner can choose it only while [Store Credit](/modules/reference/store-credit) is on.
 
 Paid, Failed and Cancelled are final. After Failed or Cancelled, the commissions are free again and the partner can ask once more.
 

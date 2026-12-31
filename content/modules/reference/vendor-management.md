@@ -56,7 +56,7 @@ The page is **Vendor dashboard** in My Account. `[empora_vendor_dashboard]` show
 
 Somebody who waits or was turned down sees one line about it and no buttons. A suspended vendor is told that the shop is paused and keeps the figures, without the buttons.
 
-Suspending a vendor closes their store page and hides the "Sold by" line. It does not take their products off sale. Set those to draft yourself, if nobody should buy them.
+Suspending a vendor closes their store page, hides the "Sold by" line and stops the sale of their products. The product pages stay up without a buy button. Approve the vendor again and the products can be bought at once.
 
 ## Emails {#emails}
 
@@ -208,5 +208,4 @@ The module reports a warning when its tables or the vendor role are missing or W
 ## Known gaps {#known-gaps}
 
 - **No payment is executed.** Completing a payout records a transaction reference an administrator supplies; nothing is sent to a payment provider.
-- **A suspended vendor's products stay on sale**, and their sales are still credited to the vendor. Unpublish the products, or take them back, to stop that.
 - The vendor page has no form for the vendor's own details. You change the shop name, the email address and the words about them on the **Vendors** tab.

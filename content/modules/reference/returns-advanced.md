@@ -94,8 +94,8 @@ The label is a page to print, not postage. You or the customer still pay for the
 `allow_exchange` and `allow_store_credit` decide which wishes a customer can choose. Store credit also needs the
 [Store Credit](/modules/reference/store-credit) module to be on. Money back and a repair are always there.
 
-The photo and the label are deleted once the request is refunded, exchanged or repaired, and when the customer's
-data is erased.
+The photo and the label are deleted once the request is refunded, exchanged, repaired, rejected or expired, and when
+the customer's data is erased.
 
 ## Settings {#settings}
 

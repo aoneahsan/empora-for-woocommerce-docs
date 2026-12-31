@@ -92,8 +92,8 @@ Stored in the bundled option row `aiowc_sc_settings` and edited on the **Setting
 | `show_coupon_notification` | **Show a cart notice**                 | `true`  | Whether the shopper is told which coupon was added.                                      |
 | `enable_url_coupons`       | **URL coupons**                        | `true`  | Whether a link can add a coupon.                                                         |
 | `enable_bogo`              | **Buy one, get one**                   | `true`  | Whether offers run.                                                                      |
-| `enable_store_credit`      | **Store credit coupons**               | `true`  | Whether completed orders give credit back.                                               |
-| `reminder_days_before`     | **Expiry reminder (days before)**      | `3`     | How many days before its end a gift coupon is mentioned by email.                        |
+| `enable_store_credit`      | **Store credit as a reward**           | `true`  | Whether completed orders give credit back.                                               |
+| `reminder_days_before`     | **Expiry reminder (days before)**      | `3`     | How many days before its last day a customer is reminded of their coupon.                        |
 | `credit_expiry_days`       | **Store credit expires after (days)**  | `365`   | How long issued store credit lasts. `0` keeps it for good.                               |
 | `reward_percent`           | **Reward on purchase (%)**             | `0.0`   | Percentage of a completed order returned as store credit. **Nothing is given at zero.**  |
 
@@ -146,7 +146,6 @@ All routes are on `aiowc/v1` and answer with the `{ success, data, message }` en
 | GET               | `/coupons/auto-apply`       | The coupons that would apply to this cart.           | Public, rate-limited | –             |
 | POST              | `/coupons/url-apply/{code}` | Apply a coupon by code from a link.                  | Nonce, rate-limited  | –             |
 | GET               | `/store-credits/balance`    | The signed-in customer's credit balance.             | Signed-in user       | –             |
-| POST              | `/store-credits/apply`      | Works out how much credit fits the current cart. It takes nothing from the balance. | Signed-in user       | –             |
 
 A rule keeps its offer in `bogo_config` and its limits in `restrictions`. There, `customer_roles` takes any WordPress role as well as the three groups of the screen. The form keeps such a role.
 
@@ -167,7 +166,7 @@ The two store-credit routes require a signed-in customer, so a balance is always
 | `woocommerce_order_status_completed`                                                     | Issues the reward credit, where `reward_percent` is set.                            |
 | `deleted_post`                                                                           | Deletes the rule of a deleted coupon.                                               |
 
-**Shortcodes** `[aiowc_my_coupons]` lists the gift coupons made out to the customer's email address, not every coupon they could use, and `[aiowc_store_credit]` prints their credit balance.
+**Shortcodes** `[aiowc_my_coupons]` lists the coupons whose **Allowed emails** in WooCommerce hold the customer's address, and `[aiowc_store_credit]` prints their credit balance.
 
 ## Database schema {#database-schema}
 
@@ -183,7 +182,7 @@ The two store-credit routes require a signed-in customer, so a balance is always
 | Hook                             | Interval | Work                                                        |
 | -------------------------------- | -------- | ------------------------------------------------------------- |
 | `aiowc_coupons_expire_check`     | daily    | Turns coupons whose rule has ended into drafts.              |
-| `aiowc_coupons_send_reminders`   | daily    | Emails the recipient of an unused gift coupon that ends within `reminder_days_before` days. |
+| `aiowc_coupons_send_reminders`   | daily    | Emails the people in a coupon's **Allowed emails** who have not used it, when it ends within `reminder_days_before` days. One email for each last day. |
 | `aiowc_store_credits_expire`     | daily    | Expires store credit past `credit_expiry_days`.              |
 
 All three run on WP-Cron, first scheduled an hour after the module is enabled.
@@ -208,7 +207,7 @@ The module reports a warning when its tables are missing or WooCommerce is inact
 
 - An offer gives its discount once for each cart, however many products the shopper buys.
 - The products a shopper gets for less are not added to the cart for them.
-- **No screen makes a gift coupon.** Expiry reminders and `[aiowc_my_coupons]` look only at gift coupons, so they stay silent for the coupons you make in WooCommerce.
+- A coupon without **Allowed emails** belongs to nobody in particular, so it is neither listed by `[aiowc_my_coupons]` nor mentioned in a reminder.
 - Until Store Credit is switched on, this module's balances stay separate from the store-credit cards of Gift Cards, and an admin notice says so.
 - Results are for one coupon at a time. There is no view of all coupons together.
 - No hook fires when a coupon adds itself or credit is issued.
