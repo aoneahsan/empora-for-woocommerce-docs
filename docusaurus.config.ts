@@ -92,6 +92,10 @@ const config: Config = {
     },
     {
       tagName: 'meta',
+      attributes: { name: 'yandex-verification', content: '4729f1a231156d69' },
+    },
+    {
+      tagName: 'meta',
       attributes: { name: 'application-name', content: 'Empora for WooCommerce Docs' },
     },
     {
