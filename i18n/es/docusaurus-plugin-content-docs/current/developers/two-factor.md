@@ -1,7 +1,7 @@
 ---
 id: two-factor
 title: Inicio de sesión en dos pasos
-description: "Active el inicio de sesión en dos pasos en su cuenta de Empora, guarde diez códigos de recuperación, confíe en un navegador durante 7 días y vuelva a entrar si pierde el teléfono con los códigos."
+description: "Active el inicio de sesión en dos pasos en su cuenta de Empora, guarde diez códigos de recuperación, confíe en un navegador durante 30 días y vuelva a entrar si pierde el teléfono con los códigos."
 sidebar_position: 6
 keywords:
   - empora two-factor
@@ -10,7 +10,7 @@ keywords:
   - lost authenticator phone
   - empora sign-in security
 last_update:
-  date: 2026-11-21
+  date: 2026-12-31
 ---
 
 # Inicio de sesión en dos pasos
@@ -48,14 +48,22 @@ desfasada: configúrelo con la hora de la red y pruebe el código más reciente.
 
 ### Recordar un navegador {#remembering-a-browser}
 
-Debajo del cuadro del código, marque *“No pedir el código en este navegador durante 7 días”* en un navegador de
-confianza. Ese navegador inicia sesión entonces solo con Google durante 7 días; Google se sigue pidiendo cada vez.
+Debajo del cuadro del código, marque *“No pedir el código en este navegador durante 30 días”* en un navegador de
+confianza. Ese navegador inicia sesión entonces solo con Google durante 30 días; Google se sigue pidiendo cada vez.
 
 - Un navegador solo se recuerda después de un código de su teléfono, nunca después de un código de recuperación, y nunca
   si usted no marca la casilla.
 - Un navegador recordado no cuenta como código para mostrar claves y secretos. Empora lo sigue pidiendo.
 - **Navegadores recordados**, en Seguridad, muestra cada uno con la fecha en que se recordó y cuándo vuelve a pedir el
   código. Use **Olvidar** en uno, u **Olvidar todos**, y el siguiente inicio de sesión ahí pedirá un código.
+
+### Cuánto tiempo dura su sesión {#staying-signed-in}
+
+Su sesión sigue abierta hasta que usted la cierre, en el sitio web y en la aplicación.
+
+- **En el sitio web**, tras dos horas sin uso, un navegador que no esté recordado vuelve a pedir un código.
+- **En la aplicación**, un solo código basta hasta que cierre la sesión allí.
+- **Cerrar sesión** afecta solo a ese navegador o teléfono. **Cerrar sesión en todos los demás**, en la página de seguridad, cierra todas las demás.
 
 ## Códigos de recuperación {#recovery-codes}
 

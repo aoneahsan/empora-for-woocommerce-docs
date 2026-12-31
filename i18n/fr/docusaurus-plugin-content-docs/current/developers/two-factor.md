@@ -1,7 +1,7 @@
 ---
 id: two-factor
 title: "Connexion à double authentification"
-description: "Activez la connexion en deux étapes sur votre compte Empora, gardez dix codes de secours, approuvez un navigateur pendant 7 jours et reconnectez-vous si vous perdez votre téléphone."
+description: "Activez la connexion en deux étapes sur votre compte Empora, gardez dix codes de secours, approuvez un navigateur pendant 30 jours et reconnectez-vous si vous perdez votre téléphone."
 sidebar_position: 6
 keywords:
   - empora two-factor
@@ -10,7 +10,7 @@ keywords:
   - lost authenticator phone
   - empora sign-in security
 last_update:
-  date: 2026-11-21
+  date: 2026-12-31
 ---
 
 # Connexion à double authentification
@@ -50,8 +50,8 @@ dont l’horloge a dérivé : réglez-le sur l’heure du réseau, puis essaye
 
 ### Mémoriser un navigateur {#remembering-a-browser}
 
-Sous la zone du code, cochez *« Ne plus demander le code sur ce navigateur pendant 7 jours »* sur un navigateur de
-confiance. Ce navigateur se connecte alors avec Google seul pendant 7 jours ; Google est toujours demandé à chaque fois.
+Sous la zone du code, cochez *« Ne plus demander le code sur ce navigateur pendant 30 jours »* sur un navigateur de
+confiance. Ce navigateur se connecte alors avec Google seul pendant 30 jours ; Google est toujours demandé à chaque fois.
 
 - Un navigateur n’est mémorisé qu’après un code de votre téléphone, jamais après un code de récupération, et jamais si
   vous ne cochez pas la case.
@@ -60,6 +60,14 @@ confiance. Ce navigateur se connecte alors avec Google seul pendant 7 jours ; 
 - **Navigateurs mémorisés**, dans Sécurité, liste chacun avec sa date de mémorisation et la date à laquelle il
   redemandera le code. Avec **Oublier** pour l’un d’eux, ou **Tout oublier**, la prochaine connexion sur ce navigateur
   demande un code.
+
+### Combien de temps vous restez connecté {#staying-signed-in}
+
+Vous restez connecté jusqu’à ce que vous vous déconnectiez, sur le site comme dans l’application.
+
+- **Sur le site**, après deux heures sans activité, un navigateur qui n’est pas mémorisé redemande un code.
+- **Dans l’application**, un seul code suffit jusqu’à ce que vous vous y déconnectiez.
+- **Se déconnecter** ne concerne que ce navigateur ou ce téléphone. **Se déconnecter partout ailleurs**, dans la page de sécurité, met fin à toutes les autres connexions.
 
 ## Codes de récupération {#recovery-codes}
 

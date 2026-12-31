@@ -90,7 +90,7 @@ Not the plugin's internal REST routes. No shopper, order or product data is reac
 - [The API](https://docs.emporacommerce.com/developers/api/): Every route with curl examples. Base https://api.emporacommerce.com/api/v1; OpenAPI 3.1 at https://api.emporacommerce.com/api/v1/openapi.json
 - [Assistants](https://docs.emporacommerce.com/developers/assistants/): Claude, ChatGPT, Claude Code and Cursor through the MCP server at https://api.emporacommerce.com/mcp (OAuth 2.1, PKCE S256). Disconnecting a store waits for the person's yes within 10 minutes.
 - [Webhooks](https://docs.emporacommerce.com/developers/webhooks/): 16 events, Standard Webhooks signatures, verification in Node and PHP, retries and limits.
-- [Two-factor sign-in](https://docs.emporacommerce.com/developers/two-factor/): Authenticator codes, ten recovery codes, a 7-day remembered browser, and a lost phone.
+- [Two-factor sign-in](https://docs.emporacommerce.com/developers/two-factor/): Authenticator codes, ten recovery codes, a 30-day remembered browser, and a lost phone.
 - [Developers changelog](https://docs.emporacommerce.com/developers/changelog/)
 
 Limits per plan (access keys / requests a day / webhook addresses / assistant connections): Free 5 / 5,000 / 3 / 3;

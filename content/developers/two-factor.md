@@ -1,7 +1,7 @@
 ---
 id: two-factor
 title: Two-factor sign-in
-description: "Turn on two-factor sign-in for your Empora account, keep ten recovery codes, trust a browser for 7 days, and get back in if the phone with your codes is lost."
+description: "Turn on two-factor sign-in for your Empora account, keep ten recovery codes, trust a browser for 30 days, and get back in if the phone with your codes is lost."
 sidebar_position: 6
 keywords:
   - empora two-factor
@@ -10,7 +10,7 @@ keywords:
   - lost authenticator phone
   - empora sign-in security
 last_update:
-  date: 2026-11-21
+  date: 2026-12-31
 ---
 
 # Two-factor sign-in
@@ -46,14 +46,22 @@ network time, then try the newest code.
 
 ### Remembering a browser {#remembering-a-browser}
 
-Under the code box, tick *"Skip the code on this browser for 7 days"* on a browser you trust. That browser then
-signs in with Google alone for 7 days; Google is still asked every time.
+Under the code box, tick *"Skip the code on this browser for 30 days"* on a browser you trust. That browser then
+signs in with Google alone for 30 days; Google is still asked every time.
 
 - A browser is remembered only after a code from your phone, never after a recovery code, and never unless you tick
   the box.
 - A remembered browser does not count as a code for showing keys and secrets. Empora still asks for one.
 - **Remembered browsers** in Security lists each one with the date it was remembered and when it asks again.
   **Forget** one, or **Forget all**, and the next sign-in there asks for a code.
+
+### How long you stay signed in {#staying-signed-in}
+
+You stay signed in until you sign out, on the website and in the app.
+
+- **On the website**, after two hours without use, a browser that is not remembered asks for a code again.
+- **In the app**, one code lasts until you sign out there.
+- **Sign out** ends that one browser or phone. **Sign out everywhere else** in Security ends all the others.
 
 ## Recovery codes {#recovery-codes}
 

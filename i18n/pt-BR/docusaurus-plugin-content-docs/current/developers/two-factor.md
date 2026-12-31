@@ -1,7 +1,7 @@
 ---
 id: two-factor
 title: Login com verificação em duas etapas
-description: "Ative a verificação em duas etapas na sua conta do Empora, guarde dez códigos de recuperação, confie em um navegador por 7 dias e entre de novo se perder o celular dos códigos."
+description: "Ative a verificação em duas etapas na sua conta do Empora, guarde dez códigos de recuperação, confie em um navegador por 30 dias e entre de novo se perder o celular dos códigos."
 sidebar_position: 6
 keywords:
   - empora two-factor
@@ -10,7 +10,7 @@ keywords:
   - lost authenticator phone
   - empora sign-in security
 last_update:
-  date: 2026-11-21
+  date: 2026-12-31
 ---
 
 # Login com verificação em duas etapas
@@ -48,14 +48,22 @@ adiantado ou atrasado: ajuste-o para o horário da rede e tente o código mais r
 
 ### Salvar um navegador {#remembering-a-browser}
 
-Embaixo do campo do código, marque *“Não pedir o código neste navegador por 7 dias”* em um navegador de confiança. Esse
-navegador então entra só com o Google por 7 dias; o Google continua sendo pedido toda vez.
+Embaixo do campo do código, marque *“Não pedir o código neste navegador por 30 dias”* em um navegador de confiança. Esse
+navegador então entra só com o Google por 30 dias; o Google continua sendo pedido toda vez.
 
 - Um navegador só fica salvo depois de um código do seu celular, nunca depois de um código de recuperação, e nunca sem
   que você marque a caixa.
 - Um navegador salvo não conta como código para mostrar chaves e segredos. O Empora continua pedindo um.
 - **Navegadores salvos**, em Segurança, lista cada um com a data em que foi salvo e quando vai pedir de novo.
   Use **Esquecer** em um deles, ou **Esquecer todos**, e o próximo login ali vai pedir um código.
+
+### Por quanto tempo você fica conectado {#staying-signed-in}
+
+Você fica conectado até sair, no site e no aplicativo.
+
+- **No site**, depois de duas horas sem uso, um navegador que não foi salvo pede um código de novo.
+- **No aplicativo**, um código vale até você sair por lá.
+- **Sair** encerra só aquele navegador ou celular. **Sair de todos os outros lugares**, na página de segurança, encerra todos os outros.
 
 ## Códigos de recuperação {#recovery-codes}
 
