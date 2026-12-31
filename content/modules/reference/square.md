@@ -50,8 +50,8 @@ Prices go one way only, from Square to WooCommerce, and only when both use the s
 
 ## Connecting {#connecting}
 
-1. Create an application in the Square Developer Dashboard. The plugin ships without one, and the screen has no field for it: set its id and secret as the constants `AIOWC_SQUARE_CLIENT_ID` and `AIOWC_SQUARE_CLIENT_SECRET` in `wp-config.php`.
-2. Open the **Connection** tab, choose **Connect to Square** and approve the access on Square's page.
+1. Create an application in the Square Developer Dashboard. Under OAuth, set the address shown on the **Connection** tab as its production redirect URL.
+2. On the **Connection** tab, enter the production **Application ID** and **Application secret**, choose **Connect to Square** and approve the access on Square's page. The secret is kept encrypted. To keep both out of the database, set the constants `AIOWC_SQUARE_CLIENT_ID` and `AIOWC_SQUARE_CLIENT_SECRET` in `wp-config.php` instead; the fields then disappear.
 3. Under **Square Location**, select a location and choose **Save Location**. A Square account can have several, and stock is counted for each one, so this decides which shop's stock yours follows. Nothing syncs before a location is saved.
 
 **Disconnect** ends the connection. Syncing stops until you connect again.

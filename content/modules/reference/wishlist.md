@@ -67,7 +67,7 @@ The whole job returns immediately when `priceDropEmail` is off.
 
 ## Admin screen {#admin-screen}
 
-The **Wishlist & Favorites** tab is one screen:
+The **Wishlist** screen is one page:
 
 - Four tiles — wishlists, saved items, signed-in shoppers, guest wishlists.
 - **Most-saved products**, a table of what appears on the most lists.
