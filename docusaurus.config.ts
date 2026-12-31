@@ -1,9 +1,6 @@
-import { existsSync, readdirSync } from 'node:fs';
-import { fileURLToPath } from 'node:url';
 import { themes as prismThemes } from 'prism-react-renderer';
-import type { Config, PluginConfig } from '@docusaurus/types';
+import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
-import type { Options as BlogPluginOptions } from '@docusaurus/plugin-content-blog';
 import ecosystemPagesPlugin from './plugins/ecosystem-pages';
 import hindiSearchSplitterPlugin from './plugins/hindi-search-splitter';
 import prismWithCodeBlocksPlugin from './plugins/prism-with-code-blocks';
@@ -12,18 +9,20 @@ import feedSelfLinkPlugin from './plugins/feed-self-link';
 import llmsFullPlugin from './plugins/llms-full';
 import localeDataPlugin from './plugins/locale-data';
 import moduleReferenceParityPlugin from './plugins/module-reference-parity';
+import { REDIRECTS } from './plugins/old-addresses';
+import { HAS_POSTS, postsBlog } from './plugins/posts-blog';
 import rehypeFaqData from './plugins/rehype-faq-data';
 import rehypeLinkRel from './plugins/rehype-link-rel';
+import { ENTITY_GRAPH, PERSON_ID, PRODUCT_ID, ZAIONS_ID, planOffers } from './plugins/site-entities';
 import sitePagesPlugin from './plugins/site-pages';
 import { siteText } from './plugins/site-text';
 import sitemapAlternatesPlugin from './plugins/sitemap-alternates';
 import { createSitemapItems } from './plugins/sitemap-lastmod';
-import { OWNER, OWNER_KEYWORDS, ZAIONS } from './src/data/about-developer';
+import { OWNER, OWNER_KEYWORDS } from './src/data/about-developer';
 import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from './src/data/blog';
 import { OTHER_PLATFORMS } from './src/data/platforms';
 import modulesData from './src/data/modules.json';
 import compatibility from './src/data/compatibility.json';
-import plansData from './src/data/plans.json';
 import { DEFAULT_LOCALE, LOCALES, localeOf } from './src/data/locales';
 
 // ---------------------------------------------------------------------------
@@ -64,117 +63,6 @@ const TEXT = siteText(LOCALE, {
 if (LOCALE === DEFAULT_LOCALE && (TEXT.postsFeedTitle !== BLOG_TITLE || TEXT.postsFeedDescription !== BLOG_DESCRIPTION)) {
   throw new Error('i18n/en/site.json: postsFeedTitle and postsFeedDescription must equal src/data/blog.ts.');
 }
-
-/**
- * Whether blog/ holds a post yet. The changelog is the preset's blog instance; posts are a second instance (`posts`),
- * loaded only once blog/ has one, so an empty blog page never sits in sitemap.xml and no Blog link points at nothing.
- * The first post turns on that instance, its RSS and Atom feeds, its search index, its dated sitemap entries, its
- * place on /feed and /sitemap, and the Blog links.
- */
-const BLOG_DIR = fileURLToPath(new URL('./blog', import.meta.url));
-const HAS_POSTS = existsSync(BLOG_DIR) && readdirSync(BLOG_DIR).some((name) => name.endsWith('.md') || name.endsWith('.mdx'));
-
-/** The posts blog instance (`id: 'posts'`); the changelog keeps the preset's default instance. */
-const POSTS_BLOG: PluginConfig = [
-  '@docusaurus/plugin-content-blog',
-  {
-    id: 'posts',
-    path: 'blog',
-    routeBasePath: BLOG_PATH.slice(1),
-    blogTitle: BLOG_TITLE,
-    blogDescription: BLOG_DESCRIPTION,
-    blogSidebarTitle: 'Recent posts',
-    blogSidebarCount: 10,
-    postsPerPage: 10,
-    showReadingTime: false,
-    // A post's git date is shown under it and becomes its sitemap lastmod, as the changelog's does.
-    showLastUpdateTime: true,
-    showLastUpdateAuthor: false,
-    // The team is written inline in each post, and posts carry no tags: an authors.yml always builds an authors page
-    // and a tag builds tag pages, both boilerplate (SA-P32). Feed categories come from front matter `categories`.
-    onInlineAuthors: 'ignore',
-    onInlineTags: 'throw',
-    onUntruncatedBlogPosts: 'throw',
-    rehypePlugins: [rehypeLinkRel],
-    feedOptions: {
-      type: ['rss', 'atom'],
-      xslt: true,
-      title: TEXT.postsFeedTitle,
-      description: TEXT.postsFeedDescription,
-      copyright: TEXT.postsFeedCopyright,
-      language: LOCALE,
-      createFeedItems,
-    },
-  } satisfies BlogPluginOptions,
-];
-
-/** The owner and Zaions, as every Zaions site states them (owner-profile.json); the same @ids /about-developer uses. */
-const PERSON_ID = `${OWNER.url}/#person`;
-const ZAIONS_ID = `${ZAIONS.url}/#organization`;
-const ENTITY_GRAPH = {
-  '@context': 'https://schema.org',
-  '@graph': [
-    {
-      '@type': 'Person',
-      '@id': PERSON_ID,
-      name: OWNER.name,
-      alternateName: OWNER.alternateName,
-      url: OWNER.url,
-      jobTitle: OWNER.jobTitle,
-      sameAs: OWNER.sameAs,
-      worksFor: { '@id': ZAIONS_ID },
-    },
-    {
-      '@type': 'Organization',
-      '@id': ZAIONS_ID,
-      name: ZAIONS.name,
-      alternateName: ZAIONS.alternateName,
-      url: ZAIONS.url,
-      logo: ZAIONS.logo,
-      founder: { '@id': PERSON_ID },
-      sameAs: ZAIONS.sameAs,
-    },
-  ],
-};
-
-// The founder page became the team page (team voice, D-144); the changelog's tag and author pages were retired
-// (SA-EMPORA-014). Every old URL keeps working, and site-pages waits for these pages before it writes the policy.
-const REDIRECTS: { from: string | string[]; to: string }[] = [
-  { from: '/about-the-author', to: '/about-the-team' },
-  {
-    from: [
-      '/changelog/tags',
-      '/changelog/tags/release',
-      '/changelog/tags/documentation',
-      '/changelog/tags/modules',
-      '/changelog/authors',
-      // The archive and the second list page repeated posts the changelog already lists in full (2026-12-21).
-      '/changelog/archive',
-      '/changelog/page/2',
-    ],
-    to: '/changelog',
-  },
-];
-
-/** The product, under the `@id` its own site gives it. */
-const PRODUCT_ID = 'https://emporacommerce.com/#app';
-/** One offer for each plan on sale, from the plan catalogue. Every paid plan is a monthly price. */
-const PLAN_OFFERS = plansData.plans.map((plan) => {
-  const price = String(plan.priceCents / 100);
-  return {
-    '@type': 'Offer',
-    name: plan.name,
-    price,
-    priceCurrency: plan.currency,
-    availability: 'https://schema.org/InStock',
-    url: 'https://emporacommerce.com/pricing',
-    ...(plan.priceCents === 0
-      ? { description: TEXT.offerDescription }
-      : {
-          priceSpecification: { '@type': 'UnitPriceSpecification', price, priceCurrency: plan.currency, unitText: 'MONTH' },
-        }),
-  };
-});
 
 const config: Config = {
   // Also the end of every page's tab title, so it stays short: a search result cuts a title near 60 characters.
@@ -254,7 +142,7 @@ const config: Config = {
         alternateName: 'All-In-One WooCommerce',
         applicationCategory: 'BusinessApplication',
         operatingSystem: 'WordPress, WooCommerce',
-        offers: PLAN_OFFERS,
+        offers: planOffers(TEXT.offerDescription),
         url: 'https://emporacommerce.com',
         sameAs: ['https://emporacommerce.com'],
         author: { '@id': PERSON_ID },
@@ -340,8 +228,8 @@ const config: Config = {
     // One page per product listed on /ecosystem ("More from Zaions").
     ecosystemPagesPlugin,
     // The posts blog, a second blog instance beside the changelog: loaded only once blog/ has a post.
-    ...(HAS_POSTS ? [POSTS_BLOG] : []),
-    // The old addresses (REDIRECTS above) keep working.
+    ...(HAS_POSTS ? [postsBlog(TEXT, LOCALE)] : []),
+    // The old addresses (plugins/old-addresses.ts) keep working.
     [
       '@docusaurus/plugin-client-redirects',
       {
